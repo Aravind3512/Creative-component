@@ -15,11 +15,20 @@ are sanitized derivatives: original hashes identify withheld local originals, no
 these copies. Consult docs/MIGRATION_MANIFEST.json for provenance and limitations.
 Historical local PASS does not itself establish a cloud PASS.
 
-# Current state and next-session handoff
+
+## Latest research migration — October 13, 2026
+
+The expanded private GitHub repository now contains 190 reviewed files: portable documents/Word, complete research modules/tests, annotations/model responses, verification artifacts and a lossless bundle of 171 captures. Separate document, code/test and evidence commits culminated at `90fab03bf99b6d52493483d4bf872df6ec42818c`; a subsequent document checkpoint records the transfer. Remote hashes/sizes and private visibility verified. No existing repository path removed. Sanitized derivatives and withheld original hashes are recorded in docs/MIGRATION_MANIFEST.json.
+
+Fresh isolated install and dependency check passed. The first fresh suite had one 15-second UI timeout (277 passed); focused UI rerun passed four tests, and full rerun passed 278 in 5.84s. Ruff/Mypy (28 files), original frozen preflight, idempotent source restoration and actual Streamlit health HTTP 200 passed. All original research evidence remains local; only this state/worklog checkpoint and additive migration receipts changed.
+
+The database is outside Git: outputs/cloud_migration_v1/private/cloud_history_backup.db preserves 16 saved analyses and one demo, with 12 personal path references sanitized and fingerprints unchanged. Prepared locally, not yet privately transferred/restored. No connected cloud-control tool is available. Next: refresh the existing cloud setup from current main, read requirements/current state, follow README installation/restoration/check commands, privately attach/restore the database without overwriting existing history, and verify cloud outcomes before environment publication. Step 1 remains closed; no later stage/provider/deployment authorized.
+
+# Historical local state and next-session handoff
 
 **Can Language Models Understand What an Update Actually Changes?**
 
-Checkpoint: **October 12, 2026 (America/Chicago)**. Package/internal prototype:
+Checkpoint: **October 13, 2026 (America/Chicago)**. Package/internal prototype:
 `saferev` / SafeRev. This is the authoritative compact handoff snapshot. The
 [worklog](../PROJECT_WORKLOG.md) is the single live subtask tracker and historical
 evidence record; the [requirements](../PROJECT_REQUIREMENTS.md) define acceptance.

@@ -2,11 +2,13 @@
 
 Project status and worklog. Existing internal prototype/package name: SafeRev.
 
-Last reviewed: **October 12, 2026 (America/Chicago)**. This is the running explanation of
+Last reviewed: **October 13, 2026 (America/Chicago)**. This is the running explanation of
 what was changed, why, what was verified, and what should happen next. Update it after
 every meaningful project task using [PROJECT_WORK_PROMPT.md](PROJECT_WORK_PROMPT.md).
 Historical entries describe the evidence available at that time; newer audits supersede
 older counts without erasing them.
+
+Current migration status: GitHub research transfer verified on October 13; database prepared outside Git; cloud refresh and restoration pending. See the latest migration entry below. Step 1 remains complete.
 
 ## Current authorized work and Step 1 tracker
 
@@ -1711,3 +1713,20 @@ code access is prepared, not a deployed or provider-selected system. Ollama's lo
 belongs to the execution environment, not automatically the user's laptop. No agent
 files are required to build/run the exported application. Stop here; subsequent cloud
 work requires its own user instruction. The deleted Step 1 automation remains deleted.
+
+
+## October 13, 2026 — Research-project GitHub migration
+
+**Goal and authority:** Complete the user-authorized research transfer to private Aravind3512/Creative-component so cloud development can inspect completed Step 1. This authorization supersedes the earlier runtime-only export and commit deferral for this GitHub transfer only. It does not restart Step 1 or authorize Steps 2–4, deployment, model-provider selection or AgentsView configuration.
+
+**Changes and reasons:** Copied the remaining 27-module package, all 23 historical test files, synthetic fixture, project documents, annotations, raw model responses and verification evidence. Added README cloud setup, development metadata/pins, safe source restoration utility and seven restoration tests. Bundled 171 original raw captures losslessly; restoration validates archive/member hashes and refuses conflicts or unsafe paths. Sanitized personal paths and report/Office metadata in derivatives, with original/cloud hashes and withheld-original status in docs/MIGRATION_MANIFEST.json. Requirements Word hyperlinks now target the private repository; all ten pages were visually inspected. Historical Week 6 report originals, source captures, frozen protocols and local Git history remain untouched.
+
+**Transfer evidence:** 190 reviewed repository files reached main through separate document (22208dcea0516d54ac1cc937f3a7f35e168c65ad), code/test (d44071333ec724da529a3125578c4f5e0d9127c3), and evidence (90fab03bf99b6d52493483d4bf872df6ec42818c) commits. Every Git blob hash and size matched the allowlist; prior repository paths were preserved; private visibility and main head were verified. A subsequent document checkpoint records these actual outcomes. Local receipt is outputs/cloud_migration_v1/transfer_receipt.json.
+
+**Checks and outcomes:** Isolated staged copy: 278 tests passed in 8.75s, Ruff no-cache and strict Mypy (28 files) passed. Fresh Python 3.14.3 environment installed requirements-cloud.txt and the editable package successfully; pip check found no broken requirements. First fresh suite: 277 passed and one Streamlit AppTest timed out at 15 seconds. The four focused UI tests then passed in 2.39s; full fresh rerun passed all 278 in 5.84s. Fresh Ruff and Mypy passed. Original pilot preflight returned FROZEN_INPUTS_VALID with original task/protocol hashes and model/execution disabled. Source restoration rerun reported PASS with zero new captures. Streamlit localhost startup returned HTTP 200 / ok after network permission; the first sandbox-blocked health attempt is retained as a verification limitation, not a PASS. Local git diff --check passed. Privacy scans covered selected text and Office/archive members; no known personal-path or credential patterns remained.
+
+**Database:** Read-only consistent backup passed SQLite integrity checks. Portable derivative preserves 16 saved analyses and one demo, changing only 12 source raw_path references to repository-relative paths. Source fingerprints/results remain intact. Original local database is unchanged. The private cloud_history_backup.db is prepared outside Git at outputs/cloud_migration_v1/private/cloud_history_backup.db; it has not been delivered or restored in the cloud.
+
+**Difficulties and limits:** No connected tool can refresh or inspect the existing cloud environment or upload its private database. An offline build attempt failed because the old venv lacks setuptools; fresh build isolation installed the declared backend and succeeded. Sanitized bootstrap/report documents are derivatives: frozen original hashes are retained and may intentionally differ. No freeze was rewritten to force reproduction. Local validation is not cloud validation; annotations/history remain silver/model outputs, not validated reference answers. Temporary renders, package build metadata, agent configuration, credentials, environment files, databases and local Git history were excluded. All 362 pre-existing files matched the preservation snapshot before additive receipts and canonical STATE/worklog checkpoint edits.
+
+**Status and next immediate step:** GitHub transfer verified; private database prepared; cloud refresh/restore/validation pending. In the existing cloud setup chat, refresh this repository, confirm the current main commit, read docs/project/STATE.md and docs/PROJECT_REQUIREMENTS.md, run the README install/restoration/check commands, attach the database privately and restore only to an absent database path. Review actual cloud outcomes before publishing the environment. Keep Step 1 closed.

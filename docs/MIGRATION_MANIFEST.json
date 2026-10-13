@@ -58,8 +58,8 @@
     {
       "path": "docs/PROJECT_WORKLOG.md",
       "original_sha256": "f91b2f66ee08a344414ddbf7a70c1900a9f523c68aae8a5956ccef27c724f5c6",
-      "cloud_sha256": "f91b2f66ee08a344414ddbf7a70c1900a9f523c68aae8a5956ccef27c724f5c6",
-      "bytes": 120734,
+      "cloud_sha256": "1d090cc57b946208e7a6a26d4e8bad5aebd902b58a2196067eba12de516c6f3d",
+      "bytes": 125506,
       "status": "EXACT_COPY"
     },
     {
@@ -93,8 +93,8 @@
     {
       "path": "docs/project/STATE.md",
       "original_sha256": "9be5f6ed5e489da9bf98ccf435f55847115ac2a80b74a2262f68b0c97fd0fdb7",
-      "cloud_sha256": "c9fa5c4e6c746389b0edeff2900dbda33fbfb5a136de51f30d9f2c761674ded8",
-      "bytes": 27125,
+      "cloud_sha256": "2cb3d29719d5c83aa01ab8b978a3dbd9a3e8bd39e7db59ef1502730b5b54e645",
+      "bytes": 28850,
       "status": "SANITIZED_DERIVATIVE_ORIGINAL_WITHHELD"
     },
     {
@@ -1411,7 +1411,20 @@
     "historical_pilot_preflight": "FROZEN_INPUTS_VALID, original task/protocol hashes; no model/execution",
     "requirements_word_render": "10 final pages pixel-identical to earlier reviewed original; portable hyperlinks without visual changes",
     "database_backup": "Private sanitized derivative, 16 analyses/one demo; 12 raw_path fields portable and source fingerprints preserved",
-    "remote_environment_validation": "PENDING; no connected cloud-control/file-transfer tool"
+    "remote_environment_validation": "PENDING; no connected cloud-control/file-transfer tool",
+    "fresh_install": "PASS, isolated Python 3.14.3 venv; declared build isolation; pip check PASS",
+    "fresh_tests": "First run 277 PASS / 1 UI 15-second timeout; focused UI 4 PASS in 2.39s; full rerun 278 PASS in 5.84s",
+    "fresh_ruff_mypy": "PASS; strict Mypy 28 files",
+    "streamlit_startup": "HTTP 200 / ok after network permission; initial sandbox attempt blocked",
+    "requirements_word_visual_review": "All 10 rendered pages inspected individually; no clipping/layout defects",
+    "remote_transfer": "190 paths Git blob hashes and sizes verified; separate document/code/evidence commits; main updated with lease; private repository verified",
+    "cloud_refresh_and_private_database_delivery": "PENDING: no connected cloud environment control/file-transfer capability"
   },
-  "excluded_generated_metadata": []
+  "excluded_generated_metadata": [
+    "src/saferev.egg-info/PKG-INFO",
+    "src/saferev.egg-info/SOURCES.txt",
+    "src/saferev.egg-info/requires.txt",
+    "src/saferev.egg-info/top_level.txt",
+    "src/saferev.egg-info/dependency_links.txt"
+  ]
 }
