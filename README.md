@@ -1,48 +1,75 @@
-# SafeRev alert workspace
+# SafeRev research project
 
-A Streamlit application for inspecting public-safety messages from NWS, FEMA IPAWS,
-GTFS-Realtime transit and WZDx road-work feeds. It supports bounded manual capture,
-evidence-backed single-alert analysis, local analysis history and controlled revision
-research views. Model output is research material, not official safety guidance.
+Project: Can Language Models Understand What an Update Actually Changes?
 
-## Setup
+Start with [current state](docs/project/STATE.md), [requirements](docs/PROJECT_REQUIREMENTS.md),
+[worklog and step-by-step history](docs/PROJECT_WORKLOG.md),
+[architecture](docs/project/ARCHITECTURE.md) and [decisions](docs/project/DECISIONS.md).
+Step 1 is complete. This migration does not authorize Steps 2–4, new inference,
+continuous monitoring, real-data claim execution or final runtime selection.
 
-Requires Python 3.11 or later.
+## Cloud installation and checks
+
+Python 3.11+ can run the application. Historical pilot preflight requires exactly
+Python 3.14.3 and the package versions recorded in its frozen protocol. Use 3.14.3
+for reproduction; do not rewrite the freeze to conceal an environment mismatch.
 
 ```sh
 python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install .
-streamlit run app.py
+.venv/bin/python -m pip install -r requirements-cloud.txt
+.venv/bin/python -m pip install --no-deps -e .
+.venv/bin/python scripts/restore_research_data.py
+PYTHONDONTWRITEBYTECODE=1 .venv/bin/pytest -q -p no:cacheprovider
+.venv/bin/ruff check --no-cache .
+.venv/bin/mypy --cache-dir=/dev/null src scripts/restore_research_data.py
+PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -m saferev.pilot_protocol
+.venv/bin/streamlit run app.py
 ```
 
-Open the URL printed by Streamlit, normally http://localhost:8501. On Windows,
-activate the environment with `.venv\Scripts\Activate.ps1` instead.
+The captured source bundle is a lossless snapshot, not newly collected data.
+Restoration verifies the archive, member paths, individual sizes and hashes, and
+refuses conflicting existing captures. Running it again preserves identical files.
+`data/raw/` stays ignored so new runtime captures are not automatically committed.
+Research tests require restoration first; neither tests nor inspection need a model
+service or live feed access. Some audit CLIs overwrite saved reports: inspect command
+side effects and use in-memory builders when validating historical evidence.
 
-The application creates runtime capture files and its SQLite history under `data/`
-as needed. This repository does not include saved datasets, databases, annotations,
-reports, tests, agent configuration or historical experiment artifacts.
+## Portable evidence and privacy
 
-## Model service
+[Migration manifest](docs/MIGRATION_MANIFEST.json) records original and cloud hashes.
+Personal-path originals remain local; sanitized documents/bootstrap/report copies
+are derivatives, not byte-identical frozen originals. Their original historical
+PASS statements describe local artifacts. Requirements Word links target this private
+repository. The original submitted report was not modified.
 
-Source inspection can be used without an inference service. To analyze alerts,
-Ollama must be reachable at `http://localhost:11434` from the environment running the
-application. The existing default model is `qwen3:4b`.
+Scientific annotations and raw model responses are research evidence and are
+included; personal agent configuration, credentials, local environment files and
+chat connection settings are not. Agent labels remain silver, not human gold or
+independent accuracy. Matching quotations establish source presence only.
 
-```sh
-ollama pull qwen3:4b
-ollama serve
-```
+## Optional private history database
 
-Run these in the application environment when compatible resources are available.
-A cloud environment's localhost refers to that cloud environment, not your laptop.
-This repository upload does not install Ollama, provide hosted inference, choose a
-new provider or deploy a running service. Model failures are displayed explicitly.
+The reviewed portable database backup is supplied outside Git. It contains 16 saved
+analyses and one demo run, not a benchmark reference or project instructions.
+Upload it privately to the cloud workspace when file access is available. After
+restoring source captures, copy the backup to `data/saferev.db` only in a workspace
+without an existing history database. Otherwise back up the current database and
+choose an explicit merge/restore procedure; never silently overwrite it. Keep all
+`.db` files excluded from Git. The original local database remains unchanged.
 
-## Source and storage limits
+## Services and environment completion
 
-Feed refresh is manual and bounded; no continuous monitoring runs automatically.
-IPAWS is a delayed archive. Feed URLs determine geographic coverage. Source-declared
-references are candidate links, and exact quotations do not prove semantic correctness
-or authenticated complete chains. Historical records remain local to the running
-application environment and should be stored on persistent storage if needed.
+Source inspection works without Ollama. Analysis requires Ollama reachable at
+http://localhost:11434 from the application environment; the existing default model
+is qwen3:4b. Cloud localhost is not the laptop. This transfer installs no model service,
+selects no new provider and deploys no application.
+
+The four configured feed hosts are api.weather.gov, www.fema.gov, cdn.mbta.com and
+iowa-atms.cloud-q-free.com. Enable only the required destinations if live requests
+are authorized; source refresh is manual and IPAWS is a delayed archive.
+
+In the cloud setup chat, ask it to refresh this repository, read the documents above,
+run the restoration/install/check commands, and report actual outcomes. Review the
+setup report and publish/republish only after validation. Existing cloud chats may
+retain their own older filesystem; verify the checked-out commit. Local tests are
+not evidence that this cloud environment has been refreshed or validated.

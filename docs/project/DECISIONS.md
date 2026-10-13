@@ -1,0 +1,183 @@
+# Decisions, failed approaches and remaining choices
+
+Project: **Can Language Models Understand What an Update Actually Changes?**
+Checkpoint: October 10, 2026. This is an index of significant decisions, not a new
+requirements list. Dated evidence and the original discussion outcomes remain in
+[PROJECT_WORKLOG.md](../PROJECT_WORKLOG.md). [STATE.md](STATE.md) identifies what is
+actually complete. Historical experiments do not establish current live availability.
+
+## Settled decisions
+
+| Decision | Why selected; alternatives and limits |
+| --- | --- |
+| Use the original project title; keep package `saferev` | User requested proper original naming. Renaming imports/storage merely for display would risk compatibility and does not improve research. |
+| Keep the live application focused on single-alert evidence inspection | A working source/analysis boundary gives inspectable provenance before automatic revisions. The old Zone A/Zone B demonstration is retained as controlled testing infrastructure, not repeated as evidence of substantial real-chain progress. |
+| Require all four source families | Current user scope requires NWS, FEMA IPAWS, transit GTFS-Realtime and WZDx. CAP-only pilot evidence cannot satisfy final transit/road revision coverage. |
+| Separate manual application fetch from future continuous monitoring | Existing bounded snapshots do not represent complete feeds. The scheduled coding automation develops the project; it is not the future alert worker. Local worker/computer availability remains a real constraint. |
+| Retain immutable raw captures and content fingerprints | Raw bytes enable provenance/replay. Including filesystem paths in fingerprints falsely distinguished equivalent records; normalized content plus agency URL now binds analysis while excluding transient paths. Duplicate public content can still have distinct source provenance. |
+| Resolve explicit source-scoped identities conservatively | Earlier tuple lookup could cross source families. Current reference indexing includes source and sender/ID/time where available, rejects ambiguity/order/cycles, and reports missing context. Similar text/timestamps are insufficient evidence of a link. |
+| Accept header-only CAP Cancel, not arbitrary bodyless alerts | Ten valid cancellations were previously excluded (103/113 parsed). Retaining identity/references yields 113/113 parsed and lifecycle evidence; there is no text body for single-alert analysis. Cancellation never implies road reopening or all-clear. |
+| Separate lifecycle, current claim judgment and historical retention | V1 agents disagreed on seven Cancel claim-state categories because an unspecified target made PRESERVE vs DEFER ambiguous. V2 uses lifecycle-only NOT_ASSESSED for those cases and preserves v1 outputs; it does not manufacture retrospective consensus. |
+| Use agent-produced silver for the final reference benchmark | User selected agents over required human annotation. Model consistency and independent contexts do not establish human gold or independent accuracy; same-family models may share errors. Client approval of this departure from the original kickoff remains unconfirmed. |
+| Walk ancestors, not only direct references | Five locally resolved NWS pairs still reference absent older history through their parents. Two more have missing additional direct predecessors. Direct gaps block a proposal; older gaps remain explicit for bounded local review. |
+| Preserve broad review groups as leakage guards | NWS VTEC cues distinguish event tracks but do not prove independent physical events. Six conservative groups keep related content together. Finer automatic regrouping was rejected without evidence; broad groups can combine distinct events. |
+| Call the saved split exploratory | All 15 pairs had been inspected before assignment; the small test-named subset is IPAWS-only and lacks incomplete-context examples. Splitting after inspection cannot create an untouched independent evaluation set. Later fresh groups must be reserved before tuning. |
+| Compare saved decisions separately from execution | Silver change prose is not explicit executable old/new values. Decision replay describes action differences with honest denominators; it generates no fresh predictions and reports no semantic accuracy or final-state correctness. |
+| Introduce an expected-state adapter on fixtures only | The older executor lacked full expected-old-state guards. The adapter matches all claim fields immediately before applying one supplied replacement to a copy, rejects stale/replayed edits and exposes context. Real extraction/semantic approval remains absent. |
+| Distinguish NOOP from PRESERVE and NOT_ASSESSED | Doing nothing does not prove a named claim remains true. Lifecycle-only non-assessment does not score current claims. Cancel claim denominators are zero; unsupported-mutation rate with no mutations is undefined, never zero by convention. |
+| Exclude saved answers from fresh proposer inputs | Prior replay code loads labels; the separate packet builder rebuilds source evidence and curated questions without loading answers. Coordinator history is label-bearing and must not be inherited by a proposer. Questions are metadata, not extracted source facts. |
+| Bind prompt, packet, schema, checker code and runtime | JSON Schema misses Pydantic cross-field validators. The candidate freeze also pins 16 local modules, validation versions and an exact inline task. Hashes support drift detection, not source authentication or model determinism. |
+| Preserve failures and restrict retry | The proposed pilot allows one fresh-context transient execution retry before usable output, retaining the original. Invalid/refused/unwanted/semantically disputed results are outcomes, not reasons to resample until success. No silent model substitution. |
+| Delay final runtime-provider selection | Existing local Qwen single-alert analysis and bounded Astra annotation access do not choose the final application's provider. Hosted credentials/cost/availability versus local performance remain Step 4 work. |
+| Keep canonical finals and necessary historical evidence | Authorized cleanup removed disposable slide builds/caches, retained final light presentation and distinct historical reports/runs. Similar-looking evidence is not redundant when hashes/history depend on it. Environment/Git folders remain in place; code review uses symlinks. |
+| Verify Step 1 sequentially and stop at closure | User authorized only eight Step 1 gates, one numbered task per scheduled run. Future collection, execution, monitoring and evaluation are requirements, not permission to start them. Final requirements Word export waits until 1.8 to avoid draft duplicates. |
+
+## Verified difficulties and corrections
+
+- **CAP classification:** the original parser rejected header-only Cancel along with
+  malformed bodyless messages. Cancellation-specific normalization fixed that without
+  fabricating incident conditions. Tests cover both permitted and rejected forms.
+- **False reference recovery:** missing identifiers appeared in saved JSON only inside
+  reference strings. Matching each primary feature's own sender/identifier/sent, with
+  UTC-normalized instants, found zero actual recovered predecessors. Text search alone
+  must not add nodes. Historical direct NWS/FEMA archive probes also recovered none.
+- **Graph count bug:** an early completeness summary counted messages in large
+  components instead of components. It was corrected and a three-message fixture added;
+  the real saved graph still has no such path.
+- **State/UI invalidation:** fingerprints, defensive copies and export invalidation
+  prevent stale analysis or edited drafts from appearing current. Failed SQLite/model
+  operations are surfaced rather than replaced with successful-looking output.
+- **Typing mismatch:** Python 3.14's installed NumPy stubs conflicted with Mypy's 3.11
+  target. A scoped Streamlit import skip retains strict checking of project code;
+  bypassing all type checks was unnecessary. UI behavior uses AppTest separately.
+- **Known semantic counterexamples:** full headline-as-deadline, wrong-location quote
+  and unsupported PRESERVE can satisfy source-presence checks. Tests deliberately expose
+  this limit; tightening substring checks cannot establish semantic support by itself.
+- **Pilot draft test false positive:** a blacklist matched the word “annotator” in a
+  generic schema description. The corrected test checks answer absence in the source
+  packet while exact frozen schema identity rejects injected examples/metadata.
+- **Pilot draft JSON identity bug:** Python equality treats `False == 0` and `True == 1`.
+  Candidate preflight comparisons now use canonical JSON digests, with numeric-type drift
+  regressions. Duplicate manifest keys are rejected, not silently overwritten.
+- **Pilot review interruption:** an independent reviewer returned provisional passing
+  code/input checks, then reached a usage limit before final document sign-off. No
+  completion status or fresh proposer output was fabricated. Sub-step 1.2 stays open.
+
+These are historical or deliberately demonstrated limits, not currently failing
+software tests. The October 10 suite passes 200 tests. A passing suite cannot prove
+that every bug, source failure or semantic error has been eliminated.
+
+## Unresolved decisions and later prerequisites
+
+- Client acceptance of silver-reference substitution; exact final runtime, provider
+  limits/configuration and deployment/hosting (runtime choice explicitly deferred).
+- Additive scope/validity/provenance contract and operation policy in 1.5; source-specific
+  identity/order/duplicates/removal rules in 1.6. Do not infer that an incident resolved
+  because its record disappeared from a bounded snapshot.
+- Frozen counting/reservation/reference/baseline/metric rules in 1.7; actual data
+  collection and reserved coverage in Step 2. Real quotes or synthetic chains cannot
+  satisfy genuine-data targets.
+- Persistent worker, idempotent jobs, review gate, revision ledger and four-source
+  interface integration in Step 3. Existing fixture execution is insufficient.
+- Historical incomplete ancestry and seven v1 disagreements remain unresolved.
+  Unavailable service is a resumable blocker; capacity should be checked only when
+  needed, without bypassing limits or assuming old quota errors still apply.
+
+Current next action is **finish the 1.2 procedure-review gate**, not another archive
+search, repeated demo, provider choice or benchmark run. Detailed acceptance and
+commands are in [STATE.md](STATE.md).
+
+## Context workflow decision — October 11, 2026
+
+Keep one shared project record across chats, using the existing canonical paths.
+Global continuity guidance checkpoints milestones and observed context pressure;
+the separate handoff-resume skill verifies the saved record before continuing an
+authorized task. Context percentages are heuristics only when usage is actually
+provided, not estimates of account quota. Otherwise use milestone and pre-phase
+checkpoints. A fresh chat is recommended when needed; creation still requires the
+user's explicit instruction. This workflow changes neither the Step 1 gate nor the
+five-hour automation. It avoids duplicate records, repeated work and unsupported
+claims that context limits or background execution have been removed.
+
+## Delivery revision — October 11, 2026
+
+After the user resumed in response to the concrete delivery proposal, preserve v1
+unchanged and use a separately reviewed v2 bootstrap with one designated Node file
+read, byte/string SHA-256 validation and bounded memory-only displays. This avoids
+manual transcription and tool-output truncation while retaining exact task/source/
+schema bytes, Astra medium, fresh context and v1 retry/output rules. The initial
+uninvoked draft and earlier dispatch blocker remain preserved. V2 changes the tool/
+delivery boundary and is not an unchanged inline v1 run or enforced sandbox.
+
+One raw response and all five structural outcomes are preserved; encrypted local
+arguments leave actual dispatch/isolation unverified. Quote presence and five APPLY
+proposals do not establish semantics. The current next gate is separate 1.4 silver
+semantic review, superseding the October 10 next-action statement above.
+
+## Additive contract boundary — October 12, 2026
+
+Keep the legacy Claim/executor/adapter and frozen code closure unchanged. Put the
+new versioned scoped contracts in `claim_contract.py` with read-only validation/
+diagnostics and generated artifacts. A legacy projection would discard geography,
+sub-entity/time/source context and expected snapshots, so compatibility reports loss
+rather than inventing scope or wiring execution. PRESERVE/NOT_ASSESSED cannot inherit
+semantic meaning from executor NOOP.
+
+Use explicit unknown bounds/scope reasons; missing predecessor keys need not invent
+raw checksums/version identities. Independent review requires peer proposals and
+replacements to enter collision diagnostics and direct-reference matching to be
+one-to-one, rejecting ambiguity/unmatched records. Half-open structural interval
+comparison is a declared diagnostic convention; source endpoint semantics, aliases
+and true semantic duplicates remain 1.6 policy work. Context evidence establishes
+contract behavior, not real-data semantic correctness or execution permission.
+
+1.5 definition/validation is complete; current next gate is 1.6 source-specific
+policies, superseding earlier next-action notes without rewriting their history.
+
+## Source policy definition boundary — October 12, 2026
+
+Step 1.6 specifies future version-aware relationships without changing existing
+parsers/linkers. Preserve originating CAP identity separately from carriers; a
+malformed CAP reference must not become an identifier-only edge in future handling.
+Keep raw alternatives on tied clocks, disjoint transit windows and road/lane/direction
+scope. Snapshot order describes observations, not verified semantic chronology.
+WZDx 4.0 accuracy/relationship fields cannot inherit current 4.2 verified-boolean
+semantics. GTFS communication/impact fields take precedence over active_period when
+present; unsupported bindings cannot prove those fields absent. All disappearance,
+expiry and lifecycle observations retain unknown incident-resolution meaning.
+
+Definition gate 1.6 is verified with independent silver review and bound examples;
+next is 1.7 evaluation protocol in a separate run. Integration/collection/execution
+remain future work, and the 1.5 half-open diagnostic convention is not promoted to
+a universal source endpoint rule.
+
+## Later evaluation definition freeze — October 12, 2026
+
+Preserve the v1 evaluation document and hash receipt; later amendments require a new
+version with parent hash, reason and disclosure of already-seen results. Source pair
+coverage differs from canonical update-task scoring; mirrored carriers and multiple
+CAP reference edges cannot supply independent repeated task weight. All existing raw
+evidence is exposed/development-only. Reserve screened connected groups with the
+frozen salt/byte encoding/parity before semantic inspection/tuning; quarantine mirror
+ambiguity and invalidate confirmatory claims on prohibited postfreeze leakage.
+
+Two blinded fresh reference passes produce silver; unresolved targets remain excluded
+with counts and failures, not forced consensus. Track INACTION baseline separately
+from supported PRESERVE; CONFIRM support differs from semantic mutation. Closed
+reference inventories imply ABSENT for extra ADD IDs; incomplete inventories retain
+UNKNOWN. Intended and applied outcomes, rejection and failures have separate fixed
+denominators; zero denominators stay undefined. Group means and delay percentiles
+are fixed in v1. Runtime/provider/configuration and method implementation remain
+future execution gates, so a verified definition does not mean a runnable study.
+Next is 1.8 closure/export in a separate run; no later project stage is authorized.
+
+## Step 1 closure boundary — October 12, 2026
+
+Independent artifact reproduction and Word fidelity review, current software checks
+and inspection of every rendered final page satisfy Step 1 closure evidence. Preserve
+all limits: original proposer isolation UNVERIFIED, bounded silver judgments only,
+missing older ancestry and unmet later coverage, no independent semantic accuracy or
+real execution. Keep one maintained Markdown requirements source and one final Word
+export. Delete the completed development automation after final acceptance is recorded;
+do not start another stage or select a provider. Next project work requires a new
+user instruction. The submitted Week 6 report and prior artifacts remain unchanged.

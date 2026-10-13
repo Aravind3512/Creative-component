@@ -1,0 +1,235 @@
+# Architecture and execution reference
+
+Project: **Can Language Models Understand What an Update Actually Changes?**
+Inspected October 12, 2026. Current status is in [STATE.md](STATE.md); intended future
+architecture and acceptance gates are in [the requirements](../PROJECT_REQUIREMENTS.md).
+The Python package remains `saferev` (version 0.2.0).
+
+## Current data flow
+
+```mermaid
+flowchart TD
+  A[Manual four-source fetch] --> B[Bounded network read]
+  B --> C[Immutable raw capture]
+  C --> D[NormalizedMessage]
+  D --> E[Streamlit alert inspection]
+  E --> F[Optional single-alert Ollama analysis]
+  F --> G[Validated AlertAnalysis + source fingerprint]
+  G --> H[SQLite analysis history]
+  D --> I[Explicit-reference research inspector]
+  I --> J[Annotation draft export]
+  K[Saved CAP XML] --> L[Corpus / ancestry / review groups]
+  L --> M[Exploratory split]
+  N[Original silver runs] --> O[Saved decision replay]
+  M --> O
+  M --> P[Source-only development packet]
+  P --> Q[Structural proposal checker]
+  P --> R[Pilot input preflight and task renderer]
+  S[Controlled fixtures and supplied proposals] --> T[Expected-state adapter / executor]
+  T --> U[Copied fixture state + scorecard]
+```
+
+The diagram describes existing paths, not a continuous worker. The pilot renderer
+does not invoke inference; the source packet/checker are disconnected from real state
+execution. The initial Demo-1 revision generator and deterministic example helper
+remain in code/tests but are not the live alert-workspace path.
+
+## Application modules and interfaces
+
+All listed Python modules are under `src/saferev/` unless another path is given.
+
+| Component | Entry points and responsibility |
+| --- | --- |
+| `app.py`, `research_ui.py` | Streamlit session coordination: manual fetch, selected-alert inspection/analysis, connections/history, explicit-reference inspector, annotation download, controlled replay and scorecard. `render_research(messages)` renders the research workspace. |
+| `sources.py` | `SourceSpec`, `SourceBatch`, `fetch_source(...)`, `validate_feed_url(...)`, `save_payload(...)`. Fetch NWS, FEMA archive, GTFS-Realtime and WZDx; preserve raw envelopes and normalize source metadata. |
+| `cap.py` | `parse_cap_xml(xml_bytes, raw_path, source=...)`, `save_raw_cap(...)`, legacy `fetch_live_cap(...)`. Namespace-aware CAP 1.2 identity, references, English info selection, areas and header-only Cancel support. Ordinary bodyless Alert/Update remains invalid. |
+| `transit.py` | `parse_transit(...)`: protobuf service alerts, informed entities and separate active periods; rejects unsupported differential feeds rather than inventing a complete snapshot. |
+| `http.py` | `read_response(...)`: streamed byte bounds, explicit failures. Feed requests are synchronous with 20-second timeout, 20 MB feed cap and 5 MB individual CAP cap; no automatic redirect/credential flow. |
+| `ollama_client.py` | `analyze_alert(...)`, `source_context(...)`, `evidence_options(...)`, `available_models()`. Single-alert structured findings with exact quotation validation. `generate_revision(...)` is retained legacy controlled-revision infrastructure. |
+| `storage.py` | `message_fingerprint(...)`, `save_analysis(...)`, `recent_analyses(...)`: source binding and closed SQLite transactions. `initialize_database(...)`, `save_demo_run(...)` retain Demo-1 history support. |
+| `schemas.py`, `state.py` | Typed normalized messages, analyses, claims and revision operations; `apply_revision(...)` validates and changes a copy atomically. `deterministic_fallback(...)` is an exact controlled-example helper, not a general recovery model. |
+| `chains.py`, `annotations.py` | `inspect_references(messages)` resolves source-scoped explicit identities and reports ambiguity/gaps/order/cycles. `create_annotation(...)` creates provenance-bound, copied annotation drafts with quotation checks. |
+| `benchmark.py` | `controlled_cases()`, `replay_case(...)`, `score_baseline(...)`: six authored cases and preserve-all denominators. These are fixtures, not collected research examples. |
+| `proposal_adapter.py` | `apply_fixture_proposal(state, proposal, context)` checks complete expected old state and paired source identity before one supplied fixture replacement; DEFER and NOT_ASSESSED remain separate. No persistence or model extraction. |
+
+Manual snapshots are bounded to 1–20 selected records. Failure preserves the last
+successful batch with an error. Fingerprints include normalized content and agency
+URL, excluding transient raw paths. Selection/content changes invalidate old UI
+analysis and draft exports. Successful analysis is persisted before being published
+in session state; failed model/storage operations do not produce fallback findings.
+
+## Additive claim definition — October 12
+
+`claim_contract.py` defines `ScopedClaim`, `ClaimAssessment`, source identity/
+missing-reference keys, geography/sub-entity scope, independent validity periods,
+indexed citations, lifecycle and read-only diagnostics. Public `inspect_candidate`,
+`inspect_assessment`, `inspect_legacy_claim` and `reference_matches` revalidate their
+inputs. They neither extract real claims nor invoke the old executor. Operation
+shapes and expected snapshots are structural constraints; semantic support remains
+unverified and execution unauthorized.
+
+`outputs/claim_contract_v1/` holds generated JSON Schemas, authored examples, typed
+compatibility matrix, review/check/preservation receipts and README. Unknown time/
+scope and ambiguous/conflicting catalog/peer records require explicit review; no
+merge or projection into the unscoped legacy models occurs. Missing predecessors
+retain known declared keys without invented version/raw checksums. Provider-specific
+ordering and removal policies are specified in outputs/source_policies_v1/; runtime mapping/aliases remain later integration work. The legacy `schemas.py`, executor,
+fixture adapter, UI/storage and original pilot dependency closure remain unchanged.
+
+## Contracts at trust boundaries
+
+| Contract | Actual shape and limits |
+| --- | --- |
+| `StrictModel` | Pydantic base with undeclared fields forbidden. It does not make all scalar fields strict. Relevant consumers revalidate unchecked `model_copy` instances. |
+| `NormalizedMessage` | Source/message identity, aware timestamps, explicit references, optional body/areas/severity, raw path, source URL, `structured_fields` and archived flag. Source-specific scopes remain in structured/raw evidence. |
+| `AlertAnalysis` / `AnalysisRecord` | Summary/findings/uncertainty; each finding has issue, explanation, exact evidence span. Stored record binds unique ID, UTC analysis time, model, source fingerprint, source JSON and result. Substring presence is the validation boundary, not semantic entailment. |
+| `Claim` / `RevisionProposal` | Current claim: ID/entity/predicate/value/active/source/evidence. Proposal: APPLY/NOOP/DEFER, operations and confidence/summary. Operations ADD/REPLACE/RETRACT/CONFIRM enforce their required field shapes. No explicit geography, affected sub-entity or validity-period contract yet. |
+| Fixture adapter v1 | `adapter_version="explicit-value-v1"`, `controlled_fixture` source pair, expected full active Claim and explicit new value. APPLY supports one REPLACE, matching current state/provenance/quotes; missing direct predecessors block it. Cancel metadata cannot infer all-clear. Confidence zero is an unscored compatibility placeholder. |
+| Silver rubric v2 | Lifecycle, named current-claim target/decision and historical retention are different axes. Claim decisions APPLY/PRESERVE/DEFER/NOT_ASSESSED do not map blindly onto executor NOOP. |
+| `ProposalBatch` | `protocol_version="headline-proposal-dry-run-v1"`, canonical packet SHA-256, nonblank producer and exactly five `HeadlineProposal` records. Each fixed claim question/index must match; APPLY/PRESERVE need explicit values and indexed parent/child headline evidence, DEFER omits them. |
+| Structural report | `VALID_FOR_REVIEW`, `semantic_status="NOT_EVALUATED"`; execution/state mutations/model calls false. Quotes and values must appear in the correct indexed fields; geography/time meaning and justified preservation require later review. |
+
+The pilot uses headline fields `alert/info[n]/headline[1]`. Values are parser-decoded
+source text. Raw-source SHA-256 binds original bytes. Canonical JSON hashes use sorted
+keys, compact separators and `ensure_ascii=False`; do not substitute raw file hashes.
+
+## Offline research pipeline
+
+| Module | Main callable and saved artifacts |
+| --- | --- |
+| `corpus_audit.py` | `audit_saved_cap(raw_dir)` returns audit/messages in memory. Saved `outputs/CAP_cancellation_audit.json` and `CAP_snapshots_with_cancellations.json`. |
+| `source_manifest.py` | `build_source_manifest(messages)` yields direct/ancestral gaps and conservative review groups. `CAP_source_completeness_groups.json`. |
+| `recovery_audit.py` | `build_recovery_audit(...)` distinguishes primary-record identity from reference mentions and records VTEC cues. `CAP_saved_envelope_recovery_audit.json`. |
+| `eval_split.py` | `build_eval_split(manifest, policy)` checks whole-group assignments and coverage. `CAP_event_split_policy.json`, `CAP_event_level_dev_test_split.json`. |
+| `agent_annotation_audit.py`, `agent_annotation_v2*.py` | Typed runs/targets, source-field coverage/binding, lifecycle and fixed-target Update audits. Original inputs/results in `outputs/agent_annotations/`; frozen `RUBRIC_v2.md`. |
+| `decision_replay.py` | `build_saved_report()` rebuilds sources/split/audits, compares preserve-all with saved v2 categories; `CAP_decision_replay.json` binds 126 inputs. No fresh prediction or state execution. |
+| `development_packet.py` | `build_saved_packet()` rebuilds source evidence and selects five development NWS targets without loading saved answers. `source_fields(path)` retains indexed XML leaves; `outputs/development_packet.json` binds 118 inputs. |
+| `proposal_dry_run.py` | `ProposalBatch`, `packet_digest(...)`, `check_saved_proposals(batch)`; schema/proposal checking on stdout only. |
+| `pilot_protocol.py` | `prepare_protocol()` returns manifest/task without writing; `check_protocol()` validates the saved freeze against inputs/code/config; CLI emits report or exact inline task. Its 1.2 procedure gate passed October 11 independent review. |
+
+**Side-effect warning:** many research modules' `main()` commands write fixed saved
+reports. In-memory builders are read-only; their writing CLIs must not be used casually
+for inspection. Pilot/checker stdout CLIs are read-only. Frozen annotation and data
+files are never scratch outputs. Prefer regression tests or in-memory comparisons to
+saved JSON. Source-audit source classification follows local filename conventions,
+not issuer authentication.
+
+## Storage and final artifacts
+
+- `data/raw/`: original XML, JSON, protobuf and envelope captures. Content hashes
+  provide immutable naming; keep all originals, including duplicate provenance.
+- `data/saferev.db`: SQLite `alert_analysis` and retained `demo_run` history. Ignored
+  by Git; preserve separately from version history. There is no retention cleanup worker.
+- `data/fixtures/`: controlled inputs, separate from genuine source data.
+- `outputs/agent_annotations/`: original runs, target manifest, rubric, disagreements
+  and audits; later agreement cannot erase earlier unresolved labels.
+- `outputs/proposal_pilot_v1/`: retained original procedure and pre-invocation blocker; no v1 attempts.
+- `outputs/proposal_pilot_delivery_v2/`: preserved Astra medium attempt with original structural NOT_EVALUATED results; isolation unverified.
+- `outputs/proposal_semantic_review_v1/`: separate October 12 GPT-6.1 medium silver review, source/citation bindings, three authored failure patterns and preservation evidence. Five narrow local changes supported; real execution unauthorized.
+- `outputs/SafeRev_W6_Biweekly_Project_Progress_Update.docx`: submitted historical
+  report; preserve. Final requirements export is maintained at docs/PROJECT_REQUIREMENTS.docx; its source remains docs/PROJECT_REQUIREMENTS.md.
+- `outputs/presentations/Language_Models_Understanding_Updates.pptx`, speaker guide,
+  slide plan and `presentation_authoring_sources.zip`: canonical presentation set.
+  Superseded historical links may point to drafts removed during authorized cleanup.
+- `docs/FOLDER_MAP.md`, `CLEANUP_MANIFEST.json`: retention map and hash-backed cleanup
+  record; these distinguish necessary evidence from disposable copies.
+- `CODE_REVIEW/`: symlinks to current working files, not copied code. `.venv/` and
+  `.git/` stay in place. No branch checkout or environment relocation is needed.
+
+## Environment and model configurations
+
+`pyproject.toml` requires Python >=3.11, HTTPX >=0.27,<1, Pydantic >=2.10,<3,
+Streamlit >=1.50,<2 and GTFS-Realtime bindings >=1,<3. Dev tools are Mypy, pytest and
+Ruff. Editable package installation means source edits affect the active environment.
+The existing validation runtime is Python **3.14.3**, Pydantic **2.13.5**, core
+**2.46.5**, HTTPX **0.28.1**; pilot preflight binds those exact versions. Package
+ranges are not a general exact environment lock; do not upgrade to resolve a freeze
+mismatch without preserving and explicitly revising the procedure.
+
+Ruff targets Python 3.11 and 100-character lines. Mypy uses strict project checking
+for Python 3.11, skips Streamlit import traversal because newer NumPy stub syntax
+conflicts with that target, and tolerates missing transit protobuf stubs. AppTest covers
+UI behavior separately. These exceptions do not imply full third-party type verification.
+
+Local single-alert analysis uses `qwen3:4b` through
+`http://localhost:11434/api/chat`, 180-second timeout, nonstreaming schema-constrained
+JSON, `think=false`, temperature 0, `num_predict=768`, `num_ctx=8192`. Alert context
+is capped at 32,000 characters. Exact quotes, nontruncated completion and schema are
+checked; no service availability or semantic quality was measured at this checkpoint.
+Legacy revision generation has different output settings (`num_predict=256`).
+
+Saved silver annotators used `gpt-6-astra` medium effort. The planned Step 1 proposer
+used Astra medium in a fresh-context v2 file-delivery attempt on October 11. All five
+proposals passed structure; the saved structural report retains NOT_EVALUATED. A separate 1.4 silver review supports only the narrow local changes; actual proposer isolation remains unverified. Agent temperature/seed/snapshot/token limit are uncontrolled; these settings
+must not be copied from the unrelated Ollama configuration. Final local-vs-hosted
+application runtime is an unresolved Step 4 decision.
+
+## Commands
+
+Use the repository root:
+
+```sh
+cd .
+.venv/bin/streamlit run app.py
+```
+
+The default application port is 8501; 8502 appeared in earlier chat context but no
+current server/port was checked. Do not assume a browser tab proves a server is healthy.
+For an entirely new environment, follow README's venv/editable-install procedure.
+Keep the current environment for the frozen pilot.
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 .venv/bin/pytest -q -p no:cacheprovider
+.venv/bin/ruff check --no-cache .
+.venv/bin/mypy --cache-dir=/dev/null
+git diff --check
+PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -m saferev.pilot_protocol
+```
+
+The October 12 installed check suite passes 271 tests; strict Mypy covers 27 source files. To render the proposer task, add `--task`
+to the last command; rendering is not inference. `python -m saferev.proposal_dry_run
+--schema` prints the current contract; `--proposals PATH` checks supplied JSON. Use
+the frozen procedure for a later actual attempt instead of writing dummy predictions.
+
+Optional local setup commands, only when live single-alert analysis is needed:
+
+```sh
+ollama serve
+ollama pull qwen3:4b
+```
+
+These start a service/download a model; they were not run during this handoff. Source
+fetches, model calls and browser walkthroughs require separate deliberate checks.
+
+## Four-source relationship definition — October 12
+
+`outputs/source_policies_v1/README.md` defines conservative source-specific identity,
+chronology, relationship, scope/time, duplicate and removal rules. CAP examples and
+six raw-decoded transit/road snapshot bindings retain paths/hashes and complete selected
+period/selector/feature fields. Review, verification and preservation receipts accompany
+the specification. WZDx 4.0 is distinguished from current 4.2 documentation; GTFS
+new-period precedence and binding/documentation mismatch are explicit. Existing
+parser information loss, limits and malformed-reference fallback remain documented
+integration gaps; no adapter/linker/claim execution code changed.
+
+## Frozen later evaluation definition — October 12
+
+`outputs/evaluation_protocol_v1/protocol.md` specifies source-specific pair/group/
+sequence units, deterministic whole-component reservation, exposure/leakage gates,
+blinded silver-reference eligibility, five methods, exact metric denominators and
+failure/retry accounting. `freeze.json` binds immutable protocol bytes and unchanged
+source policy/claim schemas. Eleven authored worked examples and independent review
+verify definitions/arithmetic, not real evaluation outcomes. Legacy benchmark/split/
+replay code remains unchanged and does not implement the final scoped study. Collection,
+method adapters, reference capacity/isolation and final runtime/run cards remain
+explicit later-stage blockers. No evaluation scorer or job was installed here.
+
+## Step 1 closure — October 12
+
+`outputs/step1_closure_v1/` records independent gate reproduction, current software
+checks, Word content/layout reviews and preservation. One final ten-page Word export
+at `docs/PROJECT_REQUIREMENTS.docx` is derived from the maintained Markdown source;
+no alternate requirements source or final draft/render bundle is maintained. All
+Step 1 definitions/experiment gates are complete; later runtime/collection/integration
+remain incomplete and unauthorized. Automation cleanup is recorded after its app
+tool result, not inferred from closure status. No production code/UI changed.
