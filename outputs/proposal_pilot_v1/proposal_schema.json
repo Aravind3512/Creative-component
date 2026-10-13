@@ -1,0 +1,214 @@
+{
+  "$defs": {
+    "ClaimTarget": {
+      "additionalProperties": false,
+      "description": "One claim whose current treatment the annotator is assessing.",
+      "properties": {
+        "domain": {
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "Domain",
+          "type": "string"
+        },
+        "entity": {
+          "maxLength": 500,
+          "minLength": 1,
+          "title": "Entity",
+          "type": "string"
+        },
+        "predicate": {
+          "maxLength": 200,
+          "minLength": 1,
+          "title": "Predicate",
+          "type": "string"
+        },
+        "geography": {
+          "maxLength": 500,
+          "minLength": 1,
+          "title": "Geography",
+          "type": "string"
+        },
+        "valid_time": {
+          "maxLength": 500,
+          "minLength": 1,
+          "title": "Valid Time",
+          "type": "string"
+        },
+        "claim_id": {
+          "anyOf": [
+            {
+              "maxLength": 200,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Claim Id"
+        }
+      },
+      "required": [
+        "domain",
+        "entity",
+        "predicate",
+        "geography",
+        "valid_time"
+      ],
+      "title": "ClaimTarget",
+      "type": "object"
+    },
+    "FieldCitation": {
+      "additionalProperties": false,
+      "properties": {
+        "field": {
+          "maxLength": 10000,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Field",
+          "type": "string"
+        },
+        "quote": {
+          "maxLength": 10000,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Quote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "field",
+        "quote"
+      ],
+      "title": "FieldCitation",
+      "type": "object"
+    },
+    "HeadlineProposal": {
+      "additionalProperties": false,
+      "properties": {
+        "candidate_index": {
+          "minimum": 0,
+          "title": "Candidate Index",
+          "type": "integer"
+        },
+        "claim_question": {
+          "$ref": "#/$defs/ClaimTarget"
+        },
+        "decision": {
+          "enum": [
+            "APPLY",
+            "PRESERVE",
+            "DEFER"
+          ],
+          "title": "Decision",
+          "type": "string"
+        },
+        "reason": {
+          "maxLength": 10000,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Reason",
+          "type": "string"
+        },
+        "old_value": {
+          "anyOf": [
+            {
+              "maxLength": 10000,
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Old Value"
+        },
+        "new_value": {
+          "anyOf": [
+            {
+              "maxLength": 10000,
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "New Value"
+        },
+        "parent_evidence": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/FieldCitation"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "child_evidence": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/FieldCitation"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "candidate_index",
+        "claim_question",
+        "decision",
+        "reason"
+      ],
+      "title": "HeadlineProposal",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "protocol_version": {
+      "const": "headline-proposal-dry-run-v1",
+      "title": "Protocol Version",
+      "type": "string"
+    },
+    "packet_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Packet Sha256",
+      "type": "string"
+    },
+    "producer": {
+      "maxLength": 10000,
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Producer",
+      "type": "string"
+    },
+    "items": {
+      "items": {
+        "$ref": "#/$defs/HeadlineProposal"
+      },
+      "maxItems": 5,
+      "minItems": 5,
+      "title": "Items",
+      "type": "array"
+    }
+  },
+  "required": [
+    "protocol_version",
+    "packet_sha256",
+    "producer",
+    "items"
+  ],
+  "title": "ProposalBatch",
+  "type": "object"
+}

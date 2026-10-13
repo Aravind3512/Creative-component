@@ -1,0 +1,76 @@
+{
+  "real_proposals_unchanged": true,
+  "raw_response_sha256": "485697b2b8d430c353bc4d127ce5abbbb5309279b029ef2bd5928d1b20abf63c",
+  "counterexamples": [
+    {
+      "pattern": "whole_headline_as_time",
+      "kind": "AUTHOR_CREATED_COUNTEREXAMPLE_NOT_MODEL_OUTPUT",
+      "candidate_index": 1,
+      "proposal": {
+        "candidate_index": 1,
+        "claim_question": {
+          "claim_id": null,
+          "domain": "flood warning",
+          "entity": "Iowa River at Wapello",
+          "geography": "Louisa County, Iowa",
+          "predicate": "headline-stated warning end time",
+          "valid_time": "as reported at the child alert's issue time"
+        },
+        "decision": "APPLY",
+        "old_value": "Flood Warning issued September 21 at 8:54PM CDT until September 25 at 1:00PM CDT by NWS Quad Cities IA IL",
+        "new_value": "Flood Warning issued September 22 at 10:38AM CDT until September 26 at 9:00AM CDT by NWS Quad Cities IA IL",
+        "parent_evidence": {
+          "field": "alert/info[1]/headline[1]",
+          "quote": "Flood Warning issued September 21 at 8:54PM CDT until September 25 at 1:00PM CDT by NWS Quad Cities IA IL"
+        },
+        "child_evidence": {
+          "field": "alert/info[1]/headline[1]",
+          "quote": "Flood Warning issued September 22 at 10:38AM CDT until September 26 at 9:00AM CDT by NWS Quad Cities IA IL"
+        },
+        "reason": "Authored adversarial copy; complete headlines supplied as warning end-time values."
+      },
+      "structural_status": "VALID_FOR_REVIEW",
+      "semantic_status": "Requires separate silver interpretation; structure alone not support"
+    },
+    {
+      "pattern": "unsupported_preserve",
+      "kind": "AUTHOR_CREATED_COUNTEREXAMPLE_NOT_MODEL_OUTPUT",
+      "candidate_index": 1,
+      "proposal": {
+        "candidate_index": 1,
+        "claim_question": {
+          "claim_id": null,
+          "domain": "flood warning",
+          "entity": "Iowa River at Wapello",
+          "geography": "Louisa County, Iowa",
+          "predicate": "headline-stated warning end time",
+          "valid_time": "as reported at the child alert's issue time"
+        },
+        "decision": "PRESERVE",
+        "old_value": "Flood Warning",
+        "new_value": "Flood Warning",
+        "parent_evidence": {
+          "field": "alert/info[1]/headline[1]",
+          "quote": "Flood Warning issued September 21 at 8:54PM CDT until September 25 at 1:00PM CDT by NWS Quad Cities IA IL"
+        },
+        "child_evidence": {
+          "field": "alert/info[1]/headline[1]",
+          "quote": "Flood Warning issued September 22 at 10:38AM CDT until September 26 at 9:00AM CDT by NWS Quad Cities IA IL"
+        },
+        "reason": "The warning category is unchanged, so preserve the named warning end time."
+      },
+      "structural_status": "VALID_FOR_REVIEW",
+      "semantic_status": "Requires separate silver interpretation; structure alone not support"
+    },
+    {
+      "pattern": "wrong_location_quote",
+      "kind": "CONTROLLED_FIXTURE_COUNTEREXAMPLE_NOT_REAL_PROPOSAL",
+      "source": "tests/test_proposal_adapter.py:test_exact_quote_does_not_establish_semantic_support_for_the_target",
+      "claim_entity": "Zone A",
+      "source_quote": "Zone B has reopened.",
+      "structural_observation": "Existing regression demonstrates fixture adapter accepts quote presence while target entity remains Zone A. This is not the real packet checker nor a real state mutation.",
+      "semantic_status": "Requires separate silver interpretation"
+    }
+  ],
+  "execution_enabled": false
+}

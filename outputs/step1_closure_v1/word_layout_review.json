@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "reviewer": "coordinator visual inspection",
+  "docx_sha256": "444911d6e1fd3b5364f42c2bef12ef6aa2519b2e9d77a659c920b8f4e4370049",
+  "pages": 10,
+  "pages_individually_inspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "render_runtime": "bundled python and packaged render_docx.py with bundled LibreOffice override",
+  "observations": "Every final page readable; no clipping/overlap/broken tables/missing glyphs or footer collisions. Tables have readable columns/padding; flows preserve target architecture distinction.",
+  "correction": "First render showed inherited blue title border; removed all paragraph borders, re-rendered and inspected all ten final pages.",
+  "temporary_render_location": "/tmp/saferev_word_render_final",
+  "final_deliverable_only": "docs/PROJECT_REQUIREMENTS.docx; renders/PDF/drafts not placed in final deliverables",
+  "page_sha256": [
+    "a11c657cce77acd5cfc00df7847f68f3d9c0a1ebab3220b08e153062de89de1c",
+    "eb11fbc56e93498473cb58ac75eeb90a882f1ab552e525edff92f273f3e56b86",
+    "4420dbedcca421ae5bcd99ca850b1194eeb50ea4c224907f6ccc08d894f07967",
+    "decd41095590b32b20395245e907bc94a89dac98b7c3b898d76303a136f8c333",
+    "c7fee7b0cfd43137f3adc74606ed59e1eecec6c4c096baa99798077c521986f1",
+    "03248f10ae4742065cdb988469d384bd6df51b7db7c91e4a36306637865199b7",
+    "77068464c99776c44b0a705e2d5057f914f5fe38e33de90ed37f549a6f54e580",
+    "cf468334793825a56cdc844cef4ee525adead18c9025bad90a5558ba7543e6d2",
+    "08ce571faa38eafd5a4e4fb3e0a94fae964fe929d4aaad04df937df67ef0ffaa",
+    "263664d8df9cfde18931013c0ae5685fb158c23efd356d9a4b73916788abc104"
+  ]
+}

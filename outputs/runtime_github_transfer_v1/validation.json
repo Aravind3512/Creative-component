@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "wheel_install": "Built offline with bundled setuptools/wheel; installed into isolated /tmp target without touching original environment.",
+  "dependency_scope": "Uses existing third-party dependencies; no fresh network dependency download or cloud deployment validation.",
+  "runtime_imports": 13,
+  "ui_startup": "All four Streamlit tabs present; no exceptions; no saved datasets/database/outputs/docs/tests required.",
+  "no_network_or_model_call": true,
+  "allowlist_files": 17,
+  "source_python_files_unchanged": true,
+  "check_corrections": [
+    "Resolved /tmp to /private/tmp for macOS path comparison.",
+    "Checked four top-level tabs; AppTest also inventories nested research tabs. No application-code changes were needed."
+  ],
+  "wheel_sha256": "71e896df27870099440d25257ccae7bc86aa95095c24bf60b0f9882d03d0d3b0"
+}

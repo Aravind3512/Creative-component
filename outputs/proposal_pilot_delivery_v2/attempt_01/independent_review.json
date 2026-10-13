@@ -1,0 +1,12 @@
+{
+  "reviewer": "/root/delivery_v2_review",
+  "model": "gpt-6.1-sol",
+  "effort": "medium",
+  "verdict": "PASS",
+  "scope": "1.3 structural/preservation only; no semantics",
+  "raw_bytes": 6811,
+  "all_five_targets_accounted": true,
+  "retry_count": 0,
+  "isolation": "UNVERIFIED",
+  "checks": "Duplicate-key parsing/schema/checker reproduce; 289/290 snapshot files unchanged before final docs, v1 preflight still valid."
+}

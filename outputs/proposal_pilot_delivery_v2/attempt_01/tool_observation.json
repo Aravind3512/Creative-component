@@ -1,0 +1,70 @@
+{
+  "agent_id": "01a12de1-2340-7a02-9c30-3f10920d8fe1",
+  "calls": [
+    {
+      "timestamp": "2026-10-12T02:11:42.582Z",
+      "type": "custom_tool_call",
+      "name": "exec",
+      "call_id": "call_53ce4b4475b84478be72a62e81efb71a",
+      "argument_observability": "local payload encrypted; not semantically inspected"
+    },
+    {
+      "timestamp": "2026-10-12T02:11:51.117Z",
+      "type": "custom_tool_call",
+      "name": "exec",
+      "call_id": "call_9998016ede6d4a54819ab02affa83050",
+      "argument_observability": "local payload encrypted; not semantically inspected"
+    },
+    {
+      "timestamp": "2026-10-12T02:11:56.430Z",
+      "type": "custom_tool_call",
+      "name": "exec",
+      "call_id": "call_80dd3a15e9044980b5733a20a6971114",
+      "argument_observability": "local payload encrypted; not semantically inspected"
+    },
+    {
+      "timestamp": "2026-10-12T02:11:59.632Z",
+      "type": "custom_tool_call",
+      "name": "exec",
+      "call_id": "call_e8aabc8a375e4c289efc31e23c4cf204",
+      "argument_observability": "local payload encrypted; not semantically inspected"
+    },
+    {
+      "timestamp": "2026-10-12T02:12:03.879Z",
+      "type": "custom_tool_call",
+      "name": "exec",
+      "call_id": "call_89af588b3ba2470eb70c39e0cfb80822",
+      "argument_observability": "local payload encrypted; not semantically inspected"
+    },
+    {
+      "timestamp": "2026-10-12T02:12:07.755Z",
+      "type": "custom_tool_call",
+      "name": "exec",
+      "call_id": "call_67331e32f5344c238ac3568925448c63",
+      "argument_observability": "local payload encrypted; not semantically inspected"
+    },
+    {
+      "timestamp": "2026-10-12T02:12:11.394Z",
+      "type": "custom_tool_call",
+      "name": "exec",
+      "call_id": "call_cd89d5911d404042b610dd6d039abadb",
+      "argument_observability": "local payload encrypted; not semantically inspected"
+    },
+    {
+      "timestamp": "2026-10-12T02:12:16.278Z",
+      "type": "custom_tool_call",
+      "name": "exec",
+      "call_id": "call_f149b0db749b429d9eed901b2c987eeb",
+      "argument_observability": "local payload encrypted; not semantically inspected"
+    },
+    {
+      "timestamp": "2026-10-12T02:12:20.323Z",
+      "type": "custom_tool_call",
+      "name": "exec",
+      "call_id": "call_a60fec36a33c471da6fb79ba51430bc7",
+      "argument_observability": "local payload encrypted; not semantically inspected"
+    }
+  ],
+  "count": 9,
+  "limits": "Nine exec wrappers are consistent with read + eight slices, but encrypted arguments prevent proving allowed path/data-only behavior. No enforced sandbox or verified isolation claimed."
+}

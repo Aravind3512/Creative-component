@@ -1,0 +1,95 @@
+{
+  "protocol_file_sha256": "f2d0d13cb74b6135b13e14a7085daa6b1539cad12645b5e5e49ef7623fe24fa4",
+  "task_utf8_sha256": "7f22f8838cdb8a07c0aad7f6a8562e5e5e24405ed6bd8b3813285d6e78503b52",
+  "bootstrap_sha256": "b065a20063c1d0f25cb0d5f939f1f5fdccf61484ca89ca4b7586d50f71d4e003",
+  "attempt_number": 1,
+  "requested_model_settings": {
+    "model": "gpt-6-astra",
+    "reasoning_effort": "medium",
+    "fork_turns": "none"
+  },
+  "reported_model_metadata": {
+    "local_turn_context": [
+      {
+        "model": "gpt-6-astra",
+        "effort": "medium",
+        "reasoning_effort": null
+      }
+    ],
+    "provider_snapshot_temperature_top_p_seed_output_limit": "unknown/uncontrolled"
+  },
+  "agent_id": "01a12de1-2340-7a02-9c30-3f10920d8fe1",
+  "start_utc": "2026-10-12T02:11:12.824862+00:00",
+  "end_utc": "2026-10-12T02:14:30.090838+00:00",
+  "visible_tool_activity": [
+    {
+      "timestamp": "2026-10-12T02:11:42.582Z",
+      "type": "custom_tool_call",
+      "name": "exec",
+      "call_id": "call_53ce4b4475b84478be72a62e81efb71a",
+      "argument_observability": "local payload encrypted; not semantically inspected"
+    },
+    {
+      "timestamp": "2026-10-12T02:11:51.117Z",
+      "type": "custom_tool_call",
+      "name": "exec",
+      "call_id": "call_9998016ede6d4a54819ab02affa83050",
+      "argument_observability": "local payload encrypted; not semantically inspected"
+    },
+    {
+      "timestamp": "2026-10-12T02:11:56.430Z",
+      "type": "custom_tool_call",
+      "name": "exec",
+      "call_id": "call_80dd3a15e9044980b5733a20a6971114",
+      "argument_observability": "local payload encrypted; not semantically inspected"
+    },
+    {
+      "timestamp": "2026-10-12T02:11:59.632Z",
+      "type": "custom_tool_call",
+      "name": "exec",
+      "call_id": "call_e8aabc8a375e4c289efc31e23c4cf204",
+      "argument_observability": "local payload encrypted; not semantically inspected"
+    },
+    {
+      "timestamp": "2026-10-12T02:12:03.879Z",
+      "type": "custom_tool_call",
+      "name": "exec",
+      "call_id": "call_89af588b3ba2470eb70c39e0cfb80822",
+      "argument_observability": "local payload encrypted; not semantically inspected"
+    },
+    {
+      "timestamp": "2026-10-12T02:12:07.755Z",
+      "type": "custom_tool_call",
+      "name": "exec",
+      "call_id": "call_67331e32f5344c238ac3568925448c63",
+      "argument_observability": "local payload encrypted; not semantically inspected"
+    },
+    {
+      "timestamp": "2026-10-12T02:12:11.394Z",
+      "type": "custom_tool_call",
+      "name": "exec",
+      "call_id": "call_cd89d5911d404042b610dd6d039abadb",
+      "argument_observability": "local payload encrypted; not semantically inspected"
+    },
+    {
+      "timestamp": "2026-10-12T02:12:16.278Z",
+      "type": "custom_tool_call",
+      "name": "exec",
+      "call_id": "call_f149b0db749b429d9eed901b2c987eeb",
+      "argument_observability": "local payload encrypted; not semantically inspected"
+    },
+    {
+      "timestamp": "2026-10-12T02:12:20.323Z",
+      "type": "custom_tool_call",
+      "name": "exec",
+      "call_id": "call_a60fec36a33c471da6fb79ba51430bc7",
+      "argument_observability": "local payload encrypted; not semantically inspected"
+    }
+  ],
+  "isolation_observability": "UNVERIFIED; tool names/count visible, payloads encrypted",
+  "errors": [],
+  "retry_reason": null,
+  "agent_path": "/root/source_only_v2_attempt_01",
+  "dispatch_argument_verified": false,
+  "dispatch_verification_limit": "Local spawn message argument encrypted; ciphertext comparison cannot verify plaintext bootstrap. Failed plaintext assertion was a coordinator inspection error, not evidence of protocol drift."
+}

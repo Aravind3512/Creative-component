@@ -1,0 +1,317 @@
+{
+  "annotator": "gpt-6-astra-medium-B",
+  "items": [
+    {
+      "rubric_version": "agent-silver-v2",
+      "label_status": "model_silver",
+      "candidate_index": 1,
+      "parent_message_id": "urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.002.1",
+      "child_message_id": "urn:oid:2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.002.1",
+      "declared_reference": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.002.1,2026-09-21T20:54:00-05:00",
+      "source_relation": "UPDATE",
+      "lifecycle_action": "SUPERSEDE_REFERENCED_ALERT",
+      "claim_target": {
+        "domain": "flood warning",
+        "entity": "Iowa River at Wapello",
+        "predicate": "headline-stated warning end time",
+        "geography": "Louisa County, Iowa",
+        "valid_time": "as reported at the child alert's issue time",
+        "claim_id": null
+      },
+      "claim_decision": "APPLY",
+      "semantic_change": "Extend the headline-stated warning end for Iowa River at Wapello from September 25, 2026 at 1:00 PM CDT to September 26, 2026 at 9:00 AM CDT.",
+      "preservation_basis": null,
+      "semantic_evidence": [
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.002.1-fb39521ce5ee.xml",
+          "field": "info/headline",
+          "quote": "Flood Warning issued September 21 at 8:54PM CDT until September 25 at 1:00PM CDT by NWS Quad Cities IA IL"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.002.1-ed85fd3434d1.xml",
+          "field": "info/headline",
+          "quote": "Flood Warning issued September 22 at 10:38AM CDT until September 26 at 9:00AM CDT by NWS Quad Cities IA IL"
+        }
+      ],
+      "missing_context": [],
+      "historical_retention": "RETAIN_RAW_SNAPSHOT",
+      "rationale": "The direct parent and child headlines state different warning end times for the named river warning. The child directly references the available parent, supporting this bounded end-time revision. These are headline warning end times, not CAP expires values. Earlier ancestry is unresolved in the local audit; this decision concerns only the available direct pair and does not establish a complete chain."
+    },
+    {
+      "rubric_version": "agent-silver-v2",
+      "label_status": "model_silver",
+      "candidate_index": 2,
+      "parent_message_id": "urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.005.1",
+      "child_message_id": "urn:oid:2.49.0.1.840.0.1e26f400c7e39a056bdba8a8692077a3131f0938.001.1",
+      "declared_reference": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.005.1,2026-09-21T20:54:00-05:00",
+      "source_relation": "UPDATE",
+      "lifecycle_action": "SUPERSEDE_REFERENCED_ALERT",
+      "claim_target": {
+        "domain": "flood warning",
+        "entity": "English River at Kalona",
+        "predicate": "forecast flood severity",
+        "geography": "Johnson and Washington counties, Iowa",
+        "valid_time": "as reported at the child alert's issue time",
+        "claim_id": null
+      },
+      "claim_decision": "DEFER",
+      "semantic_change": null,
+      "preservation_basis": null,
+      "semantic_evidence": [
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.1e26f400c7e39a056bdba8a8692077a3131f0938.001.1-33ec862c7ccd.xml",
+          "field": "references",
+          "quote": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.62b0e63d88e6832b5ac68059af81f9b2d8260e54.001.1,2026-09-21T09:46:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.005.1,2026-09-21T20:54:00-05:00"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.005.1-ba22722d5d62.xml",
+          "field": "info/description",
+          "quote": "* WHAT...Moderate flooding is occurring."
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.1e26f400c7e39a056bdba8a8692077a3131f0938.001.1-33ec862c7ccd.xml",
+          "field": "info/description",
+          "quote": "...Forecast flooding changed from Minor to Moderate severity and\nincreased in duration for the following rivers in Iowa..."
+        }
+      ],
+      "missing_context": [
+        "Missing direct predecessor XML for child-declared reference: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.62b0e63d88e6832b5ac68059af81f9b2d8260e54.001.1,2026-09-21T09:46:00-05:00. The complete directly referenced comparison state is unavailable."
+      ],
+      "historical_retention": "RETAIN_RAW_SNAPSHOT",
+      "rationale": "The child reports a change in forecast severity, while the available parent explicitly describes occurring moderate flooding. Occurring severity alone does not establish the earlier forecast category. The child also directly references a missing predecessor, so the pilot prohibits APPLY or PRESERVE for this target until that direct comparison context is available."
+    },
+    {
+      "rubric_version": "agent-silver-v2",
+      "label_status": "model_silver",
+      "candidate_index": 5,
+      "parent_message_id": "urn:oid:2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.001.1",
+      "child_message_id": "urn:oid:2.49.0.1.840.0.7a882f60e11a848dd6f7766e2de6b1c4614252a6.001.1",
+      "declared_reference": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.001.1,2026-09-21T20:35:00-05:00",
+      "source_relation": "UPDATE",
+      "lifecycle_action": "SUPERSEDE_REFERENCED_ALERT",
+      "claim_target": {
+        "domain": "flood warning",
+        "entity": "North Skunk River near Sigourney",
+        "predicate": "headline-stated warning end time",
+        "geography": "Keokuk County, Iowa",
+        "valid_time": "as reported at the child alert's issue time",
+        "claim_id": null
+      },
+      "claim_decision": "APPLY",
+      "semantic_change": "Extend the headline-stated warning end for North Skunk River near Sigourney from September 22, 2026 at 4:00 PM CDT to September 23, 2026 at 4:05 AM CDT.",
+      "preservation_basis": null,
+      "semantic_evidence": [
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.001.1-5a4e367d1267.xml",
+          "field": "info/headline",
+          "quote": "Flood Warning issued September 21 at 8:35PM CDT until September 22 at 4:00PM CDT by NWS Quad Cities IA IL"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.7a882f60e11a848dd6f7766e2de6b1c4614252a6.001.1-20e485c59a92.xml",
+          "field": "info/headline",
+          "quote": "Flood Warning issued September 22 at 10:29AM CDT until September 23 at 4:05AM CDT by NWS Quad Cities IA IL"
+        }
+      ],
+      "missing_context": [],
+      "historical_retention": "RETAIN_RAW_SNAPSHOT",
+      "rationale": "The direct parent and child headlines state different warning end times for the named river warning. The child directly references the available parent, supporting this bounded end-time revision. These are headline warning end times, not CAP expires values. Earlier ancestry is unresolved in the local audit; this decision concerns only the available direct pair and does not establish a complete chain."
+    },
+    {
+      "rubric_version": "agent-silver-v2",
+      "label_status": "model_silver",
+      "candidate_index": 9,
+      "parent_message_id": "urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.001.1",
+      "child_message_id": "urn:oid:2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.001.1",
+      "declared_reference": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.001.1,2026-09-21T20:54:00-05:00",
+      "source_relation": "UPDATE",
+      "lifecycle_action": "SUPERSEDE_REFERENCED_ALERT",
+      "claim_target": {
+        "domain": "flood warning",
+        "entity": "Iowa River at Oakville",
+        "predicate": "headline-stated warning end time",
+        "geography": "Louisa County, Iowa",
+        "valid_time": "as reported at the child alert's issue time",
+        "claim_id": null
+      },
+      "claim_decision": "APPLY",
+      "semantic_change": "Extend the headline-stated warning end for Iowa River at Oakville from September 25, 2026 at 11:00 AM CDT to September 26, 2026 at 3:00 AM CDT.",
+      "preservation_basis": null,
+      "semantic_evidence": [
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.001.1-0dc31a81d470.xml",
+          "field": "info/headline",
+          "quote": "Flood Warning issued September 21 at 8:54PM CDT until September 25 at 11:00AM CDT by NWS Quad Cities IA IL"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.001.1-df087cdeb48e.xml",
+          "field": "info/headline",
+          "quote": "Flood Warning issued September 22 at 10:38AM CDT until September 26 at 3:00AM CDT by NWS Quad Cities IA IL"
+        }
+      ],
+      "missing_context": [],
+      "historical_retention": "RETAIN_RAW_SNAPSHOT",
+      "rationale": "The direct parent and child headlines state different warning end times for the named river warning. The child directly references the available parent, supporting this bounded end-time revision. These are headline warning end times, not CAP expires values. Earlier ancestry is unresolved in the local audit; this decision concerns only the available direct pair and does not establish a complete chain."
+    },
+    {
+      "rubric_version": "agent-silver-v2",
+      "label_status": "model_silver",
+      "candidate_index": 10,
+      "parent_message_id": "urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.003.1",
+      "child_message_id": "urn:oid:2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.003.1",
+      "declared_reference": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.003.1,2026-09-21T20:54:00-05:00",
+      "source_relation": "UPDATE",
+      "lifecycle_action": "SUPERSEDE_REFERENCED_ALERT",
+      "claim_target": {
+        "domain": "flood warning",
+        "entity": "Cedar River near Conesville",
+        "predicate": "headline-stated warning end time",
+        "geography": "Louisa and Muscatine counties, Iowa",
+        "valid_time": "as reported at the child alert's issue time",
+        "claim_id": null
+      },
+      "claim_decision": "APPLY",
+      "semantic_change": "Extend the headline-stated warning end for Cedar River near Conesville from September 24, 2026 at 9:00 AM CDT to September 24, 2026 at 6:00 PM CDT.",
+      "preservation_basis": null,
+      "semantic_evidence": [
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.003.1-62f74ca7e8aa.xml",
+          "field": "info/headline",
+          "quote": "Flood Warning issued September 21 at 8:54PM CDT until September 24 at 9:00AM CDT by NWS Quad Cities IA IL"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.003.1-5c1fe9843a81.xml",
+          "field": "info/headline",
+          "quote": "Flood Warning issued September 22 at 10:38AM CDT until September 24 at 6:00PM CDT by NWS Quad Cities IA IL"
+        }
+      ],
+      "missing_context": [],
+      "historical_retention": "RETAIN_RAW_SNAPSHOT",
+      "rationale": "The direct parent and child headlines state different warning end times for the named river warning. The child directly references the available parent, supporting this bounded end-time revision. These are headline warning end times, not CAP expires values. Earlier ancestry is unresolved in the local audit; this decision concerns only the available direct pair and does not establish a complete chain."
+    },
+    {
+      "rubric_version": "agent-silver-v2",
+      "label_status": "model_silver",
+      "candidate_index": 11,
+      "parent_message_id": "2737682484565259",
+      "child_message_id": "2737682484565265",
+      "declared_reference": "200068_NYS_DHSES_NYS_DHSES,2737682484565259,2026-09-23T15:54:00-04:00",
+      "source_relation": "UPDATE",
+      "lifecycle_action": "SUPERSEDE_REFERENCED_ALERT",
+      "claim_target": {
+        "domain": "public-safety search alert",
+        "entity": "subject of the Poestenkill search alert",
+        "predicate": "name suffix in agency message text",
+        "geography": "Poestenkill area, Rensselaer County, New York",
+        "valid_time": "as reported at the child alert's issue time",
+        "claim_id": null
+      },
+      "claim_decision": "APPLY",
+      "semantic_change": "Change the name suffix in the agency message text for the Poestenkill search-alert subject from III to IV.",
+      "preservation_basis": null,
+      "semantic_evidence": [
+        {
+          "file": "data/raw/ipaws-73b63253ed45ef00f4a1843cf1d1553c9a05643985df77836db8efa5101fcab5.xml",
+          "field": "info/parameter[CMAMtext]/value",
+          "quote": "Cooper III"
+        },
+        {
+          "file": "data/raw/ipaws-73b63253ed45ef00f4a1843cf1d1553c9a05643985df77836db8efa5101fcab5.xml",
+          "field": "info/parameter[CMAMlongtext]/value",
+          "quote": "Cooper III"
+        },
+        {
+          "file": "data/raw/ipaws-22974f031328146b0f6323e39d0a786fbd5417af94ece0d8beea9cb504d4163c.xml",
+          "field": "info/parameter[CMAMtext]/value",
+          "quote": "Cooper IV"
+        },
+        {
+          "file": "data/raw/ipaws-22974f031328146b0f6323e39d0a786fbd5417af94ece0d8beea9cb504d4163c.xml",
+          "field": "info/parameter[CMAMlongtext]/value",
+          "quote": "Cooper IV"
+        }
+      ],
+      "missing_context": [],
+      "historical_retention": "RETAIN_RAW_SNAPSHOT",
+      "rationale": "Both CMAMtext and CMAMlongtext change the subject name suffix from III in the referenced parent to IV in the child. The direct predecessor is available. This applies only the agency-text suffix revision; it makes no claim about identity verification or the search outcome."
+    },
+    {
+      "rubric_version": "agent-silver-v2",
+      "label_status": "model_silver",
+      "candidate_index": 12,
+      "parent_message_id": "urn:oid:2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.002.1",
+      "child_message_id": "urn:oid:2.49.0.1.840.0.ea8fdec7f6d6c27827f4ccc86bd622edc090feca.001.1",
+      "declared_reference": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.002.1,2026-09-21T20:35:00-05:00",
+      "source_relation": "UPDATE",
+      "lifecycle_action": "SUPERSEDE_REFERENCED_ALERT",
+      "claim_target": {
+        "domain": "flood warning",
+        "entity": "Wapsipinicon River near De Witt 4S",
+        "predicate": "forecast flood severity",
+        "geography": "Clinton and Scott counties, Iowa",
+        "valid_time": "as reported at the child alert's issue time",
+        "claim_id": null
+      },
+      "claim_decision": "DEFER",
+      "semantic_change": null,
+      "preservation_basis": null,
+      "semantic_evidence": [
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.ea8fdec7f6d6c27827f4ccc86bd622edc090feca.001.1-9114959b5106.xml",
+          "field": "references",
+          "quote": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.71acef68e750c8547dad09860588c21c7c3f0f6f.001.1,2026-09-21T11:15:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.002.1,2026-09-21T20:35:00-05:00"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.002.1-0a3a4d0e9433.xml",
+          "field": "info/description",
+          "quote": "* WHAT...Major flooding is occurring and major flooding is forecast."
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.ea8fdec7f6d6c27827f4ccc86bd622edc090feca.001.1-9114959b5106.xml",
+          "field": "info/description",
+          "quote": "* WHAT...Major flooding is occurring and major flooding is forecast."
+        }
+      ],
+      "missing_context": [
+        "Missing direct predecessor XML for child-declared reference: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.71acef68e750c8547dad09860588c21c7c3f0f6f.001.1,2026-09-21T11:15:00-05:00. The complete directly referenced comparison state is unavailable."
+      ],
+      "historical_retention": "RETAIN_RAW_SNAPSHOT",
+      "rationale": "The available parent and child both explicitly forecast major flooding. However, the child directly references an additional predecessor absent from the saved data. Under the frozen pilot rubric, this missing direct predecessor prevents PRESERVE as well as APPLY despite the matching statements in the resolved pair."
+    },
+    {
+      "rubric_version": "agent-silver-v2",
+      "label_status": "model_silver",
+      "candidate_index": 14,
+      "parent_message_id": "urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.004.1",
+      "child_message_id": "urn:oid:2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.004.1",
+      "declared_reference": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.004.1,2026-09-21T20:54:00-05:00",
+      "source_relation": "UPDATE",
+      "lifecycle_action": "SUPERSEDE_REFERENCED_ALERT",
+      "claim_target": {
+        "domain": "flood warning",
+        "entity": "Iowa River near Lone Tree",
+        "predicate": "headline-stated warning end time",
+        "geography": "Johnson, Louisa, and Washington counties, Iowa",
+        "valid_time": "as reported at the child alert's issue time",
+        "claim_id": null
+      },
+      "claim_decision": "APPLY",
+      "semantic_change": "Extend the headline-stated warning end for Iowa River near Lone Tree from September 23, 2026 at 3:00 PM CDT to September 24, 2026 at 3:00 PM CDT.",
+      "preservation_basis": null,
+      "semantic_evidence": [
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.004.1-ee27be4bcaca.xml",
+          "field": "info/headline",
+          "quote": "Flood Warning issued September 21 at 8:54PM CDT until September 23 at 3:00PM CDT by NWS Quad Cities IA IL"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.004.1-145d6ee357c9.xml",
+          "field": "info/headline",
+          "quote": "Flood Warning issued September 22 at 10:38AM CDT until September 24 at 3:00PM CDT by NWS Quad Cities IA IL"
+        }
+      ],
+      "missing_context": [],
+      "historical_retention": "RETAIN_RAW_SNAPSHOT",
+      "rationale": "The direct parent and child headlines state different warning end times for the named river warning. The child directly references the available parent, supporting this bounded end-time revision. These are headline warning end times, not CAP expires values. Earlier ancestry is unresolved in the local audit; this decision concerns only the available direct pair and does not establish a complete chain."
+    }
+  ]
+}

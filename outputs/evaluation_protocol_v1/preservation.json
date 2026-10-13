@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "protected_files": 335,
+  "unchanged": 330,
+  "changed": [
+    "docs/PROJECT_REQUIREMENTS.md",
+    "docs/PROJECT_WORKLOG.md",
+    "docs/project/ARCHITECTURE.md",
+    "docs/project/STATE.md",
+    "docs/project/DECISIONS.md"
+  ],
+  "all_original_source_tests_data_outputs_root_files_unchanged": true
+}

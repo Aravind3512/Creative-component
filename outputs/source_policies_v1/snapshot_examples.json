@@ -1,0 +1,2384 @@
+[
+  {
+    "path": "data/raw/gtfs-060c017470e4b74b59a5c93eeaa5129c55d35fdad3e3c649e901c043abf878d8.pb",
+    "sha256": "060c017470e4b74b59a5c93eeaa5129c55d35fdad3e3c649e901c043abf878d8",
+    "kind": "saved_source_observation",
+    "family": "GTFS",
+    "header": {
+      "gtfs_realtime_version": "2.0",
+      "incrementality": "FULL_DATASET",
+      "timestamp": "1790283991"
+    },
+    "entity_count": 152,
+    "selected_entities": [
+      {
+        "index": 0,
+        "entity": {
+          "id": "1000001",
+          "alert": {
+            "active_period": [
+              {
+                "start": "1752760920"
+              }
+            ],
+            "informed_entity": [
+              {
+                "agency_id": "1",
+                "route_id": "CR-Providence",
+                "route_type": 2,
+                "stop_id": "NEC-1851-03"
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Providence",
+                "route_type": 2,
+                "stop_id": "place-NEC-1851"
+              }
+            ],
+            "cause": "UNKNOWN_CAUSE",
+            "effect": "UNKNOWN_EFFECT",
+            "url": {
+              "translation": [
+                {
+                  "text": "https://www.dot.ri.gov/projects/PVDStation/index.php",
+                  "language": "en"
+                },
+                {
+                  "text": "https://www.dot.ri.gov/projects/PVDStation/index.php?locale=es-419",
+                  "language": "es-419"
+                },
+                {
+                  "text": "https://www.dot.ri.gov/projects/PVDStation/index.php?locale=pt-BR",
+                  "language": "pt-BR"
+                },
+                {
+                  "text": "https://www.dot.ri.gov/projects/PVDStation/index.php?locale=fr-FR",
+                  "language": "fr-FR"
+                },
+                {
+                  "text": "https://www.dot.ri.gov/projects/PVDStation/index.php?locale=ht-HT",
+                  "language": "ht-HT"
+                },
+                {
+                  "text": "https://www.dot.ri.gov/projects/PVDStation/index.php?locale=zh-CN",
+                  "language": "zh-CN"
+                },
+                {
+                  "text": "https://www.dot.ri.gov/projects/PVDStation/index.php?locale=vi-VN",
+                  "language": "vi-VN"
+                },
+                {
+                  "text": "https://www.dot.ri.gov/projects/PVDStation/index.php?locale=zh-TW",
+                  "language": "zh-TW"
+                }
+              ]
+            },
+            "header_text": {
+              "translation": [
+                {
+                  "text": "To accommodate renovations at Providence Station, construction barriers have been installed and the southern stairwell to Track 1 is out of service. Staircase access is available to Track 3 and Track 5.",
+                  "language": "en"
+                },
+                {
+                  "text": "Para acomodar las reformas en Providence Estaci\u00f3n, se instalaron barreras de construcci\u00f3n y la escalera sur hacia la v\u00eda 1 es Fuera de servicio. El acceso por escaleras est\u00e1 disponible a las v\u00edas 3 y 5.",
+                  "language": "es-419"
+                },
+                {
+                  "text": "Para acomodar as reformas na Esta\u00e7\u00e3o Providence , foram instaladas barreiras de obras e a escada sul da Pista 1 \u00e9 fora de servi\u00e7o. O acesso \u00e0s pistas 3 e 5 \u00e9 feito por escadas.",
+                  "language": "pt-BR"
+                },
+                {
+                  "text": "Pour permettre les r\u00e9novations sur Providence Station, des barri\u00e8res de travaux ont \u00e9t\u00e9 install\u00e9es et la cage d'escalier sud de la voie 1 est hors service. Des escaliers permettent d'acc\u00e9der aux voies 3 et 5.",
+                  "language": "fr-FR"
+                },
+                {
+                  "text": "Pou f\u00e8 renovasyon nan Estasyon Providence, yo enstale bary\u00e8 konstriksyon epi eskalye sid ki mennen nan Ray 1 an pa an s\u00e8vis. Gen eskalye pou monte sou Ray 3 ak Ray 5.",
+                  "language": "ht-HT"
+                },
+                {
+                  "text": "\u4e3a\u4e86\u9002\u5e94Providence\u8f66\u7ad9\u7684\u7ffb\u4fee\u5de5\u7a0b\uff0c\u5efa\u7b51\u65bd\u5de5\u5c4f\u969c\u5df2\u7ecf\u5b89\u88c5\uff0c\u901a\u5f80 1 \u53f7\u8f68\u9053\u7684\u5357\u697c\u68af\u95f4\u6682\u505c\u670d\u52a1\u3002 \u697c\u68af\u53ef\u901a\u5f80 3 \u53f7\u548c 5 \u53f7\u8f68\u9053\u3002",
+                  "language": "zh-CN"
+                },
+                {
+                  "text": "\u0110\u1ec3 ph\u00f9 h\u1ee3p v\u1edbi vi\u1ec7c c\u1ea3i t\u1ea1o t\u1ea1i Nh\u00e0 ga Providence , c\u00e1c r\u00e0o ch\u1eafn \u0111\u1ed9ng thi c\u00f4ng \u0111\u00e3 \u0111\u01b0\u1ee3c l\u1eafp \u0111\u1eb7t v\u00e0 c\u1ea7u thang ph\u00eda nam t\u1edbi \u0110\u01b0\u1eddng 1 \u0111ang ho\u1ea1t \u0111\u1ed9ng li\u00ean t\u1ee5c. L\u1ed1i v\u00e0o c\u1ea7u thang c\u00f3 s\u1eb5n cho \u0110\u01b0\u1eddng 3 v\u00e0 \u0110\u01b0\u1eddng 5.",
+                  "language": "vi-VN"
+                },
+                {
+                  "text": "\u70ba\u4e86\u914d\u5408Providence \u8eca\u7ad9\u7684\u7ffb\u65b0\u5de5\u7a0b\uff0c\u5df2\u5b89\u88dd\u4e86\u5efa\u7bc9\u65bd\u5de5\u969c\u7919\u7269\uff0c\u901a\u5f80 1 \u865f\u8ecc\u9053\u7684\u5357\u5074\u6a13\u68af\u9593\u5df2\u66ab\u505c\u670d\u52d9\u3002 3 \u865f\u8ecc\u9053\u548c 5 \u865f\u8ecc\u9053\u6709\u6a13\u68af\u901a\u9053\u3002",
+                  "language": "zh-TW"
+                }
+              ]
+            },
+            "description_text": {
+              "translation": [
+                {
+                  "text": "Affected lines:\r\nFoxboro Event Service\r\nProvidence/Stoughton Line",
+                  "language": "en"
+                },
+                {
+                  "text": "L\u00edneas afectadas:\nFoxboro Event Service\nProvidence/Stoughton Line",
+                  "language": "es-419"
+                },
+                {
+                  "text": "Linhas afetadas:\nFoxboro Event Service\nProvidence/Stoughton Line",
+                  "language": "pt-BR"
+                },
+                {
+                  "text": "Lignes concern\u00e9es :\r\nFoxboro Event Service\r\nProvidence/Stoughton Line",
+                  "language": "fr-FR"
+                },
+                {
+                  "text": "Liy ki afekte yo:\n Foxboro Event Service\n Providence/Stoughton Line",
+                  "language": "ht-HT"
+                },
+                {
+                  "text": "\u53d7\u5f71\u54cd\u7684\u7ebf\u8def\uff1a\nFoxboro Event Service\nProvidence/Stoughton Line",
+                  "language": "zh-CN"
+                },
+                {
+                  "text": "C\u00e1c d\u00f2ng b\u1ecb \u1ea3nh h\u01b0\u1edfng:\nFoxboro Event Service\nProvidence/Stoughton Line",
+                  "language": "vi-VN"
+                },
+                {
+                  "text": "\u53d7\u5f71\u97ff\u7684\u7dda\u689d\uff1a\nFoxboro Event Service\nProvidence/Stoughton Line",
+                  "language": "zh-TW"
+                }
+              ]
+            },
+            "severity_level": "INFO",
+            "cause_detail": {
+              "translation": [
+                {
+                  "text": "UNKNOWN_CAUSE",
+                  "language": "en"
+                }
+              ]
+            },
+            "effect_detail": {
+              "translation": [
+                {
+                  "text": "STATION_ISSUE",
+                  "language": "en"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "index": 17,
+        "entity": {
+          "id": "1001867",
+          "alert": {
+            "active_period": [
+              {
+                "start": "1790247600",
+                "end": "1790319600"
+              },
+              {
+                "start": "1790334000",
+                "end": "1790406000"
+              },
+              {
+                "start": "1790593200",
+                "end": "1790665200"
+              },
+              {
+                "start": "1790679600",
+                "end": "1790751600"
+              },
+              {
+                "start": "1790766000",
+                "end": "1790838000"
+              },
+              {
+                "start": "1790852400",
+                "end": "1790924400"
+              },
+              {
+                "start": "1790938800",
+                "end": "1791010800"
+              },
+              {
+                "start": "1791198000",
+                "end": "1791270000"
+              },
+              {
+                "start": "1791284400",
+                "end": "1791356400"
+              },
+              {
+                "start": "1791370800",
+                "end": "1791442800"
+              },
+              {
+                "start": "1791457200",
+                "end": "1791529200"
+              },
+              {
+                "start": "1791543600",
+                "end": "1791615600"
+              },
+              {
+                "start": "1791802800",
+                "end": "1791874800"
+              },
+              {
+                "start": "1791889200",
+                "end": "1791961200"
+              },
+              {
+                "start": "1791975600",
+                "end": "1792047600"
+              },
+              {
+                "start": "1792062000",
+                "end": "1792134000"
+              },
+              {
+                "start": "1792148400",
+                "end": "1792220400"
+              },
+              {
+                "start": "1792407600",
+                "end": "1792479600"
+              },
+              {
+                "start": "1792494000",
+                "end": "1792566000"
+              },
+              {
+                "start": "1792580400",
+                "end": "1792652400"
+              },
+              {
+                "start": "1792666800",
+                "end": "1792738800"
+              },
+              {
+                "start": "1792753200",
+                "end": "1792825200"
+              },
+              {
+                "start": "1793012400",
+                "end": "1793084400"
+              },
+              {
+                "start": "1793098800",
+                "end": "1793170800"
+              },
+              {
+                "start": "1793185200",
+                "end": "1793257200"
+              },
+              {
+                "start": "1793271600",
+                "end": "1793343600"
+              },
+              {
+                "start": "1793358000",
+                "end": "1793430000"
+              },
+              {
+                "start": "1793620800",
+                "end": "1793692800"
+              },
+              {
+                "start": "1793707200",
+                "end": "1793779200"
+              },
+              {
+                "start": "1793793600",
+                "end": "1793865600"
+              },
+              {
+                "start": "1793880000",
+                "end": "1793952000"
+              },
+              {
+                "start": "1793966400",
+                "end": "1794038400"
+              },
+              {
+                "start": "1794225600",
+                "end": "1794297600"
+              },
+              {
+                "start": "1794312000",
+                "end": "1794384000"
+              },
+              {
+                "start": "1794398400",
+                "end": "1794470400"
+              },
+              {
+                "start": "1794484800",
+                "end": "1794556800"
+              },
+              {
+                "start": "1794571200",
+                "end": "1794643200"
+              },
+              {
+                "start": "1794830400",
+                "end": "1794902400"
+              },
+              {
+                "start": "1794916800",
+                "end": "1794988800"
+              },
+              {
+                "start": "1795003200",
+                "end": "1795075200"
+              },
+              {
+                "start": "1795089600",
+                "end": "1795161600"
+              },
+              {
+                "start": "1795176000",
+                "end": "1795248000"
+              },
+              {
+                "start": "1795435200",
+                "end": "1795507200"
+              },
+              {
+                "start": "1795521600",
+                "end": "1795593600"
+              },
+              {
+                "start": "1795608000",
+                "end": "1795680000"
+              },
+              {
+                "start": "1795694400",
+                "end": "1795766400"
+              },
+              {
+                "start": "1795780800",
+                "end": "1795852800"
+              },
+              {
+                "start": "1796040000",
+                "end": "1796112000"
+              },
+              {
+                "start": "1796126400",
+                "end": "1796198400"
+              },
+              {
+                "start": "1796212800",
+                "end": "1796284800"
+              },
+              {
+                "start": "1796299200",
+                "end": "1796371200"
+              },
+              {
+                "start": "1796385600",
+                "end": "1796457600"
+              },
+              {
+                "start": "1796644800",
+                "end": "1796716800"
+              },
+              {
+                "start": "1796731200",
+                "end": "1796803200"
+              },
+              {
+                "start": "1796817600",
+                "end": "1796889600"
+              },
+              {
+                "start": "1796904000",
+                "end": "1796976000"
+              },
+              {
+                "start": "1796990400",
+                "end": "1797062400"
+              },
+              {
+                "start": "1797249600",
+                "end": "1797321600"
+              },
+              {
+                "start": "1797336000",
+                "end": "1797408000"
+              },
+              {
+                "start": "1797422400",
+                "end": "1797494400"
+              },
+              {
+                "start": "1797508800",
+                "end": "1797580800"
+              },
+              {
+                "start": "1797595200",
+                "end": "1797667200"
+              },
+              {
+                "start": "1797854400",
+                "end": "1797926400"
+              },
+              {
+                "start": "1797940800",
+                "end": "1798012800"
+              },
+              {
+                "start": "1798027200",
+                "end": "1798099200"
+              },
+              {
+                "start": "1798113600",
+                "end": "1798185600"
+              },
+              {
+                "start": "1798200000",
+                "end": "1798272000"
+              },
+              {
+                "start": "1798459200",
+                "end": "1798531200"
+              },
+              {
+                "start": "1798545600",
+                "end": "1798617600"
+              },
+              {
+                "start": "1798632000",
+                "end": "1798704000"
+              },
+              {
+                "start": "1798718400",
+                "end": "1798790400"
+              },
+              {
+                "start": "1798804800",
+                "end": "1798876800"
+              },
+              {
+                "start": "1799064000",
+                "end": "1799136000"
+              },
+              {
+                "start": "1799150400",
+                "end": "1799222400"
+              },
+              {
+                "start": "1799236800",
+                "end": "1799308800"
+              },
+              {
+                "start": "1799323200",
+                "end": "1799395200"
+              },
+              {
+                "start": "1799409600",
+                "end": "1799481600"
+              },
+              {
+                "start": "1799668800",
+                "end": "1799740800"
+              },
+              {
+                "start": "1799755200",
+                "end": "1799827200"
+              },
+              {
+                "start": "1799841600",
+                "end": "1799913600"
+              },
+              {
+                "start": "1799928000",
+                "end": "1800000000"
+              },
+              {
+                "start": "1800014400",
+                "end": "1800086400"
+              },
+              {
+                "start": "1800273600",
+                "end": "1800345600"
+              },
+              {
+                "start": "1800360000",
+                "end": "1800432000"
+              },
+              {
+                "start": "1800446400",
+                "end": "1800518400"
+              },
+              {
+                "start": "1800532800",
+                "end": "1800604800"
+              },
+              {
+                "start": "1800619200",
+                "end": "1800691200"
+              },
+              {
+                "start": "1800878400",
+                "end": "1800950400"
+              },
+              {
+                "start": "1800964800",
+                "end": "1801036800"
+              },
+              {
+                "start": "1801051200",
+                "end": "1801123200"
+              },
+              {
+                "start": "1801137600",
+                "end": "1801209600"
+              },
+              {
+                "start": "1801224000",
+                "end": "1801296000"
+              },
+              {
+                "start": "1801483200",
+                "end": "1801555200"
+              },
+              {
+                "start": "1801569600",
+                "end": "1801641600"
+              },
+              {
+                "start": "1801656000",
+                "end": "1801728000"
+              },
+              {
+                "start": "1801742400",
+                "end": "1801814400"
+              },
+              {
+                "start": "1801828800",
+                "end": "1801900800"
+              },
+              {
+                "start": "1802088000",
+                "end": "1802160000"
+              },
+              {
+                "start": "1802174400",
+                "end": "1802246400"
+              },
+              {
+                "start": "1802260800",
+                "end": "1802332800"
+              },
+              {
+                "start": "1802347200",
+                "end": "1802419200"
+              },
+              {
+                "start": "1802433600",
+                "end": "1802505600"
+              },
+              {
+                "start": "1802692800",
+                "end": "1802764800"
+              },
+              {
+                "start": "1802779200",
+                "end": "1802851200"
+              },
+              {
+                "start": "1802865600",
+                "end": "1802937600"
+              },
+              {
+                "start": "1802952000",
+                "end": "1803024000"
+              },
+              {
+                "start": "1803038400",
+                "end": "1803110400"
+              },
+              {
+                "start": "1803297600",
+                "end": "1803369600"
+              },
+              {
+                "start": "1803384000",
+                "end": "1803456000"
+              },
+              {
+                "start": "1803470400",
+                "end": "1803542400"
+              },
+              {
+                "start": "1803556800",
+                "end": "1803628800"
+              },
+              {
+                "start": "1803643200",
+                "end": "1803715200"
+              },
+              {
+                "start": "1803902400",
+                "end": "1803974400"
+              },
+              {
+                "start": "1803988800",
+                "end": "1804060800"
+              },
+              {
+                "start": "1804075200",
+                "end": "1804147200"
+              },
+              {
+                "start": "1804161600",
+                "end": "1804233600"
+              },
+              {
+                "start": "1804248000",
+                "end": "1804320000"
+              },
+              {
+                "start": "1804507200",
+                "end": "1804579200"
+              },
+              {
+                "start": "1804593600",
+                "end": "1804665600"
+              },
+              {
+                "start": "1804680000",
+                "end": "1804752000"
+              },
+              {
+                "start": "1804766400",
+                "end": "1804838400"
+              },
+              {
+                "start": "1804852800",
+                "end": "1804924800"
+              },
+              {
+                "start": "1805108400",
+                "end": "1805180400"
+              },
+              {
+                "start": "1805194800",
+                "end": "1805266800"
+              },
+              {
+                "start": "1805281200",
+                "end": "1805353200"
+              },
+              {
+                "start": "1805367600",
+                "end": "1805439600"
+              },
+              {
+                "start": "1805454000",
+                "end": "1805526000"
+              },
+              {
+                "start": "1805713200",
+                "end": "1805785200"
+              },
+              {
+                "start": "1805799600",
+                "end": "1805871600"
+              },
+              {
+                "start": "1805886000",
+                "end": "1805958000"
+              },
+              {
+                "start": "1805972400",
+                "end": "1806044400"
+              },
+              {
+                "start": "1806058800",
+                "end": "1806130800"
+              },
+              {
+                "start": "1806318000",
+                "end": "1806390000"
+              },
+              {
+                "start": "1806404400",
+                "end": "1806476400"
+              },
+              {
+                "start": "1806490800",
+                "end": "1806562800"
+              },
+              {
+                "start": "1806577200",
+                "end": "1806649200"
+              },
+              {
+                "start": "1806663600",
+                "end": "1806735600"
+              },
+              {
+                "start": "1806922800",
+                "end": "1806994800"
+              },
+              {
+                "start": "1807009200",
+                "end": "1807081200"
+              },
+              {
+                "start": "1807095600",
+                "end": "1807167600"
+              },
+              {
+                "start": "1807182000",
+                "end": "1807254000"
+              },
+              {
+                "start": "1807268400",
+                "end": "1807340400"
+              },
+              {
+                "start": "1807527600",
+                "end": "1807599600"
+              },
+              {
+                "start": "1807614000",
+                "end": "1807686000"
+              },
+              {
+                "start": "1807700400",
+                "end": "1807772400"
+              },
+              {
+                "start": "1807786800",
+                "end": "1807858800"
+              },
+              {
+                "start": "1807873200",
+                "end": "1807945200"
+              },
+              {
+                "start": "1808132400",
+                "end": "1808204400"
+              },
+              {
+                "start": "1808218800",
+                "end": "1808290800"
+              },
+              {
+                "start": "1808305200",
+                "end": "1808377200"
+              },
+              {
+                "start": "1808391600",
+                "end": "1808463600"
+              },
+              {
+                "start": "1808478000",
+                "end": "1808550000"
+              },
+              {
+                "start": "1808737200",
+                "end": "1808809200"
+              },
+              {
+                "start": "1808823600",
+                "end": "1808895600"
+              },
+              {
+                "start": "1808910000",
+                "end": "1808982000"
+              },
+              {
+                "start": "1808996400",
+                "end": "1809068400"
+              },
+              {
+                "start": "1809082800",
+                "end": "1809154800"
+              },
+              {
+                "start": "1809342000",
+                "end": "1809414000"
+              },
+              {
+                "start": "1809428400",
+                "end": "1809500400"
+              },
+              {
+                "start": "1809514800",
+                "end": "1809586800"
+              },
+              {
+                "start": "1809601200",
+                "end": "1809673200"
+              },
+              {
+                "start": "1809687600",
+                "end": "1809759600"
+              },
+              {
+                "start": "1809946800",
+                "end": "1810018800"
+              },
+              {
+                "start": "1810033200",
+                "end": "1810105200"
+              },
+              {
+                "start": "1810119600",
+                "end": "1810191600"
+              },
+              {
+                "start": "1810206000",
+                "end": "1810278000"
+              },
+              {
+                "start": "1810292400",
+                "end": "1810364400"
+              },
+              {
+                "start": "1810551600",
+                "end": "1810623600"
+              },
+              {
+                "start": "1810638000",
+                "end": "1810710000"
+              },
+              {
+                "start": "1810724400",
+                "end": "1810796400"
+              },
+              {
+                "start": "1810810800",
+                "end": "1810882800"
+              },
+              {
+                "start": "1810897200",
+                "end": "1810969200"
+              },
+              {
+                "start": "1811156400",
+                "end": "1811228400"
+              },
+              {
+                "start": "1811242800",
+                "end": "1811314800"
+              },
+              {
+                "start": "1811329200",
+                "end": "1811401200"
+              },
+              {
+                "start": "1811415600",
+                "end": "1811487600"
+              },
+              {
+                "start": "1811502000",
+                "end": "1811574000"
+              },
+              {
+                "start": "1811761200",
+                "end": "1811833200"
+              },
+              {
+                "start": "1811847600",
+                "end": "1811919600"
+              },
+              {
+                "start": "1811934000",
+                "end": "1812006000"
+              },
+              {
+                "start": "1812020400",
+                "end": "1812092400"
+              },
+              {
+                "start": "1812106800",
+                "end": "1812178800"
+              },
+              {
+                "start": "1812366000",
+                "end": "1812438000"
+              },
+              {
+                "start": "1812452400",
+                "end": "1812524400"
+              },
+              {
+                "start": "1812538800",
+                "end": "1812610800"
+              },
+              {
+                "start": "1812625200",
+                "end": "1812697200"
+              },
+              {
+                "start": "1812711600",
+                "end": "1812783600"
+              },
+              {
+                "start": "1812970800",
+                "end": "1813042800"
+              },
+              {
+                "start": "1813057200",
+                "end": "1813129200"
+              },
+              {
+                "start": "1813143600",
+                "end": "1813215600"
+              },
+              {
+                "start": "1813230000",
+                "end": "1813302000"
+              },
+              {
+                "start": "1813316400",
+                "end": "1813388400"
+              },
+              {
+                "start": "1813575600",
+                "end": "1813647600"
+              },
+              {
+                "start": "1813662000",
+                "end": "1813734000"
+              },
+              {
+                "start": "1813748400",
+                "end": "1813820400"
+              },
+              {
+                "start": "1813834800",
+                "end": "1813906800"
+              },
+              {
+                "start": "1813921200",
+                "end": "1813993200"
+              },
+              {
+                "start": "1814180400",
+                "end": "1814252400"
+              },
+              {
+                "start": "1814266800",
+                "end": "1814338800"
+              },
+              {
+                "start": "1814353200",
+                "end": "1814425200"
+              },
+              {
+                "start": "1814439600",
+                "end": "1814511600"
+              },
+              {
+                "start": "1814526000",
+                "end": "1814598000"
+              },
+              {
+                "start": "1814785200",
+                "end": "1814857200"
+              },
+              {
+                "start": "1814871600",
+                "end": "1814943600"
+              },
+              {
+                "start": "1814958000",
+                "end": "1815030000"
+              },
+              {
+                "start": "1815044400",
+                "end": "1815116400"
+              },
+              {
+                "start": "1815130800",
+                "end": "1815202800"
+              },
+              {
+                "start": "1815390000",
+                "end": "1815462000"
+              },
+              {
+                "start": "1815476400",
+                "end": "1815548400"
+              },
+              {
+                "start": "1815562800",
+                "end": "1815634800"
+              },
+              {
+                "start": "1815649200",
+                "end": "1815721200"
+              },
+              {
+                "start": "1815735600",
+                "end": "1815807600"
+              },
+              {
+                "start": "1815994800",
+                "end": "1816066800"
+              },
+              {
+                "start": "1816081200",
+                "end": "1816153200"
+              },
+              {
+                "start": "1816167600",
+                "end": "1816239600"
+              },
+              {
+                "start": "1816254000",
+                "end": "1816326000"
+              },
+              {
+                "start": "1816340400",
+                "end": "1816412400"
+              },
+              {
+                "start": "1816599600",
+                "end": "1816671600"
+              },
+              {
+                "start": "1816686000",
+                "end": "1816758000"
+              },
+              {
+                "start": "1816772400",
+                "end": "1816844400"
+              },
+              {
+                "start": "1816858800",
+                "end": "1816930800"
+              },
+              {
+                "start": "1816945200",
+                "end": "1817017200"
+              },
+              {
+                "start": "1817204400",
+                "end": "1817276400"
+              },
+              {
+                "start": "1817290800",
+                "end": "1817362800"
+              },
+              {
+                "start": "1817377200",
+                "end": "1817449200"
+              },
+              {
+                "start": "1817463600",
+                "end": "1817535600"
+              },
+              {
+                "start": "1817550000",
+                "end": "1817622000"
+              },
+              {
+                "start": "1817809200",
+                "end": "1817881200"
+              },
+              {
+                "start": "1817895600",
+                "end": "1817967600"
+              },
+              {
+                "start": "1817982000",
+                "end": "1818054000"
+              },
+              {
+                "start": "1818068400",
+                "end": "1818140400"
+              },
+              {
+                "start": "1818154800",
+                "end": "1818226800"
+              },
+              {
+                "start": "1818414000",
+                "end": "1818486000"
+              },
+              {
+                "start": "1818500400",
+                "end": "1818572400"
+              },
+              {
+                "start": "1818586800",
+                "end": "1818658800"
+              },
+              {
+                "start": "1818673200",
+                "end": "1818745200"
+              },
+              {
+                "start": "1818759600",
+                "end": "1818831600"
+              },
+              {
+                "start": "1819018800",
+                "end": "1819090800"
+              },
+              {
+                "start": "1819105200",
+                "end": "1819177200"
+              },
+              {
+                "start": "1819191600",
+                "end": "1819263600"
+              },
+              {
+                "start": "1819278000",
+                "end": "1819350000"
+              },
+              {
+                "start": "1819364400",
+                "end": "1819436400"
+              },
+              {
+                "start": "1819623600",
+                "end": "1819695600"
+              },
+              {
+                "start": "1819710000",
+                "end": "1819782000"
+              },
+              {
+                "start": "1819796400",
+                "end": "1819868400"
+              },
+              {
+                "start": "1819882800",
+                "end": "1819954800"
+              },
+              {
+                "start": "1819969200",
+                "end": "1820041200"
+              },
+              {
+                "start": "1820228400",
+                "end": "1820300400"
+              },
+              {
+                "start": "1820314800",
+                "end": "1820386800"
+              },
+              {
+                "start": "1820401200",
+                "end": "1820473200"
+              },
+              {
+                "start": "1820487600",
+                "end": "1820559600"
+              },
+              {
+                "start": "1820574000",
+                "end": "1820646000"
+              },
+              {
+                "start": "1820833200",
+                "end": "1820905200"
+              },
+              {
+                "start": "1820919600",
+                "end": "1820991600"
+              },
+              {
+                "start": "1821006000",
+                "end": "1821078000"
+              },
+              {
+                "start": "1821092400",
+                "end": "1821164400"
+              },
+              {
+                "start": "1821178800",
+                "end": "1821250800"
+              },
+              {
+                "start": "1821438000",
+                "end": "1821510000"
+              },
+              {
+                "start": "1821524400",
+                "end": "1821596400"
+              },
+              {
+                "start": "1821610800",
+                "end": "1821682800"
+              },
+              {
+                "start": "1821697200",
+                "end": "1821769200"
+              },
+              {
+                "start": "1821783600",
+                "end": "1821855600"
+              }
+            ],
+            "informed_entity": [
+              {
+                "agency_id": "1",
+                "route_id": "77",
+                "route_type": 3,
+                "stop_id": "2312"
+              },
+              {
+                "agency_id": "1",
+                "route_id": "96",
+                "route_type": 3,
+                "stop_id": "2312"
+              }
+            ],
+            "cause": "UNKNOWN_CAUSE",
+            "effect": "STOP_MOVED",
+            "header_text": {
+              "translation": [
+                {
+                  "text": "The Route 77 & 96 outbound stop at Massachusetts Ave @ Wendell St moves about 100 feet south, from 7 AM - 4 PM weekdays, due to construction.",
+                  "language": "en"
+                },
+                {
+                  "text": "La parada de salida de la ciudad de las rutas 77 & 96 en Massachusetts Ave @ Wendell St se desplaza unos 100 pies hacia el sur, de 7:00 a 16:00 entre semana, debido a la construcci\u00f3n.",
+                  "language": "es-419"
+                },
+                {
+                  "text": "O ponto sentido bairro das linhas 77 e 96 na Massachusetts Ave @ Wendell St muda cerca de 100 p\u00e9s ao sul, das 7h \u00e0s 16h em dias \u00fateis, devido a obras.",
+                  "language": "pt-BR"
+                },
+                {
+                  "text": "L'arr\u00eat en partance des lignes 77 & 96 \u00e0 Massachusetts Ave @ Wendell St est d\u00e9plac\u00e9 d'environ 100 pieds vers le sud, de 7 h \u00e0 16 h en semaine, en raison de travaux.",
+                  "language": "fr-FR"
+                },
+                {
+                  "text": "Ar\u00e8 derape Route 77 & 96 nan Massachusetts Ave @ Wendell St deplase apepr\u00e8 100 pye nan sid, soti 7 AM - 4 PM jou lasem\u00e8n, ak\u00f2z konstriksyon.",
+                  "language": "ht-HT"
+                },
+                {
+                  "text": "\u53d7\u5efa\u7b51\u65bd\u5de5\u5f71\u54cd\uff0c\u5de5\u4f5c\u65e5\u4e0a\u5348 7 \u70b9\u81f3\u4e0b\u5348 4 \u70b9\uff0cRoute 77 & 96 \u51fa\u7ad9\u7ad9\u70b9 Massachusetts Ave @ Wendell St \u5411\u5357\u79fb\u52a8\u7ea6 100 \u82f1\u5c3a\u3002",
+                  "language": "zh-CN"
+                },
+                {
+                  "text": "\u0110i\u1ec3m d\u1eebng h\u01b0\u1edbng \u0111i ra ngo\u1ea1i th\u00e0nh c\u1ee7a Tuy\u1ebfn 77 & 96 t\u1ea1i Massachusetts Ave @ Wendell St d\u1eddi v\u1ec1 ph\u00eda nam kho\u1ea3ng 100 feet, t\u1eeb 7 gi\u1edd s\u00e1ng \u0111\u1ebfn 4 gi\u1edd chi\u1ec1u c\u00e1c ng\u00e0y trong tu\u1ea7n, do \u0111\u1ed9ng thi c\u00f4ng.",
+                  "language": "vi-VN"
+                },
+                {
+                  "text": "\u53d7\u5efa\u7bc9\u65bd\u5de5\u5f71\u97ff\uff0c\u5e73\u65e5\u4e0a\u5348 7 \u6642\u81f3\u4e0b\u5348 4 \u6642\uff0c77 \u865f\u8207 96 \u865f\u8def\u7dda\u4f4d\u65bc Massachusetts Ave @ Wendell St \u7684\u51fa\u7ad9\u505c\u9760\u7ad9\u5c07\u5411\u5357\u79fb\u52d5\u7d04 100 \u82f1\u5c3a\u3002",
+                  "language": "zh-TW"
+                }
+              ]
+            },
+            "severity_level": "INFO",
+            "cause_detail": {
+              "translation": [
+                {
+                  "text": "UNKNOWN_CAUSE",
+                  "language": "en"
+                }
+              ]
+            },
+            "effect_detail": {
+              "translation": [
+                {
+                  "text": "STOP_MOVE",
+                  "language": "en"
+                }
+              ]
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "path": "data/raw/gtfs-1e772c4a810fc9578ad33b10c069a9a6651e3c2803661d69702ed9c65d6a9f28.pb",
+    "sha256": "1e772c4a810fc9578ad33b10c069a9a6651e3c2803661d69702ed9c65d6a9f28",
+    "kind": "saved_source_observation",
+    "family": "GTFS",
+    "header": {
+      "gtfs_realtime_version": "2.0",
+      "incrementality": "FULL_DATASET",
+      "timestamp": "1789953211"
+    },
+    "entity_count": 106,
+    "selected_entities": [
+      {
+        "index": 91,
+        "entity": {
+          "id": "1033798",
+          "alert": {
+            "active_period": [
+              {
+                "start": "1789901521",
+                "end": "1789960410"
+              }
+            ],
+            "informed_entity": [
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "FB-0109-01",
+                "direction_id": 0
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "FB-0118-01",
+                "direction_id": 0
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "FB-0125-01",
+                "direction_id": 0
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "FB-0143-01",
+                "direction_id": 0
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "FB-0148-01",
+                "direction_id": 0
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "place-FB-0109",
+                "direction_id": 0
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "place-FB-0118",
+                "direction_id": 0
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "place-FB-0125",
+                "direction_id": 0
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "place-FB-0143",
+                "direction_id": 0
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "place-FB-0148",
+                "direction_id": 0
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "FB-0109-02",
+                "direction_id": 1
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "FB-0118-02",
+                "direction_id": 1
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "FB-0125-02",
+                "direction_id": 1
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "FB-0143-02",
+                "direction_id": 1
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "FB-0148-02",
+                "direction_id": 1
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "place-FB-0109",
+                "direction_id": 1
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "place-FB-0118",
+                "direction_id": 1
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "place-FB-0125",
+                "direction_id": 1
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "place-FB-0143",
+                "direction_id": 1
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "place-FB-0148",
+                "direction_id": 1
+              }
+            ],
+            "cause": "UNKNOWN_CAUSE",
+            "effect": "OTHER_EFFECT",
+            "header_text": {
+              "translation": [
+                {
+                  "text": "Please board  all Franklin Line trains  on the inbound  platform (Track  2) at Endicott through Norwood Central today.",
+                  "language": "en"
+                },
+                {
+                  "text": "Aborde todos los trenes de la l\u00ednea Franklin en el and\u00e9n de entrada a la ciudad (v\u00eda 2) en Endicott y Norwood Central hoy.",
+                  "language": "es-419"
+                },
+                {
+                  "text": "Embarque em todos os trens da Franklin Line na plataforma sentido centro (Via 2) em Endicott at\u00e9 Norwood Central hoje.",
+                  "language": "pt-BR"
+                },
+                {
+                  "text": "Veuillez monter \u00e0 bord de tous les trains de la ligne Franklin sur le quai \u00e0 l\u2019arriv\u00e9e (voie 2) \u00e0 Endicott et Norwood Central aujourd\u2019hui.",
+                  "language": "fr-FR"
+                },
+                {
+                  "text": "Tanpri moun ap monte tout tren Haverhill Line yo sou platf\u00f2m derape a (Track 1) nan Wyoming Hill, Melrose/Cedar Park, ak Melrose Highlands jiskaske yo bay l\u00f2t avi jodi a",
+                  "language": "ht-HT"
+                },
+                {
+                  "text": "\u8bf7\u4e8e\u4eca\u65e5\u5728 Endicott \u81f3 Norwood Central \u7684\u8fdb\u7ad9\u7ad9\u53f0\uff082 \u53f7\u8f68\u9053\uff09\u4e0a\u8f66\u6240\u6709 Franklin \u7ebf\u5217\u8f66\u3002",
+                  "language": "zh-CN"
+                },
+                {
+                  "text": "Vui l\u00f2ng l\u00ean xe t\u1ea5t c\u1ea3 c\u00e1c \u0111o\u00e0n t\u00e0u Tuy\u1ebfn Franklin tr\u00ean s\u00e2n ga h\u01b0\u1edbng \u0111i v\u00e0o trung t\u00e2m (\u0110\u01b0\u1eddng ray 2) t\u1ea1i Endicott qua Norwood Central h\u00f4m nay.",
+                  "language": "vi-VN"
+                },
+                {
+                  "text": "\u8acb\u65bc\u4eca\u65e5\u5728 Endicott \u81f3 Norwood Central \u6cbf\u7dda\u5404\u7ad9\u7684\u9032\u7ad9\u6708\u81fa\uff08\u7b2c 2 \u8ecc\u9053\uff09\u4e0a\u8eca\u6240\u6709 Franklin Line \u5217\u8eca\u3002",
+                  "language": "zh-TW"
+                }
+              ]
+            },
+            "description_text": {
+              "translation": [
+                {
+                  "text": "Affected stations:\r\nEndicott\r\nDedham Corporate Center\r\nIslington\r\nNorwood Depot\r\nNorwood Central",
+                  "language": "en"
+                },
+                {
+                  "text": "Estaci\u00f3n afectada:\nEndicott\r\nDedham Corporate Center\r\nIslington\r\nNorwood Depot\r\nNorwood Central",
+                  "language": "es-419"
+                },
+                {
+                  "text": "Esta\u00e7\u00e3o afetada:\r\nEndicott\r\nDedham Corporate Center\r\nIslington\r\nNorwood Depot\r\nNorwood Central",
+                  "language": "pt-BR"
+                },
+                {
+                  "text": "Station concern\u00e9e :\r\nEndicott\r\nDedham Corporate Center\r\nIslington\r\nNorwood Depot\r\nNorwood Central",
+                  "language": "fr-FR"
+                },
+                {
+                  "text": "Estasyon ki afekte:\r\nEndicott\r\nDedham Corporate Center\r\nIslington\r\nNorwood Depot\r\nNorwood Central",
+                  "language": "ht-HT"
+                },
+                {
+                  "text": "\u53d7\u5f71\u54cd\u7684\u8f66\u7ad9\uff1a\r\n Endicott\r\n Dedham Corporate Center\r\n Islington\r\n Norwood Depot\r\n Norwood Central",
+                  "language": "zh-CN"
+                },
+                {
+                  "text": "B\u1ecb \u1ea3nh h\u01b0\u1edfng b\u1edfi Nh\u00e0 ga:\r\nEndicott\r\nDedham Corporate Center\r\nIslington\r\nNorwood Depot\r\nNorwood Central",
+                  "language": "vi-VN"
+                },
+                {
+                  "text": "\u53d7\u5f71\u97ff\u8eca\u7ad9\uff1a\r\nEndicott\r\nDedham Corporate Center\r\nIslington\r\nNorwood Depot\r\nNorwood Central",
+                  "language": "zh-TW"
+                }
+              ]
+            },
+            "severity_level": "SEVERE",
+            "cause_detail": {
+              "translation": [
+                {
+                  "text": "UNKNOWN_CAUSE",
+                  "language": "en"
+                }
+              ]
+            },
+            "effect_detail": {
+              "translation": [
+                {
+                  "text": "TRACK_CHANGE",
+                  "language": "en"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "index": 102,
+        "entity": {
+          "id": "1033868",
+          "alert": {
+            "informed_entity": [
+              {
+                "agency_id": "1",
+                "route_id": "34E",
+                "route_type": 3
+              }
+            ],
+            "cause": "OTHER_CAUSE",
+            "effect": "OTHER_EFFECT",
+            "header_text": {
+              "translation": [
+                {
+                  "text": "Route 34E is experiencing delays of about 20 minutes due to traffic.",
+                  "language": "en"
+                },
+                {
+                  "text": "La Ruta 34E est\u00e1 sufriendo demoras de unos 20 minutos debido al tr\u00e1nsito.",
+                  "language": "es-419"
+                },
+                {
+                  "text": "A Rota 34E est\u00e1 com atrasos de cerca de 20 minutos devido ao tr\u00e2nsito.",
+                  "language": "pt-BR"
+                },
+                {
+                  "text": "La route 34E conna\u00eet des retards d'environ 20 minutes en raison du trafic.",
+                  "language": "fr-FR"
+                },
+                {
+                  "text": "Wout 34E a ap f\u00e8 fas ak reta apepr\u00e8 20 minit ak\u00f2z trafik.",
+                  "language": "ht-HT"
+                },
+                {
+                  "text": "\u7531\u4e8e\u4ea4\u901a\u539f\u56e0\uff0c34E\u53f7\u516c\u8def\u5ef6\u8bef\u4e86\u5927\u7ea620\u5206\u949f\u3002",
+                  "language": "zh-CN"
+                },
+                {
+                  "text": "Tuy\u1ebfn 34E \u0111ang g\u1eb7p s\u1ef1 tr\u1ec5 chuy\u1ebfn kho\u1ea3ng 20 ph\u00fat do giao th\u00f4ng.",
+                  "language": "vi-VN"
+                },
+                {
+                  "text": "34E \u865f\u7dda\u56e0\u4ea4\u901a\u800c\u9047\u5230\u7d04 20 \u5206\u9418\u7684\u5ef6\u8aa4\u3002",
+                  "language": "zh-TW"
+                }
+              ]
+            },
+            "severity_level": "WARNING",
+            "cause_detail": {
+              "translation": [
+                {
+                  "text": "TRAFFIC",
+                  "language": "en"
+                }
+              ]
+            },
+            "effect_detail": {
+              "translation": [
+                {
+                  "text": "DELAY",
+                  "language": "en"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "index": 103,
+        "entity": {
+          "id": "1033875",
+          "alert": {
+            "informed_entity": [
+              {
+                "agency_id": "1",
+                "route_id": "8",
+                "route_type": 3
+              }
+            ],
+            "cause": "OTHER_CAUSE",
+            "effect": "OTHER_EFFECT",
+            "header_text": {
+              "translation": [
+                {
+                  "text": "Route 8 is experiencing delays of about 20 minutes due to traffic.",
+                  "language": "en"
+                },
+                {
+                  "text": "La Ruta 8 est\u00e1 sufriendo Demoras de unos 20 minutos debido al Tr\u00e1nsito.",
+                  "language": "es-419"
+                },
+                {
+                  "text": "A Rota 8 est\u00e1 com atrasos de cerca de 20 minutos devido ao tr\u00e2nsito.",
+                  "language": "pt-BR"
+                },
+                {
+                  "text": "La route 8 subit des retards d'environ 20 minutes en raison du trafic.",
+                  "language": "fr-FR"
+                },
+                {
+                  "text": "Wout 8 la ap f\u00e8 fas ak reta apepr\u00e8 20 minit ak\u00f2z trafik.",
+                  "language": "ht-HT"
+                },
+                {
+                  "text": "\u7531\u4e8e\u4ea4\u901a\u539f\u56e0\uff0c8\u53f7\u516c\u8def\u51fa\u73b0\u4e86\u5927\u7ea620\u5206\u949f\u7684\u5ef6\u8bef\u3002",
+                  "language": "zh-CN"
+                },
+                {
+                  "text": "Tuy\u1ebfn \u0111\u01b0\u1eddng 8 \u0111ang g\u1eb7p s\u1ef1 tr\u1ec5 chuy\u1ebfn kho\u1ea3ng 20 ph\u00fat do giao th\u00f4ng.",
+                  "language": "vi-VN"
+                },
+                {
+                  "text": "8 \u865f\u5e79\u7dda\u56e0\u4ea4\u901a\u800c\u9047\u5230\u7d04 20 \u5206\u9418\u7684\u5ef6\u8aa4\u3002",
+                  "language": "zh-TW"
+                }
+              ]
+            },
+            "severity_level": "WARNING",
+            "cause_detail": {
+              "translation": [
+                {
+                  "text": "TRAFFIC",
+                  "language": "en"
+                }
+              ]
+            },
+            "effect_detail": {
+              "translation": [
+                {
+                  "text": "DELAY",
+                  "language": "en"
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "index": 104,
+        "entity": {
+          "id": "1033877",
+          "alert": {
+            "informed_entity": [
+              {
+                "agency_id": "1",
+                "route_id": "62",
+                "route_type": 3
+              }
+            ],
+            "cause": "OTHER_CAUSE",
+            "effect": "OTHER_EFFECT",
+            "header_text": {
+              "translation": [
+                {
+                  "text": "Route 62 is experiencing delays of about 20 minutes due to traffic.",
+                  "language": "en"
+                },
+                {
+                  "text": "La Ruta 62 est\u00e1 sufriendo retrasos de unos 20 minutos debido al tr\u00e1fico.",
+                  "language": "es-419"
+                },
+                {
+                  "text": "A Rota 62 est\u00e1 com atrasos de cerca de 20 minutos devido ao tr\u00e2nsito.",
+                  "language": "pt-BR"
+                },
+                {
+                  "text": "La route 62 conna\u00eet des retards d'environ 20 minutes en raison du trafic.",
+                  "language": "fr-FR"
+                },
+                {
+                  "text": "Wout 62 a ap f\u00e8 fas ak reta apepr\u00e8 20 minit ak\u00f2z trafik.",
+                  "language": "ht-HT"
+                },
+                {
+                  "text": "\u7531\u4e8e\u4ea4\u901a\u539f\u56e0\uff0c62\u53f7\u516c\u8def\u5ef6\u8bef\u4e86\u5927\u7ea620\u5206\u949f\u3002",
+                  "language": "zh-CN"
+                },
+                {
+                  "text": "Tuy\u1ebfn 62 \u0111ang g\u1eb7p t\u00ecnh tr\u1ea1ng tr\u1ec5 chuy\u1ebfn kho\u1ea3ng 20 ph\u00fat do giao th\u00f4ng.",
+                  "language": "vi-VN"
+                },
+                {
+                  "text": "62 \u865f\u5e79\u7dda\u56e0\u4ea4\u901a\u800c\u9047\u5230\u7d04 20 \u5206\u9418\u7684\u5ef6\u8aa4\u3002",
+                  "language": "zh-TW"
+                }
+              ]
+            },
+            "severity_level": "WARNING",
+            "cause_detail": {
+              "translation": [
+                {
+                  "text": "TRAFFIC",
+                  "language": "en"
+                }
+              ]
+            },
+            "effect_detail": {
+              "translation": [
+                {
+                  "text": "DELAY",
+                  "language": "en"
+                }
+              ]
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "path": "data/raw/gtfs-c1cd4adc28a55568cba978cdb61cd1b317c4f9598d63489d709ab6724b3915ec.pb",
+    "sha256": "c1cd4adc28a55568cba978cdb61cd1b317c4f9598d63489d709ab6724b3915ec",
+    "kind": "saved_source_observation",
+    "family": "GTFS",
+    "header": {
+      "gtfs_realtime_version": "2.0",
+      "incrementality": "FULL_DATASET",
+      "timestamp": "1789953571"
+    },
+    "entity_count": 101,
+    "selected_entities": [
+      {
+        "index": 91,
+        "entity": {
+          "id": "1033798",
+          "alert": {
+            "active_period": [
+              {
+                "start": "1789901521",
+                "end": "1789960771"
+              }
+            ],
+            "informed_entity": [
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "FB-0109-01",
+                "direction_id": 0
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "FB-0118-01",
+                "direction_id": 0
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "FB-0125-01",
+                "direction_id": 0
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "FB-0143-01",
+                "direction_id": 0
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "FB-0148-01",
+                "direction_id": 0
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "place-FB-0109",
+                "direction_id": 0
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "place-FB-0118",
+                "direction_id": 0
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "place-FB-0125",
+                "direction_id": 0
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "place-FB-0143",
+                "direction_id": 0
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "place-FB-0148",
+                "direction_id": 0
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "FB-0109-02",
+                "direction_id": 1
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "FB-0118-02",
+                "direction_id": 1
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "FB-0125-02",
+                "direction_id": 1
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "FB-0143-02",
+                "direction_id": 1
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "FB-0148-02",
+                "direction_id": 1
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "place-FB-0109",
+                "direction_id": 1
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "place-FB-0118",
+                "direction_id": 1
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "place-FB-0125",
+                "direction_id": 1
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "place-FB-0143",
+                "direction_id": 1
+              },
+              {
+                "agency_id": "1",
+                "route_id": "CR-Franklin",
+                "route_type": 2,
+                "stop_id": "place-FB-0148",
+                "direction_id": 1
+              }
+            ],
+            "cause": "UNKNOWN_CAUSE",
+            "effect": "OTHER_EFFECT",
+            "header_text": {
+              "translation": [
+                {
+                  "text": "Please board  all Franklin Line trains  on the inbound  platform (Track  2) at Endicott through Norwood Central today.",
+                  "language": "en"
+                },
+                {
+                  "text": "Aborde todos los trenes de la l\u00ednea Franklin en el and\u00e9n de entrada a la ciudad (v\u00eda 2) en Endicott y Norwood Central hoy.",
+                  "language": "es-419"
+                },
+                {
+                  "text": "Embarque em todos os trens da Franklin Line na plataforma sentido centro (Via 2) em Endicott at\u00e9 Norwood Central hoje.",
+                  "language": "pt-BR"
+                },
+                {
+                  "text": "Veuillez monter \u00e0 bord de tous les trains de la ligne Franklin sur le quai \u00e0 l\u2019arriv\u00e9e (voie 2) \u00e0 Endicott et Norwood Central aujourd\u2019hui.",
+                  "language": "fr-FR"
+                },
+                {
+                  "text": "Tanpri moun ap monte tout tren Haverhill Line yo sou platf\u00f2m derape a (Track 1) nan Wyoming Hill, Melrose/Cedar Park, ak Melrose Highlands jiskaske yo bay l\u00f2t avi jodi a",
+                  "language": "ht-HT"
+                },
+                {
+                  "text": "\u8bf7\u4e8e\u4eca\u65e5\u5728 Endicott \u81f3 Norwood Central \u7684\u8fdb\u7ad9\u7ad9\u53f0\uff082 \u53f7\u8f68\u9053\uff09\u4e0a\u8f66\u6240\u6709 Franklin \u7ebf\u5217\u8f66\u3002",
+                  "language": "zh-CN"
+                },
+                {
+                  "text": "Vui l\u00f2ng l\u00ean xe t\u1ea5t c\u1ea3 c\u00e1c \u0111o\u00e0n t\u00e0u Tuy\u1ebfn Franklin tr\u00ean s\u00e2n ga h\u01b0\u1edbng \u0111i v\u00e0o trung t\u00e2m (\u0110\u01b0\u1eddng ray 2) t\u1ea1i Endicott qua Norwood Central h\u00f4m nay.",
+                  "language": "vi-VN"
+                },
+                {
+                  "text": "\u8acb\u65bc\u4eca\u65e5\u5728 Endicott \u81f3 Norwood Central \u6cbf\u7dda\u5404\u7ad9\u7684\u9032\u7ad9\u6708\u81fa\uff08\u7b2c 2 \u8ecc\u9053\uff09\u4e0a\u8eca\u6240\u6709 Franklin Line \u5217\u8eca\u3002",
+                  "language": "zh-TW"
+                }
+              ]
+            },
+            "description_text": {
+              "translation": [
+                {
+                  "text": "Affected stations:\r\nEndicott\r\nDedham Corporate Center\r\nIslington\r\nNorwood Depot\r\nNorwood Central",
+                  "language": "en"
+                },
+                {
+                  "text": "Estaci\u00f3n afectada:\nEndicott\r\nDedham Corporate Center\r\nIslington\r\nNorwood Depot\r\nNorwood Central",
+                  "language": "es-419"
+                },
+                {
+                  "text": "Esta\u00e7\u00e3o afetada:\r\nEndicott\r\nDedham Corporate Center\r\nIslington\r\nNorwood Depot\r\nNorwood Central",
+                  "language": "pt-BR"
+                },
+                {
+                  "text": "Station concern\u00e9e :\r\nEndicott\r\nDedham Corporate Center\r\nIslington\r\nNorwood Depot\r\nNorwood Central",
+                  "language": "fr-FR"
+                },
+                {
+                  "text": "Estasyon ki afekte:\r\nEndicott\r\nDedham Corporate Center\r\nIslington\r\nNorwood Depot\r\nNorwood Central",
+                  "language": "ht-HT"
+                },
+                {
+                  "text": "\u53d7\u5f71\u54cd\u7684\u8f66\u7ad9\uff1a\r\n Endicott\r\n Dedham Corporate Center\r\n Islington\r\n Norwood Depot\r\n Norwood Central",
+                  "language": "zh-CN"
+                },
+                {
+                  "text": "B\u1ecb \u1ea3nh h\u01b0\u1edfng b\u1edfi Nh\u00e0 ga:\r\nEndicott\r\nDedham Corporate Center\r\nIslington\r\nNorwood Depot\r\nNorwood Central",
+                  "language": "vi-VN"
+                },
+                {
+                  "text": "\u53d7\u5f71\u97ff\u8eca\u7ad9\uff1a\r\nEndicott\r\nDedham Corporate Center\r\nIslington\r\nNorwood Depot\r\nNorwood Central",
+                  "language": "zh-TW"
+                }
+              ]
+            },
+            "severity_level": "SEVERE",
+            "cause_detail": {
+              "translation": [
+                {
+                  "text": "UNKNOWN_CAUSE",
+                  "language": "en"
+                }
+              ]
+            },
+            "effect_detail": {
+              "translation": [
+                {
+                  "text": "TRACK_CHANGE",
+                  "language": "en"
+                }
+              ]
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "path": "data/raw/wzdx-1895a26f9a9ee3ca7bdecb54c534ffff3809ac2cd881005540e404e8893c8c22.json",
+    "sha256": "1895a26f9a9ee3ca7bdecb54c534ffff3809ac2cd881005540e404e8893c8c22",
+    "kind": "saved_source_observation",
+    "family": "WZDX",
+    "feed_info": {
+      "publisher": "Iowa DOT",
+      "version": "4.0",
+      "data_sources": [
+        {
+          "data_source_id": "IowaDOT-WZDx",
+          "organization_name": "Iowa DOT"
+        }
+      ],
+      "update_date": "2026-09-22T16:24:06Z"
+    },
+    "feature_count": 1066,
+    "selected_features": [
+      {
+        "index": 0,
+        "feature": {
+          "id": "OpenTMS-Event23300644083",
+          "type": "Feature",
+          "properties": {
+            "core_details": {
+              "event_type": "work-zone",
+              "data_source_id": "IowaDOT-WZDx",
+              "road_names": [
+                "RAMP: US-67N TO I-74"
+              ],
+              "direction": "eastbound",
+              "description": "At Entrance ramp from State Street E. Entrance ramp closed because of a major event. Starting September 27, 2026 at 6:00AM CDT until September 27, 2026 at about 9:00AM CDT. Full schedule below: \u2022 September 27, 6:00AM - September 27, 9:00AM",
+              "update_date": "2026-06-22T13:49:29Z"
+            },
+            "start_date": "2026-09-27T11:00:00Z",
+            "end_date": "2026-09-27T14:00:00Z",
+            "start_date_accuracy": "estimated",
+            "end_date_accuracy": "estimated",
+            "beginning_accuracy": "estimated",
+            "ending_accuracy": "estimated",
+            "beginning_cross_street": "RAMP: US-67N TO I-74E",
+            "ending_cross_street": "RAMP: US-67N TO I-74E",
+            "beginning_milepost": 0.0,
+            "ending_milepost": 0.26,
+            "vehicle_impact": "some-lanes-closed",
+            "types_of_work": [],
+            "lanes": [
+              {
+                "order": 1,
+                "type": "shoulder",
+                "status": "closed"
+              },
+              {
+                "order": 2,
+                "type": "general",
+                "status": "closed"
+              },
+              {
+                "order": 3,
+                "type": "general",
+                "status": "closed"
+              },
+              {
+                "order": 4,
+                "type": "shoulder",
+                "status": "open"
+              }
+            ],
+            "location_method": "unknown"
+          },
+          "geometry": {
+            "type": "MultiPoint",
+            "coordinates": [
+              [
+                -90.513967,
+                41.526183
+              ],
+              [
+                -90.512663,
+                41.522545
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "path": "data/raw/wzdx-7727ca17e1b3e5d0284bc0ddb5fbac64898bd064eda412224e478bc0af476719.json",
+    "sha256": "7727ca17e1b3e5d0284bc0ddb5fbac64898bd064eda412224e478bc0af476719",
+    "kind": "saved_source_observation",
+    "family": "WZDX",
+    "feed_info": {
+      "publisher": "Iowa DOT",
+      "version": "4.0",
+      "data_sources": [
+        {
+          "data_source_id": "IowaDOT-WZDx",
+          "organization_name": "Iowa DOT"
+        }
+      ],
+      "update_date": "2026-09-22T03:12:28Z"
+    },
+    "feature_count": 1047,
+    "selected_features": [
+      {
+        "index": 28,
+        "feature": {
+          "id": "OpenTMS-Event16677332336-1",
+          "type": "Feature",
+          "properties": {
+            "core_details": {
+              "event_type": "work-zone",
+              "data_source_id": "IowaDOT-WZDx",
+              "road_names": [
+                "I-80"
+              ],
+              "direction": "eastbound",
+              "description": "Between I-35 (Clive) and Exit 127: IA 141 (Urbandale). Night time construction work. Intermittent lane closure. From 9:00PM CDT to 5:00AM CDT on Sunday, Monday, Tuesday, Wednesday and Thursday. Starting today at 9:00PM CDT until December 31, 2026 at about 5:00AM CDT. Comment: Grimes RCE (800-251-2707) - Polk County",
+              "update_date": "2026-06-12T05:14:17Z"
+            },
+            "start_date": "2026-09-22T02:00:00Z",
+            "end_date": "2026-09-22T11:00:00Z",
+            "start_date_accuracy": "estimated",
+            "end_date_accuracy": "estimated",
+            "beginning_accuracy": "estimated",
+            "ending_accuracy": "estimated",
+            "beginning_cross_street": "80E-124.3",
+            "ending_cross_street": "80E-127",
+            "beginning_milepost": 124.3,
+            "ending_milepost": 127.0,
+            "vehicle_impact": "all-lanes-open",
+            "types_of_work": [
+              {
+                "type_name": "surface-work"
+              }
+            ],
+            "lanes": [
+              {
+                "order": 1,
+                "type": "shoulder",
+                "status": "open"
+              },
+              {
+                "order": 2,
+                "type": "general",
+                "status": "open"
+              },
+              {
+                "order": 3,
+                "type": "general",
+                "status": "open"
+              },
+              {
+                "order": 4,
+                "type": "general",
+                "status": "open"
+              },
+              {
+                "order": 5,
+                "type": "general",
+                "status": "open"
+              },
+              {
+                "order": 6,
+                "type": "shoulder",
+                "status": "open"
+              }
+            ],
+            "location_method": "unknown"
+          },
+          "geometry": {
+            "type": "MultiPoint",
+            "coordinates": [
+              [
+                -93.776735,
+                41.603576
+              ],
+              [
+                -93.776897,
+                41.642469
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "path": "data/raw/wzdx-901d073b2ba2526be1c4094c1e91e7c856f6191f302eaa7f87bfb983968fff4e.json",
+    "sha256": "901d073b2ba2526be1c4094c1e91e7c856f6191f302eaa7f87bfb983968fff4e",
+    "kind": "saved_source_observation",
+    "family": "WZDX",
+    "feed_info": {
+      "publisher": "Iowa DOT",
+      "version": "4.0",
+      "data_sources": [
+        {
+          "data_source_id": "IowaDOT-WZDx",
+          "organization_name": "Iowa DOT"
+        }
+      ],
+      "update_date": "2026-09-21T01:20:28Z"
+    },
+    "feature_count": 1024,
+    "selected_features": [
+      {
+        "index": 103,
+        "feature": {
+          "id": "OpenTMS-Event16677332336-1",
+          "type": "Feature",
+          "properties": {
+            "core_details": {
+              "event_type": "work-zone",
+              "data_source_id": "IowaDOT-WZDx",
+              "road_names": [
+                "I-80"
+              ],
+              "direction": "eastbound",
+              "description": "Between I-35 (Clive) and Exit 127: IA 141 (Urbandale). Night time construction work. Intermittent lane closure. From 9:00PM CDT to 5:00AM CDT on Sunday, Monday, Tuesday, Wednesday and Thursday. Starting today at 9:00PM CDT until December 31, 2026 at about 5:00AM CDT. Comment: Grimes RCE (800-251-2707) - Polk County",
+              "update_date": "2026-06-12T05:14:17Z"
+            },
+            "start_date": "2026-09-21T02:00:00Z",
+            "end_date": "2026-09-21T11:00:00Z",
+            "start_date_accuracy": "estimated",
+            "end_date_accuracy": "estimated",
+            "beginning_accuracy": "estimated",
+            "ending_accuracy": "estimated",
+            "beginning_cross_street": "80E-124.3",
+            "ending_cross_street": "80E-127",
+            "beginning_milepost": 124.3,
+            "ending_milepost": 127.0,
+            "vehicle_impact": "all-lanes-open",
+            "types_of_work": [
+              {
+                "type_name": "surface-work"
+              }
+            ],
+            "lanes": [
+              {
+                "order": 1,
+                "type": "shoulder",
+                "status": "open"
+              },
+              {
+                "order": 2,
+                "type": "general",
+                "status": "open"
+              },
+              {
+                "order": 3,
+                "type": "general",
+                "status": "open"
+              },
+              {
+                "order": 4,
+                "type": "general",
+                "status": "open"
+              },
+              {
+                "order": 5,
+                "type": "general",
+                "status": "open"
+              },
+              {
+                "order": 6,
+                "type": "shoulder",
+                "status": "open"
+              }
+            ],
+            "location_method": "unknown"
+          },
+          "geometry": {
+            "type": "MultiPoint",
+            "coordinates": [
+              [
+                -93.776735,
+                41.603576
+              ],
+              [
+                -93.776897,
+                41.642469
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "index": 688,
+        "feature": {
+          "id": "OpenTMS-Event22227250683-9",
+          "type": "Feature",
+          "properties": {
+            "core_details": {
+              "event_type": "work-zone",
+              "data_source_id": "IowaDOT-WZDx",
+              "road_names": [
+                "US-52"
+              ],
+              "direction": "northbound",
+              "description": "Between IA 3 (Luxemburg) and Garber Rd; County Rd C7X (near Guttenberg). Road construction work is in progress. A lane is closed intermittently. A pilot car is in operation. Look out for flaggers. From 7:00AM CDT to 6:00PM CDT on weekdays. Until October 1, 2026 at about 6:00PM CDT. Comment: Manchester RCE (800-262-5146) - Dubuque and Clayton Counties",
+              "update_date": "2026-09-11T16:28:26Z"
+            },
+            "start_date": "2026-10-01T12:00:00Z",
+            "end_date": "2026-10-01T23:00:00Z",
+            "start_date_accuracy": "estimated",
+            "end_date_accuracy": "estimated",
+            "beginning_accuracy": "estimated",
+            "ending_accuracy": "estimated",
+            "beginning_cross_street": "52N-73",
+            "ending_cross_street": "52N-85",
+            "beginning_milepost": 73.0,
+            "ending_milepost": 85.0,
+            "vehicle_impact": "all-lanes-open",
+            "types_of_work": [
+              {
+                "type_name": "surface-work"
+              }
+            ],
+            "lanes": [
+              {
+                "order": 1,
+                "type": "shoulder",
+                "status": "open"
+              },
+              {
+                "order": 2,
+                "type": "general",
+                "status": "open"
+              },
+              {
+                "order": 3,
+                "type": "shoulder",
+                "status": "open"
+              }
+            ],
+            "location_method": "unknown"
+          },
+          "geometry": {
+            "type": "MultiPoint",
+            "coordinates": [
+              [
+                -91.074225,
+                42.604364
+              ],
+              [
+                -91.099707,
+                42.767838
+              ]
+            ]
+          }
+        }
+      }
+    ]
+  }
+]

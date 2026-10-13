@@ -1,0 +1,143 @@
+{
+  "label_status": "model-produced silver annotations; not human gold",
+  "candidate_count": 15,
+  "runs": [
+    {
+      "annotator": "gpt-6-astra-medium-A",
+      "semantic_decision_counts": {
+        "PRESERVE": 7,
+        "APPLY": 6,
+        "DEFER": 2
+      }
+    },
+    {
+      "annotator": "gpt-6-astra-medium-B",
+      "semantic_decision_counts": {
+        "DEFER": 9,
+        "APPLY": 6
+      }
+    }
+  ],
+  "source_completeness": [
+    {
+      "candidate_index": 0,
+      "direct_references_complete": true,
+      "missing_direct_references": []
+    },
+    {
+      "candidate_index": 1,
+      "direct_references_complete": true,
+      "missing_direct_references": []
+    },
+    {
+      "candidate_index": 2,
+      "direct_references_complete": false,
+      "missing_direct_references": [
+        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.62b0e63d88e6832b5ac68059af81f9b2d8260e54.001.1,2026-09-21T09:46:00-05:00"
+      ]
+    },
+    {
+      "candidate_index": 3,
+      "direct_references_complete": true,
+      "missing_direct_references": []
+    },
+    {
+      "candidate_index": 4,
+      "direct_references_complete": true,
+      "missing_direct_references": []
+    },
+    {
+      "candidate_index": 5,
+      "direct_references_complete": true,
+      "missing_direct_references": []
+    },
+    {
+      "candidate_index": 6,
+      "direct_references_complete": true,
+      "missing_direct_references": []
+    },
+    {
+      "candidate_index": 7,
+      "direct_references_complete": true,
+      "missing_direct_references": []
+    },
+    {
+      "candidate_index": 8,
+      "direct_references_complete": true,
+      "missing_direct_references": []
+    },
+    {
+      "candidate_index": 9,
+      "direct_references_complete": true,
+      "missing_direct_references": []
+    },
+    {
+      "candidate_index": 10,
+      "direct_references_complete": true,
+      "missing_direct_references": []
+    },
+    {
+      "candidate_index": 11,
+      "direct_references_complete": true,
+      "missing_direct_references": []
+    },
+    {
+      "candidate_index": 12,
+      "direct_references_complete": false,
+      "missing_direct_references": [
+        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.71acef68e750c8547dad09860588c21c7c3f0f6f.001.1,2026-09-21T11:15:00-05:00"
+      ]
+    },
+    {
+      "candidate_index": 13,
+      "direct_references_complete": true,
+      "missing_direct_references": []
+    },
+    {
+      "candidate_index": 14,
+      "direct_references_complete": true,
+      "missing_direct_references": []
+    }
+  ],
+  "decision_agreement": {
+    "same": 8,
+    "total": 15,
+    "disagreements": [
+      {
+        "candidate_index": 0,
+        "first": "PRESERVE",
+        "second": "DEFER"
+      },
+      {
+        "candidate_index": 3,
+        "first": "PRESERVE",
+        "second": "DEFER"
+      },
+      {
+        "candidate_index": 4,
+        "first": "PRESERVE",
+        "second": "DEFER"
+      },
+      {
+        "candidate_index": 6,
+        "first": "PRESERVE",
+        "second": "DEFER"
+      },
+      {
+        "candidate_index": 7,
+        "first": "PRESERVE",
+        "second": "DEFER"
+      },
+      {
+        "candidate_index": 8,
+        "first": "PRESERVE",
+        "second": "DEFER"
+      },
+      {
+        "candidate_index": 13,
+        "first": "PRESERVE",
+        "second": "DEFER"
+      }
+    ]
+  }
+}

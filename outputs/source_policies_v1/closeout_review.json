@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "gate": "Step 1.6 bounded closeout",
+  "date_local": "2026-10-12",
+  "findings": [],
+  "policy_sha256": "c111cdeafa876fe132dcf2478c7231f867d135947e438a117ae49cc89ad97c10",
+  "checks": [
+    "Independently recomputed every protected_snapshot.json entry: 322 present, 317 unchanged, exactly five canonical documentation changes, no missing file.",
+    "Independently recomputed historical W6 manifest: 7/12 match, five mismatches exactly app.py, README.md, src/saferev/annotations.py, src/saferev/research_ui.py, tests/test_annotations.py. Each mismatched file matches current-run protected snapshot; differences predate this run. Submitted W6 docx matches historic digest.",
+    "Independent review installed bytes exactly equal reviewer draft, final policy digest unchanged. Verification/preservation JSON parse and agree with review and independently reproduced counts.",
+    "Inspected all five canonical documentation current changes/status. Worklog tracker and STATE agree 1.6 verified for definition only, next 1.7 pending in separate run. Requirements distinguish policy definition from future linking/integration. Architecture/decisions retain parser limits and execution boundary.",
+    "Older worklog immediate-next1.6 note and dated decision next1.6 note remain historical; appended 1.6 section supersedes them explicitly. Historical review/pilot/test limits remain retained; no accuracy/authentication/completeness or 1.7 completion claim introduced.",
+    "git diff --check returned success. No repository write or 1.7 work performed by reviewer."
+  ],
+  "limits": [
+    "Protected snapshot contains hashes rather than prior canonical text, so exact line-level preservation of all historical prose cannot independently be proved from that manifest. Available historic sections and append-only closeout script inspected; no history erasure detected.",
+    "No full software tests repeated for document-only closeout. Earlier 271-test results remain historical.",
+    "No current live/source/model collection, execution or authenticity/semantic-accuracy assessment."
+  ],
+  "canonical_file_sha256": {
+    "docs/PROJECT_REQUIREMENTS.md": "afedf88906007df1bf2e2dd5ba48313f6285c2cc94cbfc0c39af3b209f73259c",
+    "docs/PROJECT_WORKLOG.md": "0d1570c5e42063ea1cef40cc40bc875c3443cdd1bd1ddf8c7f864ab1d6ff3785",
+    "docs/project/ARCHITECTURE.md": "ceaad098703755c97eda049840ec1f7264b1f216d24c53965e37670b9965b8ac",
+    "docs/project/STATE.md": "1163b025767a035c7c010fb3bbb2c5b4abeaf75e004be355ddc2175fd65c5a2e",
+    "docs/project/DECISIONS.md": "599cb9c7aa30eadd17eccdeb6dfb8b961105419f11d4308377b54f646ea5a7a8"
+  },
+  "next_immediate_step": "Parent may finalize Step 1.6 report; Step 1.7 remains pending for a separate run."
+}

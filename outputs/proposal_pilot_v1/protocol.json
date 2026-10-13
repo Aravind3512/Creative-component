@@ -1,0 +1,127 @@
+{
+  "protocol_id": "headline-source-only-pilot-v1",
+  "frozen_local_date": "2026-10-09",
+  "timezone": "America/Chicago",
+  "step": "1.2",
+  "execution_enabled": false,
+  "allowed_proposer_files": [],
+  "allowed_proposer_tools": [],
+  "input_delivery": "exact rendered task inline, with no inherited conversation",
+  "input_file_sha256": {
+    "outputs/development_packet.json": "f965ef655089c8571ff135b15512b76668ae3fa8355def9ee9d8efda75f73252",
+    "outputs/proposal_pilot_v1/proposer_prompt.txt": "4cf2afdce2abdaaff8b789896fcc79f205872c787f90e1e1a1d08a628465d013",
+    "outputs/proposal_pilot_v1/proposal_schema.json": "bb9319ab613127815f3ba7bd52e327971f8f2ac3bfe83e9d6250ab6c839f6764"
+  },
+  "packet_canonical_sha256": "6708e4a05cd8ff06111de8153d707931d77c4f05b3268ac62d70dbf92f2bb4e4",
+  "schema_canonical_sha256": "33030f6d69650b7b263b6f863e64dd396bb633e1cdb3b4ba4f5198b670a012e5",
+  "task_utf8_sha256": "7f22f8838cdb8a07c0aad7f6a8562e5e5e24405ed6bd8b3813285d6e78503b52",
+  "task_utf8_bytes": 86959,
+  "target_indices": [
+    1,
+    5,
+    9,
+    10,
+    14
+  ],
+  "validation_runtime": {
+    "python": "3.14.3",
+    "pydantic": "2.13.5",
+    "pydantic_core": "2.46.5",
+    "httpx": "0.28.1"
+  },
+  "model_request": {
+    "interface": "collaboration.spawn_agent",
+    "model": "gpt-6-astra",
+    "reasoning_effort": "medium",
+    "fork_turns": "none",
+    "uncontrolled": [
+      "temperature",
+      "top_p",
+      "seed",
+      "model_snapshot",
+      "output_token_limit",
+      "inherited_system_tool_context"
+    ],
+    "provider_substitution_allowed": false
+  },
+  "retry_policy": {
+    "maximum_attempts": 2,
+    "maximum_transient_retries": 1,
+    "retry_only": "transport failure or transient service error before usable output",
+    "identical_task_and_settings": true,
+    "new_context_each_attempt": true,
+    "preserve_partial_output_and_errors": true,
+    "never_retry": [
+      "invalid JSON",
+      "structural rejection",
+      "missing targets",
+      "semantic disagreement",
+      "undesired decisions"
+    ],
+    "quota_or_persistent_unavailability": "blocked; checkpoint without substitution"
+  },
+  "output_policy": {
+    "attempt_directory_pattern": "outputs/proposal_pilot_v1/attempt_01 or attempt_02",
+    "raw_first": "Save exact returned text as raw_response.txt before any parsing.",
+    "no_overwrite": true,
+    "parse": "json.loads on raw text with duplicate-key rejection, then ProposalBatch validation; no repairs",
+    "structural_check": "saferev.proposal_dry_run.check_saved_proposals",
+    "record": [
+      "invocation.json",
+      "raw_response.txt",
+      "parse_report.json",
+      "structural_report.json",
+      "outcomes.json"
+    ],
+    "invocation_fields": [
+      "protocol_file_sha256",
+      "task_utf8_sha256",
+      "attempt_number",
+      "requested_model_settings",
+      "reported_model_metadata",
+      "agent_id",
+      "start_utc",
+      "end_utc",
+      "visible_tool_activity",
+      "isolation_observability",
+      "errors",
+      "retry_reason"
+    ],
+    "no_response": "Record invocation error and absent response; do not fabricate text.",
+    "failed_validation": "Record failure with no result; account for every target.",
+    "raw_preservation_failure": "Stop before parsing or retrying; report blocker.",
+    "tool_use_or_input_contamination": "Preserve attempt, flag protocol deviation; no retry.",
+    "unknown_tool_observability": "Record unverified isolation, never claim enforcement.",
+    "semantic_review": "Separate silver review in Step 1.4, never auto-execution."
+  },
+  "source_code_sha256": {
+    "src/saferev/__init__.py": "babb3bede13808b5ad99d599a9530d0c9dbf7c0850151536fa430a989d793871",
+    "src/saferev/agent_annotation_audit.py": "b05e1882761f8d282207716630cfc5651f502160de319b42c1bb843dfb6c9364",
+    "src/saferev/agent_annotation_v2.py": "03bc1d30efb6390be0dbe327106cced52852ccfa8be593babe896b0ce23d9326",
+    "src/saferev/agent_annotation_v2_audit.py": "a6f5ed4f97a6293b81d042d6e6de6880b43d369fe6bbb977e5a1d52933a17092",
+    "src/saferev/agent_annotation_v2_update_audit.py": "46da900cc3e9cc53825483552b6910233bd7e7b56b8894826610262c7df522b1",
+    "src/saferev/cap.py": "528e09a0f7e6ad7c47b6152f6bea72c50f7833d29738124f8c5a19db577550d1",
+    "src/saferev/chains.py": "3e2737898194b2795671fa33effe49537aca2b3547ae780815b09fbdc6f88f68",
+    "src/saferev/corpus_audit.py": "68f4b8c51d17dc558e9e85d74e45bdcaf7a0cf0ae7ed04dcf8e856aaec13e7fa",
+    "src/saferev/development_packet.py": "eeae93f752bb954a347e3e1c5f35f43676c8248623972862d2b623184e8b77ea",
+    "src/saferev/eval_split.py": "ed09c608aedf268fa12ee668e1be13719a60c85385dc316742a44000ef03f455",
+    "src/saferev/http.py": "b4473b7bc51ea135fe4a96233c0a4f883d481d957e4f4fb5a086dbbc9fd786a0",
+    "src/saferev/pilot_protocol.py": "bbb18d7edaa7b2b8ff2a30de19fee38efce32598a1130d272f5f31a0dabac456",
+    "src/saferev/proposal_dry_run.py": "5bcbb7a8c66ecd64df71f9ff2c83beecef85f41e738a66fd67de1715bdd20a8a",
+    "src/saferev/schemas.py": "d1a8099cb6ff30a014b7ba912f1960f15be4228e109501b6b38c36f71fae2cde",
+    "src/saferev/source_manifest.py": "b9a37f697fcf1f0a3fabd1aa2d47867aeff3a09d77fd0f53a2d24c1be5355458",
+    "src/saferev/storage.py": "bafe9c85b7dc7ac28871c7a2cbf2d61ce268ccca2a7c067d185b51ffbd496839"
+  },
+  "limits": [
+    "Previously inspected five-target, single-review-group development pilot.",
+    "Curated scope questions and missing older ancestry remain explicit.",
+    "Coordinator reconstruction reads source manifests and curated targets, not answers.",
+    "Proposer receives only the frozen prompt, source packet and proposal schema.",
+    "No-tool isolation is an instruction, not a filesystem/tool sandbox guarantee.",
+    "Same-family proposer and annotation models may share correlated errors.",
+    "Schema omits some Pydantic validators; prompt and pinned checker specify them.",
+    "Hashes detect drift against this freeze; they do not authenticate the source.",
+    "Model output is not guaranteed deterministic; deterministic inputs are reproducible.",
+    "This agent configuration does not select the final application runtime."
+  ]
+}

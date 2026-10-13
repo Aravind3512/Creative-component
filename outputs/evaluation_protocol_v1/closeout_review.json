@@ -1,0 +1,213 @@
+{
+  "date": "2026-10-12",
+  "status": "PASS",
+  "scope": "Step 1.7 final artifact/document closeout review only",
+  "protocol_sha256": "7b95ed701b37349b3a9b26ccf483a40a447c8939d5aea7a1d4504fdf1906ebde",
+  "freeze_sha256": "0ce08ac8857af167695a3f5094f9866be5ea3af2b5cb48afb5be93568e637292",
+  "checks": [
+    {
+      "id": "freeze:outputs/evaluation_protocol_v1/protocol.md",
+      "status": "PASS",
+      "detail": {
+        "path": "outputs/evaluation_protocol_v1/protocol.md",
+        "bytes": 51096,
+        "sha256": "7b95ed701b37349b3a9b26ccf483a40a447c8939d5aea7a1d4504fdf1906ebde"
+      }
+    },
+    {
+      "id": "freeze:outputs/source_policies_v1/README.md",
+      "status": "PASS",
+      "detail": {
+        "path": "outputs/source_policies_v1/README.md",
+        "bytes": 31241,
+        "sha256": "c111cdeafa876fe132dcf2478c7231f867d135947e438a117ae49cc89ad97c10"
+      }
+    },
+    {
+      "id": "freeze:src/saferev/claim_contract.py",
+      "status": "PASS",
+      "detail": {
+        "path": "src/saferev/claim_contract.py",
+        "bytes": 32340,
+        "sha256": "009eae996f495ef5e8c8560539381a0035f8ddbebcec3a592917970a417f3c73"
+      }
+    },
+    {
+      "id": "freeze:outputs/claim_contract_v1/README.md",
+      "status": "PASS",
+      "detail": {
+        "path": "outputs/claim_contract_v1/README.md",
+        "bytes": 8947,
+        "sha256": "b992e697c134260b42c55008c420d799479fba2abd484d085765af0fc70496af"
+      }
+    },
+    {
+      "id": "freeze:outputs/claim_contract_v1/claim_schema.json",
+      "status": "PASS",
+      "detail": {
+        "path": "outputs/claim_contract_v1/claim_schema.json",
+        "bytes": 8496,
+        "sha256": "3128e88261ae2f3b7317dd503d4993a4d3fd3dc55e7426f228670acc60f65bf8"
+      }
+    },
+    {
+      "id": "freeze:outputs/claim_contract_v1/assessment_schema.json",
+      "status": "PASS",
+      "detail": {
+        "path": "outputs/claim_contract_v1/assessment_schema.json",
+        "bytes": 17507,
+        "sha256": "7d558aaa95a6b71ed66c922aad6b410cea2385f52c8b2252033ab012ea7607e1"
+      }
+    },
+    {
+      "id": "review_binding",
+      "status": "PASS",
+      "detail": {
+        "actual": "f1669f44ff69c04a320a34e429c020a66dc6738d195475d86d5e6ff960eab133",
+        "expected": "f1669f44ff69c04a320a34e429c020a66dc6738d195475d86d5e6ff960eab133"
+      }
+    },
+    {
+      "id": "final_review_protocol",
+      "status": "PASS",
+      "detail": {
+        "status": "PASS",
+        "checks": 24
+      }
+    },
+    {
+      "id": "initial_FAIL_preserved",
+      "status": "PASS",
+      "detail": {
+        "status": "FAIL",
+        "sha256": "431c747f3a1aaf673047d681ac03d941993e134561b23effa67a5126cc0326a0"
+      }
+    },
+    {
+      "id": "freeze_execution_blocked",
+      "status": "PASS",
+      "detail": [
+        "Step2 collection/split cohort card",
+        "Steps2-3 scoped extraction/mapping/replay/method adapters",
+        "Step4 finalruntime provider/config/measurement/run card",
+        "future blinded silver reference role capacity/isolation"
+      ]
+    },
+    {
+      "id": "preservation_actual",
+      "status": "PASS",
+      "detail": {
+        "protected": 335,
+        "unchanged": 330,
+        "changed": [
+          "docs/PROJECT_REQUIREMENTS.md",
+          "docs/PROJECT_WORKLOG.md",
+          "docs/project/ARCHITECTURE.md",
+          "docs/project/STATE.md",
+          "docs/project/DECISIONS.md"
+        ],
+        "missing": []
+      }
+    },
+    {
+      "id": "preservation_receipt",
+      "status": "PASS",
+      "detail": {
+        "status": "PASS",
+        "protected_files": 335,
+        "unchanged": 330,
+        "changed": [
+          "docs/PROJECT_REQUIREMENTS.md",
+          "docs/PROJECT_WORKLOG.md",
+          "docs/project/ARCHITECTURE.md",
+          "docs/project/STATE.md",
+          "docs/project/DECISIONS.md"
+        ],
+        "all_original_source_tests_data_outputs_root_files_unchanged": true
+      }
+    },
+    {
+      "id": "submitted_W6_report",
+      "status": "PASS",
+      "detail": {
+        "path": "outputs/SafeRev_W6_Biweekly_Project_Progress_Update.docx",
+        "sha256": "f5ca71024a2864e7bd972c920716f9f7f2adb984a4284b0469165b22ba499b37"
+      }
+    },
+    {
+      "id": "state_next_gate",
+      "status": "PASS",
+      "detail": {
+        "verified": "1.1\u20131.7",
+        "pending": "1.8",
+        "execution": "unauthorized"
+      }
+    },
+    {
+      "id": "live_tracker_unique",
+      "status": "PASS",
+      "detail": {
+        "tracker": "docs/PROJECT_WORKLOG.md"
+      }
+    },
+    {
+      "id": "requirements_definition_only",
+      "status": "PASS",
+      "detail": {
+        "DATA_ANN_EVAL": "definition frozen, implementation/measurements pending"
+      }
+    },
+    {
+      "id": "architecture_actual_boundary",
+      "status": "PASS",
+      "detail": {
+        "implementation": "not final study"
+      }
+    },
+    {
+      "id": "decisions_boundary",
+      "status": "PASS",
+      "detail": {
+        "next": "1.8 only"
+      }
+    },
+    {
+      "id": "historical_entries_retained",
+      "status": "PASS",
+      "detail": {
+        "observed": "Prior 1.6 worklog entry and historical state checks retained; older full byte comparison not available."
+      }
+    },
+    {
+      "id": "no_duplicate_root_tracker",
+      "status": "PASS",
+      "detail": {
+        "canonical": "existing docs paths retained"
+      }
+    },
+    {
+      "id": "verification_limits",
+      "status": "PASS",
+      "detail": {
+        "status": "PASS",
+        "scope": "document definition only",
+        "independent_review": "independent_review.json",
+        "freeze_receipt": "freeze.json",
+        "worked_examples": "Eleven authored cases A-K; independent review records actual checks. Not actual predictions/results.",
+        "preflight": "FROZEN_INPUTS_VALID, original pilot task/protocol hashes preserved; no call/execution",
+        "diff_check": "PASS",
+        "not_run": "Fullpytest/Ruff/Mypy/UI smoke not repeated: no code/config/UI changes. No Word render before1.8.",
+        "preservation": "330/335 original files unchanged, five canonical edits",
+        "authored_checks_passed": 24
+      }
+    }
+  ],
+  "findings": [],
+  "limits": [
+    "Recomputed all 335 protected-file hashes; five expected canonical document changes only.",
+    "Historical entry retention inspected; entire prior canonical document bytes unavailable, so no full text-diff history certification.",
+    "Pilot preflight/diff-check recorded coordinator observations, not rerun here; no production code/UI change.",
+    "No real-data prediction scoring, source capture, claim execution, runtime choice or Step 1.8 execution.",
+    "Receipt is saved in /tmp; coordinator must install it as outputs/evaluation_protocol_v1/closeout_review.json before reporting that listed artifact present."
+  ]
+}

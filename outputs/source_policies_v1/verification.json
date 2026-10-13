@@ -1,0 +1,53 @@
+{
+  "date": "2026-10-12",
+  "gate": "1.6",
+  "status": "PASS",
+  "scope": "documents/specification only",
+  "example_checks": [
+    {
+      "path": "data/raw/gtfs-060c017470e4b74b59a5c93eeaa5129c55d35fdad3e3c649e901c043abf878d8.pb",
+      "sha256": "060c017470e4b74b59a5c93eeaa5129c55d35fdad3e3c649e901c043abf878d8",
+      "bound_in_policy": true
+    },
+    {
+      "path": "data/raw/gtfs-1e772c4a810fc9578ad33b10c069a9a6651e3c2803661d69702ed9c65d6a9f28.pb",
+      "sha256": "1e772c4a810fc9578ad33b10c069a9a6651e3c2803661d69702ed9c65d6a9f28",
+      "bound_in_policy": true
+    },
+    {
+      "path": "data/raw/gtfs-c1cd4adc28a55568cba978cdb61cd1b317c4f9598d63489d709ab6724b3915ec.pb",
+      "sha256": "c1cd4adc28a55568cba978cdb61cd1b317c4f9598d63489d709ab6724b3915ec",
+      "bound_in_policy": true
+    },
+    {
+      "path": "data/raw/wzdx-1895a26f9a9ee3ca7bdecb54c534ffff3809ac2cd881005540e404e8893c8c22.json",
+      "sha256": "1895a26f9a9ee3ca7bdecb54c534ffff3809ac2cd881005540e404e8893c8c22",
+      "bound_in_policy": true
+    },
+    {
+      "path": "data/raw/wzdx-7727ca17e1b3e5d0284bc0ddb5fbac64898bd064eda412224e478bc0af476719.json",
+      "sha256": "7727ca17e1b3e5d0284bc0ddb5fbac64898bd064eda412224e478bc0af476719",
+      "bound_in_policy": true
+    },
+    {
+      "path": "data/raw/wzdx-901d073b2ba2526be1c4094c1e91e7c856f6191f302eaa7f87bfb983968fff4e.json",
+      "sha256": "901d073b2ba2526be1c4094c1e91e7c856f6191f302eaa7f87bfb983968fff4e",
+      "bound_in_policy": true
+    },
+    {
+      "path": "data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.001.1-df087cdeb48e.xml",
+      "sha256": "df087cdeb48ecf44eb9b278462c02c9478a5d80375e5340b056c5b94c7485234",
+      "bound_in_policy": true
+    },
+    {
+      "path": "data/raw/ipaws-145bc420b5a8ab686e55250538d449b69544f75e9251e3b3cafdfb93ea4b59f1.xml",
+      "sha256": "145bc420b5a8ab686e55250538d449b69544f75e9251e3b3cafdfb93ea4b59f1",
+      "bound_in_policy": true
+    }
+  ],
+  "independent_review": "independent_review.json",
+  "pilot_preflight": "FROZEN_INPUTS_VALID; 86959 task bytes, original hashes unchanged; model_called=false, execution_enabled=false",
+  "diff_check": "git diff --check passed",
+  "full_pytest_ruff_mypy_smoke": "not repeated: no code/config/UI changes; 271-test baseline is historical 1.5 evidence",
+  "word_render": "not applicable; final Word export remains 1.8"
+}

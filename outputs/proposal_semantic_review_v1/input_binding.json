@@ -1,0 +1,17 @@
+{
+  "local_date": "2026-10-12",
+  "step": "1.4",
+  "inputs": {
+    "outputs/proposal_pilot_delivery_v2/attempt_01/raw_response.txt": "485697b2b8d430c353bc4d127ce5abbbb5309279b029ef2bd5928d1b20abf63c",
+    "outputs/development_packet.json": "f965ef655089c8571ff135b15512b76668ae3fa8355def9ee9d8efda75f73252",
+    "outputs/proposal_pilot_delivery_v2/protocol.json": "f2d0d13cb74b6135b13e14a7085daa6b1539cad12645b5e5e49ef7623fe24fa4",
+    "outputs/proposal_pilot_v1/proposer_prompt.txt": "4cf2afdce2abdaaff8b789896fcc79f205872c787f90e1e1a1d08a628465d013"
+  },
+  "reviewer": "/root/semantic_review_1_4",
+  "requested_model": "gpt-6.1-sol",
+  "requested_effort": "medium",
+  "fork_turns": "none",
+  "labels": "model-produced silver",
+  "prior_labels_supplied": false,
+  "real_execution_authorized": false
+}

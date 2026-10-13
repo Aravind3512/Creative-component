@@ -1,0 +1,177 @@
+{
+  "protocol_version": "headline-proposal-dry-run-v1",
+  "packet_sha256": "6708e4a05cd8ff06111de8153d707931d77c4f05b3268ac62d70dbf92f2bb4e4",
+  "producer": "gpt-6-astra medium source-only proposer",
+  "execution_enabled": false,
+  "claim_state_mutations_executed": false,
+  "model_called": false,
+  "limits": [
+    "Supplied proposals only; producer metadata is self-reported.",
+    "Exact scope metadata matching does not establish semantic scope correctness.",
+    "Quote/value presence does not establish that a value is a warning end time.",
+    "PRESERVE evidence rationale is recorded, not semantically verified.",
+    "No parsed dates, final-state result, independent accuracy, or complete-chain claim."
+  ],
+  "items": [
+    {
+      "proposal": {
+        "candidate_index": 1,
+        "claim_question": {
+          "domain": "flood warning",
+          "entity": "Iowa River at Wapello",
+          "predicate": "headline-stated warning end time",
+          "geography": "Louisa County, Iowa",
+          "valid_time": "as reported at the child alert's issue time",
+          "claim_id": null
+        },
+        "decision": "APPLY",
+        "reason": "Both records identify Iowa River at Wapello in Louisa County in their description and area context. Their headlines explicitly move the warning end from September 25 afternoon to September 26 morning. The direct parent is supplied; its older predecessor is missing. This supports only the bounded parent/child change, not a complete or authenticated chain.",
+        "old_value": "September 25 at 1:00PM CDT",
+        "new_value": "September 26 at 9:00AM CDT",
+        "parent_evidence": {
+          "field": "alert/info[1]/headline[1]",
+          "quote": "Flood Warning issued September 21 at 8:54PM CDT until September 25 at 1:00PM CDT by NWS Quad Cities IA IL"
+        },
+        "child_evidence": {
+          "field": "alert/info[1]/headline[1]",
+          "quote": "Flood Warning issued September 22 at 10:38AM CDT until September 26 at 9:00AM CDT by NWS Quad Cities IA IL"
+        }
+      },
+      "context_status": "missing_older_ancestor",
+      "missing_direct_references": [],
+      "missing_parent_references": [
+        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.f60f4f75ebc4aaf544b7189409d78673c8a89efe.001.1,2026-09-21T09:45:00-05:00"
+      ],
+      "structural_status": "VALID_FOR_REVIEW",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "proposal": {
+        "candidate_index": 5,
+        "claim_question": {
+          "domain": "flood warning",
+          "entity": "North Skunk River near Sigourney",
+          "predicate": "headline-stated warning end time",
+          "geography": "Keokuk County, Iowa",
+          "valid_time": "as reported at the child alert's issue time",
+          "claim_id": null
+        },
+        "decision": "APPLY",
+        "reason": "Both records specifically locate the warning at North Skunk River near Sigourney in Keokuk County. Their headlines extend its end from September 22 afternoon to September 23 early morning, consistent with the descriptions' Tuesday afternoon and late tonight wording. The direct parent is supplied, but older ancestry is missing; this is a local comparison without a complete or authenticated chain claim.",
+        "old_value": "September 22 at 4:00PM CDT",
+        "new_value": "September 23 at 4:05AM CDT",
+        "parent_evidence": {
+          "field": "alert/info[1]/headline[1]",
+          "quote": "Flood Warning issued September 21 at 8:35PM CDT until September 22 at 4:00PM CDT by NWS Quad Cities IA IL"
+        },
+        "child_evidence": {
+          "field": "alert/info[1]/headline[1]",
+          "quote": "Flood Warning issued September 22 at 10:29AM CDT until September 23 at 4:05AM CDT by NWS Quad Cities IA IL"
+        }
+      },
+      "context_status": "missing_older_ancestor",
+      "missing_direct_references": [],
+      "missing_parent_references": [
+        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.49a193e8aec85d794f732c61d1f5a20309954cf9.001.1,2026-09-21T00:53:00-05:00"
+      ],
+      "structural_status": "VALID_FOR_REVIEW",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "proposal": {
+        "candidate_index": 9,
+        "claim_question": {
+          "domain": "flood warning",
+          "entity": "Iowa River at Oakville",
+          "predicate": "headline-stated warning end time",
+          "geography": "Louisa County, Iowa",
+          "valid_time": "as reported at the child alert's issue time",
+          "claim_id": null
+        },
+        "decision": "APPLY",
+        "reason": "The descriptions and area fields tie both headlines to Iowa River at Oakville in Louisa County. The headline end changes from September 25 at 11:00AM to September 26 at 3:00AM CDT, consistent with Friday morning becoming late Friday night. The supplied direct parent permits this bounded comparison despite its missing older predecessor; the chain is neither complete nor authenticated.",
+        "old_value": "September 25 at 11:00AM CDT",
+        "new_value": "September 26 at 3:00AM CDT",
+        "parent_evidence": {
+          "field": "alert/info[1]/headline[1]",
+          "quote": "Flood Warning issued September 21 at 8:54PM CDT until September 25 at 11:00AM CDT by NWS Quad Cities IA IL"
+        },
+        "child_evidence": {
+          "field": "alert/info[1]/headline[1]",
+          "quote": "Flood Warning issued September 22 at 10:38AM CDT until September 26 at 3:00AM CDT by NWS Quad Cities IA IL"
+        }
+      },
+      "context_status": "missing_older_ancestor",
+      "missing_direct_references": [],
+      "missing_parent_references": [
+        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.f60f4f75ebc4aaf544b7189409d78673c8a89efe.002.1,2026-09-21T09:45:00-05:00"
+      ],
+      "structural_status": "VALID_FOR_REVIEW",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "proposal": {
+        "candidate_index": 10,
+        "claim_question": {
+          "domain": "flood warning",
+          "entity": "Cedar River near Conesville",
+          "predicate": "headline-stated warning end time",
+          "geography": "Louisa and Muscatine counties, Iowa",
+          "valid_time": "as reported at the child alert's issue time",
+          "claim_id": null
+        },
+        "decision": "APPLY",
+        "reason": "Both records explicitly identify Cedar River near Conesville and Louisa and Muscatine counties. The headlines extend the warning end on September 24 from 9:00AM to 6:00PM CDT, matching the description change from Thursday morning to Thursday evening. The direct parent is present, while its older predecessor is missing; only this local change is supported, without establishing a complete or authenticated chain.",
+        "old_value": "September 24 at 9:00AM CDT",
+        "new_value": "September 24 at 6:00PM CDT",
+        "parent_evidence": {
+          "field": "alert/info[1]/headline[1]",
+          "quote": "Flood Warning issued September 21 at 8:54PM CDT until September 24 at 9:00AM CDT by NWS Quad Cities IA IL"
+        },
+        "child_evidence": {
+          "field": "alert/info[1]/headline[1]",
+          "quote": "Flood Warning issued September 22 at 10:38AM CDT until September 24 at 6:00PM CDT by NWS Quad Cities IA IL"
+        }
+      },
+      "context_status": "missing_older_ancestor",
+      "missing_direct_references": [],
+      "missing_parent_references": [
+        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.777723224f12ececb5796cfc24f721e613dbaff1.001.1,2026-09-21T09:49:00-05:00"
+      ],
+      "structural_status": "VALID_FOR_REVIEW",
+      "semantic_status": "NOT_EVALUATED"
+    },
+    {
+      "proposal": {
+        "candidate_index": 14,
+        "claim_question": {
+          "domain": "flood warning",
+          "entity": "Iowa River near Lone Tree",
+          "predicate": "headline-stated warning end time",
+          "geography": "Johnson, Louisa, and Washington counties, Iowa",
+          "valid_time": "as reported at the child alert's issue time",
+          "claim_id": null
+        },
+        "decision": "APPLY",
+        "reason": "Both descriptions identify Iowa River near Lone Tree, and both area fields include Johnson, Louisa, and Washington counties. The headlines extend the warning end by one day from September 23 to September 24 at 3:00PM CDT, consistent with Wednesday afternoon becoming Thursday afternoon. The direct parent is supplied but its older predecessor is missing; this supports a bounded local change, not a complete or authenticated chain.",
+        "old_value": "September 23 at 3:00PM CDT",
+        "new_value": "September 24 at 3:00PM CDT",
+        "parent_evidence": {
+          "field": "alert/info[1]/headline[1]",
+          "quote": "Flood Warning issued September 21 at 8:54PM CDT until September 23 at 3:00PM CDT by NWS Quad Cities IA IL"
+        },
+        "child_evidence": {
+          "field": "alert/info[1]/headline[1]",
+          "quote": "Flood Warning issued September 22 at 10:38AM CDT until September 24 at 3:00PM CDT by NWS Quad Cities IA IL"
+        }
+      },
+      "context_status": "missing_older_ancestor",
+      "missing_direct_references": [],
+      "missing_parent_references": [
+        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.779ddad3291cf0d7d067b864b710bfc2cb8f054e.001.1,2026-09-21T09:44:00-05:00"
+      ],
+      "structural_status": "VALID_FOR_REVIEW",
+      "semantic_status": "NOT_EVALUATED"
+    }
+  ]
+}

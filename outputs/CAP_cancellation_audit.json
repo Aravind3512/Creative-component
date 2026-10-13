@@ -1,0 +1,291 @@
+{
+  "method": "Read saved CAP XML only. IPAWS source follows the local ipaws- filename convention; links are candidates, not authenticated or semantically verified chains.",
+  "xml_files": 113,
+  "parsed": 113,
+  "unique_snapshots": 113,
+  "source_counts": {
+    "IPAWS": 65,
+    "NWS": 48
+  },
+  "header_only_cancellation_count": 10,
+  "header_only_cancellations": [
+    {
+      "source": "IPAWS",
+      "message_id": "GADOT-5f2be23a-785c-4471-91d7-1169bc6f4ffa",
+      "file": "data/raw/ipaws-bbebe474b24e32dbff4e63f4301606121b7c6d8489002a24d9209570ca695c6f.xml",
+      "references": [
+        "helpalerts@ilogcorp.com,GADOT-9375d954-0287-4d03-80b7-c4b4a71b95f4,2026-09-19T19:48:37-04:00"
+      ],
+      "resolved_reference_count": 1,
+      "has_info_block": false
+    },
+    {
+      "source": "IPAWS",
+      "message_id": "GADOT-0a612c7d-0351-45c1-a66e-5d035cd2986b",
+      "file": "data/raw/ipaws-6033252af2f7363d6ef7067dd65429d781bc6a05386121cc73e50b146b7c60d7.xml",
+      "references": [
+        "helpalerts@ilogcorp.com,GADOT-5be52e4c-6b83-4882-bd94-76dd223d240c,2026-09-19T19:48:15-04:00"
+      ],
+      "resolved_reference_count": 0,
+      "has_info_block": false
+    },
+    {
+      "source": "IPAWS",
+      "message_id": "GADOT-58c35bf1-6283-4525-9245-a3c527e286b7",
+      "file": "data/raw/ipaws-acbd85a8ae002e4943717f334d2cc917d87c90b9ba2c4bf8fea157d2c9424008.xml",
+      "references": [
+        "helpalerts@ilogcorp.com,GADOT-49e0b240-7375-4fea-9a2d-e7a43f9d6376,2026-09-19T19:47:51-04:00"
+      ],
+      "resolved_reference_count": 0,
+      "has_info_block": false
+    },
+    {
+      "source": "IPAWS",
+      "message_id": "TXDOT-59cd2ba5-31c8-4734-a353-0a16b4d3cf41",
+      "file": "data/raw/ipaws-42d9b2664361e509c51bb4e2a474e51589465584ce06badcad721fa857811371.xml",
+      "references": [
+        "helpalerts@ilogcorp.com,TXDOT-6cf9908a-3e26-4306-b46d-6ee31c9800bf,2026-09-20T21:29:35-05:00"
+      ],
+      "resolved_reference_count": 1,
+      "has_info_block": false
+    },
+    {
+      "source": "IPAWS",
+      "message_id": "GADOT-8e8ff60b-bb3d-4502-ae13-9b65176cd15f",
+      "file": "data/raw/ipaws-86b4dd970c5f32e87a0c6a9956f2de62ddd5b0e624b2e590b9ed2c250923ac1a.xml",
+      "references": [
+        "helpalerts@ilogcorp.com,GADOT-50b9af8c-09c6-4db8-ae78-4459caab93fa,2026-09-20T18:56:10-04:00"
+      ],
+      "resolved_reference_count": 1,
+      "has_info_block": false
+    },
+    {
+      "source": "IPAWS",
+      "message_id": "GADOT-28473bab-6a2e-4e9e-af5a-158daf799dd6",
+      "file": "data/raw/ipaws-7d5482b670fcc7cbcedfc5dff5a9d918baa3e9b2ce9f31fb03c4f8d1fff9ed5c.xml",
+      "references": [
+        "helpalerts@ilogcorp.com,GADOT-15f6e030-ad29-42cb-a3ef-6caf578eeb5c,2026-09-20T18:53:22-04:00"
+      ],
+      "resolved_reference_count": 1,
+      "has_info_block": false
+    },
+    {
+      "source": "IPAWS",
+      "message_id": "GADOT-154ef8d5-5888-4a57-8183-000655e9abef",
+      "file": "data/raw/ipaws-51b19e8b54f6e85659bd6d9f5cc28a777a99533e07104870985faea6665cc913.xml",
+      "references": [
+        "helpalerts@ilogcorp.com,GADOT-a5deab50-cfeb-4245-a657-abab834de531,2026-09-20T18:54:07-04:00"
+      ],
+      "resolved_reference_count": 1,
+      "has_info_block": false
+    },
+    {
+      "source": "IPAWS",
+      "message_id": "17899932840003936651010",
+      "file": "data/raw/ipaws-5e72428b3a832838b2094c3a20fd67ddd77c816934434abb23b46c679c1eb6b0.xml",
+      "references": [
+        "OHHamiltonCounty,17899825750001398092064,2026-09-21T05:22:55-04:00"
+      ],
+      "resolved_reference_count": 1,
+      "has_info_block": false
+    },
+    {
+      "source": "IPAWS",
+      "message_id": "17899953940003936791010",
+      "file": "data/raw/ipaws-ebbf87e94713eb1c713de2b0c6be36b457e7842afdee89aaf249b3cd4b775b04.xml",
+      "references": [
+        "MOGasconadeCountyEmergencyManagementAgency,17899946040001398012308,2026-09-21T07:43:24-05:00"
+      ],
+      "resolved_reference_count": 1,
+      "has_info_block": false
+    },
+    {
+      "source": "IPAWS",
+      "message_id": "3.13.6-1547163-1790113589933",
+      "file": "data/raw/ipaws-145bc420b5a8ab686e55250538d449b69544f75e9251e3b3cafdfb93ea4b59f1.xml",
+      "references": [
+        "avillegas@ceooem.lacounty.gov,v2-3.13.6-1547163-1790106263864,2026-09-22T20:44:24+01:00"
+      ],
+      "resolved_reference_count": 0,
+      "has_info_block": false
+    }
+  ],
+  "candidate_reference_link_count": 15,
+  "candidate_reference_links": [
+    {
+      "source": "IPAWS",
+      "parent_message_id": "GADOT-a5deab50-cfeb-4245-a657-abab834de531",
+      "child_message_id": "GADOT-154ef8d5-5888-4a57-8183-000655e9abef",
+      "child_message_type": "Cancel",
+      "parent_file": "data/raw/ipaws-e3c1fa66d0271140b03305e34ceb52641f2b9b3a771c66446baa13961ad6eca6.xml",
+      "child_file": "data/raw/ipaws-51b19e8b54f6e85659bd6d9f5cc28a777a99533e07104870985faea6665cc913.xml",
+      "reference": "helpalerts@ilogcorp.com,GADOT-a5deab50-cfeb-4245-a657-abab834de531,2026-09-20T18:54:07-04:00"
+    },
+    {
+      "source": "NWS",
+      "parent_message_id": "urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.002.1",
+      "child_message_id": "urn:oid:2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.002.1",
+      "child_message_type": "Update",
+      "parent_file": "data/raw/urn-oid-2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.002.1-fb39521ce5ee.xml",
+      "child_file": "data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.002.1-ed85fd3434d1.xml",
+      "reference": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.002.1,2026-09-21T20:54:00-05:00"
+    },
+    {
+      "source": "NWS",
+      "parent_message_id": "urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.005.1",
+      "child_message_id": "urn:oid:2.49.0.1.840.0.1e26f400c7e39a056bdba8a8692077a3131f0938.001.1",
+      "child_message_type": "Update",
+      "parent_file": "data/raw/urn-oid-2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.005.1-ba22722d5d62.xml",
+      "child_file": "data/raw/urn-oid-2.49.0.1.840.0.1e26f400c7e39a056bdba8a8692077a3131f0938.001.1-33ec862c7ccd.xml",
+      "reference": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.005.1,2026-09-21T20:54:00-05:00"
+    },
+    {
+      "source": "IPAWS",
+      "parent_message_id": "TXDOT-6cf9908a-3e26-4306-b46d-6ee31c9800bf",
+      "child_message_id": "TXDOT-59cd2ba5-31c8-4734-a353-0a16b4d3cf41",
+      "child_message_type": "Cancel",
+      "parent_file": "data/raw/ipaws-53c273226c0d267cc8409916823886c390db7ecd3cedeeabf178a4a57faa17d2.xml",
+      "child_file": "data/raw/ipaws-42d9b2664361e509c51bb4e2a474e51589465584ce06badcad721fa857811371.xml",
+      "reference": "helpalerts@ilogcorp.com,TXDOT-6cf9908a-3e26-4306-b46d-6ee31c9800bf,2026-09-20T21:29:35-05:00"
+    },
+    {
+      "source": "IPAWS",
+      "parent_message_id": "GADOT-9375d954-0287-4d03-80b7-c4b4a71b95f4",
+      "child_message_id": "GADOT-5f2be23a-785c-4471-91d7-1169bc6f4ffa",
+      "child_message_type": "Cancel",
+      "parent_file": "data/raw/ipaws-4e86d272638d9583bbb2589b503ee865df4ae8bd3e86047825941ab63c39d10f.xml",
+      "child_file": "data/raw/ipaws-bbebe474b24e32dbff4e63f4301606121b7c6d8489002a24d9209570ca695c6f.xml",
+      "reference": "helpalerts@ilogcorp.com,GADOT-9375d954-0287-4d03-80b7-c4b4a71b95f4,2026-09-19T19:48:37-04:00"
+    },
+    {
+      "source": "NWS",
+      "parent_message_id": "urn:oid:2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.001.1",
+      "child_message_id": "urn:oid:2.49.0.1.840.0.7a882f60e11a848dd6f7766e2de6b1c4614252a6.001.1",
+      "child_message_type": "Update",
+      "parent_file": "data/raw/urn-oid-2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.001.1-5a4e367d1267.xml",
+      "child_file": "data/raw/urn-oid-2.49.0.1.840.0.7a882f60e11a848dd6f7766e2de6b1c4614252a6.001.1-20e485c59a92.xml",
+      "reference": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.001.1,2026-09-21T20:35:00-05:00"
+    },
+    {
+      "source": "IPAWS",
+      "parent_message_id": "GADOT-15f6e030-ad29-42cb-a3ef-6caf578eeb5c",
+      "child_message_id": "GADOT-28473bab-6a2e-4e9e-af5a-158daf799dd6",
+      "child_message_type": "Cancel",
+      "parent_file": "data/raw/ipaws-c46e345c920d5ce67dd10f17584fe70d3d814a18dd59d43d1527bca06e7bd720.xml",
+      "child_file": "data/raw/ipaws-7d5482b670fcc7cbcedfc5dff5a9d918baa3e9b2ce9f31fb03c4f8d1fff9ed5c.xml",
+      "reference": "helpalerts@ilogcorp.com,GADOT-15f6e030-ad29-42cb-a3ef-6caf578eeb5c,2026-09-20T18:53:22-04:00"
+    },
+    {
+      "source": "IPAWS",
+      "parent_message_id": "GADOT-50b9af8c-09c6-4db8-ae78-4459caab93fa",
+      "child_message_id": "GADOT-8e8ff60b-bb3d-4502-ae13-9b65176cd15f",
+      "child_message_type": "Cancel",
+      "parent_file": "data/raw/ipaws-963d369e6e5f1ad6348600055d5499b56e73a9b30df754bc2e0b5ceb2a5a5f01.xml",
+      "child_file": "data/raw/ipaws-86b4dd970c5f32e87a0c6a9956f2de62ddd5b0e624b2e590b9ed2c250923ac1a.xml",
+      "reference": "helpalerts@ilogcorp.com,GADOT-50b9af8c-09c6-4db8-ae78-4459caab93fa,2026-09-20T18:56:10-04:00"
+    },
+    {
+      "source": "IPAWS",
+      "parent_message_id": "17899825750001398092064",
+      "child_message_id": "17899932840003936651010",
+      "child_message_type": "Cancel",
+      "parent_file": "data/raw/ipaws-fffb3eb05a10367ab9e52d549da7d7611463e9b3dc1ce5670c126d9a1c12f83f.xml",
+      "child_file": "data/raw/ipaws-5e72428b3a832838b2094c3a20fd67ddd77c816934434abb23b46c679c1eb6b0.xml",
+      "reference": "OHHamiltonCounty,17899825750001398092064,2026-09-21T05:22:55-04:00"
+    },
+    {
+      "source": "NWS",
+      "parent_message_id": "urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.001.1",
+      "child_message_id": "urn:oid:2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.001.1",
+      "child_message_type": "Update",
+      "parent_file": "data/raw/urn-oid-2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.001.1-0dc31a81d470.xml",
+      "child_file": "data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.001.1-df087cdeb48e.xml",
+      "reference": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.001.1,2026-09-21T20:54:00-05:00"
+    },
+    {
+      "source": "NWS",
+      "parent_message_id": "urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.003.1",
+      "child_message_id": "urn:oid:2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.003.1",
+      "child_message_type": "Update",
+      "parent_file": "data/raw/urn-oid-2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.003.1-62f74ca7e8aa.xml",
+      "child_file": "data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.003.1-5c1fe9843a81.xml",
+      "reference": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.003.1,2026-09-21T20:54:00-05:00"
+    },
+    {
+      "source": "IPAWS",
+      "parent_message_id": "2737682484565259",
+      "child_message_id": "2737682484565265",
+      "child_message_type": "Update",
+      "parent_file": "data/raw/ipaws-73b63253ed45ef00f4a1843cf1d1553c9a05643985df77836db8efa5101fcab5.xml",
+      "child_file": "data/raw/ipaws-22974f031328146b0f6323e39d0a786fbd5417af94ece0d8beea9cb504d4163c.xml",
+      "reference": "200068_NYS_DHSES_NYS_DHSES,2737682484565259,2026-09-23T15:54:00-04:00"
+    },
+    {
+      "source": "NWS",
+      "parent_message_id": "urn:oid:2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.002.1",
+      "child_message_id": "urn:oid:2.49.0.1.840.0.ea8fdec7f6d6c27827f4ccc86bd622edc090feca.001.1",
+      "child_message_type": "Update",
+      "parent_file": "data/raw/urn-oid-2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.002.1-0a3a4d0e9433.xml",
+      "child_file": "data/raw/urn-oid-2.49.0.1.840.0.ea8fdec7f6d6c27827f4ccc86bd622edc090feca.001.1-9114959b5106.xml",
+      "reference": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.002.1,2026-09-21T20:35:00-05:00"
+    },
+    {
+      "source": "IPAWS",
+      "parent_message_id": "17899946040001398012308",
+      "child_message_id": "17899953940003936791010",
+      "child_message_type": "Cancel",
+      "parent_file": "data/raw/ipaws-a08b8b8e8b044ed076efee0c1b45250415b83e2803e0a77d25d272b01d378bcf.xml",
+      "child_file": "data/raw/ipaws-ebbf87e94713eb1c713de2b0c6be36b457e7842afdee89aaf249b3cd4b775b04.xml",
+      "reference": "MOGasconadeCountyEmergencyManagementAgency,17899946040001398012308,2026-09-21T07:43:24-05:00"
+    },
+    {
+      "source": "NWS",
+      "parent_message_id": "urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.004.1",
+      "child_message_id": "urn:oid:2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.004.1",
+      "child_message_type": "Update",
+      "parent_file": "data/raw/urn-oid-2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.004.1-ee27be4bcaca.xml",
+      "child_file": "data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.004.1-145d6ee357c9.xml",
+      "reference": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.004.1,2026-09-21T20:54:00-05:00"
+    }
+  ],
+  "reference_issues": [
+    "unresolved reference from IPAWS message 3.13.6-1547163-1790113589933: avillegas@ceooem.lacounty.gov,v2-3.13.6-1547163-1790106263864,2026-09-22T20:44:24+01:00",
+    "unresolved reference from IPAWS message GADOT-0a612c7d-0351-45c1-a66e-5d035cd2986b: helpalerts@ilogcorp.com,GADOT-5be52e4c-6b83-4882-bd94-76dd223d240c,2026-09-19T19:48:15-04:00",
+    "unresolved reference from IPAWS message GADOT-58c35bf1-6283-4525-9245-a3c527e286b7: helpalerts@ilogcorp.com,GADOT-49e0b240-7375-4fea-9a2d-e7a43f9d6376,2026-09-19T19:47:51-04:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.1e26f400c7e39a056bdba8a8692077a3131f0938.001.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.62b0e63d88e6832b5ac68059af81f9b2d8260e54.001.1,2026-09-21T09:46:00-05:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.38e3609bd8bd3285eccfceefdd6217d4056c22f7.001.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.d40a882855119d8da884931db5d4a3c2ee9c4e3b.001.1,2026-09-23T23:15:00-05:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.38e3609bd8bd3285eccfceefdd6217d4056c22f7.001.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.e348febcb61fc009ba178d84c01621427c0af480.001.1,2026-09-23T23:07:00-05:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.001.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.49a193e8aec85d794f732c61d1f5a20309954cf9.001.1,2026-09-21T00:53:00-05:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.002.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.71acef68e750c8547dad09860588c21c7c3f0f6f.001.1,2026-09-21T11:15:00-05:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.3ed01defc641d77d7fa593c1e7abf9598913a661.001.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.d210340ea192127be7321c503468af3276db047e.002.1,2026-09-21T11:47:00-05:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.3ed01defc641d77d7fa593c1e7abf9598913a661.002.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.d210340ea192127be7321c503468af3276db047e.001.1,2026-09-21T11:47:00-05:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.3ed01defc641d77d7fa593c1e7abf9598913a661.003.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.d210340ea192127be7321c503468af3276db047e.003.1,2026-09-21T11:47:00-05:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.001.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.f60f4f75ebc4aaf544b7189409d78673c8a89efe.002.1,2026-09-21T09:45:00-05:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.002.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.f60f4f75ebc4aaf544b7189409d78673c8a89efe.001.1,2026-09-21T09:45:00-05:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.003.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.777723224f12ececb5796cfc24f721e613dbaff1.001.1,2026-09-21T09:49:00-05:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.004.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.779ddad3291cf0d7d067b864b710bfc2cb8f054e.001.1,2026-09-21T09:44:00-05:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.005.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.62b0e63d88e6832b5ac68059af81f9b2d8260e54.001.1,2026-09-21T09:46:00-05:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.5a1541b9193001ff5dbb02ca227dc1af3eb9256b.001.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.edeb8a3896765abd79d0240e68192d0f76464e69.001.2,2026-09-21T18:07:00-06:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.5a1541b9193001ff5dbb02ca227dc1af3eb9256b.002.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.edeb8a3896765abd79d0240e68192d0f76464e69.002.1,2026-09-21T18:07:00-06:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.6d947515d2591a3c916588c5cc2f05eb96ad91ac.001.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.05f699e764808fc04750ab8462d7b9061361020a.001.1,2026-09-23T12:15:00-06:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.6d947515d2591a3c916588c5cc2f05eb96ad91ac.001.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.e8b6eb8e3ea0784c510b3f1e1f21c671cc761aac.001.1,2026-09-24T02:17:00-06:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.7a4e058c9e6f2e4c107ebe9446aca8dfcfc29c0a.001.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.3d09dea64d228e3986e2252fae7e118e0ba0c1cb.001.1,2026-09-20T18:18:00-05:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.96a20b84ffe7e6d5f3fafc279dab60e396ad91e8.002.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.05f699e764808fc04750ab8462d7b9061361020a.001.1,2026-09-23T12:15:00-06:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.9c9592e585be66fd55b61c1390cccbcf2572d5e3.001.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.6520a607ace3281dcdb7d754412046359c27b8a6.001.1,2026-09-23T11:05:00-05:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.9c9592e585be66fd55b61c1390cccbcf2572d5e3.001.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.6ab98279a7febfd707ff5d5dc4b9211d2211fcd6.001.1,2026-09-22T21:31:00-05:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.9c9592e585be66fd55b61c1390cccbcf2572d5e3.002.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.6520a607ace3281dcdb7d754412046359c27b8a6.002.1,2026-09-23T11:05:00-05:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.9c9592e585be66fd55b61c1390cccbcf2572d5e3.002.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.6ab98279a7febfd707ff5d5dc4b9211d2211fcd6.002.1,2026-09-22T21:31:00-05:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.c3d4f6fc2760f716ebc9a3b5e8f5d32867f94dae.001.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.b4b2668337195a5896def4038316d48545cceb9f.006.1,2026-09-22T21:22:00-05:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.d0d68f592fd2b66e2587f09b90c3e66b4cb2927a.001.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.0307ad36f1b7090cb6803c2e51e99ab826ed6218.001.1,2026-09-21T10:08:00-06:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.daf703b1f03f401eeca4ee4a2f450dec8c6915b9.001.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.b04d12c278930f5f949f74473d3f4fa61c26f995.003.1,2026-09-23T10:05:00-05:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.daf703b1f03f401eeca4ee4a2f450dec8c6915b9.001.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.b4b2668337195a5896def4038316d48545cceb9f.004.1,2026-09-22T21:22:00-05:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.daf703b1f03f401eeca4ee4a2f450dec8c6915b9.003.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.b04d12c278930f5f949f74473d3f4fa61c26f995.001.1,2026-09-23T10:05:00-05:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.daf703b1f03f401eeca4ee4a2f450dec8c6915b9.003.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.b4b2668337195a5896def4038316d48545cceb9f.001.1,2026-09-22T21:22:00-05:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.daf703b1f03f401eeca4ee4a2f450dec8c6915b9.004.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.b04d12c278930f5f949f74473d3f4fa61c26f995.002.1,2026-09-23T10:05:00-05:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.daf703b1f03f401eeca4ee4a2f450dec8c6915b9.004.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.b4b2668337195a5896def4038316d48545cceb9f.002.1,2026-09-22T21:22:00-05:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.daf703b1f03f401eeca4ee4a2f450dec8c6915b9.005.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.b4b2668337195a5896def4038316d48545cceb9f.003.1,2026-09-22T21:22:00-05:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.daf703b1f03f401eeca4ee4a2f450dec8c6915b9.005.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.b72e81df3e12cd093317e506006f38250192a635.001.1,2026-09-23T10:12:00-05:00",
+    "unresolved reference from NWS message urn:oid:2.49.0.1.840.0.ea8fdec7f6d6c27827f4ccc86bd622edc090feca.001.1: w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.71acef68e750c8547dad09860588c21c7c3f0f6f.001.1,2026-09-21T11:15:00-05:00"
+  ],
+  "failed_records": []
+}

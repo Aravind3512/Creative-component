@@ -1,0 +1,752 @@
+{
+  "reviewer": {
+    "role": "separate semantic reviewer",
+    "producer": "Codex agent /root/semantic_review_1_4",
+    "judgment_kind": "model-produced silver",
+    "human_gold": false
+  },
+  "settings": {
+    "mode": "evaluation_only",
+    "proposal_attempt": "outputs/proposal_pilot_delivery_v2/attempt_01/raw_response.txt",
+    "packet": "outputs/development_packet.json",
+    "packet_sha256": "f965ef655089c8571ff135b15512b76668ae3fa8355def9ee9d8efda75f73252",
+    "proposal_sha256": "485697b2b8d430c353bc4d127ce5abbbb5309279b029ef2bd5928d1b20abf63c",
+    "model_override": null,
+    "settings_source": "inherited session; underlying model and reasoning identifiers not independently verified",
+    "web_or_source_queries": false,
+    "execution_enabled": false,
+    "repair_or_rerun": false,
+    "read_scope": "Only development_packet.json and attempt_01/raw_response.txt read; optional guessed frozen prompt path was absent."
+  },
+  "limits": [
+    "All judgments are model-produced silver; no human gold labels or accuracy measurements.",
+    "Prior inspected development exposure remains a limit; this review is not independent accuracy evidence.",
+    "Fresh proposer isolation is unverified by this reviewer; no claim that the proposer was answer-naive.",
+    "Packet target questions are curated metadata; their entity, geography and predicate are checked against supplied fields rather than treated as source facts.",
+    "All five targets have supplied direct parent context but missing older ancestry. No complete chain, source authenticity or semantic truth of the real incident is established.",
+    "Explicit CAP references are source-declared candidate relationships only.",
+    "Quote presence is insufficient; scope, predicate, time semantics and source context were checked.",
+    "No real-data claim execution, repaired proposal, model inference rerun or external source retrieval occurred."
+  ],
+  "items": [
+    {
+      "candidate_index": 1,
+      "claim_question": {
+        "domain": "flood warning",
+        "entity": "Iowa River at Wapello",
+        "predicate": "headline-stated warning end time",
+        "geography": "Louisa County, Iowa",
+        "valid_time": "as reported at the child alert's issue time",
+        "claim_id": null
+      },
+      "proposed_decision": "APPLY",
+      "judgment": "SUPPORTED_LOCAL_CHANGE",
+      "eligibility": "REAL_EXECUTION_NOT_AUTHORIZED",
+      "old_value": "September 25 at 1:00PM CDT",
+      "new_value": "September 26 at 9:00AM CDT",
+      "evidence": [
+        {
+          "side": "parent",
+          "field": "alert/sent[1]",
+          "quote": "2026-09-21T20:54:00-05:00"
+        },
+        {
+          "side": "parent",
+          "field": "alert/references[1]",
+          "quote": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.f60f4f75ebc4aaf544b7189409d78673c8a89efe.001.1,2026-09-21T09:45:00-05:00"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/headline[1]",
+          "quote": "Flood Warning issued September 21 at 8:54PM CDT until September 25 at 1:00PM CDT by NWS Quad Cities IA IL"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/description[1]",
+          "quote": "...The Flood Warning is extended for the following rivers in Iowa...\n\nCedar River near Conesville affecting Louisa and Muscatine\nCounties.\n\nIowa River at Oakville affecting Louisa County.\n\nIowa River at Wapello affecting Louisa County.\n\nIowa River near Lone Tree affecting Louisa, Washington and Johnson\nCounties.\n\nEnglish River at Kalona affecting Washington and Johnson Counties.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Iowa River at Wapello.\n\n* WHEN...Until Friday afternoon.\n\n* IMPACTS...At 25.0 feet, Widespread flooding of agricultural land.\nNumerous secondary roads are under water.\n\n* ADDITIONAL DETAILS...\n- At 8:00 PM CDT Monday the stage was 22.3 feet.\n- Forecast...The river is expected to rise to a crest of 23.8 feet\nWednesday morning. It will then fall below flood stage early\nFriday morning.\n- Flood stage is 21.0 feet.\n"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/area[1]/areaDesc[1]",
+          "quote": "Louisa, IA"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/expires[1]",
+          "quote": "2026-09-22T21:00:00-05:00"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/parameter[8]/valueName[1]",
+          "quote": "eventEndingTime"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/parameter[8]/value[1]",
+          "quote": "2026-09-25T13:00:00-05:00"
+        },
+        {
+          "side": "child",
+          "field": "alert/sent[1]",
+          "quote": "2026-09-22T10:38:00-05:00"
+        },
+        {
+          "side": "child",
+          "field": "alert/references[1]",
+          "quote": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.002.1,2026-09-21T20:54:00-05:00"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/headline[1]",
+          "quote": "Flood Warning issued September 22 at 10:38AM CDT until September 26 at 9:00AM CDT by NWS Quad Cities IA IL"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/description[1]",
+          "quote": "...The Flood Warning is extended for the following rivers in Iowa...\n\nCedar River near Conesville affecting Louisa and Muscatine\nCounties.\n\nIowa River at Oakville affecting Louisa County.\n\nIowa River at Wapello affecting Louisa County.\n\nIowa River near Lone Tree affecting Louisa, Johnson and Washington\nCounties.\n\n* WHAT...Minor flooding is occurring.\n\n* WHERE...Iowa River at Wapello.\n\n* WHEN...Until Saturday morning.\n\n* IMPACTS...At 25.0 feet, Widespread flooding of agricultural land.\nNumerous secondary roads are under water.\n\n* ADDITIONAL DETAILS...\n- At 9:00 AM CDT Tuesday the stage was 23.2 feet.\n- Forecast...The river is expected to rise to a crest of 23.8 feet\ntonight. It will then fall below flood stage early Saturday\nmorning.\n- Flood stage is 21.0 feet.\n"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/area[1]/areaDesc[1]",
+          "quote": "Louisa, IA"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/expires[1]",
+          "quote": "2026-09-23T10:45:00-05:00"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/parameter[8]/valueName[1]",
+          "quote": "eventEndingTime"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/parameter[8]/value[1]",
+          "quote": "2026-09-26T09:00:00-05:00"
+        }
+      ],
+      "checks": {
+        "question_vs_fact": "Question metadata names the headline-stated warning end at child issue time; supplied headlines answer this narrow predicate, not current flood status.",
+        "source_exact_values": {
+          "old_exact": true,
+          "new_exact": true,
+          "paired_headline_quotes_exact": true,
+          "interpretation": "Old/new strings are only the until-clause time values, not full headlines or issued-at timestamps."
+        },
+        "entity_geography": {
+          "WHERE_matches_both": true,
+          "parent_area": "Louisa, IA",
+          "child_area": "Louisa, IA",
+          "interpretation": "Specific WHERE clauses identify the target river location in both records; area fields and named county descriptions match the requested geography. Multi-river preambles alone would not bind a headline to the target."
+        },
+        "time_date_year_timezone": "Headlines omit year; supplied alert/sent[1] and eventEndingTime name 2026. CDT in both headline end clauses is consistent with the supplied -05:00 eventEndingTime offset. These anchors support contextual interpretation without altering the source-exact proposed strings. Friday afternoon becomes Saturday morning. Both are broad warning-end descriptions, consistent with the precise headline endpoints; early Friday morning / early Saturday morning forecasts of falling below flood stage are separate forecast events.",
+        "time_roles": {
+          "parent_issue_time": "2026-09-21T20:54:00-05:00",
+          "child_issue_time": "2026-09-22T10:38:00-05:00",
+          "parent_expires": "2026-09-22T21:00:00-05:00",
+          "child_expires": "2026-09-23T10:45:00-05:00",
+          "parent_eventEndingTime": "2026-09-25T13:00:00-05:00",
+          "child_eventEndingTime": "2026-09-26T09:00:00-05:00",
+          "interpretation": "Issue time specifies when the report was issued. CAP expires is message expiration, not automatically the headline warning end. Named eventEndingTime corroborates the headline warning endpoint here, but neither establishes an actual incident end. Parent forecast says below flood stage early Friday morning; child says early Saturday morning. Neither is the headline warning end or proof of the actual incident end."
+        },
+        "context": {
+          "status": "missing_older_ancestor",
+          "missing_direct_references": [],
+          "missing_parent_references": [
+            "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.f60f4f75ebc4aaf544b7189409d78673c8a89efe.001.1,2026-09-21T09:45:00-05:00"
+          ],
+          "declared_ancestor_closure_present": false,
+          "interpretation": "The direct source-declared parent is supplied; absence of older ancestry limits chain claims but does not hide either endpoint of this local comparison."
+        },
+        "decision_justification": "APPLY is supported only as a local dry-run proposal for this narrow predicate. September 25 at 1:00PM CDT to September 26 at 9:00AM CDT: the headline warning end extends by 20 hours. PRESERVE would retain a contradicted old headline value. DEFER is not necessary to compare the supplied pair, but execution remains unauthorized and broader historical or incident claims would require further evidence."
+      },
+      "reason": "The paired exact until-clause values differ, both specific WHERE/area contexts match the requested river location, and eventEndingTime plus relative WHEN wording corroborate the narrow headline-end interpretation. This semantic scope check goes beyond quote presence."
+    },
+    {
+      "candidate_index": 5,
+      "claim_question": {
+        "domain": "flood warning",
+        "entity": "North Skunk River near Sigourney",
+        "predicate": "headline-stated warning end time",
+        "geography": "Keokuk County, Iowa",
+        "valid_time": "as reported at the child alert's issue time",
+        "claim_id": null
+      },
+      "proposed_decision": "APPLY",
+      "judgment": "SUPPORTED_LOCAL_CHANGE",
+      "eligibility": "REAL_EXECUTION_NOT_AUTHORIZED",
+      "old_value": "September 22 at 4:00PM CDT",
+      "new_value": "September 23 at 4:05AM CDT",
+      "evidence": [
+        {
+          "side": "parent",
+          "field": "alert/sent[1]",
+          "quote": "2026-09-21T20:35:00-05:00"
+        },
+        {
+          "side": "parent",
+          "field": "alert/references[1]",
+          "quote": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.49a193e8aec85d794f732c61d1f5a20309954cf9.001.1,2026-09-21T00:53:00-05:00"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/headline[1]",
+          "quote": "Flood Warning issued September 21 at 8:35PM CDT until September 22 at 4:00PM CDT by NWS Quad Cities IA IL"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/description[1]",
+          "quote": "...The Flood Warning is extended for the following rivers in Iowa...\n\nWapsipinicon River near De Witt 4S affecting Clinton and Scott\nCounties.\n\n...The Flood Warning continues for the following rivers in Iowa...\n\nNorth Skunk River near Sigourney affecting Keokuk County.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...North Skunk River near Sigourney.\n\n* WHEN...Until Tuesday afternoon.\n\n* IMPACTS...At 16.0 feet, Water affects agricultural land, some\ncounty roads, and farm houses.\n\n* ADDITIONAL DETAILS...\n- At 7:30 PM CDT Monday the stage was 17.0 feet.\n- Forecast...The river is expected to fall below flood stage\ntomorrow morning and continue falling to 7.0 feet Monday,\nSeptember 28.\n- Flood stage is 16.0 feet.\n"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/area[1]/areaDesc[1]",
+          "quote": "Keokuk, IA"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/expires[1]",
+          "quote": "2026-09-22T16:00:00-05:00"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/parameter[8]/valueName[1]",
+          "quote": "eventEndingTime"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/parameter[8]/value[1]",
+          "quote": "2026-09-22T16:00:00-05:00"
+        },
+        {
+          "side": "child",
+          "field": "alert/sent[1]",
+          "quote": "2026-09-22T10:29:00-05:00"
+        },
+        {
+          "side": "child",
+          "field": "alert/references[1]",
+          "quote": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.001.1,2026-09-21T20:35:00-05:00"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/headline[1]",
+          "quote": "Flood Warning issued September 22 at 10:29AM CDT until September 23 at 4:05AM CDT by NWS Quad Cities IA IL"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/description[1]",
+          "quote": "...The Flood Warning is extended for the following rivers in Iowa...\n\nNorth Skunk River near Sigourney affecting Keokuk County.\n\n* WHAT...Minor flooding is occurring.\n\n* WHERE...North Skunk River near Sigourney.\n\n* WHEN...Until late tonight.\n\n* IMPACTS...At 16.0 feet, Water affects agricultural land, some\ncounty roads, and farm houses.\n\n* ADDITIONAL DETAILS...\n- At 9:30 AM CDT Tuesday the stage was 16.9 feet.\n- Forecast...The river is expected to fall below flood stage this\nevening and continue falling to 7.0 feet Tuesday, September 29.\n- Flood stage is 16.0 feet.\n"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/area[1]/areaDesc[1]",
+          "quote": "Keokuk, IA"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/expires[1]",
+          "quote": "2026-09-23T04:15:00-05:00"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/parameter[8]/valueName[1]",
+          "quote": "eventEndingTime"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/parameter[8]/value[1]",
+          "quote": "2026-09-23T04:05:00-05:00"
+        }
+      ],
+      "checks": {
+        "question_vs_fact": "Question metadata names the headline-stated warning end at child issue time; supplied headlines answer this narrow predicate, not current flood status.",
+        "source_exact_values": {
+          "old_exact": true,
+          "new_exact": true,
+          "paired_headline_quotes_exact": true,
+          "interpretation": "Old/new strings are only the until-clause time values, not full headlines or issued-at timestamps."
+        },
+        "entity_geography": {
+          "WHERE_matches_both": true,
+          "parent_area": "Keokuk, IA",
+          "child_area": "Keokuk, IA",
+          "interpretation": "Specific WHERE clauses identify the target river location in both records; area fields and named county descriptions match the requested geography. Multi-river preambles alone would not bind a headline to the target."
+        },
+        "time_date_year_timezone": "Headlines omit year; supplied alert/sent[1] and eventEndingTime name 2026. CDT in both headline end clauses is consistent with the supplied -05:00 eventEndingTime offset. These anchors support contextual interpretation without altering the source-exact proposed strings. Tuesday afternoon becomes late tonight. Late tonight at the Tuesday child issue time can include early Wednesday hours; use the explicit September 23 at 4:05AM CDT headline, not a guessed same-day date.",
+        "time_roles": {
+          "parent_issue_time": "2026-09-21T20:35:00-05:00",
+          "child_issue_time": "2026-09-22T10:29:00-05:00",
+          "parent_expires": "2026-09-22T16:00:00-05:00",
+          "child_expires": "2026-09-23T04:15:00-05:00",
+          "parent_eventEndingTime": "2026-09-22T16:00:00-05:00",
+          "child_eventEndingTime": "2026-09-23T04:05:00-05:00",
+          "interpretation": "Issue time specifies when the report was issued. CAP expires is message expiration, not automatically the headline warning end. Named eventEndingTime corroborates the headline warning endpoint here, but neither establishes an actual incident end. Parent forecast says below flood stage tomorrow morning; child says this evening. These forecast crossings are earlier than the warning ends and do not establish actual incident termination."
+        },
+        "context": {
+          "status": "missing_older_ancestor",
+          "missing_direct_references": [],
+          "missing_parent_references": [
+            "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.49a193e8aec85d794f732c61d1f5a20309954cf9.001.1,2026-09-21T00:53:00-05:00"
+          ],
+          "declared_ancestor_closure_present": false,
+          "interpretation": "The direct source-declared parent is supplied; absence of older ancestry limits chain claims but does not hide either endpoint of this local comparison."
+        },
+        "decision_justification": "APPLY is supported only as a local dry-run proposal for this narrow predicate. September 22 at 4:00PM CDT to September 23 at 4:05AM CDT: the headline warning end extends by 12 hours and 5 minutes. PRESERVE would retain a contradicted old headline value. DEFER is not necessary to compare the supplied pair, but execution remains unauthorized and broader historical or incident claims would require further evidence."
+      },
+      "reason": "The paired exact until-clause values differ, both specific WHERE/area contexts match the requested river location, and eventEndingTime plus relative WHEN wording corroborate the narrow headline-end interpretation. This semantic scope check goes beyond quote presence."
+    },
+    {
+      "candidate_index": 9,
+      "claim_question": {
+        "domain": "flood warning",
+        "entity": "Iowa River at Oakville",
+        "predicate": "headline-stated warning end time",
+        "geography": "Louisa County, Iowa",
+        "valid_time": "as reported at the child alert's issue time",
+        "claim_id": null
+      },
+      "proposed_decision": "APPLY",
+      "judgment": "SUPPORTED_LOCAL_CHANGE",
+      "eligibility": "REAL_EXECUTION_NOT_AUTHORIZED",
+      "old_value": "September 25 at 11:00AM CDT",
+      "new_value": "September 26 at 3:00AM CDT",
+      "evidence": [
+        {
+          "side": "parent",
+          "field": "alert/sent[1]",
+          "quote": "2026-09-21T20:54:00-05:00"
+        },
+        {
+          "side": "parent",
+          "field": "alert/references[1]",
+          "quote": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.f60f4f75ebc4aaf544b7189409d78673c8a89efe.002.1,2026-09-21T09:45:00-05:00"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/headline[1]",
+          "quote": "Flood Warning issued September 21 at 8:54PM CDT until September 25 at 11:00AM CDT by NWS Quad Cities IA IL"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/description[1]",
+          "quote": "...The Flood Warning is extended for the following rivers in Iowa...\n\nCedar River near Conesville affecting Louisa and Muscatine\nCounties.\n\nIowa River at Oakville affecting Louisa County.\n\nIowa River at Wapello affecting Louisa County.\n\nIowa River near Lone Tree affecting Louisa, Washington and Johnson\nCounties.\n\nEnglish River at Kalona affecting Washington and Johnson Counties.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Iowa River at Oakville.\n\n* WHEN...Until Friday morning.\n\n* IMPACTS...At 12.0 feet, Flooding of agricultural land is ongoing.\nSeveral county roads are under water and closed.\n\n* ADDITIONAL DETAILS...\n- At 8:00 PM CDT Monday the stage was 11.3 feet.\n- Forecast...The river is expected to rise to a crest of 13.2 feet\nWednesday morning. It will then fall below flood stage early\nFriday morning.\n- Flood stage is 11.0 feet.\n"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/area[1]/areaDesc[1]",
+          "quote": "Louisa, IA"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/expires[1]",
+          "quote": "2026-09-22T21:00:00-05:00"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/parameter[8]/valueName[1]",
+          "quote": "eventEndingTime"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/parameter[8]/value[1]",
+          "quote": "2026-09-25T11:00:00-05:00"
+        },
+        {
+          "side": "child",
+          "field": "alert/sent[1]",
+          "quote": "2026-09-22T10:38:00-05:00"
+        },
+        {
+          "side": "child",
+          "field": "alert/references[1]",
+          "quote": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.001.1,2026-09-21T20:54:00-05:00"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/headline[1]",
+          "quote": "Flood Warning issued September 22 at 10:38AM CDT until September 26 at 3:00AM CDT by NWS Quad Cities IA IL"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/description[1]",
+          "quote": "...The Flood Warning is extended for the following rivers in Iowa...\n\nCedar River near Conesville affecting Louisa and Muscatine\nCounties.\n\nIowa River at Oakville affecting Louisa County.\n\nIowa River at Wapello affecting Louisa County.\n\nIowa River near Lone Tree affecting Louisa, Johnson and Washington\nCounties.\n\n* WHAT...Minor flooding is occurring.\n\n* WHERE...Iowa River at Oakville.\n\n* WHEN...Until late Friday night.\n\n* IMPACTS...At 12.0 feet, Flooding of agricultural land is ongoing.\nSeveral county roads are under water and closed.\n\n* ADDITIONAL DETAILS...\n- At 9:00 AM CDT Tuesday the stage was 11.4 feet.\n- Forecast...The river is expected to rise to a crest of 13.0 feet\ntomorrow morning. It will then fall below flood stage Friday\nevening.\n- Flood stage is 11.0 feet.\n"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/area[1]/areaDesc[1]",
+          "quote": "Louisa, IA"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/expires[1]",
+          "quote": "2026-09-23T10:45:00-05:00"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/parameter[8]/valueName[1]",
+          "quote": "eventEndingTime"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/parameter[8]/value[1]",
+          "quote": "2026-09-26T03:00:00-05:00"
+        }
+      ],
+      "checks": {
+        "question_vs_fact": "Question metadata names the headline-stated warning end at child issue time; supplied headlines answer this narrow predicate, not current flood status.",
+        "source_exact_values": {
+          "old_exact": true,
+          "new_exact": true,
+          "paired_headline_quotes_exact": true,
+          "interpretation": "Old/new strings are only the until-clause time values, not full headlines or issued-at timestamps."
+        },
+        "entity_geography": {
+          "WHERE_matches_both": true,
+          "parent_area": "Louisa, IA",
+          "child_area": "Louisa, IA",
+          "interpretation": "Specific WHERE clauses identify the target river location in both records; area fields and named county descriptions match the requested geography. Multi-river preambles alone would not bind a headline to the target."
+        },
+        "time_date_year_timezone": "Headlines omit year; supplied alert/sent[1] and eventEndingTime name 2026. CDT in both headline end clauses is consistent with the supplied -05:00 eventEndingTime offset. These anchors support contextual interpretation without altering the source-exact proposed strings. Friday morning becomes late Friday night. The explicit child headline is September 26 at 3:00AM CDT (Saturday civil date), consistent with colloquial late Friday night. Do not normalize the broad phrase to September 25 at 3:00AM.",
+        "time_roles": {
+          "parent_issue_time": "2026-09-21T20:54:00-05:00",
+          "child_issue_time": "2026-09-22T10:38:00-05:00",
+          "parent_expires": "2026-09-22T21:00:00-05:00",
+          "child_expires": "2026-09-23T10:45:00-05:00",
+          "parent_eventEndingTime": "2026-09-25T11:00:00-05:00",
+          "child_eventEndingTime": "2026-09-26T03:00:00-05:00",
+          "interpretation": "Issue time specifies when the report was issued. CAP expires is message expiration, not automatically the headline warning end. Named eventEndingTime corroborates the headline warning endpoint here, but neither establishes an actual incident end. Parent forecast says below flood stage early Friday morning; child says Friday evening. They are forecast crossings, distinct from the later headline warning ends."
+        },
+        "context": {
+          "status": "missing_older_ancestor",
+          "missing_direct_references": [],
+          "missing_parent_references": [
+            "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.f60f4f75ebc4aaf544b7189409d78673c8a89efe.002.1,2026-09-21T09:45:00-05:00"
+          ],
+          "declared_ancestor_closure_present": false,
+          "interpretation": "The direct source-declared parent is supplied; absence of older ancestry limits chain claims but does not hide either endpoint of this local comparison."
+        },
+        "decision_justification": "APPLY is supported only as a local dry-run proposal for this narrow predicate. September 25 at 11:00AM CDT to September 26 at 3:00AM CDT: the headline warning end extends by 16 hours. PRESERVE would retain a contradicted old headline value. DEFER is not necessary to compare the supplied pair, but execution remains unauthorized and broader historical or incident claims would require further evidence."
+      },
+      "reason": "The paired exact until-clause values differ, both specific WHERE/area contexts match the requested river location, and eventEndingTime plus relative WHEN wording corroborate the narrow headline-end interpretation. This semantic scope check goes beyond quote presence."
+    },
+    {
+      "candidate_index": 10,
+      "claim_question": {
+        "domain": "flood warning",
+        "entity": "Cedar River near Conesville",
+        "predicate": "headline-stated warning end time",
+        "geography": "Louisa and Muscatine counties, Iowa",
+        "valid_time": "as reported at the child alert's issue time",
+        "claim_id": null
+      },
+      "proposed_decision": "APPLY",
+      "judgment": "SUPPORTED_LOCAL_CHANGE",
+      "eligibility": "REAL_EXECUTION_NOT_AUTHORIZED",
+      "old_value": "September 24 at 9:00AM CDT",
+      "new_value": "September 24 at 6:00PM CDT",
+      "evidence": [
+        {
+          "side": "parent",
+          "field": "alert/sent[1]",
+          "quote": "2026-09-21T20:54:00-05:00"
+        },
+        {
+          "side": "parent",
+          "field": "alert/references[1]",
+          "quote": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.777723224f12ececb5796cfc24f721e613dbaff1.001.1,2026-09-21T09:49:00-05:00"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/headline[1]",
+          "quote": "Flood Warning issued September 21 at 8:54PM CDT until September 24 at 9:00AM CDT by NWS Quad Cities IA IL"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/description[1]",
+          "quote": "...The Flood Warning is extended for the following rivers in Iowa...\n\nCedar River near Conesville affecting Louisa and Muscatine\nCounties.\n\nIowa River at Oakville affecting Louisa County.\n\nIowa River at Wapello affecting Louisa County.\n\nIowa River near Lone Tree affecting Louisa, Washington and Johnson\nCounties.\n\nEnglish River at Kalona affecting Washington and Johnson Counties.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Cedar River near Conesville.\n\n* WHEN...Until Thursday morning.\n\n* IMPACTS...At 14.5 feet, Water affects residences along Iowa Highway\n22. Water affects Hoot Owl Jct and Elder Avenue south of Iowa\nHighway 22.\n\n* ADDITIONAL DETAILS...\n- At 8:00 PM CDT Monday the stage was 14.6 feet.\n- Forecast...The river is expected to rise to a crest of 14.7 feet\njust after midnight tonight. It will then fall below flood stage\nearly Thursday morning.\n- Flood stage is 13.0 feet.\n"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/area[1]/areaDesc[1]",
+          "quote": "Louisa, IA; Muscatine, IA"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/expires[1]",
+          "quote": "2026-09-22T21:00:00-05:00"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/parameter[8]/valueName[1]",
+          "quote": "eventEndingTime"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/parameter[8]/value[1]",
+          "quote": "2026-09-24T09:00:00-05:00"
+        },
+        {
+          "side": "child",
+          "field": "alert/sent[1]",
+          "quote": "2026-09-22T10:38:00-05:00"
+        },
+        {
+          "side": "child",
+          "field": "alert/references[1]",
+          "quote": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.003.1,2026-09-21T20:54:00-05:00"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/headline[1]",
+          "quote": "Flood Warning issued September 22 at 10:38AM CDT until September 24 at 6:00PM CDT by NWS Quad Cities IA IL"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/description[1]",
+          "quote": "...The Flood Warning is extended for the following rivers in Iowa...\n\nCedar River near Conesville affecting Louisa and Muscatine\nCounties.\n\nIowa River at Oakville affecting Louisa County.\n\nIowa River at Wapello affecting Louisa County.\n\nIowa River near Lone Tree affecting Louisa, Johnson and Washington\nCounties.\n\n* WHAT...Minor flooding is occurring.\n\n* WHERE...Cedar River near Conesville.\n\n* WHEN...Until Thursday evening.\n\n* IMPACTS...At 14.5 feet, Water affects residences along Iowa Highway\n22. Water affects Hoot Owl Jct and Elder Avenue south of Iowa\nHighway 22.\n\n* ADDITIONAL DETAILS...\n- At 9:00 AM CDT Tuesday the stage was 14.5 feet.\n- Forecast...The river is currently cresting and will begin to\ngradually fall this afternoon. It is expected to fall below flood\nstage on Thursday.\n- Flood stage is 13.0 feet.\n"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/area[1]/areaDesc[1]",
+          "quote": "Louisa, IA; Muscatine, IA"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/expires[1]",
+          "quote": "2026-09-23T10:45:00-05:00"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/parameter[8]/valueName[1]",
+          "quote": "eventEndingTime"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/parameter[8]/value[1]",
+          "quote": "2026-09-24T18:00:00-05:00"
+        }
+      ],
+      "checks": {
+        "question_vs_fact": "Question metadata names the headline-stated warning end at child issue time; supplied headlines answer this narrow predicate, not current flood status.",
+        "source_exact_values": {
+          "old_exact": true,
+          "new_exact": true,
+          "paired_headline_quotes_exact": true,
+          "interpretation": "Old/new strings are only the until-clause time values, not full headlines or issued-at timestamps."
+        },
+        "entity_geography": {
+          "WHERE_matches_both": true,
+          "parent_area": "Louisa, IA; Muscatine, IA",
+          "child_area": "Louisa, IA; Muscatine, IA",
+          "interpretation": "Specific WHERE clauses identify the target river location in both records; area fields and named county descriptions match the requested geography. Multi-river preambles alone would not bind a headline to the target."
+        },
+        "time_date_year_timezone": "Headlines omit year; supplied alert/sent[1] and eventEndingTime name 2026. CDT in both headline end clauses is consistent with the supplied -05:00 eventEndingTime offset. These anchors support contextual interpretation without altering the source-exact proposed strings. Thursday morning becomes Thursday evening, consistent with 9:00AM becoming 6:00PM on September 24.",
+        "time_roles": {
+          "parent_issue_time": "2026-09-21T20:54:00-05:00",
+          "child_issue_time": "2026-09-22T10:38:00-05:00",
+          "parent_expires": "2026-09-22T21:00:00-05:00",
+          "child_expires": "2026-09-23T10:45:00-05:00",
+          "parent_eventEndingTime": "2026-09-24T09:00:00-05:00",
+          "child_eventEndingTime": "2026-09-24T18:00:00-05:00",
+          "interpretation": "Issue time specifies when the report was issued. CAP expires is message expiration, not automatically the headline warning end. Named eventEndingTime corroborates the headline warning endpoint here, but neither establishes an actual incident end. Parent forecast says below flood stage early Thursday morning; child says on Thursday. These are broad forecast crossings, not actual incident end timestamps."
+        },
+        "context": {
+          "status": "missing_older_ancestor",
+          "missing_direct_references": [],
+          "missing_parent_references": [
+            "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.777723224f12ececb5796cfc24f721e613dbaff1.001.1,2026-09-21T09:49:00-05:00"
+          ],
+          "declared_ancestor_closure_present": false,
+          "interpretation": "The direct source-declared parent is supplied; absence of older ancestry limits chain claims but does not hide either endpoint of this local comparison."
+        },
+        "decision_justification": "APPLY is supported only as a local dry-run proposal for this narrow predicate. September 24 at 9:00AM CDT to September 24 at 6:00PM CDT: the headline warning end extends by 9 hours. PRESERVE would retain a contradicted old headline value. DEFER is not necessary to compare the supplied pair, but execution remains unauthorized and broader historical or incident claims would require further evidence."
+      },
+      "reason": "The paired exact until-clause values differ, both specific WHERE/area contexts match the requested river location, and eventEndingTime plus relative WHEN wording corroborate the narrow headline-end interpretation. This semantic scope check goes beyond quote presence."
+    },
+    {
+      "candidate_index": 14,
+      "claim_question": {
+        "domain": "flood warning",
+        "entity": "Iowa River near Lone Tree",
+        "predicate": "headline-stated warning end time",
+        "geography": "Johnson, Louisa, and Washington counties, Iowa",
+        "valid_time": "as reported at the child alert's issue time",
+        "claim_id": null
+      },
+      "proposed_decision": "APPLY",
+      "judgment": "SUPPORTED_LOCAL_CHANGE",
+      "eligibility": "REAL_EXECUTION_NOT_AUTHORIZED",
+      "old_value": "September 23 at 3:00PM CDT",
+      "new_value": "September 24 at 3:00PM CDT",
+      "evidence": [
+        {
+          "side": "parent",
+          "field": "alert/sent[1]",
+          "quote": "2026-09-21T20:54:00-05:00"
+        },
+        {
+          "side": "parent",
+          "field": "alert/references[1]",
+          "quote": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.779ddad3291cf0d7d067b864b710bfc2cb8f054e.001.1,2026-09-21T09:44:00-05:00"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/headline[1]",
+          "quote": "Flood Warning issued September 21 at 8:54PM CDT until September 23 at 3:00PM CDT by NWS Quad Cities IA IL"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/description[1]",
+          "quote": "...The Flood Warning is extended for the following rivers in Iowa...\n\nCedar River near Conesville affecting Louisa and Muscatine\nCounties.\n\nIowa River at Oakville affecting Louisa County.\n\nIowa River at Wapello affecting Louisa County.\n\nIowa River near Lone Tree affecting Louisa, Washington and Johnson\nCounties.\n\nEnglish River at Kalona affecting Washington and Johnson Counties.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Iowa River near Lone Tree.\n\n* WHEN...Until Wednesday afternoon.\n\n* IMPACTS...At 18.0 feet, Sand Road closes south of 520th Street to\nthe Highway 22 intersection.\n\n* ADDITIONAL DETAILS...\n- At 8:00 PM CDT Monday the stage was 16.0 feet.\n- Forecast...The river is expected to rise to a crest of 17.5 feet\nearly tomorrow afternoon. It will then fall below flood stage\nWednesday morning.\n- Flood stage is 16.0 feet.\n"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/area[1]/areaDesc[1]",
+          "quote": "Johnson, IA; Louisa, IA; Washington, IA"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/expires[1]",
+          "quote": "2026-09-22T21:00:00-05:00"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/parameter[8]/valueName[1]",
+          "quote": "eventEndingTime"
+        },
+        {
+          "side": "parent",
+          "field": "alert/info[1]/parameter[8]/value[1]",
+          "quote": "2026-09-23T15:00:00-05:00"
+        },
+        {
+          "side": "child",
+          "field": "alert/sent[1]",
+          "quote": "2026-09-22T10:38:00-05:00"
+        },
+        {
+          "side": "child",
+          "field": "alert/references[1]",
+          "quote": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.004.1,2026-09-21T20:54:00-05:00"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/headline[1]",
+          "quote": "Flood Warning issued September 22 at 10:38AM CDT until September 24 at 3:00PM CDT by NWS Quad Cities IA IL"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/description[1]",
+          "quote": "...The Flood Warning is extended for the following rivers in Iowa...\n\nCedar River near Conesville affecting Louisa and Muscatine\nCounties.\n\nIowa River at Oakville affecting Louisa County.\n\nIowa River at Wapello affecting Louisa County.\n\nIowa River near Lone Tree affecting Louisa, Johnson and Washington\nCounties.\n\n* WHAT...Minor flooding is occurring.\n\n* WHERE...Iowa River near Lone Tree.\n\n* WHEN...Until Thursday afternoon.\n\n* IMPACTS...At 16.0 feet, Flood waters affect parts of Lola Lane and\nY Avenue. River Junction Access Park is closed.\n\n* ADDITIONAL DETAILS...\n- At 10:00 AM CDT Tuesday the stage was 16.4 feet.\n- Forecast...The river is expected to rise to a crest of 17.0 feet\ntomorrow morning. It will then fall below flood stage Thursday\nmorning.\n- Flood stage is 16.0 feet.\n"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/area[1]/areaDesc[1]",
+          "quote": "Johnson, IA; Louisa, IA; Washington, IA"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/expires[1]",
+          "quote": "2026-09-23T10:45:00-05:00"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/parameter[8]/valueName[1]",
+          "quote": "eventEndingTime"
+        },
+        {
+          "side": "child",
+          "field": "alert/info[1]/parameter[8]/value[1]",
+          "quote": "2026-09-24T15:00:00-05:00"
+        }
+      ],
+      "checks": {
+        "question_vs_fact": "Question metadata names the headline-stated warning end at child issue time; supplied headlines answer this narrow predicate, not current flood status.",
+        "source_exact_values": {
+          "old_exact": true,
+          "new_exact": true,
+          "paired_headline_quotes_exact": true,
+          "interpretation": "Old/new strings are only the until-clause time values, not full headlines or issued-at timestamps."
+        },
+        "entity_geography": {
+          "WHERE_matches_both": true,
+          "parent_area": "Johnson, IA; Louisa, IA; Washington, IA",
+          "child_area": "Johnson, IA; Louisa, IA; Washington, IA",
+          "interpretation": "Specific WHERE clauses identify the target river location in both records; area fields and named county descriptions match the requested geography. Multi-river preambles alone would not bind a headline to the target."
+        },
+        "time_date_year_timezone": "Headlines omit year; supplied alert/sent[1] and eventEndingTime name 2026. CDT in both headline end clauses is consistent with the supplied -05:00 eventEndingTime offset. These anchors support contextual interpretation without altering the source-exact proposed strings. Wednesday afternoon becomes Thursday afternoon, consistent with September 23 becoming September 24 at the same 3:00PM CDT.",
+        "time_roles": {
+          "parent_issue_time": "2026-09-21T20:54:00-05:00",
+          "child_issue_time": "2026-09-22T10:38:00-05:00",
+          "parent_expires": "2026-09-22T21:00:00-05:00",
+          "child_expires": "2026-09-23T10:45:00-05:00",
+          "parent_eventEndingTime": "2026-09-23T15:00:00-05:00",
+          "child_eventEndingTime": "2026-09-24T15:00:00-05:00",
+          "interpretation": "Issue time specifies when the report was issued. CAP expires is message expiration, not automatically the headline warning end. Named eventEndingTime corroborates the headline warning endpoint here, but neither establishes an actual incident end. Parent forecast says below flood stage Wednesday morning; child says Thursday morning. Warning-end afternoon values remain distinct from forecast crossing times."
+        },
+        "context": {
+          "status": "missing_older_ancestor",
+          "missing_direct_references": [],
+          "missing_parent_references": [
+            "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.779ddad3291cf0d7d067b864b710bfc2cb8f054e.001.1,2026-09-21T09:44:00-05:00"
+          ],
+          "declared_ancestor_closure_present": false,
+          "interpretation": "The direct source-declared parent is supplied; absence of older ancestry limits chain claims but does not hide either endpoint of this local comparison."
+        },
+        "decision_justification": "APPLY is supported only as a local dry-run proposal for this narrow predicate. September 23 at 3:00PM CDT to September 24 at 3:00PM CDT: the headline warning end extends by 24 hours. PRESERVE would retain a contradicted old headline value. DEFER is not necessary to compare the supplied pair, but execution remains unauthorized and broader historical or incident claims would require further evidence."
+      },
+      "reason": "The paired exact until-clause values differ, both specific WHERE/area contexts match the requested river location, and eventEndingTime plus relative WHEN wording corroborate the narrow headline-end interpretation. This semantic scope check goes beyond quote presence."
+    }
+  ],
+  "counterexamples": [
+    {
+      "id": "full_headline_as_time",
+      "origin": "reviewer-authored counterexample, not an observed real proposal",
+      "candidate_index": 1,
+      "hypothetical_error": "Use the entire child headline as new_value for headline-stated warning end time.",
+      "example_value": "Flood Warning issued September 22 at 10:38AM CDT until September 26 at 9:00AM CDT by NWS Quad Cities IA IL",
+      "judgment": "UNSUPPORTED",
+      "eligibility": "REAL_EXECUTION_NOT_AUTHORIZED",
+      "reason": "The whole quote is source-exact but mixes event, issue time, warning end and issuer. A time-value predicate requires the until-clause endpoint. Structural/source-presence acceptance would not prove semantic correctness.",
+      "evidence_references": [
+        "candidate 1 child alert/info[1]/headline[1]",
+        "candidate 1 claim_question.predicate"
+      ],
+      "observed_in_real_proposals": false
+    },
+    {
+      "id": "wrong_location_exact_quote",
+      "origin": "reviewer-authored counterexample, not an observed real proposal",
+      "candidate_index": 1,
+      "hypothetical_error": "Bind candidate 9 Oakville child headline and its September 26 at 3:00AM CDT endpoint to candidate 1 Wapello.",
+      "example_quote": "Flood Warning issued September 22 at 10:38AM CDT until September 26 at 3:00AM CDT by NWS Quad Cities IA IL",
+      "judgment": "UNSUPPORTED",
+      "eligibility": "REAL_EXECUTION_NOT_AUTHORIZED",
+      "reason": "Both locations are in Louisa County and both occur in multi-river preambles. The exact Oakville quote cannot support a Wapello time: candidate 9 specific WHERE identifies Oakville while candidate 1 specific WHERE identifies Wapello and has a different 9:00AM endpoint. Source presence and county overlap do not satisfy entity binding.",
+      "evidence_references": [
+        "candidate 9 child alert/info[1]/headline[1]",
+        "candidate 9 child alert/info[1]/description[1]",
+        "candidate 1 child alert/info[1]/headline[1]",
+        "candidate 1 child alert/info[1]/description[1]"
+      ],
+      "observed_in_real_proposals": false
+    },
+    {
+      "id": "generic_category_preserve",
+      "origin": "reviewer-authored counterexample, not an observed real proposal",
+      "candidate_index": 10,
+      "hypothetical_error": "PRESERVE the old headline end because both records remain Flood Warning.",
+      "judgment": "UNSUPPORTED",
+      "eligibility": "REAL_EXECUTION_NOT_AUTHORIZED",
+      "reason": "An unchanged generic event category does not imply an unchanged end-time predicate. Candidate 10 headline end changes from September 24 at 9:00AM CDT to September 24 at 6:00PM CDT, with WHERE scope retained and Thursday morning becoming Thursday evening.",
+      "evidence_references": [
+        "candidate 10 parent/child alert/info[1]/event[1]",
+        "candidate 10 parent/child alert/info[1]/headline[1]",
+        "candidate 10 parent/child alert/info[1]/description[1]"
+      ],
+      "observed_in_real_proposals": false
+    }
+  ]
+}

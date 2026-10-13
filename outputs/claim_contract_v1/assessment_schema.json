@@ -1,0 +1,762 @@
+{
+  "$defs": {
+    "AffectedScope": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "KNOWN",
+            "UNKNOWN",
+            "NOT_APPLICABLE"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "identifiers": {
+          "items": {
+            "$ref": "#/$defs/ScopeIdentifier"
+          },
+          "maxItems": 100,
+          "title": "Identifiers",
+          "type": "array"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "maxLength": 10000,
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reason"
+        }
+      },
+      "required": [
+        "status",
+        "identifiers",
+        "reason"
+      ],
+      "title": "AffectedScope",
+      "type": "object"
+    },
+    "ClaimOperation": {
+      "additionalProperties": false,
+      "properties": {
+        "operation": {
+          "enum": [
+            "ADD",
+            "REPLACE",
+            "RETRACT",
+            "CONFIRM"
+          ],
+          "title": "Operation",
+          "type": "string"
+        },
+        "expected_claim": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ScopedClaim"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "proposed_claim": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ScopedClaim"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "support": {
+          "$ref": "#/$defs/Support"
+        }
+      },
+      "required": [
+        "operation",
+        "expected_claim",
+        "proposed_claim",
+        "support"
+      ],
+      "title": "ClaimOperation",
+      "type": "object"
+    },
+    "FieldQuotation": {
+      "additionalProperties": false,
+      "description": "A half-open character range within one indexed normalized source field.",
+      "properties": {
+        "source": {
+          "$ref": "#/$defs/SourceIdentity"
+        },
+        "field_path": {
+          "maxLength": 500,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Field Path",
+          "type": "string"
+        },
+        "field_index": {
+          "minimum": 0,
+          "title": "Field Index",
+          "type": "integer"
+        },
+        "start": {
+          "minimum": 0,
+          "title": "Start",
+          "type": "integer"
+        },
+        "end": {
+          "exclusiveMinimum": 0,
+          "title": "End",
+          "type": "integer"
+        },
+        "quote": {
+          "maxLength": 10000,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Quote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source",
+        "field_path",
+        "field_index",
+        "start",
+        "end",
+        "quote"
+      ],
+      "title": "FieldQuotation",
+      "type": "object"
+    },
+    "Geography": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "KNOWN",
+            "UNKNOWN"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "identifiers": {
+          "items": {
+            "$ref": "#/$defs/ScopeIdentifier"
+          },
+          "maxItems": 100,
+          "title": "Identifiers",
+          "type": "array"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "maxLength": 10000,
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Description"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "maxLength": 10000,
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reason"
+        }
+      },
+      "required": [
+        "status",
+        "identifiers",
+        "description",
+        "reason"
+      ],
+      "title": "Geography",
+      "type": "object"
+    },
+    "LifecycleAssessment": {
+      "additionalProperties": false,
+      "properties": {
+        "action": {
+          "enum": [
+            "NONE",
+            "SUPERSEDE_REFERENCED_ALERT",
+            "CANCEL_REFERENCED_ALERT"
+          ],
+          "title": "Action",
+          "type": "string"
+        },
+        "referenced_sources": {
+          "items": {
+            "$ref": "#/$defs/SourceReference"
+          },
+          "maxItems": 100,
+          "title": "Referenced Sources",
+          "type": "array"
+        },
+        "reason": {
+          "maxLength": 10000,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "action",
+        "referenced_sources",
+        "reason"
+      ],
+      "title": "LifecycleAssessment",
+      "type": "object"
+    },
+    "NoChangeEvidence": {
+      "additionalProperties": false,
+      "properties": {
+        "expected_claim": {
+          "$ref": "#/$defs/ScopedClaim"
+        },
+        "support": {
+          "$ref": "#/$defs/Support"
+        }
+      },
+      "required": [
+        "expected_claim",
+        "support"
+      ],
+      "title": "NoChangeEvidence",
+      "type": "object"
+    },
+    "ScopeIdentifier": {
+      "additionalProperties": false,
+      "properties": {
+        "namespace": {
+          "maxLength": 500,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Namespace",
+          "type": "string"
+        },
+        "identifier": {
+          "maxLength": 500,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Identifier",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "geography",
+            "road",
+            "lane",
+            "direction",
+            "route",
+            "trip",
+            "stop",
+            "vehicle",
+            "other"
+          ],
+          "title": "Kind",
+          "type": "string"
+        }
+      },
+      "required": [
+        "namespace",
+        "identifier",
+        "kind"
+      ],
+      "title": "ScopeIdentifier",
+      "type": "object"
+    },
+    "ScopedClaim": {
+      "additionalProperties": false,
+      "properties": {
+        "contract_version": {
+          "const": "scoped-claim-v1",
+          "title": "Contract Version",
+          "type": "string"
+        },
+        "claim_id": {
+          "maxLength": 500,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Claim Id",
+          "type": "string"
+        },
+        "entity": {
+          "maxLength": 500,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Entity",
+          "type": "string"
+        },
+        "predicate": {
+          "maxLength": 500,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Predicate",
+          "type": "string"
+        },
+        "value": {
+          "maxLength": 10000,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Value",
+          "type": "string"
+        },
+        "active": {
+          "title": "Active",
+          "type": "boolean"
+        },
+        "geography": {
+          "$ref": "#/$defs/Geography"
+        },
+        "affected_scope": {
+          "$ref": "#/$defs/AffectedScope"
+        },
+        "validity_periods": {
+          "items": {
+            "$ref": "#/$defs/ValidityPeriod"
+          },
+          "maxItems": 100,
+          "minItems": 1,
+          "title": "Validity Periods",
+          "type": "array"
+        },
+        "source": {
+          "$ref": "#/$defs/SourceIdentity"
+        },
+        "citations": {
+          "items": {
+            "$ref": "#/$defs/FieldQuotation"
+          },
+          "maxItems": 100,
+          "minItems": 1,
+          "title": "Citations",
+          "type": "array"
+        }
+      },
+      "required": [
+        "contract_version",
+        "claim_id",
+        "entity",
+        "predicate",
+        "value",
+        "active",
+        "geography",
+        "affected_scope",
+        "validity_periods",
+        "source",
+        "citations"
+      ],
+      "title": "ScopedClaim",
+      "type": "object"
+    },
+    "SourceContext": {
+      "additionalProperties": false,
+      "properties": {
+        "relation": {
+          "enum": [
+            "NEW_ALERT",
+            "UPDATE",
+            "CANCEL",
+            "OTHER"
+          ],
+          "title": "Relation",
+          "type": "string"
+        },
+        "current_source": {
+          "$ref": "#/$defs/SourceIdentity"
+        },
+        "header_only": {
+          "title": "Header Only",
+          "type": "boolean"
+        },
+        "declared_predecessors": {
+          "items": {
+            "$ref": "#/$defs/SourceReference"
+          },
+          "maxItems": 100,
+          "title": "Declared Predecessors",
+          "type": "array"
+        },
+        "available_direct_predecessors": {
+          "items": {
+            "$ref": "#/$defs/SourceIdentity"
+          },
+          "maxItems": 100,
+          "title": "Available Direct Predecessors",
+          "type": "array"
+        },
+        "missing_direct_predecessors": {
+          "items": {
+            "$ref": "#/$defs/SourceReference"
+          },
+          "maxItems": 100,
+          "title": "Missing Direct Predecessors",
+          "type": "array"
+        },
+        "missing_older_predecessors": {
+          "items": {
+            "$ref": "#/$defs/SourceReference"
+          },
+          "maxItems": 100,
+          "title": "Missing Older Predecessors",
+          "type": "array"
+        },
+        "older_context_status": {
+          "enum": [
+            "COMPLETE",
+            "GAPS",
+            "UNKNOWN"
+          ],
+          "title": "Older Context Status",
+          "type": "string"
+        },
+        "context_reason": {
+          "anyOf": [
+            {
+              "maxLength": 10000,
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Context Reason"
+        }
+      },
+      "required": [
+        "relation",
+        "current_source",
+        "header_only",
+        "declared_predecessors",
+        "available_direct_predecessors",
+        "missing_direct_predecessors",
+        "missing_older_predecessors",
+        "older_context_status",
+        "context_reason"
+      ],
+      "title": "SourceContext",
+      "type": "object"
+    },
+    "SourceIdentity": {
+      "additionalProperties": false,
+      "properties": {
+        "family": {
+          "enum": [
+            "NWS",
+            "IPAWS",
+            "GTFS_RT",
+            "WZDX"
+          ],
+          "title": "Family",
+          "type": "string"
+        },
+        "provider_id": {
+          "maxLength": 500,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Provider Id",
+          "type": "string"
+        },
+        "message_id": {
+          "maxLength": 500,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "version_id": {
+          "maxLength": 500,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Version Id",
+          "type": "string"
+        },
+        "raw_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Raw Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "family",
+        "provider_id",
+        "message_id",
+        "version_id",
+        "raw_sha256"
+      ],
+      "title": "SourceIdentity",
+      "type": "object"
+    },
+    "SourceReference": {
+      "additionalProperties": false,
+      "description": "Declared key for unavailable records; never fabricate version/raw bindings.",
+      "properties": {
+        "family": {
+          "enum": [
+            "NWS",
+            "IPAWS",
+            "GTFS_RT",
+            "WZDX"
+          ],
+          "title": "Family",
+          "type": "string"
+        },
+        "provider_id": {
+          "maxLength": 500,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Provider Id",
+          "type": "string"
+        },
+        "message_id": {
+          "maxLength": 500,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "version_id": {
+          "anyOf": [
+            {
+              "maxLength": 500,
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Version Id"
+        },
+        "raw_sha256": {
+          "anyOf": [
+            {
+              "pattern": "^[0-9a-f]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Raw Sha256"
+        },
+        "identity_reason": {
+          "anyOf": [
+            {
+              "maxLength": 10000,
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Identity Reason"
+        }
+      },
+      "required": [
+        "family",
+        "provider_id",
+        "message_id",
+        "version_id",
+        "raw_sha256",
+        "identity_reason"
+      ],
+      "title": "SourceReference",
+      "type": "object"
+    },
+    "Support": {
+      "additionalProperties": false,
+      "description": "Authored support assertion; its presence is not semantic proof.",
+      "properties": {
+        "statement": {
+          "maxLength": 10000,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Statement",
+          "type": "string"
+        },
+        "citations": {
+          "items": {
+            "$ref": "#/$defs/FieldQuotation"
+          },
+          "maxItems": 100,
+          "minItems": 1,
+          "title": "Citations",
+          "type": "array"
+        },
+        "semantic_status": {
+          "enum": [
+            "NOT_EVALUATED",
+            "REVIEWER_ASSERTED"
+          ],
+          "title": "Semantic Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "statement",
+        "citations",
+        "semantic_status"
+      ],
+      "title": "Support",
+      "type": "object"
+    },
+    "TimeBound": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "KNOWN",
+            "UNKNOWN",
+            "UNBOUNDED"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "instant": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Instant"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "maxLength": 10000,
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reason"
+        }
+      },
+      "required": [
+        "status",
+        "instant",
+        "reason"
+      ],
+      "title": "TimeBound",
+      "type": "object"
+    },
+    "ValidityPeriod": {
+      "additionalProperties": false,
+      "description": "Separate periods; unknown bounds are not assumed to extend forever.",
+      "properties": {
+        "start": {
+          "$ref": "#/$defs/TimeBound"
+        },
+        "end": {
+          "$ref": "#/$defs/TimeBound"
+        }
+      },
+      "required": [
+        "start",
+        "end"
+      ],
+      "title": "ValidityPeriod",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "contract_version": {
+      "const": "claim-assessment-v1",
+      "title": "Contract Version",
+      "type": "string"
+    },
+    "decision": {
+      "enum": [
+        "APPLY",
+        "PRESERVE",
+        "DEFER",
+        "NOT_ASSESSED"
+      ],
+      "title": "Decision",
+      "type": "string"
+    },
+    "context": {
+      "$ref": "#/$defs/SourceContext"
+    },
+    "lifecycle": {
+      "$ref": "#/$defs/LifecycleAssessment"
+    },
+    "operations": {
+      "items": {
+        "$ref": "#/$defs/ClaimOperation"
+      },
+      "maxItems": 100,
+      "title": "Operations",
+      "type": "array"
+    },
+    "no_change_evidence": {
+      "items": {
+        "$ref": "#/$defs/NoChangeEvidence"
+      },
+      "maxItems": 100,
+      "title": "No Change Evidence",
+      "type": "array"
+    },
+    "reason": {
+      "maxLength": 10000,
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Reason",
+      "type": "string"
+    },
+    "execution_authorized": {
+      "const": false,
+      "title": "Execution Authorized",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "contract_version",
+    "decision",
+    "context",
+    "lifecycle",
+    "operations",
+    "no_change_evidence",
+    "reason",
+    "execution_authorized"
+  ],
+  "title": "ClaimAssessment",
+  "type": "object"
+}

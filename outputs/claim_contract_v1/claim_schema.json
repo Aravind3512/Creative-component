@@ -1,0 +1,390 @@
+{
+  "$defs": {
+    "AffectedScope": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "KNOWN",
+            "UNKNOWN",
+            "NOT_APPLICABLE"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "identifiers": {
+          "items": {
+            "$ref": "#/$defs/ScopeIdentifier"
+          },
+          "maxItems": 100,
+          "title": "Identifiers",
+          "type": "array"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "maxLength": 10000,
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reason"
+        }
+      },
+      "required": [
+        "status",
+        "identifiers",
+        "reason"
+      ],
+      "title": "AffectedScope",
+      "type": "object"
+    },
+    "FieldQuotation": {
+      "additionalProperties": false,
+      "description": "A half-open character range within one indexed normalized source field.",
+      "properties": {
+        "source": {
+          "$ref": "#/$defs/SourceIdentity"
+        },
+        "field_path": {
+          "maxLength": 500,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Field Path",
+          "type": "string"
+        },
+        "field_index": {
+          "minimum": 0,
+          "title": "Field Index",
+          "type": "integer"
+        },
+        "start": {
+          "minimum": 0,
+          "title": "Start",
+          "type": "integer"
+        },
+        "end": {
+          "exclusiveMinimum": 0,
+          "title": "End",
+          "type": "integer"
+        },
+        "quote": {
+          "maxLength": 10000,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Quote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source",
+        "field_path",
+        "field_index",
+        "start",
+        "end",
+        "quote"
+      ],
+      "title": "FieldQuotation",
+      "type": "object"
+    },
+    "Geography": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "KNOWN",
+            "UNKNOWN"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "identifiers": {
+          "items": {
+            "$ref": "#/$defs/ScopeIdentifier"
+          },
+          "maxItems": 100,
+          "title": "Identifiers",
+          "type": "array"
+        },
+        "description": {
+          "anyOf": [
+            {
+              "maxLength": 10000,
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Description"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "maxLength": 10000,
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reason"
+        }
+      },
+      "required": [
+        "status",
+        "identifiers",
+        "description",
+        "reason"
+      ],
+      "title": "Geography",
+      "type": "object"
+    },
+    "ScopeIdentifier": {
+      "additionalProperties": false,
+      "properties": {
+        "namespace": {
+          "maxLength": 500,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Namespace",
+          "type": "string"
+        },
+        "identifier": {
+          "maxLength": 500,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Identifier",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "geography",
+            "road",
+            "lane",
+            "direction",
+            "route",
+            "trip",
+            "stop",
+            "vehicle",
+            "other"
+          ],
+          "title": "Kind",
+          "type": "string"
+        }
+      },
+      "required": [
+        "namespace",
+        "identifier",
+        "kind"
+      ],
+      "title": "ScopeIdentifier",
+      "type": "object"
+    },
+    "SourceIdentity": {
+      "additionalProperties": false,
+      "properties": {
+        "family": {
+          "enum": [
+            "NWS",
+            "IPAWS",
+            "GTFS_RT",
+            "WZDX"
+          ],
+          "title": "Family",
+          "type": "string"
+        },
+        "provider_id": {
+          "maxLength": 500,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Provider Id",
+          "type": "string"
+        },
+        "message_id": {
+          "maxLength": 500,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "version_id": {
+          "maxLength": 500,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Version Id",
+          "type": "string"
+        },
+        "raw_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Raw Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "family",
+        "provider_id",
+        "message_id",
+        "version_id",
+        "raw_sha256"
+      ],
+      "title": "SourceIdentity",
+      "type": "object"
+    },
+    "TimeBound": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "KNOWN",
+            "UNKNOWN",
+            "UNBOUNDED"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "instant": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Instant"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "maxLength": 10000,
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reason"
+        }
+      },
+      "required": [
+        "status",
+        "instant",
+        "reason"
+      ],
+      "title": "TimeBound",
+      "type": "object"
+    },
+    "ValidityPeriod": {
+      "additionalProperties": false,
+      "description": "Separate periods; unknown bounds are not assumed to extend forever.",
+      "properties": {
+        "start": {
+          "$ref": "#/$defs/TimeBound"
+        },
+        "end": {
+          "$ref": "#/$defs/TimeBound"
+        }
+      },
+      "required": [
+        "start",
+        "end"
+      ],
+      "title": "ValidityPeriod",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "contract_version": {
+      "const": "scoped-claim-v1",
+      "title": "Contract Version",
+      "type": "string"
+    },
+    "claim_id": {
+      "maxLength": 500,
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Claim Id",
+      "type": "string"
+    },
+    "entity": {
+      "maxLength": 500,
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Entity",
+      "type": "string"
+    },
+    "predicate": {
+      "maxLength": 500,
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Predicate",
+      "type": "string"
+    },
+    "value": {
+      "maxLength": 10000,
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Value",
+      "type": "string"
+    },
+    "active": {
+      "title": "Active",
+      "type": "boolean"
+    },
+    "geography": {
+      "$ref": "#/$defs/Geography"
+    },
+    "affected_scope": {
+      "$ref": "#/$defs/AffectedScope"
+    },
+    "validity_periods": {
+      "items": {
+        "$ref": "#/$defs/ValidityPeriod"
+      },
+      "maxItems": 100,
+      "minItems": 1,
+      "title": "Validity Periods",
+      "type": "array"
+    },
+    "source": {
+      "$ref": "#/$defs/SourceIdentity"
+    },
+    "citations": {
+      "items": {
+        "$ref": "#/$defs/FieldQuotation"
+      },
+      "maxItems": 100,
+      "minItems": 1,
+      "title": "Citations",
+      "type": "array"
+    }
+  },
+  "required": [
+    "contract_version",
+    "claim_id",
+    "entity",
+    "predicate",
+    "value",
+    "active",
+    "geography",
+    "affected_scope",
+    "validity_periods",
+    "source",
+    "citations"
+  ],
+  "title": "ScopedClaim",
+  "type": "object"
+}

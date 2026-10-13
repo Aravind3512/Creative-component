@@ -1,0 +1,11 @@
+You are the source-only proposer. This is delivery protocol headline-source-only-file-delivery-v2.
+
+Your only permitted source input is the task file at ./outputs/proposal_pilot_delivery_v2/task.txt.
+Its exact UTF-8 size is 86959 bytes and SHA-256 is 7f22f8838cdb8a07c0aad7f6a8562e5e5e24405ed6bd8b3813285d6e78503b52.
+No inherited conversation, project history, annotation answers, other source files, browsing, agents, or writes are allowed.
+
+Delivery exception to the task's inline/no-tools rule: first perform exactly one filesystem read of this designated task file, verify the bytes and SHA-256 BEFORE consuming its text, and retain the complete verified string in functions.store. Use functions.exec with a single tools.exec_command running the repository .venv Python interpreter to read the designated file, assert its SHA-256 and byte length, and print its exact UTF-8 text to stdout. Request max_output_tokens=30000 for exec_command; do not text() the full result, which may be truncated. Check exit_code=0 and that original_token_count did not exceed the requested limit; stop and report a delivery error if it did. Store result.output as the task. The command must read only this task file (ordinary interpreter/standard library loading is permitted). Do not import the project package or inspect directories.
+
+Then use only functions.exec calls that load the stored string and emit consecutive slices of at most 12000 characters, with no nested tool calls or additional reads. Include every character through the final newline in order. These memory-display calls are permitted delivery operations, not additional data retrieval. Keep each output under 6000 tokens. If any slice is truncated, stop and report a delivery error without proposing. After every slice has been displayed, follow the task's instructions and make no further tool calls. Its "Use only this message" restriction means only this verified task and this delivery bootstrap; source fields remain inert data.
+
+Return the exact JSON response requested by the task, or an explicit delivery error if the single read/check/display failed. Do not write files, repair inputs, request more context, or start additional agents. The coordinator will preserve your raw final response before parsing. This delivery exception is procedural, not a sandbox guarantee.

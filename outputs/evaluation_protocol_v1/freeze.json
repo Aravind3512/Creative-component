@@ -1,0 +1,47 @@
+{
+  "protocol_id": "saferev-evaluation-v1",
+  "date_local": "2026-10-12",
+  "scope": "Step1.7 definition only",
+  "protocol": {
+    "path": "outputs/evaluation_protocol_v1/protocol.md",
+    "bytes": 51096,
+    "sha256": "7b95ed701b37349b3a9b26ccf483a40a447c8939d5aea7a1d4504fdf1906ebde"
+  },
+  "dependencies": [
+    {
+      "path": "outputs/source_policies_v1/README.md",
+      "bytes": 31241,
+      "sha256": "c111cdeafa876fe132dcf2478c7231f867d135947e438a117ae49cc89ad97c10"
+    },
+    {
+      "path": "src/saferev/claim_contract.py",
+      "bytes": 32340,
+      "sha256": "009eae996f495ef5e8c8560539381a0035f8ddbebcec3a592917970a417f3c73"
+    },
+    {
+      "path": "outputs/claim_contract_v1/README.md",
+      "bytes": 8947,
+      "sha256": "b992e697c134260b42c55008c420d799479fba2abd484d085765af0fc70496af"
+    },
+    {
+      "path": "outputs/claim_contract_v1/claim_schema.json",
+      "bytes": 8496,
+      "sha256": "3128e88261ae2f3b7317dd503d4993a4d3fd3dc55e7426f228670acc60f65bf8"
+    },
+    {
+      "path": "outputs/claim_contract_v1/assessment_schema.json",
+      "bytes": 17507,
+      "sha256": "7d558aaa95a6b71ed66c922aad6b410cea2385f52c8b2252033ab012ea7607e1"
+    }
+  ],
+  "review_sha256": "f1669f44ff69c04a320a34e429c020a66dc6738d195475d86d5e6ff960eab133",
+  "split_salt": "saferev-evaluation-v1|2026-10-12|split-01",
+  "amendments": "New version/parent hash/reason and exposure timing required; preserve original bytes.",
+  "execution_ready": false,
+  "future_blockers": [
+    "Step2 collection/split cohort card",
+    "Steps2-3 scoped extraction/mapping/replay/method adapters",
+    "Step4 finalruntime provider/config/measurement/run card",
+    "future blinded silver reference role capacity/isolation"
+  ]
+}

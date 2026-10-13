@@ -1,0 +1,14 @@
+{
+  "snapshot_files": 315,
+  "unchanged_files": 310,
+  "changed_existing_files": [
+    "docs/PROJECT_REQUIREMENTS.md",
+    "docs/PROJECT_WORKLOG.md",
+    "docs/project/ARCHITECTURE.md",
+    "docs/project/STATE.md",
+    "docs/project/DECISIONS.md"
+  ],
+  "cleanup_hashes_matched": 263,
+  "original_code_tests_data_database_annotations_outputs_unchanged": true,
+  "new_files_additive": true
+}

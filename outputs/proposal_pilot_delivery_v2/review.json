@@ -1,0 +1,8 @@
+{
+  "reviewer": "/root/delivery_v2_review",
+  "requested_model": "gpt-6.1-sol",
+  "effort": "medium",
+  "verdict": "PASS",
+  "bootstrap_sha256": "b065a20063c1d0f25cb0d5f939f1f5fdccf61484ca89ca4b7586d50f71d4e003",
+  "checks": "Byte/hash identity, single designated read, eight slices, decoded text hash, v1 retry/output parity, focused 43 tests; no blocking findings"
+}
