@@ -1,4 +1,3 @@
-# Runtime artifacts and local-only configuration
 .venv/
 venv/
 __pycache__/
@@ -6,10 +5,6 @@ __pycache__/
 *.egg-info/
 build/
 dist/
-data/
-outputs/
-docs/
-tests/
 AGENTS.md
 .agents/
 .codex/
@@ -20,11 +15,13 @@ AGENTS.md
 *.key
 *.db
 *.sqlite*
-.DS_Store
+data/raw/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
 .coverage
 htmlcov/
+.DS_Store
 CODE_REVIEW/
 work/
+.presentation-build/
