@@ -2,18 +2,20 @@
 
 Project status and worklog. Existing internal prototype/package name: SafeRev.
 
-Last reviewed: **October 13, 2026 (America/Chicago)**. This is the running explanation of
+Last reviewed: **October 14, 2026 (America/Chicago)**. This is the running explanation of
 what was changed, why, what was verified, and what should happen next. Update it after
-every meaningful project task using [PROJECT_WORK_PROMPT.md](PROJECT_WORK_PROMPT.md).
+every meaningful project task using [STEP2_WORK_PROMPT.md](STEP2_WORK_PROMPT.md).
 Historical entries describe the evidence available at that time; newer audits supersede
 older counts without erasing them.
 
-Current migration status: GitHub research transfer verified on October 13; database prepared outside Git; cloud refresh and restoration pending. See the latest migration entry below. Step 1 remains complete.
+Current migration status: private GitHub checkpoint persistence is authorized and
+verified; follow docs/maintenance/GITHUB_SYNC.md. Step1 remains complete.
 
-Current SEQ3 request (October 13): continue Step 2. Steps 2.1–2.3 are verified
-for their documented gates; 2.4 is in progress with the receipt-bound metadata bridge
-verified. One approved static-context GET completed. Fresh real-time collection,
-reservation and labeling have not begun.
+Current SEQ3 request: continue Step2. Steps2.1–2.4 have their documented historical
+gate evidence; the October14 registry concurrency defect now has a verified working
+correction. Two compression defects remain open, holding four-root live collection.
+One actual intake/reservation transaction exists; no quota-contributing eligible
+pairs or reference labels. The NWS body window expired without execution.
 
 ## Step 2 live tracker
 
@@ -25,16 +27,17 @@ numbered gate; any live capture remains bounded by an additive collection card.
 | Sub-step | Deliverable | Status | Acceptance evidence |
 | --- | --- | --- | --- |
 | 2.1 | Existing exposed capture inventory, mechanical candidates and collection prerequisites | verified | October 13 entry below; outputs/existing_capture_audit_v1/: 170 source files, exact legacy/deterministic reproduction, nine boundary tests, combined 280-test pass, static checks and preservation receipts. |
-| 2.2 | Pin collection/capture/split contracts and implement offline-tested capture-only boundary | verified | October 13 closure below: disabled hashed card/schema/manifest and separate worker, 20 focused checks, 300 full combined tests, Ruff/strict Mypy 29 files, exact frozen reproduction, preservation and active schedule parity. No live capture or split assignment. |
+| 2.2 | Pin collection/capture/split contracts and implement offline-tested capture-only boundary | historical gate verified; compression remediation pending | October 13 closure below: disabled hashed card/schema/manifest and separate worker, 20 focused checks, 300 full combined tests, Ruff/strict Mypy 29 files, exact frozen reproduction, preservation and active schedule parity. No live capture or split assignment. |
 | 2.3 | Source-aware decoding and policy-eligible revision candidates | verified | October 13 offline policy gate closure: ten modules/190 focused boundaries, full 490 tests, Ruff/Mypy 40 files, official schema/package verification and preserved freezes. Real quotas/reservation/semantic truth not inferred; live context gaps retained. |
-| 2.4 | Conservative grouping, exposure registry and fresh reservation | verified | October 14 actual first intake gate: four bounded captures, complete metadata/exposure screening, 40 assignments/24 reserved WZDx candidate components, zero prohibited overlap or semantic delivery; shared-parent denial passes. outputs/step2_4_closure_v1/. Quota contributions remain zero; source exclusions retained. |
-| 2.5 | Bounded live collection toward per-source targets | in progress | Pinned live cohorts, repeat/outage/restart/staleness/backlog checks, auditable eligible counts and retained shortfalls/resource exhaustion. |
+| 2.4 | Conservative grouping, exposure registry and fresh reservation | verified | October 14 actual first intake gate: four bounded captures, complete metadata/exposure screening, 40 assignments/24 reserved WZDx candidate components, zero prohibited overlap or semantic delivery; shared-parent denial passes. outputs/step2_4_closure_v1/. Quota contributions remain zero; source exclusions retained. October14 registry race correction: outputs/registry_race_fix_v1/, three regressions/full621 tests; original single-writer evidence retained. |
+| 2.5 | Bounded live collection toward per-source targets | in progress — remediation hold | Two open compression findings block four-root live collection. Next versioned bounded-decode/eof correction, then current additive collection cards and genuine quota evidence. Old NWS window expired unexecuted; no implicit renewal. |
 | 2.6 | Blinded silver references | pending | Two separate source-only passes, retained disagreements/failures, eligible references/exclusions and reserved-access prerequisite freeze; unresolved cross-stage dependencies block advancement. |
 | 2.7 | Freeze benchmark release and independently close Step 2 | pending | All four coverage targets, immutable manifests/labels/exposure accounting, reproduction, independent closure evidence and completed automation deletion. |
 
-## Current authorized work and Step 1 tracker
+## Historical Step 1 authorization and tracker
 
-The user's October 9 execution instruction authorizes **Step 1 only**, following
+The following October9 authorization is historical and superseded by the current
+Step2 tracker above. The user's October9 instruction authorized **Step1 only**, following
 [PROJECT_REQUIREMENTS.md](PROJECT_REQUIREMENTS.md). Steps 2–4, full benchmark
 collection, continuous feed monitoring, real-data claim execution and final runtime
 selection remain future work. The requirements record all four sources, final silver
@@ -2894,3 +2897,46 @@ claim execution, frozen edit or fix included. Next immediate action: versioned
 corrections for registry state consistency, bounded decoding and compressed eof,
 then focused regressions/full required checks/preservation before resuming those
 paths. Save all review artifacts and canonical records to the approved GitHub repo.
+
+
+## October 14, 2026 — Step2.4 registry race correction verified
+
+Goal: close Astra finding1 without changing frozen assignment encoding, old evidence
+or existing classifications. Source changes: group_registry.py adds a lock-bound
+RegistryCommit receipt and an optional compare-and-swap digest for record_access;
+ingest preserves its public component-list result through a compatibility wrapper.
+membership.py pins before screening, advances its own audit only from that exact
+head, commits against the returned head and uses lock-bound commit counters/digest.
+This prevents adopting a concurrent writer's unscreened version and avoids reporting
+a later writer's digest against an earlier index. Interrupted index publication is
+still retained for explicit recovery, not claimed crash-atomic.
+
+Three tests in tests/test_membership.py exercise real path interleavings after
+screening, after audit and after commit. First two abort before fresh versions or
+assignments and retain pending/failure; last preserves commit snapshot identity, with
+subsequent stale-index detection. Original Astra reproducer now refuses stale access;
+original review/code/logs remain unchanged. Amendment patch, parent/new hashes, all
+checks and protected-file preservation receipt: outputs/registry_race_fix_v1/.
+
+Actual checks: focused36 pass in2.78s; full621 pass in15.73s (existing AppTests
+included); Ruff no-cache, strict Mypy51 files, diff checks and frozen pilot pass.
+Saved packet/replay/legacy CAP reproduce in memory without report-overwriting CLIs.
+AST source comparison confirms v1 encoding functions/salt/domain unchanged. No UI
+change, live request, reference/model call, actual registry mutation or quota credit.
+No new independent Astra review invoked; focused local review/regressions recorded.
+
+Status: registry race remediation VERIFIED for this correction. The two compression
+findings remain open; four-root live collection remains on hold. Historical2.4 intake
+evidence preserved; no assertion of actual corpus contamination or repaired lineage.
+The NWS body window ended18:00UTC without a request/store; old card bytes retained.
+Working dependency pins changed, so do not reuse/re-pin/extend that old card.
+
+Next immediate step: versioned output-bounded decoding and compressed eof validation
+for the capture boundary, preserving original frozen worker/protocol bytes; then
+focused/full required verification before collection-card renewal. Step2 incomplete;
+existing automation remains active and GitHub checkpoint saves this milestone.
+
+Preservation receipt:610/617 baseline tracked files unchanged, seven intentional
+code/test/context edits, zero missing files. New regressions reuse existing exposed
+development fixtures with mock transport/temp stores and authored concurrent metadata;
+no fresh quota data. Original review/repro/capture/card/source bytes preserved.

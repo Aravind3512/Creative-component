@@ -104,3 +104,5 @@ Step 2.5 proposed collection: [NWS CAP-body worker and approval card](../outputs
 GitHub checkpoint procedure: [maintenance/GITHUB_SYNC.md](maintenance/GITHUB_SYNC.md).
 
 Formal code quality review (October14): [Astra Medium report](../outputs/code_review_20261014/ASTRA_REVIEW.md), [checks and reproduced findings](../outputs/code_review_20261014/VERIFICATION.json). Three open defects; review-only, no implementation fixes.
+
+Registry race correction: [amendment and verification](../outputs/registry_race_fix_v1/README.md). The original Astra report is historical; its registry race is corrected offline, with two compression findings still open.

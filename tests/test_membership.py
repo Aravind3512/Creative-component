@@ -186,3 +186,96 @@ def test_tied_clock_different_content_never_assigns(tmp_path):
     assert result["new_assignment_keys"] == 0 and result["all_attempts"] == 8
     screening = json.loads((tmp_path / "run/screening.json").read_text())
     assert any(e["blocks_reservation"] for e in screening["links"])
+
+
+@pytest.mark.parametrize("interleaving", ["after_screening", "after_audit"])
+def test_concurrent_exposed_copy_rejects_membership_without_assignment(
+    tmp_path, monkeypatch, interleaving
+):
+    import saferev.membership as membership
+    from saferev.group_registry import VersionRecord
+
+    f = setup(tmp_path)
+    registry = f[2]
+    original_screen = membership.screen_registered_intake
+    original_access = registry.record_access
+    targets = []
+
+    def insert_exposed_copy():
+        value = targets[0].version.model_dump()
+        value.update(
+            record_id="concurrent-exposed-copy",
+            raw_path=str(tmp_path / "exposed-copy.json"),
+            origin="EXPOSED_LEGACY",
+            exposure="SEMANTIC",
+        )
+        registry.ingest(
+            [VersionRecord.model_validate(value)],
+            [],
+            actor="second-writer",
+            role="fixture",
+            session="interleaved",
+        )
+
+    def screened(old, incoming, *, registry):
+        links = original_screen(old, incoming, registry=registry)
+        targets.append(next(n for n in incoming if n.version.source_policy_ready))
+        if interleaving == "after_screening":
+            insert_exposed_copy()
+        return links
+
+    def audited(access, **kwargs):
+        head = original_access(access, **kwargs)
+        if interleaving == "after_audit" and access.purpose.startswith("Recomputed"):
+            insert_exposed_copy()
+        return head
+
+    monkeypatch.setattr(membership, "screen_registered_intake", screened)
+    monkeypatch.setattr(registry, "record_access", audited)
+    folder = tmp_path / "run"
+    with pytest.raises(ValueError, match="stale"):
+        run(f, folder)
+    versions, _, assignments, _ = registry._state()
+    assert set(versions) == {"concurrent-exposed-copy"}
+    assert not assignments
+    assert (folder / "failure.json").exists() and (folder / "pending.json").exists()
+    assert not (folder / "result.json").exists()
+    assert not (folder / "metadata_index.jsonl").exists()
+
+
+def test_membership_receipt_stays_bound_to_commit_when_another_writer_follows(
+    tmp_path, monkeypatch
+):
+    f = setup(tmp_path)
+    registry = f[2]
+    original = registry.ingest_with_receipt
+    committed = []
+
+    def followed_by_writer(*args, **kwargs):
+        receipt = original(*args, **kwargs)
+        committed.append((receipt, registry.path.read_bytes()))
+        late = _cap_node(b"<invalid/>", tmp_path / "late.xml", "", "NWS")
+        original([late.version], [], actor="other", role="fixture", session="after")
+        return receipt
+
+    monkeypatch.setattr(registry, "ingest_with_receipt", followed_by_writer)
+    result = run(f, tmp_path / "run")
+    receipt, snapshot = committed[0]
+    assert result["registry_sha256"] == hashlib.sha256(snapshot).hexdigest()
+    assert result["registry_sha256"] != sha(registry.path)
+    assert result["new_assignment_keys"] == receipt.assignment_count == 1
+    pin = result["next_metadata_index"]
+    indexed = [json.loads(line) for line in Path(pin["path"]).read_text().splitlines()]
+    assert {n["version"]["record_id"] for n in indexed} == {
+        record_id for component in receipt.components for record_id in component.record_ids
+    }
+    # A later write makes this historical snapshot stale, rather than changing
+    # its receipt's identity or silently pretending the new index covers it.
+    with pytest.raises(ValueError, match="exactly cover"):
+        load_registered_index(
+            Path(pin["path"]),
+            expected_sha256=pin["sha256"],
+            registry=registry,
+            actor="test",
+            session="after",
+        )

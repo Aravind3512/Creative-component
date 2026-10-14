@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/code_review_20261014/reproduce_membership_race.py", line 41, in <module>
+    result = fixtures.run(f, folder / "run")
+  File "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/tests/test_membership.py", line 52, in run
+    return ingest_closed_cohort(
+        f[0],
+    ...<5 lines>...
+        clock=clock,
+    )
+  File "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/membership.py", line 115, in ingest_closed_cohort
+    return _ingest(card_path, expected_card_sha256, registry, run_folder, actor, session, clock)
+  File "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/membership.py", line 300, in _ingest
+    head = registry.record_access(
+        Access(
+    ...<13 lines>...
+        expected_registry_sha256=head,
+    )
+  File "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/group_registry.py", line 541, in record_access
+    raise ValueError("Registry changed after screening; refuse stale access")
+ValueError: Registry changed after screening; refuse stale access

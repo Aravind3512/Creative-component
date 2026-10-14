@@ -261,6 +261,10 @@ def _ingest(
                     reasons=[*node.version.reasons, "UNRESOLVED_REFERENCE_MEMBERSHIP"],
                 )
                 node.version = VersionRecord.model_validate(values)
+        # Pin before any registry-dependent screening. Own audit appends must
+        # advance this exact head atomically, never adopt a concurrent writer.
+        head = _digest(registry.path)
+        assignment_count = len(registry._state()[2])
         links = screen_registered_intake(old, incoming, registry=registry)
         old_ids = {n.version.record_id for n in old}
         prior_links = {(e.left, e.right, e.kind, e.evidence): e for e in registry._state()[1]}
@@ -293,7 +297,7 @@ def _ingest(
             },
         )
         proof_hashes[str(run_folder / "screening.json")] = _digest(run_folder / "screening.json")
-        registry.record_access(
+        head = registry.record_access(
             Access(
                 record_ids=[],
                 material_paths_hashes=proof_hashes,
@@ -308,15 +312,14 @@ def _ingest(
             actor=actor,
             role="membership",
             session=session,
+            expected_registry_sha256=head,
         )
-        head = _digest(registry.path)
-        assignment_count = len(registry._state()[2])
         # Recheck pins immediately before the guarded mutation; source capture is
         # still locked and the original frozen encoding remains in GroupRegistry.
         for path, digest in proof_hashes.items():
             if _digest(Path(path)) != digest:
                 raise ValueError(f"Membership proof changed before commit: {path}")
-        components = registry.ingest(
+        commit = registry.ingest_with_receipt(
             [n.version for n in incoming],
             links,
             actor=actor,
@@ -324,6 +327,7 @@ def _ingest(
             session=session,
             expected_registry_sha256=head,
         )
+        components = commit.components
         index_path = run_folder / "metadata_index.jsonl"
         with index_path.open("x") as output:
             for node in sorted([*old, *incoming], key=lambda n: n.version.record_id):
@@ -338,9 +342,9 @@ def _ingest(
             "all_attempts": len(attempts),
             "incoming_records": len(incoming),
             "components": len(components),
-            "new_assignment_keys": len(registry._state()[2]) - assignment_count,
+            "new_assignment_keys": commit.assignment_count - assignment_count,
             "component_statuses": [c.status for c in components],
-            "registry_sha256": _digest(registry.path),
+            "registry_sha256": commit.registry_sha256,
             "next_metadata_index": {"path": str(index_path), "sha256": _digest(index_path)},
             "eligible_real_pairs": 0,
             "model_calls": 0,

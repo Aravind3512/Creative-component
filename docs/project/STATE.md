@@ -47,7 +47,27 @@ Receipt: docs/maintenance/GITHUB_SYNC_2026-10-14_RESULT.json. Its inventory desc
 that exact checkpoint; later receipt/context edits are subsequent commits. GitHub
 accepted two large registry files with warnings; check growth before future saves.
 
-## Formal Astra Medium review — October 14, 2026 — completed; defects open
+## Latest correction — October14 — registry race fixed offline
+
+Astra finding1 now has a verified working correction: membership pins before
+screening; the audit CAS advances only that head; commit returns digest/counters
+under lock. Three interleaving regressions pass. Full621 tests (15.73s), focused36,
+Ruff, strict Mypy51 files, diff/frozen pilot and saved reproduction pass. Artifacts:
+outputs/registry_race_fix_v1/ (patch, original/current hashes, logs and preservation).
+Original v1 assignment functions/salt/domain unchanged; no actual ledger/index/
+classification rewritten or live/model call. No separate Astra re-review this run.
+
+Two compression findings remain OPEN; keep four-root live collection on hold.
+Membership remains subject to complete current index and newly pinned dependencies;
+this correction grants no quota/reference credit. Next resume the2.2 capture-boundary correction for bounded decoding/eof
+without altering frozen worker/protocol evidence, then verify before live resumption.
+
+Approved NWS body window expired18:00UTC October14 unexecuted (store absent). The
+working dependency changes also invalidate old pins; preserve original cards and
+never silently extend/renew them. Any future run needs a current additive card and
+explicit authorization of the new window.
+
+## Formal Astra Medium review — October 14, 2026 — historical report; two defects open
 
 User requested formal code-quality/bug/misconception review with gpt-6-astra medium.
 Independent reviewer /root/astra_formal_review completed a bounded code/policy review, without
@@ -62,25 +82,25 @@ old/new mirror screening. Synthetic exposed byte-copy stays development while th
 fresh component becomes reserved; emitted next index omits the concurrent record.
 Independent parent reproduction matches (parent_membership_race.log). No actual
 corpus contamination established; historical 2.4 result remains evidence for its
-single-writer run, not proof of concurrency safety. Hold membership/reservation
-advancement pending a fix and targeted recheck; Step2.5 remains incomplete.
+single-writer run, not proof of concurrency safety. The registry fix and targeted recheck are now recorded above; Step2.5 remains incomplete.
 
-Final report: outputs/code_review_20261014/ASTRA_REVIEW.md. Three reproduced open
+Original report: outputs/code_review_20261014/ASTRA_REVIEW.md. Three reproduced
 findings: P1 registry race, P1 automatic decompression allocation before byte checks,
 P2 truncated gzip representation marked CAPTURED/usable. Parent independently ran
 both synthetic repro scripts. Existing four-root guard inherits worker compression
-behavior; NWS body decoder already caps output and checks eof. Keep four-root live
-collection and membership/reservation progression on remediation hold. No actual
+behavior; NWS body decoder already caps output and checks eof. At review time, four-root live
+collection and membership/reservation progression were placed on hold; the registry
+correction above resolves finding1 only. No actual
 existing corpus damage established; do not silently repair/reclassify past evidence.
 
 Astra initially hit its usage limit; raw progress/error preserved, then same reviewer
 resumed after reset and completed the report. Broad inspection was not exhaustive;
 no bug-free or semantic-accuracy claim. No implementation/frozen-file edits. Next:
-implement versioned race/compression corrections with focused regressions, full
+complete the remaining versioned compression corrections with focused regressions, full
 required checks and preservation, retaining original frozen worker/protocol inputs.
 GitHub checkpoint saves report, logs and shared status; Step2 remains incomplete.
 
-## Current gate — Step 2.5 in progress; Step 2.4 verified — October 14, 2026
+## Current gate — Step2.5 remediation hold; Step2.4 race correction verified — October 14, 2026
 
 First actual closed cohort seq3-intake-20261014T051154Z passed the 2.4 gate. Four
 bounded public GETs, all HTTP 200; transport and decoded bytes retained/verified.
@@ -114,13 +134,13 @@ User explicitly approved this one bounded run. Additive approved card:
 outputs/nws_body_capture_v1/nws_body_card_approved.json, SHA256
 97fe8d04a5982dcefa2e8a86d8263ba4c348da130a8011860aade8c649d2b67d.
 Approval receipt, approved manifest and approval_pins.json are alongside it; originals
-remain unchanged. Status APPROVED_NOT_EXECUTED at October 14 06:02 UTC; zero body
+remain unchanged. Status WINDOW_EXPIRED_WITHOUT_EXECUTION after18:00UTC; zero body
 requests, capture store absent. Do not execute before 12:00 UTC or after 18:00 UTC.
 Store: data/nws_body_v1/seq3-nws-cap-20261014-v1; one run only. Reverify all pins
 before execution; no extension, retry, alternate store or repeated acquisition.
 
-Compaction checkpoint saved at the user’s request; no active capture/job. Next execute
-the approved NWS card once when its window is actionable, or implement the pending
+Earlier compaction checkpoint saved; no active capture/job. The old NWS window is
+expired and must not run. After compression remediation, implement the pending
 typed receipt/index attachment boundary within 2.5. No WZDx subset sampler or new
 collection schedule/card was implemented. Preserve approved implementation pins. Do not
 re-probe GTFS/IPAWS recorded context blockers without a changed actionable contract.

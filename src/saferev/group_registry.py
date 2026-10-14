@@ -147,6 +147,12 @@ class Component(Model):
     reasons: list[str] = Field(default_factory=list)
 
 
+class RegistryCommit(Model):
+    components: list[Component]
+    registry_sha256: Digest
+    assignment_count: int = Field(ge=0)
+
+
 class Access(Model):
     record_ids: list[str]
     material_paths_hashes: dict[str, Digest] = Field(min_length=1)
@@ -414,6 +420,26 @@ class GroupRegistry:
         session: str,
         expected_registry_sha256: str | None = None,
     ) -> list[Component]:
+        return self.ingest_with_receipt(
+            versions,
+            links,
+            actor=actor,
+            role=role,
+            session=session,
+            expected_registry_sha256=expected_registry_sha256,
+        ).components
+
+    def ingest_with_receipt(
+        self,
+        versions: Sequence[VersionRecord],
+        links: Sequence[LinkEvidence],
+        *,
+        actor: str,
+        role: str,
+        session: str,
+        expected_registry_sha256: str | None = None,
+    ) -> RegistryCommit:
+        """Return commit metadata before another writer can change the registry."""
         self.path.parent.mkdir(parents=True, exist_ok=True)
         with _process_lock(self.lock):
             if expected_registry_sha256 is not None:
@@ -461,7 +487,11 @@ class GroupRegistry:
                         event("ASSIGNMENT", component.proposed_assignment.model_dump(mode="json"))
                     )
             self._append(assignment_events)
-            return self.components()
+            return RegistryCommit(
+                components=self.components(),
+                registry_sha256=hashlib.sha256(self.path.read_bytes()).hexdigest(),
+                assignment_count=len(self._state()[2]),
+            )
 
     def resolve_context(
         self, resolution: ContextResolution, *, actor: str, role: str, session: str
@@ -493,10 +523,22 @@ class GroupRegistry:
             )
         return self.ingest([], [], actor=actor, role=role, session=session)
 
-    def record_access(self, access: Access, *, actor: str, role: str, session: str) -> None:
+    def record_access(
+        self,
+        access: Access,
+        *,
+        actor: str,
+        role: str,
+        session: str,
+        expected_registry_sha256: str | None = None,
+    ) -> str:
         checked = Access.model_validate(access.model_dump())
         self.path.parent.mkdir(parents=True, exist_ok=True)
         with _process_lock(self.lock):
+            if expected_registry_sha256 is not None:
+                current = self.path.read_bytes() if self.path.exists() else b""
+                if hashlib.sha256(current).hexdigest() != expected_registry_sha256:
+                    raise ValueError("Registry changed after screening; refuse stale access")
             components: list[Component] = []
             protected_material = False
             if checked.record_ids:
@@ -555,3 +597,4 @@ class GroupRegistry:
                     "Semantic access blocked: reservation/quarantine and "
                     "method/input-transform freeze gate"
                 )
+            return hashlib.sha256(self.path.read_bytes()).hexdigest()

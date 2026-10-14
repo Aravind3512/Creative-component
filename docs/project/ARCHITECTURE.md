@@ -380,3 +380,16 @@ It retains partials, bounded transport/decoded bytes and conservative failure ch
 No live body execution or membership admission has occurred. Proposal/schema/checks
 are under outputs/nws_body_capture_v1/. Approval covers only the proposed window and
 resource bounds; later body binding/current exposure screening remain separate.
+
+
+## Registry screening consistency correction — October14
+
+Membership pins the registry digest before screening. record_access accepts an
+optional expected_registry_sha256 and returns the post-append digest under its lock.
+ingest_with_receipt returns RegistryCommit(components, registry_sha256, assignment_count)
+inside the same commit lock; legacy ingest still returns list[Component]. Membership
+uses those snapshot values for its result/index. Intervening writes abort explicitly;
+post-commit writers make that snapshot stale and the exact-coverage index loader
+rejects it. The source capture lock still protects the separate cohort store. No
+filesystem crash-atomic publication claim; interrupted artifacts remain for recovery.
+Verification/amendment: outputs/registry_race_fix_v1/. Old cards/pins are not rewritten.

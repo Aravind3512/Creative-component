@@ -1,0 +1,16 @@
+{
+  "parent_commit": "404a516fccb390075a998f3920cb0dab171e39f1",
+  "protected_files": 617,
+  "unchanged": 610,
+  "changed_intentionally": [
+    "docs/FOLDER_MAP.md",
+    "docs/PROJECT_WORKLOG.md",
+    "docs/project/ARCHITECTURE.md",
+    "docs/project/STATE.md",
+    "src/saferev/group_registry.py",
+    "src/saferev/membership.py",
+    "tests/test_membership.py"
+  ],
+  "missing": [],
+  "all_other_tracked_source_data_reports_cards_review_and_frozen_inputs_unchanged": true
+}

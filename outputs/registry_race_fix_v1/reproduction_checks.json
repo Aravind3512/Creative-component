@@ -1,0 +1,9 @@
+{
+  "packet": true,
+  "replay": true,
+  "legacy_cap": true,
+  "old_reproducer_stale_write_rejected": true,
+  "nws_body_store_absent": true,
+  "model_calls": 0,
+  "live_requests": 0
+}
