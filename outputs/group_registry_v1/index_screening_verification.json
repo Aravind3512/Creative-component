@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-10-14T02:02:12.580351+00:00",
+  "status": "VERIFIED_PARTIAL_INDEX_SCREENING_NOT_STEP2_4_CLOSURE",
+  "focused_registry_grouping_index_tests": 51,
+  "full_tests": 541,
+  "full_seconds": 12.93,
+  "ruff": "PASS_NO_CACHE",
+  "mypy": "PASS_STRICT_44_FILES",
+  "diff_check": "PASS",
+  "protected_files_unchanged": 472,
+  "prior_checkpoint_files": "HASHES_MATCH",
+  "files": {
+    "src/saferev/metadata_index.py": "85fb55389043a0a601fb49c97e89bdd2352c8293bb4a7a5bee6029281080cbbe",
+    "tests/test_metadata_index.py": "d16120a6af95a0ed5f588378e1afb97feaa261e41b9fa1890b8e7ffd23275370",
+    "outputs/group_registry_v1/checkpoint_verification.json": "bfc49e515713406d0c8f513b67177f4a9712b895770cf7e81f66d14a4585c5e7",
+    "outputs/group_registry_v1/legacy_metadata_index.jsonl": "a4ea99a2d32ea52eb4345efb4df2f53238358294f3f222a01a7511400d1f48af"
+  },
+  "fresh_assignments": 0,
+  "remaining": "Receipt-bound fresh version metadata integration and collection/grouping pin before live collection"
+}

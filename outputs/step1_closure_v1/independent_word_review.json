@@ -4,7 +4,7 @@
   "date_local": "2026-10-12",
   "scope": "Complete requirements-source to Word OOXML content/hyperlink fidelity only. Coordinator separately owns all-page rendered PNG visual QA and installed output identity.",
   "source": {
-    "path": "./docs/PROJECT_REQUIREMENTS.md",
+    "path": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/docs/PROJECT_REQUIREMENTS.md",
     "bytes": 29221,
     "sha256": "2696840e2809aae18b807d8e5d64b47403d1671cba2590690f3c73625eab3e64"
   },

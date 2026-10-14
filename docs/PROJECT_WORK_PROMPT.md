@@ -1,9 +1,3 @@
-# Historical project work prompt
-
-The Step 1 automation was completed and deleted. The preserved instructions below
-are historical, not a request to restart scheduling or advance project stages.
-Follow the current user task and docs/project/STATE.md.
-
 # Project work prompt
 
 Project: **Can Language Models Understand What an Update Actually Changes?**

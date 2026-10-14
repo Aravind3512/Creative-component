@@ -77,7 +77,7 @@ Missing references and unsupported source forms remain collection/normalization 
 ## Scope and preservation
 
 Existing changes were present before this request. A pre-task tracked diff and copies of the
-app, README and existing UI test were retained in `<temporary-path> for review.
+app, README and existing UI test were retained in `/private/tmp/saferev-w6-baseline/` for review.
 Week 6 edits to existing files are the app's research-tab wiring, README documentation, the
 Streamlit Mypy override, and the existing UI test's expected tab list. New modules and tests
 implement the four features. No reset, deletion of source data, or commit rewrite was performed.

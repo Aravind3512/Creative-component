@@ -1,0 +1,684 @@
+{
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "@vocab": "https://api.weather.gov/ontology#"
+        }
+    ],
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fd820fa8e82bcafc1afa9714aefb8bd68b4a9950.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -96.6,
+                            32.58
+                        ],
+                        [
+                            -97.03,
+                            32.77
+                        ],
+                        [
+                            -97.03,
+                            32.99
+                        ],
+                        [
+                            -96.85,
+                            32.99
+                        ],
+                        [
+                            -96.84,
+                            33.14
+                        ],
+                        [
+                            -96.09,
+                            33.09
+                        ],
+                        [
+                            -96.08,
+                            32.7
+                        ],
+                        [
+                            -96.6,
+                            32.58
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fd820fa8e82bcafc1afa9714aefb8bd68b4a9950.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.fd820fa8e82bcafc1afa9714aefb8bd68b4a9950.001.1",
+                "areaDesc": "Collin; Hunt; Dallas; Rockwall; Kaufman",
+                "geocode": {
+                    "SAME": [
+                        "048085",
+                        "048231",
+                        "048113",
+                        "048397",
+                        "048257"
+                    ],
+                    "UGC": [
+                        "TXZ104",
+                        "TXZ105",
+                        "TXZ119",
+                        "TXZ120",
+                        "TXZ121"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/TXZ104",
+                    "https://api.weather.gov/zones/forecast/TXZ105",
+                    "https://api.weather.gov/zones/forecast/TXZ119",
+                    "https://api.weather.gov/zones/forecast/TXZ120",
+                    "https://api.weather.gov/zones/forecast/TXZ121"
+                ],
+                "references": [],
+                "sent": "2026-09-20T20:20:00-05:00",
+                "effective": "2026-09-20T20:20:00-05:00",
+                "onset": "2026-09-20T20:20:00-05:00",
+                "expires": "2026-09-20T21:00:00-05:00",
+                "ends": null,
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Moderate",
+                "certainty": "Observed",
+                "urgency": "Expected",
+                "event": "Special Weather Statement",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Fort Worth TX",
+                "headline": "Special Weather Statement issued September 20 at 8:20PM CDT by NWS Fort Worth TX",
+                "description": "At 818 PM CDT, Doppler radar was tracking an outflow boundary along\na line extending from near Quinlan to Rowlett to near Hickory Creek.\nMovement was south at 20 mph.\n\nHAZARD...Winds in excess of 40 mph.\n\nSOURCE...Radar indicated.\n\nIMPACT...Gusty winds could knock down tree limbs and blow around\nunsecured objects.\n\nStrong winds will be near...Dallas, Garland, Irving, Mesquite,\nCarrollton, Richardson, Grapevine, Coppell, Rockwall, and Farmers\nBranch around 825 PM CDT. Forney and Highland Park around 830 PM CDT.\nBalch Springs, Dallas Love Field, and DFW Intl Airport around 835 PM\nCDT. Terrell around 840 PM CDT.\n\nOther locations impacted by these storms include Heartland, Lawrence,\nSt. Paul, Lake Ray Hubbard, Elmo, Cash, Sand Branch, Union Valley,\nBranch, and White Rock Lake.",
+                "instruction": "If outdoors, consider seeking shelter inside a building.",
+                "response": "Execute",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "SPSFWD"
+                    ],
+                    "WMOidentifier": [
+                        "WWUS84 KFWD 210120"
+                    ],
+                    "NWSheadline": [
+                        "Strong outflow winds from collapsing thunderstorms will impact portions of Rockwall, southwestern Hunt, northern Kaufman, southern Collin and Dallas Counties through 900 PM CDT"
+                    ],
+                    "eventMotionDescription": [
+                        "2026-09-21T01:18:00-00:00...storm...008DEG...19KT...32.98,-96.17 32.88,-96.55 33.08,-97.01"
+                    ],
+                    "maxWindGust": [
+                        "40 MPH"
+                    ],
+                    "maxHailSize": [
+                        "0.00"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "SPS"
+                    ],
+                    "NationalWeatherService": [
+                        "SPS"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a4e058c9e6f2e4c107ebe9446aca8dfcfc29c0a.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -96.41,
+                            33.76
+                        ],
+                        [
+                            -96.52,
+                            33.62
+                        ],
+                        [
+                            -96.7,
+                            33.59
+                        ],
+                        [
+                            -96.83,
+                            33.63
+                        ],
+                        [
+                            -96.77,
+                            33.73
+                        ],
+                        [
+                            -96.63,
+                            33.85
+                        ],
+                        [
+                            -96.62,
+                            33.84
+                        ],
+                        [
+                            -96.57,
+                            33.82
+                        ],
+                        [
+                            -96.53,
+                            33.82
+                        ],
+                        [
+                            -96.52,
+                            33.81
+                        ],
+                        [
+                            -96.52,
+                            33.79
+                        ],
+                        [
+                            -96.5,
+                            33.77
+                        ],
+                        [
+                            -96.43,
+                            33.78
+                        ],
+                        [
+                            -96.42,
+                            33.78
+                        ],
+                        [
+                            -96.41,
+                            33.76
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7a4e058c9e6f2e4c107ebe9446aca8dfcfc29c0a.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.7a4e058c9e6f2e4c107ebe9446aca8dfcfc29c0a.001.1",
+                "areaDesc": "Grayson, TX",
+                "geocode": {
+                    "SAME": [
+                        "048181"
+                    ],
+                    "UGC": [
+                        "TXC181"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/TXC181"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3d09dea64d228e3986e2252fae7e118e0ba0c1cb.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.3d09dea64d228e3986e2252fae7e118e0ba0c1cb.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-09-20T18:18:00-05:00"
+                    }
+                ],
+                "sent": "2026-09-20T19:35:00-05:00",
+                "effective": "2026-09-20T19:35:00-05:00",
+                "onset": "2026-09-20T19:35:00-05:00",
+                "expires": "2026-09-20T21:30:00-05:00",
+                "ends": "2026-09-20T21:30:00-05:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Likely",
+                "urgency": "Immediate",
+                "event": "Flash Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Fort Worth TX",
+                "headline": "Flash Flood Warning issued September 20 at 7:35PM CDT until September 20 at 9:30PM CDT by NWS Fort Worth TX",
+                "description": "FFWFWD\n\nThe National Weather Service in Fort Worth has extended the\n\n* Flash Flood Warning for...\nCentral Grayson County in north central Texas...\n\n* Until 930 PM CDT.\n\n* At 735 PM CDT, emergency management reported multiple flooded roads\nin and around the Denison area. Flash flooding is already occurring\nin this area. Additional instances of flash flooding is imminent or\noccurring in the Sherman to Southmayd areas as well.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Emergency management reported.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nSherman, Denison, Pottsboro, Knollwood, Randell Lake, Eisenhower\nState Park, Southmayd, Boddie and Carpenters Bluff.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFWFWD"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS54 KFWD 210035"
+                    ],
+                    "flashFloodDetection": [
+                        "OBSERVED"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.EXT.KFWD.FF.W.0085.000000T0000Z-260921T0230Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-09-20T21:30:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFW"
+                    ],
+                    "NationalWeatherService": [
+                        "FFW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.028e8251aa70e3d55ed828118c66bc70295e815d.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -99.37,
+                            30.25
+                        ],
+                        [
+                            -99.3,
+                            30.22
+                        ],
+                        [
+                            -99.3,
+                            30.2
+                        ],
+                        [
+                            -99.44,
+                            30.04
+                        ],
+                        [
+                            -99.6,
+                            30.12
+                        ],
+                        [
+                            -99.55,
+                            30.18
+                        ],
+                        [
+                            -99.41,
+                            30.16
+                        ],
+                        [
+                            -99.37,
+                            30.25
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.028e8251aa70e3d55ed828118c66bc70295e815d.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.028e8251aa70e3d55ed828118c66bc70295e815d.001.1",
+                "areaDesc": "Kerr, TX",
+                "geocode": {
+                    "SAME": [
+                        "048265"
+                    ],
+                    "UGC": [
+                        "TXC265"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/TXC265"
+                ],
+                "references": [],
+                "sent": "2026-09-20T19:13:00-05:00",
+                "effective": "2026-09-20T19:13:00-05:00",
+                "onset": "2026-09-20T19:13:00-05:00",
+                "expires": "2026-09-20T20:45:00-05:00",
+                "ends": "2026-09-20T20:45:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Minor",
+                "certainty": "Likely",
+                "urgency": "Expected",
+                "event": "Flood Advisory",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Austin/San Antonio TX",
+                "headline": "Flood Advisory issued September 20 at 7:13PM CDT until September 20 at 8:45PM CDT by NWS Austin/San Antonio TX",
+                "description": "* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...Northwestern Kerr County in south central Texas...\n\n* WHEN...Until 845 PM CDT.\n\n* IMPACTS...Minor flooding in low-lying and poor drainage areas.\nRises in small streams and normally dry creeks.\n\n* ADDITIONAL DETAILS...\n- At 713 PM CDT, Doppler radar indicated heavy rain due to\nthunderstorms. Minor flooding is ongoing or expected to begin\nshortly in the advisory area. Between 1 and 3 inches of rain have\nfallen.\n- Additional rainfall amounts up to 1 inch are expected over the\narea. This additional rain will result in minor flooding.\n- Some locations that will experience flooding include...\nKerr Wildlife Management Area and Mountain Home.\n- http://www.weather.gov/safety/flood",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe especially cautious at night when it is harder to recognize the\ndangers of flooding.\n\nIn hilly terrain there are hundreds of low water crossings which are\npotentially dangerous in heavy rain. Do not attempt to cross flooded\nroads. Find an alternate route.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FLSEWX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS84 KEWX 210013"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD ADVISORY IN EFFECT UNTIL 845 PM CDT THIS EVENING"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KEWX.FA.Y.0199.260921T0013Z-260921T0145Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-09-20T20:45:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "NWS"
+                    ],
+                    "NationalWeatherService": [
+                        "FAY"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.83efe04a984fdec82a083ad6d2d6fdf7820f0d96.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -96.94,
+                            33.5
+                        ],
+                        [
+                            -96.83,
+                            33.63
+                        ],
+                        [
+                            -96.7,
+                            33.59
+                        ],
+                        [
+                            -96.52,
+                            33.62
+                        ],
+                        [
+                            -96.41,
+                            33.76
+                        ],
+                        [
+                            -96.35,
+                            33.69
+                        ],
+                        [
+                            -96.32,
+                            33.7
+                        ],
+                        [
+                            -96.3,
+                            33.76
+                        ],
+                        [
+                            -96.18,
+                            33.76
+                        ],
+                        [
+                            -96.15,
+                            33.84
+                        ],
+                        [
+                            -96.03,
+                            33.86
+                        ],
+                        [
+                            -96.02,
+                            33.84
+                        ],
+                        [
+                            -96,
+                            33.87
+                        ],
+                        [
+                            -95.95,
+                            33.86
+                        ],
+                        [
+                            -95.94,
+                            33.89
+                        ],
+                        [
+                            -95.85,
+                            33.84
+                        ],
+                        [
+                            -95.86,
+                            33.41
+                        ],
+                        [
+                            -96.38,
+                            33.34
+                        ],
+                        [
+                            -96.39,
+                            33.4
+                        ],
+                        [
+                            -96.94,
+                            33.42
+                        ],
+                        [
+                            -96.94,
+                            33.5
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.83efe04a984fdec82a083ad6d2d6fdf7820f0d96.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.83efe04a984fdec82a083ad6d2d6fdf7820f0d96.001.1",
+                "areaDesc": "Fannin, TX; Grayson, TX",
+                "geocode": {
+                    "SAME": [
+                        "048147",
+                        "048181"
+                    ],
+                    "UGC": [
+                        "TXC147",
+                        "TXC181"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/TXC147",
+                    "https://api.weather.gov/zones/county/TXC181"
+                ],
+                "references": [],
+                "sent": "2026-09-20T19:11:00-05:00",
+                "effective": "2026-09-20T19:11:00-05:00",
+                "onset": "2026-09-20T19:11:00-05:00",
+                "expires": "2026-09-20T21:30:00-05:00",
+                "ends": "2026-09-20T21:30:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Minor",
+                "certainty": "Likely",
+                "urgency": "Expected",
+                "event": "Flood Advisory",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Fort Worth TX",
+                "headline": "Flood Advisory issued September 20 at 7:11PM CDT until September 20 at 9:30PM CDT by NWS Fort Worth TX",
+                "description": "* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...Fannin County in north central Texas...\nSouthern Grayson County in north central Texas...\n\n* WHEN...Until 930 PM CDT.\n\n* IMPACTS...Minor flooding in low-lying and poor drainage areas.\nDangerous flows over low-water crossings. Ponding of water in urban\nor other areas is occurring or is imminent.\n\n* ADDITIONAL DETAILS...\n- At 710 PM CDT, Doppler radar indicated heavy rain due to\nthunderstorms. Overflowing poor drainage areas will cause minor\nflooding in the advisory area.\n- Some locations that will experience flooding include...\nSherman, Bonham, Van Alstyne, Howe, Leonard, Honey Grove,\nWhitewright, Gunter, Bells, Tom Bean, Savoy, Ector, Trenton, Dodd\nCity, Ravenna, Dorchester, Randolph, Valley Lake, Bonham State\nPark and Lake Bonham.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FLSFWD"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS84 KFWD 210011"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD ADVISORY IN EFFECT UNTIL 930 PM CDT THIS EVENING"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KFWD.FA.Y.0122.260921T0011Z-260921T0230Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-09-20T21:30:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "NWS"
+                    ],
+                    "NationalWeatherService": [
+                        "FAY"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b0b32033c3c5415e8cae5f7d91bc6d38ee02aa81.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -99.35,
+                            30.29
+                        ],
+                        [
+                            -99.41,
+                            30.16
+                        ],
+                        [
+                            -99.55,
+                            30.18
+                        ],
+                        [
+                            -99.55,
+                            30.29
+                        ],
+                        [
+                            -99.35,
+                            30.29
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b0b32033c3c5415e8cae5f7d91bc6d38ee02aa81.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.b0b32033c3c5415e8cae5f7d91bc6d38ee02aa81.001.1",
+                "areaDesc": "Kerr, TX",
+                "geocode": {
+                    "SAME": [
+                        "048265"
+                    ],
+                    "UGC": [
+                        "TXC265"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/TXC265"
+                ],
+                "references": [],
+                "sent": "2026-09-20T18:40:00-05:00",
+                "effective": "2026-09-20T18:40:00-05:00",
+                "onset": "2026-09-20T18:40:00-05:00",
+                "expires": "2026-09-20T20:45:00-05:00",
+                "ends": "2026-09-20T20:45:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Minor",
+                "certainty": "Likely",
+                "urgency": "Expected",
+                "event": "Flood Advisory",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Austin/San Antonio TX",
+                "headline": "Flood Advisory issued September 20 at 6:40PM CDT until September 20 at 8:45PM CDT by NWS Austin/San Antonio TX",
+                "description": "* WHAT...Flooding caused by excessive rainfall is expected.\n\n* WHERE...North Central Kerr County in south central Texas...\n\n* WHEN...Until 845 PM CDT.\n\n* IMPACTS...Minor flooding in low-lying and poor drainage areas.\nRises in small streams and normally dry creeks.\n\n* ADDITIONAL DETAILS...\n- At 640 PM CDT, Doppler radar indicated heavy rain due to\nthunderstorms. Minor flooding is ongoing or expected to begin\nshortly in the advisory area. Between 1 and 3 inches of rain have\nfallen.\n- Additional rainfall amounts up to 1 inch are expected over the\narea. This additional rain will result in minor flooding.\n- Some locations that will experience flooding include...\nMainly rural areas of North Central Kerr County.\n- http://www.weather.gov/safety/flood",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FLSEWX"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS84 KEWX 202340"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD ADVISORY IN EFFECT UNTIL 845 PM CDT THIS EVENING"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KEWX.FA.Y.0198.260920T2340Z-260921T0145Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-09-20T20:45:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "NWS"
+                    ],
+                    "NationalWeatherService": [
+                        "FAY"
+                    ]
+                }
+            }
+        }
+    ],
+    "title": "Current watches, warnings, and advisories for Texas",
+    "updated": "2026-09-21T01:30:00+00:00"
+}

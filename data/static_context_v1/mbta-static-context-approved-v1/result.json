@@ -1,0 +1,498 @@
+{
+  "status": "CAPTURED_CONTEXT_PENDING",
+  "started_at": "2026-10-14T01:00:00.265806+00:00",
+  "endpoint": "https://cdn.mbta.com/MBTA_GTFS.zip",
+  "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c",
+  "max_requests": 1,
+  "requests_dispatched": 1,
+  "metadata_accesses": [
+    {
+      "member": "agency.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.953955+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "areas.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.953960+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "calendar.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.953963+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "calendar_attributes.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.953966+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "calendar_dates.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.953968+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "checkpoints.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.953970+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "directions.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.953972+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "facilities.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.953974+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "facilities_properties.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.953976+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "facilities_properties_definitions.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.953978+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "fare_leg_join_rules.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.953980+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "fare_leg_rules.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.953982+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "fare_media.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.953984+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "fare_products.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.953986+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "fare_transfer_rules.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.953988+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "feed_info.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC and declared context fields",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.953990+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "levels.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.953992+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "lines.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.953994+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "linked_datasets.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC and declared context fields",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.953996+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "multi_route_trips.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.953998+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "pathways.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.954000+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "route_patterns.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.954002+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "routes.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.954003+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "shapes.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.954005+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "stop_areas.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.954007+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "stop_times.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.954009+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "stops.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.954011+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "timeframes.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.954013+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "transfers.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.954015+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "trips.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.954017+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "trips_properties.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.954019+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    },
+    {
+      "member": "trips_properties_definitions.txt",
+      "metadata_only": true,
+      "purpose": "byte hash/CRC only; no row interpretation",
+      "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+      "role": "static_context_metadata",
+      "logged_at": "2026-10-14T01:00:02.954021+00:00",
+      "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+    }
+  ],
+  "http_status": 200,
+  "response_headers": {
+    "content-type": "application/zip",
+    "content-length": "24596791",
+    "etag": "\"40c7a39134e6cd419e36977204eb1af6-3\"",
+    "last-modified": "Fri, 09 Oct 2026 18:03:54 GMT",
+    "date": "Wed, 14 Oct 2026 00:27:23 GMT"
+  },
+  "metadata": {
+    "members": [
+      {
+        "path": "agency.txt",
+        "bytes": 349,
+        "sha256": "c7199a27c58530b17ec96b69e24752da8b0fb0a9032669a3725cdfed2adc9c39"
+      },
+      {
+        "path": "areas.txt",
+        "bytes": 2322,
+        "sha256": "0baea719037f88456459c8f4e129c99f1db3b09d2112eaafdf64b87bbba22bf3"
+      },
+      {
+        "path": "calendar.txt",
+        "bytes": 10405,
+        "sha256": "16983616fe26027b844b1c6677629c89cf1520766b7a2b230a43219956a3e179"
+      },
+      {
+        "path": "calendar_attributes.txt",
+        "bytes": 17941,
+        "sha256": "571fced8bab9f821b651fc9f13cf5f37992d9efa6a153f1203b9c26e924429a4"
+      },
+      {
+        "path": "calendar_dates.txt",
+        "bytes": 7661,
+        "sha256": "b6d240fea9074353101662b011132e54d1e1d7ec794a3bae79c2cda82ae2808e"
+      },
+      {
+        "path": "checkpoints.txt",
+        "bytes": 18594,
+        "sha256": "21ec93937a9ac9c6bb0bcddbfdfd2783893e5c8bf694fc22fe65f21329c76fee"
+      },
+      {
+        "path": "directions.txt",
+        "bytes": 31727,
+        "sha256": "0b1af2e96db38572eb4b8530faef268e576821e3aa9698d00404f3423322baef"
+      },
+      {
+        "path": "facilities.txt",
+        "bytes": 228889,
+        "sha256": "8b3cab7adbbbcae9d96948b1949f7899a3b0e933279a1273898a06d6fb7f9508"
+      },
+      {
+        "path": "facilities_properties.txt",
+        "bytes": 1158725,
+        "sha256": "5c1c4bd3a267d4dcbce7ef2412a7f96c49c54f9eeeb73946b8fffdb8e615365f"
+      },
+      {
+        "path": "facilities_properties_definitions.txt",
+        "bytes": 5044,
+        "sha256": "88a9733e6cbf3ea0ff6574aa3f9ea8d7972d26f57ae7702b6325706ea0c3d7bc"
+      },
+      {
+        "path": "fare_leg_join_rules.txt",
+        "bytes": 462,
+        "sha256": "673a945fa4d548eb84b2e2cf48beb2cfe08ffdab958649193a1a87310299d6c5"
+      },
+      {
+        "path": "fare_leg_rules.txt",
+        "bytes": 69581,
+        "sha256": "358fe6140d501818b9d2f181d68744144b2b7db8ec9fa859729c42c1a830c862"
+      },
+      {
+        "path": "fare_media.txt",
+        "bytes": 216,
+        "sha256": "28f0af92b08665a94a88257f445decd72769d4a4b265449909f03bfddfb71933"
+      },
+      {
+        "path": "fare_products.txt",
+        "bytes": 8678,
+        "sha256": "8d936781415c247111855d29412e56eda85dfce6638fdd62132c9f2d108f517f"
+      },
+      {
+        "path": "fare_transfer_rules.txt",
+        "bytes": 7845,
+        "sha256": "35b13c0236e22f3e3cf46953d1da151539a3dc0e7cecd3703e6d48fb7b2e4018"
+      },
+      {
+        "path": "feed_info.txt",
+        "bytes": 245,
+        "sha256": "fdef8ec5ec57ea68377711b8cf916eef442a14c3c5ddc113a5a6fa91d6a3ed3b"
+      },
+      {
+        "path": "levels.txt",
+        "bytes": 3606,
+        "sha256": "cc8fde412c8906eedb55fec1de677ce029d5822a6b1c556e4c6a0efc0fe6e02c"
+      },
+      {
+        "path": "lines.txt",
+        "bytes": 10849,
+        "sha256": "67573eb8bb3b42ae117f232ad9151f400adba04d848079dad20119d349caba14"
+      },
+      {
+        "path": "linked_datasets.txt",
+        "bytes": 229,
+        "sha256": "b43eaa4c05d4fd342d2d834523f9c9dcada7dc2107e35cf81f7976e2f4a53771"
+      },
+      {
+        "path": "multi_route_trips.txt",
+        "bytes": 47990,
+        "sha256": "13484c8c7c4a90483c576484829fc990421ddcae40a536590cba1e31bf890968"
+      },
+      {
+        "path": "pathways.txt",
+        "bytes": 1700136,
+        "sha256": "f90436ab437d93c5e03c08660056ed7b3c6a9b968abff6e5a2e88a4e36b82696"
+      },
+      {
+        "path": "route_patterns.txt",
+        "bytes": 135458,
+        "sha256": "40e1c884c38ea19fd64a3c4495c54b0e4af615800ba16b7d5d1357cfb7d280f3"
+      },
+      {
+        "path": "routes.txt",
+        "bytes": 63416,
+        "sha256": "7edf89975758ea35f1d13b89117e4a8be39c0ceb4b35b053fbaad22f88061a6b"
+      },
+      {
+        "path": "shapes.txt",
+        "bytes": 16903276,
+        "sha256": "e2b84c5dbba822b79b4bc48a6a8b25818c82abb3ff764321a1524ad45bcec782"
+      },
+      {
+        "path": "stop_areas.txt",
+        "bytes": 43975,
+        "sha256": "34342ee2c87cef8befc95456174f40d9974f73919be5ca6f377ed7aac4f753f4"
+      },
+      {
+        "path": "stop_times.txt",
+        "bytes": 146253670,
+        "sha256": "79b5e7881126dfb418009caa8c78c55c40ba653091ad030c137def077583146a"
+      },
+      {
+        "path": "stops.txt",
+        "bytes": 1578184,
+        "sha256": "d3d8e032c89cbfe58a7ea539933639ebfd00f3f6f07dab6d6b90f9f78bac0a58"
+      },
+      {
+        "path": "timeframes.txt",
+        "bytes": 83,
+        "sha256": "cf04d217a6c817e006ef4e8d08a0f1b826821d4e235e0e087a3c1bd93f1a7f58"
+      },
+      {
+        "path": "transfers.txt",
+        "bytes": 376804,
+        "sha256": "ab5c16bab2e6b9f07d7e797b795bd98e30d25c7e5cd602c3cb9dd5afc0fe468a"
+      },
+      {
+        "path": "trips.txt",
+        "bytes": 9852691,
+        "sha256": "c8a57a28f1c57d518b873c7ce9f0d6ae949510f07a20d97d3823afbb52d8e070"
+      },
+      {
+        "path": "trips_properties.txt",
+        "bytes": 72164,
+        "sha256": "4ca9d82425f8d3f5e99fce2dc8f46b48244b33fce2ed316db37a1bc30528bcb1"
+      },
+      {
+        "path": "trips_properties_definitions.txt",
+        "bytes": 270,
+        "sha256": "184eebbef4fb6da910f63b86ee7de11dff16639c0b338273dca78f76d6cec9d1"
+      }
+    ],
+    "static_identity": {
+      "feed_id": "mbta-ma-us",
+      "feed_version": "Fall 2026, 2026-10-09T17:16:18+00:00, version D",
+      "feed_start_date": "20261002",
+      "feed_end_date": "20261212",
+      "feed_publisher_name": "MBTA"
+    },
+    "declared_realtime_url": "https://cdn.mbta.com/realtime/Alerts.pb",
+    "context_status": "STATIC_METADATA_AVAILABLE_REALTIME_VERSION_BINDING_PENDING",
+    "benchmark_eligibility": "NOT_ASSESSED",
+    "historical_compatibility": "NOT_ESTABLISHED",
+    "metadata_only": true,
+    "accessed_fields": [
+      "ZIP member byte hashes/CRC",
+      "feed_id",
+      "feed_version",
+      "feed_start_date",
+      "feed_end_date",
+      "feed_publisher_name",
+      "linked_datasets public Alerts.pb linkage"
+    ]
+  },
+  "raw_path": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/static_context_v1/mbta-static-context-approved-v1/raw/0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+  "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+  "received_bytes": 24596791,
+  "finished_at": "2026-10-14T01:00:02.953933+00:00",
+  "elapsed_seconds": 2.687070916988887,
+  "model_calls": 0,
+  "claim_changes": 0
+}

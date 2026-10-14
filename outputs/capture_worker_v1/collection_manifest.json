@@ -1,0 +1,36 @@
+{
+  "collection_manifest_id": "capture-definition-v1",
+  "date_local": "2026-10-13",
+  "scope": "Step 2.2 contract/offline worker; live requests disabled",
+  "config": {
+    "path": "outputs/capture_worker_v1/config.json",
+    "sha256": "cb120e857efd76b8aad6bcbddce8d248bf9907cce017f0d5d605a891fb17dc1a"
+  },
+  "evaluation_protocol": {
+    "path": "outputs/evaluation_protocol_v1/protocol.md",
+    "bytes": 51096,
+    "sha256": "7b95ed701b37349b3a9b26ccf483a40a447c8939d5aea7a1d4504fdf1906ebde"
+  },
+  "source_policy": {
+    "path": "outputs/source_policies_v1/README.md",
+    "bytes": 31241,
+    "sha256": "c111cdeafa876fe132dcf2478c7231f867d135947e438a117ae49cc89ad97c10"
+  },
+  "split_salt": "saferev-evaluation-v1|2026-10-12|split-01",
+  "assignment_rule": "Exact section 3 v1 byte encoding/parity; no implementation or reservation here",
+  "exposed_inventory": {
+    "path": "outputs/existing_capture_audit_v1/audit.json",
+    "sha256": "16d61367c0824bc1148724e62d20f5d4a7a30561e2ea4735dc86c2c5b83c0653"
+  },
+  "fresh_store_template": "data/collection_v1/<additive-cohort-id>",
+  "fresh_reserved_groups": 0,
+  "intake_semantic_access": "FORBIDDEN before Step 2.4 grouping/reservation; structural access logged",
+  "identity_gaps": [
+    "Originating issuer not supplied by carrier configuration",
+    "GTFS static-feed version unresolved",
+    "Publisher/stream/schema validation pending Step 2.3"
+  ],
+  "quarantine": "Unknown required identity/static version, known/suspected mirror or clock conflict cannot count toward reserved coverage",
+  "later_live_card": "Additive parent hash, new explicit <=7-day UTC window, exact approved streams/filters and resource bounds; do not mutate this disabled card",
+  "scope_limit": "No source-aware linking, model invocation, claim execution or benchmark eligibility from capture alone"
+}

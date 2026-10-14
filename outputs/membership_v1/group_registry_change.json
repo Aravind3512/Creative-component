@@ -1,0 +1,6 @@
+{
+  "path": "src/saferev/group_registry.py",
+  "parent_sha256": "13984ab5b6cf957a2b9c4954ccafb7f21642b0f46bd6ef9c482c28168b97af71",
+  "new_sha256": "b2af4b2a125585edcc3af63c5844d3303e7171ae7137d7510ef2970800479be0",
+  "reason": "Optional locked commit digest guard; index links by component and avoid redundant component builds for structural empty-ID access; frozen assignment bytes unchanged"
+}

@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "integrity": "ok",
+  "alert_analysis_rows": 16,
+  "demo_run_rows": 1,
+  "rewritten_raw_path_fields": 12,
+  "source_fingerprints_preserved": true,
+  "original_backup_sha256": "869e35ad7d9f3c23a8e5a0a18c93eeb830bf789ee17f82b7586aa2a694624586",
+  "cloud_backup_sha256": "2bf4dd05b7dc8940a57ddefcea4795b6829d064df6e60a2c31b5f4302fcf6f67",
+  "original_local_database_unchanged": true,
+  "git_status": "EXCLUDED",
+  "cloud_status": "Prepared private portable backup; not delivered/restored without cloud file access",
+  "limits": "Stored analyses are model output, not gold or work instructions."
+}

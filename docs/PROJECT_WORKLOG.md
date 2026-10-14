@@ -10,6 +10,28 @@ older counts without erasing them.
 
 Current migration status: GitHub research transfer verified on October 13; database prepared outside Git; cloud refresh and restoration pending. See the latest migration entry below. Step 1 remains complete.
 
+Current SEQ3 request (October 13): continue Step 2. Steps 2.1–2.3 are verified
+for their documented gates; 2.4 is in progress with the receipt-bound metadata bridge
+verified. One approved static-context GET completed. Fresh real-time collection,
+reservation and labeling have not begun.
+
+## Step 2 live tracker
+
+This extends the same project-wide tracker; it does not replace the verified Step 1
+history or restart the deleted automation. The user now authorizes Step 2 scheduled
+continuation every five hours and Step 2.2 work immediately. Each run works one
+numbered gate; any live capture remains bounded by an additive collection card.
+
+| Sub-step | Deliverable | Status | Acceptance evidence |
+| --- | --- | --- | --- |
+| 2.1 | Existing exposed capture inventory, mechanical candidates and collection prerequisites | verified | October 13 entry below; outputs/existing_capture_audit_v1/: 170 source files, exact legacy/deterministic reproduction, nine boundary tests, combined 280-test pass, static checks and preservation receipts. |
+| 2.2 | Pin collection/capture/split contracts and implement offline-tested capture-only boundary | verified | October 13 closure below: disabled hashed card/schema/manifest and separate worker, 20 focused checks, 300 full combined tests, Ruff/strict Mypy 29 files, exact frozen reproduction, preservation and active schedule parity. No live capture or split assignment. |
+| 2.3 | Source-aware decoding and policy-eligible revision candidates | verified | October 13 offline policy gate closure: ten modules/190 focused boundaries, full 490 tests, Ruff/Mypy 40 files, official schema/package verification and preserved freezes. Real quotas/reservation/semantic truth not inferred; live context gaps retained. |
+| 2.4 | Conservative grouping, exposure registry and fresh reservation | verified | October 14 actual first intake gate: four bounded captures, complete metadata/exposure screening, 40 assignments/24 reserved WZDx candidate components, zero prohibited overlap or semantic delivery; shared-parent denial passes. outputs/step2_4_closure_v1/. Quota contributions remain zero; source exclusions retained. |
+| 2.5 | Bounded live collection toward per-source targets | in progress | Pinned live cohorts, repeat/outage/restart/staleness/backlog checks, auditable eligible counts and retained shortfalls/resource exhaustion. |
+| 2.6 | Blinded silver references | pending | Two separate source-only passes, retained disagreements/failures, eligible references/exclusions and reserved-access prerequisite freeze; unresolved cross-stage dependencies block advancement. |
+| 2.7 | Freeze benchmark release and independently close Step 2 | pending | All four coverage targets, immutable manifests/labels/exposure accounting, reproduction, independent closure evidence and completed automation deletion. |
+
 ## Current authorized work and Step 1 tracker
 
 The user's October 9 execution instruction authorizes **Step 1 only**, following
@@ -34,7 +56,7 @@ recorded. Every meaningful report must start with a bold Step 1/sub-step heading
 | 1.7 | Frozen later evaluation protocol | 1.6 verified | verified | October 12 reviewed immutable document/hash receipt, eleven authored worked examples, exact counting/reservation/reference/metric/failure rules; independent PASS and preservation/diff/preflight checks. Execution blockers explicit. |
 | 1.8 | Independent Step 1 closure and final Word export | 1.7 verified | verified | October 12 independent 195 gate and 190 Word fidelity checks PASS; 271 tests, Ruff/Mypy (27 files), exact pilot/structural smoke reproduction; all ten final Word pages inspected and preserved-file checks passed. Completed automation deletion confirmed by app tool. |
 
-**Verified:** 1.1–1.8. **Step 1 complete.** No later stage authorized. Completed automation deleted by app tool on October 12.
+**Verified:** 1.1–1.8. **Step 1 complete.** Step 2.1 continuation is recorded above. Completed automation deleted by app tool on October 12.
 The automation keeps its five-hour cadence and must stop after 1.8, not advance to
 Step 2. The v1 procedure and separately preserved v2 delivery passed review on
 October 11; one fresh proposer response is preserved. October 12 separate silver
@@ -1500,8 +1522,10 @@ at 1.5; no 1.6 research or implementation was started.
 ## Immediate next step
 
 Step 1 is complete. The completed development automation was deleted by the app tool
-on October 12 after final evidence review. Stop. No Step 2 or later work is authorized;
-further project work requires a new user instruction.
+on October 12 after final evidence review. The October 13 SEQ3 request establishes
+full Step 2 completion as the next goal and requests context recovery first. Recovery
+stops before implementation. Proposed next bounded task: Step 2.1 audit existing
+exposed captures and identify collection/split prerequisites; do not restart Step 1.
 
 ### **Step 1 · Sub-step 1.6 — Four-source relationship policy definition — October 12, 2026**
 
@@ -1730,3 +1754,1059 @@ work requires its own user instruction. The deleted Step 1 automation remains de
 **Difficulties and limits:** No connected tool can refresh or inspect the existing cloud environment or upload its private database. An offline build attempt failed because the old venv lacks setuptools; fresh build isolation installed the declared backend and succeeded. Sanitized bootstrap/report documents are derivatives: frozen original hashes are retained and may intentionally differ. No freeze was rewritten to force reproduction. Local validation is not cloud validation; annotations/history remain silver/model outputs, not validated reference answers. Temporary renders, package build metadata, agent configuration, credentials, environment files, databases and local Git history were excluded. All 362 pre-existing files matched the preservation snapshot before additive receipts and canonical STATE/worklog checkpoint edits.
 
 **Status and next immediate step:** GitHub transfer verified; private database prepared; cloud refresh/restore/validation pending. In the existing cloud setup chat, refresh this repository, confirm the current main commit, read docs/project/STATE.md and docs/PROJECT_REQUIREMENTS.md, run the README install/restoration/check commands, attach the database privately and restore only to an absent database path. Review actual cloud outcomes before publishing the environment. Keep Step 1 closed.
+
+## October 13, 2026 — SEQ3 context recovery and Step 2 starting point
+
+**Goal and current scope:** Understand the completed project and structural workflow
+from Creative component_seq1, Creative component_seq2, canonical requirements/plan
+and actual local files. The user names this chat Creative Component Sequence 3
+(SEQ3), establishes full Step 2 completion as the next goal, and requests context
+review in this turn. No Step 2 implementation or new automation is started.
+
+**History evidence:** AgentsView MCP is connected. Selected passages read directly:
+project i_a, codex:01a0f9bb-efa6-7500-b183-7cd6cae7ad04, October 9, ordinals 820–831,
+including the complete four-step plan at 824 and user's Step-1-only restriction at
+825; codex:01a1295d-1034-7602-933c-69317149aecf, October 11–13, selected passages
+0–17, 296–304, 350–384 and 425–442 covering recovery, closure/export, migration
+authorization, validation and remaining cloud work. Both session overviews were read;
+these are relevant source reads, not exhaustive transcripts. Session links:
+http://127.0.0.1:8080/sessions/codex/01a0f9bb-efa6-7500-b183-7cd6cae7ad04 and
+http://127.0.0.1:8080/sessions/codex/01a1295d-1034-7602-933c-69317149aecf.
+
+**Workspace understanding:** Reviewed requirements, reusable scheduled prompt, live
+tracker/closure/migration entries, architecture, decisions, folder map, source policies,
+evaluation protocol and closure receipts. Inventoried all 27 package modules and
+23 test files using AST boundaries/imports, plus 171 raw files, one fixture and output
+areas. Inspected relevant current ingestion/linker boundaries. Existing flow is manual
+fetch → immutable raw bytes → normalized message → Streamlit inspection/optional
+single-alert analysis → SQLite history, with separate research audits/packet/checker
+and controlled fixture replay. ScopedClaim is additive and not integrated with legacy
+Claim/execution. Definitions and saved evidence do not implement a collector, fresh
+reservation, full silver benchmark or real-claim revision pipeline.
+
+**Proposed Step 2 dependency order:** (1) Audit existing captures and exposed coverage;
+(2) implement capture-only monitoring with durable provenance, bounded polling/failures
+and recovery; (3) implement source-specific version/candidate eligibility; (4) screen
+conservative groups/mirrors and freeze fresh split assignments before semantic access;
+(5) collect toward all four per-source targets; (6) produce two blinded silver-reference
+passes with retained failures/disagreements and eligibility exclusions; (7) freeze the
+release and independently verify quotas, traceability and leakage. Source protocol
+requires reserved reference production to wait for method/input-transform freeze;
+raw structural reservation and semantic/reference access are distinct gates. Existing
+captures/annotations remain development-only. Each source needs 50 eligible real pairs,
+10 development groups, 10 reserved groups and three sequences of at least three real
+versions; fixtures and repeated captures cannot meet quotas. Provider selection remains
+Step 4; revision execution remains Step 3.
+
+**Changes and reasons:** Updated docs/project/STATE.md with the current recovery and
+stopping point; updated this worklog's current request/next action and appended this
+entry. Renamed this existing chat Creative Component Sequence 3 (SEQ3) and attached it
+to the same project as Sequences 1/2 in the existing sidebar section. Requirements,
+final Word, historical Step 1 prompt, frozen protocols, code, tests, data and reports
+remain unchanged. No second tracker or new chat was created.
+
+**Fresh verification:** Read-only git status/diffs/log confirm local main at 5b5db3b,
+with prior unstaged/untracked work and no staged changes. All six evaluation-freeze
+entries match bytes/SHA-256; closure requirements Markdown and Word hashes match.
+Pilot stdout preflight returns FROZEN_INPUTS_VALID, five exact targets, 86,959-byte
+original task identity, model_called=false and execution_enabled=false. git diff
+--check passed before checkpoint edits. Protected-file comparison after checkpoint
+covers code/config/tests/data/output evidence and requirements; see verification note
+below. Full pytest/Ruff/Mypy/UI checks were not repeated for this recovery/document-only
+task. The 271-test local closure and 278-test isolated migration results are historical,
+not fresh passes and not proof of semantic accuracy.
+
+**Challenges and limits:** Initial and user-requested retry of hybrid search both
+returned semantic-search unavailable. MCP readiness reports lexical ready, semantic
+not_configured, overall partial and source_telemetry_unavailable/unknown. Keyword
+retrieval and direct transcript reads succeeded; no configuration changes, embedding
+build or service restart was attempted. Source sync freshness cannot be certified by
+that telemetry. Old Step-1-only scope text is historical context; current request is
+recovery toward Step 2, not permission to execute the whole future roadmap in this
+turn. Bounded legacy parsers omit some required raw context and cannot establish global
+absence; policy-aware Step 2 extraction must account for this. GitHub's separate
+migration checkout/tests do not imply the local checkout or cloud has those additional
+utilities. Private database delivery/restoration and cloud verification remain pending
+according to saved records, not newly inspected outcomes. Silver labels, unknown pilot
+isolation and incomplete ancestry remain explicit limitations.
+
+**Status and next immediate step:** SEQ3 context recovered; Step 1 remains closed.
+Next implementation task is a bounded Step 2.1 audit of existing exposed captures and
+provenance/eligibility gaps, then a pinned collection/split manifest before fresh
+collection. Stop here at the requested understanding review; no source/model calls,
+continuous worker, claim mutation, commit/push/deployment or schedule action occurred.
+
+**Checkpoint verification:** All 355 protected files matched the pre-checkpoint
+SHA-256 inventory after documentation edits, including original data/database,
+source/tests/config, annotations, protocols, requirements Markdown/Word and reports.
+
+## October 13, 2026 — SEQ3 local organization (implementation checkpoint)
+
+**Goal and authority:** Apply the approved local organization plan, preserving frozen
+paths and global skills. This is maintenance, not a numbered Step 1 task or Step 2
+collection. Local main and prior unstaged/untracked work are preserved.
+
+**Changes/reasons:** Moved GITLAB_UPLOAD.md and docs/CLEANUP_PROMPT.md unchanged to
+docs/maintenance/; a 399-entry organization manifest journals both moves and all
+retained/update/removal identities. Removed four Finder metadata files plus Ruff
+cache/source egg-info (13 files, 48,432 logical bytes). Confirmed installed package
+metadata lives in .venv/site-packages; source imports remain valid. Updated AGENTS.md,
+README.md, docs/FOLDER_MAP.md, docs/project/ARCHITECTURE.md and DECISIONS.md for the
+current layout, scope and global skill links. STATE/worklog track this checkpoint.
+Required research paths and presentation archive remain in place. The folder map
+supplies logical evidence groups without copying or relocating frozen records.
+
+**Challenges/resolution:** Path/hash bindings prevent cosmetic relocation of evidence;
+only the two approved movable guides were relocated. Same-device no-overwrite moves
+use hard-link publication, hash verification and source unlink with journaled intent.
+Isolated fixture checks cover destination collision, changed source, symlink rejection
+and successful move. Historical cleanup/transfer receipts keep their original paths.
+No frozen code/path rewrite, archive repack or package reinstall was needed.
+
+**Verification so far:** 66 focused tests passed in 5.37s including existing UI coverage;
+Ruff passed; strict Mypy passed 27 source files; frozen preflight passed with model and
+execution false; git diff --check passed; in-memory packet and replay exactly reproduce
+the saved JSON. Final full-suite, file/link/database/archive and isolated-startup checks
+are pending. No live feed/model, remote transfer, commit/push or schedule occurred.
+
+**Next immediate step:** Complete final verification and reconcile every inventory
+entry, then append the actual closeout and align STATE. Stop after local maintenance;
+Step 2.1 remains a future implementation task requiring its own instruction.
+
+### October 13, 2026 — Organization closeout and verification limit
+
+**Final outcomes:** All 399 baseline entries accounted for: 377 retained, two moved
+unchanged, 13 explicitly removed and seven current documents updated. Current links
+resolve: 107 Markdown targets, all 16 final Word file links and five code-review
+symlinks. ZIP integrity passes with nine unchanged members; both databases pass
+read-only integrity checks; all six frozen evaluation dependencies match hashes/bytes.
+Saved packet and replay reproduce exactly in memory. Focused checks: 66 passed in
+5.37s; full suite: 271 passed in 7.20s; Ruff and strict Mypy (27 source files) pass.
+Frozen pilot remains FROZEN_INPUTS_VALID with model/execution disabled. Final diff
+and preservation reconciliation are recorded in the organization manifest.
+
+**Runtime smoke:** Isolated AppTest runs the real copied app against a temporary
+initialized database and renders all four tabs without exception or source/model
+calls. The first temporary harness incorrectly selected a History radio option;
+the application uses tabs. Corrected the harness, not application code, and the
+isolated smoke passed. Actual Streamlit HTTP startup then failed with PermissionError
+[Errno 1] on localhost socket binding. The required escalated retry was automatically
+rejected because sandbox_approval is disabled. This is an execution-policy limitation,
+not a passing HTTP health result or an observed application defect. Temporary startup
+processes were terminated and no persistent service remains.
+
+**Preservation/limits:** The organization journal includes baseline hashes, destinations,
+removal reasons, final hashes/status and verification outcomes. Original source/tests,
+raw captures, both databases, submitted report, requirements Markdown/Word, annotation
+attempts, presentation/archive and prior cleanup manifest remain unchanged. Global
+skills, virtual environment and Git history retain their locations. Only current
+navigation/shared context and organization receipts changed. No archive contents,
+frozen protocol or historical entry was rewritten. Live model/feed availability was
+not tested; offline checks do not establish semantic accuracy.
+
+**Status and next immediate step:** Local organization and offline verification are
+complete; live localhost HTTP startup verification is blocked by execution policy.
+If that check is needed, run `.venv/bin/streamlit run app.py` from the project root
+in a permitted local terminal and verify the UI and /_stcore/health endpoint. Do not
+repeat cleanup or regenerate frozen artifacts. Step 1 remains complete; Step 2.1
+remains a future authorized task. No commit, push, deployment, GitLab, external
+transfer, schedule change or Step 2 collection occurred.
+
+**Final reconciliation:** Final project tree contains 387 inventoried files/symlinks
+outside the unchanged-location .git/.venv exclusions, including the new organization
+manifest; no unexpected or missing entries. One additional temporary smoke assertion
+counted nested research tabs as main tabs. Corrected to check the four main tabs as
+a subset; final smoke with an initialized temporary database passes with eight total
+tabs. Both harness failures are retained in the manifest; no application fix was needed.
+
+### **Step 2 · Sub-step 2.1 — Audit existing exposed captures — October 13, 2026**
+
+**Goal/authority:** Continue to the next bounded task identified in SEQ3: inventory
+existing evidence, determine mechanical revision candidates and capture-policy gaps,
+and establish prerequisites before fresh collection. User continuation supersedes
+historical Step-1-only scope for this audit. No live worker, fresh capture, reservation,
+reference pass, method run or real claim mutation is authorized/performed by this gate.
+
+**Changes and reasons:** Added outputs/existing_capture_audit_v1/audit.py as a typed,
+stdout-only inspection artifact, audit.json, preserved audit_initial.json, README,
+nine controlled boundary tests and verification/preservation receipts. It retains
+raw-byte inventory, full protobuf/canonical feature hashes, source-clock diagnostics,
+carrier envelope counts and explicit unknown provenance/eligibility. It calls legacy
+CAP builders in memory and verifies their saved JSON equality; no fixed-output audit
+CLI was run. Updated AGENTS.md, README.md, FOLDER_MAP.md and shared architecture/state/
+worklog to identify current bounded authority and the additive audit. Existing
+application modules, frozen code/protocols and original reports/data remain unchanged.
+
+**Evidence:** Current data/raw has 170 content files (113 XML, 44 JSON, 13 protobuf)
+and one .gitkeep sentinel. Previous 171-file inventory terminology included that
+sentinel; no source file was removed. The JSON files are 16 NWS carrier, 15 IPAWS
+carrier and 13 road snapshots. CAP reproduces 48 locally named NWS and 65 IPAWS,
+15 candidates, 37 issues, six groups, seven incomplete-ancestry pairs and no resolved
+three-message component. All 26 transit/road snapshots and 31 carrier JSON envelopes
+decode without retained failure; raw hashes have zero identical groups. GTFS has
+199 adjacent mechanical record differences and 81 IDs with three distinct contents;
+WZDx has 1,564 differences, 518 IDs with three distinct contents and 1,460 changed
+observations with tied event clocks. These compare whole record content including
+metadata, not semantic mutations, validated chronology, eligible pairs or sequences.
+There are zero fresh reserved groups; all original material remains development-only.
+
+**Challenges/resolutions:** Missing durable capture metadata prevents reconstructing
+retrieval time, endpoint/filter/status/completeness and decoder/static-feed context;
+filesystem modification times and analysis timestamps are not substitutes. The
+legacy normalized adapters are bounded UI paths and omit policy-required raw context.
+GTFS static-feed binding is unknown; WZDx feed order cannot repair tied event clocks.
+The report preserves these gaps rather than pretending raw repeated IDs satisfy
+DATA-03. Initial Ruff/type checks found explicit zip strictness, line-length and
+object-to-int typing issues; fixed locally in the new script and passed strict Mypy
+with project src included. A test-warning correction prompted a final Ruff finding
+about nested contexts; combined contexts now pass. Initial report and check findings
+are retained; no frozen protocol or failed model response was rewritten.
+
+**Verification:** Two final script runs yield byte-identical audit.json; legacy CAP
+report/manifest reproduce exactly. Nine boundary tests pass, covering equal feed
+clocks, metadata/absence, tied/regressed/invalid event times, unknown static version,
+duplicate IDs, timezone requirements and unchecked model-copy revalidation. Combined
+existing-plus-new run: 280 passed in 5.96s; after test-only lint correction, all nine
+artifact tests passed again in 0.23s. Repository Ruff passes; strict Mypy checks 28
+source files including the audit; original pilot returns FROZEN_INPUTS_VALID with
+model/execution false; diff checks pass. No UI behavior changed, so server/browser
+checks were not repeated. The previous localhost HTTP policy limitation persists
+without affecting this read-only audit. Preservation and dependency hashes are bound
+in the new receipts; original files were checked against the pre-audit inventory.
+
+**Limits/status/next immediate step:** Step 2.1 verified for the bounded inventory/gap
+gate, not for final dataset coverage or semantic correctness. No independent reviewer
+agent or accuracy measurement is claimed. Next is Step 2.2: pin the collection/capture/
+split manifest and resource windows, then implement an offline-tested capture-only
+worker boundary before any fresh live run. The benchmark remains incomplete; no new
+schedule, provider selection, GitLab, commit/push, deployment or transfer occurred.
+
+### **Step 2 · Sub-step 2.2 — Capture-only worker and schedule checkpoint — October 13, 2026**
+
+**Authority/goal:** User explicitly requested automatic Step 2 continuation similar to
+Step 1 and immediate Step 2.2 work. Added the exact docs/STEP2_WORK_PROMPT.md prompt;
+app tool confirmed ACTIVE heartbeat continue-step-2-update-understanding in this
+existing chat every five hours. First create lacked explicit thread destination and
+returned an argument error; corrected create succeeded with target thread/destination.
+Both outcomes are preserved in outputs/capture_worker_v1/automation_receipt.json.
+Schedule parity and prompt bytes will be verified against the stored TOML. The
+schedule respects permissions, one numbered sub-step per run, substantive-only
+notifications and stop/delete after actual Step 2.7 closure. No later stage is authorized.
+
+**Implementation in progress:** New src/saferev/capture_worker.py and tests establish
+immutable byte objects and durable SQLite attempts in a separate cohort store, pinned
+config identities, response/partial/error receipts, request/byte/window limits,
+poll/backoff scheduling, interrupted-call reserved charges and a Unix process lock.
+No semantic decoding, claim execution or source/model request occurs in tests.
+Definition card/manifests are additive and live-disabled; source-specific
+linking/grouping/fresh reservation remain later gates. Sixteen focused mock-transport
+checks pass. Final full/static/reproduction/preservation checks are pending.
+
+**Next immediate action:** Review new worker trust/recovery boundaries, complete the
+bounded card and full verification, then close 2.2 only with actual evidence.
+
+### **Step 2 · Sub-step 2.2 — Verified offline capture boundary and active schedule — October 13, 2026**
+
+**Goal:** Complete the user-requested capture contract/offline worker and activate
+Step 2 scheduled continuation without changing frozen legacy paths or claiming
+live collection. Current Step 2 tracker and exact schedule prompt supersede historical
+Step-1-only scope text; the original requirement/Word/Step 1 prompt stay unchanged.
+
+**Changed artifacts/reasons:** New src/saferev/capture_worker.py and 20 new boundary
+checks in tests/test_capture_worker.py. New outputs/capture_worker_v1/ config/schema,
+collection manifest, README, freeze, verification/preservation and automation receipt.
+New docs/STEP2_WORK_PROMPT.md is the exact active in-chat prompt. AGENTS/README/folder
+map and shared architecture/decisions/state/worklog describe the scope, interfaces,
+limits and gates. Live-disabled definition card binds October 13–20 UTC, inherited
+public endpoints (IPAWS top-100), 900-second polls, 20-second timeout, 20 MB response,
+4 GB charged bytes, 5,000 requests and seven-day ceiling. Future live cards need an
+additive parent/version, explicit fresh window and reviewed prerequisites; no bound,
+quota or frozen protocol is invisibly changed. No live cohort directory was created.
+
+**Behavior:** Before requests, commit PENDING attempt and byte reservation. Retain
+HTTP status/selected headers, received versus charged bytes, raw SHA/path, truncation,
+errors, timestamps and canonical stored-config binding. HTTPX decoded content bytes
+are immutable objects; identical bodies deduplicate storage while receipts remain.
+Partial/failed/empty responses remain explicit. Interrupted and transport-failed
+attempts keep conservative reservation charges. Scheduling/backoff survives restart;
+Unix process lock prevents overlapping cycles and releases on process death. Window
+expiry, request/byte exhaustion and config drift stop dispatch. Completeness remains
+UNKNOWN and format NOT_DECODED; grouping/reservation/linking/semantic state are absent.
+
+**Review/challenges/resolutions:** Local review found mutable config binding drift,
+potential legacy/raw and symlink target writes, unclosed SQLite connections,
+undercharged unknown transport bytes, mid-cycle window expiry and unrelated unbound
+DB adoption. Guards and meaningful negative/recovery tests address these cases.
+Initial test/static checks found formatting/nested-context issues; corrected only
+new files and reran affected tests. Atomic same-device content publication retains
+crash leftovers rather than deleting them. Config raw-card hash and canonical runtime
+binding are separately recorded. No independent review agent/semantic proof claimed.
+Windows is unsupported by the current Unix locking boundary; Linux intended but not
+executed. CAP-body fetching, schema-specific decoding/identity, GTFS static context,
+strict relationship eligibility and reservation remain subsequent gates.
+
+**Verification:** 20 focused tests passed in 0.43s; full legacy/new plus 2.1 artifact
+suite passed 300 in 8.41s, including existing Streamlit AppTest. Repository Ruff
+no-cache passed; strict Mypy passed 29 files including the standalone 2.1 audit.
+Schema reproduction, exact in-memory packet/replay, pilot FROZEN_INPUTS_VALID and diff
+checks passed. CLI help works; current card refuses --live with expected exit 2
+before store creation or network. Frozen evaluation dependencies, submitted report,
+raw evidence and legacy source/config/test files are checked against the pre-2.2
+inventory. No application UI change required a new browser/server check; the earlier
+sandbox-localhost limitation persists and is not converted into a health PASS.
+
+**Automation:** App tool confirms ACTIVE heartbeat continue-step-2-update-understanding,
+current chat, every five hours. Stored TOML prompt equals docs/STEP2_WORK_PROMPT.md
+exactly; status, cadence and thread target match. First create's missing destination
+error is retained; corrected request created one task, not duplicate schedules.
+One numbered gate per run, retained partial progress, quiet unchanged blockers,
+substantive notifications, permissions/capacity checks and deletion after actual
+2.7 closure are in the prompt. Host/app must be available for local scheduled work.
+Schedule is separate from a continuously running feed worker; no service was launched.
+
+**Status/limits/next immediate step:** 2.2 verified for offline contract/worker only;
+Step 2 as a whole is incomplete. Automatic next run resumes 2.3, source-aware
+normalization/decoding and policy-eligible candidates. Later grouping, collection,
+silver references and closure require their actual evidence. Reserved reference
+production's method/input-transform freeze may reveal a later-stage dependency;
+record it explicitly instead of bypassing the frozen protocol or starting Step 3/4.
+No source/model call, fresh split, silver label, claim mutation, provider selection,
+commit/push, GitLab, deployment or upload occurred. Development automation alone does
+not establish continuous capture or any quota/semantic correctness.
+
+**Final preservation/navigation receipt:** 360 of 361 pre-2.2 protected files unchanged;
+only README navigation intentionally changed in that inventory. All six original
+evaluation-freeze entries and six worker-freeze artifacts match their recorded
+bytes/hashes. Current README/AGENTS/folder-map/new-prompt links and git diff --check
+pass. Removed only new formatter/import cache outputs generated during this task.
+Original global skills, virtual environment, Git history and existing data paths remain.
+
+### **Step 2 · Sub-step 2.3 — CAP structural checkpoint in progress — October 13, 2026**
+
+**Goal:** Begin the earliest unverified scheduled gate with a bounded complete-CAP
+context and strict-reference boundary. Preserve frozen legacy cap/chains/capture
+modules and raw evidence. Full four-source/source-policy eligibility stays open.
+
+**Changes so far:** New typed src/saferev/cap_policy.py and tests/test_cap_policy.py;
+new outputs/source_decoding_v1/cap_report.json. Decodes every info/language/area and
+retains namespace-tagged element attributes/text/tails with indexed provenance;
+keeps original lexical clocks, explicit/missing/default distinctions and raw hashes.
+Re-decodes checked byte inputs at the inspection boundary, never accepts edited
+normalized records as source truth. Source/stream-scoped triples have no ID fallback;
+conflicting raw identities, malformed/self/future/tied/cyclic references retain
+explicit outcomes. Duplicate capture copies conservatively retain all metadata gaps.
+
+**Preliminary verification/evidence:** 28 focused tests pass, Mypy passes project code;
+all 113 saved XML decode with 24 extra info blocks beyond the legacy selected block.
+15 strict identity/time-order candidates and 37 missing references remain, with zero
+complete-capture-metadata pairs. Three report runs (two temporary reproductions and
+package stdout CLI) match byte-identically. Final combined/static/preservation checks
+are pending. Initial test exposed empty effective being incorrectly defaulted; presence
+now stays distinct from absence. Type-check findings in XML event unions/local variable
+reuse were fixed with runtime narrowing and explicit names, not broad suppressions.
+
+**Boundary/next immediate step:** Keep 2.3 in progress. This checkpoint is structural
+CAP decoding, not full XSD/IPAWS profile validation, authenticated links, semantic
+judgments or benchmark eligibility. Remaining 2.3 work includes capture-receipt/carrier
+binding and field/profile validation, then GTFS and WZDx policies. No live feed/model,
+new reservation, claim execution, provider selection or automation change happened.
+
+### **Step 2 · Sub-step 2.3 — Verified CAP checkpoint; four-source gate remains open — October 13, 2026**
+
+**Goal/scope:** One bounded implementation checkpoint within the earliest unverified
+scheduled sub-step: retain complete CAP element context and stricter declared-reference
+handling without modifying frozen legacy source/execution paths. Step 2.3 remains
+in progress; no subsequent numbered sub-step was started.
+
+**Changes/reasons:** New src/saferev/cap_policy.py, tests/test_cap_policy.py and
+outputs/source_decoding_v1/ README, deterministic cap_report.json, two generated API
+schemas and verification/preservation receipts. Updated README/folder-map navigation
+and shared architecture/decisions/state/worklog for the actual implemented boundary.
+All original raw bytes, frozen modules/contracts/pilot, source policies, reports and
+analysis history retain their paths/content. Decoder retains all info languages and
+area-associated XML elements/attributes/text/tails with provenance paths; original
+bytes retain lexical details omitted by XML parsing. Explicit/default/missing/invalid
+time values remain distinct; numeric CAP offset spelling is retained alongside UTC.
+
+**Policy/implementation evidence:** Re-read frozen CAP policies and inspected the
+OASIS CAP 1.2 dictionary sections 3.2.1–2 on October 13, especially language default,
+effective=sent only when absent and UTC -00:00 convention. No policy was amended.
+113/113 existing exposed XML decode; 24 extra info blocks are retained beyond one
+selected info per record. Strict issuer/ID/sent matching under source/stream scopes
+finds 15 identity/time-order candidates and 37 missing references. There are zero
+complete-capture-metadata pairs. Multiple parents, missing direct versus older
+context, raw-identity alternatives, cross-namespace nonmatches, malformed triples,
+self/future/tied chronology and declared cycles retain explicit diagnostics. Duplicate
+captures preserve the union of metadata gaps. No ID-only fallback, source authentication,
+claim assessment, all-clear, benchmark-eligible pair or execution is inferred.
+
+**Challenges/resolutions:** The first negative test exposed explicit empty effective
+being incorrectly treated as absent; field presence now distinguishes empty invalid
+from a missing-field default. Initial type checks exposed XML event union narrowing
+and reused local names; corrected with runtime type checks and distinct names, with
+no broad suppression. Review added conservative duplicate-provenance merging, cyclic
+declaration checks, resource limits and unknown truncation rather than claiming
+complete historic captures. Tests retain these failure modes and the final report
+remains byte-identical across two temporary runs and the package stdout CLI.
+
+**Verification:** 28 focused boundary tests passed in 0.25s; full legacy/new plus
+standalone 2.1 artifact suite passed 328 in 6.80s including existing Streamlit AppTest.
+Repository Ruff no-cache passed; strict Mypy passed 30 files including the standalone
+audit. Original pilot returns FROZEN_INPUTS_VALID with model/execution false; saved
+packet/replay and generated schemas reproduce; source/capture freezes and protected
+hashes match. Diff and current navigation checks pass. No app/UI change required a
+new browser/server check; the prior localhost permission limitation was not retried.
+No independent review agent or semantic accuracy measurement is claimed.
+
+**Limits/status/next immediate step:** CAP checkpoint is verified for structural
+retention/reference diagnostics only. Full CAP body/area/date/distribution validation,
+declared IPAWS profile checks, receipt/carrier-envelope binding, source-specific transit
+and road decoding/eligibility remain incomplete. The report has NOT_ASSESSED semantic/
+benchmark status, NOT_AUTHENTICATED origin and no execution. All inspected records
+were already exposed development evidence; zero new reserved groups. Next scheduled
+run resumes 2.3 at CAP capture/carrier/profile validation, then GTFS/WZDx boundaries;
+do not advance to grouping/reservation until the full four-source gate passes. No live
+feed/model call, new worker, reservation/label, provider choice, schedule change,
+commit/push, GitLab, deployment or external upload occurred.
+
+**Post-review failure accounting and final checks:** Review identified unsupported
+XML encoding raising LookupError outside the retained-failure boundary. Added explicit
+handling and a malformed-plus-valid batch regression so that the bad source keeps
+its hash/error while the next source still decodes. Final focused suite: 29 passed
+in 0.25s; final combined full suite: 329 passed in 6.50s; Ruff and strict Mypy
+(30 files) pass. Prior 328-test checkpoint remains historical. Report/schema/frozen
+reproduction and final preservation/navigation were rechecked after the fix. The
+current tracker remains 2.3 in progress; no source-policy gate was inferred from tests.
+
+
+### **Step 2 · Sub-step 2.3 — Verified receipt binding checkpoint; gate remains open — October 13, 2026**
+
+**Goal and scope:** Resume the earliest open row with a bounded capture provenance
+boundary. Keep the frozen worker and saved CAP structural checkpoint unchanged;
+receipt consistency must be established before carrier extraction can trust context.
+
+**Changed files/artifacts:** Added src/saferev/capture_binding.py and
+ tests/test_capture_binding.py; outputs/source_decoding_v1/receipt_binding_README.md,
+ receipt_binding_verification.json and receipt_binding_preservation.json record actual
+scope/checks/hashes. Updated this tracker and shared STATE; no duplicate tracker.
+
+**Behavior:** Externally pinned canonical config bytes, nonblocking shared capture
+lock, read-only SQLite lookup and bounded content reads verify stream/family/endpoint/
+params, receipt/card digest, aware clocks, response metadata, raw path/hash/size and
+byte charges. Original row values survive binding failures. Failed/interrupted/pending,
+truncated, unsuccessful HTTP and retained errors cannot be usable; consistent partial
+bytes remain auditable. Unknown completeness and NOT_ASSESSED benchmark eligibility
+remain explicit. Store corruption/missing attempts fail without adoption or repair.
+
+**Challenges/resolutions:** The authored card hash differs from worker canonical
+stored bytes; require the external canonical digest. A successful local hash does not
+prove source authentication or complete feeds. Avoid reading during active collection
+by sharing the unchanged worker's lock. Review added charge bounds and lock regression.
+Ruff flagged nested test contexts (SIM117); corrected formatting and reran full checks.
+No independent agent review or semantic correctness claim is made.
+
+**Actual verification:** 27 focused tests passed in 0.66s; final combined no-cache
+pytest passed 356 tests in 7.65s, including existing AppTest coverage. Ruff no-cache
+and strict Mypy on 31 files passed. Frozen pilot preflight FROZEN_INPUTS_VALID; saved
+packet/replay/CAP report reproduce exactly using in-memory builders. All six worker
+freeze files and six evaluation bindings match; all 379 protected baseline files
+unchanged. No UI source changed; unchanged localhost permission blocker not retried.
+Diff checks pass. Only controlled temporary mock cohorts were read: zero fresh intake
+accesses, live requests, model calls or claim changes.
+
+**Status/limits/next immediate action:** This receipt checkpoint is verified; Step 2.3
+remains IN PROGRESS. Carrier extraction was deferred to a separate bounded checkpoint:
+IPAWS requires retained envelope hash plus derived UTF-8 CAP hash/field path; NWS
+index capture alone is not a CAP body receipt. Next implement those boundaries and
+CAP body/area/date/distribution and declared-profile checks, then GTFS/WZDx policies.
+Do not advance to 2.4 before the four-source acceptance gate. The reader does not
+log/authorize fresh semantic access or create groups; exposure/reservation prerequisites
+must govern eventual real intake. No schedule change, new worker, reservation, labels,
+runtime choice, Steps 3–4, commit/push/GitLab/deploy/upload or frozen evidence edits.
+
+
+### **Step 2 · Sub-step 2.3 — Verified CAP carrier checkpoint; gate remains open — October 13, 2026**
+
+**Goal:** Resume the earliest unverified row, binding IPAWS embedded CAP derivatives
+and distinguishing NWS index metadata from actual body receipts. This bounded
+checkpoint builds on the verified receipt reader without changing frozen worker code.
+
+**Changes:** Added src/saferev/cap_carrier.py and tests/test_cap_carrier.py, with
+outputs/source_decoding_v1/carrier_README.md, carrier_inspection_schema.json,
+carrier_verification.json and carrier_preservation.json. Updated the same tracker
+and STATE; earlier checkpoint artifacts and original source evidence remain unchanged.
+
+**Behavior:** Each inspected capture is rebound from the store and external canonical
+card hash; the API accepts no caller-supplied unchecked binding. IPAWS retains the
+original envelope bytes/hash plus unknown parsed fields and invalid rows. Embedded
+CAP retains indexed JSON field path, explicit JSON-string-to-UTF8 transform, separate
+body bytes/hash and receipt context. CAP sender remains distinct from archive row ID.
+Duplicate rows retain both paths. Invalid rows/XML do not erase later results. NWS
+index features never supply CAP body context; missing body receipts remain explicit.
+Wrong source families, malformed envelopes/duplicate keys/constants/UTF8, array/body
+bounds and unusable failed/truncated captures retain explicit diagnostics.
+
+**Challenges/resolutions:** A JSON string cannot establish original XML wire encoding.
+The derivative is explicitly UTF-8; conflicting XML encoding declarations now block
+parsing with exact derivative retained, rather than silently corrupting characters or
+repairing evidence. Oversize/surrogate strings stay in the parent envelope with indexed
+failure. NWS acquisition cannot silently expand the frozen index-only card; a future
+appropriate additive body capture contract is still required before live use. Initial
+lint found unused fixture import/long literal; corrected before final verification.
+
+**Actual checks:** 30 focused carrier tests passed in 1.15s. Final combined no-cache
+pytest passed 386 in 9.07s; Ruff no-cache and strict Mypy (32 files) pass. Existing
+Streamlit AppTest coverage is in the full suite; no UI source change/server probe or
+retry of the unchanged permission blocker. Pilot FROZEN_INPUTS_VALID. Saved packet,
+replay and CAP report reproduce exactly through in-memory builders; six evaluation
+bindings and six worker freeze files match. All 384 protected baseline files unchanged;
+receipt preserves their prior hashes. Diff checks pass. No independent agent review or
+semantic correctness/accuracy claim. Only controlled temporary mock cohorts were
+inspected: zero fresh intake accesses/live requests/model calls/claims/reservations.
+
+**Status/limits/next immediate step:** Carrier checkpoint verified; Step 2.3 remains
+IN PROGRESS. Next implement CAP body/area/date/distribution and declared IPAWS profile
+checks, then source-specific GTFS/WZDx decoding/policy eligibility. No complete-feed,
+authenticated lineage or benchmark eligibility follows from local binding. The API
+neither logs nor authorizes fresh semantic access; exposure/reservation prerequisites
+still govern eventual real intake. Do not advance to 2.4 until the full four-source
+acceptance gate passes. No labels/runtime choice, Steps 3–4, schedule change, new
+worker/chat/checkout, commit/push/GitLab/deployment/upload or frozen evidence edits.
+
+
+### **Step 2 · Sub-step 2.3 — Static-context proposal prepared — October 13, 2026**
+
+User instructed continued work toward all Step 2 gates and selected preparation of a
+static-context acquisition proposal. Added outputs/collection_context_v1/ with a
+hashed disabled card, README and proposal receipt. MBTA official documentation
+identifies the public static ZIP and publisher metadata/linkage fields. Proposed
+window: October 14 01:00–03:00 UTC (October 13 8–10 pm Chicago); one GET, 128 MB,
+180-second elapsed cap, no retries/redirects/credentials, bounded archive inspection
+without disk extraction. No request performed. SHA256:
+9a1df2aa78a7c95f345d6cc67cb32ff290e84b9a4197c2eb640c064a5cd50bce.
+Approval requested because the static ZIP is outside the four approved capture
+endpoints; preparing the proposal is not approval to download. Unknown static context
+continues to block GTFS eligibility/reservation. A latest ZIP cannot bind historical
+captures automatically. Next: continue CAP validation independently while acquisition
+approval is pending. Frozen card/worker and evidence remain unchanged.
+
+
+### **Step 2 · Sub-step 2.3 — CAP field checks and approved finite static acquisition — October 13, 2026**
+
+**Goal/changes:** Continue toward the user's full Step 2 objective while respecting
+all gates. Added src/saferev/cap_validation.py and tests/test_cap_validation.py,
+retaining field failures, scope/geometry/time association and conditional profile gaps.
+Additive cap_field report/schema/README/verification/preservation artifacts inspect all
+113 already exposed XML; 65 foreign namespace issues remain, not removed. No old
+capture context fabricated; no eligible/fresh reserved pairs or semantic accuracy claim.
+
+**Static context authorization/action:** User selected the proposed card, then
+explicitly answered "Approve the bounded static-context acquisition". Preserved the
+proposal; additive approved card SHA256
+8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c allows one
+public MBTA static ZIP GET within October 14 01:00–03:00 UTC (Chicago October 13
+8–10 pm), 128 MB/180 seconds/no retry/no credentials. Added static_context.py with
+15 offline boundary tests, and finite acquire_approved_once.py. It preserves original
+ZIP, durable PENDING and result receipts, fsynced partial.body for crash evidence,
+byte/member bounds, metadata access logs and historical-context uncertainty. It
+cannot start realtime collection or automatically bind a versionless/old realtime
+capture. The credential-free runner received sandbox escalation approval and is
+running in exec session 70082, waiting until the permitted start. waiting_receipt.json
+retains the PID/card/time. No dispatch yet at this checkpoint; do not duplicate it.
+
+**Checks/challenges:** 24 CAP and 15 static focused tests pass. Final combined pytest
+425 passed in 9.20s; Ruff no-cache and strict Mypy (35 files) pass. Existing AppTest
+included; no UI changes/server permission retry. Source/capture/evaluation freezes,
+CAP report and saved packet/replay reproduce; previous source/data/evidence hashes
+match the before snapshot. Formal XSD/signature and semantic profile obligations
+cannot be inferred from scalar validity/profile codes. Initial formatting/unused
+imports and reused binary/text variable type errors corrected before final checks.
+Initial local evidence builder mistook decoded count for rows; failure preceded any
+report write, corrected to original row inventory. No independent agent review claimed.
+
+**Status/next:** Step 2.3 remains IN PROGRESS. Continue transit/road policies and
+conditional CAP/reference integration; inspect the single static runner when its
+window opens, retain any outcome, and keep unknown/mismatched context quarantined.
+Full per-source coverage, fresh grouping/reservation, blinded silver references and
+release remain unverified. No live realtime requests, model/claim/label execution,
+schedule change, new chat/checkout/tracker, frozen evidence edits or external uploads.
+
+
+### **Step 2 · Sub-step 2.3 — Transit policy checkpoint and retained closure dependency — October 13, 2026**
+
+Added gtfs_policy.py/tests and additive gtfs report/schema/README/check/preservation
+artifacts. Revalidated raw/hash/context boundaries retain all selectors/periods and
+translations, recognize installed communication/impact fields, honor explicit zero,
+containment and deprecated-display precedence. Full/differential/unknown wire fields,
+static/receipt/version/window context, IDs, clock ties/regressions, repeated canonical
+entity content and absent-feed presence stay distinct. Adjacent candidate changes
+collapse repeats, preserve capture provenance and never infer restored service or
+authenticated lineage. Bad snapshots/absence/namespaces prevent unsupported bridges.
+13 exposed legacy PB inspected; provenance/static gaps mean zero eligible/reserved
+pairs. 19 focused tests pass; full combined 444 in 11.88s; Ruff and strict Mypy (36
+files) pass. Existing AppTest included; protected files unchanged. Early formatting
+and nested-if lint corrected before final checks. Step 2.3 remains IN PROGRESS; next
+WZDx 4.0 and remaining CAP/reference integration. Static runner 70082 still waits for
+its approved window; no duplicate request/job started.
+
+User answered "Complete runnable Step 2 work; preserve the dependency" after the
+section 3 method/input-transform freeze dependency was explained. Keep Steps 3–4
+excluded. Step 2.6 reserved production remains dependent on future approved freezes;
+this is not permission to relax the protocol, fabricate labels or mark Step 2 closed.
+Continue independent source/grouping/collection gates. No model calls or real claims.
+
+
+### **Step 2 · Sub-step 2.3 — WZDx 4.0 policy checkpoint — October 13, 2026**
+
+Added wzdx_policy.py/tests and additive WZDx report/schema/check/preservation/README
+artifacts. Official versioned USDOT documentation received one bounded, permitted
+read after browser cache failures; nine raw specification documents/hash/status/UTC
+receipts retained in wzdx_v4_0_spec_receipts/. These are documentation, not fresh
+feed/cohort capture. Decoder retains whole source envelope/features/geometry/lanes,
+source identities, related-event objects and independent clocks. 4.0 enums verified;
+unknown versions deferred without applying newer verified booleans. Adjacent content
+observations distinguish repeats, clock-only changes, stale/regressed clocks, scope
+drift and ties. Review fixed retroactive tie eligibility and malformed-feature batch
+retention; no feed timestamp repair, all-clear inference or ID-derived lineage.
+
+22 focused tests passed in 0.31s; full combined 466 passed in 8.79s, Ruff no-cache
+and strict Mypy (37 files) pass. Existing AppTest included; frozen pilot, evaluation/
+worker hashes, saved packet/replay and previous protected files match. Early source
+format/type errors fixed before final verification. Raw legacy 13 JSON snapshots
+inspected only as exposed development data; no eligible/reserved pairs. These field
+checks are not full schema certification or independently verified physical coverage.
+Step 2.3 remains IN PROGRESS for schema/profile/reference/receipt integration. Next
+close those boundaries before 2.4. Static runner 70082 is the only approved attempt,
+waiting until 01:00 UTC; no realtime worker or fresh semantic/model/claim operation.
+
+
+### **Step 2 · Sub-step 2.3 — Pinned offline formal source schemas — October 13, 2026**
+
+Added source_schema.py/tests and packaged original CAP XSD/WZDx 4.0/GeoJSON assets,
+with pinned manifest and bounded offline resolution. Retained source bytes/receipts,
+including the initial schema-bundle external-reference scope failure; continuation
+reused all prior bytes, explicitly adding the referenced official GeoJSON resources.
+No feed/cohort request occurred in documentation acquisition. XSD lax signatures
+supersede subset foreign-namespace diagnostics while remaining NOT_AUTHENTICATED.
+Unknown schema references cannot fetch remotely; defaults/location hints disabled;
+asset tamper detected even after cache use. Syntax still does not authorize claims or
+establish capture provenance. Declared xmlschema/JSON Schema format helpers and type
+stubs in pyproject, with packaged assets for installed operation. No provider choice.
+
+8 focused tests passed; full no-cache 474 passed in 12.33s; Ruff and strict Mypy (38
+files) pass; pip check no broken requirements. All 126 original exposed XML/road
+records pass formal syntax checks; zero new eligible/reserved pairs. Saved packet/
+replay and frozen evaluation/capture dependencies match. Early type invariance/format
+issues corrected before final checks. Step 2.3 remains open for integrated source
+eligibility/provenance/profile gates. Static runner 70082 remains the sole finite
+approved attempt, waiting for 01:00 UTC; do not duplicate or alter its card/window.
+
+
+### **Step 2 · Sub-step 2.3 — Approved static context captured; compatibility pending — October 13, 2026**
+
+Finite runner 70082 completed normally inside the approved UTC window. Exactly one
+MBTA static ZIP GET: 24,596,791 bytes in 2.6871 seconds; no retries/credentials or
+realtime/model calls. Raw SHA256
+0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb.
+Original ZIP, fsynced partial spool, original card, PENDING/result and metadata-only
+access logs retained at data/static_context_v1/mbta-static-context-approved-v1/.
+Additive outputs/collection_context_v1/acquisition_outcome.json binds receipt/raw/card;
+all hashes/spool bytes agree. Source declared public Alerts.pb linkage and static
+feed identity/version are available. No old/fresh realtime snapshot was semantically
+read. Context remains CAPTURED_CONTEXT_PENDING until realtime version/cohort mapping
+passes; no historical backfill, automatic eligibility, new reserved group or model
+claim is inferred. Do not repeat the request; the one-attempt budget is consumed.
+Next continue integrated policy/provenance gates before 2.4 and live realtime capture.
+
+### **Step 2 · Sub-step 2.3 — Offline source-policy gate verified — October 13, 2026**
+
+Completed conditional IPAWS source-only context checks and cross-source policy
+inventory on original bytes, with schema/provenance/identity/order failures retained.
+No edited parsed result can replace source inputs. Local inspectable pair eligibility
+stays separate from quotas, semantic/public-release/profile completeness, authentication,
+reserved labels or execution. Header-only lifecycle evidence is separate from revision
+quota tasks. WZDx clock-only observation renamed to avoid implying 4.0 confirmation;
+old schema retained and current v2 schema added. Unknown source contexts, versions,
+clock ties and unsupported/missing bodies remain explicitly deferred, not repaired.
+
+Acceptance: 190 focused boundaries across ten modules, final full combined pytest
+490 in 12.16s; Ruff no-cache/strict Mypy (40 files) and pip checks pass. Seven packaged
+schema assets/hash manifest verify in an isolated installed-location import from a
+temporary wheel build, which did not change working-tree package metadata. All
+original 126 CAP/road records pass syntax, but missing legacy provenance yields no
+new eligible/reserved pairs. Original pilot/evaluation/capture freezes and saved
+packet/replay match. AppTest included; no UI change/server probe. Local review only;
+independent Step 2.7 closure still required. Verification/code/test/schema hashes and
+remaining live prerequisites recorded in source_decoding_v1/step2_3_verification.json.
+
+Step 2.3's offline policy gate VERIFIED. Next immediate action is 2.4 conservative
+components/mirror/exposure registry and exact assignment encoding before any fresh
+semantic access. NWS actual bodies require an additive bounded acquisition contract;
+static ZIP metadata does not yet prove fresh realtime compatibility; unsupported
+versions and tied WZDx event clocks stay quarantined. Those live prerequisites and
+all per-source quotas remain real gates at 2.4–2.5. Step 2.6 reserved labels retain
+future method/input-transform freeze dependency by explicit user decision. Do not
+mark Step 2 complete/delete its automation from this offline milestone. No real
+claim/model/label execution, Steps 3–4, Git actions or external upload occurred.
+
+
+## October 13, 2026 — Step 2.4 implementation checkpoint (in progress)
+
+Goal: exact frozen assignment, conservative structural grouping and an append-only
+exposure/access registry before fresh collection. Added group_registry.py and
+mechanical_groups.py, with 24 initial registry boundary tests passing. This is
+partial implementation; full suite, complete legacy bootstrap and integration gate
+are not yet verified. Frozen evidence and prior dirty work remain preserved.
+
+User explicitly chose completing independently runnable Step 2 work while preserving
+the future method/input-transform freeze dependency for reserved silver references.
+The approved one-request static acquisition is complete and must not be repeated.
+Next immediate action: test conservative mirror screening, generate the complete
+legacy exposure index, then run combined verification before advancing to 2.5.
+
+
+## October 13, 2026 — Step 2.4 conservative registry and legacy bootstrap verified checkpoint
+
+**Goal/status:** Partial 2.4 implementation verified; the row remains IN PROGRESS.
+No advancement to live collection or reserved reference production. User chose
+completing runnable Step 2 work and preserving the future method/input-transform
+freeze dependency rather than entering deferred Steps 3–4.
+
+**Changes/reasons:** New group_registry.py implements exact frozen v1 identity bytes,
+salt/parity, inherited keys, conservative union/quarantine and fsynced hash-chained
+version/link/assignment/context/access events. New mechanical_groups.py screens
+strict CAP tuples/references/incidents/named VTEC parameters, content hashes, unknown
+opaque IDs, WZDx series and exact complete spatial/selector candidates. Persisted
+legacy metadata keys enable subsequent exposure screening; no semantics/labels
+participate. Evidence and single-use bootstrap are under outputs/group_registry_v1/.
+
+**Challenges/resolutions:** An unresolved fresh/fresh mirror now quarantines before
+assignment. Independent clues originally could collide on endpoint/kind; evidence
+is now part of the link key, retaining simultaneous native conflicts and mirror
+clues. Unknown-scope anchors join every candidate rather than missing a known
+member. Embedded encoding errors/invalid rows survive without losing later rows.
+CAP references use the strict existing parser, with no ID fallback. VTEC extraction
+requires the named parameter, not arbitrary matching text. Test fixture path
+collisions were corrected without changing real records or assignment rules.
+
+**Actual evidence/checks:** 170 raw files produce 16,162 metadata nodes and 53,333
+structural links; 864 conservative components: 609 quarantined and 255 development.
+90 quarantines also contain native identity/event-clock conflict. No fresh key,
+reserved group or eligible real pair. 41 focused tests pass; full no-cache pytest
+531 passed in 14.03s including existing Streamlit AppTests. Ruff no-cache and strict
+Mypy (43 files) pass; diff check passes. All 472 protected baseline files unchanged.
+In-memory saved packet/replay/CAP reports match; frozen evaluation/worker and pilot
+preflight match. No frozen audit output was overwritten.
+
+**Limits/next immediate step:** Registry logs are local evidence, not enforced role
+isolation/authentication; structural matches may overgroup and cannot establish
+complete mirror detection. Complete receipt-bound fresh metadata intake and
+persisted-index screening with context proofs before automatic assignment; pin the
+hashed collection/grouping card. Keep 2.4 open until this integration passes. No
+live realtime/model call, claim change, commit, push or schedule mutation occurred.
+Static approval budget is consumed and must not be repeated.
+
+
+## October 13, 2026 — Step 2.4 persisted-index screening checkpoint
+
+Added metadata_index.py and ten boundary tests so old exposure metadata can actually
+be checked against fresh structural candidates. Index reads log access before loading,
+verify an external digest, reject incomplete/duplicate/symlink/oversize data and require
+exact current registry coverage. Candidate screening revalidates models, rejects
+partial baselines/reused IDs/exposed incoming records and does not assign anything.
+This closes a missing persisted-index boundary without treating metadata assertions
+as verified source provenance or source-policy eligibility.
+
+Full no-cache suite **541 passed in 12.93s** (51 focused registry/grouping/index tests
+across the three modules). Ruff and strict Mypy (44 files), diff check pass. All 472
+protected files and preceding grouping checkpoint hashes preserved; existing AppTests
+remain included. Additive evidence: outputs/group_registry_v1/index_screening_verification.json.
+No fresh capture/model call/assignment/quota/claim change; 2.4 remains IN PROGRESS.
+Next immediate step is receipt-bound fresh source-version metadata production and
+policy/context proofs, followed by the pinned collection/grouping manifest; do not
+advance to 2.5 until this end-to-end gate passes. Reserved reference dependency
+remains preserved per the user's explicit decision.
+
+
+## October 13, 2026 — Step 2.4 receipt-bound fresh metadata bridge
+
+**Goal/status:** Resume retained 2.4 work by connecting real worker receipt validation
+to conservative metadata extraction and complete exposure-index screening. This
+bounded bridge is VERIFIED; Step 2.4 remains IN PROGRESS pending acceptance proofs
+and the end-to-end collection/grouping manifest.
+
+**Changes/why:** Added src/saferev/fresh_intake.py, tests/test_fresh_intake.py and
+outputs/fresh_intake_v1/ schema/verification/README. Structural access is logged
+before binding and before decoding. Config/request/body bindings use the existing
+validator and four-source endpoint contract. Captured envelopes remain separate
+non-version nodes. IPAWS body derivation retains original field pointer and body/
+parent hashes; NWS indices cannot substitute for CAP bodies. GTFS config strings
+cannot establish static compatibility. WZDx clock/content/scope metadata feeds the
+existing conservative tests. Every record retains policy/context/membership gates;
+no decoding or schema result grants assignment automatically.
+
+**Challenges/resolutions:** An initial NWS fallback parse could accept a different
+encoding after the carrier rejected it. The bridge now consumes only the carrier's
+validated envelope; UTF-16 rejection has a regression test. Invalid JSON/IPAWS rows,
+binary/road errors and unsupported versions remain retained issues. Native WZDx
+clock conflicts across different capture bodies are screened and quarantined.
+Source-type annotation and one test-lint issue were corrected before final checks.
+
+**Actual checks:** 21 focused integration/boundary tests pass using mock HTTP and
+temporary stores; full no-cache suite **562 passed in 13.92s**, including existing
+AppTests. Ruff no-cache, strict Mypy (45 files), diff check and frozen pilot preflight
+pass. All 486 protected files unchanged; in-memory saved packet/replay/CAP reports
+and original evaluation/worker freezes match. Capture stores remain read-only during
+inspection. No production registry/index was rewritten.
+
+**Limits/next immediate step:** Receipt consistency and local logging do not prove
+authenticity, complete mirror detection or enforced blinded-role isolation. No fresh
+real-time request, assignment, quota, model/reference or claim change occurred. Add
+evidence-backed source-policy/context acceptance and pin the complete collection/
+grouping manifest before advancing to 2.5. NWS body endpoint expansion still needs
+a separate concrete bounded acquisition contract; GTFS fresh compatibility remains
+pending. Preserve the future method/input-transform freeze dependency for reserved
+silver references per the user's decision. Static acquisition approval is consumed.
+
+
+## October 13, 2026 — Step 2.4 explicit GTFS static-context acceptance checkpoint
+
+**Goal/status:** Add evidence-backed context acceptance without another download or
+quietly resolving versionless realtime feeds. This bounded checker is VERIFIED;
+2.4 remains IN PROGRESS and 2.5 has not started.
+
+**Changes/why:** Added static_acceptance.py and 18 focused tests. The checker logs
+proof access, verifies externally pinned acquisition card/result/ZIP and actual ZIP
+metadata, enforces approved acquisition/window/path/hash/byte bindings, and checks
+a fresh MBTA capture receipt. Only an explicit matching realtime feed_version can
+produce a compatible StaticScope; missing/mismatched versions remain blocked.
+An explicit <=7-day UTC context window cannot precede acquisition. Both capture
+clocks must lie inside it; static date limits retain a civil-day boundary margin
+without pretending agency dates are UTC instants. No automatic assignment or pair
+eligibility follows. Evidence/schemas and an inactive illustrative card referencing
+the retained acquisition are in outputs/static_acceptance_v1/. The example window
+is not a selected live cohort or request authorization.
+
+**Challenges/resolutions:** Public endpoint linkage and config version assertions
+are insufficient for this acceptance path. Rehashing a forged receipt cannot hide
+metadata that differs from ZIP bytes. Missing versions, wrong source, prior/future
+window violations, failed captures and symlink substitutions remain blocked/fail
+explicitly. Full metadata verification reuses existing bounded ZIP rules rather than
+adding another downloader or altering the consumed one-request acquisition.
+
+**Actual checks:** 18 focused tests pass with mock acquisitions and temporary stores.
+Full no-cache suite **580 passed in 15.04s**, including existing AppTests. Ruff
+no-cache, strict Mypy (46 files), diff and original pilot preflight pass. All 491
+protected baseline files unchanged; in-memory packet/replay/CAP reports and original
+worker/evaluation freezes match. Existing production registries/raw sources and
+acquisition receipts remain unchanged. No real compatibility acceptance was made.
+
+**Limits/next immediate step:** Context consistency is not authentic lineage,
+complete-feed coverage, semantic correctness, or enforced role isolation. Zero new
+static or live realtime requests, model calls, assignments, quota pairs or references.
+Connect source-policy/context proofs to fresh registry membership, cover remaining
+source paths and pin the complete grouping/collection manifest before Step 2.5.
+NWS CAP-body acquisition still requires a separately bounded contract. Preserve
+unknown GTFS compatibility, WZDx clock quarantine and the user-selected future method
+freeze dependency for reserved silver references. Automation remains active.
+
+
+## October 14, 2026 — Step 2.4 source acceptance and guarded membership transaction
+
+Implemented source_acceptance.py and membership.py: receipt-recomputed four-source
+checks, complete closed-cohort inventory, prior exposure-index screening, retained
+policy/screening/pending/result/failure artifacts and a new complete index. A source
+pass is separate from membership. GTFS initial assignment includes dataset/ZIP in
+its native identity tuple; original seven-field encoding/salt remain unchanged.
+Unknown context, missing CAP bodies/references, source/schema/clock conflicts and
+related-event gaps stay excluded/quarantined. The capture lock spans the transaction;
+a locked registry digest guard rejects stale commits. Prior link decisions remain.
+
+The user requested actual coding with fewer unnecessary tests. Added eight source
+integration tests and seven transaction tests, reusing existing decoder/registry
+coverage. Focused combined 39 pass; full 595 passed in 15.71s, Ruff and strict Mypy
+(48 files) pass. Legacy production graph accounting reproduces all 864 components
+without mutation. Saved packet/replay/CAP and original pilot reproduce.
+
+One existing working module changed intentionally: group_registry.py adds the
+optional digest guard and avoids unnecessary repeated component work. All other 497
+baseline files unchanged. Parent/new hashes and reversible patch are retained under
+outputs/membership_v1/; frozen assignment helpers, protocols, source data and worker
+are unchanged. Temporary synthetic assignment branches are not real reservations
+or quota examples. No production registry/index mutation or live source/model call.
+
+Step 2.4 remains IN PROGRESS. Next pin the live cohort and close the interruption/
+partial-response retention boundary before bounded actual structural intake.
+Keep 2.5 pending; retain the later reserved-reference freeze dependency.
+
+
+## October 14, 2026 — Step 2.4 guarded first actual structural cohort
+
+Added capture_guard.py around the unchanged frozen worker. It retains fsynced
+pre-decoding transport chunks/attempt-linked pending/result receipts, enforces
+four configured public endpoint/filter requests, no retry/redirect, byte limits
+and a hard wall deadline, and preserves interrupted worker attempts/partials.
+This closes the memory-buffer interruption gap without rewriting the worker.
+Six focused tests; full **601 passed in 16.62s**, Ruff and strict Mypy (49 files)
+pass. Existing worker/source/registry tests were reused rather than duplicated.
+
+Pinned additive cohort seq3-intake-20261014T051154Z: October 14 05:11:54–05:14:54 UTC
+(Chicago 00:11:54–00:14:54), one cycle, at most four dispatch attempts/120 seconds,
+20 MB per response and 80 MB total for each decoded/transport layer. All four
+approved public root endpoints returned HTTP 200; 4,453,873 decoded bytes and
+411,190 gzip transport-body bytes retained. Hashes/attempt links verified through
+logged metadata-only access. No source text displayed, model/claim call, CAP-body
+followup, retry or static reacquisition. The consumed static budget remains consumed.
+
+Initialized data/collection_registry_v1/events.jsonl as an exact append-only runtime
+continuation of the original legacy chain; origin hash retained and original
+bootstrap remains unchanged. It is a runtime ledger, not another project tracker.
+After the window closed, the pinned complete four-attempt membership transaction
+started under a shared capture lock. Its result is still pending at this checkpoint;
+no eligibility or reservation is claimed. Evidence: outputs/guarded_capture_v1/ and
+outputs/collection_v1/seq3-intake-20261014T051154Z/. Step 2.4 remains in progress; next
+read only the sanitized membership outcome and preserve all exclusions/shortfalls.
+
+
+## October 14, 2026 — Step 2.4 actual first-intake closure; Step 2.5 starts
+
+**Actual result:** Complete closed-cohort transaction committed 1,596 metadata records
+and 40 new assignment keys. Active registry: 17,758 versions, 1,391 conservative
+components (1,097 quarantine, 24 reserved, 270 development). All 24 reserved candidate
+components are WZDx, and none yet qualifies for pair/sequence/group quota credit.
+NWS index entries (308) need CAP bodies; 100 IPAWS bodies retain profile/field/context
+exclusions; 119 GTFS entities lack explicit realtime static-version proof. All 1,065
+WZDx records pass source checks, but exposure/group/native-clock exclusions remain.
+The metadata audit found no prohibited component/key overlap or allowed fresh
+semantic delivery. No source text was displayed. Source/identity unknowns are not
+all-clear, lineage authentication or proof of undetectable-mirror completeness.
+
+**Fix before delivery:** A shared aggregate feed can hold development and reserved
+entities. Added parent-path/field-pointer/hash-copy protection to semantic access.
+Two targeted regression cases and the actual denial pass, with denial retained and
+no content delivered. This access-only amendment changes no grouping/assignment
+bytes or keys; exact prior/new hashes and reversible patch are retained under
+outputs/semantic_access_v1/. No old receipt or source artifact was overwritten.
+
+**Checks:** Full **603 passed in 18.14s**, Ruff and strict Mypy (49 files) pass. Saved
+packet/replay/CAP and original pilot reproduce; worker/evaluation freezes match.
+496 baseline files unchanged; only the working registry module and its tests changed
+intentionally. Original source/evidence/requirements/Word/submitted report preserved.
+Verification and limits: outputs/step2_4_closure_v1/. Actual audit: outputs/
+membership_runs/seq3-intake-20261014T051154Z/closure_metadata_audit.json. Current
+complete metadata index is metadata_index.jsonl in that same run; its pin is in the
+closure receipt. Active runtime registry remains data/collection_registry_v1/events.jsonl.
+
+**Gate/status/next:** 2.4 VERIFIED for its actual intake/grouping/reservation gate;
+2.5 IN PROGRESS. The user's direct instruction to keep implementing through available
+credits continues this human-steered turn beyond the prior heartbeat checkpoint;
+the saved one-gate-per-scheduled-run prompt remains unchanged. Next prepare the
+bounded NWS CAP-body capture contract/worker and retain genuine source-context and
+coverage shortfalls. No new body endpoint is authorized yet. Do not semantically open
+reserved/raw aggregate material. The future method/input-transform freeze dependency
+for references remains preserved. Step 2 incomplete; existing automation stays active.
+
+
+## October 14, 2026 — Step 2.5 NWS CAP-body worker and reviewable proposal
+
+Implemented nws_body.py: source-advertised URL planning, strict public single-resource
+URI validation, immutable provenance/omission lists and a separate approval gate.
+The capture-only controller pins implementation/grouping dependencies and a single
+fresh store; it preserves fsynced pending/response/result/interruption receipts and
+partial transport bytes, bounds gzip/deflate expansion, and conservatively charges
+unknown transport/decode failures. Reusing another directory cannot duplicate the
+approved request budget. No CAP semantic parse, model/claim call or quota admission.
+
+Eight focused tests cover real new risks; full **611 passed in 16.57s**, Ruff and
+strict Mypy (50 files) pass. Existing worker/decoder coverage reused. Source selection
+read only logged URI metadata from the first NWS index: 64 selected, 397 omitted,
+zero rejected provenance entries. Raw source text was not displayed. Official NWS
+API/alerts documentation grounds the separate CAP product request/media type; links
+are in outputs/nws_body_capture_v1/README.md.
+
+Concrete proposal: nws_body_card_proposed.json in that directory, SHA256
+3fca31de2a28ab058ad49d38b621bd03aebde8a80a3ea4c44263fec1937e2ce1.
+October 14 12:00–18:00 UTC (Chicago 7 am–1 pm), at most 64 GETs/180 seconds,
+5 MB per response, 64 MB per transport/decoded charge layer, no retries/redirects/
+credentials. Status remains PROPOSED; zero body requests. New endpoint approval is
+required because existing source cards permit only four root endpoints. No previous
+static-context approval is reused for this scope. Approval creates an additive card
+and cannot silently extend the explicit window.
+
+Step 2.5 remains IN PROGRESS. Next seek that narrow approval while continuing
+independent bounded WZDx collection/code work. GTFS version proof and IPAWS context
+gaps remain recorded; do not repeatedly probe those services without an actionable
+changed contract. Body admission still needs typed receipt/index attachment handling
+and complete current exposure screening; captured success is not quota credit.
+
+
+## October 14, 2026 — Step 2.5 explicit NWS approval and compaction checkpoint
+
+User approved the proposed single bounded NWS CAP-body run and requested chat
+compaction. Saved additive approval_receipt.json, collection_manifest_approved.json,
+nws_body_card_approved.json and approval_pins.json in outputs/nws_body_capture_v1/.
+Original proposal/manifest/schema remain unchanged. Approved card SHA256:
+97fe8d04a5982dcefa2e8a86d8263ba4c348da130a8011860aade8c649d2b67d.
+
+Approval preserves October 14 12:00–18:00 UTC (Chicago 7 am–1 pm), at most64
+advertised public single-resource CAP GETs, 180s wall, 20s timeout, 5 MB/response,
+64 MB transport and decoded charge limits separately, zero retries/redirects/
+credentials/model calls/claim changes. Exactly one run into
+data/nws_body_v1/seq3-nws-cap-20261014-v1. No body request executed; store absent
+at the 06:02 UTC checkpoint, before the window. Do not extend or duplicate it.
+
+Checks: original proposal/manifest/schema and all21 pinned dependency hashes match;
+approved card validates against NwsBodyCard and retains original selection/bounds.
+No code change; latest actual full result remains611 tests, Ruff and strict Mypy50
+files from the preceding worker milestone. No unnecessary test rerun. Git main with
+existing extensive unstaged/untracked work preserved; no commit or external action.
+
+Step2.5 remains IN PROGRESS. Steps2.1–2.4 verified; actual quota credit remains zero.
+No active capture, new background job, WZDx subset sampler or new collection card.
+Next: reverify approved pins and execute once only during the authorized window;
+then implement typed direct-body receipt/index attachment admission and complete
+metadata/exposure screening before eligibility or semantic delivery. GTFS/IPAWS
+context blockers and future reserved-reference method/input-transform freeze remain.
+The existing continuation automation remains active; do not mark Step2 complete.
+Shared STATE.md holds this same stopping point for compaction/resume.
+
+
+## October 14, 2026 — GitHub checkpoint policy and initial repository reconciliation
+
+User requested checking GitHub and saving all project files after meaningful tests
+and each step/sub-step. This supersedes the earlier GitHub commit/push prohibition;
+GitLab, deployment and research stage restrictions remain. GitHub connector confirms
+private Aravind3512/Creative-component with push permission. Local main had only
+Demo-1 commit 5b5db3b8db26ad53681c4437cbe8882763ee612a and no remote; remote main
+was e6b95a46e0884f47d9b24b02ce7310c4cf337ca5 with older research files. Origin is
+now configured; first checkpoint must preserve both histories, without force-push.
+
+Updated AGENTS.md, docs/STEP2_WORK_PROMPT.md and existing automation
+continue-step-2-update-understanding with checkpoint saves; tool confirmed ACTIVE
+update, cadence and target unchanged. Added docs/maintenance/GITHUB_SYNC.md. Updated
+.gitignore so retained research/raw/database evidence is included in this private
+repository; credentials, .venv, Git internals, caches and disposable products stay
+excluded. Folder map/state aligned. No sealed source text was semantically opened.
+
+Restored six GitHub-only files without overwriting local files: research_sources.zip
+and its manifest under data/, docs/MIGRATION_MANIFEST.json, requirements-cloud.txt,
+scripts/restore_research_data.py and tests/test_restore_research_data.py. Preserved
+existing remote-only content; obsolete docs/CLEANUP_PROMPT.md is superseded by its
+maintained docs/maintenance/ location, and remote .DS_Store stays removed. Source
+bundle was not unpacked and no duplicate archive created. Existing dirty work kept.
+
+Verification: restored helper 7 tests passed in0.42s; Ruff and strict Mypy onefile
+pass; diff check passes. Main application/Step2 code unchanged; no unnecessary full
+test rerun (latest prior611 tests remain historical). Metadata-only inventory and
+exact file hashes recorded before committing; push status must be independently
+verified, with receipt GITHUB_SYNC_2026-10-14_RESULT.json under docs/maintenance/.
+
+Next immediate action: finish additive GitHub save, verify remote SHA/file coverage,
+then continue Step2.5 within its existing bounds. No collection/model call or Step3–4
+work occurred during repository synchronization.
+
+Initial all-file staging found preexisting whitespace in retained raw XML, official
+CAP/WZDx schema bytes, historical patches/spec receipts and presentation documents.
+The first temporary-index check stopped before creating any commit. Preserve those
+evidence hashes; scope maintained-code/docs whitespace checks around vendored schemas
+and record the evidence-only diagnostics rather than rewriting frozen content.

@@ -1,0 +1,20 @@
+{
+  "date_local": "2026-10-13",
+  "status": "CHECKPOINT_VERIFIED_SUBSTEP_OPEN",
+  "focused_tests": 30,
+  "focused_seconds": 1.15,
+  "combined_full_tests": 386,
+  "combined_full_seconds": 9.07,
+  "ruff": "PASS_NO_CACHE",
+  "strict_mypy": "PASS_32_FILES",
+  "pilot_preflight": "FROZEN_INPUTS_VALID",
+  "ui": "Existing AppTest included in passing full suite; no UI changes/server retry",
+  "review": "Local trust-boundary review; no independent agent or semantic correctness claim",
+  "retained_check_failures": [
+    "Unused test import and long literal lint errors; corrected before final checks"
+  ],
+  "fresh_intake_accesses": 0,
+  "live_requests": 0,
+  "model_calls": 0,
+  "next": "CAP body/area/date/distribution and declared-profile validation, then GTFS/WZDx policies"
+}

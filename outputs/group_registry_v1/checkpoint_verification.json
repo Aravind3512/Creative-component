@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-10-14T01:59:00.969364+00:00",
+  "step": "2.4",
+  "status": "VERIFIED_PARTIAL_CHECKPOINT_NOT_ADVANCEMENT",
+  "focused_tests": 41,
+  "full_tests": 531,
+  "full_seconds": 14.03,
+  "ruff": "PASS_NO_CACHE",
+  "mypy": "PASS_STRICT_43_FILES",
+  "diff_check": "PASS",
+  "protected_files_unchanged": 472,
+  "saved_packet_replay_CAP": "MATCH",
+  "evaluation_capture_freezes": "MATCH",
+  "pilot": "FROZEN_INPUTS_VALID",
+  "files": {
+    "src/saferev/group_registry.py": "13984ab5b6cf957a2b9c4954ccafb7f21642b0f46bd6ef9c482c28168b97af71",
+    "src/saferev/mechanical_groups.py": "8bb2545f98076c9beb699fd99d4e0e5ad589522cd5aa607cee3d550e2212eab6",
+    "tests/test_group_registry.py": "fb9dd73f336d8836d8d029a24e0cc4511998878cd53d9e700eb8fd8a3613fe07",
+    "tests/test_mechanical_groups.py": "56209d6ae554f7d5e54b3becc46116fc9461339b8ad32a106e66726d0959b2ba",
+    "outputs/group_registry_v1/bootstrap.py": "aa0817081bf00fd8c25ad1881cdfd5496bd4931e8d2eb474dd15e53c21bbbbcb",
+    "outputs/group_registry_v1/legacy_metadata_index.jsonl": "a4ea99a2d32ea52eb4345efb4df2f53238358294f3f222a01a7511400d1f48af",
+    "outputs/group_registry_v1/legacy_exposure_events.jsonl": "bcf747b514aacc86fe12ae97761a7d8f32847a9c7e4196efd4d13e66f44d28d1",
+    "outputs/group_registry_v1/legacy_exposure_bootstrap.json": "9757e19416bb0090f16030731b772e907c3cb3e9ac8ce49a0e8452336405cdf5"
+  },
+  "raw_files": 170,
+  "metadata_nodes": 16162,
+  "structural_links": 53333,
+  "components": 864,
+  "component_status": {
+    "quarantined": 609,
+    "development": 255
+  },
+  "fresh_assignments": 0,
+  "eligible_real_pairs": 0,
+  "reserved_groups": 0,
+  "model_calls": 0,
+  "remaining_acceptance": [
+    "End-to-end receipt-bound fresh metadata intake, complete persisted mirror-index screening and context resolutions before automatic assignment",
+    "Pin concrete grouping/intake collection manifest before live capture",
+    "NWS index requires separately authorized bounded CAP body receipt contract",
+    "GTFS static context needs fresh realtime compatibility acceptance; tied WZDx clocks remain blocked",
+    "No fresh quotas or references produced; future method freeze dependency preserved"
+  ]
+}

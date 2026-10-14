@@ -1,0 +1,22 @@
+{
+  "date_local": "2026-10-13",
+  "focused_tests": 8,
+  "full_tests": 474,
+  "full_seconds": 12.33,
+  "ruff": "PASS_NO_CACHE",
+  "strict_mypy": "PASS_38_FILES",
+  "pip_check": "NO_BROKEN_REQUIREMENTS",
+  "legacy_syntax_valid_records": 126,
+  "semantic_authentication_or_eligibility": "NOT_ASSESSED",
+  "versions": {
+    "xmlschema": "4.3.2",
+    "elementpath": "5.1.4",
+    "jsonschema": "4.26.0",
+    "types-jsonschema": "4.26.0.20261006",
+    "referencing": "0.37.0"
+  },
+  "assets_manifest_sha256": "41b21561b34ddefeff28e38429cda20db84824bfcd54badf07386de928548746",
+  "source_sha256": "d00c184685049033a34c5f13cc93b5397b4ac267aa43c326e9ac7bd51f7194f5",
+  "tests_sha256": "9f39e36bb140c355790251236226da527b61ca4c73288d9011c9b18e0993a765",
+  "frozen_and_saved_reproduction": "MATCH"
+}

@@ -1,0 +1,1921 @@
+{
+  "$defs": {
+    "CapAncestry": {
+      "additionalProperties": false,
+      "properties": {
+        "version_key": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Version Key",
+          "type": "string"
+        },
+        "direct_context_gap": {
+          "title": "Direct Context Gap",
+          "type": "boolean"
+        },
+        "older_context_gap": {
+          "title": "Older Context Gap",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "version_key",
+        "direct_context_gap",
+        "older_context_gap"
+      ],
+      "title": "CapAncestry",
+      "type": "object"
+    },
+    "CapCaptureContext": {
+      "additionalProperties": false,
+      "properties": {
+        "family": {
+          "enum": [
+            "NWS",
+            "IPAWS"
+          ],
+          "title": "Family",
+          "type": "string"
+        },
+        "carrier": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Carrier",
+          "type": "string"
+        },
+        "stream_id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Stream Id",
+          "type": "string"
+        },
+        "raw_path": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Raw Path",
+          "type": "string"
+        },
+        "raw_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Raw Sha256",
+          "type": "string"
+        },
+        "capture_id": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Capture Id"
+        },
+        "retrieved_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Retrieved At"
+        },
+        "endpoint": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Endpoint"
+        },
+        "response_status": {
+          "anyOf": [
+            {
+              "maximum": 599,
+              "minimum": 100,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Response Status"
+        },
+        "truncated": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Truncated"
+        },
+        "stream_bound_to_capture": {
+          "default": false,
+          "title": "Stream Bound To Capture",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "family",
+        "carrier",
+        "stream_id",
+        "raw_path",
+        "raw_sha256"
+      ],
+      "title": "CapCaptureContext",
+      "type": "object"
+    },
+    "CapDecode": {
+      "additionalProperties": false,
+      "properties": {
+        "context": {
+          "$ref": "#/$defs/CapCaptureContext"
+        },
+        "observed_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Observed Sha256",
+          "type": "string"
+        },
+        "record": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CapRecord"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "retained_nodes_on_failure": {
+          "items": {
+            "$ref": "#/$defs/XmlNode"
+          },
+          "title": "Retained Nodes On Failure",
+          "type": "array"
+        },
+        "failures": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Failures",
+          "type": "array"
+        }
+      },
+      "required": [
+        "context",
+        "observed_sha256",
+        "record"
+      ],
+      "title": "CapDecode",
+      "type": "object"
+    },
+    "CapFieldValidation": {
+      "additionalProperties": false,
+      "properties": {
+        "decoded": {
+          "$ref": "#/$defs/CapDecode"
+        },
+        "issues": {
+          "items": {
+            "$ref": "#/$defs/FieldIssue"
+          },
+          "title": "Issues",
+          "type": "array"
+        },
+        "policy_gaps": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Policy Gaps",
+          "type": "array"
+        },
+        "declared_ipaws": {
+          "default": false,
+          "title": "Declared Ipaws",
+          "type": "boolean"
+        },
+        "xsd_conformance": {
+          "const": "NOT_CERTIFIED",
+          "default": "NOT_CERTIFIED",
+          "title": "Xsd Conformance",
+          "type": "string"
+        },
+        "authentication": {
+          "const": "NOT_AUTHENTICATED",
+          "default": "NOT_AUTHENTICATED",
+          "title": "Authentication",
+          "type": "string"
+        },
+        "benchmark_eligibility": {
+          "const": "NOT_ASSESSED",
+          "default": "NOT_ASSESSED",
+          "title": "Benchmark Eligibility",
+          "type": "string"
+        }
+      },
+      "required": [
+        "decoded"
+      ],
+      "title": "CapFieldValidation",
+      "type": "object"
+    },
+    "CapInfo": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Path",
+          "type": "string"
+        },
+        "language_lexical": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Language Lexical"
+        },
+        "language": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Language",
+          "type": "string"
+        },
+        "language_defaulted": {
+          "title": "Language Defaulted",
+          "type": "boolean"
+        },
+        "effective": {
+          "$ref": "#/$defs/CapTime"
+        },
+        "onset": {
+          "$ref": "#/$defs/CapTime"
+        },
+        "expires": {
+          "$ref": "#/$defs/CapTime"
+        },
+        "area_paths": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Area Paths",
+          "type": "array"
+        },
+        "response_types": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Response Types",
+          "type": "array"
+        }
+      },
+      "required": [
+        "path",
+        "language_lexical",
+        "language",
+        "language_defaulted",
+        "effective",
+        "onset",
+        "expires",
+        "area_paths",
+        "response_types"
+      ],
+      "title": "CapInfo",
+      "type": "object"
+    },
+    "CapInspection": {
+      "additionalProperties": false,
+      "properties": {
+        "decoded": {
+          "items": {
+            "$ref": "#/$defs/CapDecode"
+          },
+          "title": "Decoded",
+          "type": "array"
+        },
+        "candidates": {
+          "items": {
+            "$ref": "#/$defs/CapReferenceCandidate"
+          },
+          "title": "Candidates",
+          "type": "array"
+        },
+        "ancestry": {
+          "items": {
+            "$ref": "#/$defs/CapAncestry"
+          },
+          "title": "Ancestry",
+          "type": "array"
+        },
+        "duplicate_capture_count": {
+          "minimum": 0,
+          "title": "Duplicate Capture Count",
+          "type": "integer"
+        },
+        "execution_enabled": {
+          "const": false,
+          "default": false,
+          "title": "Execution Enabled",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "decoded",
+        "candidates",
+        "ancestry",
+        "duplicate_capture_count"
+      ],
+      "title": "CapInspection",
+      "type": "object"
+    },
+    "CapRecord": {
+      "additionalProperties": false,
+      "properties": {
+        "context": {
+          "$ref": "#/$defs/CapCaptureContext"
+        },
+        "version_key": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Version Key",
+          "type": "string"
+        },
+        "identifier": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Identifier",
+          "type": "string"
+        },
+        "sender": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Sender",
+          "type": "string"
+        },
+        "sent": {
+          "$ref": "#/$defs/CapTime"
+        },
+        "status": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Status",
+          "type": "string"
+        },
+        "message_type": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Message Type",
+          "type": "string"
+        },
+        "scope": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Scope",
+          "type": "string"
+        },
+        "reference_tokens": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Reference Tokens",
+          "type": "array"
+        },
+        "profile_codes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Profile Codes",
+          "type": "array"
+        },
+        "infos": {
+          "items": {
+            "$ref": "#/$defs/CapInfo"
+          },
+          "title": "Infos",
+          "type": "array"
+        },
+        "nodes": {
+          "items": {
+            "$ref": "#/$defs/XmlNode"
+          },
+          "title": "Nodes",
+          "type": "array"
+        },
+        "diagnostics": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Diagnostics",
+          "type": "array"
+        },
+        "semantic_status": {
+          "const": "NOT_ASSESSED",
+          "default": "NOT_ASSESSED",
+          "title": "Semantic Status",
+          "type": "string"
+        },
+        "authenticity": {
+          "const": "NOT_AUTHENTICATED",
+          "default": "NOT_AUTHENTICATED",
+          "title": "Authenticity",
+          "type": "string"
+        },
+        "execution_enabled": {
+          "const": false,
+          "default": false,
+          "title": "Execution Enabled",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "context",
+        "version_key",
+        "identifier",
+        "sender",
+        "sent",
+        "status",
+        "message_type",
+        "scope",
+        "reference_tokens",
+        "profile_codes",
+        "infos",
+        "nodes",
+        "diagnostics"
+      ],
+      "title": "CapRecord",
+      "type": "object"
+    },
+    "CapReferenceCandidate": {
+      "additionalProperties": false,
+      "properties": {
+        "child_version": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Child Version",
+          "type": "string"
+        },
+        "reference": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Reference",
+          "type": "string"
+        },
+        "parent_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Parent Version"
+        },
+        "disposition": {
+          "enum": [
+            "RESOLVED_CANDIDATE",
+            "MALFORMED_REFERENCE",
+            "MISSING_PARENT",
+            "AMBIGUOUS_PARENT",
+            "AMBIGUOUS_CHILD",
+            "SELF_REFERENCE",
+            "NON_PRECEDING_PARENT",
+            "UNSUPPORTED_CHILD",
+            "IDENTITY_NONCONFORMANT",
+            "CYCLIC_DECLARATION"
+          ],
+          "title": "Disposition",
+          "type": "string"
+        },
+        "source_order_eligible": {
+          "default": false,
+          "title": "Source Order Eligible",
+          "type": "boolean"
+        },
+        "capture_metadata_complete": {
+          "default": false,
+          "title": "Capture Metadata Complete",
+          "type": "boolean"
+        },
+        "benchmark_eligibility": {
+          "const": "NOT_ASSESSED",
+          "default": "NOT_ASSESSED",
+          "title": "Benchmark Eligibility",
+          "type": "string"
+        },
+        "semantic_status": {
+          "const": "NOT_ASSESSED",
+          "default": "NOT_ASSESSED",
+          "title": "Semantic Status",
+          "type": "string"
+        },
+        "lifecycle_only": {
+          "default": false,
+          "title": "Lifecycle Only",
+          "type": "boolean"
+        },
+        "issues": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Issues",
+          "type": "array"
+        }
+      },
+      "required": [
+        "child_version",
+        "reference",
+        "disposition"
+      ],
+      "title": "CapReferenceCandidate",
+      "type": "object"
+    },
+    "CapTime": {
+      "additionalProperties": false,
+      "properties": {
+        "lexical": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Lexical"
+        },
+        "utc": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Utc"
+        },
+        "origin": {
+          "enum": [
+            "EXPLICIT",
+            "SPEC_DEFAULT_SENT",
+            "UNKNOWN",
+            "INVALID"
+          ],
+          "title": "Origin",
+          "type": "string"
+        },
+        "cap_time_conformant": {
+          "default": false,
+          "title": "Cap Time Conformant",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "lexical",
+        "utc",
+        "origin"
+      ],
+      "title": "CapTime",
+      "type": "object"
+    },
+    "FieldIssue": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "reason"
+      ],
+      "title": "FieldIssue",
+      "type": "object"
+    },
+    "GtfsCandidate": {
+      "additionalProperties": false,
+      "properties": {
+        "namespace": {
+          "title": "Namespace",
+          "type": "string"
+        },
+        "entity_id": {
+          "title": "Entity Id",
+          "type": "string"
+        },
+        "parent_snapshot": {
+          "title": "Parent Snapshot",
+          "type": "string"
+        },
+        "child_snapshot": {
+          "title": "Child Snapshot",
+          "type": "string"
+        },
+        "parent_content": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Parent Content"
+        },
+        "child_content": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Child Content"
+        },
+        "kind": {
+          "enum": [
+            "CHANGED_OBSERVATION",
+            "REPEAT",
+            "ABSENT_FROM_BOUND_FEED",
+            "CLOCK_CONFLICT",
+            "STALE_OBSERVATION"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "source_order_eligible": {
+          "default": false,
+          "title": "Source Order Eligible",
+          "type": "boolean"
+        },
+        "issues": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Issues",
+          "type": "array"
+        },
+        "semantic_status": {
+          "const": "NOT_ASSESSED",
+          "default": "NOT_ASSESSED",
+          "title": "Semantic Status",
+          "type": "string"
+        },
+        "removal_reason": {
+          "const": "UNKNOWN",
+          "default": "UNKNOWN",
+          "title": "Removal Reason",
+          "type": "string"
+        },
+        "authenticated_lineage": {
+          "const": false,
+          "default": false,
+          "title": "Authenticated Lineage",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "namespace",
+        "entity_id",
+        "parent_snapshot",
+        "child_snapshot",
+        "kind"
+      ],
+      "title": "GtfsCandidate",
+      "type": "object"
+    },
+    "GtfsContext": {
+      "additionalProperties": false,
+      "properties": {
+        "publisher": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Publisher",
+          "type": "string"
+        },
+        "stream_id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Stream Id",
+          "type": "string"
+        },
+        "endpoint": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Endpoint",
+          "type": "string"
+        },
+        "raw_path": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Raw Path",
+          "type": "string"
+        },
+        "raw_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Raw Sha256",
+          "type": "string"
+        },
+        "capture_id": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Capture Id"
+        },
+        "retrieved_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Retrieved At"
+        },
+        "receipt_bound": {
+          "default": false,
+          "title": "Receipt Bound",
+          "type": "boolean"
+        },
+        "truncated": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Truncated"
+        },
+        "response_status": {
+          "anyOf": [
+            {
+              "maximum": 599,
+              "minimum": 100,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Response Status"
+        },
+        "static": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/StaticScope"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "publisher",
+        "stream_id",
+        "endpoint",
+        "raw_path",
+        "raw_sha256"
+      ],
+      "title": "GtfsContext",
+      "type": "object"
+    },
+    "GtfsEntity": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "entity_id": {
+          "title": "Entity Id",
+          "type": "string"
+        },
+        "retained_fields": {
+          "additionalProperties": true,
+          "title": "Retained Fields",
+          "type": "object"
+        },
+        "content_sha256": {
+          "title": "Content Sha256",
+          "type": "string"
+        },
+        "alert": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Alert"
+        },
+        "issues": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Issues",
+          "type": "array"
+        },
+        "ignored_display_period_issues": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Ignored Display Period Issues",
+          "type": "array"
+        },
+        "period_basis": {
+          "enum": [
+            "DISPLAY_ONLY",
+            "COMMUNICATION_IMPACT",
+            "WHILE_PRESENT",
+            "NOT_ALERT"
+          ],
+          "title": "Period Basis",
+          "type": "string"
+        },
+        "selector_semantics": {
+          "const": "OR_OF_COMPLETE_CONJUNCTIONS",
+          "default": "OR_OF_COMPLETE_CONJUNCTIONS",
+          "title": "Selector Semantics",
+          "type": "string"
+        },
+        "service_restored": {
+          "const": "NOT_ASSESSED",
+          "default": "NOT_ASSESSED",
+          "title": "Service Restored",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "entity_id",
+        "retained_fields",
+        "content_sha256",
+        "alert",
+        "period_basis"
+      ],
+      "title": "GtfsEntity",
+      "type": "object"
+    },
+    "GtfsInspection": {
+      "additionalProperties": false,
+      "properties": {
+        "snapshots": {
+          "items": {
+            "$ref": "#/$defs/GtfsSnapshot"
+          },
+          "title": "Snapshots",
+          "type": "array"
+        },
+        "candidates": {
+          "items": {
+            "$ref": "#/$defs/GtfsCandidate"
+          },
+          "title": "Candidates",
+          "type": "array"
+        },
+        "benchmark_eligibility": {
+          "const": "NOT_ASSESSED",
+          "default": "NOT_ASSESSED",
+          "title": "Benchmark Eligibility",
+          "type": "string"
+        }
+      },
+      "required": [
+        "snapshots",
+        "candidates"
+      ],
+      "title": "GtfsInspection",
+      "type": "object"
+    },
+    "GtfsSnapshot": {
+      "additionalProperties": false,
+      "properties": {
+        "context": {
+          "$ref": "#/$defs/GtfsContext"
+        },
+        "observed_sha256": {
+          "title": "Observed Sha256",
+          "type": "string"
+        },
+        "source_timestamp": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Timestamp"
+        },
+        "retained_header": {
+          "additionalProperties": true,
+          "title": "Retained Header",
+          "type": "object"
+        },
+        "entities": {
+          "items": {
+            "$ref": "#/$defs/GtfsEntity"
+          },
+          "title": "Entities",
+          "type": "array"
+        },
+        "issues": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Issues",
+          "type": "array"
+        },
+        "context_gaps": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Context Gaps",
+          "type": "array"
+        },
+        "complete_bound_feed": {
+          "default": false,
+          "title": "Complete Bound Feed",
+          "type": "boolean"
+        },
+        "known_period_fields": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Known Period Fields",
+          "type": "array"
+        }
+      },
+      "required": [
+        "context",
+        "observed_sha256"
+      ],
+      "title": "GtfsSnapshot",
+      "type": "object"
+    },
+    "IpawsContextCheck": {
+      "additionalProperties": false,
+      "properties": {
+        "fields": {
+          "$ref": "#/$defs/CapFieldValidation"
+        },
+        "syntax": {
+          "$ref": "#/$defs/SchemaResult"
+        },
+        "use_context": {
+          "$ref": "#/$defs/IpawsUseContext"
+        },
+        "issues": {
+          "items": {
+            "$ref": "#/$defs/FieldIssue"
+          },
+          "title": "Issues",
+          "type": "array"
+        },
+        "unresolved": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Unresolved",
+          "type": "array"
+        },
+        "semantic_conformance": {
+          "const": "NOT_VERIFIED",
+          "default": "NOT_VERIFIED",
+          "title": "Semantic Conformance",
+          "type": "string"
+        },
+        "authentication": {
+          "const": "NOT_AUTHENTICATED",
+          "default": "NOT_AUTHENTICATED",
+          "title": "Authentication",
+          "type": "string"
+        }
+      },
+      "required": [
+        "fields",
+        "syntax",
+        "use_context"
+      ],
+      "title": "IpawsContextCheck",
+      "type": "object"
+    },
+    "IpawsUseContext": {
+      "additionalProperties": false,
+      "properties": {
+        "channels": {
+          "anyOf": [
+            {
+              "items": {
+                "enum": [
+                  "EAS",
+                  "CMAS",
+                  "HazCollect",
+                  "OTHER"
+                ],
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Channels"
+        },
+        "gubernatorial_must_carry": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Gubernatorial Must Carry"
+        },
+        "expected_originator_same_code": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Expected Originator Same Code"
+        },
+        "source_context_provenance": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Context Provenance"
+        }
+      },
+      "title": "IpawsUseContext",
+      "type": "object"
+    },
+    "PairPolicy": {
+      "additionalProperties": false,
+      "properties": {
+        "family": {
+          "enum": [
+            "NWS",
+            "IPAWS",
+            "GTFS_RT",
+            "WZDX"
+          ],
+          "title": "Family",
+          "type": "string"
+        },
+        "parent": {
+          "title": "Parent",
+          "type": "string"
+        },
+        "child": {
+          "title": "Child",
+          "type": "string"
+        },
+        "relationship": {
+          "title": "Relationship",
+          "type": "string"
+        },
+        "policy_eligible_local_pair": {
+          "default": false,
+          "title": "Policy Eligible Local Pair",
+          "type": "boolean"
+        },
+        "issues": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Issues",
+          "type": "array"
+        },
+        "semantic_context_gaps": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Semantic Context Gaps",
+          "type": "array"
+        },
+        "semantic_status": {
+          "const": "NOT_ASSESSED",
+          "default": "NOT_ASSESSED",
+          "title": "Semantic Status",
+          "type": "string"
+        },
+        "benchmark_eligibility": {
+          "const": "NOT_ASSESSED",
+          "default": "NOT_ASSESSED",
+          "title": "Benchmark Eligibility",
+          "type": "string"
+        }
+      },
+      "required": [
+        "family",
+        "parent",
+        "child",
+        "relationship"
+      ],
+      "title": "PairPolicy",
+      "type": "object"
+    },
+    "SchemaIssue": {
+      "properties": {
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "reason"
+      ],
+      "title": "SchemaIssue",
+      "type": "object"
+    },
+    "SchemaResult": {
+      "additionalProperties": false,
+      "properties": {
+        "family": {
+          "enum": [
+            "CAP",
+            "WZDX"
+          ],
+          "title": "Family",
+          "type": "string"
+        },
+        "raw_sha256": {
+          "title": "Raw Sha256",
+          "type": "string"
+        },
+        "status": {
+          "default": "NOT_RUN",
+          "enum": [
+            "VALID_SYNTAX",
+            "INVALID_SYNTAX",
+            "NOT_RUN"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "complete_error_inventory": {
+          "default": true,
+          "title": "Complete Error Inventory",
+          "type": "boolean"
+        },
+        "issues": {
+          "items": {
+            "$ref": "#/$defs/SchemaIssue"
+          },
+          "title": "Issues",
+          "type": "array"
+        },
+        "cap": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CapDecode"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "wzdx": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/WzdxSnapshot"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "authentication": {
+          "const": "NOT_AUTHENTICATED",
+          "default": "NOT_AUTHENTICATED",
+          "title": "Authentication",
+          "type": "string"
+        },
+        "benchmark_eligibility": {
+          "const": "NOT_ASSESSED",
+          "default": "NOT_ASSESSED",
+          "title": "Benchmark Eligibility",
+          "type": "string"
+        },
+        "schema_manifest_sha256": {
+          "default": "41b21561b34ddefeff28e38429cda20db84824bfcd54badf07386de928548746",
+          "title": "Schema Manifest Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "family",
+        "raw_sha256"
+      ],
+      "title": "SchemaResult",
+      "type": "object"
+    },
+    "StaticScope": {
+      "additionalProperties": false,
+      "properties": {
+        "dataset_id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Dataset Id",
+          "type": "string"
+        },
+        "feed_version": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Feed Version",
+          "type": "string"
+        },
+        "zip_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Zip Sha256",
+          "type": "string"
+        },
+        "context_receipt_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Context Receipt Sha256",
+          "type": "string"
+        },
+        "realtime_endpoint": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Realtime Endpoint",
+          "type": "string"
+        },
+        "valid_from": {
+          "format": "date-time",
+          "title": "Valid From",
+          "type": "string"
+        },
+        "valid_until": {
+          "format": "date-time",
+          "title": "Valid Until",
+          "type": "string"
+        },
+        "proof": {
+          "enum": [
+            "PUBLISHER_DECLARED_LINKAGE",
+            "REALTIME_VERSION_MATCH"
+          ],
+          "title": "Proof",
+          "type": "string"
+        }
+      },
+      "required": [
+        "dataset_id",
+        "feed_version",
+        "zip_sha256",
+        "context_receipt_sha256",
+        "realtime_endpoint",
+        "valid_from",
+        "valid_until",
+        "proof"
+      ],
+      "title": "StaticScope",
+      "type": "object"
+    },
+    "WzdxCandidate": {
+      "additionalProperties": false,
+      "properties": {
+        "namespace": {
+          "title": "Namespace",
+          "type": "string"
+        },
+        "event_id": {
+          "title": "Event Id",
+          "type": "string"
+        },
+        "parent_snapshot": {
+          "title": "Parent Snapshot",
+          "type": "string"
+        },
+        "child_snapshot": {
+          "title": "Child Snapshot",
+          "type": "string"
+        },
+        "parent_feature": {
+          "title": "Parent Feature",
+          "type": "string"
+        },
+        "child_feature": {
+          "title": "Child Feature",
+          "type": "string"
+        },
+        "disposition": {
+          "enum": [
+            "CHANGED_OBSERVATION",
+            "REPEAT",
+            "CLOCK_ONLY_OBSERVATION",
+            "CLOCK_CONTENT_CONFLICT",
+            "REGRESSED_CLOCK",
+            "SCOPE_DRIFT"
+          ],
+          "title": "Disposition",
+          "type": "string"
+        },
+        "source_order_eligible": {
+          "default": false,
+          "title": "Source Order Eligible",
+          "type": "boolean"
+        },
+        "issues": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Issues",
+          "type": "array"
+        },
+        "authenticated_lineage": {
+          "const": false,
+          "default": false,
+          "title": "Authenticated Lineage",
+          "type": "boolean"
+        },
+        "semantic_status": {
+          "const": "NOT_ASSESSED",
+          "default": "NOT_ASSESSED",
+          "title": "Semantic Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "namespace",
+        "event_id",
+        "parent_snapshot",
+        "child_snapshot",
+        "parent_feature",
+        "child_feature",
+        "disposition"
+      ],
+      "title": "WzdxCandidate",
+      "type": "object"
+    },
+    "WzdxContext": {
+      "additionalProperties": false,
+      "properties": {
+        "publisher": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Publisher",
+          "type": "string"
+        },
+        "stream_id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Stream Id",
+          "type": "string"
+        },
+        "endpoint": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Endpoint",
+          "type": "string"
+        },
+        "raw_path": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Raw Path",
+          "type": "string"
+        },
+        "raw_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Raw Sha256",
+          "type": "string"
+        },
+        "capture_id": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Capture Id"
+        },
+        "retrieved_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Retrieved At"
+        },
+        "receipt_bound": {
+          "default": false,
+          "title": "Receipt Bound",
+          "type": "boolean"
+        },
+        "truncated": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Truncated"
+        },
+        "response_status": {
+          "anyOf": [
+            {
+              "maximum": 599,
+              "minimum": 100,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Response Status"
+        }
+      },
+      "required": [
+        "publisher",
+        "stream_id",
+        "endpoint",
+        "raw_path",
+        "raw_sha256"
+      ],
+      "title": "WzdxContext",
+      "type": "object"
+    },
+    "WzdxFeature": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "event_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Event Id"
+        },
+        "data_source_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Data Source Id"
+        },
+        "source_organization": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Organization"
+        },
+        "raw_feature": {
+          "title": "Raw Feature"
+        },
+        "content_sha256": {
+          "title": "Content Sha256",
+          "type": "string"
+        },
+        "semantic_content_sha256": {
+          "title": "Semantic Content Sha256",
+          "type": "string"
+        },
+        "event_update": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Event Update"
+        },
+        "event_creation": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Event Creation"
+        },
+        "event_start": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Event Start"
+        },
+        "event_end": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Event End"
+        },
+        "source_update": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Update"
+        },
+        "issues": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Issues",
+          "type": "array"
+        },
+        "scope": {
+          "additionalProperties": true,
+          "title": "Scope",
+          "type": "object"
+        },
+        "lane_coverage": {
+          "const": "NOT_INDEPENDENTLY_VERIFIED",
+          "default": "NOT_INDEPENDENTLY_VERIFIED",
+          "title": "Lane Coverage",
+          "type": "string"
+        },
+        "lifecycle": {
+          "const": "NOT_ASSESSED",
+          "default": "NOT_ASSESSED",
+          "title": "Lifecycle",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "event_id",
+        "raw_feature",
+        "content_sha256",
+        "semantic_content_sha256"
+      ],
+      "title": "WzdxFeature",
+      "type": "object"
+    },
+    "WzdxInspection": {
+      "additionalProperties": false,
+      "properties": {
+        "snapshots": {
+          "items": {
+            "$ref": "#/$defs/WzdxSnapshot"
+          },
+          "title": "Snapshots",
+          "type": "array"
+        },
+        "candidates": {
+          "items": {
+            "$ref": "#/$defs/WzdxCandidate"
+          },
+          "title": "Candidates",
+          "type": "array"
+        },
+        "benchmark_eligibility": {
+          "const": "NOT_ASSESSED",
+          "default": "NOT_ASSESSED",
+          "title": "Benchmark Eligibility",
+          "type": "string"
+        }
+      },
+      "required": [
+        "snapshots",
+        "candidates"
+      ],
+      "title": "WzdxInspection",
+      "type": "object"
+    },
+    "WzdxSnapshot": {
+      "additionalProperties": false,
+      "properties": {
+        "context": {
+          "$ref": "#/$defs/WzdxContext"
+        },
+        "observed_sha256": {
+          "title": "Observed Sha256",
+          "type": "string"
+        },
+        "raw_envelope": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Raw Envelope"
+        },
+        "declared_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Declared Version"
+        },
+        "feed_generated": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Feed Generated"
+        },
+        "features": {
+          "items": {
+            "$ref": "#/$defs/WzdxFeature"
+          },
+          "title": "Features",
+          "type": "array"
+        },
+        "issues": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Issues",
+          "type": "array"
+        },
+        "context_gaps": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Context Gaps",
+          "type": "array"
+        }
+      },
+      "required": [
+        "context",
+        "observed_sha256"
+      ],
+      "title": "WzdxSnapshot",
+      "type": "object"
+    },
+    "XmlNode": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Path",
+          "type": "string"
+        },
+        "tag": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Tag",
+          "type": "string"
+        },
+        "attributes": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Attributes",
+          "type": "object"
+        },
+        "text": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Text"
+        },
+        "tail": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Tail"
+        }
+      },
+      "required": [
+        "path",
+        "tag",
+        "attributes",
+        "text",
+        "tail"
+      ],
+      "title": "XmlNode",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "cap": {
+      "$ref": "#/$defs/CapInspection"
+    },
+    "gtfs": {
+      "$ref": "#/$defs/GtfsInspection"
+    },
+    "wzdx": {
+      "$ref": "#/$defs/WzdxInspection"
+    },
+    "cap_fields": {
+      "items": {
+        "$ref": "#/$defs/CapFieldValidation"
+      },
+      "title": "Cap Fields",
+      "type": "array"
+    },
+    "syntax_checks": {
+      "items": {
+        "$ref": "#/$defs/SchemaResult"
+      },
+      "title": "Syntax Checks",
+      "type": "array"
+    },
+    "ipaws_checks": {
+      "items": {
+        "$ref": "#/$defs/IpawsContextCheck"
+      },
+      "title": "Ipaws Checks",
+      "type": "array"
+    },
+    "pairs": {
+      "items": {
+        "$ref": "#/$defs/PairPolicy"
+      },
+      "title": "Pairs",
+      "type": "array"
+    },
+    "execution_enabled": {
+      "const": false,
+      "default": false,
+      "title": "Execution Enabled",
+      "type": "boolean"
+    },
+    "fresh_reserved_groups": {
+      "const": 0,
+      "default": 0,
+      "title": "Fresh Reserved Groups",
+      "type": "integer"
+    },
+    "quota_counts": {
+      "const": "REQUIRE_SEPARATE_REAL_CAPTURE_EXPOSURE_LEDGER",
+      "default": "REQUIRE_SEPARATE_REAL_CAPTURE_EXPOSURE_LEDGER",
+      "title": "Quota Counts",
+      "type": "string"
+    }
+  },
+  "required": [
+    "cap",
+    "gtfs",
+    "wzdx",
+    "cap_fields",
+    "syntax_checks",
+    "ipaws_checks",
+    "pairs"
+  ],
+  "title": "PolicyInventory",
+  "type": "object"
+}

@@ -1,0 +1,111 @@
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2"><identifier>urn:oid:2.49.0.1.840.0.571649b2db8ea5d7458cb742f18a8bf98fc634b3.001.1.IPAWS</identifier><sender>w-nws.webmaster@noaa.gov</sender><sent>2026-09-20T20:02:00-04:00</sent><status>Actual</status><msgType>Alert</msgType><source>211803 v2.3.0</source><scope>Public</scope><code>IPAWSv1.0</code><info><language>en-US</language><category>Met</category><event>Tornado Warning</event><responseType>Shelter</responseType><urgency>Immediate</urgency><severity>Extreme</severity><certainty>Observed</certainty><eventCode><valueName>SAME</valueName><value>TOR</value></eventCode><eventCode><valueName>NationalWeatherService</valueName><value>TOW</value></eventCode><effective>2026-09-20T20:02:00-04:00</effective><onset>2026-09-20T20:02:00-04:00</onset><expires>2026-09-20T20:30:00-04:00</expires><senderName>NWS Wilmington OH</senderName><headline>Tornado Warning issued September 20 at 8:02PM EDT until September 20 at 8:30PM EDT by NWS Wilmington OH</headline><description>TORILN
+
+The National Weather Service in Wilmington has issued a
+
+* Tornado Warning for...
+East central Butler County in southwestern Ohio...
+Central Warren County in southwestern Ohio...
+
+* Until 830 PM EDT.
+
+* At 802 PM EDT, a severe thunderstorm capable of producing a tornado
+was located over South Middletown, moving southeast at 35 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows, and vehicles will occur.  Tree
+damage is likely.
+
+* Locations impacted include...
+Middletown, Mason, Lebanon, Springboro, Monroe, Trenton, Franklin,
+Carlisle, South Middletown, Waynesville, Morrow, Hunter, South
+Lebanon, Corwin, Oregonia, Hageman, State Route 63 at State Route
+741, Pekin, and Genntown.
+
+This includes the following Interstates...
+I-71 in Ohio between mile markers 27 and 36.
+I-75 in Ohio between mile markers 28 and 38.
+</description><instruction>TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+To report severe weather, go to our website at weather.gov/iln and
+submit your report via social media, when you can do so safely.</instruction><web>http://www.weather.gov</web><parameter><valueName>AWIPSidentifier</valueName><value>TORILN</value></parameter><parameter><valueName>WMOidentifier</valueName><value>WFUS51 KILN 210002</value></parameter><parameter><valueName>eventMotionDescription</valueName><value>2026-09-21T00:02:00Z...storm...294DEG...30KT...39.51,-84.41</value></parameter><parameter><valueName>maxHailSize</valueName><value>0.00</value></parameter><parameter><valueName>tornadoDetection</valueName><value>RADAR INDICATED</value></parameter><parameter><valueName>BLOCKCHANNEL</valueName><value>EAS</value></parameter><parameter><valueName>BLOCKCHANNEL</valueName><value>NWEM</value></parameter><parameter><valueName>EAS-ORG</valueName><value>WXR</value></parameter><parameter><valueName>VTEC</valueName><value>/O.NEW.KILN.TO.W.0069.260921T0002Z-260921T0030Z/</value></parameter><parameter><valueName>eventEndingTime</valueName><value>2026-09-20T20:30:00-04:00</value></parameter><parameter><valueName>WEAHandling</valueName><value>Imminent Threat</value></parameter><parameter><valueName>CMAMtext</valueName><value>NWS: TORNADO WARNING in this area til 8:30 PM EDT. Take shelter now. Check media.</value></parameter><parameter><valueName>CMAMlongtext</valueName><value>National Weather Service: TORNADO WARNING in this area until 8:30 PM EDT. Take shelter now in a basement or an interior room on the lowest floor of a sturdy building. If you are outdoors, in a mobile home, or in a vehicle, move to the closest substantial shelter and protect yourself from flying debris. Check media.</value></parameter><area><areaDesc>Butler, OH; Warren, OH</areaDesc><polygon>39.46,-84.46 39.57,-84.37 39.52,-84.02 39.33,-84.15 39.46,-84.46</polygon><geocode><valueName>SAME</valueName><value>039017</value></geocode><geocode><valueName>SAME</valueName><value>039165</value></geocode><geocode><valueName>UGC</valueName><value>OHC017</value></geocode><geocode><valueName>UGC</valueName><value>OHC165</value></geocode></area></info><info><language>es-US</language><category>Met</category><event>Tornado Warning</event><responseType>Shelter</responseType><urgency>Immediate</urgency><severity>Extreme</severity><certainty>Observed</certainty><eventCode><valueName>SAME</valueName><value>TOR</value></eventCode><eventCode><valueName>NationalWeatherService</valueName><value>TOW</value></eventCode><effective>2026-09-20T20:02:00-04:00</effective><onset>2026-09-20T20:02:00-04:00</onset><expires>2026-09-20T20:30:00-04:00</expires><senderName>NWS Wilmington OH</senderName><headline>Tornado Warning issued September 20 at 8:02PM EDT until September 20 at 8:30PM EDT by NWS Wilmington OH</headline><description>TORILN
+
+The National Weather Service in Wilmington has issued a
+
+* Tornado Warning for...
+East central Butler County in southwestern Ohio...
+Central Warren County in southwestern Ohio...
+
+* Until 830 PM EDT.
+
+* At 802 PM EDT, a severe thunderstorm capable of producing a tornado
+was located over South Middletown, moving southeast at 35 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without
+shelter. Mobile homes will be damaged or destroyed.
+Damage to roofs, windows, and vehicles will occur.  Tree
+damage is likely.
+
+* Locations impacted include...
+Middletown, Mason, Lebanon, Springboro, Monroe, Trenton, Franklin,
+Carlisle, South Middletown, Waynesville, Morrow, Hunter, South
+Lebanon, Corwin, Oregonia, Hageman, State Route 63 at State Route
+741, Pekin, and Genntown.
+
+This includes the following Interstates...
+I-71 in Ohio between mile markers 27 and 36.
+I-75 in Ohio between mile markers 28 and 38.
+</description><instruction>TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+To report severe weather, go to our website at weather.gov/iln and
+submit your report via social media, when you can do so safely.</instruction><web>http://www.weather.gov</web><parameter><valueName>AWIPSidentifier</valueName><value>TORILN</value></parameter><parameter><valueName>WMOidentifier</valueName><value>WFUS51 KILN 210002</value></parameter><parameter><valueName>eventMotionDescription</valueName><value>2026-09-21T00:02:00Z...storm...294DEG...30KT...39.51,-84.41</value></parameter><parameter><valueName>maxHailSize</valueName><value>0.00</value></parameter><parameter><valueName>tornadoDetection</valueName><value>RADAR INDICATED</value></parameter><parameter><valueName>BLOCKCHANNEL</valueName><value>EAS</value></parameter><parameter><valueName>BLOCKCHANNEL</valueName><value>NWEM</value></parameter><parameter><valueName>EAS-ORG</valueName><value>WXR</value></parameter><parameter><valueName>VTEC</valueName><value>/O.NEW.KILN.TO.W.0069.260921T0002Z-260921T0030Z/</value></parameter><parameter><valueName>eventEndingTime</valueName><value>2026-09-20T20:30:00-04:00</value></parameter><parameter><valueName>WEAHandling</valueName><value>Imminent Threat</value></parameter><parameter><valueName>CMAMtext</valueName><value>SNM:AVISO DE TORNADO hasta las 8:30 PM EDT. Refugiese ahora. Consulte medios informativos</value></parameter><parameter><valueName>CMAMlongtext</valueName><value>Servicio Nacional de Meteorologia: AVISO DE TORNADO en efecto hasta las 8:30 PM EDT. Busque refugio ahora en un sotano o en el interior de un cuarto en el nivel mas bajo de un edificio seguro. Si esta al aire libre, en una casa movil, o en un vehiculo, debe ir al edificio seguro mas cercano y protegerse de proyectiles. Consulte los medios informativos.</value></parameter><area><areaDesc>Butler, OH; Warren, OH</areaDesc><polygon>39.46,-84.46 39.57,-84.37 39.52,-84.02 39.33,-84.15 39.46,-84.46</polygon><geocode><valueName>SAME</valueName><value>039017</value></geocode><geocode><valueName>SAME</valueName><value>039165</value></geocode><geocode><valueName>UGC</valueName><value>OHC017</value></geocode><geocode><valueName>UGC</valueName><value>OHC165</value></geocode></area></info><Signature xmlns="http://www.w3.org/2000/09/xmldsig#" xmlns:ns5="http://gov.fema.ipaws.services/IPAWS_CAPService/" xmlns:ns2="urn:oasis:names:tc:emergency:cap:1.2" xmlns:ns4="http://gov.fema.ipaws.services/capresponse" xmlns:ns3="http://gov.fema.ipaws.services/caprequest"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><DigestValue>iAcVCSQHsMCftZ0PnBgdP23k2HRsi0oES52VvTj7lxc=</DigestValue></Reference></SignedInfo><SignatureValue>isH/hnV7MIXpnzFykRMBtDBCHi/VaNhSpa7Oju+SggUTQ8jSjQFDWX2SYYo3Dln9Klxf3COTHM7p&#13;
+KPAt0Y6bdGEk0CiN2cX6vi0yCT9MbDYOpLts3pQ3M/wJesH8+8AhEoVudh1pg/KTvLGdhohJbop+&#13;
+epZlqiVbQpwQk1sgySq22c9Oa/ur6Bjpx9vLHj0WUG0lgQYr2LQ/V1oOGDL2PjSU2AOokkQyttxS&#13;
+pWuMoTuJdqt/j79dS8h1amaagFsjXey1nl5Zuse0NEeynrpthtM59pCLyPCgPl9o3IVZVSQNkcL/&#13;
+Et9GTATikeJUU0tb+/AoyeAH+Qac56tR036wyA==</SignatureValue><KeyInfo><X509Data><X509SubjectName>CN=IPAWSOPEN200032,OU=A01410D0000019A5E4549540014DF2C,OU=Devices IPAWS,OU=National Continuity Programs,O=FEMA IPAWS,C=US</X509SubjectName><X509Certificate>MIIHPzCCBSegAwIBAgIQQAGaXkVJb3yj70Q8FAqMbzANBgkqhkiG9w0BAQsFADBdMQswCQYDVQQG&#13;
+EwJVUzESMBAGA1UEChMJSWRlblRydXN0MSAwHgYDVQQLExdJZGVuVHJ1c3QgR2xvYmFsIENvbW1v&#13;
+bjEYMBYGA1UEAxMPSUdDIERldmljZSBDQSAyMB4XDTI1MTEwNzEyMjMxMFoXDTI4MTEwNjEyMjIx&#13;
+MFowgaUxCzAJBgNVBAYTAlVTMRMwEQYDVQQKEwpGRU1BIElQQVdTMSUwIwYDVQQLExxOYXRpb25h&#13;
+bCBDb250aW51aXR5IFByb2dyYW1zMRYwFAYDVQQLEw1EZXZpY2VzIElQQVdTMSgwJgYDVQQLEx9B&#13;
+MDE0MTBEMDAwMDAxOUE1RTQ1NDk1NDAwMTRERjJDMRgwFgYDVQQDEw9JUEFXU09QRU4yMDAwMzIw&#13;
+ggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQCOdhA5DPitMFp6DUbiQZi/anJ6L9qtPrRz&#13;
+gZksP2aOSve50875b4yi2eMv2caKpF+lxtbmzxdZjRuV55TnCkn7HaaLpi+7nFP4aDB9DDw/Gnop&#13;
+65nNzLvZ7MXpCC3ikJk09iSgwVaw6RGte9X2WyUoPaEmygjv1lsVx+JGohgvPxTtiZhQJyxkxbM5&#13;
+rR2MAC5VjsrZNu3idfvd1B0EEGM1cVU9jpVuyiWK53k+vPuSOH/UWMXezzrBEwjtw1SMVv2/dxKz&#13;
+79gaITMmF6z5QqDFV0cstzmyEZWhyoavCpXW4W+vU+FLO0IgXINzY34IsnFQ/cqGEJ6MtC63uM8f&#13;
+2L7dAgMBAAGjggKwMIICrDAOBgNVHQ8BAf8EBAMCBaAwfQYIKwYBBQUHAQEEcTBvMCkGCCsGAQUF&#13;
+BzABhh1odHRwOi8vaWdjLm9jc3AuaWRlbnRydXN0LmNvbTBCBggrBgEFBQcwAoY2aHR0cDovL3Zh&#13;
+bGlkYXRpb24uaWRlbnRydXN0LmNvbS9jZXJ0cy9pZ2NkZXZpY2VjYTIucDdjMB8GA1UdIwQYMBaA&#13;
+FD+LR65hHetlI5XEOi3tu0jVIykiMIIBQwYDVR0gBIIBOjCCATYwDQYLYIZIAYb5LwBkJQEwggEj&#13;
+BgtghkgBhvkvAGQmATCCARIwSwYIKwYBBQUHAgEWP2h0dHBzOi8vc2VjdXJlLmlkZW50cnVzdC5j&#13;
+b20vY2VydGlmaWNhdGVzL3BvbGljeS9JR0MvaW5kZXguaHRtbDCBwgYIKwYBBQUHAgIwgbUMgbJD&#13;
+ZXJ0aWZpY2F0ZSB1c2UgcmVzdHJpY3RlZCB0byBSZWx5aW5nIFBhcnR5KHMpIGluIGFjY29yZGFu&#13;
+Y2Ugd2l0aCBJR0MtQ1AgKHNlZSBodHRwczovL3NlY3VyZS5pZGVudHJ1c3QuY29tL2NlcnRpZmlj&#13;
+YXRlcy9wb2xpY3kvaWdjL2luZGV4Lmh0bWwpLiBJR0MtQ1BTIGluY29ycG9yYXRlZCBieSByZWZl&#13;
+cmVuY2UuMEUGA1UdHwQ+MDwwOqA4oDaGNGh0dHA6Ly92YWxpZGF0aW9uLmlkZW50cnVzdC5jb20v&#13;
+Y3JsL2lnY2RldmljZWNhMi5jcmwwGgYDVR0RBBMwEYIPSVBBV1NPUEVOMjAwMDMyMB0GA1UdDgQW&#13;
+BBQ8QhNU0KQ6GUEOz5peBrNTppU+fDAxBgNVHSUEKjAoBggrBgEFBQcDAgYIKwYBBQUHAwUGCCsG&#13;
+AQUFBwMGBggrBgEFBQcDBzANBgkqhkiG9w0BAQsFAAOCAgEAXiYe+0catdoGF4nXiIoyywVkVTaG&#13;
+BacaUIjTceAJv35LhC5gwAM+O3OudKQQbMeIzOcjJluFc4vFjmzL/DxLLKk6IVVZQ+MXO8O5UZ6e&#13;
+0hSwQv3mO+9JkCYL7M/GIJwiq6XuEiLS7wESwnHq2tIppZNfpcZcMSlQC+4hoUPJuVNU7QVFtvXe&#13;
+6FaB/zDMTU3pzOuCxn/SNIhBKHVesE8n5soIp5q8U/R/I9vYM52NISzZcYPGUp6Snyd9mVqmxAo+&#13;
+t3pAgsojLOrSBPLQoPoip/KeKCMahrumQuaHi6t3ML6IlCIuOeNnHEaxnUIWGD7kAswOKsqGGjMN&#13;
+JwXw6TeqrddvCg8Nd0SH7mWI/vjOq/ykZs2q6lB3b/5ur7YjGOdT3310R0VhZ8pxuyUTrR6EFlFR&#13;
+PkWhg46BaEiP1GtzmEW7wT0YStf4wvwDR3HkjpzNoBO92+iwhVHPKyl7T4METnDyTAD+aDn/Xtp/&#13;
+pZePlh9uOkCqS7NOm6B4Hjra/iL3BQG2gwcE6XOzbETH6/ibKwMroFDAgqe8AA6xdmcajHBf7/wA&#13;
+maMrAQmgbINPpZWjMo3wf2IccUTVHxLaZj+yQZcWMuX9R2H84eTo/CfqmG1RyxcqO0Nd1BS8i8Ii&#13;
+YnCXXUlXkpl0xFj1R1xiGv8bd4l5AGjorijY2Wnub1m4Y4k=</X509Certificate></X509Data></KeyInfo></Signature></alert>

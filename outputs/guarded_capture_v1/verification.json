@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-10-14T05:12:31.105300+00:00",
+  "step": "2.4",
+  "status": "GUARD_VERIFIED_FIRST_BOUNDED_CAPTURE_DISPATCHED",
+  "focused_tests": 6,
+  "full_tests": 601,
+  "full_seconds": 16.62,
+  "ruff": "PASS_NO_CACHE",
+  "mypy": "PASS_STRICT_49_FILES",
+  "files": {
+    "src/saferev/capture_guard.py": "401486125b0e5889fae94044f78fd6c14a9372ba976383b713d1e6b955afc0be",
+    "tests/test_capture_guard.py": "c3f415fd1b98b8ce9b71a279fb02a4b6a5ff52cfdbe4fc63fb5416c3b82e2332",
+    "outputs/guarded_capture_v1/guard_card_schema.json": "ee8fb6a307aa12eb8e1343a786707e7b7227280381843142e8d52fb534972aeb"
+  },
+  "capture_scope": "One four-request public-source cycle, 120s wall limit, no retries/redirects/credentials/model calls/claim changes",
+  "outcome": "PENDING_SOURCE_RECEIPTS_NO_ELIGIBILITY_CLAIM"
+}

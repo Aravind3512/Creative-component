@@ -1,0 +1,35 @@
+{
+  "generated_at": "2026-10-14T05:32:36.805553+00:00",
+  "step": "2.4",
+  "status": "VERIFIED_ACTUAL_FIRST_INTAKE_MEMBERSHIP_GATE",
+  "full_tests": 603,
+  "full_seconds": 18.14,
+  "ruff": "PASS_NO_CACHE",
+  "mypy": "PASS_STRICT_49_FILES",
+  "unchanged_baseline_files": 496,
+  "intentional_changed_files": [
+    "src/saferev/group_registry.py",
+    "tests/test_group_registry.py"
+  ],
+  "original_worker_evaluation_freezes": "MATCH",
+  "saved_packet_replay_CAP": "MATCH",
+  "source_text_delivered_to_agent": false,
+  "allowed_fresh_semantic_deliveries": 0,
+  "cohort_id": "seq3-intake-20261014T051154Z",
+  "assignments": 40,
+  "reserved_candidate_components": 24,
+  "prohibited_component_or_assignment_key_overlap": 0,
+  "credited_pairs": 0,
+  "credited_sequences": 0,
+  "credited_quota_groups": 0,
+  "audit_path": "outputs/membership_runs/seq3-intake-20261014T051154Z/closure_metadata_audit.json",
+  "audit_sha256": "d16ae0a6ace4c927a6a5f94658a9b772a05e0c718f65feec2f83fb9968f9cb43",
+  "metadata_index": {
+    "path": "outputs/membership_runs/seq3-intake-20261014T051154Z/metadata_index.jsonl",
+    "sha256": "b22bf62b077bbd53a2f6b8c91da60e334b1d27d70ecaf913d8ba5ed4c078afdf"
+  },
+  "active_registry_path": "data/collection_registry_v1/events.jsonl",
+  "registry_sha256": "3e76818bd8bd110175d87c92fbe7fa42353917fb77ec3ce1810bde27180584d5",
+  "next": "Step2.5 bounded source collection contracts; explicit source exclusions/shortfalls retained",
+  "reference_dependency": "Future method/input-transform freeze still required"
+}

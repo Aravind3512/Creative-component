@@ -133,6 +133,9 @@ not issuer authentication.
   Superseded historical links may point to drafts removed during authorized cleanup.
 - `docs/FOLDER_MAP.md`, `CLEANUP_MANIFEST.json`: retention map and hash-backed cleanup
   record; these distinguish necessary evidence from disposable copies.
+- `docs/maintenance/`: grouped cleanup and historical GitLab guidance, plus the
+  October 13 organization manifest. Current links use the new paths; historical
+  receipts retain old paths. Frozen research/runtime paths remain unchanged.
 - `CODE_REVIEW/`: symlinks to current working files, not copied code. `.venv/` and
   `.git/` stay in place. No branch checkout or environment relocation is needed.
 
@@ -169,7 +172,7 @@ application runtime is an unresolved Step 4 decision.
 Use the repository root:
 
 ```sh
-cd .
+cd /Users/aravindadari/Documents/Codex/2026-09-20/i-a
 .venv/bin/streamlit run app.py
 ```
 
@@ -233,3 +236,147 @@ no alternate requirements source or final draft/render bundle is maintained. All
 Step 1 definitions/experiment gates are complete; later runtime/collection/integration
 remain incomplete and unauthorized. Automation cleanup is recorded after its app
 tool result, not inferred from closure status. No production code/UI changed.
+
+## Step 2.1 additive audit — October 13
+
+outputs/existing_capture_audit_v1/audit.py is a standalone repository-root, stdout-only
+inspection tool. It hashes all existing raw content, reproduces the legacy CAP audit
+and source manifest in memory, decodes transit/road snapshots and compares adjacent
+observed record hashes while retaining unknown source identities and clock conflicts.
+It does not supply a policy linker, collector, quota-eligible graph or fresh split.
+The artifact folder contains its report, first draft, README, nine boundary tests and
+verification/preservation receipts. These artifact tests are explicitly run with
+`pytest tests outputs/existing_capture_audit_v1/test_audit.py`; strict type checking
+adds the audit script to `src`. Existing package/UI/storage paths remain unchanged.
+
+## Step 2.2 capture boundary — October 13
+
+`src/saferev/capture_worker.py` adds typed FeedConfig/CaptureConfig and CaptureWorker
+plus a finite `python -m saferev.capture_worker` CLI. It is separate from legacy
+sources/http/pilot closures and app/storage. Cohort stores hold pinned config,
+SHA-256 content objects, SQLite attempts/scheduling and Unix flock. Limits apply to
+UTC windows, decoded bytes, charged reservations, request count and cycles. Capture
+results retain headers/status/truncation and UNKNOWN completeness/NOT_DECODED state;
+unknown identities/static context and eligible revision processing remain future work.
+SQLite connections and HTTP streams close explicitly. CLI requires a live-enabled
+additive card and --live; current outputs/capture_worker_v1/config.json is disabled.
+Definition schemas/cards, bound manifests and validation/preservation/schedule receipts
+are in outputs/capture_worker_v1/. No live store/service was created. New package tests
+are in tests/test_capture_worker.py; full checks also include the standalone 2.1 tests.
+
+Active development heartbeat continue-step-2-update-understanding runs in the current
+chat every five hours using docs/STEP2_WORK_PROMPT.md. This is not the polling worker.
+Normal local host/app availability and permissions apply; unchanged blockers stay quiet.
+It progresses through worklog 2.2–2.7 gates and deletes itself only after actual closure.
+
+## Step 2.3 CAP structural checkpoint — October 13
+
+`cap_policy.py` is an additive read-only CAP 1.2 byte decoder and strict reference
+inspector, not a replacement for frozen cap/chains or a full source validator.
+`decode_cap(bytes, CapCaptureContext)` returns structured success/failure with raw
+hashes and element provenance. `inspect_cap(CapSource[])` revalidates and re-decodes
+bytes, preserves duplicate captures and resolves only scoped explicit issuer triples.
+Record views retain every language/info/area association and independent time origins.
+Strict candidate/ancestry diagnostics never enable execution or benchmark eligibility.
+CAP XSD/profile validation, capture/carrier binding and GTFS/WZDx remain incomplete.
+`python -m saferev.cap_policy` prints a deterministic summary of existing exposed
+`data/raw/*.xml` only; it does not write reports or inspect fresh capture stores.
+Artifacts/API schemas/check receipts: outputs/source_decoding_v1/. Tests:
+tests/test_cap_policy.py. Existing app/UI, storage and frozen code are unchanged.
+
+
+## Step 2 source policy and offline schemas (October 13)
+
+New modules are separate from legacy/frozen capture/application interfaces:
+`capture_binding` → receipt/card/raw integrity; `cap_carrier` → envelope/derived CAP;
+`cap_policy`/`cap_validation`/`ipaws_context` → retained CAP fields/references/conditionals;
+`gtfs_policy`/`wzdx_policy` → source-specific snapshots and conservative order;
+`source_schema` → pinned offline XSD/JSON Schema; `policy_inventory` → inspectable
+local-pair gate, never real quotas or claims. Real intake must use verified receipts;
+low-level provenance models are assertions, not signatures. Unknown contexts remain
+explicit. Full schema assets ship under `saferev/specs` with integrity manifest;
+external schema resolution is disabled. pyproject declares xmlschema/JSON Schema
+format dependencies and development type stubs. No application API/provider changes.
+
+One approved static-context acquisition completed; original ZIP/partial crash spool
+and card/pending/result/access log at data/static_context_v1/mbta-static-context-approved-v1/.
+Finite runner has exited and must not be repeated. Context metadata/linkage is known;
+fresh realtime version compatibility awaits 2.4–2.5. Reference semantic access remains
+blocked by reservation and future method/input-transform freeze. Full no-cache tests
+include AppTest; existing server permission limitation needs no unchanged retry.
+
+
+## Step 2.4 partial registry boundary (October 13, 2026)
+
+`group_registry.py` implements exact frozen split encoding and append-only locked
+exposure/group/access/context events. `mechanical_groups.py` generates conservative
+metadata links for exposed raw material. `outputs/group_registry_v1/README.md` maps
+bootstrap/index/checkpoint evidence. `bootstrap.py` refuses existing artifacts; use
+read-only builders for inspection. Fresh receipt-bound intake/index integration is
+still pending; no production fresh assignment entry point is claimed.
+
+`metadata_index.py` provides externally pinned, logged, bounded complete-index
+validation and old/fresh structural screening without granting assignment.
+Receipt-bound fresh source-version production remains the next unfinished boundary.
+
+
+## Receipt-bound fresh metadata bridge (October 13, 2026)
+
+`fresh_intake.py::inspect_fresh_capture` logs structural access, calls capture_binding
+and CAP/GTFS/WZDx decoders, and produces typed metadata/receipt/hash/issue reports
+without assignment. Capture data is read-only. Every version retains policy/context
+and membership gates. `outputs/fresh_intake_v1/` contains schema/checkpoint evidence.
+NWS body receipts, evidence-backed context acceptance and the final pinned collection
+manifest remain prerequisites before live Step 2.5. No runtime/claim API changed.
+
+
+## Explicit GTFS static context acceptance (October 13, 2026)
+
+`static_acceptance.py::assess_static_context` rebinds externally pinned acquisition
+proofs, rechecks ZIP metadata with existing bounds, and accepts only explicit fresh
+realtime version matches inside a pinned UTC/date-safe window. Returns context
+status/scope without assignment, source-pair eligibility or network calls.
+`outputs/static_acceptance_v1/` maps schemas, inactive card example and verification.
+Source-policy/context-to-membership acceptance remains pending before Step 2.5.
+
+
+## Closed-cohort membership transaction (October 14, 2026)
+
+source_acceptance.py recomputes receipt-bound source checks; membership.py takes an
+externally pinned complete cohort card, holds the capture lock, screens the complete
+exposure index and commits with an optional registry-head guard. It emits retained
+policy/screening receipts and a new complete metadata index. GroupRegistry assignment
+bytes/salt are unchanged. See outputs/membership_v1/ for schemas and verification.
+Only synthetic stores have exercised the transaction; live partial retention/card
+remain required. No runtime, UI, claim execution or model delivery API changed.
+
+
+## Guarded actual capture (October 14, 2026)
+
+capture_guard.py adds a finite CLI around the frozen worker, teeing durable
+pre-decoding transport bodies by attempt ID and enforcing request/byte/wall bounds.
+Guarded card/collection manifests are separately pinned. data/collection_registry_v1
+is the active append-only runtime continuation of the unchanged legacy bootstrap.
+Source text remains sealed from semantic/model delivery; captured success is not
+quota or reservation eligibility. outputs/guarded_capture_v1/ maps actual receipts.
+
+
+## Actual Step 2.4 closure and semantic parent guard (October 14, 2026)
+
+The first actual closed cohort committed 40 v1 assignments; 24 WZDx candidate
+components are reserved with no quota credit yet. Current complete metadata index
+and pin are in outputs/membership_runs/seq3-intake-20261014T051154Z/ and its metadata
+audit. Shared aggregate parent paths/fragments and byte-identical copies are denied
+for semantic delivery when any contained record is protected. The actual denial
+passed without delivery. No source-only task/delivery freeze or role isolation is
+claimed. See outputs/step2_4_closure_v1/ and outputs/semantic_access_v1/.
+
+
+## NWS advertised CAP-body capture proposal (October 14, 2026)
+
+nws_body.py prepares deterministic source-advertised URI cards and executes only
+additive APPROVED cards with a pinned store/config/implementation/collection manifest.
+It retains partials, bounded transport/decoded bytes and conservative failure charges.
+No live body execution or membership admission has occurred. Proposal/schema/checks
+are under outputs/nws_body_capture_v1/. Approval covers only the proposed window and
+resource bounds; later body binding/current exposure screening remain separate.

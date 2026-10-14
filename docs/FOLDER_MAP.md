@@ -1,62 +1,104 @@
 # Project folder map
 
 Project: **Can Language Models Understand What an Update Actually Changes?**
+Organized October 13, 2026 (America/Chicago). This is the single navigation index;
+files bound into research evidence keep their original paths and names.
 
-| Location | Purpose | Retention |
-| --- | --- | --- |
-| `app.py`, `src/saferev/` | Working application and research tools | Keep |
-| `tests/`, `pyproject.toml` | Regression checks and dependencies | Keep |
-| `data/raw/` | Original source captures, bound into evidence manifests | Keep every capture |
-| `data/saferev.db`, `data/fixtures/` | Analysis history and controlled inputs | Keep |
-| `outputs/presentations/` | One final deck, speaker guide, slide plan, compact authoring archive | Canonical presentation |
-| `outputs/*.docx` | Distinct original and Week 6 progress reports | Keep both historical reports |
-| `outputs/agent_annotations/` | Original model runs, rubric, target questions and audits | Preserve unchanged |
-| Other `outputs/` files | Source audits, snapshots, fixed split, replay, packet and evidence notes | Required evidence, not disposable drafts |
-| `docs/PROJECT_REQUIREMENTS.md` | Maintained requirements, Step 1 acceptance gates and later completion roadmap | Canonical source; final Word export is due at Sub-step 1.8 |
-| `docs/PROJECT_WORKLOG.md` | Historical decisions, results and immediate next step | Append history |
-| `docs/PROJECT_WORK_PROMPT.md` | Future-work instructions and original naming convention | Keep current |
-| `docs/project/STATE.md` | Current checkpoint and precise next-session handoff; worklog retains the live tracker | Keep aligned |
-| `docs/project/ARCHITECTURE.md`, `DECISIONS.md` | Actual interfaces/setup and significant reasons/known pitfalls | References, not duplicate requirements |
-| `docs/project/SESSION_LOG.md` | Compact dated transfer receipt | Latest checkpoint |
-| `docs/CLEANUP_PROMPT.md`, `CLEANUP_MANIFEST.json` | Cleanup policy and exact preservation/removal record | Keep |
-| `.venv/` | Installed working Python environment | Keep for local execution |
-| `.git/` | Version history | Preserve |
+## Start here: current documents
 
-## Current authorized work
+| Document | Purpose |
+| --- | --- |
+| [Requirements](PROJECT_REQUIREMENTS.md) / [final Word export](PROJECT_REQUIREMENTS.docx) | Canonical specification and verified Step 1 export; preserved unchanged |
+| [Worklog](PROJECT_WORKLOG.md) | Single live tracker, historical evidence and next immediate task |
+| [Current state](project/STATE.md) | Compact recovery and handoff snapshot |
+| [Architecture](project/ARCHITECTURE.md) | Actual modules, environment and verification commands |
+| [Decisions](project/DECISIONS.md) | Settled choices, limitations and superseding decisions |
+| [Session record](project/SESSION_LOG.md) | Historical transfer checkpoint |
+| [Step 1 scheduled prompt](PROJECT_WORK_PROMPT.md) | Preserved instructions for the completed, deleted automation |
+| [Step 2 scheduled prompt](STEP2_WORK_PROMPT.md) | Exact active five-hour continuation prompt; one numbered gate per run |
 
-Only **Step 1** is authorized. Read the
-[requirements and eight subtask gates](PROJECT_REQUIREMENTS.md), then the live
-tracker in [PROJECT_WORKLOG.md](PROJECT_WORKLOG.md). The
-[scheduled execution prompt](PROJECT_WORK_PROMPT.md) resumes one subtask per run.
-Later collection, continuous monitoring, real-data execution and runtime-provider
-selection are future implementation work.
+Step 1's eight gates are verified. SEQ3 has begun Step 2 with the bounded existing
+capture audit (2.1); live collection remains pending. Follow
+current user instructions and the state/worklog instead of old scope wording in
+frozen requirements, reports or the historical scheduled prompt.
 
-## Code review
+## Application, data and runtime
 
-Open [CODE_REVIEW/START_HERE.md](../CODE_REVIEW/START_HERE.md) for a code-only view
-of the current main working files, including uncommitted changes. These are links,
-not duplicate copies. Editing them edits the originals. Run the app from the project
-root. The Python environment and Git history remain in their original hidden folders.
+| Location | Purpose and retention |
+| --- | --- |
+| [app.py](../app.py), [package](../src/saferev/), [tests](../tests/) | Working application, research tools and regression checks |
+| [pyproject.toml](../pyproject.toml), [README](../README.md), [AGENTS](../AGENTS.md) | Dependencies, setup and project instructions |
+| [data/raw](../data/raw/) | Original source captures; preserve every capture and provenance binding |
+| [data/fixtures](../data/fixtures/), [local database](../data/saferev.db) | Controlled input and saved analysis history |
+| `.venv/`, `.git/` | Required installed environment and version history; retained in place |
+| [Code review guide](../CODE_REVIEW/START_HERE.md) | Links to current working code/tests; no duplicate source tree |
 
-## Final presentation
+Run the application and checks from the project root using `.venv/bin/` tools.
+The code-review links are a local navigation view, not a portable export.
 
-- [Presentation](../outputs/presentations/Language_Models_Understanding_Updates.pptx)
-- [Speaker guide](../outputs/presentations/Language_Models_Updates_Speaker_Guide.md)
-- [Slide plan](../outputs/presentations/Language_Models_Updates_Slide_Plan.md)
-- [Authoring source archive](../outputs/presentations/presentation_authoring_sources.zip)
+## Reports and presentation bundle
 
-The source archive contains only final authoring inputs, assets, and validation receipt.
-It contains no additional exported decks. Superseded slide links in historical worklog
-entries intentionally refer to removed drafts; use the canonical links above.
+| Deliverable | Status |
+| --- | --- |
+| [Original progress report](../outputs/SafeRev_Biweekly_Project_Progress_Update.docx) | Distinct historical report; retained |
+| [Submitted Week 6 report](../outputs/SafeRev_W6_Biweekly_Project_Progress_Update.docx) | Submitted historical evidence; unchanged |
+| [Final presentation](../outputs/presentations/Language_Models_Understanding_Updates.pptx) | Canonical deck |
+| [Speaker guide](../outputs/presentations/Language_Models_Updates_Speaker_Guide.md) / [slide plan](../outputs/presentations/Language_Models_Updates_Slide_Plan.md) | Final deck companions |
+| [Presentation authoring ZIP](../outputs/presentations/presentation_authoring_sources.zip) | Nine rebuild inputs/assets; keep compressed and intact |
 
-## Why some evidence files look similar
+The ZIP contains no additional exported decks. Superseded presentation paths in
+historical worklog entries may refer to drafts removed during prior authorized cleanup.
 
-The Week 6 audit and later cancellation audit represent different milestones. Likewise,
-v1 and v2 model annotations and the two biweekly reports are different records. Their
-paths are used by code, saved hashes, and historical notes. They remain in place to avoid
-breaking reproducibility. The cleanup checks exact contents rather than filenames.
+## Research evidence and definitions
 
-Runtime libraries account for most remaining disk use. The virtual environment is not
-project data, but deleting it would require reinstalling dependencies before running.
-Temporary presentation builds, chart packages, and caches can be regenerated. Prefer
-no-cache validation options when checking the cleaned folder.
+| Group | Entry points |
+| --- | --- |
+| Historical Week 6 implementation | [Notes](../outputs/W6_implementation_notes.md), [source audit](../outputs/W6_source_audit.json), [artifact manifest](../outputs/W6_artifact_manifest.json) |
+| CAP corpus and relationships | [Cancellation audit](../outputs/CAP_cancellation_notes.md), [source completeness](../outputs/CAP_source_completeness_notes.md), [saved-envelope recovery](../outputs/CAP_saved_envelope_recovery_notes.md), [archive probe](../outputs/CAP_official_archive_probe_notes.md) |
+| Exploratory split and saved replay | [Split notes](../outputs/CAP_event_split_notes.md), [replay notes](../outputs/CAP_decision_replay_notes.md) |
+| Annotation history | [Original silver runs and rubric](../outputs/agent_annotations/README.md) |
+| Source-only pilot | [Development packet](../outputs/development_packet_notes.md), [structural checker](../outputs/proposal_dry_run_notes.md), [original procedure](../outputs/proposal_pilot_v1/README.md), [v2 delivery](../outputs/proposal_pilot_delivery_v2/README.md), [separate silver review](../outputs/proposal_semantic_review_v1/README.md) |
+| Controlled execution | [Fixture adapter notes](../outputs/explicit_value_adapter_notes.md) |
+| Additive contracts and frozen definitions | [Scoped claims](../outputs/claim_contract_v1/README.md), [four-source policies](../outputs/source_policies_v1/README.md), [evaluation protocol](../outputs/evaluation_protocol_v1/README.md) |
+| Step 1 closure | [Gate, software, Word and preservation evidence](../outputs/step1_closure_v1/README.md) |
+| Step 2 existing-capture audit | [Inventory, mechanical candidates and collection prerequisites](../outputs/existing_capture_audit_v1/README.md) |
+| Step 2 capture worker | [Pinned definition, offline worker checks and schedule receipt](../outputs/capture_worker_v1/README.md) |
+| Step 2 static context proposal | [Proposed/approved finite acquisition cards and scope](../outputs/collection_context_v1/README.md) |
+| Step 2 verified source policy | [Offline gate and remaining live prerequisites](../outputs/source_decoding_v1/POLICY_GATE_README.md) |
+| Step 2 source decoding | [Structural checkpoint](../outputs/source_decoding_v1/README.md), [carrier provenance](../outputs/source_decoding_v1/carrier_README.md), [CAP fields](../outputs/source_decoding_v1/cap_field_README.md); four-source gate open |
+
+Companion JSON, raw responses, failed drafts and review receipts remain alongside
+their evidence groups. They represent different milestones and are not disposable
+copies. Existing captures and labels remain exposed development evidence; silver
+agreement and exact quotations do not establish independent semantic accuracy.
+
+## Transfers and maintenance
+
+| Group | Entry points |
+| --- | --- |
+| Runtime-only GitHub transfer | [Historical receipt](../outputs/runtime_github_transfer_v1/README.md) |
+| Research GitHub migration | [Transfer receipt](../outputs/cloud_migration_v1/transfer_receipt.json), [migration manifest](../outputs/cloud_migration_v1/MIGRATION_MANIFEST.json) |
+| Private history backup | [Reviewed database](../outputs/cloud_migration_v1/private/cloud_history_backup.db); retained in the private GitHub repository under the October 14 checkpoint authorization |
+| Maintenance guidance | [Cleanup procedure](maintenance/CLEANUP_PROMPT.md), [historical GitLab upload guide](maintenance/GITLAB_UPLOAD.md) |
+| Organization accounting | [October 13 manifest](maintenance/ORGANIZATION_MANIFEST.json), [prior cleanup manifest](CLEANUP_MANIFEST.json) |
+
+The upload guide is retained documentation; current commit/push/GitLab/deployment
+deferrals still apply. Transfer receipts describe a separate reviewed GitHub export,
+not newly verified cloud operation. Skills remain globally installed; their links
+are listed in [project instructions](../AGENTS.md). No local skill copies are needed.
+
+Step 2.4 partial registry evidence: [grouping and exposure checkpoint](../outputs/group_registry_v1/README.md).
+
+Step 2.4 receipt bridge: [fresh structural intake checkpoint](../outputs/fresh_intake_v1/README.md).
+
+Step 2.4 static context: [explicit GTFS context acceptance](../outputs/static_acceptance_v1/README.md).
+
+Step 2.4 membership: [source acceptance and guarded transaction](../outputs/membership_v1/README.md).
+
+Step 2.4 live boundary: [guarded capture receipts](../outputs/guarded_capture_v1/README.md).
+
+Step 2.4 closure: [actual intake and reservation gate](../outputs/step2_4_closure_v1/README.md).
+
+Step 2.5 proposed collection: [NWS CAP-body worker and approval card](../outputs/nws_body_capture_v1/README.md).
+
+GitHub checkpoint procedure: [maintenance/GITHUB_SYNC.md](maintenance/GITHUB_SYNC.md).

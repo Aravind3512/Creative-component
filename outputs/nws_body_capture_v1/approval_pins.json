@@ -1,0 +1,9 @@
+{
+  "status": "APPROVED_NOT_EXECUTED",
+  "files": {
+    "outputs/nws_body_capture_v1/approval_receipt.json": "2af1e4f5a8a941d4961d3baf747d90f8eae97a34de4b5fe10f17a504eb116c79",
+    "outputs/nws_body_capture_v1/collection_manifest_approved.json": "e7b5bb2fcf97e46baa7ea52b2d5e60e1e88a50dfa6d76dd72c3753e8fc9c514d",
+    "outputs/nws_body_capture_v1/nws_body_card_approved.json": "97fe8d04a5982dcefa2e8a86d8263ba4c348da130a8011860aade8c649d2b67d"
+  },
+  "body_requests_made": 0
+}

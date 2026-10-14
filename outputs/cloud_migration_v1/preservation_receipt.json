@@ -1,0 +1,10 @@
+{
+  "original_files": 362,
+  "changed_only_for_canonical_checkpoint": [
+    "docs/PROJECT_WORKLOG.md",
+    "docs/project/STATE.md"
+  ],
+  "remaining_original_files_byte_identical": 360,
+  "database_original_preserved": true,
+  "local_git_history_unchanged": true
+}

@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-10-14T02:59:07.670403+00:00",
+  "step": "2.4",
+  "status": "VERIFIED_RECEIPT_METADATA_BRIDGE_PARTIAL_STEP2_4",
+  "focused_tests": 21,
+  "full_tests": 562,
+  "full_seconds": 13.92,
+  "ruff": "PASS_NO_CACHE",
+  "mypy": "PASS_STRICT_45_FILES",
+  "diff_check": "PASS",
+  "protected_files_unchanged": 486,
+  "saved_packet_replay_CAP": "MATCH",
+  "evaluation_capture_freezes": "MATCH",
+  "pilot": "FROZEN_INPUTS_VALID",
+  "ui_coverage": "EXISTING_APPTEST_INCLUDED_NO_UI_CHANGE",
+  "evidence_kind": "MOCK_TRANSPORT_TEMPORARY_CAPTURE_STORES_ONLY",
+  "files": {
+    "src/saferev/fresh_intake.py": "6117c81d356b2a2aeb2a02118432e48796cbbb546ebf45737e29e37490d0b40c",
+    "tests/test_fresh_intake.py": "22a7079b5abe35c3dc5b7019839cd9c2466bcafab86b9d84f2ba54cec39f9731",
+    "outputs/fresh_intake_v1/structural_intake_schema.json": "1c7496700964a472b72db975fad34b1fe7ed6f9d47270f883c0d817eb5b77f67"
+  },
+  "live_realtime_requests": 0,
+  "model_calls": 0,
+  "fresh_assignments": 0,
+  "eligible_real_pairs": 0,
+  "next_gate": "Add evidence-backed source policy/context acceptance and pin end-to-end collection/grouping manifest before Step 2.5",
+  "reference_dependency": "Future method/input-transform freeze remains required; user selected preserving this dependency"
+}

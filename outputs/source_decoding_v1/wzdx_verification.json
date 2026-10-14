@@ -1,0 +1,12 @@
+{
+  "date_local": "2026-10-13",
+  "focused_tests": 22,
+  "full_tests": 466,
+  "full_seconds": 8.79,
+  "ruff": "PASS_NO_CACHE",
+  "mypy": "PASS_STRICT_37_FILES",
+  "legacy_files": 13,
+  "fresh_semantic_accesses": 0,
+  "model_calls": 0,
+  "status": "CHECKPOINT_VERIFIED_SUBSTEP_OPEN"
+}

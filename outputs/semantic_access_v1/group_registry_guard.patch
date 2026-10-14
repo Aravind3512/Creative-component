@@ -1,0 +1,41 @@
+--- src/saferev/group_registry.py (membership)
++++ src/saferev/group_registry.py (shared-parent guard)
+@@ -498,16 +498,36 @@
+         self.path.parent.mkdir(parents=True, exist_ok=True)
+         with _process_lock(self.lock):
+             components: list[Component] = []
++            protected_material = False
+             if checked.record_ids:
+                 versions, _, _, _ = self._state()
+                 if any(r not in versions for r in checked.record_ids):
+                     raise ValueError("Access references unknown source record")
+                 if checked.kind != "STRUCTURAL":
++                    all_components = self.components()
+                     components = [
+-                        c for c in self.components() if set(c.record_ids) & set(checked.record_ids)
++                        c for c in all_components if set(c.record_ids) & set(checked.record_ids)
+                     ]
++                    protected_ids = {
++                        record_id
++                        for c in all_components
++                        if c.status != "development"
++                        for record_id in c.record_ids
++                    }
++                    protected_paths = {
++                        str(Path(versions[r].raw_path.split("#", 1)[0]).resolve())
++                        for r in protected_ids
++                    }
++                    protected_hashes = {versions[r].fields.raw_sha256 for r in protected_ids}
++                    protected_material = any(
++                        str(Path(path.split("#", 1)[0]).resolve()) in protected_paths
++                        or digest in protected_hashes
++                        for path, digest in checked.material_paths_hashes.items()
++                    )
+             blocked = checked.kind != "STRUCTURAL" and (
+-                not checked.record_ids or any(c.status != "development" for c in components)
++                not checked.record_ids
++                or protected_material
++                or any(c.status != "development" for c in components)
+             )
+             checked = checked.model_copy(
+                 update={

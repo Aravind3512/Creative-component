@@ -1,27 +1,23 @@
 .venv/
-venv/
+.DS_Store
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
 __pycache__/
 *.py[cod]
 *.egg-info/
-build/
-dist/
-AGENTS.md
-.agents/
-.codex/
-.env
-.env.*
-.streamlit/
-*.pem
-*.key
-*.db
-*.sqlite*
-data/raw/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
 .coverage
 htmlcov/
-.DS_Store
-CODE_REVIEW/
+# Project data and retained evidence are versioned in the private GitHub repository.
 work/
+
+# Regenerable presentation intermediates; retain final exports under outputs/.
 .presentation-build/
+.chart-data-*/
+
+# Lightweight local review links, not a second source tree.
+CODE_REVIEW/

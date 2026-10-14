@@ -181,3 +181,50 @@ real execution. Keep one maintained Markdown requirements source and one final W
 export. Delete the completed development automation after final acceptance is recorded;
 do not start another stage or select a provider. Next project work requires a new
 user instruction. The submitted Week 6 report and prior artifacts remain unchanged.
+
+## SEQ3 organization boundary — October 13, 2026
+
+The user selected preservation of frozen paths and globally installed skills, then
+approved implementation of the local organization plan. Group only movable
+maintenance guidance in docs/maintenance/ and use docs/FOLDER_MAP.md as the single
+navigation index for physically retained evidence. Preserve original filenames,
+archive contents, requirements/Word bytes, submitted reports, raw captures, database
+history and frozen source modules. Historical path receipts remain unchanged; the
+new organization manifest records their current maintenance-document locations.
+Remove only the approved Finder metadata, Ruff cache and generated source egg-info;
+installed distribution metadata remains in the existing virtual environment.
+Organization does not authorize Step 2 collection, external transfer or deployment.
+
+## Step 2.2 scheduling and capture boundary — October 13, 2026
+
+User authorizes the Step 2 in-chat five-hour continuation, matching Step 1, and current
+2.2 implementation. Keep one numbered gate per run, retained partial progress, quiet
+unchanged blockers and deletion after actual closure; Steps 3–4 remain excluded.
+The worker uses new cohort stores and never mutates legacy closures/history. Definition
+card is disabled; live cards are additive, explicitly bounded and verified after later
+prerequisites. The 15-minute polling default and seven-day/4-GB/5,000-request ceilings
+are conservative collection limits, not deadlines, quota reductions or always-on claims.
+Raw captures are stored independently of semantic processing; unresolved identity,
+static feed, mirror and clock context cannot supply eligible reserved examples.
+Capture job locks use Unix flock with process-death release; current macOS is verified,
+Linux intended but not tested, Windows unsupported. Unknown traffic on interrupted or
+transport-failed requests keeps conservative reserved-byte charges. Complete snapshot,
+source-clock/schema and model/runtime judgments remain downstream gates. Reserved
+reference production must honor the frozen method/input-transform prerequisite even
+if it reveals a dependency beyond Step 2; no silent scope expansion is permitted.
+
+## Step 2.3 CAP structural checkpoint boundary — October 13, 2026
+
+Implement full CAP element context and strict references in a separate module;
+leave the frozen single-language parser and ID-fallback inspector unchanged. Raw
+byte input is the trust boundary: re-decode it rather than revalidate a potentially
+edited normalized record. Retain all element associations, attributes/text/tails
+and original raw hashes; source bytes preserve lexical details not present in the
+parser view. Empty time elements remain invalid instead of triggering missing-field
+defaults. Issuer identity differs from carrier identity; source/stream namespaces
+prevent automatic cross-carrier joins. Exact duplicate versions keep every capture
+and the union of metadata gaps, avoiding last-write provenance. Declared cycles are
+explicit even when one edge violates time order; do not silently prune the bad edge
+and advertise the other as clean lineage. Identity/time-order candidate status and
+supplied metadata completeness do not mean full policy/XSD/profile or benchmark
+eligibility. Keep 2.3 open for those boundaries plus transit/road implementations.

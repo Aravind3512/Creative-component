@@ -1,0 +1,74 @@
+{
+  "status": "ACTUAL_MEMBERSHIP_AND_ACCESS_GATE_VERIFIED",
+  "cohort_id": "seq3-intake-20261014T051154Z",
+  "registry_versions": 17758,
+  "components": 1391,
+  "component_status_counts": {
+    "quarantined": 1097,
+    "reserved": 24,
+    "development": 270
+  },
+  "new_assignment_keys": 40,
+  "reserved_candidate_versions_by_family": {
+    "WZDX": 24
+  },
+  "prohibited_component_or_key_overlap": 0,
+  "allowed_fresh_semantic_deliveries": 0,
+  "shared_raw_parent_paths": 1,
+  "shared_parent_denial_check": "DENIED_AND_RETAINED_NO_DELIVERY",
+  "source_policy_metadata_counts": {
+    "GTFS_RT": {
+      "metadata_records": 120,
+      "source_checks_passed": 0,
+      "exclusion_codes": {
+        "RAW_CONTAINER_NOT_A_SOURCE_VERSION": 1,
+        "REALTIME_VERSION_PROOF_UNSATISFIED": 119,
+        "STATIC_CONTEXT_UNKNOWN": 119,
+        "FIELD_VALIDATION_ISSUE": 43
+      }
+    },
+    "IPAWS": {
+      "metadata_records": 101,
+      "source_checks_passed": 0,
+      "exclusion_codes": {
+        "RAW_CONTAINER_NOT_A_SOURCE_VERSION": 1,
+        "FIELD_VALIDATION_ISSUE": 273,
+        "DISSEMINATION_CHANNELS_UNKNOWN": 100,
+        "GUBERNATORIAL_MUST_CARRY_CONTEXT_UNKNOWN": 100,
+        "IPAWS_DISSEMINATION_CONTEXT_REQUIRED": 100,
+        "SINGLE_INCIDENT_AND_IMMEDIATE_PUBLIC_RELEASE_SEMANTICS_UNVERIFIED": 100,
+        "ALL_RELATED_UNEXPIRED_MESSAGES_COMPLETENESS_UNVERIFIED": 14,
+        "IPAWS_RELATED_UNEXPIRED_REFERENCE_SET_UNVERIFIED": 14,
+        "NO_BODY_LIFECYCLE_ONLY": 6
+      }
+    },
+    "NWS": {
+      "metadata_records": 309,
+      "source_checks_passed": 0,
+      "exclusion_codes": {
+        "RAW_CONTAINER_NOT_A_SOURCE_VERSION": 1,
+        "CAP_BODY_RECEIPTS_REQUIRED": 308
+      }
+    },
+    "WZDX": {
+      "metadata_records": 1066,
+      "source_checks_passed": 1065,
+      "exclusion_codes": {
+        "RAW_CONTAINER_NOT_A_SOURCE_VERSION": 1
+      }
+    }
+  },
+  "eligible_pair_credit": 0,
+  "qualifying_sequence_credit": 0,
+  "contributing_quota_group_credit": 0,
+  "limits": [
+    "No claim of undetectable-mirror completeness or authenticated lineage",
+    "Shared aggregate parents remain sealed; source-only extraction/delivery requires its future frozen contract",
+    "Reserved reference method/input-transform dependency preserved"
+  ],
+  "registry_sha256": "3e76818bd8bd110175d87c92fbe7fa42353917fb77ec3ce1810bde27180584d5",
+  "metadata_index": {
+    "path": "outputs/membership_runs/seq3-intake-20261014T051154Z/metadata_index.jsonl",
+    "sha256": "b22bf62b077bbd53a2f6b8c91da60e334b1d27d70ecaf913d8ba5ed4c078afdf"
+  }
+}

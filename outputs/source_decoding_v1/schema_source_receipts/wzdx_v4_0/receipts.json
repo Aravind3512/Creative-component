@@ -1,0 +1,39 @@
+[
+  {
+    "original_schema_id": "https://raw.githubusercontent.com/usdot-jpo-ode/wzdx/main/schemas/4.0/WZDxFeed.json",
+    "retrieval_url": "https://raw.githubusercontent.com/usdot-jpo-ode/wzdx/v4.0/schemas/4.0/WZDxFeed.json",
+    "started_at": "2026-10-14T00:52:11.481073+00:00",
+    "kind": "PUBLIC_VERSIONED_SCHEMA_DOCUMENTATION_NOT_FEED",
+    "http_status": 200,
+    "status": "FETCHED",
+    "path": "outputs/source_decoding_v1/schema_source_receipts/wzdx_v4_0/WZDxFeed.json",
+    "bytes": 1585,
+    "sha256": "38a0a3602f14d56375c6b109599ec9d659d5c4fff818a71a3b982e3d33f16f2d",
+    "finished_at": "2026-10-14T00:52:11.598742+00:00"
+  },
+  {
+    "original_schema_id": "https://raw.githubusercontent.com/usdot-jpo-ode/wzdx/main/schemas/4.0/FeedInfo.json",
+    "retrieval_url": "https://raw.githubusercontent.com/usdot-jpo-ode/wzdx/v4.0/schemas/4.0/FeedInfo.json",
+    "started_at": "2026-10-14T00:52:11.598814+00:00",
+    "kind": "PUBLIC_VERSIONED_SCHEMA_DOCUMENTATION_NOT_FEED",
+    "http_status": 200,
+    "status": "FETCHED",
+    "path": "outputs/source_decoding_v1/schema_source_receipts/wzdx_v4_0/FeedInfo.json",
+    "bytes": 3977,
+    "sha256": "ff1db09f59138fe8c00d8c954df4915f910abcf9f0166543addb7b36fdc9435f",
+    "finished_at": "2026-10-14T00:52:11.726596+00:00"
+  },
+  {
+    "original_schema_id": "https://raw.githubusercontent.com/usdot-jpo-ode/wzdx/main/schemas/4.0/RoadEventFeature.json",
+    "retrieval_url": "https://raw.githubusercontent.com/usdot-jpo-ode/wzdx/v4.0/schemas/4.0/RoadEventFeature.json",
+    "started_at": "2026-10-14T00:52:11.726711+00:00",
+    "kind": "PUBLIC_VERSIONED_SCHEMA_DOCUMENTATION_NOT_FEED",
+    "http_status": 200,
+    "status": "FAILED",
+    "path": "outputs/source_decoding_v1/schema_source_receipts/wzdx_v4_0/RoadEventFeature.json",
+    "bytes": 21847,
+    "sha256": "d2d6c7612fb8e694999ab26b184adb2becd96f6027009573d286157fb4642029",
+    "finished_at": "2026-10-14T00:52:11.851567+00:00",
+    "error": "Unresolved reference outside versioned schema tree: https://geojson.org/schema/LineString.json"
+  }
+]

@@ -1,0 +1,541 @@
+{
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "@vocab": "https://api.weather.gov/ontology#"
+        }
+    ],
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5a1541b9193001ff5dbb02ca227dc1af3eb9256b.002.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5a1541b9193001ff5dbb02ca227dc1af3eb9256b.002.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.5a1541b9193001ff5dbb02ca227dc1af3eb9256b.002.1",
+                "areaDesc": "Upper Gila River Valley; Southern Gila Foothills/Mimbres Valley; Southwest Desert/Lower Gila River Valley; Lowlands of the Bootheel; Uplands of the Bootheel; Southwest Desert/Mimbres Basin; Eastern Black Range Foothills; Sierra County Lakes; Northern Dona Ana County; Southern Dona Ana County/Mesilla Valley; West Slopes Sacramento Mountains Below 7500 Feet; Sacramento Mountains Above 7500 Feet; East Slopes Sacramento Mountains Below 7500 Feet; Otero Mesa; Central Grant County/Silver City Area; Southern Gila Region Highlands/Black Range; West Central Tularosa Basin/White Sands; East Central Tularosa Basin/Alamogordo; Southeast Tularosa Basin; Western El Paso County; Eastern/Central El Paso County; Northern Hudspeth Highlands/Hueco Mountains; Rio Grande Valley of Eastern El Paso/Western Hudspeth Counties",
+                "geocode": {
+                    "SAME": [
+                        "035017",
+                        "035023",
+                        "035029",
+                        "035051",
+                        "035013",
+                        "035035",
+                        "048141",
+                        "048229"
+                    ],
+                    "UGC": [
+                        "NMZ401",
+                        "NMZ403",
+                        "NMZ404",
+                        "NMZ405",
+                        "NMZ406",
+                        "NMZ407",
+                        "NMZ408",
+                        "NMZ409",
+                        "NMZ410",
+                        "NMZ411",
+                        "NMZ414",
+                        "NMZ415",
+                        "NMZ416",
+                        "NMZ417",
+                        "NMZ425",
+                        "NMZ426",
+                        "NMZ427",
+                        "NMZ428",
+                        "NMZ429",
+                        "TXZ418",
+                        "TXZ419",
+                        "TXZ420",
+                        "TXZ423"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/NMZ401",
+                    "https://api.weather.gov/zones/forecast/NMZ403",
+                    "https://api.weather.gov/zones/forecast/NMZ404",
+                    "https://api.weather.gov/zones/forecast/NMZ405",
+                    "https://api.weather.gov/zones/forecast/NMZ406",
+                    "https://api.weather.gov/zones/forecast/NMZ407",
+                    "https://api.weather.gov/zones/forecast/NMZ408",
+                    "https://api.weather.gov/zones/forecast/NMZ409",
+                    "https://api.weather.gov/zones/forecast/NMZ410",
+                    "https://api.weather.gov/zones/forecast/NMZ411",
+                    "https://api.weather.gov/zones/forecast/NMZ414",
+                    "https://api.weather.gov/zones/forecast/NMZ415",
+                    "https://api.weather.gov/zones/forecast/NMZ416",
+                    "https://api.weather.gov/zones/forecast/NMZ417",
+                    "https://api.weather.gov/zones/forecast/NMZ425",
+                    "https://api.weather.gov/zones/forecast/NMZ426",
+                    "https://api.weather.gov/zones/forecast/NMZ427",
+                    "https://api.weather.gov/zones/forecast/NMZ428",
+                    "https://api.weather.gov/zones/forecast/NMZ429",
+                    "https://api.weather.gov/zones/forecast/TXZ418",
+                    "https://api.weather.gov/zones/forecast/TXZ419",
+                    "https://api.weather.gov/zones/forecast/TXZ420",
+                    "https://api.weather.gov/zones/forecast/TXZ423"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.edeb8a3896765abd79d0240e68192d0f76464e69.002.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.edeb8a3896765abd79d0240e68192d0f76464e69.002.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-09-21T18:07:00-06:00"
+                    }
+                ],
+                "sent": "2026-09-22T03:43:00-06:00",
+                "effective": "2026-09-22T03:43:00-06:00",
+                "onset": "2026-09-22T12:00:00-06:00",
+                "expires": "2026-09-22T12:00:00-06:00",
+                "ends": "2026-09-23T19:00:00-06:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Flood Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS El Paso Tx/Santa Teresa NM",
+                "headline": "Flood Watch issued September 22 at 3:43AM MDT until September 23 at 7:00PM MDT by NWS El Paso Tx/Santa Teresa NM",
+                "description": "* WHAT...Flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...Portions of New Mexico, including the following areas,\nCentral Grant County/Silver City Area, East Central Tularosa\nBasin/Alamogordo, East Slopes Sacramento Mountains Below 7500 Feet,\nEastern Black Range Foothills, Lowlands of the Bootheel, Northern\nDona Ana County, Otero Mesa, Sacramento Mountains Above 7500 Feet,\nSierra County Lakes, Southeast Tularosa Basin, Southern Dona Ana\nCounty/Mesilla Valley, Southern Gila Foothills/Mimbres Valley,\nSouthern Gila Region Highlands/Black Range, Southwest Desert/Lower\nGila River Valley, Southwest Desert/Mimbres Basin, Uplands of the\nBootheel, Upper Gila River Valley, West Central Tularosa\nBasin/White Sands and West Slopes Sacramento Mountains Below 7500\nFeet and southwest Texas, including the following areas,\nEastern/Central El Paso County, Northern Hudspeth Highlands/Hueco\nMountains, Rio Grande Valley of Eastern El Paso/Western Hudspeth\nCounties and Western El Paso County.\n\n* WHEN...From noon MDT today through Wednesday evening.\n\n* IMPACTS...Excessive runoff may result in flooding of arroyos,\nrivers, streams, and other low-lying and flood-prone locations.\nFlooding may occur in poor drainage and urban areas. Low-water\ncrossings may be flooded, resulting in road closures.\n\n* ADDITIONAL DETAILS...\n- An early season back door cool front will interact with a late\nseason plume of deep tropical moisture, bringing several rounds\nof thunderstorms with torrential downpours to the region Tuesday\nafternoon through Wednesday evening. Repeated thunderstorms may\ntend to focus in one or two areas, resulting in higher end\nprecipitation totals. The most critical period with the heaviest\nrain potential will likely be Tuesday night into Wednesday\nmorning.\n- http://www.weather.gov/safety/flood",
+                "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFAEPZ"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS64 KEPZ 220943"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WATCH REMAINS IN EFFECT FROM NOON MDT TODAY THROUGH WEDNESDAY EVENING"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KEPZ.FA.A.0013.260922T1800Z-260924T0100Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-09-23T19:00:00-06:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.ec890a65357c664d2e02985743e29d39b95308f3.002.1,2026-09-21T11:52:00-06:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.ec890a65357c664d2e02985743e29d39b95308f3.001.1,2026-09-21T11:52:00-06:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.e3530ab6e1bf472bce3bf4fb4183e06b889379aa.002.1,2026-09-21T14:04:00-06:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.611c0fc9ca6484f952a2fdb208df69cba885d389.001.1,2026-09-20T23:18:00-06:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFA"
+                    ],
+                    "NationalWeatherService": [
+                        "FAA"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5a1541b9193001ff5dbb02ca227dc1af3eb9256b.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5a1541b9193001ff5dbb02ca227dc1af3eb9256b.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.5a1541b9193001ff5dbb02ca227dc1af3eb9256b.001.1",
+                "areaDesc": "Salt Basin; Southern Hudspeth Highlands; Rio Grande Valley of Eastern Hudspeth County",
+                "geocode": {
+                    "SAME": [
+                        "048229"
+                    ],
+                    "UGC": [
+                        "TXZ421",
+                        "TXZ422",
+                        "TXZ424"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/TXZ421",
+                    "https://api.weather.gov/zones/forecast/TXZ422",
+                    "https://api.weather.gov/zones/forecast/TXZ424"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.edeb8a3896765abd79d0240e68192d0f76464e69.001.2",
+                        "identifier": "urn:oid:2.49.0.1.840.0.edeb8a3896765abd79d0240e68192d0f76464e69.001.2",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-09-21T18:07:00-06:00"
+                    }
+                ],
+                "sent": "2026-09-22T03:43:00-06:00",
+                "effective": "2026-09-22T03:43:00-06:00",
+                "onset": "2026-09-22T12:00:00-06:00",
+                "expires": "2026-09-22T12:00:00-06:00",
+                "ends": "2026-09-23T19:00:00-06:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Flood Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS El Paso Tx/Santa Teresa NM",
+                "headline": "Flood Watch issued September 22 at 3:43AM MDT until September 23 at 7:00PM MDT by NWS El Paso Tx/Santa Teresa NM",
+                "description": "* WHAT...Flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...A portion of southwest Texas, including the following\nareas, Rio Grande Valley of Eastern Hudspeth County, Salt Basin and\nSouthern Hudspeth Highlands.\n\n* WHEN...From noon MDT today through Wednesday evening.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nLow-water crossings may be flooded.\n\n* ADDITIONAL DETAILS...\n- An early season back door cool front will interact with a late\nseason plume of deep tropical moisture, bringing several rounds\nof thunderstorms with torrential downpours to the region Tuesday\nafternoon through Wednesday evening. Repeated thunderstorms may\ntend to focus in one or two areas, resulting in higher end\nprecipitation totals. The most critical period with the heaviest\nrain potential will likely be Tuesday night into Wednesday\nmorning.\n- The heaviest rainfall through Wednesday is expected to be focused\nfurther to the west, closer to El Paso and the Tularosa Basin.\nHowever, more widely scattered thunderstorms with torrential\nrainfall are possible in eastern Hudspeth County.\n- http://www.weather.gov/safety/flood",
+                "instruction": "You should monitor later forecasts and be alert for possible Flood\nWarnings. Those living in areas prone to flooding should be prepared\nto take action should flooding develop.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFAEPZ"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS64 KEPZ 220943"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WATCH REMAINS IN EFFECT FROM NOON MDT TODAY THROUGH WEDNESDAY EVENING"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KEPZ.FA.A.0014.260922T1800Z-260924T0100Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-09-23T19:00:00-06:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFA"
+                    ],
+                    "NationalWeatherService": [
+                        "FAA"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d0d68f592fd2b66e2587f09b90c3e66b4cb2927a.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d0d68f592fd2b66e2587f09b90c3e66b4cb2927a.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.d0d68f592fd2b66e2587f09b90c3e66b4cb2927a.001.1",
+                "areaDesc": "Guadalupe Mountains of Eddy County; Eddy County Plains; Northern Lea County; Central Lea County; Guadalupe Mountains Above 7000 Feet; Guadalupe and Delaware Mountains; Van Horn and Highway 54 Corridor; Eastern Culberson County",
+                "geocode": {
+                    "SAME": [
+                        "035015",
+                        "035025",
+                        "048109"
+                    ],
+                    "UGC": [
+                        "NMZ027",
+                        "NMZ028",
+                        "NMZ029",
+                        "NMZ033",
+                        "TXZ270",
+                        "TXZ271",
+                        "TXZ272",
+                        "TXZ273"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/NMZ027",
+                    "https://api.weather.gov/zones/forecast/NMZ028",
+                    "https://api.weather.gov/zones/forecast/NMZ029",
+                    "https://api.weather.gov/zones/forecast/NMZ033",
+                    "https://api.weather.gov/zones/forecast/TXZ270",
+                    "https://api.weather.gov/zones/forecast/TXZ271",
+                    "https://api.weather.gov/zones/forecast/TXZ272",
+                    "https://api.weather.gov/zones/forecast/TXZ273"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0307ad36f1b7090cb6803c2e51e99ab826ed6218.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.0307ad36f1b7090cb6803c2e51e99ab826ed6218.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-09-21T10:08:00-06:00"
+                    }
+                ],
+                "sent": "2026-09-22T02:16:00-06:00",
+                "effective": "2026-09-22T02:16:00-06:00",
+                "onset": "2026-09-22T12:00:00-06:00",
+                "expires": "2026-09-22T15:15:00-06:00",
+                "ends": "2026-09-24T06:00:00-06:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Possible",
+                "urgency": "Future",
+                "event": "Flood Watch",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Midland/Odessa TX",
+                "headline": "Flood Watch issued September 22 at 2:16AM MDT until September 24 at 6:00AM MDT by NWS Midland/Odessa TX",
+                "description": "* WHAT...Flash flooding caused by excessive rainfall continues to be\npossible.\n\n* WHERE...Portions of southeast New Mexico, including the following\nareas, Central Lea, Eddy County Plains, Guadalupe Mountains of Eddy\nCounty and Northern Lea and southwest Texas, including the\nfollowing areas, Eastern Culberson, Guadalupe Mountains Above 7000\nFeet, Guadalupe and Delaware Mountains and Van Horn and Highway 54\nCorridor.\n\n* WHEN...From noon MDT  /1 PM CDT/ today through late Wednesday\nnight.\n\n* IMPACTS...Excessive runoff may result in flooding of rivers,\ncreeks, streams, and other low-lying and flood-prone locations.\nFlooding may occur in poor drainage and urban areas. Low-water\ncrossings may be flooded.\n\n* ADDITIONAL DETAILS...\n- A surge of deep tropical moisture and multiple upper level\ndisturbances will bring numerous to widespread showers and\nthunderstorms capable of producing rounds of heavy rainfall that\nmay lead to flash flooding.\n- http://www.weather.gov/safety/flood",
+                "instruction": "You should monitor later forecasts and be prepared to take action\nshould Flash Flood Warnings be issued.",
+                "response": "Prepare",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FFAMAF"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS64 KMAF 220816"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WATCH REMAINS IN EFFECT FROM NOON MDT /1 PM CDT/ TODAY THROUGH LATE WEDNESDAY NIGHT"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KMAF.FA.A.0005.260922T1800Z-260924T1200Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-09-24T06:00:00-06:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FFA"
+                    ],
+                    "NationalWeatherService": [
+                        "FAA"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d95279b4367d06b3ed130f533faed606da9a9ed8.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d95279b4367d06b3ed130f533faed606da9a9ed8.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.d95279b4367d06b3ed130f533faed606da9a9ed8.001.1",
+                "areaDesc": "Wise; Denton; Collin; Hunt; Parker; Tarrant; Dallas; Rockwall; Kaufman; Hood; Johnson; Ellis; Henderson",
+                "geocode": {
+                    "SAME": [
+                        "048497",
+                        "048121",
+                        "048085",
+                        "048231",
+                        "048367",
+                        "048439",
+                        "048113",
+                        "048397",
+                        "048257",
+                        "048221",
+                        "048251",
+                        "048139",
+                        "048213"
+                    ],
+                    "UGC": [
+                        "TXZ102",
+                        "TXZ103",
+                        "TXZ104",
+                        "TXZ105",
+                        "TXZ117",
+                        "TXZ118",
+                        "TXZ119",
+                        "TXZ120",
+                        "TXZ121",
+                        "TXZ131",
+                        "TXZ133",
+                        "TXZ134",
+                        "TXZ135"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/TXZ102",
+                    "https://api.weather.gov/zones/forecast/TXZ103",
+                    "https://api.weather.gov/zones/forecast/TXZ104",
+                    "https://api.weather.gov/zones/forecast/TXZ105",
+                    "https://api.weather.gov/zones/forecast/TXZ117",
+                    "https://api.weather.gov/zones/forecast/TXZ118",
+                    "https://api.weather.gov/zones/forecast/TXZ119",
+                    "https://api.weather.gov/zones/forecast/TXZ120",
+                    "https://api.weather.gov/zones/forecast/TXZ121",
+                    "https://api.weather.gov/zones/forecast/TXZ131",
+                    "https://api.weather.gov/zones/forecast/TXZ133",
+                    "https://api.weather.gov/zones/forecast/TXZ134",
+                    "https://api.weather.gov/zones/forecast/TXZ135"
+                ],
+                "references": [],
+                "sent": "2026-09-21T15:02:00-05:00",
+                "effective": "2026-09-21T15:02:00-05:00",
+                "onset": "2026-09-21T15:02:00-05:00",
+                "expires": "2026-09-22T18:15:00-05:00",
+                "ends": null,
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Unknown",
+                "certainty": "Unknown",
+                "urgency": "Unknown",
+                "event": "Air Quality Alert",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Fort Worth TX",
+                "headline": "Air Quality Alert issued September 21 at 3:02PM CDT by NWS Fort Worth TX",
+                "description": "AQAFWD\n\nThe Texas Commission on Environmental Quality (TCEQ) has issued\nan Ozone Action Day for the Dallas-Fort Worth area for Tuesday,\nSeptember 22, 2026.\n\nAtmospheric conditions are expected to be favorable for producing\nhigh levels of ozone air pollution in the Dallas-Fort Worth area\non Tuesday. You can help prevent ozone pollution by sharing a\nride, walking, riding a bicycle, taking your lunch to work,\navoiding drive-through lanes, conserving energy, and keeping your\nvehicle properly tuned.\n\nFor more information on ozone:\n\nOzone: The Facts (www.tceq.texas.gov/goto/ozonefacts)\n\nAir North Texas: (www.airnorthtexas.org)\n\nEPA Air Now\n(www.airnow.gov/index.cfm?action.local_state&STATEID=45&TAB=0)\n\nTake care of Texas (www.takecareoftexas.org)\n\nNorth Central Texas Council of Governments Air Quality\n(www.nctcog.org/trans/air/index.asp)",
+                "instruction": null,
+                "response": "Monitor",
+                "note": "Non-Weather Emergency Message. Not sent to IPAWS.",
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "AQAFWD"
+                    ],
+                    "WMOidentifier": [
+                        "AEUS74 KFWD 212002"
+                    ],
+                    "NWSheadline": [
+                        "OZONE ACTION DAY"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "NWS"
+                    ],
+                    "NationalWeatherService": [
+                        "AQA"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.07e8b75fb57f05a4b356f7591a8dd7bac660e5d3.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.07e8b75fb57f05a4b356f7591a8dd7bac660e5d3.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.07e8b75fb57f05a4b356f7591a8dd7bac660e5d3.001.1",
+                "areaDesc": "Inland Harris; Inland Brazoria; Inland Galveston; Coastal Harris; Coastal Brazoria; Coastal Galveston; Brazoria Islands; Galveston Island; Bolivar Peninsula",
+                "geocode": {
+                    "SAME": [
+                        "048201",
+                        "048039",
+                        "048167"
+                    ],
+                    "UGC": [
+                        "TXZ213",
+                        "TXZ237",
+                        "TXZ238",
+                        "TXZ313",
+                        "TXZ337",
+                        "TXZ338",
+                        "TXZ437",
+                        "TXZ438",
+                        "TXZ439"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/TXZ213",
+                    "https://api.weather.gov/zones/forecast/TXZ237",
+                    "https://api.weather.gov/zones/forecast/TXZ238",
+                    "https://api.weather.gov/zones/forecast/TXZ313",
+                    "https://api.weather.gov/zones/forecast/TXZ337",
+                    "https://api.weather.gov/zones/forecast/TXZ338",
+                    "https://api.weather.gov/zones/forecast/TXZ437",
+                    "https://api.weather.gov/zones/forecast/TXZ438",
+                    "https://api.weather.gov/zones/forecast/TXZ439"
+                ],
+                "references": [],
+                "sent": "2026-09-21T14:57:00-05:00",
+                "effective": "2026-09-21T14:57:00-05:00",
+                "onset": "2026-09-21T14:57:00-05:00",
+                "expires": "2026-09-22T19:00:00-05:00",
+                "ends": null,
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Unknown",
+                "certainty": "Unknown",
+                "urgency": "Unknown",
+                "event": "Air Quality Alert",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Houston/Galveston TX",
+                "headline": "Air Quality Alert issued September 21 at 2:57PM CDT by NWS Houston/Galveston TX",
+                "description": "AQAHGX\n\nThe Texas Commission on Environmental Quality (TCEQ) has issued an\nOzone Action Day for the Houston, Galveston, and Brazoria area for\nTuesday, September 22, 2026.\n\nAtmospheric conditions are expected to be favorable for producing\nhigh levels of ozone pollution in the Houston, Galveston, and\nsurrounding areas on Tuesday. You can help prevent ozone pollution by\nsharing a ride, walking, riding a bicycle, taking your lunch to work,\navoiding drive through lanes, conserving energy and keeping your vehicle\nproperly tuned.\n\nFor more information on ozone:\nOzone: The Facts www.tceq.texas.gov/airquality/monops/ozonefacts.html\nEPA AirNow: www.airnow.gov/?city=Houston&state=TX&country=USA\nTake Care of Texas:\nwww.takecareoftexas.org/conservation-tips/keep-our-air-clean",
+                "instruction": null,
+                "response": "Monitor",
+                "note": "Non-Weather Emergency Message. Not sent to IPAWS.",
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "AQAHGX"
+                    ],
+                    "WMOidentifier": [
+                        "AEUS74 KHGX 211957"
+                    ],
+                    "NWSheadline": [
+                        "Ozone Action Day"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "NWS"
+                    ],
+                    "NationalWeatherService": [
+                        "AQA"
+                    ]
+                }
+            }
+        }
+    ],
+    "title": "Current watches, warnings, and advisories for Texas",
+    "updated": "2026-09-22T15:22:02+00:00"
+}

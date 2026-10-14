@@ -6,7 +6,7 @@ Slides 1–18 form the main talk. Slides 19–21 are optional verification and t
 
 This project studies what a later public-safety message changes about earlier information. Today I will focus on the work that now exists: the source inspection tools, findings from our saved alerts, the agent annotation pilot, and the controls around proposed edits. The main story is how actual data changed our design. We now have a clearer view of both the implemented research workflow and the parts still needed before real-data revision can run end to end.
 
-**Sources:** docs/PROJECT_WORKLOG.md; <local-path> slide 1
+**Sources:** docs/PROJECT_WORKLOG.md; /Users/aravindadari/Downloads/LLMUPEQT3.pdf, slide 1
 
 ## 2. What we actually added (0:35–2:05)
 

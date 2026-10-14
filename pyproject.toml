@@ -13,6 +13,8 @@ dependencies = [
     "pydantic>=2.10,<3",
     "streamlit>=1.50,<2",
     "gtfs-realtime-bindings>=1.0,<3",
+    "xmlschema>=4.3,<5",
+    "jsonschema[format-nongpl]>=4.26,<5",
 ]
 
 [project.optional-dependencies]
@@ -20,10 +22,14 @@ dev = [
     "mypy>=1.14,<2",
     "pytest>=8,<10",
     "ruff>=0.9,<1",
+    "types-jsonschema>=4.26,<5",
 ]
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+saferev = ["specs/*.xsd", "specs/*.json", "specs/wzdx4.0/*.json"]
 
 [tool.ruff]
 target-version = "py311"

@@ -27,7 +27,7 @@ Light backgrounds, dark navy text, teal evidence accents, amber limits. No week 
 
 **Visual design:** Light conceptual river, bridge, town and linked public-safety alert documents on the right. Clear white space behind the title.
 
-**Evidence:** docs/PROJECT_WORKLOG.md; <local-path> slide 1
+**Evidence:** docs/PROJECT_WORKLOG.md; /Users/aravindadari/Downloads/LLMUPEQT3.pdf, slide 1
 
 ## 2. What we actually added
 

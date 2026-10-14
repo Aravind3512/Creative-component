@@ -1,0 +1,97 @@
+# Project instructions
+
+Project: **Can Language Models Understand What an Update Actually Changes?**
+The existing Python package/internal prototype remains `saferev` / SafeRev. Do not
+rename imports or migrate saved artifacts merely to change the display title.
+
+Read `docs/project/STATE.md` first, then `docs/PROJECT_REQUIREMENTS.md`,
+`docs/PROJECT_WORKLOG.md`, `docs/PROJECT_WORK_PROMPT.md`, and relevant evidence notes.
+Use `docs/project/ARCHITECTURE.md` for entry points/commands and
+`docs/project/DECISIONS.md` for settled choices. Preserve source data, previous
+annotation runs and uncommitted changes. Current user instructions take precedence.
+
+Use the globally installed `$project-context-continuity` skill for milestone updates
+and recovery. This project's shared context remains in the paths above; do not create
+new root copies or per-chat records. Checkpoint after meaningful verification or
+performance results, decisions, new blockers and handoffs, without changing scope.
+Use `$project-handoff-resume` when starting a fresh chat from these saved records:
+verify the handoff against the workspace before planning the next authorized task.
+
+Step 1 is complete; its live tracker remains in `docs/PROJECT_WORKLOG.md`.
+The user authorized scheduled Step 2 continuation every five hours and Step 2.2 now.
+Use docs/STEP2_WORK_PROMPT.md and the Step 2 tracker in docs/PROJECT_WORKLOG.md;
+resume one earliest unverified sub-step per run and stop/delete the schedule at actual
+Step 2 closure. Step 1 is not restarted. Live capture requires a separate additive
+hashed card with explicit public streams/windows/resource bounds after prerequisites
+pass; development scheduling is not an always-on feed service. Do not start Steps 3–4,
+real-data claim execution or final runtime selection. Follow mode restrictions.
+Start meaningful Step 1 reports with `### **Step 1 · Sub-step 1.x — Title**`.
+Start Step 2 reports with `### **Step 2 · Sub-step 2.x — Title**`.
+
+## Organization and global skills
+
+Use [docs/FOLDER_MAP.md](docs/FOLDER_MAP.md) as the single grouped navigation index.
+Maintenance guidance is in `docs/maintenance/`; frozen inputs and original evidence
+retain their paths. Organization moves/removals are recorded separately from the
+historical cleanup manifest in `docs/maintenance/ORGANIZATION_MANIFEST.json`.
+Keep skills installed globally, with no project-local copies:
+
+- [Project continuity](/Users/aravindadari/.codex/skills/project-context-continuity/SKILL.md)
+- [Handoff recovery](/Users/aravindadari/.codex/skills/project-handoff-resume/SKILL.md)
+- [Document organization](/Users/aravindadari/.codex/skills/document-library-manager/SKILL.md)
+- [Code review and testing](/Users/aravindadari/.codex/skills/code-review-testing/SKILL.md)
+- [Coding practices](/Users/aravindadari/.codex/skills/coding-practices/SKILL.md)
+- [Python practices](/Users/aravindadari/.codex/skills/python-practices/SKILL.md)
+
+Use typed, small Python boundaries and existing Pydantic validation. Revalidate
+unchecked model copies at trust boundaries; retain input data and fail explicitly.
+Run from the repository root with `.venv/bin/` tools. Python requires 3.11+; the
+existing environment is 3.14.3, Ruff targets 3.11 and Mypy is strict for project code.
+For code changes run focused checks, full pytest, Ruff, Mypy and diff checks using
+no-cache options documented in the architecture. UI changes also need applicable
+Streamlit smoke coverage. Never infer semantic correctness from passing tests.
+
+For every meaningful feature, research result, bug fix, or evaluation task:
+
+1. Work on one bounded, verifiable step at a time. State its goal and why it matters.
+2. Before reporting completion, update `docs/PROJECT_WORKLOG.md` with the local date,
+   goal, changed files/artifacts, why each change was made, concrete challenges and
+   resolutions, verification performed, limits, and the **next immediate step**.
+3. Keep historical entries intact. Update the current-status section when evidence or
+   priorities change. If work is incomplete, record that status and the blocking issue.
+   Keep `docs/project/STATE.md` aligned as the handoff summary; do not create a second
+   conflicting subtask tracker or duplicate requirements in the handoff documents.
+4. Treat explicit CAP links as source-declared candidates, not authenticated or
+   semantically verified chains. Treat model annotations as silver labels, not human
+   gold data or independent accuracy measurements. An exact quotation proves source
+   presence, not that a proposed state change is correct.
+5. Do not revise the submitted Week 6 report, deploy, or work on GitLab. The user
+   authorized GitHub checkpoint commits/pushes on October 14, superseding the earlier
+   GitHub deferral. Follow docs/maintenance/GITHUB_SYNC.md after meaningful checks
+   and each completed step/sub-step; preserve remote history and concurrent work.
+6. Isolate fresh proposers from saved annotation answers and label-bearing history.
+   Preserve raw responses before parsing, failures and disagreements. Never silently
+   repair or replace a failed model attempt. Respect frozen retry rules and capacity.
+7. Keep `.venv/`, `.git/`, data, and original evidence at their current paths.
+   `CODE_REVIEW/` contains links to working files, not portable copies. Check CLI
+   side effects: many audit builders overwrite saved reports; use in-memory builders
+   for inspection. Never overwrite a frozen protocol merely to make preflight pass.
+
+Preserve `docs/PROJECT_WORK_PROMPT.md` as the historical Step 1 scheduled prompt;
+the completed automation was deleted. Current recovery starts with the shared state
+and live worklog. Documentation should describe actual evidence, not intended work
+as though it has already happened.
+
+## GitHub checkpoint persistence
+
+The private repository is https://github.com/Aravind3512/Creative-component. Save all
+authored code, tests, documents, required assets and retained project evidence inside
+this repository. Record actual test results and step/sub-step status in the shared
+worklog/state, then commit and push a coherent checkpoint after meaningful verification
+or a completed step/sub-step. Preserve failures as failures; do not claim unfinished
+research gates complete. Do not rerun unchanged tests merely to create a commit.
+Exclude credentials, .venv/.git internals and disposable caches. Preserve raw evidence
+bytes without semantic inspection; repository transfer is not reference delivery.
+Check remote head before pushing, never force-push, and retain remote-only files.
+If sync fails, retain the local checkpoint, record the failure and retry only when
+actionable. No new background service is authorized. See docs/maintenance/GITHUB_SYNC.md.

@@ -1,0 +1,440 @@
+{
+  "$defs": {
+    "WzdxCandidate": {
+      "additionalProperties": false,
+      "properties": {
+        "namespace": {
+          "title": "Namespace",
+          "type": "string"
+        },
+        "event_id": {
+          "title": "Event Id",
+          "type": "string"
+        },
+        "parent_snapshot": {
+          "title": "Parent Snapshot",
+          "type": "string"
+        },
+        "child_snapshot": {
+          "title": "Child Snapshot",
+          "type": "string"
+        },
+        "parent_feature": {
+          "title": "Parent Feature",
+          "type": "string"
+        },
+        "child_feature": {
+          "title": "Child Feature",
+          "type": "string"
+        },
+        "disposition": {
+          "enum": [
+            "CHANGED_OBSERVATION",
+            "REPEAT",
+            "CLOCK_ONLY_CONFIRMATION",
+            "CLOCK_CONTENT_CONFLICT",
+            "REGRESSED_CLOCK",
+            "SCOPE_DRIFT"
+          ],
+          "title": "Disposition",
+          "type": "string"
+        },
+        "source_order_eligible": {
+          "default": false,
+          "title": "Source Order Eligible",
+          "type": "boolean"
+        },
+        "issues": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Issues",
+          "type": "array"
+        },
+        "authenticated_lineage": {
+          "const": false,
+          "default": false,
+          "title": "Authenticated Lineage",
+          "type": "boolean"
+        },
+        "semantic_status": {
+          "const": "NOT_ASSESSED",
+          "default": "NOT_ASSESSED",
+          "title": "Semantic Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "namespace",
+        "event_id",
+        "parent_snapshot",
+        "child_snapshot",
+        "parent_feature",
+        "child_feature",
+        "disposition"
+      ],
+      "title": "WzdxCandidate",
+      "type": "object"
+    },
+    "WzdxContext": {
+      "additionalProperties": false,
+      "properties": {
+        "publisher": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Publisher",
+          "type": "string"
+        },
+        "stream_id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Stream Id",
+          "type": "string"
+        },
+        "endpoint": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Endpoint",
+          "type": "string"
+        },
+        "raw_path": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Raw Path",
+          "type": "string"
+        },
+        "raw_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Raw Sha256",
+          "type": "string"
+        },
+        "capture_id": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Capture Id"
+        },
+        "retrieved_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Retrieved At"
+        },
+        "receipt_bound": {
+          "default": false,
+          "title": "Receipt Bound",
+          "type": "boolean"
+        },
+        "truncated": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Truncated"
+        },
+        "response_status": {
+          "anyOf": [
+            {
+              "maximum": 599,
+              "minimum": 100,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Response Status"
+        }
+      },
+      "required": [
+        "publisher",
+        "stream_id",
+        "endpoint",
+        "raw_path",
+        "raw_sha256"
+      ],
+      "title": "WzdxContext",
+      "type": "object"
+    },
+    "WzdxFeature": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "event_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Event Id"
+        },
+        "data_source_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Data Source Id"
+        },
+        "source_organization": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Organization"
+        },
+        "raw_feature": {
+          "title": "Raw Feature"
+        },
+        "content_sha256": {
+          "title": "Content Sha256",
+          "type": "string"
+        },
+        "semantic_content_sha256": {
+          "title": "Semantic Content Sha256",
+          "type": "string"
+        },
+        "event_update": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Event Update"
+        },
+        "event_creation": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Event Creation"
+        },
+        "event_start": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Event Start"
+        },
+        "event_end": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Event End"
+        },
+        "source_update": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Update"
+        },
+        "issues": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Issues",
+          "type": "array"
+        },
+        "scope": {
+          "additionalProperties": true,
+          "title": "Scope",
+          "type": "object"
+        },
+        "lane_coverage": {
+          "const": "NOT_INDEPENDENTLY_VERIFIED",
+          "default": "NOT_INDEPENDENTLY_VERIFIED",
+          "title": "Lane Coverage",
+          "type": "string"
+        },
+        "lifecycle": {
+          "const": "NOT_ASSESSED",
+          "default": "NOT_ASSESSED",
+          "title": "Lifecycle",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "event_id",
+        "raw_feature",
+        "content_sha256",
+        "semantic_content_sha256"
+      ],
+      "title": "WzdxFeature",
+      "type": "object"
+    },
+    "WzdxSnapshot": {
+      "additionalProperties": false,
+      "properties": {
+        "context": {
+          "$ref": "#/$defs/WzdxContext"
+        },
+        "observed_sha256": {
+          "title": "Observed Sha256",
+          "type": "string"
+        },
+        "raw_envelope": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Raw Envelope"
+        },
+        "declared_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Declared Version"
+        },
+        "feed_generated": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Feed Generated"
+        },
+        "features": {
+          "items": {
+            "$ref": "#/$defs/WzdxFeature"
+          },
+          "title": "Features",
+          "type": "array"
+        },
+        "issues": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Issues",
+          "type": "array"
+        },
+        "context_gaps": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Context Gaps",
+          "type": "array"
+        }
+      },
+      "required": [
+        "context",
+        "observed_sha256"
+      ],
+      "title": "WzdxSnapshot",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "snapshots": {
+      "items": {
+        "$ref": "#/$defs/WzdxSnapshot"
+      },
+      "title": "Snapshots",
+      "type": "array"
+    },
+    "candidates": {
+      "items": {
+        "$ref": "#/$defs/WzdxCandidate"
+      },
+      "title": "Candidates",
+      "type": "array"
+    },
+    "benchmark_eligibility": {
+      "const": "NOT_ASSESSED",
+      "default": "NOT_ASSESSED",
+      "title": "Benchmark Eligibility",
+      "type": "string"
+    }
+  },
+  "required": [
+    "snapshots",
+    "candidates"
+  ],
+  "title": "WzdxInspection",
+  "type": "object"
+}

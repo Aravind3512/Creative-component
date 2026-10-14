@@ -1,0 +1,73 @@
+--- src/saferev/group_registry.py (parent)
++++ src/saferev/group_registry.py (membership guard)
+@@ -319,6 +319,9 @@
+         groups: dict[str, list[str]] = defaultdict(list)
+         for record_id in versions:
+             groups[root(record_id)].append(record_id)
++        component_links: dict[str, list[LinkEvidence]] = defaultdict(list)
++        for link in links:
++            component_links[root(link.left)].append(link)
+         result: list[Component] = []
+         for ids in sorted(groups.values(), key=lambda v: min(v)):
+             ids = sorted(ids)
+@@ -333,18 +336,13 @@
+                 for v in members
+             )
+             reasons: list[str] = []
+-            if any(
+-                link.blocks_reservation and link.left in ids and link.right in ids for link in links
+-            ):
++            local_links = component_links[root(ids[0])]
++            if any(link.blocks_reservation for link in local_links):
+                 reasons.append("SOURCE_IDENTITY_OR_EVENT_CLOCK_CONFLICT")
+             if len(splits) > 1 or (exposed and "reserved" in splits):
+                 reasons.append("PROHIBITED_SPLIT_OR_EXPOSURE_MERGE_LEAKAGE")
+             uncertain = any(
+-                link.kind == "POSSIBLE_MIRROR"
+-                and not link.resolved
+-                and link.left in ids
+-                and link.right in ids
+-                for link in links
++                link.kind == "POSSIBLE_MIRROR" and not link.resolved for link in local_links
+             )
+             if uncertain:
+                 reasons.append("UNRESOLVED_PLAUSIBLE_MIRROR")
+@@ -414,9 +412,16 @@
+         actor: str,
+         role: str,
+         session: str,
++        expected_registry_sha256: str | None = None,
+     ) -> list[Component]:
+         self.path.parent.mkdir(parents=True, exist_ok=True)
+         with _process_lock(self.lock):
++            if expected_registry_sha256 is not None:
++                current = self.path.read_bytes() if self.path.exists() else b""
++                if hashlib.sha256(current).hexdigest() != expected_registry_sha256:
++                    raise ValueError(
++                        "Registry changed after membership screening; refuse stale commit"
++                    )
+             existing, _, _, _ = self._state()
+             pending: list[Event] = []
+ 
+@@ -492,12 +497,15 @@
+         checked = Access.model_validate(access.model_dump())
+         self.path.parent.mkdir(parents=True, exist_ok=True)
+         with _process_lock(self.lock):
+-            versions, _, _, _ = self._state()
+-            if any(r not in versions for r in checked.record_ids):
+-                raise ValueError("Access references unknown source record")
+-            components = [
+-                c for c in self.components() if set(c.record_ids) & set(checked.record_ids)
+-            ]
++            components: list[Component] = []
++            if checked.record_ids:
++                versions, _, _, _ = self._state()
++                if any(r not in versions for r in checked.record_ids):
++                    raise ValueError("Access references unknown source record")
++                if checked.kind != "STRUCTURAL":
++                    components = [
++                        c for c in self.components() if set(c.record_ids) & set(checked.record_ids)
++                    ]
+             blocked = checked.kind != "STRUCTURAL" and (
+                 not checked.record_ids or any(c.status != "development" for c in components)
+             )

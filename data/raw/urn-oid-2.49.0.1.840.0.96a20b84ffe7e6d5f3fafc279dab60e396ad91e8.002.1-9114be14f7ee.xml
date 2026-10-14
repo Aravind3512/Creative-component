@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+    <identifier>urn:oid:2.49.0.1.840.0.96a20b84ffe7e6d5f3fafc279dab60e396ad91e8.002.1</identifier>
+    <sender>w-nws.webmaster@noaa.gov</sender>
+    <sent>2026-09-23T15:39:00-05:00</sent>
+    <status>Actual</status>
+    <msgType>Update</msgType>
+    <source>211803 v2.3.0</source>
+    <scope>Public</scope>
+    <code>IPAWSv1.0</code>
+    <references>w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.05f699e764808fc04750ab8462d7b9061361020a.001.1,2026-09-23T12:15:00-06:00</references>
+    <info>
+        <language>en-US</language>
+        <category>Met</category>
+        <event>Flood Watch</event>
+        <responseType>Prepare</responseType>
+        <urgency>Future</urgency>
+        <severity>Severe</severity>
+        <certainty>Possible</certainty>
+        <eventCode>
+            <valueName>SAME</valueName>
+            <value>FFA</value>
+        </eventCode>
+        <eventCode>
+            <valueName>NationalWeatherService</valueName>
+            <value>FAA</value>
+        </eventCode>
+        <effective>2026-09-23T15:39:00-05:00</effective>
+        <onset>2026-09-23T15:39:00-05:00</onset>
+        <expires>2026-09-24T03:30:00-05:00</expires>
+        <senderName>NWS Midland/Odessa TX</senderName>
+        <headline>Flood Watch issued September 23 at 3:39PM CDT until September 25 at 7:00AM CDT by NWS Midland/Odessa TX</headline>
+        <description>* WHAT...Flash flooding caused by excessive rainfall.
+
+* WHERE...Portions of southeast New Mexico, including the following
+areas, Central Lea, Eddy County Plains, Guadalupe Mountains of Eddy
+County and Northern Lea and southwest Texas, including the
+following areas, Eastern Culberson, Guadalupe Mountains Above 7000
+Feet, Guadalupe and Delaware Mountains and Van Horn and Highway 54
+Corridor.
+
+* WHEN...Through Friday morning.
+
+* IMPACTS...Excessive runoff may result in flooding of rivers,
+creeks, streams, and other low-lying and flood-prone locations.
+Flooding may occur in poor drainage and urban areas. Low-water
+crossings may be flooded.
+
+* ADDITIONAL DETAILS...
+- Additional rounds of numerous to widespread showers and
+thunderstorms will develop over the Watch area this afternoon
+through Thursday night. Heavy rainfall may quickly result in
+areas of flash flooding.
+- http://www.weather.gov/safety/flood
+</description>
+        <instruction>You should monitor later forecasts and be prepared to take action
+should Flash Flood Warnings be issued.</instruction>
+        <web>http://www.weather.gov</web>
+        <parameter>
+            <valueName>AWIPSidentifier</valueName>
+            <value>FFAMAF</value>
+        </parameter>
+        <parameter>
+            <valueName>WMOidentifier</valueName>
+            <value>WGUS64 KMAF 232039</value>
+        </parameter>
+        <parameter>
+            <valueName>NWSheadline</valueName>
+            <value>FLOOD WATCH REMAINS IN EFFECT THROUGH LATE THURSDAY NIGHT</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>EAS</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>NWEM</value>
+        </parameter>
+        <parameter>
+            <valueName>EAS-ORG</valueName>
+            <value>WXR</value>
+        </parameter>
+        <parameter>
+            <valueName>VTEC</valueName>
+            <value>/O.CON.KMAF.FA.A.0005.000000T0000Z-260925T1200Z/</value>
+        </parameter>
+        <parameter>
+            <valueName>eventEndingTime</valueName>
+            <value>2026-09-25T07:00:00-05:00</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>CMAS</value>
+        </parameter>
+        <parameter>
+            <valueName>expiredReferences</valueName>
+            <value>w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.347f180f6ad106b4af622cfc37242fd9c5504df3.001.1,2026-09-23T02:32:00-06:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.88ff4b4f309a52ac1037e4c97b776e75fe5f2aa0.001.1,2026-09-22T12:48:00-06:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.d0d68f592fd2b66e2587f09b90c3e66b4cb2927a.001.1,2026-09-22T02:16:00-06:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.0307ad36f1b7090cb6803c2e51e99ab826ed6218.001.1,2026-09-21T10:08:00-06:00</value>
+        </parameter>
+        <area>
+            <areaDesc>Guadalupe Mountains of Eddy County; Eddy County Plains; Northern Lea County; Central Lea County; Guadalupe Mountains Above 7000 Feet; Guadalupe and Delaware Mountains; Van Horn and Highway 54 Corridor; Eastern Culberson County</areaDesc>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>035015</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>035025</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048109</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>NMZ027</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>NMZ028</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>NMZ029</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>NMZ033</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ270</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ271</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ272</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ273</value>
+            </geocode>
+        </area>
+    </info>
+</alert>

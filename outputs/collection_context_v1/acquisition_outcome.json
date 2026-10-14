@@ -1,0 +1,18 @@
+{
+  "date_local": "2026-10-13",
+  "approved_card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c",
+  "result_path": "data/static_context_v1/mbta-static-context-approved-v1/result.json",
+  "result_sha256": "b822e5092befca50420f64a1c53427963e5f18c08bc69755d9e4f378b428b5d3",
+  "raw_sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+  "received_bytes": 24596791,
+  "requests_dispatched": 1,
+  "elapsed_seconds": 2.687070916988887,
+  "started_at": "2026-10-14T01:00:00.265806+00:00",
+  "finished_at": "2026-10-14T01:00:02.953933+00:00",
+  "status": "CAPTURED_CONTEXT_PENDING",
+  "body_card_partial_hashes": "MATCH",
+  "metadata_access_log_verified": true,
+  "realtime_compatibility": "PENDING_FRESH_REALTIME_VERSION_CONTEXT_GATE",
+  "live_realtime_requests": 0,
+  "model_calls": 0
+}

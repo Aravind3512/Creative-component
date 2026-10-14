@@ -1,0 +1,976 @@
+{
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "@vocab": "https://api.weather.gov/ontology#"
+        }
+    ],
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9c9592e585be66fd55b61c1390cccbcf2572d5e3.002.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -91.1,
+                            40.86
+                        ],
+                        [
+                            -91.05,
+                            40.84
+                        ],
+                        [
+                            -91.08,
+                            40.62
+                        ],
+                        [
+                            -91.42,
+                            40.61
+                        ],
+                        [
+                            -91.18,
+                            40.67
+                        ],
+                        [
+                            -91.1,
+                            40.86
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9c9592e585be66fd55b61c1390cccbcf2572d5e3.002.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.9c9592e585be66fd55b61c1390cccbcf2572d5e3.002.1",
+                "areaDesc": "Des Moines, IA; Lee, IA; Hancock, IL; Henderson, IL",
+                "geocode": {
+                    "SAME": [
+                        "019057",
+                        "019111",
+                        "017067",
+                        "017071"
+                    ],
+                    "UGC": [
+                        "IAC057",
+                        "IAC111",
+                        "ILC067",
+                        "ILC071"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/IAC057",
+                    "https://api.weather.gov/zones/county/IAC111",
+                    "https://api.weather.gov/zones/county/ILC067",
+                    "https://api.weather.gov/zones/county/ILC071"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6ab98279a7febfd707ff5d5dc4b9211d2211fcd6.002.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.6ab98279a7febfd707ff5d5dc4b9211d2211fcd6.002.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-09-22T21:31:00-05:00"
+                    },
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6520a607ace3281dcdb7d754412046359c27b8a6.002.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.6520a607ace3281dcdb7d754412046359c27b8a6.002.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-09-23T11:05:00-05:00"
+                    }
+                ],
+                "sent": "2026-09-23T21:13:00-05:00",
+                "effective": "2026-09-23T21:13:00-05:00",
+                "onset": "2026-09-24T07:00:00-05:00",
+                "expires": "2026-09-24T21:15:00-05:00",
+                "ends": "2026-09-25T19:00:00-05:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Observed",
+                "urgency": "Immediate",
+                "event": "Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Quad Cities IA IL",
+                "headline": "Flood Warning issued September 23 at 9:13PM CDT until September 25 at 7:00PM CDT by NWS Quad Cities IA IL",
+                "description": "...The Flood Warning continues for the following rivers in Iowa...\nIllinois...Missouri...\n\nMississippi River at Gladstone LD18 affecting Henderson and Des\nMoines Counties.\n\nMississippi River at Burlington affecting Henderson, Des Moines,\nHancock and Lee Counties.\n\nMississippi River at Gregory Landing affecting Clark and Hancock\nCounties.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Mississippi River at Burlington.\n\n* WHEN...From Thursday morning to Friday evening.\n\n* IMPACTS...At 15.0 feet, Agricultural flooding occurs.\n\n* ADDITIONAL DETAILS...\n- At 8:00 PM CDT Wednesday the stage was 14.8 feet.\n- Forecast...The river is expected to rise to a crest of 15.0 feet\ntomorrow morning. It will then fall below flood stage early\nFriday morning.\n- Flood stage is 15.0 feet.",
+                "instruction": "Caution is urged when walking near riverbanks.\n\nThe next statement will be issued by Thursday evening.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FLSDVN"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS83 KDVN 240213"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WARNING REMAINS IN EFFECT FROM THURSDAY MORNING TO FRIDAY EVENING"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KDVN.FL.W.0079.260924T1200Z-260926T0000Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-09-25T19:00:00-05:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.15d47231194509b62f8173ef3f722c8ed7a4793a.001.1,2026-09-22T11:52:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.3ed01defc641d77d7fa593c1e7abf9598913a661.003.1,2026-09-21T21:09:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.d210340ea192127be7321c503468af3276db047e.003.1,2026-09-21T11:47:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FLS"
+                    ],
+                    "NationalWeatherService": [
+                        "FLW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9c9592e585be66fd55b61c1390cccbcf2572d5e3.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -90.99,
+                            40.94
+                        ],
+                        [
+                            -90.94,
+                            40.91
+                        ],
+                        [
+                            -91.05,
+                            40.84
+                        ],
+                        [
+                            -91.1,
+                            40.86
+                        ],
+                        [
+                            -90.99,
+                            40.94
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9c9592e585be66fd55b61c1390cccbcf2572d5e3.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.9c9592e585be66fd55b61c1390cccbcf2572d5e3.001.1",
+                "areaDesc": "Des Moines, IA; Henderson, IL",
+                "geocode": {
+                    "SAME": [
+                        "019057",
+                        "017071"
+                    ],
+                    "UGC": [
+                        "IAC057",
+                        "ILC071"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/IAC057",
+                    "https://api.weather.gov/zones/county/ILC071"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6ab98279a7febfd707ff5d5dc4b9211d2211fcd6.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.6ab98279a7febfd707ff5d5dc4b9211d2211fcd6.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-09-22T21:31:00-05:00"
+                    },
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6520a607ace3281dcdb7d754412046359c27b8a6.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.6520a607ace3281dcdb7d754412046359c27b8a6.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-09-23T11:05:00-05:00"
+                    }
+                ],
+                "sent": "2026-09-23T21:13:00-05:00",
+                "effective": "2026-09-23T21:13:00-05:00",
+                "onset": "2026-09-23T21:13:00-05:00",
+                "expires": "2026-09-24T21:15:00-05:00",
+                "ends": "2026-09-26T10:00:00-05:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Observed",
+                "urgency": "Immediate",
+                "event": "Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Quad Cities IA IL",
+                "headline": "Flood Warning issued September 23 at 9:13PM CDT until September 26 at 10:00AM CDT by NWS Quad Cities IA IL",
+                "description": "...The Flood Warning continues for the following rivers in Iowa...\nIllinois...Missouri...\n\nMississippi River at Gladstone LD18 affecting Henderson and Des\nMoines Counties.\n\nMississippi River at Burlington affecting Henderson, Des Moines,\nHancock and Lee Counties.\n\nMississippi River at Gregory Landing affecting Clark and Hancock\nCounties.\n\n* WHAT...Minor flooding is forecast.\n\n* WHERE...Mississippi River at Gladstone LD18.\n\n* WHEN...Until Saturday morning.\n\n* ADDITIONAL DETAILS...\n- At 8:30 PM CDT Wednesday the stage was 10.0 feet.\n- Forecast...The river is expected to rise above flood stage late\nthis evening to a crest of 10.3 feet early tomorrow afternoon. It\nwill then fall below flood stage Friday afternoon.\n- Flood stage is 10.0 feet.",
+                "instruction": "Caution is urged when walking near riverbanks.\n\nThe next statement will be issued by Thursday evening.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FLSDVN"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS83 KDVN 240213"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WARNING REMAINS IN EFFECT UNTIL SATURDAY MORNING"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KDVN.FL.W.0078.000000T0000Z-260926T1500Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-09-26T10:00:00-05:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.15d47231194509b62f8173ef3f722c8ed7a4793a.003.1,2026-09-22T11:52:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.3ed01defc641d77d7fa593c1e7abf9598913a661.001.1,2026-09-21T21:09:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.d210340ea192127be7321c503468af3276db047e.002.1,2026-09-21T11:47:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FLS"
+                    ],
+                    "NationalWeatherService": [
+                        "FLW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.daf703b1f03f401eeca4ee4a2f450dec8c6915b9.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -91.51,
+                            41.4
+                        ],
+                        [
+                            -91.55,
+                            41.48
+                        ],
+                        [
+                            -91.47,
+                            41.49
+                        ],
+                        [
+                            -91.38,
+                            41.36
+                        ],
+                        [
+                            -91.42,
+                            41.33
+                        ],
+                        [
+                            -91.51,
+                            41.4
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.daf703b1f03f401eeca4ee4a2f450dec8c6915b9.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.daf703b1f03f401eeca4ee4a2f450dec8c6915b9.001.1",
+                "areaDesc": "Johnson, IA; Louisa, IA; Washington, IA",
+                "geocode": {
+                    "SAME": [
+                        "019103",
+                        "019115",
+                        "019183"
+                    ],
+                    "UGC": [
+                        "IAC103",
+                        "IAC115",
+                        "IAC183"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/IAC103",
+                    "https://api.weather.gov/zones/county/IAC115",
+                    "https://api.weather.gov/zones/county/IAC183"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b4b2668337195a5896def4038316d48545cceb9f.004.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.b4b2668337195a5896def4038316d48545cceb9f.004.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-09-22T21:22:00-05:00"
+                    },
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b04d12c278930f5f949f74473d3f4fa61c26f995.003.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.b04d12c278930f5f949f74473d3f4fa61c26f995.003.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-09-23T10:05:00-05:00"
+                    }
+                ],
+                "sent": "2026-09-23T21:05:00-05:00",
+                "effective": "2026-09-23T21:05:00-05:00",
+                "onset": "2026-09-23T21:05:00-05:00",
+                "expires": "2026-09-24T11:00:00-05:00",
+                "ends": "2026-09-24T11:00:00-05:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Observed",
+                "urgency": "Immediate",
+                "event": "Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Quad Cities IA IL",
+                "headline": "Flood Warning issued September 23 at 9:05PM CDT until September 24 at 11:00AM CDT by NWS Quad Cities IA IL",
+                "description": "...The Flood Warning continues for the following rivers in Iowa...\n\nIowa River near Lone Tree affecting Washington, Johnson and Louisa\nCounties.\n\nEnglish River at Kalona affecting Washington and Johnson Counties.\n\nCedar River near Conesville affecting Muscatine and Louisa\nCounties.\n\nIowa River at Oakville affecting Louisa County.\n\nIowa River at Wapello affecting Louisa County.\n\n* WHAT...Minor flooding is occurring.\n\n* WHERE...Iowa River near Lone Tree.\n\n* WHEN...Until Thursday morning.\n\n* IMPACTS...At 16.0 feet, Flood waters affect parts of Lola Lane and\nY Avenue. River Junction Access Park is closed.\n\n* ADDITIONAL DETAILS...\n- At 8:00 PM CDT Wednesday the stage was 16.1 feet.\n- Recent Activity...The maximum river stage in the 24 hours ending\nat 8:00 PM CDT Wednesday was 16.6 feet.\n- Forecast...The river is expected to fall below flood stage late\ntonight and continue falling to 9.0 feet Wednesday, September 30.\n- Flood stage is 16.0 feet.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nThe next statement will be issued by late tonight.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FLSDVN"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS83 KDVN 240205"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WARNING NOW IN EFFECT UNTIL THURSDAY MORNING"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.EXT.KDVN.FL.W.0069.000000T0000Z-260924T1600Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-09-24T11:00:00-05:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.004.1,2026-09-22T10:38:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.004.1,2026-09-21T20:54:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.779ddad3291cf0d7d067b864b710bfc2cb8f054e.001.1,2026-09-21T09:44:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.eafce17bc52cdd7cd047be12ae0de76db9df02d3.002.1,2026-09-20T19:31:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.90625f20b81714ca03c7f91ccd8721e4f874b72b.001.1,2026-09-20T10:02:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.4e0ba0ffdd9c2c4b2ecfc5093c95deeddf10c60b.001.1,2026-09-20T05:43:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FLS"
+                    ],
+                    "NationalWeatherService": [
+                        "FLW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.daf703b1f03f401eeca4ee4a2f450dec8c6915b9.005.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -91.18,
+                            41.6
+                        ],
+                        [
+                            -91.05,
+                            41.6
+                        ],
+                        [
+                            -91.07,
+                            41.53
+                        ],
+                        [
+                            -91.24,
+                            41.41
+                        ],
+                        [
+                            -91.31,
+                            41.32
+                        ],
+                        [
+                            -91.33,
+                            41.27
+                        ],
+                        [
+                            -91.36,
+                            41.29
+                        ],
+                        [
+                            -91.38,
+                            41.32
+                        ],
+                        [
+                            -91.35,
+                            41.37
+                        ],
+                        [
+                            -91.3,
+                            41.46
+                        ],
+                        [
+                            -91.15,
+                            41.57
+                        ],
+                        [
+                            -91.18,
+                            41.6
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.daf703b1f03f401eeca4ee4a2f450dec8c6915b9.005.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.daf703b1f03f401eeca4ee4a2f450dec8c6915b9.005.1",
+                "areaDesc": "Louisa, IA; Muscatine, IA",
+                "geocode": {
+                    "SAME": [
+                        "019115",
+                        "019139"
+                    ],
+                    "UGC": [
+                        "IAC115",
+                        "IAC139"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/IAC115",
+                    "https://api.weather.gov/zones/county/IAC139"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b4b2668337195a5896def4038316d48545cceb9f.003.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.b4b2668337195a5896def4038316d48545cceb9f.003.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-09-22T21:22:00-05:00"
+                    },
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b72e81df3e12cd093317e506006f38250192a635.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.b72e81df3e12cd093317e506006f38250192a635.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-09-23T10:12:00-05:00"
+                    }
+                ],
+                "sent": "2026-09-23T21:05:00-05:00",
+                "effective": "2026-09-23T21:05:00-05:00",
+                "onset": "2026-09-23T21:05:00-05:00",
+                "expires": "2026-09-24T21:15:00-05:00",
+                "ends": "2026-09-25T15:00:00-05:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Observed",
+                "urgency": "Immediate",
+                "event": "Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Quad Cities IA IL",
+                "headline": "Flood Warning issued September 23 at 9:05PM CDT until September 25 at 3:00PM CDT by NWS Quad Cities IA IL",
+                "description": "...The Flood Warning continues for the following rivers in Iowa...\n\nIowa River near Lone Tree affecting Washington, Johnson and Louisa\nCounties.\n\nEnglish River at Kalona affecting Washington and Johnson Counties.\n\nCedar River near Conesville affecting Muscatine and Louisa\nCounties.\n\nIowa River at Oakville affecting Louisa County.\n\nIowa River at Wapello affecting Louisa County.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Cedar River near Conesville.\n\n* WHEN...Until Friday afternoon.\n\n* IMPACTS...At 13.5 feet, Water affects yards and access roads of\nresidences along Iowa Highway 22. Water affects the lowest sections\nof campgrounds just north of I-80 along the river and the lowest\nsections of Jack Shuger Memorial Park in Moscow. Water is also on\n152nd Street north of County Road F70.\n\n* ADDITIONAL DETAILS...\n- At 8:00 PM CDT Wednesday the stage was 13.6 feet.\n- Recent Activity...The maximum river stage in the 24 hours ending\nat 8:00 PM CDT Wednesday was 14.7 feet.\n- Forecast...The river is expected to fall below flood stage Friday\nmorning and continue falling to 8.8 feet Wednesday, September 30.\n- Flood stage is 13.0 feet.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nThe next statement will be issued by late tonight.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FLSDVN"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS83 KDVN 240205"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WARNING REMAINS IN EFFECT UNTIL FRIDAY AFTERNOON"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KDVN.FL.W.0073.000000T0000Z-260925T2000Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-09-25T15:00:00-05:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.003.1,2026-09-22T10:38:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.003.1,2026-09-21T20:54:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.777723224f12ececb5796cfc24f721e613dbaff1.001.1,2026-09-21T09:49:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.654d617a294fab8a8a8fdaf69947deee6e6520da.001.1,2026-09-20T19:07:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.98906390b4f1ea68b5e9523015850de0e0917c3c.001.1,2026-09-20T09:51:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FLS"
+                    ],
+                    "NationalWeatherService": [
+                        "FLW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.daf703b1f03f401eeca4ee4a2f450dec8c6915b9.003.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -91.16,
+                            41.12
+                        ],
+                        [
+                            -91.13,
+                            41.16
+                        ],
+                        [
+                            -91.11,
+                            41.15
+                        ],
+                        [
+                            -91.08,
+                            41.13
+                        ],
+                        [
+                            -91.07,
+                            41.15
+                        ],
+                        [
+                            -91.05,
+                            41.17
+                        ],
+                        [
+                            -91.03,
+                            41.16
+                        ],
+                        [
+                            -91.01,
+                            41.17
+                        ],
+                        [
+                            -90.99,
+                            41.16
+                        ],
+                        [
+                            -90.98,
+                            41.14
+                        ],
+                        [
+                            -91.02,
+                            41.13
+                        ],
+                        [
+                            -91.03,
+                            41.09
+                        ],
+                        [
+                            -91.1,
+                            41.08
+                        ],
+                        [
+                            -91.16,
+                            41.12
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.daf703b1f03f401eeca4ee4a2f450dec8c6915b9.003.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.daf703b1f03f401eeca4ee4a2f450dec8c6915b9.003.1",
+                "areaDesc": "Louisa, IA",
+                "geocode": {
+                    "SAME": [
+                        "019115"
+                    ],
+                    "UGC": [
+                        "IAC115"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/IAC115"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b4b2668337195a5896def4038316d48545cceb9f.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.b4b2668337195a5896def4038316d48545cceb9f.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-09-22T21:22:00-05:00"
+                    },
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b04d12c278930f5f949f74473d3f4fa61c26f995.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.b04d12c278930f5f949f74473d3f4fa61c26f995.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-09-23T10:05:00-05:00"
+                    }
+                ],
+                "sent": "2026-09-23T21:05:00-05:00",
+                "effective": "2026-09-23T21:05:00-05:00",
+                "onset": "2026-09-23T21:05:00-05:00",
+                "expires": "2026-09-24T21:15:00-05:00",
+                "ends": "2026-09-26T18:00:00-05:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Observed",
+                "urgency": "Immediate",
+                "event": "Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Quad Cities IA IL",
+                "headline": "Flood Warning issued September 23 at 9:05PM CDT until September 26 at 6:00PM CDT by NWS Quad Cities IA IL",
+                "description": "...The Flood Warning continues for the following rivers in Iowa...\n\nIowa River near Lone Tree affecting Washington, Johnson and Louisa\nCounties.\n\nEnglish River at Kalona affecting Washington and Johnson Counties.\n\nCedar River near Conesville affecting Muscatine and Louisa\nCounties.\n\nIowa River at Oakville affecting Louisa County.\n\nIowa River at Wapello affecting Louisa County.\n\n* WHAT...Minor flooding is occurring.\n\n* WHERE...Iowa River at Oakville.\n\n* WHEN...Until Saturday evening.\n\n* IMPACTS...At 12.0 feet, Flooding of agricultural land is ongoing.\nSeveral county roads are under water and closed.\n\n* ADDITIONAL DETAILS...\n- At 8:00 PM CDT Wednesday the stage was 12.5 feet.\n- Recent Activity...The maximum river stage in the 24 hours ending\nat 8:00 PM CDT Wednesday was 13.1 feet.\n- Forecast...The river is expected to rise to a crest of 13.2 feet\njust after midnight tonight. It will then fall below flood stage\nlate Saturday morning.\n- Flood stage is 11.0 feet.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nThe next statement will be issued by late tonight.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FLSDVN"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS83 KDVN 240205"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WARNING REMAINS IN EFFECT UNTIL SATURDAY EVENING"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KDVN.FL.W.0076.000000T0000Z-260926T2300Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-09-26T18:00:00-05:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.001.1,2026-09-22T10:38:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.001.1,2026-09-21T20:54:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.f60f4f75ebc4aaf544b7189409d78673c8a89efe.002.1,2026-09-21T09:45:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.c8e3b4ea8885639f537b78004a26b3cefd01101b.002.1,2026-09-20T19:42:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FLS"
+                    ],
+                    "NationalWeatherService": [
+                        "FLW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.daf703b1f03f401eeca4ee4a2f450dec8c6915b9.004.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -91.29,
+                            41.23
+                        ],
+                        [
+                            -91.26,
+                            41.26
+                        ],
+                        [
+                            -91.21,
+                            41.24
+                        ],
+                        [
+                            -91.14,
+                            41.19
+                        ],
+                        [
+                            -91.13,
+                            41.16
+                        ],
+                        [
+                            -91.16,
+                            41.12
+                        ],
+                        [
+                            -91.19,
+                            41.16
+                        ],
+                        [
+                            -91.25,
+                            41.21
+                        ],
+                        [
+                            -91.29,
+                            41.23
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.daf703b1f03f401eeca4ee4a2f450dec8c6915b9.004.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.daf703b1f03f401eeca4ee4a2f450dec8c6915b9.004.1",
+                "areaDesc": "Louisa, IA",
+                "geocode": {
+                    "SAME": [
+                        "019115"
+                    ],
+                    "UGC": [
+                        "IAC115"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/IAC115"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b4b2668337195a5896def4038316d48545cceb9f.002.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.b4b2668337195a5896def4038316d48545cceb9f.002.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-09-22T21:22:00-05:00"
+                    },
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b04d12c278930f5f949f74473d3f4fa61c26f995.002.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.b04d12c278930f5f949f74473d3f4fa61c26f995.002.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-09-23T10:05:00-05:00"
+                    }
+                ],
+                "sent": "2026-09-23T21:05:00-05:00",
+                "effective": "2026-09-23T21:05:00-05:00",
+                "onset": "2026-09-23T21:05:00-05:00",
+                "expires": "2026-09-24T21:15:00-05:00",
+                "ends": "2026-09-26T21:00:00-05:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Observed",
+                "urgency": "Immediate",
+                "event": "Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Quad Cities IA IL",
+                "headline": "Flood Warning issued September 23 at 9:05PM CDT until September 26 at 9:00PM CDT by NWS Quad Cities IA IL",
+                "description": "...The Flood Warning continues for the following rivers in Iowa...\n\nIowa River near Lone Tree affecting Washington, Johnson and Louisa\nCounties.\n\nEnglish River at Kalona affecting Washington and Johnson Counties.\n\nCedar River near Conesville affecting Muscatine and Louisa\nCounties.\n\nIowa River at Oakville affecting Louisa County.\n\nIowa River at Wapello affecting Louisa County.\n\n* WHAT...Minor flooding is occurring.\n\n* WHERE...Iowa River at Wapello.\n\n* WHEN...Until Saturday evening.\n\n* IMPACTS...At 22.0 feet, Water affects residences near the U.S.\nHighway 61 bridge.\n\n* ADDITIONAL DETAILS...\n- At 8:00 PM CDT Wednesday the stage was 23.7 feet.\n- Recent Activity...The maximum river stage in the 24 hours ending\nat 8:00 PM CDT Wednesday was 23.8 feet.\n- Forecast...The river is expected to fall below flood stage early\nSaturday afternoon and continue falling to 16.4 feet Wednesday,\nSeptember 30.\n- Flood stage is 21.0 feet.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nThe next statement will be issued by late tonight.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FLSDVN"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS83 KDVN 240205"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WARNING REMAINS IN EFFECT UNTIL SATURDAY EVENING"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KDVN.FL.W.0075.000000T0000Z-260927T0200Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-09-26T21:00:00-05:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.002.1,2026-09-22T10:38:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.002.1,2026-09-21T20:54:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.f60f4f75ebc4aaf544b7189409d78673c8a89efe.001.1,2026-09-21T09:45:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.c8e3b4ea8885639f537b78004a26b3cefd01101b.001.1,2026-09-20T19:42:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FLS"
+                    ],
+                    "NationalWeatherService": [
+                        "FLW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c3d4f6fc2760f716ebc9a3b5e8f5d32867f94dae.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -90.9,
+                            42
+                        ],
+                        [
+                            -90.71,
+                            41.84
+                        ],
+                        [
+                            -90.33,
+                            41.77
+                        ],
+                        [
+                            -90.35,
+                            41.69
+                        ],
+                        [
+                            -90.8,
+                            41.71
+                        ],
+                        [
+                            -90.9,
+                            41.85
+                        ],
+                        [
+                            -90.9,
+                            42
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c3d4f6fc2760f716ebc9a3b5e8f5d32867f94dae.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.c3d4f6fc2760f716ebc9a3b5e8f5d32867f94dae.001.1",
+                "areaDesc": "Clinton, IA; Scott, IA",
+                "geocode": {
+                    "SAME": [
+                        "019045",
+                        "019163"
+                    ],
+                    "UGC": [
+                        "IAC045",
+                        "IAC163"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/IAC045",
+                    "https://api.weather.gov/zones/county/IAC163"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b4b2668337195a5896def4038316d48545cceb9f.006.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.b4b2668337195a5896def4038316d48545cceb9f.006.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-09-22T21:22:00-05:00"
+                    }
+                ],
+                "sent": "2026-09-23T20:56:00-05:00",
+                "effective": "2026-09-23T20:56:00-05:00",
+                "onset": "2026-09-23T20:56:00-05:00",
+                "expires": "2026-09-24T21:00:00-05:00",
+                "ends": "2026-09-30T06:36:00-05:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Observed",
+                "urgency": "Immediate",
+                "event": "Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Quad Cities IA IL",
+                "headline": "Flood Warning issued September 23 at 8:56PM CDT until September 30 at 6:36AM CDT by NWS Quad Cities IA IL",
+                "description": "...The Flood Warning is extended for the following rivers in Iowa...\n\nWapsipinicon River near De Witt 4S affecting Scott and Clinton\nCounties.\n\n* WHAT...Major flooding is occurring.\n\n* WHERE...Wapsipinicon River near De Witt 4S.\n\n* WHEN...Until Wednesday morning.\n\n* IMPACTS...At 13.0 feet, Water affects many residences along the\nriver.\n\n* ADDITIONAL DETAILS...\n- At 8:30 PM CDT Wednesday the stage was 13.1 feet.\n- Forecast...The river is expected to rise to a crest of 13.1 feet\njust after midnight tonight. It will then fall below flood stage\nlate Tuesday evening.\n- Flood stage is 11.0 feet.",
+                "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nThe next statement will be issued by Thursday evening.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FLSDVN"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS83 KDVN 240156"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WARNING NOW IN EFFECT UNTIL WEDNESDAY MORNING"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.EXT.KDVN.FL.W.0067.000000T0000Z-260930T1136Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-09-30T06:36:00-05:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.ea8fdec7f6d6c27827f4ccc86bd622edc090feca.001.1,2026-09-22T10:23:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.002.1,2026-09-21T20:35:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.71acef68e750c8547dad09860588c21c7c3f0f6f.001.1,2026-09-21T11:15:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.72a1004c19fca4f45e91e42577309569e2d692fd.001.1,2026-09-20T20:27:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.6a87f4831d29bc973fd3fa9dce6f99e736badc38.001.1,2026-09-20T09:40:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.c10ba31e9363469b68935b3938561fa711696fb9.001.1,2026-09-19T20:57:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FLS"
+                    ],
+                    "NationalWeatherService": [
+                        "FLW"
+                    ]
+                }
+            }
+        }
+    ],
+    "title": "Current watches, warnings, and advisories for Iowa",
+    "updated": "2026-09-24T03:17:32+00:00"
+}

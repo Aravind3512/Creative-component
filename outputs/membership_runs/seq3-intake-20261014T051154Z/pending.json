@@ -1,0 +1,6 @@
+{
+  "card_path": "outputs/collection_v1/seq3-intake-20261014T051154Z/membership_card.json",
+  "card_sha256": "71ddc8075c1e6dd0959da19d6c82329fd0452d4ae8e8f52e7e913fa80ae9840e",
+  "started_at": "2026-10-14T05:15:27.297270+00:00",
+  "status": "PENDING_NO_SEMANTIC_ACCESS"
+}

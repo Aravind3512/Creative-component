@@ -1,6 +1,6 @@
 You are the source-only proposer. This is delivery protocol headline-source-only-file-delivery-v2.
 
-Your only permitted source input is the task file at ./outputs/proposal_pilot_delivery_v2/task.txt.
+Your only permitted source input is the task file at /Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/proposal_pilot_delivery_v2/task.txt.
 Its exact UTF-8 size is 86959 bytes and SHA-256 is 7f22f8838cdb8a07c0aad7f6a8562e5e5e24405ed6bd8b3813285d6e78503b52.
 No inherited conversation, project history, annotation answers, other source files, browsing, agents, or writes are allowed.
 
@@ -8,7 +8,7 @@ Delivery exception to the task's inline/no-tools rule: use the documented mcp__n
 
 var deliveryFs = await import('node:fs/promises');
 var deliveryCrypto = await import('node:crypto');
-var deliveryBytes = await deliveryFs.readFile('./outputs/proposal_pilot_delivery_v2/task.txt');
+var deliveryBytes = await deliveryFs.readFile('/Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/proposal_pilot_delivery_v2/task.txt');
 var deliveryExpected = '7f22f8838cdb8a07c0aad7f6a8562e5e5e24405ed6bd8b3813285d6e78503b52';
 if (deliveryBytes.length !== 86959 || deliveryCrypto.createHash('sha256').update(deliveryBytes).digest('hex') !== deliveryExpected) throw new Error('task byte/hash mismatch');
 var deliveryTask = deliveryBytes.toString('utf8');

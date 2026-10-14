@@ -1,0 +1,100 @@
+{
+  "$defs": {
+    "FilePin": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Path",
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "title": "FilePin",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": "closed-cohort-membership-v1",
+      "title": "Version",
+      "type": "string"
+    },
+    "capture_store": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Capture Store",
+      "type": "string"
+    },
+    "config_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Config Sha256",
+      "type": "string"
+    },
+    "captures_db_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Captures Db Sha256",
+      "type": "string"
+    },
+    "all_attempt_ids": {
+      "items": {
+        "minLength": 1,
+        "pattern": "\\S",
+        "type": "string"
+      },
+      "maxItems": 100,
+      "minItems": 1,
+      "title": "All Attempt Ids",
+      "type": "array"
+    },
+    "registry_index": {
+      "$ref": "#/$defs/FilePin"
+    },
+    "static_context_card": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/FilePin"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "dependency_hashes": {
+      "additionalProperties": {
+        "pattern": "^[0-9a-f]{64}$",
+        "type": "string"
+      },
+      "title": "Dependency Hashes",
+      "type": "object"
+    },
+    "gtfs_identity_rule": {
+      "const": "dataset_id,zip_sha256,entity_id,content_sha256",
+      "title": "Gtfs Identity Rule",
+      "type": "string"
+    }
+  },
+  "required": [
+    "version",
+    "capture_store",
+    "config_sha256",
+    "captures_db_sha256",
+    "all_attempt_ids",
+    "registry_index",
+    "dependency_hashes",
+    "gtfs_identity_rule"
+  ],
+  "title": "MembershipCard",
+  "type": "object"
+}
