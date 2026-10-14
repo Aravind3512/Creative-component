@@ -429,3 +429,17 @@ concurrent changes. Returns snapshot proposal only; complete old+all-fresh cohor
 acceptance/transaction, quota counts and semantic delivery are separate unimplemented
 gates. Tests use authored temporary captures; actual sealed bodies were not assessed.
 See outputs/nws_attachment_v1/README.md and verification.json.
+
+## Closed NWS conservative cohort import — October14
+
+nws_cohort.ingest_nws_cohort uses an exact externally pinned card for the complete
+controller inventory and dependencies; closed UTC window and idle capture lock are
+required. Every attempt is rebound via nws_attachment, then the entire old+fresh
+cohort is screened together. New nodes remain unready; prior resolutions survive,
+only new/changed LINK facts append. Audit CAS, proof recheck and guarded commit pin
+the same registry state. Complete next index and commit-snapshot digest are retained.
+Zero new assignments/eligibility/semantic permission; conservative quarantine and
+frozen assignment encoding unchanged. Run folders retain failures and are single-use;
+postcommit index-publication failures require explicit recovery. Current actual card
+is outputs/nws_cohort_v1/actual_cohort_card_v2.json, not executed before00:00UTC Oct15.
+See outputs/nws_cohort_v1/README.md for limitations and verified authored tests.

@@ -112,3 +112,5 @@ Current bounded decoding correction: [v2 boundary and checks](../outputs/bounded
 Read-only NWS body receipt binder: [contract, limitations and checks](../outputs/nws_body_binding_v1/README.md). Current source/policy/grouping gates remain separate.
 
 Read-only NWS attachment assessment: [provenance, limits and fixture checks](../outputs/nws_attachment_v1/README.md). Complete cohort acceptance remains pending.
+
+Closed NWS conservative cohort import: [contract, current card and offline checks](../outputs/nws_cohort_v1/README.md). Actual import waits for the pinned window to close.

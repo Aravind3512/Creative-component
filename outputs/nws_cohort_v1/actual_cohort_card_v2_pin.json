@@ -1,0 +1,13 @@
+{
+  "status": "PREPARED_NOT_EXECUTED",
+  "card_path": "outputs/nws_cohort_v1/actual_cohort_card_v2.json",
+  "card_sha256": "5f8a0850e835e85e31544080f43920fa116293f463d0213a96dd48d05707bab5",
+  "not_before_utc": "2026-10-15T00:00:00Z",
+  "single_use_run_folder": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1",
+  "supersedes": "outputs/nws_cohort_v1/actual_cohort_card.json",
+  "superseded_reason": "Cohort code changed to append only delta links; original implementation pins stale; old card never executed",
+  "all_attempts": 64,
+  "new_live_capture_authorized": false,
+  "source_policy_readiness_promotion": false,
+  "metadata_preparation_accesses_this_checkpoint": 2
+}

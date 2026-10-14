@@ -47,6 +47,31 @@ Receipt: docs/maintenance/GITHUB_SYNC_2026-10-14_RESULT.json. Its inventory desc
 that exact checkpoint; later receipt/context edits are subsequent commits. GitHub
 accepted two large registry files with warnings; check growth before future saves.
 
+## Latest2.5 checkpoint — closed NWS conservative import verified offline
+
+Added nws_cohort.py and11integration tests: exact pinned closed-window inventory,
+all-attempt receipt/attachment reports including failures, complete old+all-fresh
+metadata links, prior-link retention and delta-only link appends, CAS audit/commit,
+proof recheck, complete next index and single-use output receipts. New body nodes
+remain unready; original quarantine/assignment/exposure rules unchanged. No positive
+source-policy acceptance, semantic access, new keys or quota credit is granted.
+Final659tests20.08s, focused11tests2.62s, Ruff, strictMypy51files, frozen pilot and saved
+packet/replay/legacy CAP in-memory reproduction pass. Evidence: outputs/nws_cohort_v1/.
+
+Actual import NOT EXECUTED; no actual sealed body assessment or new capture/model/
+claim request. Two structural preparation ACCESS events only appended to the ledger;
+no versions/links/assignments changed. Its original prefix remains unchanged.
+Current card: outputs/nws_cohort_v1/actual_cohort_card_v2.json, SHA256
+5f8a0850e835e85e31544080f43920fa116293f463d0213a96dd48d05707bab5.
+Original first card is retained, stale after delta-link correction, never executed.
+Earliest import: October15 00:00UTC (October14 7pm Chicago), after captured window ends.
+Single-use run folder: outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1.
+Next immediate action: when closed, recheck v2 card/dependency pins and apply this
+conservative import once, preserve quarantine/shortfalls and verify full index/ledger
+snapshot. No extra GET is authorized. If partial failure occurs, inspect ledger/run
+receipts before recovery; index publication is not crash-atomic. Check ledger growth
+before GitHub checkpoint. Step2.5 remains IN PROGRESS; quotas/reference freeze open.
+
 ## Latest2.5 checkpoint — NWS attachment assessment verified on fixtures
 
 Added src/saferev/nws_attachment.py and ten tests: rebind retained body, log structural

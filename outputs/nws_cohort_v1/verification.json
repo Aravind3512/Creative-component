@@ -1,0 +1,23 @@
+{
+  "status": "CONSERVATIVE_NWS_COHORT_IMPORT_VERIFIED_OFFLINE",
+  "focused": "11 passed in 2.62s",
+  "full_pytest": "659 passed in 20.08s",
+  "ruff": "All checks passed!",
+  "strict_mypy": "Success: no issues found in 51 source files",
+  "pilot": "FROZEN_INPUTS_VALID",
+  "reproduction": {
+    "packet": true,
+    "replay": true,
+    "legacy_cap": true
+  },
+  "actual_import": "NOT_EXECUTED; capture window closes2026-10-15T00:00UTC",
+  "actual_card": "outputs/nws_cohort_v1/actual_cohort_card_v2.json",
+  "actual_card_sha256": "5f8a0850e835e85e31544080f43920fa116293f463d0213a96dd48d05707bab5",
+  "production_registry_changes": "2structural metadata-preparation ACCESS events only",
+  "actual_sealed_body_assessments": 0,
+  "new_live_requests": 0,
+  "model_calls": 0,
+  "claim_changes": 0,
+  "quota_credit": 0,
+  "independent_review": "NOT_PERFORMED; parent inspection and synthetic integration tests"
+}

@@ -1,0 +1,18 @@
+{
+  "status": "PREPARED_NOT_EXECUTED",
+  "card_path": "outputs/nws_cohort_v1/actual_cohort_card.json",
+  "card_sha256": "b4df12114a0928d1b49fcfb8b5516b5cc42578b2ffc616def57885118e32649e",
+  "not_before_utc": "2026-10-15T00:00:00Z",
+  "single_use_run_folder": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1",
+  "all_attempts": 64,
+  "new_live_capture_authorized": false,
+  "source_policy_readiness_promotion": false,
+  "ledger_before_sha256": "75a5dc9b0227c45907c5072c432d97c505ecee7ad9fd275f3763a94a0b3af304",
+  "ledger_after_sha256": "434635b7c11ad0b8f1d30ddf8548e646fa43528caf6954e40db241924c9a6ead",
+  "appended_events": 1,
+  "event_kind": "ACCESS_STRUCTURAL_ONLY",
+  "retained_metadata_inputs": {
+    "outputs/nws_body_capture_v2/run_verification/binding_summary.json": "656becb0f9d825ab360e77f195ede983b4d08416948472d7fea542e22621b394",
+    "outputs/nws_body_capture_v2/run_verification/store_hashes.json": "1a1375d5bd82fb9a2fd43c00eeb702ec17e1bcefc125443affc791cfb29393bc"
+  }
+}

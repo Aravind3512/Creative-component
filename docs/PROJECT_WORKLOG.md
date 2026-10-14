@@ -32,7 +32,7 @@ numbered gate; any live capture remains bounded by an additive collection card.
 | 2.2 | Pin collection/capture/split contracts and implement offline-tested capture-only boundary | verified; v2 compression correction verified | October 13 closure below: disabled hashed card/schema/manifest and separate worker, 20 focused checks, 300 full combined tests, Ruff/strict Mypy 29 files, exact frozen reproduction, preservation and active schedule parity. No live capture or split assignment. |
 | 2.3 | Source-aware decoding and policy-eligible revision candidates | verified | October 13 offline policy gate closure: ten modules/190 focused boundaries, full 490 tests, Ruff/Mypy 40 files, official schema/package verification and preserved freezes. Real quotas/reservation/semantic truth not inferred; live context gaps retained. |
 | 2.4 | Conservative grouping, exposure registry and fresh reservation | verified | October 14 actual first intake gate: four bounded captures, complete metadata/exposure screening, 40 assignments/24 reserved WZDx candidate components, zero prohibited overlap or semantic delivery; shared-parent denial passes. outputs/step2_4_closure_v1/. Quota contributions remain zero; source exclusions retained. October14 registry race correction: outputs/registry_race_fix_v1/, three regressions/full621 tests; original single-writer evidence retained. |
-| 2.5 | Bounded live collection toward per-source targets | in progress | V2 bounded-decode/eof correction verified. Approved NWS run consumed:64 requests, all HTTP200,279,527 transport/decoded bytes, plan exhausted; 64/64structural bindings pass;324 capture files hash-unchanged. Read-only attachment assessment verified on fixtures; next complete cohort intake and genuine quota evidence. No quota credit. |
+| 2.5 | Bounded live collection toward per-source targets | in progress | V2 bounded-decode/eof correction verified. Approved NWS run consumed:64 requests, all HTTP200,279,527 transport/decoded bytes, plan exhausted; 64/64structural bindings pass;324 capture files hash-unchanged. Closed conservative NWS cohort import verified offline; current v2 import card prepared, waits for00:00UTC window close. No readiness promotion or quota credit. |
 | 2.6 | Blinded silver references | pending | Two separate source-only passes, retained disagreements/failures, eligible references/exclusions and reserved-access prerequisite freeze; unresolved cross-stage dependencies block advancement. |
 | 2.7 | Freeze benchmark release and independently close Step 2 | pending | All four coverage targets, immutable manifests/labels/exposure accounting, reproduction, independent closure evidence and completed automation deletion. |
 
@@ -3119,3 +3119,47 @@ Attachment checkpoint c771115901a1e87c8cc7112c9d8264d5a4a0784d pushed to the
 authorized private GitHub repository; API verified matching tree
 36a474176a7db521bd2852f297f763471d4bc30b. Receipt: outputs/nws_attachment_v1/
 github_checkpoint.json. No additional tests for sync-receipt metadata.
+
+## October14,2026 — Step2.5 closed conservative NWS cohort import verified offline
+
+Goal: combine all retained NWS bodies with the complete registered metadata while
+preserving stubs, exclusions and inherited exposure/assignment decisions. Added
+src/saferev/nws_cohort.py and tests/test_nws_cohort.py. An externally pinned exact
+card requires all controller attempts in order, current implementation hashes, a
+closed capture window and an idle capture lock. Per-attempt binding/attachment
+reports retain failures; full old+all-fresh grouping detects fresh/fresh links. New
+body metadata stays unready, no unrelated pending assignments may be triggered, and
+all existing quarantine/key/exposure rules remain unchanged. Final audit/commit CAS
+and proof rechecks reject intervening writers or modified receipts/reports. Complete
+next metadata index and commit-snapshot digest are published, without claiming
+crash-atomic ledger/index publication or future index validity after another writer.
+
+Challenges: full screening initially would append unchanged old LINK facts again,
+wasting ledger space. Parent review corrected persistence to delta links while
+retaining the entire screening artifact and prior resolutions. A regression verifies
+that old identical LINK facts remain singular. The earlier prepared actual card's
+code pin became stale; preserved it unexecuted and prepared additive v2 card/pin.
+No frozen assignment bytes/salt, worker, protocols or previous evidence were altered.
+
+Final focused11cases pass2.62s; full659tests20.08s, Ruff no-cache, strictMypy51files,
+frozen pilot and saved packet/replay/legacy CAP in-memory reproduction pass. Existing
+AppTests included; no UI changes/new server/browser/install/platform or independent
+Astra review claimed. Earlier full658-test run retained as historical before the
+delta correction and its additional regression. Evidence: outputs/nws_cohort_v1/.
+
+Actual import NOT EXECUTED: no new body assessment, semantic reading or public GET.
+Card preparation used retained structural metadata only, with two logged ACCESS
+events; active ledger original prefix unchanged, no new VERSION/LINK/ASSIGNMENT/
+CONTEXT events. Current card: outputs/nws_cohort_v1/actual_cohort_card_v2.json, SHA
+5f8a0850e835e85e31544080f43920fa116293f463d0213a96dd48d05707bab5.
+It cannot execute until October15 00:00UTC (October14 7pm Chicago). Single-use output:
+outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1.
+Original first card is superseded/stale, not authorized for execution under current
+implementation. No new network collection/window or always-on service was created.
+
+Step2.5 IN PROGRESS. This conservative transaction cannot create eligibility simply
+by importing metadata; quarantine/source policy remains explicit and quotas unmet.
+Next immediate action after00:00UTC: recheck current v2 pins, execute once, retain
+all diagnostics, audit source/store/ledger/index preservation and snapshot coverage,
+then save to private GitHub. Inspect partial receipts/ledger before any recovery;
+never duplicate capture jobs or bypass the later reference-freeze dependency.
