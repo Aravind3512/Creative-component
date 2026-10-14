@@ -47,6 +47,21 @@ Receipt: docs/maintenance/GITHUB_SYNC_2026-10-14_RESULT.json. Its inventory desc
 that exact checkpoint; later receipt/context edits are subsequent commits. GitHub
 accepted two large registry files with warnings; check growth before future saves.
 
+## Latest2.5 checkpoint — post-import verifier ready, tested offline
+
+Added nws_cohort_audit.py and8tests. External card/result pins bind the exact retained
+commit prefix, proof audit, every source/report/code hash, published complete index,
+imported versions and real event counters. Only structural ACCESS tails are allowed;
+missing publication or later membership/nonstructural events fail explicitly. Final
+CAS rejects concurrent writers. No repair, reimport, eligibility or semantic grant.
+Final667tests18.11s, focused8tests3.17s, Ruff, strictMypy52files, frozen pilot and saved
+packet/replay/legacy CAP reproduction pass. Evidence: outputs/nws_cohort_audit_v1/.
+No actual sealed-body audit, import, live/model/claim call or production ledger edit.
+The existing prepared v2 import card/dependency pins remain valid; source unchanged.
+Next after00:00UTC: conservative import once, then call this verifier with externally
+pinned current card/result hashes; preserve explicit failures and inspect ledger
+before recovery. Step2.5/quotas/reference-freeze dependency remain open.
+
 ## Latest2.5 checkpoint — closed NWS conservative import verified offline
 
 Added nws_cohort.py and11integration tests: exact pinned closed-window inventory,

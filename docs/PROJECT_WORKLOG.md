@@ -3168,3 +3168,36 @@ Conservative cohort checkpoint83a1945653f6eb66b3e85b05bbd9e68c56726683 pushed;
 GitHub API verified treebc84a721a0ef611c9f62904ca02205eba7ecb7b4. All25changed
 files retained. Receipt: outputs/nws_cohort_v1/github_checkpoint.json. Actual import
 remains unexecuted until its closed-window gate. No repeat tests for sync metadata.
+
+## October14,2026 — Step2.5 post-import verifier implemented before window closes
+
+User asked to continue useful work through available credits. At22:31UTC the NWS
+import still could not run before00:00UTC; implemented its independent read-only
+verification boundary instead of bypassing the recorded gate. New files:
+src/saferev/nws_cohort_audit.py, tests/test_nws_cohort_audit.py and evidence under
+outputs/nws_cohort_audit_v1/. Externally pinned card/result, exact committed ledger
+prefix, precommit proof audit and required controller/index/code hashes are checked.
+Every retained source proof is hashed without interpreting text; published metadata
+index must exactly cover registry versions. Imported nodes and all actual VERSION/
+LINK/ASSIGNMENT/CONTEXT event counters must match retained reports and zero-eligibility
+result fields. Later structural audits are allowed; later membership/nonstructural
+events and concurrent writers invalidate the old snapshot verdict. Missing result/
+index/report fails without automatic repair/reimport. Source records stay unchanged.
+
+Challenge addressed: a new file hash alone cannot legitimize a false saved counter.
+An authored regression changes the result and supplies its new pin; actual event
+accounting still rejects it. Repeated structural verification works with retained
+commit-prefix binding and no source-record/run-file changes. Final eight focused
+tests3.17s; full667tests18.11s; Ruff no-cache, strictMypy52files, frozen pilot and saved
+packet/replay/legacy CAP in-memory reproduction pass. Existing AppTests included;
+no UI change/new browser/server/install/platform or separate Astra review claimed.
+Shared state, architecture and folder map updated; original capture/worker/protocol
+evidence and prepared v2 import card remain unchanged.
+
+No actual cohort import/audit or production ledger mutation this checkpoint; no
+live/model/claim request, semantic access or quota credit. Step2.5 IN PROGRESS.
+Next immediate action when the NWS window closes00:00UTC: recheck the v2 card pins,
+import once, pin its result and run this post-import verifier. Missing publication
+requires ledger inspection, never blind replay. Continue independently runnable
+collection work only with a separate additive bounded card within existing public
+four-root authorization; no silent renewal, new endpoint or hosted spending.

@@ -114,3 +114,5 @@ Read-only NWS body receipt binder: [contract, limitations and checks](../outputs
 Read-only NWS attachment assessment: [provenance, limits and fixture checks](../outputs/nws_attachment_v1/README.md). Complete cohort acceptance remains pending.
 
 Closed NWS conservative cohort import: [contract, current card and offline checks](../outputs/nws_cohort_v1/README.md). Actual import waits for the pinned window to close.
+
+NWS import verification: [read-only proof/index/event audit and checks](../outputs/nws_cohort_audit_v1/README.md). No automatic repair or eligibility grant.

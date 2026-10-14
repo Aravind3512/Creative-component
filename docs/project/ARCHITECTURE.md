@@ -443,3 +443,13 @@ frozen assignment encoding unchanged. Run folders retain failures and are single
 postcommit index-publication failures require explicit recovery. Current actual card
 is outputs/nws_cohort_v1/actual_cohort_card_v2.json, not executed before00:00UTC Oct15.
 See outputs/nws_cohort_v1/README.md for limitations and verified authored tests.
+
+## Conservative NWS post-import verification — October14
+
+nws_cohort_audit.audit_nws_import verifies external card/result pins against the exact
+retained registry commit prefix, precommit proof map, current proof hashes, full
+published index, attempt/imported versions and actual event counts. Only structural
+ACCESS tails are allowed; final audit CAS rejects concurrent writers. Repeated
+structural audits supported. Missing publication or later membership changes fail;
+no automatic recovery/reimport, semantic read or eligibility grant. Source files
+are streamed for hashing only. See outputs/nws_cohort_audit_v1/README.md.
