@@ -768,3 +768,9 @@ GPT-6.1 medium by default, high or extra-high only when a particular task/subtas
 subagent warrants it; avoid blanket high/extra-high/ultra use. Astra stays at medium.
 This is stored in the heartbeat prompt and canonical work prompt, not a verified
 scheduler-level model override. The frozen Astra medium proposer is unchanged.
+
+GitHub capture checkpoint60d1fd4dc34aa18077bd02374a75156c1011a308 pushed;
+API verified matching tree99915c680559831fa295c87c880775c73647fca2.
+All332changed files included. GitHub accepted the91.84MiBledger with a size warning;
+recheck future growth before saving. Receipt: outputs/nws_body_capture_v2/
+run_verification/github_checkpoint.json. No additional test run for receipt metadata.

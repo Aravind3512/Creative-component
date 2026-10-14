@@ -3066,3 +3066,9 @@ implement bounded attachment intake without converting/dropping index stubs or
 bypassing quarantine, then perform applicable code checks. Fetch origin/save/push
 this coherent evidence checkpoint to the authorized private repository; do not
 start Steps3–4 or repeat the consumed run.
+
+GitHub capture checkpoint60d1fd4dc34aa18077bd02374a75156c1011a308 pushed;
+API verified matching tree99915c680559831fa295c87c880775c73647fca2.
+All332changed files included. GitHub accepted the91.84MiBledger with a size warning;
+recheck future growth before saving. Receipt: outputs/nws_body_capture_v2/
+run_verification/github_checkpoint.json. No additional test run for receipt metadata.
