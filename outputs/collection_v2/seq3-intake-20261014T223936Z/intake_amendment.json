@@ -1,0 +1,13 @@
+{
+  "status": "EXPLICIT_POST_CAPTURE_INTAKE_IMPLEMENTATION_AMENDMENT",
+  "capture_manifest_unchanged": true,
+  "path": "src/saferev/membership.py",
+  "captured_implementation_sha256": "b88e76554c29459c82607ff2d95648ea7f000b007e48f2e3a9ce696d4f0a2fbf",
+  "retained_captured_implementation": {
+    "path": "outputs/membership_delta_links_v1/membership_before.py.txt",
+    "sha256": "b88e76554c29459c82607ff2d95648ea7f000b007e48f2e3a9ce696d4f0a2fbf"
+  },
+  "current_intake_implementation_sha256": "0ef98bb7c5e20a961fec2e333bdf63631210746aff9966f8b1348d76fd5f3cc4",
+  "reason": "Persist only new/changed link events; full screening retained; frozen grouping/assignment logic untouched",
+  "static_context": "Same captured ZIP/context; new assessment window only; explicit realtime version match still required, unknown remains blocked"
+}

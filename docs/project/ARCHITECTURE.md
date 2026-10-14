@@ -453,3 +453,9 @@ ACCESS tails are allowed; final audit CAS rejects concurrent writers. Repeated
 structural audits supported. Missing publication or later membership changes fail;
 no automatic recovery/reimport, semantic read or eligibility grant. Source files
 are streamed for hashing only. See outputs/nws_cohort_audit_v1/README.md.
+
+October14 general membership correction: full old+new screening remains retained;
+only new/changed LINK facts append after prior/new resolution rules. Assignment/CAS
+logic unchanged. Result includes new_link_events. Original source/patch/checks:
+outputs/membership_delta_links_v1/. Existing captured manifests remain historical;
+subsequent intake uses an explicit amendment and separately pinned current card.

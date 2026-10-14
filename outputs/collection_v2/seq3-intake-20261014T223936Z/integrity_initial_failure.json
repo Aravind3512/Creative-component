@@ -1,0 +1,5 @@
+{
+  "status": "AUDIT_PREPARATION_ASSERTION_FAILED_NO_SOURCE_READ",
+  "reason": "External and worker config JSON serializations have different bytes; compare parsed validated models, retain and pin both byte representations",
+  "network_retry": false
+}

@@ -1,0 +1,18 @@
+{
+  "status": "DELTA_LINK_PERSISTENCE_VERIFIED",
+  "focused": "11 passed in 2.48s",
+  "full_pytest": "668 passed in 19.73s",
+  "ruff": "All checks passed!",
+  "strict_mypy": "Success: no issues found in 52 source files",
+  "pilot": "FROZEN_INPUTS_VALID",
+  "reproduction": {
+    "packet": true,
+    "replay": true,
+    "legacy_cap": true
+  },
+  "before_source_sha256": "b88e76554c29459c82607ff2d95648ea7f000b007e48f2e3a9ce696d4f0a2fbf",
+  "current_source_sha256": "0ef98bb7c5e20a961fec2e333bdf63631210746aff9966f8b1348d76fd5f3cc4",
+  "assignment_encoding_salt_changed": false,
+  "classification_rules_changed": false,
+  "actual_membership_commit": "NOT_YET_EXECUTED"
+}

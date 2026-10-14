@@ -116,3 +116,5 @@ Read-only NWS attachment assessment: [provenance, limits and fixture checks](../
 Closed NWS conservative cohort import: [contract, current card and offline checks](../outputs/nws_cohort_v1/README.md). Actual import waits for the pinned window to close.
 
 NWS import verification: [read-only proof/index/event audit and checks](../outputs/nws_cohort_audit_v1/README.md). No automatic repair or eligibility grant.
+
+Later bounded four-root intake: [cards and receipt audit](../outputs/collection_v2/seq3-intake-20261014T223936Z/transport_integrity.json). [General membership delta-link fix](../outputs/membership_delta_links_v1/README.md) preserves full screening without duplicate old ledger facts.

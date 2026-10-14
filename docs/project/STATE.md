@@ -47,6 +47,21 @@ Receipt: docs/maintenance/GITHUB_SYNC_2026-10-14_RESULT.json. Its inventory desc
 that exact checkpoint; later receipt/context edits are subsequent commits. GitHub
 accepted two large registry files with warnings; check growth before future saves.
 
+## Active continuation — new bounded four-root capture, intake correction verified
+
+Fresh cohort seq3-intake-20261014T223936Z:4HTTP200,493,070transport/5,479,277decoded
+bytes retained and bound under v2 decoder; no text meaning/model/claim call. New
+store data/collection_v2/; cards/receipts under outputs/collection_v2/. Window closes
+October14 22:44:36UTC, after which its prepared membership card may run once.
+General membership.py now appends only delta LINK facts, retaining full screening
+and original resolution/classification/CAS logic. Full668tests19.73s, focused11tests,
+Ruff/strictMypy52files/frozenpilot/in-memory reproduction pass. Original implementation
+and patch preserved in outputs/membership_delta_links_v1/; capture manifest unchanged,
+explicit new intake amendment pins current code. No actual membership commit yet.
+Earlier NWS conservative import v2 card is now STALE (old membership dependency).
+After this four-root transaction, prepare a new NWS card with current code/index;
+never run or overwrite stale cards. NWS window still closes00:00UTC; no more body GETs.
+
 ## Latest2.5 checkpoint — post-import verifier ready, tested offline
 
 Added nws_cohort_audit.py and8tests. External card/result pins bind the exact retained
@@ -844,3 +859,11 @@ Conservative cohort checkpoint83a1945653f6eb66b3e85b05bbd9e68c56726683 pushed;
 GitHub API verified treebc84a721a0ef611c9f62904ca02205eba7ecb7b4. All25changed
 files retained. Receipt: outputs/nws_cohort_v1/github_checkpoint.json. Actual import
 remains unexecuted until its closed-window gate. No repeat tests for sync metadata.
+
+ACTIVE CONTINUATION: fresh four-root cohort seq3-intake-20261014T223936Z captured
+4HTTP200,493,070transport/5,479,277decoded bytes; sealed, not yet imported. Its window
+ends22:44:36UTC. General membership delta-link correction under final verification;
+original captured implementation retained with explicit intake amendment. This makes
+the earlier NWS conservative import card v2 stale; DO NOT EXECUTE it. Prepare a new
+card after corrected code and current complete index are fixed. Capture/store receipts
+and all original cards are retained unchanged. No quota claim.

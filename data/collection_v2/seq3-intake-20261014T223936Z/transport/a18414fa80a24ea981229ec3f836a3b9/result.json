@@ -1,0 +1,21 @@
+{
+  "attempt_id": "a18414fa80a24ea981229ec3f836a3b9",
+  "stream": "wzdx-configured-stream-v1",
+  "request_url": "https://iowa-atms.cloud-q-free.com/api/rest/dataprism/wzdx/wzdxfeed",
+  "started_at": "2026-10-14T22:39:53.913911+00:00",
+  "dispatch_attempted": true,
+  "config_sha256": "5def070ced150cb3a7687ddb17319f297d96dae3f27e74a28984b525cf07e60a",
+  "http_status": 200,
+  "response_headers": {
+    "content-type": "application/json",
+    "content-encoding": "gzip",
+    "date": "Wed, 14 Oct 2026 22:39:54 GMT"
+  },
+  "finished_at": "2026-10-14T22:39:54.152258+00:00",
+  "received_bytes": 65891,
+  "sha256": "868505ae01a00896f77cf1c484f58798e23ae83c8df5d3fba2e782037c06cfeb",
+  "stream_exhausted": true,
+  "error": null,
+  "byte_layer": "HTTPX_TRANSPORT_BODY_BEFORE_DECODING",
+  "capture_completeness": "UNKNOWN"
+}

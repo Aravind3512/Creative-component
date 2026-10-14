@@ -1,0 +1,8 @@
+{
+  "status": "PREPARED_NOT_EXECUTED",
+  "membership_card": "outputs/collection_v2/seq3-intake-20261014T223936Z/membership_card.json",
+  "sha256": "6dda7ef37c6adb4cd0c3e45fcdd2f8665f7e21376b1a0dcb5e42f2e2d7892d54",
+  "not_before_utc": "2026-10-14T22:44:36Z",
+  "run_folder": "outputs/membership_runs/seq3-intake-20261014T223936Z",
+  "all_attempts": 4
+}

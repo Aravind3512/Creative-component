@@ -1,0 +1,9 @@
+{
+  "status": "PREPARED_NOT_EXECUTED",
+  "cohort_id": "seq3-intake-20261014T223936Z",
+  "card_path": "outputs/collection_v2/seq3-intake-20261014T223936Z/guard_card.json",
+  "card_sha256": "1a9cbee765e40557363698738594b113b918572e0199877a7c357287386170aa",
+  "store": "data/collection_v2/seq3-intake-20261014T223936Z",
+  "starts_at": "2026-10-14T22:39:36+00:00",
+  "ends_at": "2026-10-14T22:44:36+00:00"
+}

@@ -290,6 +290,13 @@ def _ingest(
                 and (set(a.series_keys) & set(b.series_keys) or set(a.copy_keys) & set(b.copy_keys))
             ):
                 link.resolved = True
+        # Keep the complete screening artifact, but do not append unchanged
+        # ledger facts again for every later observation of the same cohort.
+        delta_links = [
+            link
+            for link in links
+            if prior_links.get((link.left, link.right, link.kind, link.evidence)) != link
+        ]
         _json(
             run_folder / "screening.json",
             {
@@ -322,7 +329,7 @@ def _ingest(
                 raise ValueError(f"Membership proof changed before commit: {path}")
         commit = registry.ingest_with_receipt(
             [n.version for n in incoming],
-            links,
+            delta_links,
             actor=actor,
             role="membership",
             session=session,
@@ -344,6 +351,7 @@ def _ingest(
             "incoming_records": len(incoming),
             "components": len(components),
             "new_assignment_keys": commit.assignment_count - assignment_count,
+            "new_link_events": len(delta_links),
             "component_statuses": [c.status for c in components],
             "registry_sha256": commit.registry_sha256,
             "next_metadata_index": {"path": str(index_path), "sha256": _digest(index_path)},

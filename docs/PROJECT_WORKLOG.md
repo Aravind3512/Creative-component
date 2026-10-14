@@ -3201,3 +3201,51 @@ import once, pin its result and run this post-import verifier. Missing publicati
 requires ledger inspection, never blind replay. Continue independently runnable
 collection work only with a separate additive bounded card within existing public
 four-root authorization; no silent renewal, new endpoint or hosted spending.
+
+Post-import auditor checkpointa2ef2bd6ed07e48371d151968ae482bd43df0794 pushed;
+GitHub API verified tree7a8c933760ecd84998d0f1fdd11d2acbc21c4fd5. Receipt:
+outputs/nws_cohort_audit_v1/github_checkpoint.json. No repeat tests for sync metadata.
+
+## October14,2026 — Step2.5 fresh four-root capture and verified delta-link fix
+
+Continued useful collection while the NWS body-cohort window remains open. Prepared
+an additive five-minute card for seq3-intake-20261014T223936Z,22:39:36–22:44:36UTC,
+under standing four-root scope, same public endpoints/filters and bounds: one cycle,
+4GETs/no retries/redirects,120s wall,20MBresponse/80MBtotal separately per transport
+and decoded charge. Guardv2/decoder pinned, no credentials or new endpoint/model/
+claim action. Fresh store absent and existing capture locks idle. Actual run returned
+4HTTP200;493,070transport and5,479,277decoded bytes retained. All four typed bindings,
+transport hashes and bounded redecoding pass; source meaning not inspected and no
+quota credit. Raw/transport/pending/controller/failure evidence retained under
+data/collection_v2/seq3-intake-20261014T223936Z/.
+
+Preparation challenges retained: first strict Python config validation rejected
+serialized datetime strings before any request; empty draft folder retains failure
+receipt. Corrected JSON validation generated a separate card. Initial integrity
+preparation assumed worker/external config serializations had identical bytes; the
+worker canonicalizes JSON, so the correct check compares validated models and pins
+both distinct byte representations. That assertion failed before source reads or
+network retry; receipt retained. No source config was rewritten to hide the mismatch.
+
+Found the existing general membership importer would append unchanged old LINK
+facts again for every new cohort. Changed src/saferev/membership.py to persist delta
+links after existing resolution rules, retaining full screening and previous link
+resolutions. Added test_membership.py regression: old copy edge/event and development
+status preserved, new WZDx assignment unchanged. Original source bytes/patch retained
+in outputs/membership_delta_links_v1/. Final11focusedtests2.48s/full668tests19.73s,
+Ruff no-cache, strictMypy52files, frozenpilot and saved in-memory packet/replay/CAP
+reproduction pass; existing AppTests included, no new UI/browser/server claim.
+
+Fresh capture manifest pins the pre-correction source; preserved it unchanged and
+created an explicit intake amendment/current membership card instead of silently
+upgrading pins. The retained static snapshot is reused only for conditional explicit
+realtime-version checking in this new assessment window; no compatibility inferred
+from elapsed time and no static GET. Earlier NWS body import cards now have stale
+code pins and must not run. Next after22:44:36UTC: execute the fresh four-root
+membership card once, retain source exclusions/groups/receipts and check ledger/index
+preservation and size; then prepare a new NWS body-cohort card using that current
+complete index/code. Step2.5 IN PROGRESS, all actual quotas still unfulfilled.
+
+Maintained code/docs staged diff checks pass; two original blank-context whitespace
+markers in the retained unified patch are preserved as patch syntax. Protected
+preexisting files accounted for, no missing/frozen-source/report changes.
