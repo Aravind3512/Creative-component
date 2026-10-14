@@ -221,3 +221,32 @@ def test_concurrent_writer_invalidates_readonly_screen_snapshot(tmp_path, monkey
     monkeypatch.setattr(attachment, "screen_registered_intake", interleave)
     with pytest.raises(ValueError, match="Registry changed"):
         assess(f)
+
+
+@pytest.mark.parametrize("mismatch", [False, True])
+def test_pending_context_is_removable_but_identity_failures_are_not(tmp_path, mismatch):
+    from saferev.group_registry import ContextResolution, VersionRecord, _canonical, _resolve
+
+    result = assess(fixture(tmp_path, CAP.replace(b"fixture0", b"another") if mismatch else CAP))
+    assert result.node is not None
+    old = result.node.version
+    assert "MEMBERSHIP_CHECK_PENDING: COMPLETE_COHORT_ACCEPTANCE_REQUIRED" in old.reasons
+    values = old.model_dump()
+    remaining = [r for r in old.reasons if not r.startswith("MEMBERSHIP_CHECK_PENDING:")]
+    if mismatch:
+        assert "ADVERTISED_IDENTIFIER_MISMATCH" in remaining
+        remaining = []  # A caller must not erase this real failure as pending context.
+    values.update(
+        reasons=remaining, source_policy_ready=not remaining, unresolved_membership=bool(remaining)
+    )
+    resolution = ContextResolution(
+        previous_record_sha256=hashlib.sha256(_canonical(old.model_dump(mode="json"))).hexdigest(),
+        replacement=VersionRecord.model_validate(values),
+        proof_paths_hashes={"authored": "a" * 64},
+        reason="Authored test of the existing context-resolution boundary",
+    )
+    if mismatch:
+        with pytest.raises(ValueError, match="cannot erase non-context failures"):
+            _resolve(old, resolution, False)
+    else:
+        assert _resolve(old, resolution, False).reasons == remaining

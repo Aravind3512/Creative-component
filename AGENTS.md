@@ -4,6 +4,10 @@ Project: **Can Language Models Understand What an Update Actually Changes?**
 The existing Python package/internal prototype remains `saferev` / SafeRev. Do not
 rename imports or migrate saved artifacts merely to change the display title.
 
+<!-- codebase-memory-mcp:start -->
+For structural codebase exploration, use the installed `codebase-memory` skill.
+<!-- codebase-memory-mcp:end -->
+
 Read `docs/project/STATE.md` first, then `docs/PROJECT_REQUIREMENTS.md`,
 `docs/PROJECT_WORKLOG.md`, `docs/PROJECT_WORK_PROMPT.md`, and relevant evidence notes.
 Use `docs/project/ARCHITECTURE.md` for entry points/commands and
@@ -42,6 +46,7 @@ Keep skills installed globally, with no project-local copies:
 - [Code review and testing](/Users/aravindadari/.codex/skills/code-review-testing/SKILL.md)
 - [Coding practices](/Users/aravindadari/.codex/skills/coding-practices/SKILL.md)
 - [Python practices](/Users/aravindadari/.codex/skills/python-practices/SKILL.md)
+- [Codebase memory](/Users/aravindadari/.codex/skills/codebase-memory/SKILL.md)
 
 Use typed, small Python boundaries and existing Pydantic validation. Revalidate
 unchecked model copies at trust boundaries; retain input data and fail explicitly.

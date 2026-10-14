@@ -1,0 +1,21 @@
+{
+  "status": "PENDING_MARKER_CONTEXT_CLASSIFICATION_CORRECTED",
+  "focused": "12 passed in 3.01s",
+  "full_pytest": "679 passed in 20.65s",
+  "ruff": "All checks passed!",
+  "strict_mypy": "Success: no issues found in 53 source files",
+  "pilot": "FROZEN_INPUTS_VALID",
+  "reproduction": {
+    "packet": true,
+    "replay": true,
+    "legacy_cap": true
+  },
+  "old_source_sha256": "1bd11d7d157ee1d0715cc6a8612d0f9c2071c4355241cdab587e6e4f4695d02f",
+  "new_source_sha256": "99d34200af0ba882ed4a5cfac2f9e86380a87b68a5d19e9497748e493ccf7155",
+  "actual_NWS_import": false,
+  "actual_readiness_promotion": false,
+  "noncontext_failure_rules_changed": false,
+  "production_registry_write": false,
+  "independent_review": "NOT_PERFORMED; exact source checks and authored regressions only",
+  "codebase_memory": "Skill read; graph MCP tools unavailable in this chat; no graph/complete-impact claim"
+}

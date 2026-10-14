@@ -1,0 +1,12 @@
+{
+  "status": "PREPARED_NOT_EXECUTED",
+  "card_path": "outputs/nws_cohort_v1/actual_cohort_card_v4.json",
+  "card_sha256": "05804262767d372be11dd83fef9e3f5f3b47fb51e5cf029c52689a8348925fb6",
+  "not_before_utc": "2026-10-15T00:00:00Z",
+  "single_use_run_folder": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1",
+  "supersedes": "outputs/nws_cohort_v1/actual_cohort_card_v3.json",
+  "superseded_reason": "NWS pending reason uses existing context-pending convention; assessment remains unready, code hash changed",
+  "all_attempts": 64,
+  "new_live_capture_authorized": false,
+  "automatic_readiness_promotion": false
+}

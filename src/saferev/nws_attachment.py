@@ -209,7 +209,14 @@ def assess_nws_attachment(
                 "exposure": "STRUCTURAL",
                 "source_policy_ready": False,
                 "unresolved_membership": True,
-                "reasons": sorted(set(["COMPLETE_COHORT_ACCEPTANCE_REQUIRED", *answer.issues])),
+                "reasons": sorted(
+                    set(
+                        [
+                            "MEMBERSHIP_CHECK_PENDING: COMPLETE_COHORT_ACCEPTANCE_REQUIRED",
+                            *answer.issues,
+                        ]
+                    )
+                ),
             }
         )
         # Preserve the URL's claim even when the returned CAP identifies another

@@ -47,6 +47,23 @@ Receipt: docs/maintenance/GITHUB_SYNC_2026-10-14_RESULT.json. Its inventory desc
 that exact checkpoint; later receipt/context edits are subsequent commits. GitHub
 accepted two large registry files with warnings; check growth before future saves.
 
+## Latest code correction — NWS pending reason, current import v4
+
+Attachment pending admission reason now uses existing MEMBERSHIP_CHECK_PENDING:
+convention. Previously its bare marker was treated as permanent by context resolution.
+No real NWS bodies imported yet, so no recorded source/identity rewritten. Node remains
+unready/unresolved; identity/clock/schema failures remain protected and no eligibility
+is granted. Final679tests20.65s, focused12tests3.01s, Ruff, strictMypy53files, frozen
+pilot and saved reproduction pass. Evidence: outputs/nws_pending_reason_fix_v1/.
+Current card: outputs/nws_cohort_v1/actual_cohort_card_v4.json, SHA
+05804262767d372be11dd83fef9e3f5f3b47fb51e5cf029c52689a8348925fb6.
+Earlier v1–v3 cards stale/unexecuted. Same single-use NWS folder, not before00:00UTC.
+WZDx evidence below remains1group-bound pair/1reserved contributor; all quotas unmet.
+Replacement user AGENTS instructions apply. Codebase-memory skill installed/read,
+but graph MCP tools were not exposed; no graph/complete-impact claim. Current fix
+uses already-established exact source paths/tests. No new structural graph discovery
+performed, actual NWS import still pending and no runtime/provider chosen.
+
 ## Latest2.5 evidence — first group-bound real WZDx pair
 
 Existing source-policy inventory on the two retained WZDx captures found4eligible

@@ -3337,3 +3337,39 @@ bytes before saving GitHub. Next independent work: reusable bound pair/sequence
 coverage ledger or next explicit collection window; current NWS v3 import still
 waits00:00UTC, then use its read-only verification. Do not use stale v1/v2 cards,
 refetch consumed endpoints, relax source clocks/quarantine or cross Steps3–4.
+
+## October14,2026 — Step2.5 pending NWS reason bug fixed before real import
+
+Found a correctness trap in new attachment metadata: bare
+COMPLETE_COHORT_ACCEPTANCE_REQUIRED is not in the existing context-pending prefix
+allowlist, so a later verified context resolution could never clear that pending
+reason. Changed only its classification to MEMBERSHIP_CHECK_PENDING: ... in
+src/saferev/nws_attachment.py. No core context rule, frozen assignment or CAP failure
+was relaxed; no real NWS body record has yet been imported or rewritten. New nodes
+remain source-policy-unready/unresolved, no automatic promotion or quota credit.
+
+Added two authored cases in tests/test_nws_attachment.py: pending context removable
+under the existing contract; a real advertised/CAP identifier mismatch still cannot
+be erased. Final12focusedtests3.01s/full679tests20.65s, Ruff no-cache, strictMypy53files,
+frozenpilot and saved packet/replay/legacy CAP in-memory reproduction pass. Existing
+AppTests included; no new UI/server/browser/install/platform or independent review
+claim. Original source bytes/patch/checks in outputs/nws_pending_reason_fix_v1/.
+
+Prepared additive current NWS import card v4 (old v1–v3 retained stale/unexecuted),
+outputs/nws_cohort_v1/actual_cohort_card_v4.json, SHA
+05804262767d372be11dd83fef9e3f5f3b47fb51e5cf029c52689a8348925fb6.
+Same original00:00UTC October15 gate,64retained attempts, single-use output folder;
+no new network/model/claim action. Current registered index and frozen source data
+unchanged. WZDx current contribution remains1pair/1reservedgroup/0devgroups/0sequences.
+
+Replacement user AGENTS instructions add installed codebase-memory skill. Read its
+SKILL.md, checked exposed tool metadata: no graph/search/index/coverage MCP tools
+available in this chat. No graph or exhaustive impact claim; bounded fix relies on
+exact source paths established before the update and direct regressions. Continue
+with those evidence limits; use graph/coverage tools when they become available.
+
+Next: verify/save this checkpoint; NWS conservative import v4 only once its original
+window closes, followed by the read-only import proof/index/event audit and a fresh
+lossless ledger snapshot before GitHub save. Preserve all source/context/quarantine
+shortfalls and later reserved-reference method/input-transform freeze. Step2.5
+remains IN PROGRESS; do not use stale v3 card or declare full Step2 complete.

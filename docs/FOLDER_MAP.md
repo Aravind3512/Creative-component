@@ -122,3 +122,5 @@ Later bounded four-root intake: [cards and receipt audit](../outputs/collection_
 Oversized active registry: [lossless checkpoint, restore command and actual proof](../outputs/registry_snapshot_v1/README.md). Git stores all bytes as content-addressed gzip/sidecars; restore the original events.jsonl path before collection on a fresh checkout.
 
 Real WZDx evidence: [bound pair inventory, exclusions and current contribution](../outputs/real_wzdx_pair_audit_v1/README.md). One group-bound pair/one reserved contributing group; all coverage targets remain unmet. Full source report is sealed.
+
+NWS pending admission correction: [reason classification, protected failures and checks](../outputs/nws_pending_reason_fix_v1/README.md). Current local import card is v4; older cards remain historical.
