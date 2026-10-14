@@ -3,6 +3,10 @@
 The user authorized GitHub checkpoint saves on October 14, 2026. This supersedes
 older commit/push deferrals for this private repository only:
 https://github.com/Aravind3512/Creative-component (origin, branch main).
+The user additionally explicitly approved this destination and the full payload,
+including retained raw captures, registries and database backups, for the initial
+save and future checkpoints. That approval followed the initial automatic review
+rejection; see GITHUB_SYNC_2026-10-14_RESULT.json.
 GitLab, deployment, other publication and research stage restrictions remain.
 
 After meaningful verification and each completed step/sub-step:

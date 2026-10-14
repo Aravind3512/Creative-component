@@ -38,7 +38,14 @@ six remote-only migration/source-bundle/helper files, and retains the maintained
 maintenance-document location. Restored helper: seven tests, Ruff and strict Mypy
 pass. Main Step 2 code unchanged; historical full result remains 611 tests. Initial
 sync inventory/results are under docs/maintenance/GITHUB_SYNC_2026-10-14*.json.
-Verify the current remote SHA before treating any pending save as uploaded.
+Initial checkpoint 5cd22cb0ac37e7ad78a59778a8c5f475b6abf63b was pushed and verified
+through the GitHub API: 591 committed files, all590 inventory hashes match local and
+committed content. Original remote and local histories preserved as parents; main
+tracks origin/main. User explicitly approved this destination and full payload,
+including raw captures and database backups, for this save and future checkpoints.
+Receipt: docs/maintenance/GITHUB_SYNC_2026-10-14_RESULT.json. Its inventory describes
+that exact checkpoint; later receipt/context edits are subsequent commits. GitHub
+accepted two large registry files with warnings; check growth before future saves.
 
 ## Current gate — Step 2.5 in progress; Step 2.4 verified — October 14, 2026
 

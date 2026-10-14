@@ -2810,3 +2810,19 @@ CAP/WZDx schema bytes, historical patches/spec receipts and presentation documen
 The first temporary-index check stopped before creating any commit. Preserve those
 evidence hashes; scope maintained-code/docs whitespace checks around vendored schemas
 and record the evidence-only diagnostics rather than rewriting frozen content.
+
+GitHub sync completion: automatic review initially rejected the push because trusted
+user content had not explicitly named this destination for sensitive raw/database
+payload. User then explicitly answered "Approve this repository and full project
+payload" for all591 files and future checkpoints in this private repository. The
+approved retry succeeded. GitHub API independently confirms commit
+5cd22cb0ac37e7ad78a59778a8c5f475b6abf63b and tree
+c0eaa4f5a905ea67c4d2e774e4955d991cbe61c4, preserving both prior histories.
+All590 inventoried file SHA256 values match local bytes and committed Git blobs;
+591files includes inventory itself. Main tracks origin/main. GitHub accepted large
+registry files (51.15/89.86 MiB) with warnings; check growth on future saves rather
+than silently dropping evidence. No unexplained missing file or force-push.
+Saved result/approval/check receipt and aligned current state/persistence procedure
+in a follow-up documentation checkpoint. No further tests needed for those records.
+Next: use this GitHub checkpoint policy after meaningful tests/substeps; resume2.5
+only within approved capture windows and existing research gates.

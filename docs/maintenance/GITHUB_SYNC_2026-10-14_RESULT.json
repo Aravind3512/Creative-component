@@ -1,0 +1,39 @@
+{
+  "version": "github-checkpoint-verification-v1",
+  "verified_at_utc": "2026-10-14T06:13:51.934524+00:00",
+  "status": "UPLOADED_AND_API_VERIFIED",
+  "repository": "https://github.com/Aravind3512/Creative-component",
+  "visibility": "private",
+  "branch": "main",
+  "commit": "5cd22cb0ac37e7ad78a59778a8c5f475b6abf63b",
+  "tree": "c0eaa4f5a905ea67c4d2e774e4955d991cbe61c4",
+  "parents": [
+    "e6b95a46e0884f47d9b24b02ce7310c4cf337ca5",
+    "5b5db3b8db26ad53681c4437cbe8882763ee612a"
+  ],
+  "committed_files": 591,
+  "inventoried_content_hashes_verified": 590,
+  "inventory": "docs/maintenance/GITHUB_SYNC_2026-10-14_INVENTORY.json",
+  "inventory_scope": "Exact initial checkpoint snapshot, excluding its own self-reference; later receipt/context changes are subsequent commits",
+  "approval": {
+    "question_item_id": "[\"request_user_input_async\",\"call_1cbe73ef23b3443389f3f83e0f22b2a0\",0]",
+    "answer": "Approve this repository and full project payload",
+    "scope": "Full 591-file payload approximately357 MB uncompressed, including raw captures, registries, reports and database backups, to this private repository; future step/sub-step checkpoints there"
+  },
+  "initial_push_review": "Rejected for missing explicit destination/payload authorization; human approval obtained before retry",
+  "checks": {
+    "restored_helper_pytest": "7 passed in0.42s",
+    "restored_helper_ruff": "PASS",
+    "restored_helper_strict_mypy": "PASS one source file",
+    "maintained_code_docs_diff": "PASS; vendored schemas excluded and evidence whitespace preserved",
+    "application_full_suite": "Prior611 pass remains historical; no application code changed for sync",
+    "automation_prompt_matches_repository": true,
+    "all_590_local_content_hashes_match_inventory_and_committed_blobs": true,
+    "github_api_commit_and_tree_match": true
+  },
+  "large_file_warnings": [
+    "outputs/group_registry_v1/legacy_exposure_events.jsonl (51.15 MiB)",
+    "data/collection_registry_v1/events.jsonl (89.86 MiB)"
+  ],
+  "limits": "No credentials/runtime/caches uploaded. Large files accepted; monitor growth before next checkpoint and do not silently omit evidence. No live capture/model call, source semantic inspection or Step3\u20134 work."
+}
