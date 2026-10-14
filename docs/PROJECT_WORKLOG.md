@@ -32,7 +32,7 @@ numbered gate; any live capture remains bounded by an additive collection card.
 | 2.2 | Pin collection/capture/split contracts and implement offline-tested capture-only boundary | verified; v2 compression correction verified | October 13 closure below: disabled hashed card/schema/manifest and separate worker, 20 focused checks, 300 full combined tests, Ruff/strict Mypy 29 files, exact frozen reproduction, preservation and active schedule parity. No live capture or split assignment. |
 | 2.3 | Source-aware decoding and policy-eligible revision candidates | verified | October 13 offline policy gate closure: ten modules/190 focused boundaries, full 490 tests, Ruff/Mypy 40 files, official schema/package verification and preserved freezes. Real quotas/reservation/semantic truth not inferred; live context gaps retained. |
 | 2.4 | Conservative grouping, exposure registry and fresh reservation | verified | October 14 actual first intake gate: four bounded captures, complete metadata/exposure screening, 40 assignments/24 reserved WZDx candidate components, zero prohibited overlap or semantic delivery; shared-parent denial passes. outputs/step2_4_closure_v1/. Quota contributions remain zero; source exclusions retained. October14 registry race correction: outputs/registry_race_fix_v1/, three regressions/full621 tests; original single-writer evidence retained. |
-| 2.5 | Bounded live collection toward per-source targets | in progress | V2 bounded-decode/eof correction verified. Approved NWS run consumed:64 requests, all HTTP200,279,527 transport/decoded bytes, plan exhausted; 64/64structural bindings pass;324 capture files hash-unchanged. Closed conservative NWS cohort import verified offline; current v2 import card prepared, waits for00:00UTC window close. No readiness promotion or quota credit. |
+| 2.5 | Bounded live collection toward per-source targets | in progress | V2 bounded-decode/eof correction verified. Approved NWS run consumed:64 requests, all HTTP200,279,527 transport/decoded bytes, plan exhausted; 64/64structural bindings pass;324 capture files hash-unchanged. Later four-root intake verified;677tests and lossless ledger restore pass. WZDx inventory:4local pairs,1current group-bound pair/1reserved contributing group,0dev/0sequences; all quotas incomplete. Current NWS v3 card waits00:00UTC; old cards stale. |
 | 2.6 | Blinded silver references | pending | Two separate source-only passes, retained disagreements/failures, eligible references/exclusions and reserved-access prerequisite freeze; unresolved cross-stage dependencies block advancement. |
 | 2.7 | Freeze benchmark release and independently close Step 2 | pending | All four coverage targets, immutable manifests/labels/exposure accounting, reproduction, independent closure evidence and completed automation deletion. |
 
@@ -3293,3 +3293,47 @@ folder remains absent. Step2.5 IN PROGRESS; next save/verify the complete lossle
 checkpoint, then bound pair-inventory work or the NWS import when its window closes.
 Do not equate assigned groups with quota-contributing pairs/sequences or bypass
 quarantine, source context, reserved-reference method freeze or Steps3–4 limits.
+
+Checkpointba38c79969151a340d5838f2b16064dbf11c8c3e pushed; GitHub API verified
+tree7ec8f125f76da38fadd9bb861da32b4e50b35452. All logical ledger bytes and later
+cohort evidence saved in the documented lossless representation. Receipt:
+outputs/registry_snapshot_v1/github_checkpoint.json.
+
+## October14,2026 — Step2.5 first real WZDx pair with complete current group binding
+
+Used existing build_policy_inventory on the two retained actual WZDx observations;
+no new network or production code change. Typed config/SQLite receipt binding and
+transport hashes plus current bounded redecoding establish both byte inputs. Source
+contexts are rebuilt from receipts/config rather than accepted caller assertions.
+Programmatic source-clock/content/namespace/schema/adjacency checks only; no source
+meaning displayed to human/model and no label/claim execution. Sealed full report:
+outputs/real_wzdx_pair_audit_v1/source_policy_inventory_sealed.json.
+
+Actual result:682repeats,13clock-only observations,312tied-clock conflicts and4local
+policy-eligible changed-observation pairs. Raw differences or clocks do not count as
+revision evidence by themselves. Original capture-derived IDs join those endpoints
+to the current externally pinned complete registry index. Exact body/path/native
+identity/publisher/stream/spec, real-capture origin, structural exposure/readiness,
+same current component and duplicate pair-ID checks pass. Three candidates are in
+quarantined components and remain excluded; one passes in one reserved component.
+No discretionary split repair or force-counting. Full saved inventory reproduces
+exactly in memory from the receipt-bound bytes; raw data and reports untouched.
+
+Current WZDx contribution:1group-bound real pair,0development contributing groups,
+1reserved contributing group,0three-version sequences. Source targets short by
+49pairs,10devgroups,9reservedgroups,3sequences. Two retained observations cannot
+produce a third real version. Other source targets, global cross-source equivalence
+and independent Step2closure are not established; no semantic accuracy or silver/
+human-gold claim. Earlier local-only summary credited0before group checking and is
+retained as historical. All current pins/counts/exclusions in coverage_checkpoint.json
+and group_gate_audit.json. Step2.5 remains IN PROGRESS.
+
+New checks: receipt/config/wire/hash/bounded decode, full index/version equality,
+source-policy engine, exact endpoint/group/exposure joins, unique pair IDs, final
+registry CAS and in-memory saved-result reproduction. No code changed; historical
+677tests/Ruff/Mypy/frozenpilot results were not rerun merely for a data checkpoint.
+Only structural ACCESS logs appended to the active ledger; snapshot exact latest
+bytes before saving GitHub. Next independent work: reusable bound pair/sequence
+coverage ledger or next explicit collection window; current NWS v3 import still
+waits00:00UTC, then use its read-only verification. Do not use stale v1/v2 cards,
+refetch consumed endpoints, relax source clocks/quarantine or cross Steps3–4.

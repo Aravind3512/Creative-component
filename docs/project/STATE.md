@@ -47,6 +47,25 @@ Receipt: docs/maintenance/GITHUB_SYNC_2026-10-14_RESULT.json. Its inventory desc
 that exact checkpoint; later receipt/context edits are subsequent commits. GitHub
 accepted two large registry files with warnings; check growth before future saves.
 
+## Latest2.5 evidence — first group-bound real WZDx pair
+
+Existing source-policy inventory on the two retained WZDx captures found4eligible
+local changed-observation pairs,682repeats,13clock-only cases and312tied-clock
+conflicts. Both captures/transport redecoding are bound; full report reproduces in
+memory. Current complete index/identity/exposure/group checks admit1pair in1reserved
+component;3local candidates remain quarantined. No balancing/readiness promotion,
+semantic/model/claim call or new HTTP request. Evidence:
+outputs/real_wzdx_pair_audit_v1/{coverage_checkpoint,group_gate_audit,summary}.json;
+source_policy_inventory_sealed.json remains sealed from semantic/model inspection.
+WZDx current contribution:1pair,0development groups,1reserved group,0sequences.
+Shortfalls:49pairs,10dev,9reserved,3sequences. Other sources have no credited accepted
+pair inventory; global equivalence/closure and reserved-reference freeze stay open.
+No production code changed; prior677tests are historical, not rerun for this data-only
+checkpoint. New actual checks: receipt/transport/hash binding, complete current index,
+strict endpoint identity/group joins, duplicate/exposure/CAS, exact report reproduction.
+Active ledger gained structural access logs only; refresh lossless snapshot before
+GitHub checkpoint. Current NWS v3 card/code/index unchanged, not before00:00UTC.
+
 ## Latest2.5 checkpoint — later cohort imported; lossless oversized-ledger storage
 
 Actual seq3-intake-20261014T223936Z imported all4captures after22:44:36UTC:1,946new

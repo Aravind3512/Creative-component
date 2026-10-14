@@ -1,0 +1,38 @@
+{
+  "status": "CURRENT_CAPTURE_AND_GROUP_BOUND_WZDX_COVERAGE_CHECKPOINT",
+  "scope": "Two retained fresh WZDx root observations; current complete registered metadata, source policy and component gate; no semantic accuracy/reference claim",
+  "source": "WZDX",
+  "local_policy_eligible_pairs": 4,
+  "eligible_current_group_bound_pairs": 1,
+  "quarantined_local_pairs": 3,
+  "development_contributing_groups": 0,
+  "reserved_contributing_groups": 1,
+  "qualifying_three_version_sequences": 0,
+  "targets": {
+    "pairs": 50,
+    "development_groups": 10,
+    "reserved_groups": 10,
+    "sequences": 3
+  },
+  "shortfalls": {
+    "pairs": 49,
+    "development_groups": 10,
+    "reserved_groups": 9,
+    "sequences": 3
+  },
+  "distinct_confirmed_current_pair_ids": 1,
+  "global_cross_source_equivalence_audit": "NOT_COMPLETE; do not sum source columns as independent trials",
+  "registered_index": {
+    "path": "outputs/membership_runs/seq3-intake-20261014T223936Z/metadata_index.jsonl",
+    "sha256": "319f997eea25d3f769e4345c2f4204d11529aa135447fa0edbf0cc2934103786"
+  },
+  "registry_audit_snapshot_sha256": "b41dd3a57b131021b2daf56214d0586b8fab527924a793934196e327e0f8ea6f",
+  "proofs": {
+    "source_policy_inventory_sealed.json": "d84c2ebb7a59d2e8eda69d33f44a93c1aa6e39ae39e496e545703ae9ad02b2c6",
+    "summary.json": "734f68b8e1e2706a9780376385ebd511223d8ebfab18c91630591eabba7be4da",
+    "group_gate_audit.json": "378103587561229a4a58526e5b87bd24e8d3a8353a167ba1c2bfba1ce8ca711c",
+    "reproduction_checks.json": "b60d6dd6743be94ffdf17d1772ee7d5accc4ee6f202c3e476acecf08ed8cb930"
+  },
+  "reference_gate": "No silver labels produced; reserved method/input-transform freeze still required",
+  "new_network_model_or_claim_calls": 0
+}

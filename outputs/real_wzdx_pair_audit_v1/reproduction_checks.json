@@ -1,0 +1,10 @@
+{
+  "saved_inventory_equal_in_memory": true,
+  "receipt_contexts_rebuilt_from_actual_capture_config_and_receipts": true,
+  "capture_count": 2,
+  "source_policy_eligible_local_pairs": 4,
+  "source_report_sha256": "d84c2ebb7a59d2e8eda69d33f44a93c1aa6e39ae39e496e545703ae9ad02b2c6",
+  "group_gate_report_sha256": "378103587561229a4a58526e5b87bd24e8d3a8353a167ba1c2bfba1ce8ca711c",
+  "source_or_report_overwrite": false,
+  "no_live_or_model_calls": true
+}
