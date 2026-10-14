@@ -32,7 +32,7 @@ numbered gate; any live capture remains bounded by an additive collection card.
 | 2.2 | Pin collection/capture/split contracts and implement offline-tested capture-only boundary | verified; v2 compression correction verified | October 13 closure below: disabled hashed card/schema/manifest and separate worker, 20 focused checks, 300 full combined tests, Ruff/strict Mypy 29 files, exact frozen reproduction, preservation and active schedule parity. No live capture or split assignment. |
 | 2.3 | Source-aware decoding and policy-eligible revision candidates | verified | October 13 offline policy gate closure: ten modules/190 focused boundaries, full 490 tests, Ruff/Mypy 40 files, official schema/package verification and preserved freezes. Real quotas/reservation/semantic truth not inferred; live context gaps retained. |
 | 2.4 | Conservative grouping, exposure registry and fresh reservation | verified | October 14 actual first intake gate: four bounded captures, complete metadata/exposure screening, 40 assignments/24 reserved WZDx candidate components, zero prohibited overlap or semantic delivery; shared-parent denial passes. outputs/step2_4_closure_v1/. Quota contributions remain zero; source exclusions retained. October14 registry race correction: outputs/registry_race_fix_v1/, three regressions/full621 tests; original single-writer evidence retained. |
-| 2.5 | Bounded live collection toward per-source targets | in progress | V2 bounded-decode/eof correction verified; current additive cards required. Replacement NWS body card explicitly approved for October14 20:00–October15 00:00UTC, one bounded run; no request yet. Typed body receipt reader verified offline; next actual bounded capture/binding, attachment intake and genuine quota evidence. |
+| 2.5 | Bounded live collection toward per-source targets | in progress | V2 bounded-decode/eof correction verified. Approved NWS run consumed:64 requests, all HTTP200,279,527 transport/decoded bytes, plan exhausted; 64/64structural bindings pass;324 capture files hash-unchanged. Next explicit attachment intake and genuine quota evidence. No quota credit. |
 | 2.6 | Blinded silver references | pending | Two separate source-only passes, retained disagreements/failures, eligible references/exclusions and reserved-access prerequisite freeze; unresolved cross-stage dependencies block advancement. |
 | 2.7 | Freeze benchmark release and independently close Step 2 | pending | All four coverage targets, immutable manifests/labels/exposure accounting, reproduction, independent closure evidence and completed automation deletion. |
 
@@ -3029,3 +3029,40 @@ source-policy/attachment work. At the offline checkpoint the window has not open
 no body store exists and no requests have executed. The existing five-hour schedule
 remains active; do not duplicate jobs or extend the window. Save this milestone to
 the approved GitHub repository.
+
+## October14,2026 — Step2.5 approved NWS capture consumed and structurally verified
+
+Goal: execute the explicitly approved replacement NWS card once within its window,
+retaining evidence before any policy/grouping/semantic progression. Checkout main
+started clean at373751a5f79d22489c60306910d70d70e46cf09d. At21:45UTC verified
+approval/manifest/implementation and all22dependency hashes, fresh store absent.
+Single bounded run returned64/64HTTP200 and CAPTURED,279,527transport and decoded
+bytes charged separately, PLAN_EXHAUSTED,zero model calls/claims. No retries.
+
+Changed evidence: data/nws_body_v2/seq3-nws-cap-renewal-20261014-v2/ retains324files
+including original transport/raw bodies, per-attempt pending/results and controller
+receipts. outputs/nws_body_capture_v2/run_verification/ retains execution checks,
+all file hashes, per-body structural proof diagnostics and ledger preservation.
+All64typed bindings capture_usable;zero binding exceptions/issues. Original capture
+file hashes unchanged after binding. Ledger original prefix unchanged, 192 ACCESS-only
+events appended; no version/assignment events. Final ledger96,300,796bytes, below
+GitHub100MiB per-blob limit. Shared state/tracker updated; approval artifacts retained
+unchanged with their historical APPROVED_NOT_EXECUTED status. The actual run consumed
+the approval: never dispatch another run under it.
+
+Challenge: repeated registry replay for each body took about13minutes, much slower
+than capture. Let existing verification finish without retry/parallel jobs. Capture
+window/resource limits apply to the completed network run; verification was offline.
+Current checks: pins,64typed bindings,324file hashes, append-only ACCESS event audit
+and maintained-document diff checks. No production code changed; historical647tests,
+Ruff and strictMypy53files were not rerun merely to save captured evidence.
+
+Step2.5 IN PROGRESS. Receipt usability is not CAP eligibility, authentic lineage,
+complete-feed assurance or semantic correctness. No source meaning inspected and no
+quota credit; bodies require explicit non-version attachment handling and conservative
+old/new mirror/exposure screening before intake. All source quotas remain unmet;
+reserved-reference freeze dependency remains preserved. Next immediate action:
+implement bounded attachment intake without converting/dropping index stubs or
+bypassing quarantine, then perform applicable code checks. Fetch origin/save/push
+this coherent evidence checkpoint to the authorized private repository; do not
+start Steps3–4 or repeat the consumed run.

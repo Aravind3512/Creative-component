@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+    <identifier>urn:oid:2.49.0.1.840.0.08765b066bea08b7f6da457a865a16f8477513ff.001.1</identifier>
+    <sender>w-nws.webmaster@noaa.gov</sender>
+    <sent>2026-10-13T10:30:00-05:00</sent>
+    <status>Actual</status>
+    <msgType>Alert</msgType>
+    <source>211803 v2.3.0</source>
+    <scope>Public</scope>
+    <code>IPAWSv1.0</code>
+    <info>
+        <language>en-US</language>
+        <category>Met</category>
+        <event>Flood Watch</event>
+        <responseType>Prepare</responseType>
+        <urgency>Future</urgency>
+        <severity>Severe</severity>
+        <certainty>Possible</certainty>
+        <eventCode>
+            <valueName>SAME</valueName>
+            <value>FFA</value>
+        </eventCode>
+        <eventCode>
+            <valueName>NationalWeatherService</valueName>
+            <value>FAA</value>
+        </eventCode>
+        <effective>2026-10-13T10:30:00-05:00</effective>
+        <onset>2026-10-13T19:00:00-05:00</onset>
+        <expires>2026-10-14T03:00:00-05:00</expires>
+        <senderName>NWS Kansas City/Pleasant Hill MO</senderName>
+        <headline>Flood Watch issued October 13 at 10:30AM CDT until October 14 at 10:00AM CDT by NWS Kansas City/Pleasant Hill MO</headline>
+        <description>* WHAT...Flooding caused by excessive rainfall continues to be
+possible.
+
+* WHERE...Portions of Kansas, including the following areas, Johnson
+KS, Leavenworth and Wyandotte and west central Missouri, including
+the following areas, Clay, Jackson and Platte.
+
+* WHEN...From 7 PM CDT this evening through Wednesday morning.
+
+* IMPACTS...Excessive runoff may result in flooding of rivers,
+creeks, streams, and other low-lying and flood-prone locations.
+
+* ADDITIONAL DETAILS...
+- Heavy rainfall possible this evening into Wednesday morning.
+- http://www.weather.gov/safety/flood
+</description>
+        <instruction>You should monitor later forecasts and be alert for possible Flood
+Warnings. Those living in areas prone to flooding should be prepared
+to take action should flooding develop.</instruction>
+        <web>http://www.weather.gov</web>
+        <parameter>
+            <valueName>AWIPSidentifier</valueName>
+            <value>FFAEAX</value>
+        </parameter>
+        <parameter>
+            <valueName>WMOidentifier</valueName>
+            <value>WGUS63 KEAX 131530</value>
+        </parameter>
+        <parameter>
+            <valueName>NWSheadline</valueName>
+            <value>FLOOD WATCH IN EFFECT FROM 7 PM CDT THIS EVENING THROUGH WEDNESDAY MORNING</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>EAS</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>NWEM</value>
+        </parameter>
+        <parameter>
+            <valueName>EAS-ORG</valueName>
+            <value>WXR</value>
+        </parameter>
+        <parameter>
+            <valueName>VTEC</valueName>
+            <value>/O.EXA.KEAX.FA.A.0018.261014T0000Z-261014T1500Z/</value>
+        </parameter>
+        <parameter>
+            <valueName>eventEndingTime</valueName>
+            <value>2026-10-14T10:00:00-05:00</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>CMAS</value>
+        </parameter>
+        <area>
+            <areaDesc>Leavenworth; Wyandotte; Johnson; Platte; Clay; Jackson</areaDesc>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>020103</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>020209</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>020091</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>029165</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>029047</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>029095</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>KSZ103</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>KSZ104</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>KSZ105</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>MOZ028</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>MOZ029</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>MOZ037</value>
+            </geocode>
+        </area>
+    </info>
+</alert>

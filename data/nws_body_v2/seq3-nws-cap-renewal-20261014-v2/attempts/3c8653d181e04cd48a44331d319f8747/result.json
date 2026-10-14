@@ -1,0 +1,31 @@
+{
+  "id": "3c8653d181e04cd48a44331d319f8747",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.062920a737f1339d13ad28a126651570ad2d8b06.017.1",
+  "provenance": [
+    "/features/159/id"
+  ],
+  "started_at": "2026-10-14T21:46:07.760863+00:00",
+  "card_sha256": "1358d3f0ccf7166cff8191b50e66f0430b58afc492b89d35136de09ab849ff20",
+  "parent_index_sha256": "23803af35ff7b0871d3a6de8cdd42b34bd0614266dd53a49bb89f4140540edaf",
+  "transport_reserved_bytes": 5000000,
+  "status": "CAPTURED",
+  "finished_at": "2026-10-14T21:46:07.954673+00:00",
+  "http_status": 200,
+  "response_headers": {
+    "content-type": "application/cap+xml",
+    "date": "Wed, 14 Oct 2026 21:46:07 GMT"
+  },
+  "transport_path": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/nws_body_v2/seq3-nws-cap-renewal-20261014-v2/attempts/3c8653d181e04cd48a44331d319f8747/partial.transport",
+  "transport_sha256": "76c4654dc2f8f593d86080aa9fa7b51310d7d22c3f082ea5f4c9b25f6f36721d",
+  "transport_bytes": 3403,
+  "transport_stream_exhausted": true,
+  "transport_charged_bytes": 3403,
+  "raw_path": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/nws_body_v2/seq3-nws-cap-renewal-20261014-v2/raw/76c4654dc2f8f593d86080aa9fa7b51310d7d22c3f082ea5f4c9b25f6f36721d",
+  "sha256": "76c4654dc2f8f593d86080aa9fa7b51310d7d22c3f082ea5f4c9b25f6f36721d",
+  "decoded_bytes": 3403,
+  "decoded_charge_total": 27256,
+  "error": null,
+  "capture_completeness": "UNKNOWN",
+  "decoding": "NOT_PARSED_AS_CAP",
+  "benchmark_eligibility": "NOT_ASSESSED"
+}

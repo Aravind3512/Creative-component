@@ -59,10 +59,17 @@ outputs/nws_body_binding_v1/. Full647 tests(17.17s), focused13, Ruff, strict Myp
 files, frozen pilot and saved reproduction pass. No fresh actual body read, live
 request, model call or production registry mutation; no Astra review of this module.
 
-Approved NWS run below remains unexecuted until20:00UTC. Its card/manifest/dependency
-pins were rechecked unchanged after adding the separate reader. Next: execute the
-one bounded run inside its window, preserve its raw receipts and then apply typed
-structural binding; retain genuine failures/shortfalls and unresolved grouping gates.
+The approved NWS run executed once October14 inside its20:00–00:00UTC window:
+64 requests, all HTTP200/CAPTURED,279,527 transport and decoded bytes, plan exhausted,
+zero model calls/claim changes. All22 manifest dependency pins and implementation
+hash match. Raw bodies/transport/errors retained under data/nws_body_v2/
+seq3-nws-cap-renewal-20261014-v2. This single-use approval is consumed; never repeat.
+Structural binding completed:64/64capture_usable,zero binding exceptions/issues;
+all324 capture files hash-unchanged. Ledger original prefix unchanged;192 ACCESS-only
+appends, no VERSION/ASSIGN events. Evidence: outputs/nws_body_capture_v2/run_verification/.
+No semantic inspection or benchmark credit. Next explicit non-version attachment
+intake design and conservative grouping/exposure checks without bypassing quarantine.
+No code changes or repeat full test run for this data-only checkpoint.
 
 ## Current continuation — October14 — compression boundary corrected
 
@@ -85,11 +92,10 @@ Replacement NWS run explicitly approved: outputs/nws_body_capture_v2/
 nws_body_card_approved.json, SHA1358d3f0ccf7166cff8191b50e66f0430b58afc492b89d35136de09ab849ff20.
 Window October14 20:00–October15 00:00UTC (October14 3–7pm Chicago), one run,64GETs,
 5MB/response,64MB per transport/decoded charge layer,180s wall, no retries/credentials.
-Same prior URI/provenance selection; original expired cards remain unchanged. Status
-APPROVED_NOT_EXECUTED at this checkpoint; zero body requests. Store:
-data/nws_body_v2/seq3-nws-cap-renewal-20261014-v2 (must be absent before execution).
-Recheck all pins and actual UTC window, then execute once when actionable. If the
-window expires, retain that outcome rather than extending it invisibly.
+Same prior URI/provenance selection; original expired cards remain unchanged. Historical approval status was APPROVED_NOT_EXECUTED. The one run is now consumed
+as recorded above. Store:
+data/nws_body_v2/seq3-nws-cap-renewal-20261014-v2 (now contains the completed retained run).
+Do not dispatch another run under this card; retain this evidence unchanged.
 
 ## Latest correction — October14 — registry race fixed offline
 

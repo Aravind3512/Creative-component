@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+    <identifier>urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.003.2</identifier>
+    <sender>w-nws.webmaster@noaa.gov</sender>
+    <sent>2026-10-13T17:44:00-08:00</sent>
+    <status>Actual</status>
+    <msgType>Update</msgType>
+    <source>211803 v2.3.0</source>
+    <scope>Public</scope>
+    <code>IPAWSv1.0</code>
+    <references>w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.002.3,2026-10-13T15:09:00-08:00</references>
+    <info>
+        <language>en-US</language>
+        <category>Met</category>
+        <event>Storm Warning</event>
+        <responseType>Avoid</responseType>
+        <urgency>Immediate</urgency>
+        <severity>Severe</severity>
+        <certainty>Observed</certainty>
+        <eventCode>
+            <valueName>SAME</valueName>
+            <value>NWS</value>
+        </eventCode>
+        <eventCode>
+            <valueName>NationalWeatherService</valueName>
+            <value>SRW</value>
+        </eventCode>
+        <effective>2026-10-13T17:44:00-08:00</effective>
+        <onset>2026-10-15T04:00:00-08:00</onset>
+        <expires>2026-10-14T01:45:00-08:00</expires>
+        <senderName>NWS Juneau AK</senderName>
+        <headline>Storm Warning issued October 13 at 5:44PM AKDT until October 15 at 10:00AM AKDT by NWS Juneau AK</headline>
+        <description>* WHAT...For the first Gale Warning, east winds 35 to 45 kt with
+gusts up to 50 kt and seas 10 to 15 ft expected. For the Storm
+Warning, east winds 40 to 50 kt with gusts up to 55 kt and
+seas 16 to 21 ft expected. For the second Gale Warning,
+southeast winds 30 to 40 kt with gusts up to 45 kt and seas 15
+to 20 ft expected. For the Small Craft Advisory, south winds
+25 to 35 kt and seas 11 to 16 ft expected.
+
+* WHERE...Cape Spencer to Cape Fairweather from 15 to 85 NM.
+
+* WHEN...For the first Gale Warning, from 7 PM Wednesday to 4 AM
+AKDT Thursday. For the Storm Warning, from 4 AM to 10 AM AKDT
+Thursday. For the second Gale Warning, from 10 AM to 4 PM AKDT
+Thursday. For the Small Craft Advisory, from 4 PM Thursday to
+4 AM AKDT Friday.
+
+* IMPACTS...Storm force winds and hazardous seas will capsize or
+damage vessels and reduce visibility.
+</description>
+        <instruction>Mariners should remain in port, alter course, and/or secure the
+vessel for severe conditions.</instruction>
+        <web>http://www.weather.gov</web>
+        <parameter>
+            <valueName>AWIPSidentifier</valueName>
+            <value>MWWAJK</value>
+        </parameter>
+        <parameter>
+            <valueName>WMOidentifier</valueName>
+            <value>WHAK77 PAJK 140144</value>
+        </parameter>
+        <parameter>
+            <valueName>NWSheadline</valueName>
+            <value>GALE WARNING REMAINS IN EFFECT FROM 7 PM WEDNESDAY TO 4 AM AKDT THURSDAY... ...STORM WARNING REMAINS IN EFFECT FROM 4 AM TO 10 AM AKDT THURSDAY... ...GALE WARNING REMAINS IN EFFECT FROM 10 AM TO 4 PM AKDT THURSDAY... ...SMALL CRAFT ADVISORY REMAINS IN EFFECT FROM 4 PM THURSDAY TO 4 AM AKDT FRIDAY</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>EAS</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>NWEM</value>
+        </parameter>
+        <parameter>
+            <valueName>VTEC</valueName>
+            <value>/O.CON.PAJK.SR.W.0015.261015T1200Z-261015T1800Z/</value>
+        </parameter>
+        <parameter>
+            <valueName>eventEndingTime</valueName>
+            <value>2026-10-15T10:00:00-08:00</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>CMAS</value>
+        </parameter>
+        <area>
+            <areaDesc>Cape Spencer to Cape Fairweather from 15 to 85 NM</areaDesc>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>058664</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>PKZ664</value>
+            </geocode>
+        </area>
+    </info>
+</alert>

@@ -1,0 +1,12 @@
+{
+  "baseline_prefix_unchanged": true,
+  "baseline_sha256": "649a16ba233192c3ad41fa91176886ef97d8fa1d04cb9d3f0ab8251df199f918",
+  "current_sha256": "75a5dc9b0227c45907c5072c432d97c505ecee7ad9fd275f3763a94a0b3af304",
+  "appended_events": 192,
+  "appended_event_kinds": {
+    "ACCESS": 192
+  },
+  "ledger_bytes": 96300796,
+  "below_github_100MiB": true,
+  "no_version_or_assignment_events": true
+}

@@ -1,0 +1,14 @@
+{
+  "card_sha256": "1358d3f0ccf7166cff8191b50e66f0430b58afc492b89d35136de09ab849ff20",
+  "started_at": "2026-10-14T21:46:06.130588+00:00",
+  "status": "PENDING_CAPTURE_ONLY",
+  "exposure": "STRUCTURAL_METADATA_ONLY",
+  "actor": "SEQ3",
+  "role": "nws_body_capture_controller",
+  "session": "seq3-nws-cap-renewal-20261014-v2",
+  "purpose": "Replay only advertised URI metadata; no source meaning or CAP parsing",
+  "material_paths_hashes": {
+    "data/collection_v1/seq3-intake-20261014T051154Z/config.json": "1ef4d4a2e8ec262744ec603f7df7be5b6dd085ea36559556a6efde77a6719fac",
+    "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/collection_v1/seq3-intake-20261014T051154Z/raw/23803af35ff7b0871d3a6de8cdd42b34bd0614266dd53a49bb89f4140540edaf": "23803af35ff7b0871d3a6de8cdd42b34bd0614266dd53a49bb89f4140540edaf"
+  }
+}

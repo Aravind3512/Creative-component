@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+    <identifier>urn:oid:2.49.0.1.840.0.09ecfd3d1219bbd797ed42b2beb017676c16b464.001.1</identifier>
+    <sender>w-nws.webmaster@noaa.gov</sender>
+    <sent>2026-10-12T21:59:00-06:00</sent>
+    <status>Actual</status>
+    <msgType>Update</msgType>
+    <source>211803 v2.3.0</source>
+    <scope>Public</scope>
+    <code>IPAWSv1.0</code>
+    <references>w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.ba6f6430767f1a61105fb257d574433839be8fde.002.1,2026-10-12T13:51:00-06:00</references>
+    <info>
+        <language>en-US</language>
+        <category>Met</category>
+        <event>Winter Weather Advisory</event>
+        <responseType>Execute</responseType>
+        <urgency>Expected</urgency>
+        <severity>Moderate</severity>
+        <certainty>Likely</certainty>
+        <eventCode>
+            <valueName>SAME</valueName>
+            <value>NWS</value>
+        </eventCode>
+        <eventCode>
+            <valueName>NationalWeatherService</valueName>
+            <value>WWY</value>
+        </eventCode>
+        <effective>2026-10-12T21:59:00-06:00</effective>
+        <onset>2026-10-12T21:59:00-06:00</onset>
+        <expires>2026-10-13T15:00:00-06:00</expires>
+        <senderName>NWS Salt Lake City UT</senderName>
+        <headline>Winter Weather Advisory issued October 12 at 9:59PM MDT until October 14 at 6:00AM MDT by NWS Salt Lake City UT</headline>
+        <description>* WHAT...Snow expected, particularly for elevations above 8,500ft.
+Total snow accumulations of 3 to 6 inches in upper Little and Big
+Cottonwood, with higher amounts expected for elevations above
+9,000ft.
+
+* WHERE...Wasatch Mountains South of I-80.
+
+* WHEN...Until 6 AM MDT Wednesday.
+
+* IMPACTS...Winter driving conditions are expected.
+
+* ADDITIONAL DETAILS...Early season snowfall on roadways may pose a
+significant risk to under-prepared travelers. While minor snow
+accumulations are expected for upper Little and Big Cottonwood
+Canyon, Guardsman Pass will likely see higher snowfall potential.
+If traveling along this route, be prepared for winter driving
+conditions.
+</description>
+        <instruction>Slow down and use caution while traveling. For winter road conditions
+from the Utah Department of Transportation, visit
+http://www.udottraffic.utah.gov.
+
+For graphical depictions of the snowfall forecast, including Official
+NWS Forecast, High End Amount, and Low End Amount, visit
+weather.gov/slc/winter.</instruction>
+        <web>http://www.weather.gov</web>
+        <parameter>
+            <valueName>AWIPSidentifier</valueName>
+            <value>WSWSLC</value>
+        </parameter>
+        <parameter>
+            <valueName>WMOidentifier</valueName>
+            <value>WWUS45 KSLC 130359</value>
+        </parameter>
+        <parameter>
+            <valueName>NWSheadline</valueName>
+            <value>WINTER WEATHER ADVISORY NOW IN EFFECT UNTIL 6 AM MDT WEDNESDAY</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>EAS</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>NWEM</value>
+        </parameter>
+        <parameter>
+            <valueName>VTEC</valueName>
+            <value>/O.EXT.KSLC.WW.Y.0014.261013T0359Z-261014T1200Z/</value>
+        </parameter>
+        <parameter>
+            <valueName>eventEndingTime</valueName>
+            <value>2026-10-14T06:00:00-06:00</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>CMAS</value>
+        </parameter>
+        <area>
+            <areaDesc>Wasatch Mountains South of I-80</areaDesc>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>049023</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>049035</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>049043</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>049049</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>049051</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>UTZ111</value>
+            </geocode>
+        </area>
+    </info>
+</alert>
