@@ -2826,3 +2826,71 @@ Saved result/approval/check receipt and aligned current state/persistence proced
 in a follow-up documentation checkpoint. No further tests needed for those records.
 Next: use this GitHub checkpoint policy after meaningful tests/substeps; resume2.5
 only within approved capture windows and existing research gates.
+
+
+## October 14, 2026 — Step2.5 formal Astra Medium code review, initial evidence
+
+User requested formal quality/bug/misconception review using Astra Medium. Dispatched
+independent gpt-6-astra medium agent /root/astra_formal_review with no inherited chat
+history, explicit repository review packet and review-only artifact write scope.
+Saved request and dispatch evidence under outputs/code_review_20261014/. No live
+feeds, runtime model calls, reference labels or source semantic inspection.
+
+Fresh baseline on snapshot f2e0955: full618 tests passed in18.99s (including7 restored
+helper tests and existing AppTests), Ruff no-cache, strict Mypy51files, pip check,
+frozen pilot pass. Commands/logs/durations saved. Saved packet, replay and legacy CAP
+report reproduce through in-memory builders without overwriting saved reports.
+
+Astra found and reproduced a P1 race in membership.py: completeness screening is
+followed by separately locked structural logging, and only then is the registry
+digest pinned for ingest. A legitimate second writer between those points is taken
+as the accepted head despite never being in screened metadata. Parent independently
+ran the synthetic deterministic interleaving: membership commits one new assignment,
+fresh component reserved, byte-identical exposed clone separate development, and
+next metadata index fails exact registry coverage. Evidence script and parent log
+retained; actual corpus untouched. This invalidates a general concurrency-safety
+claim, not evidence of an actual existing contamination event.
+
+Current status: formal review IN PROGRESS, implementation not edited. Existing2.4
+historical single-writer closure preserved, but membership/reservation progression
+requires race remediation and focused verification. Next finish/validate independent
+review, publish findings with severity and precise triggers, then GitHub checkpoint.
+
+
+## October 14, 2026 — Step2.5 formal Astra Medium review complete; three defects open
+
+Astra initially hit its usage limit before writing the final report. Preserved its
+three raw finding messages, termination and original repro sources before formatting
+only the review scripts. A later run after the stated reset resumed the same Astra
+Medium reviewer once; it completed a bounded report and hash-bound completion
+receipt. Report: outputs/code_review_20261014/ASTRA_REVIEW.md; dispatch, raw returns,
+ASTRA_COMPLETION.json and VERIFICATION.json retain model/settings and actual scope.
+No replacement-model formal review was claimed.
+
+Confirmed findings: P1 membership late registry digest pin allows a second writer
+to bypass complete old/new mirror screening; P1 worker/shared HTTP decoding expands
+compressed responses before enforcing retained-byte limits; P2 incomplete gzip
+representations can be CAPTURED and receipt-bound as usable. The parent independently
+reproduced the race and both compression defects with synthetic temporary fixtures.
+A1972-byte gzip stream returned2000000 decoded bytes before a100-byte worker bound;
+the oversized attempt eventually failed but transient memory was already allocated.
+A missing eight-byte gzip trailer was accepted as CAPTURED/usable with no issues.
+No actual out-of-memory attempt or existing-source contamination was tested/claimed.
+
+Actual checks remain618 full tests in18.99s, strict Mypy51files, Ruff, pip check,
+frozen pilot and in-memory packet/replay/legacy CAP reproduction pass. After saving
+and formatting both review repro scripts, parent reruns reproduced all three defects
+and whole-repository Ruff passed. No implementation changed, so no duplicate full
+suite. Existing AppTests included; no UI change/live browser/new install/platform
+coverage. Report distinguishes broad code reading from detailed high-risk inspection
+and acknowledges nonexhaustive coverage. IPAWS semantic context and later source-only
+reference freezes remain known dependencies, not silently relaxed acceptance gates.
+
+State: formal review COMPLETE with OPEN DEFECTS; this is not a clean quality verdict.
+Keep four-root live collection and membership/reservation progression on remediation
+hold. Preserve historical2.4 single-writer evidence and original capture/protocol
+hashes; no retrospective classification change. No live request/model reference/
+claim execution, frozen edit or fix included. Next immediate action: versioned
+corrections for registry state consistency, bounded decoding and compressed eof,
+then focused regressions/full required checks/preservation before resuming those
+paths. Save all review artifacts and canonical records to the approved GitHub repo.

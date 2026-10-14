@@ -1,0 +1,10 @@
+{
+  "compressed_input_bytes": 1972,
+  "configured_decoded_response_limit": 100,
+  "largest_decoder_allocation_observed": 2000000,
+  "expansion_final_status": "FAILED",
+  "truncated_gzip_final_status": "CAPTURED",
+  "truncated_gzip_capture_usable": true,
+  "truncated_gzip_binding_issues": [],
+  "truncated_gzip_capture_issues": []
+}

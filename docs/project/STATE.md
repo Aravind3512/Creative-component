@@ -47,6 +47,39 @@ Receipt: docs/maintenance/GITHUB_SYNC_2026-10-14_RESULT.json. Its inventory desc
 that exact checkpoint; later receipt/context edits are subsequent commits. GitHub
 accepted two large registry files with warnings; check growth before future saves.
 
+## Formal Astra Medium review — October 14, 2026 — completed; defects open
+
+User requested formal code-quality/bug/misconception review with gpt-6-astra medium.
+Independent reviewer /root/astra_formal_review completed a bounded code/policy review, without
+fresh source semantic access, live requests or implementation edits. Request, model
+dispatch and actual evidence: outputs/code_review_20261014/. Snapshot f2e0955.
+
+Fresh baseline: 618 tests passed in18.99s, Ruff, strict Mypy51 files, pip check and
+frozen pilot pass; saved packet/replay/legacy CAP report reproduce in memory.
+Review has nevertheless reproduced a P1 membership concurrency defect: a second
+registry writer after screening but before the late digest pin bypasses complete
+old/new mirror screening. Synthetic exposed byte-copy stays development while the
+fresh component becomes reserved; emitted next index omits the concurrent record.
+Independent parent reproduction matches (parent_membership_race.log). No actual
+corpus contamination established; historical 2.4 result remains evidence for its
+single-writer run, not proof of concurrency safety. Hold membership/reservation
+advancement pending a fix and targeted recheck; Step2.5 remains incomplete.
+
+Final report: outputs/code_review_20261014/ASTRA_REVIEW.md. Three reproduced open
+findings: P1 registry race, P1 automatic decompression allocation before byte checks,
+P2 truncated gzip representation marked CAPTURED/usable. Parent independently ran
+both synthetic repro scripts. Existing four-root guard inherits worker compression
+behavior; NWS body decoder already caps output and checks eof. Keep four-root live
+collection and membership/reservation progression on remediation hold. No actual
+existing corpus damage established; do not silently repair/reclassify past evidence.
+
+Astra initially hit its usage limit; raw progress/error preserved, then same reviewer
+resumed after reset and completed the report. Broad inspection was not exhaustive;
+no bug-free or semantic-accuracy claim. No implementation/frozen-file edits. Next:
+implement versioned race/compression corrections with focused regressions, full
+required checks and preservation, retaining original frozen worker/protocol inputs.
+GitHub checkpoint saves report, logs and shared status; Step2 remains incomplete.
+
 ## Current gate — Step 2.5 in progress; Step 2.4 verified — October 14, 2026
 
 First actual closed cohort seq3-intake-20261014T051154Z passed the 2.4 gate. Four

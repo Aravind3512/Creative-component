@@ -1,0 +1,8 @@
+{
+  "transaction_status": "MEMBERSHIP_COMMITTED_NO_SEMANTIC_ACCESS",
+  "new_assignment_keys": 1,
+  "fresh_component_status": "reserved",
+  "concurrent_exposed_component_status": "development",
+  "exposed_copy_joined": false,
+  "next_index_error": "Metadata index does not exactly cover current registry versions"
+}
