@@ -1,0 +1,21 @@
+{
+  "status": "READONLY_ATTACHMENT_ASSESSMENT_VERIFIED_ON_AUTHORED_FIXTURES",
+  "focused": "10 passed in 3.35s",
+  "full_pytest": "648 passed in 17.44s",
+  "ruff": "All checks passed!",
+  "strict_mypy": "Success: no issues found in 50 source files",
+  "pilot": "FROZEN_INPUTS_VALID",
+  "reproduction": {
+    "packet": true,
+    "legacy_cap": true,
+    "replay": true
+  },
+  "actual_new_capture_requests": 0,
+  "actual_sealed_body_assessments": 0,
+  "production_registry_mutations": 0,
+  "membership_commits": 0,
+  "quota_credit": 0,
+  "independent_review": "NOT_PERFORMED; parent review and synthetic regressions only",
+  "maintained_code_docs_diff_check": "PASS",
+  "retained_failure_log_whitespace": "10 original trailing-whitespace diagnostics in two pytest failure logs; bytes preserved"
+}

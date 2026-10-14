@@ -47,6 +47,26 @@ Receipt: docs/maintenance/GITHUB_SYNC_2026-10-14_RESULT.json. Its inventory desc
 that exact checkpoint; later receipt/context edits are subsequent commits. GitHub
 accepted two large registry files with warnings; check growth before future saves.
 
+## Latest2.5 checkpoint — NWS attachment assessment verified on fixtures
+
+Added src/saferev/nws_attachment.py and ten tests: rebind retained body, log structural
+CAP/schema access, verify advertising stub original ID/path/hash, retain non-version
+advertisement provenance, build separate unready body metadata, screen the complete
+old index including quarantined stubs, and reject concurrent snapshot changes.
+No old record is replaced, no membership/assignment/semantic permission granted.
+Direct advertisements and reference-only advertisements remain distinct from CAP
+identity/revision evidence. Mismatched URL/body identifiers retain both mirror clues.
+
+Current verification:648 tests17.44s, focused10tests3.35s, Ruff and strict Mypy50files,
+frozen pilot and in-memory packet/replay/legacy CAP reproduction pass. Initial
+reference-fixture pin mismatch/failure logs retained; fixed fixture and parent review
+strengthened original stub-ID binding. Evidence: outputs/nws_attachment_v1/.
+No actual sealed-body assessment, production ledger mutation or live/model call.
+Next: integrate a complete old+all-fresh NWS cohort transaction using this assessment
+and retained receipts under CAS; per-body proposals do not pass that gate. Quotas,
+GTFS/static compatibility, IPAWS context and reserved-reference freeze remain open.
+Step2.5 IN PROGRESS. The earlier single approved capture remains consumed.
+
 ## Latest2.5 checkpoint — read-only NWS body binding verified offline
 
 Added nws_body_binding.py: externally pinned approved card, manifest/controller/

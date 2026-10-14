@@ -416,3 +416,16 @@ paths and encoding. It holds the existing body lock shared/nonblocking and logs
 structural access in GroupRegistry. BodyBinding excludes body bytes from JSON and
 leaves source policy/attachment/grouping/benchmark status unassessed. No intake
 mutation, model delivery or live request. See outputs/nws_body_binding_v1/.
+
+## Read-only NWS attachment assessment — October14
+
+nws_attachment.assess_nws_attachment rebinds one body, logs structural CAP/schema
+access and screens an externally pinned complete registered metadata index. Original
+advertising stub ID/path/hash must match; direct and reference advertisements retain
+NON_VERSION_ADVERTISEMENT relations, without replacing stub records or manufacturing
+version/revision identity. Body metadata stays source-policy-unready. Current mirror
+rules still include old quarantined stubs. A final registry digest check rejects
+concurrent changes. Returns snapshot proposal only; complete old+all-fresh cohort
+acceptance/transaction, quota counts and semantic delivery are separate unimplemented
+gates. Tests use authored temporary captures; actual sealed bodies were not assessed.
+See outputs/nws_attachment_v1/README.md and verification.json.

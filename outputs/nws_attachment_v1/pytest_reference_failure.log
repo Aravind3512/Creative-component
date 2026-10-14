@@ -1,0 +1,103 @@
+........................................................................ [ 11%]
+........................................................................ [ 22%]
+........................................................................ [ 33%]
+........................................................................ [ 44%]
+........................................................................ [ 55%]
+..................................................................F..... [ 66%]
+........................................................................ [ 77%]
+........................................................................ [ 88%]
+........................................................................ [100%]
+=================================== FAILURES ===================================
+___________ test_reference_advertisement_does_not_imply_same_version ___________
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-143/test_reference_advertisement_d0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10d0a60b0>
+
+    def test_reference_advertisement_does_not_imply_same_version(tmp_path, monkeypatch):
+        original = test_nws_body.cohort
+    
+        def parent_with_reference(*args, **kwargs):
+            kwargs["body"] = json.dumps(
+                {
+                    "type": "FeatureCollection",
+                    "features": [
+                        {
+                            "id": "https://api.weather.gov/alerts/advertiser",
+                            "properties": {
+                                "references": [
+                                    {
+                                        "@id": "https://api.weather.gov/alerts/fixture0",
+                                    }
+                                ]
+                            },
+                        }
+                    ],
+                }
+            ).encode()
+            return original(*args, **kwargs)
+    
+        monkeypatch.setattr(test_nws_body, "cohort", parent_with_reference)
+>       f = fixture(tmp_path)
+            ^^^^^^^^^^^^^^^^^
+
+tests/test_nws_attachment.py:162: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_nws_attachment.py:30: in fixture
+    card_path = setup(tmp_path, approved=True)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_nws_body.py:47: in setup
+    proposed = prepare_card(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+pin = IndexPin(store='/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-143/test_refere...d6dae2705318f8f1cee4e15092c46d41ee1be', body_sha256='21fe95bfa625f29680d439dfe16d70d7aaca7dc7c2a687d6e95f387d22f720fa')
+starts_at = datetime.datetime(2026, 10, 14, 0, 59, tzinfo=datetime.timezone.utc)
+ends_at = datetime.datetime(2026, 10, 14, 2, 0, tzinfo=datetime.timezone.utc)
+card_id = 'fixture'
+collection_manifest = FilePin(path='/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-143/test_reference_advertisement_d0/manifest.json', sha256='98e60c2ece95e52cf19a485b6dd11fde00435286a3a1d157f21ed8b54710d522')
+registry = <saferev.group_registry.GroupRegistry object at 0x1194d9f10>
+actor = 'test', session = 'fixture', max_requests = 64
+capture_store = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-143/test_reference_advertisement_d0/bodies')
+
+    def prepare_card(
+        pin: IndexPin,
+        *,
+        starts_at: datetime,
+        ends_at: datetime,
+        card_id: str,
+        collection_manifest: FilePin,
+        registry: GroupRegistry,
+        actor: str,
+        session: str,
+        max_requests: int = 64,
+        capture_store: Path | None = None,
+    ) -> NwsBodyCard:
+        pin = IndexPin.model_validate(pin.model_dump())
+        registry.record_access(
+            Access(
+                record_ids=[],
+                material_paths_hashes={str(Path(pin.store) / "config.json"): pin.config_sha256},
+                kind="STRUCTURAL",
+                purpose="Prepare bounded advertised NWS URI selection; no source meaning or body fetch",
+                allowed_split="STRUCTURAL_ONLY",
+                decision="ALLOWED",
+            ),
+            actor=actor,
+            role="nws_body_plan",
+            session=session,
+        )
+        bound = bind_capture(Path(pin.store), pin.attempt_id, expected_config_sha256=pin.config_sha256)
+        if (
+            not bound.capture_usable
+            or bound.body is None
+            or bound.receipt is None
+            or bound.receipt.family != "NWS"
+            or bound.receipt.endpoint != "https://api.weather.gov/alerts/active"
+            or bound.receipt.sha256 != pin.body_sha256
+        ):
+>           raise ValueError("Parent is not the pinned usable NWS active index")
+E           ValueError: Parent is not the pinned usable NWS active index
+
+src/saferev/nws_body.py:210: ValueError
+=========================== short test summary info ============================
+FAILED tests/test_nws_attachment.py::test_reference_advertisement_does_not_imply_same_version
+1 failed, 647 passed in 15.40s

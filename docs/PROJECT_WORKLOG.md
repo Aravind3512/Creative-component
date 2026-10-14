@@ -32,7 +32,7 @@ numbered gate; any live capture remains bounded by an additive collection card.
 | 2.2 | Pin collection/capture/split contracts and implement offline-tested capture-only boundary | verified; v2 compression correction verified | October 13 closure below: disabled hashed card/schema/manifest and separate worker, 20 focused checks, 300 full combined tests, Ruff/strict Mypy 29 files, exact frozen reproduction, preservation and active schedule parity. No live capture or split assignment. |
 | 2.3 | Source-aware decoding and policy-eligible revision candidates | verified | October 13 offline policy gate closure: ten modules/190 focused boundaries, full 490 tests, Ruff/Mypy 40 files, official schema/package verification and preserved freezes. Real quotas/reservation/semantic truth not inferred; live context gaps retained. |
 | 2.4 | Conservative grouping, exposure registry and fresh reservation | verified | October 14 actual first intake gate: four bounded captures, complete metadata/exposure screening, 40 assignments/24 reserved WZDx candidate components, zero prohibited overlap or semantic delivery; shared-parent denial passes. outputs/step2_4_closure_v1/. Quota contributions remain zero; source exclusions retained. October14 registry race correction: outputs/registry_race_fix_v1/, three regressions/full621 tests; original single-writer evidence retained. |
-| 2.5 | Bounded live collection toward per-source targets | in progress | V2 bounded-decode/eof correction verified. Approved NWS run consumed:64 requests, all HTTP200,279,527 transport/decoded bytes, plan exhausted; 64/64structural bindings pass;324 capture files hash-unchanged. Next explicit attachment intake and genuine quota evidence. No quota credit. |
+| 2.5 | Bounded live collection toward per-source targets | in progress | V2 bounded-decode/eof correction verified. Approved NWS run consumed:64 requests, all HTTP200,279,527 transport/decoded bytes, plan exhausted; 64/64structural bindings pass;324 capture files hash-unchanged. Read-only attachment assessment verified on fixtures; next complete cohort intake and genuine quota evidence. No quota credit. |
 | 2.6 | Blinded silver references | pending | Two separate source-only passes, retained disagreements/failures, eligible references/exclusions and reserved-access prerequisite freeze; unresolved cross-stage dependencies block advancement. |
 | 2.7 | Freeze benchmark release and independently close Step 2 | pending | All four coverage targets, immutable manifests/labels/exposure accounting, reproduction, independent closure evidence and completed automation deletion. |
 
@@ -3072,3 +3072,45 @@ API verified matching tree99915c680559831fa295c87c880775c73647fca2.
 All332changed files included. GitHub accepted the91.84MiBledger with a size warning;
 recheck future growth before saving. Receipt: outputs/nws_body_capture_v2/
 run_verification/github_checkpoint.json. No additional test run for receipt metadata.
+
+## October14,2026 — Step2.5 read-only NWS attachment assessment verified offline
+
+Goal: preserve captured bodies separately from advertising index stubs while checking
+conservative old/new metadata links. Added src/saferev/nws_attachment.py and
+tests/test_nws_attachment.py. It recomputes receipt binding and metadata access logs,
+loads an externally pinned exact registry index, and requires each advertising stub's
+original capture-derived ID/path/hash/family. It never deletes, replaces or silently
+drops a stub. Advertisement relations are non-version provenance, including reference
+advertisements that name another body's URI. Separate body metadata stays unready;
+CAP schema/field/status/clock and URI-identifier diagnostics are retained. Both URL
+and returned-body identity clues survive mismatches. Screening includes old quarantine
+records, and a concurrent writer invalidates the snapshot. No assignment/commit API.
+
+Challenges/resolution: reference-fixture construction initially replaced parent bytes
+without updating its index pin; explicit binding rejection was correct. Retained
+focused/full failure logs, built the reference card from its actual bytes, and passed
+the corrected test. Parent review replaced path-only stub lookup with original ID/hash
+checks, then reran final full checks. Earlier fixture/fix runs remain historical.
+
+Actual final checks: focused10tests3.35s; configured full suite648tests17.44s (existing
+AppTests included); Ruff no-cache PASS; strict Mypy PASS50sourcefiles; frozen pilot
+FROZEN_INPUTS_VALID; saved packet/replay/legacy CAP equal in-memory rebuilds. Diff
+and retained-content preservation checks performed. No UI change/new server/browser
+validation, clean install, cross-platform or independent Astra review claim.
+Evidence/check/failure logs in outputs/nws_attachment_v1/. Shared state, architecture
+and folder map updated for actual boundaries. No actual fresh source meaning read,
+sealed-body assessment, live/model request or production registry mutation; existing
+capture files, ledger, protocols and saved reports preserved.
+
+Status2.5 IN PROGRESS. This is one bounded offline checkpoint, not complete cohort
+intake: each proposal is uncommitted, no source-policy readiness or quota credit.
+Next immediate action: integrate a receipt-bound complete old+all-fresh body cohort
+transaction with retained advertisement provenance, policy gates and CAS; recompute
+together before any assignment. Preserve quarantine and inherited exposure keys,
+retain shortfalls and the later reserved-reference freeze dependency. The single
+approved capture is consumed; no repeat requests or silent window extension.
+Save this coherent verified checkpoint to the authorized private GitHub repository.
+
+Staged diff check: maintained code/docs pass. Whole staged evidence reports ten
+original trailing-whitespace diagnostics in two retained pytest failure logs;
+those raw log bytes are preserved, not reformatted to hide the failure record.

@@ -1,0 +1,12 @@
+{
+  "protected_files": 1012,
+  "unchanged": 1008,
+  "intentional_context_edits": [
+    "docs/FOLDER_MAP.md",
+    "docs/PROJECT_WORKLOG.md",
+    "docs/project/ARCHITECTURE.md",
+    "docs/project/STATE.md"
+  ],
+  "missing": [],
+  "all_preexisting_code_tests_data_registry_cards_raw_and_frozen_evidence_unchanged": true
+}

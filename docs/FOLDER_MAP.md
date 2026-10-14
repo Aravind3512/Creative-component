@@ -110,3 +110,5 @@ Registry race correction: [amendment and verification](../outputs/registry_race_
 Current bounded decoding correction: [v2 boundary and checks](../outputs/bounded_decode_fix_v1/README.md). Replacement approved NWS capture-only contract: [card and limits](../outputs/nws_body_capture_v2/README.md). Original v1 evidence remains historical.
 
 Read-only NWS body receipt binder: [contract, limitations and checks](../outputs/nws_body_binding_v1/README.md). Current source/policy/grouping gates remain separate.
+
+Read-only NWS attachment assessment: [provenance, limits and fixture checks](../outputs/nws_attachment_v1/README.md). Complete cohort acceptance remains pending.
