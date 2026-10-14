@@ -1,0 +1,9 @@
+{
+  "files": {
+    "outputs/nws_body_capture_v2/approval_receipt.json": "91a302667014f9feb390761144ab772bce95e75629887c96f3b63c3d1fc8255e",
+    "outputs/nws_body_capture_v2/collection_manifest_approved.json": "ed597970ff230cc101b3c4c65e717af68be2c9ecf1cb6646aa879e77ad902f88",
+    "outputs/nws_body_capture_v2/nws_body_card_approved.json": "1358d3f0ccf7166cff8191b50e66f0430b58afc492b89d35136de09ab849ff20"
+  },
+  "status": "APPROVED_NOT_EXECUTED",
+  "body_requests_made": 0
+}

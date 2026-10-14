@@ -1,0 +1,57 @@
+{
+  "status": "ACTIVE_BOUNDARIES_CORRECTED_V2_FROZEN_LEGACY_RESTRICTED",
+  "parent_commit": "6235d56db75ca7c8d2fba9f20bc95835c0dc60ce",
+  "finding_ids": [
+    2,
+    3
+  ],
+  "files": {
+    "src/saferev/bounded_http.py": {
+      "before": null,
+      "after": "c582bbb9b76010f8eecacf884467b2078b764d6494600fe40ebdb1a8d9195cfb"
+    },
+    "src/saferev/capture_guard.py": {
+      "before": "401486125b0e5889fae94044f78fd6c14a9372ba976383b713d1e6b955afc0be",
+      "after": "8c8fbc9d69e09cc43ce2ad6b258ac6c459766c406ab7f1541b6697436f4191c2"
+    },
+    "src/saferev/static_context.py": {
+      "before": "30d97f670fe5a17155c651de6d74265c0f4bc62f512a7d3e946fa2372e8fbb7f",
+      "after": "3c3d1ef5589a520b3e0ccbc31a99762e184fbce3764ebbf7c02815d640f062e5"
+    },
+    "src/saferev/sources.py": {
+      "before": "40622a3a5ebfffdeb334bcb193879540af15c4f2d3e82a4841a709d8ad396ff7",
+      "after": "5aea00fb23898d8782509b3b05cb2d39a8a699095353995ec27017b006a7c94b"
+    },
+    "src/saferev/ollama_client.py": {
+      "before": "b03925c85a15a69c49488f6f3261253b5c2feb86a3479f103f98b705e7160fa8",
+      "after": "4a4b3db2a7f66851a7b81c1a9564041ea8cbfb3899ad3f87ef42a0b43e79fc6b"
+    },
+    "src/saferev/membership.py": {
+      "before": "7ecae5ef5318fbdefd23d4cd36dd2a5f59bf56f2f2d74d7035b60833f00e4548",
+      "after": "b88e76554c29459c82607ff2d95648ea7f000b007e48f2e3a9ce696d4f0a2fbf"
+    },
+    "tests/test_bounded_http.py": {
+      "before": null,
+      "after": "032b28721a838d7f02ee0690de1141ccb9f26a7d742b0e59e4681a6eaa563ca1"
+    },
+    "tests/test_capture_guard.py": {
+      "before": "c3f415fd1b98b8ce9b71a279fb02a4b6a5ff52cfdbe4fc63fb5416c3b82e2332",
+      "after": "34e1aa3d24dac78e5b283c5e7ad753b401462a0ba2d276b5d97436b2d4bee9a9"
+    },
+    "tests/test_static_context.py": {
+      "before": "6244af6ec64e49d1c20fc96afdc133f125175c2e78a91147f4722c364173ee7b",
+      "after": "fad99f4bdef779f4d0ac5ead87f70fcd421639109d70956fb24a0f1b33120ed9"
+    }
+  },
+  "full_tests": "634 passed in15.63s",
+  "focused_tests": "55 passed in3.32s",
+  "mypy": "PASS52 files",
+  "ruff": "PASS",
+  "pilot": "FROZEN_INPUTS_VALID",
+  "independent_review": "INCOMPLETE; Astra service content flag retained; parent corrected/tested buffered-output budget issue",
+  "frozen_legacy_rule": "capture_worker.py, http.py, cap.py preserve original bytes for historical reproduction; no new live operation through those direct APIs",
+  "current_routes": "capture_guard v2; sources/ollama bounded reader; static bounded response reader",
+  "live_requests": 0,
+  "model_calls": 0,
+  "production_registry_mutations": 0
+}

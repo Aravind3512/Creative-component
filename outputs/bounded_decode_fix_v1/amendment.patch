@@ -1,0 +1,239 @@
+diff --git a/src/saferev/capture_guard.py b/src/saferev/capture_guard.py
+index f6f5fcc..d6295cb 100644
+--- a/src/saferev/capture_guard.py
++++ b/src/saferev/capture_guard.py
+@@ -22,0 +23 @@ from pydantic import BaseModel, ConfigDict, Field
++from saferev import bounded_http
+@@ -31 +32 @@ class GuardCard(BaseModel):
+-    version: Literal["guarded-four-source-cycle-v1"]
++    version: Literal["guarded-four-source-cycle-v2"]
+@@ -34,0 +36 @@ class GuardCard(BaseModel):
++    decoder_sha256: Digest
+@@ -131,0 +134,37 @@ class _Spool(httpx.SyncByteStream):
++class _Decoded(httpx.SyncByteStream):
++    def __init__(self, spool: _Spool, encoding: str, limit: int) -> None:
++        self.spool, self.encoding, self.limit = spool, encoding, limit
++
++    def __iter__(self) -> Iterator[bytes]:
++        count = 0
++        failure: str | None = None
++        try:
++            for chunk in bounded_http.decode_chunks(self.spool, self.encoding, self.limit):
++                count += len(chunk)
++                yield chunk
++        except BaseException as error:
++            failure = type(error).__name__
++            if isinstance(error, httpx.DecodingError):
++                # HTTPX may discard its iter_bytes buffer on decoder failure.
++                # The frozen worker charges its full pending reservation for
++                # TransportError, so do not return unobserved output to budget.
++                raise httpx.ReadError("Bounded decoding failed; retain full byte charge") from error
++            raise
++        finally:
++            self.close()
++            _save(
++                self.spool.folder / "decode_result.json",
++                {
++                    "encoding": self.encoding,
++                    "decoded_bytes": count,
++                    "output_limit": self.limit,
++                    "status": "FAILED" if failure else "ENCODING_COMPLETE",
++                    "error_type": failure,
++                    "transport_headers_preserved_in": "result.json",
++                },
++            )
++
++    def close(self) -> None:
++        self.spool.close()
++
++
+@@ -159 +198,2 @@ class _Transport(httpx.BaseTransport):
+-                "SELECT id FROM attempts WHERE stream=? AND status=?", (feed.stream_id, "PENDING")
++                "SELECT id,charged FROM attempts WHERE stream=? AND status=?",
++                (feed.stream_id, "PENDING"),
+@@ -199,0 +240,4 @@ class _Transport(httpx.BaseTransport):
++        spool = _Spool(response.stream, self, folder, metadata)
++        headers = response.headers.copy()
++        encoding = headers.pop("content-encoding", "identity")
++        headers.pop("content-length", None)
+@@ -202,2 +246,2 @@ class _Transport(httpx.BaseTransport):
+-            headers=response.headers,
+-            stream=_Spool(response.stream, self, folder, metadata),
++            headers=headers,
++            stream=_Decoded(spool, encoding, int(pending[0][1])),
+@@ -223,0 +268,2 @@ def guarded_capture(
++    if hashlib.sha256(Path(bounded_http.__file__).read_bytes()).hexdigest() != card.decoder_sha256:
++        raise ValueError("Bounded decoder implementation differs from card")
+@@ -265 +311,6 @@ def guarded_capture(
+-        with httpx.Client(transport=guarded, trust_env=False, follow_redirects=False) as client:
++        with httpx.Client(
++            transport=guarded,
++            trust_env=False,
++            follow_redirects=False,
++            headers={"Accept-Encoding": "gzip, deflate, identity"},
++        ) as client:
+@@ -274 +325,2 @@ def guarded_capture(
+-            "decoding": "NOT_DECODED",
++            "decoding": "SOURCE_NOT_PARSED",
++            "transport_decoding": "BOUNDED_V2",
+diff --git a/src/saferev/membership.py b/src/saferev/membership.py
+index 92c8c59..323716e 100644
+--- a/src/saferev/membership.py
++++ b/src/saferev/membership.py
+@@ -27,0 +28 @@ DEPENDENCIES = (
++    "src/saferev/bounded_http.py",
+diff --git a/src/saferev/ollama_client.py b/src/saferev/ollama_client.py
+index be9b09d..ff1f3b4 100644
+--- a/src/saferev/ollama_client.py
++++ b/src/saferev/ollama_client.py
+@@ -9 +9 @@ from pydantic import BaseModel, ConfigDict, ValidationError
+-from saferev.http import read_response
++from saferev.bounded_http import read_response
+diff --git a/src/saferev/sources.py b/src/saferev/sources.py
+index a08c840..22b2b87 100644
+--- a/src/saferev/sources.py
++++ b/src/saferev/sources.py
+@@ -12,0 +13 @@ from pydantic import BaseModel, ConfigDict, Field, ValidationError
++from saferev.bounded_http import read_response
+@@ -14 +14,0 @@ from saferev.cap import CapIngestError, parse_cap_xml, save_raw_cap
+-from saferev.http import read_response
+diff --git a/src/saferev/static_context.py b/src/saferev/static_context.py
+index 0f51ff5..917069f 100644
+--- a/src/saferev/static_context.py
++++ b/src/saferev/static_context.py
+@@ -24,0 +25 @@ from pydantic import AwareDatetime, BaseModel, ConfigDict, Field
++from saferev.bounded_http import DecodedLimitError, response_chunks
+@@ -285 +286,5 @@ def acquire_static_context(
+-                        "GET", STATIC_URL, follow_redirects=False, timeout=bounds.timeout_seconds
++                        "GET",
++                        STATIC_URL,
++                        follow_redirects=False,
++                        timeout=bounds.timeout_seconds,
++                        headers={"Accept-Encoding": "gzip, deflate, identity"},
+@@ -294 +299,3 @@ def acquire_static_context(
+-                    for chunk in response.iter_bytes(chunk_size=65_536):
++                    for chunk in response_chunks(
++                        response, min(bounds.max_response_bytes, bounds.max_total_bytes)
++                    ):
+@@ -318,0 +326,2 @@ def acquire_static_context(
++            if isinstance(error, DecodedLimitError):
++                result["truncated"] = True
+diff --git a/tests/test_capture_guard.py b/tests/test_capture_guard.py
+index 1c89b25..3c9dd76 100644
+--- a/tests/test_capture_guard.py
++++ b/tests/test_capture_guard.py
+@@ -31 +31 @@ def card(tmp_path, **updates):
+-        "version": "guarded-four-source-cycle-v1",
++        "version": "guarded-four-source-cycle-v2",
+@@ -34,0 +35 @@ def card(tmp_path, **updates):
++        "decoder_sha256": sha(Path(guard.bounded_http.__file__)),
+@@ -65 +66 @@ def test_single_cycle_binds_transport_and_worker_attempts_without_decoding(tmp_p
+-    assert result["decoding"] == "NOT_DECODED" and result["model_calls"] == 0
++    assert result["decoding"] == "SOURCE_NOT_PARSED" and result["model_calls"] == 0
+@@ -149,0 +151,71 @@ def test_existing_store_and_bad_pin_cannot_repeat_requests(tmp_path):
++
++
++@pytest.mark.parametrize("valid", [True, False])
++def test_gzip_capture_checks_trailer_and_preserves_original_transport(tmp_path, valid):
++    import gzip
++
++    from saferev.capture_binding import bind_capture
++
++    payload = b'{"fixture":true}'
++    wire = gzip.compress(payload)
++    if not valid:
++        wire = wire[:-8]
++    path = card(tmp_path)
++    store = tmp_path / "capture"
++    result = run(
++        path,
++        store,
++        httpx.MockTransport(
++            lambda r: httpx.Response(
++                200, headers={"content-encoding": "gzip"}, stream=httpx.ByteStream(wire)
++            )
++        ),
++    )
++    expected = "CAPTURED" if valid else "FAILED"
++    assert all(row["status"] == expected for row in result["outcomes"])
++    for row in result["outcomes"]:
++        bound = bind_capture(
++            store, row["attempt"], expected_config_sha256=sha(store / "config.json")
++        )
++        assert bound.capture_usable is valid
++    assert all(p.read_bytes() == wire for p in (store / "transport").glob("*/transport.body"))
++    decoding = [
++        json.loads(p.read_text()) for p in (store / "transport").glob("*/decode_result.json")
++    ]
++    assert len(decoding) == 4
++    assert all(r["status"] == ("ENCODING_COMPLETE" if valid else "FAILED") for r in decoding)
++
++
++def test_decoder_pin_mismatch_cannot_dispatch(tmp_path):
++    path = card(tmp_path, decoder_sha256="0" * 64)
++    with pytest.raises(ValueError, match="decoder implementation"):
++        run(path, tmp_path / "capture", httpx.MockTransport(lambda r: pytest.fail("dispatch")))
++
++
++def test_decode_failure_cannot_reuse_buffered_output_budget(tmp_path):
++    import gzip
++
++    wire = gzip.compress(b"x" * 2_000_000)
++    path = card(tmp_path, max_transport_response_bytes=5000, max_transport_total_bytes=20_000)
++    value = json.loads(path.read_text())
++    config_path = Path(value["capture_config"]["path"])
++    config = json.loads(config_path.read_text())
++    config.update(max_response_bytes=100, max_total_bytes=100)
++    config_path.write_text(json.dumps(config))
++    value["capture_config"]["sha256"] = sha(config_path)
++    path.write_text(json.dumps(value))
++    store = tmp_path / "capture"
++    result = run(
++        path,
++        store,
++        httpx.MockTransport(
++            lambda r: httpx.Response(
++                200, headers={"content-encoding": "gzip"}, stream=httpx.ByteStream(wire)
++            )
++        ),
++    )
++    assert result["dispatch_attempts"] == 1
++    with sqlite3.connect(store / "captures.sqlite") as db:
++        assert db.execute("SELECT status,charged FROM attempts").fetchall() == [("FAILED", 100)]
++    receipt = json.loads(next((store / "transport").glob("*/decode_result.json")).read_text())
++    assert receipt["decoded_bytes"] == 100 and receipt["status"] == "FAILED"
+diff --git a/tests/test_static_context.py b/tests/test_static_context.py
+index b7f5644..d3d31f0 100644
+--- a/tests/test_static_context.py
++++ b/tests/test_static_context.py
+@@ -220,0 +221,30 @@ def test_credentialled_client_rejected(tmp_path: Path) -> None:
++
++
++@pytest.mark.parametrize("complete", [True, False])
++def test_static_context_checks_encoding_before_acceptance(tmp_path: Path, complete: bool) -> None:
++    import gzip
++
++    payload = archive()
++    wire = gzip.compress(payload)
++    if not complete:
++        wire = wire[:-8]
++    path, digest = card(tmp_path)
++    with httpx.Client(
++        transport=httpx.MockTransport(
++            lambda r: httpx.Response(
++                200, headers={"content-encoding": "gzip"}, stream=httpx.ByteStream(wire)
++            )
++        ),
++        trust_env=False,
++    ) as client:
++        result = acquire_static_context(
++            path,
++            expected_card_sha256=digest,
++            store=tmp_path / "store",
++            client=client,
++            clock=lambda: NOW,
++        )
++    assert result["status"] == ("CAPTURED_CONTEXT_PENDING" if complete else "FAILED")
++    assert Path(result["raw_path"]).read_bytes() == payload
++    if not complete:
++        assert "metadata" not in result and "incomplete" in result["error"]

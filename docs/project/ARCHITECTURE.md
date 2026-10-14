@@ -44,7 +44,7 @@ All listed Python modules are under `src/saferev/` unless another path is given.
 | `sources.py` | `SourceSpec`, `SourceBatch`, `fetch_source(...)`, `validate_feed_url(...)`, `save_payload(...)`. Fetch NWS, FEMA archive, GTFS-Realtime and WZDx; preserve raw envelopes and normalize source metadata. |
 | `cap.py` | `parse_cap_xml(xml_bytes, raw_path, source=...)`, `save_raw_cap(...)`, legacy `fetch_live_cap(...)`. Namespace-aware CAP 1.2 identity, references, English info selection, areas and header-only Cancel support. Ordinary bodyless Alert/Update remains invalid. |
 | `transit.py` | `parse_transit(...)`: protobuf service alerts, informed entities and separate active periods; rejects unsupported differential feeds rather than inventing a complete snapshot. |
-| `http.py` | `read_response(...)`: streamed byte bounds, explicit failures. Feed requests are synchronous with 20-second timeout, 20 MB feed cap and 5 MB individual CAP cap; no automatic redirect/credential flow. |
+| `bounded_http.py` (current); `http.py` (frozen historical) | Current `read_response(...)` caps decompressor output and checks encoding completion; frozen helper is not a new live API. Feed requests are synchronous with 20-second timeout, 20 MB feed cap and 5 MB individual CAP cap; no automatic redirect/credential flow. |
 | `ollama_client.py` | `analyze_alert(...)`, `source_context(...)`, `evidence_options(...)`, `available_models()`. Single-alert structured findings with exact quotation validation. `generate_revision(...)` is retained legacy controlled-revision infrastructure. |
 | `storage.py` | `message_fingerprint(...)`, `save_analysis(...)`, `recent_analyses(...)`: source binding and closed SQLite transactions. `initialize_database(...)`, `save_demo_run(...)` retain Demo-1 history support. |
 | `schemas.py`, `state.py` | Typed normalized messages, analyses, claims and revision operations; `apply_revision(...)` validates and changes a copy atomically. `deterministic_fallback(...)` is an exact controlled-example helper, not a general recovery model. |
@@ -393,3 +393,16 @@ post-commit writers make that snapshot stale and the exact-coverage index loader
 rejects it. The source capture lock still protects the separate cohort store. No
 filesystem crash-atomic publication claim; interrupted artifacts remain for recovery.
 Verification/amendment: outputs/registry_race_fix_v1/. Old cards/pins are not rewritten.
+
+
+## Guardv2 and bounded content decoding — October14
+
+Current sources/ollama/static HTTP paths use bounded_http raw iteration and capped
+zlib decoding; identity/gzip/zlib-deflate only, eof mandatory, extra streams fail.
+GuardCard v2 adds decoder_sha256. Guard retains original transport receipt/bytes,
+wraps a bounded decoded stream, strips encoding/length headers before the frozen
+worker and retains decode_result.json. Encoding failures become ReadError so worker
+reserves full output charge even when HTTPX discards a buffered decoded prefix.
+No source parse/semantic inference occurs at the transport layer. New membership
+cards pin the decoder; old cards/worker/pilot bytes remain untouched. See
+outputs/bounded_decode_fix_v1/ and replacement NWS card outputs/nws_body_capture_v2/.

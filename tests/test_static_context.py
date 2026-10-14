@@ -218,3 +218,33 @@ def test_credentialled_client_rejected(tmp_path: Path) -> None:
             clock=lambda: NOW,
         )
     assert not (tmp_path / "store").exists()
+
+
+@pytest.mark.parametrize("complete", [True, False])
+def test_static_context_checks_encoding_before_acceptance(tmp_path: Path, complete: bool) -> None:
+    import gzip
+
+    payload = archive()
+    wire = gzip.compress(payload)
+    if not complete:
+        wire = wire[:-8]
+    path, digest = card(tmp_path)
+    with httpx.Client(
+        transport=httpx.MockTransport(
+            lambda r: httpx.Response(
+                200, headers={"content-encoding": "gzip"}, stream=httpx.ByteStream(wire)
+            )
+        ),
+        trust_env=False,
+    ) as client:
+        result = acquire_static_context(
+            path,
+            expected_card_sha256=digest,
+            store=tmp_path / "store",
+            client=client,
+            clock=lambda: NOW,
+        )
+    assert result["status"] == ("CAPTURED_CONTEXT_PENDING" if complete else "FAILED")
+    assert Path(result["raw_path"]).read_bytes() == payload
+    if not complete:
+        assert "metadata" not in result and "incomplete" in result["error"]

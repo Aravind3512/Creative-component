@@ -13,9 +13,11 @@ verified; follow docs/maintenance/GITHUB_SYNC.md. Step1 remains complete.
 
 Current SEQ3 request: continue Step2. Steps2.1–2.4 have their documented historical
 gate evidence; the October14 registry concurrency defect now has a verified working
-correction. Two compression defects remain open, holding four-root live collection.
+correction. The compression defects have a verified v2 current-path correction; frozen legacy
+network APIs remain restricted to historical reproduction.
 One actual intake/reservation transaction exists; no quota-contributing eligible
-pairs or reference labels. The NWS body window expired without execution.
+pairs or reference labels. The first NWS body window expired without execution; its separately approved
+replacement card is recorded in outputs/nws_body_capture_v2/.
 
 ## Step 2 live tracker
 
@@ -27,10 +29,10 @@ numbered gate; any live capture remains bounded by an additive collection card.
 | Sub-step | Deliverable | Status | Acceptance evidence |
 | --- | --- | --- | --- |
 | 2.1 | Existing exposed capture inventory, mechanical candidates and collection prerequisites | verified | October 13 entry below; outputs/existing_capture_audit_v1/: 170 source files, exact legacy/deterministic reproduction, nine boundary tests, combined 280-test pass, static checks and preservation receipts. |
-| 2.2 | Pin collection/capture/split contracts and implement offline-tested capture-only boundary | historical gate verified; compression remediation pending | October 13 closure below: disabled hashed card/schema/manifest and separate worker, 20 focused checks, 300 full combined tests, Ruff/strict Mypy 29 files, exact frozen reproduction, preservation and active schedule parity. No live capture or split assignment. |
+| 2.2 | Pin collection/capture/split contracts and implement offline-tested capture-only boundary | verified; v2 compression correction verified | October 13 closure below: disabled hashed card/schema/manifest and separate worker, 20 focused checks, 300 full combined tests, Ruff/strict Mypy 29 files, exact frozen reproduction, preservation and active schedule parity. No live capture or split assignment. |
 | 2.3 | Source-aware decoding and policy-eligible revision candidates | verified | October 13 offline policy gate closure: ten modules/190 focused boundaries, full 490 tests, Ruff/Mypy 40 files, official schema/package verification and preserved freezes. Real quotas/reservation/semantic truth not inferred; live context gaps retained. |
 | 2.4 | Conservative grouping, exposure registry and fresh reservation | verified | October 14 actual first intake gate: four bounded captures, complete metadata/exposure screening, 40 assignments/24 reserved WZDx candidate components, zero prohibited overlap or semantic delivery; shared-parent denial passes. outputs/step2_4_closure_v1/. Quota contributions remain zero; source exclusions retained. October14 registry race correction: outputs/registry_race_fix_v1/, three regressions/full621 tests; original single-writer evidence retained. |
-| 2.5 | Bounded live collection toward per-source targets | in progress — remediation hold | Two open compression findings block four-root live collection. Next versioned bounded-decode/eof correction, then current additive collection cards and genuine quota evidence. Old NWS window expired unexecuted; no implicit renewal. |
+| 2.5 | Bounded live collection toward per-source targets | in progress | V2 bounded-decode/eof correction verified; current additive cards required. Replacement NWS body card explicitly approved for October14 20:00–October15 00:00UTC, one bounded run; no request yet. Next typed receipt/attachment intake and genuine quota evidence. |
 | 2.6 | Blinded silver references | pending | Two separate source-only passes, retained disagreements/failures, eligible references/exclusions and reserved-access prerequisite freeze; unresolved cross-stage dependencies block advancement. |
 | 2.7 | Freeze benchmark release and independently close Step 2 | pending | All four coverage targets, immutable manifests/labels/exposure accounting, reproduction, independent closure evidence and completed automation deletion. |
 
@@ -2940,3 +2942,48 @@ Preservation receipt:610/617 baseline tracked files unchanged, seven intentional
 code/test/context edits, zero missing files. New regressions reuse existing exposed
 development fixtures with mock transport/temp stores and authored concurrent metadata;
 no fresh quota data. Original review/repro/capture/card/source bytes preserved.
+
+
+## October14,2026 — Step2.2 bounded decoding correction; Step2.5 continuation card
+
+User requested fixing bugs and continuing. Added bounded_http.py with per-call output
+caps and explicit encoding eof/trailing/unsupported checks. Guard upgraded to v2
+with decoder pin, original transport spool, decoded-response adapter, stripped
+encoding/length headers and decode receipts. Frozen worker remains byte-identical.
+Current sources/ollama HTTP imports and static-context acquisition route through the
+reader; current membership dependency inventory includes it. Root instructions and
+README restrict frozen direct worker/http/CAP network APIs to historical reproduction.
+No provider/model/capacity setting or retry rule changed.
+
+Astra follow-up caught an additional integration issue: HTTPX iter_bytes buffering
+can discard an output prefix on failure, causing the frozen worker to release its
+budget. Guard now maps encoding failures to ReadError so the full pending charge is
+retained; a100-byte total-budget regression confirms one dispatch/100-byte charge.
+Astra subsequently stopped with a service content flag. Raw partial return/termination
+retained; no retry and no final independent fix-review pass claimed. Initial static
+partial-flag regression failure was corrected using a typed limit error; initial and
+intermediate logs preserved. No frozen helper was silently rewritten to pass checks.
+
+Verification:55 focused tests pass in3.32s; full634 pass in15.63s (existing AppTests
+included), Ruff no-cache, strict Mypy52files, diff/frozen pilot and saved packet/replay/
+legacy CAP reproduction pass. New tests cover capped allocation, exact limits, eof,
+trailing/unsupported encoding, gzip capture binding/partials, decoder pins, buffered
+charge retention and static boundary outcomes. No live request/model/claim/reference
+call, production registry mutation or source semantic access. No UI flow change,
+new installation or cross-platform claim. Artifacts: outputs/bounded_decode_fix_v1/.
+
+Continued2.5 by preparing an additive replacement NWS card: exact previous64URI/
+provenance selection, current dependency pins, one run October14 20:00–October15
+00:00UTC (Chicago3–7pm),5MB/response,64MB transport/decoded charges separately,180s,
+zero retries/credentials. User explicitly approved that replacement window. Approval
+receipt, proposed/approved manifests/cards/pins under outputs/nws_body_capture_v2/.
+Approved SHA1358d3f0ccf7166cff8191b50e66f0430b58afc492b89d35136de09ab849ff20.
+Status APPROVED_NOT_EXECUTED; no request before20:00UTC, no silent extension/retry.
+Old card/expiration evidence unchanged. Planning reused logged metadata artifacts,
+without opening fresh source meaning or changing actual grouping/assignments.
+
+Next immediate step: execute the single approved NWS run only when window/pins/store
+are valid, and implement typed body-receipt/index attachment intake offline. Future
+root-feed runs require new guard-v2 cards. Quotas/source-context and method/input-
+transform freeze remain real gates; fixes/captures grant no credit. Step2 incomplete;
+scheduled continuation stays active. GitHub checkpoint records this milestone.

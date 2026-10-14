@@ -25,6 +25,7 @@ from saferev.source_acceptance import assess_capture_policy
 from saferev.static_acceptance import FilePin
 
 DEPENDENCIES = (
+    "src/saferev/bounded_http.py",
     "src/saferev/membership.py",
     "src/saferev/group_registry.py",
     "src/saferev/mechanical_groups.py",

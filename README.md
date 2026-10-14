@@ -24,9 +24,12 @@ is preserved historical guidance for the completed, deleted automation.
 
 ## Run locally
 
-The separate [capture worker](outputs/capture_worker_v1/README.md) stores immutable
-fresh bytes and receipts without model calls or claim execution. Its current definition
-card is live-disabled; use `python -m saferev.capture_worker --help` for the finite CLI.
+The frozen [v1 capture worker](outputs/capture_worker_v1/README.md) is retained for
+historical reproduction. New live collection must use the pinned capture guard v2
+and bounded decoder described in [the decoding amendment](outputs/bounded_decode_fix_v1/README.md).
+Its card/window must be explicitly authorized. Current application feeds/model HTTP
+use the bounded reader; frozen direct worker/HTTP/CAP network APIs are not approved
+live paths. Collection makes no model call or claim change.
 
 ```bash
 cd path/to/saferev

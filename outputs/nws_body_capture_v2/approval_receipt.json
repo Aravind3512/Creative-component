@@ -1,0 +1,25 @@
+{
+  "approved_at_utc": "2026-10-14T19:10:53.138283+00:00",
+  "question_item_id": "[\"request_user_input_async\",\"call_b2bff0d1e458476cb5fac5c8a3d5cc05\",0]",
+  "user_answer": "Approve this replacement bounded run",
+  "proposal_sha256": "b7f983168926a7f32dad8b01bca09c4b97c8eeb40d5badea6a260f945cfc0eaa",
+  "manifest_sha256": "ceb42f35aa2e50b2c4983c3cd4cf538368309bf440c1af8d59854d3831c7ed6b",
+  "window_utc": {
+    "starts_at": "2026-10-14T20:00:00Z",
+    "ends_at": "2026-10-15T00:00:00Z"
+  },
+  "resource_bounds": {
+    "max_requests": 64,
+    "max_response_bytes": 5000000,
+    "max_total_transport_charge_bytes": 64000000,
+    "max_total_decoded_charge_bytes": 64000000,
+    "max_wall_seconds": 180,
+    "timeout_seconds": 20,
+    "retries": 0,
+    "redirects": false,
+    "credentials": false
+  },
+  "authorized_runs": 1,
+  "status": "APPROVED_NOT_EXECUTED",
+  "body_requests_made": 0
+}

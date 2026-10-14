@@ -1,0 +1,21 @@
+{
+  "protected_files": 634,
+  "unchanged": 621,
+  "changed_intentionally": [
+    "AGENTS.md",
+    "README.md",
+    "docs/FOLDER_MAP.md",
+    "docs/PROJECT_WORKLOG.md",
+    "docs/project/ARCHITECTURE.md",
+    "docs/project/STATE.md",
+    "src/saferev/capture_guard.py",
+    "src/saferev/membership.py",
+    "src/saferev/ollama_client.py",
+    "src/saferev/sources.py",
+    "src/saferev/static_context.py",
+    "tests/test_capture_guard.py",
+    "tests/test_static_context.py"
+  ],
+  "missing": [],
+  "original_data_registry_reports_cards_research_policies_and_worker_pilot_inputs_unchanged": true
+}

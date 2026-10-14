@@ -1,0 +1,15 @@
+{
+  "command": [
+    ".venv/bin/pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "tests/test_bounded_http.py",
+    "tests/test_capture_guard.py",
+    "tests/test_static_context.py",
+    "tests/test_sources.py",
+    "tests/test_analysis.py"
+  ],
+  "exit_code": 0,
+  "seconds": 4.224
+}

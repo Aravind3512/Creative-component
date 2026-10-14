@@ -47,6 +47,33 @@ Receipt: docs/maintenance/GITHUB_SYNC_2026-10-14_RESULT.json. Its inventory desc
 that exact checkpoint; later receipt/context edits are subsequent commits. GitHub
 accepted two large registry files with warnings; check growth before future saves.
 
+## Current continuation — October14 — compression boundary corrected
+
+Astra findings2/3 are corrected in the current supported paths: bounded_http caps
+zlib output and checks eof/trailing data; capture_guard v2 spools original transport,
+decodes before HTTPX, preserves decode receipts and full failed-output charge.
+Current sources/ollama/static boundaries use the reader. Frozen v1 worker/http/CAP
+network APIs remain known historical behavior and must not be used for new live
+work. No frozen bytes or existing classifications were rewritten. Documentation:
+outputs/bounded_decode_fix_v1/README.md. Full634 tests(15.63s), focused55, Ruff,
+strict Mypy52files, frozen pilot and saved-report reproduction pass. Astra follow-up
+was interrupted by a service flag; no independent fix-review pass is claimed.
+
+Live compression hold is resolved for the new v2 boundary only; any new four-root
+run still needs its own current additive hashed config/manifest/guard card. Quotas
+and reference freezes remain unmet. Next bounded2.5 task: typed NWS body receipt
+binding and metadata attachment handling; no source semantic delivery.
+
+Replacement NWS run explicitly approved: outputs/nws_body_capture_v2/
+nws_body_card_approved.json, SHA1358d3f0ccf7166cff8191b50e66f0430b58afc492b89d35136de09ab849ff20.
+Window October14 20:00–October15 00:00UTC (October14 3–7pm Chicago), one run,64GETs,
+5MB/response,64MB per transport/decoded charge layer,180s wall, no retries/credentials.
+Same prior URI/provenance selection; original expired cards remain unchanged. Status
+APPROVED_NOT_EXECUTED at this checkpoint; zero body requests. Store:
+data/nws_body_v2/seq3-nws-cap-renewal-20261014-v2 (must be absent before execution).
+Recheck all pins and actual UTC window, then execute once when actionable. If the
+window expires, retain that outcome rather than extending it invisibly.
+
 ## Latest correction — October14 — registry race fixed offline
 
 Astra finding1 now has a verified working correction: membership pins before
@@ -57,7 +84,8 @@ outputs/registry_race_fix_v1/ (patch, original/current hashes, logs and preserva
 Original v1 assignment functions/salt/domain unchanged; no actual ledger/index/
 classification rewritten or live/model call. No separate Astra re-review this run.
 
-Two compression findings remain OPEN; keep four-root live collection on hold.
+Historical hold at the registry-fix checkpoint: two compression findings were open;
+the supported-path correction and remaining legacy restrictions are recorded above.
 Membership remains subject to complete current index and newly pinned dependencies;
 this correction grants no quota/reference credit. Next resume the2.2 capture-boundary correction for bounded decoding/eof
 without altering frozen worker/protocol evidence, then verify before live resumption.
@@ -67,7 +95,7 @@ working dependency changes also invalidate old pins; preserve original cards and
 never silently extend/renew them. Any future run needs a current additive card and
 explicit authorization of the new window.
 
-## Formal Astra Medium review — October 14, 2026 — historical report; two defects open
+## Formal Astra Medium review — October14 — historical findings; current-path corrections above
 
 User requested formal code-quality/bug/misconception review with gpt-6-astra medium.
 Independent reviewer /root/astra_formal_review completed a bounded code/policy review, without
@@ -100,7 +128,7 @@ complete the remaining versioned compression corrections with focused regression
 required checks and preservation, retaining original frozen worker/protocol inputs.
 GitHub checkpoint saves report, logs and shared status; Step2 remains incomplete.
 
-## Current gate — Step2.5 remediation hold; Step2.4 race correction verified — October 14, 2026
+## Current gate — Step2.5 in progress; current-path corrections verified — October 14, 2026
 
 First actual closed cohort seq3-intake-20261014T051154Z passed the 2.4 gate. Four
 bounded public GETs, all HTTP 200; transport and decoded bytes retained/verified.

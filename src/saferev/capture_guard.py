@@ -20,6 +20,7 @@ from typing import Literal
 import httpx
 from pydantic import BaseModel, ConfigDict, Field
 
+from saferev import bounded_http
 from saferev.cap_policy import Digest
 from saferev.capture_worker import CaptureConfig, CaptureWorker, _process_lock
 from saferev.fresh_intake import ENDPOINTS
@@ -28,10 +29,11 @@ from saferev.static_acceptance import FilePin
 
 class GuardCard(BaseModel):
     model_config = ConfigDict(extra="forbid", strict=True)
-    version: Literal["guarded-four-source-cycle-v1"]
+    version: Literal["guarded-four-source-cycle-v2"]
     capture_config: FilePin
     collection_manifest: FilePin
     implementation_sha256: Digest
+    decoder_sha256: Digest
     max_wall_seconds: int = Field(ge=1, le=120)
     max_transport_response_bytes: int = Field(ge=1, le=20_000_000)
     max_transport_total_bytes: int = Field(ge=1, le=80_000_000)
@@ -129,6 +131,43 @@ class _Spool(httpx.SyncByteStream):
             )
 
 
+class _Decoded(httpx.SyncByteStream):
+    def __init__(self, spool: _Spool, encoding: str, limit: int) -> None:
+        self.spool, self.encoding, self.limit = spool, encoding, limit
+
+    def __iter__(self) -> Iterator[bytes]:
+        count = 0
+        failure: str | None = None
+        try:
+            for chunk in bounded_http.decode_chunks(self.spool, self.encoding, self.limit):
+                count += len(chunk)
+                yield chunk
+        except BaseException as error:
+            failure = type(error).__name__
+            if isinstance(error, httpx.DecodingError):
+                # HTTPX may discard its iter_bytes buffer on decoder failure.
+                # The frozen worker charges its full pending reservation for
+                # TransportError, so do not return unobserved output to budget.
+                raise httpx.ReadError("Bounded decoding failed; retain full byte charge") from error
+            raise
+        finally:
+            self.close()
+            _save(
+                self.spool.folder / "decode_result.json",
+                {
+                    "encoding": self.encoding,
+                    "decoded_bytes": count,
+                    "output_limit": self.limit,
+                    "status": "FAILED" if failure else "ENCODING_COMPLETE",
+                    "error_type": failure,
+                    "transport_headers_preserved_in": "result.json",
+                },
+            )
+
+    def close(self) -> None:
+        self.spool.close()
+
+
 class _Transport(httpx.BaseTransport):
     def __init__(
         self, inner: httpx.BaseTransport, worker: CaptureWorker, card: GuardCard, deadline: float
@@ -156,7 +195,8 @@ class _Transport(httpx.BaseTransport):
             raise httpx.ReadError("Request outside pinned four-source stream/filter contract")
         with closing(sqlite3.connect(self.worker.db.as_uri() + "?mode=ro", uri=True)) as db:
             pending = db.execute(
-                "SELECT id FROM attempts WHERE stream=? AND status=?", (feed.stream_id, "PENDING")
+                "SELECT id,charged FROM attempts WHERE stream=? AND status=?",
+                (feed.stream_id, "PENDING"),
             ).fetchall()
         if len(pending) != 1:
             raise httpx.ReadError("Cannot uniquely bind transport to pending capture attempt")
@@ -197,10 +237,14 @@ class _Transport(httpx.BaseTransport):
         }
         if not isinstance(response.stream, httpx.SyncByteStream):
             raise httpx.ReadError("Synchronous capture requires a synchronous transport stream")
+        spool = _Spool(response.stream, self, folder, metadata)
+        headers = response.headers.copy()
+        encoding = headers.pop("content-encoding", "identity")
+        headers.pop("content-length", None)
         return httpx.Response(
             response.status_code,
-            headers=response.headers,
-            stream=_Spool(response.stream, self, folder, metadata),
+            headers=headers,
+            stream=_Decoded(spool, encoding, int(pending[0][1])),
             extensions=response.extensions,
         )
 
@@ -221,6 +265,8 @@ def guarded_capture(
     )
     if hashlib.sha256(Path(__file__).read_bytes()).hexdigest() != card.implementation_sha256:
         raise ValueError("Capture guard implementation differs from card")
+    if hashlib.sha256(Path(bounded_http.__file__).read_bytes()).hexdigest() != card.decoder_sha256:
+        raise ValueError("Bounded decoder implementation differs from card")
     config = CaptureConfig.model_validate_json(_pinned(card.capture_config))
     _pinned(card.collection_manifest)
     if (
@@ -262,7 +308,12 @@ def guarded_capture(
     signal.signal(signal.SIGALRM, exhausted)
     signal.setitimer(signal.ITIMER_REAL, seconds)
     try:
-        with httpx.Client(transport=guarded, trust_env=False, follow_redirects=False) as client:
+        with httpx.Client(
+            transport=guarded,
+            trust_env=False,
+            follow_redirects=False,
+            headers={"Accept-Encoding": "gzip, deflate, identity"},
+        ) as client:
             outcomes = worker.cycle(client, clock=clock)
         result: dict[str, object] = {
             "status": "BOUNDED_CAPTURE_CYCLE_RETURNED",
@@ -271,7 +322,8 @@ def guarded_capture(
             "transport_bytes_retained": guarded.received,
             "model_calls": 0,
             "claim_changes": 0,
-            "decoding": "NOT_DECODED",
+            "decoding": "SOURCE_NOT_PARSED",
+            "transport_decoding": "BOUNDED_V2",
         }
         _save(worker.folder / "guard_result.json", result)
         return result

@@ -22,6 +22,7 @@ from typing import Literal
 import httpx
 from pydantic import AwareDatetime, BaseModel, ConfigDict, Field
 
+from saferev.bounded_http import DecodedLimitError, response_chunks
 from saferev.capture_worker import _process_lock, _save_content
 
 STATIC_URL = "https://cdn.mbta.com/MBTA_GTFS.zip"
@@ -282,7 +283,11 @@ def acquire_static_context(
                 with (
                     (store / "partial.body").open("xb") as partial_handle,
                     client.stream(
-                        "GET", STATIC_URL, follow_redirects=False, timeout=bounds.timeout_seconds
+                        "GET",
+                        STATIC_URL,
+                        follow_redirects=False,
+                        timeout=bounds.timeout_seconds,
+                        headers={"Accept-Encoding": "gzip, deflate, identity"},
                     ) as response,
                 ):
                     result["http_status"] = response.status_code
@@ -291,7 +296,9 @@ def acquire_static_context(
                         for k in ("content-type", "content-length", "etag", "last-modified", "date")
                         if k in response.headers
                     }
-                    for chunk in response.iter_bytes(chunk_size=65_536):
+                    for chunk in response_chunks(
+                        response, min(bounds.max_response_bytes, bounds.max_total_bytes)
+                    ):
                         check_time()
                         remaining = min(bounds.max_response_bytes, bounds.max_total_bytes) - len(
                             body
@@ -316,6 +323,8 @@ def acquire_static_context(
             OSError,
             RuntimeError,
         ) as error:
+            if isinstance(error, DecodedLimitError):
+                result["truncated"] = True
             result["error"] = f"{type(error).__name__}: {error}"
         except KeyboardInterrupt:
             result["status"] = "INTERRUPTED"

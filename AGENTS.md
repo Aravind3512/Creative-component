@@ -95,3 +95,13 @@ bytes without semantic inspection; repository transfer is not reference delivery
 Check remote head before pushing, never force-push, and retain remote-only files.
 If sync fails, retain the local checkpoint, record the failure and retry only when
 actionable. No new background service is authorized. See docs/maintenance/GITHUB_SYNC.md.
+
+## Current HTTP/capture boundary
+
+Use capture_guard v2 with its pinned bounded_http decoder for new four-root live
+collection. Current application feed fetches use sources.fetch_source and current
+model HTTP uses ollama_client; both route through bounded_http. Frozen capture_worker,
+http.read_response and cap.fetch_live_cap direct network paths are historical
+reproduction APIs with retained known v1 compression behavior; do not use them for
+new live work or alter their frozen bytes. Offline CAP parsing remains supported.
+See outputs/bounded_decode_fix_v1/README.md. Old cards cannot be silently upgraded.

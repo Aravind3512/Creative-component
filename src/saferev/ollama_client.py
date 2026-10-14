@@ -6,7 +6,7 @@ import re
 import httpx
 from pydantic import BaseModel, ConfigDict, ValidationError
 
-from saferev.http import read_response
+from saferev.bounded_http import read_response
 from saferev.schemas import AlertAnalysis, Claim, NormalizedMessage, RevisionProposal
 
 OLLAMA_CHAT_URL = "http://localhost:11434/api/chat"

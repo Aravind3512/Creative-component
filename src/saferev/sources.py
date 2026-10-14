@@ -10,8 +10,8 @@ from urllib.parse import urlparse
 import httpx
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
+from saferev.bounded_http import read_response
 from saferev.cap import CapIngestError, parse_cap_xml, save_raw_cap
-from saferev.http import read_response
 from saferev.schemas import NormalizedMessage
 
 
