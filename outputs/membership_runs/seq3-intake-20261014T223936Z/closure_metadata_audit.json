@@ -1,0 +1,40 @@
+{
+  "status": "ACTUAL_LATER_COHORT_STRUCTURALLY_VERIFIED",
+  "captured_sources": 4,
+  "incoming_records": 1946,
+  "registered_versions": 19704,
+  "components": 1923,
+  "component_status_counts": {
+    "quarantined": 1622,
+    "reserved": 29,
+    "development": 272
+  },
+  "new_assignment_keys": 10,
+  "total_assignment_keys": 50,
+  "new_link_events": 50736,
+  "prohibited_merge_components": 0,
+  "source_policy_ready_records_by_family": {
+    "WZDX": 2173
+  },
+  "complete_index_exact": true,
+  "raw_transport_database_config_files_unchanged": 25,
+  "source_meaning_inspected": false,
+  "eligible_real_pairs": 0,
+  "sequence_quota_credit": 0,
+  "quota_status": "REQUIRES_BOUND_PAIR_AND_SEQUENCE_INVENTORY; assignment counts are not quota contributions",
+  "execution_code_preserved": {
+    "src/saferev/group_registry.py": {
+      "path": "outputs/registry_snapshot_v1/group_registry_before.py.txt",
+      "sha256": "64a591ebbcdff574d3718fab14171608e123271fdbcfdd48858a2ee8d76427f8"
+    },
+    "src/saferev/membership.py": {
+      "path": "outputs/registry_snapshot_v1/membership_before_snapshot_dependency.py.txt",
+      "sha256": "0ef98bb7c5e20a961fec2e333bdf63631210746aff9966f8b1348d76fd5f3cc4"
+    }
+  },
+  "frozen_assignment_functions_AST_unchanged": true,
+  "post_commit_code_amendment": "Storage guard/dependency pin introduced after this transaction; prior execution source bytes retained, not silently relabeled as current hashes",
+  "ledger_bytes": 134024409,
+  "ledger_commit_sha256": "46a77fa074698dcde50455bb9065b873806fa7c5a683ee2ef8360e035314825e",
+  "audited_registry_sha256": "9dd876bb8bd0602cee84939759ea61d0953db7d01de180731eb931b91ed394e6"
+}

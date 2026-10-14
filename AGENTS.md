@@ -93,6 +93,15 @@ research gates complete. Do not rerun unchanged tests merely to create a commit.
 Exclude credentials, .venv/.git internals and disposable caches. Preserve raw evidence
 bytes without semantic inspection; repository transfer is not reference delivery.
 Check remote head before pushing, never force-push, and retain remote-only files.
+The active data/collection_registry_v1/events.jsonl exceeded GitHub's100MiB limit.
+Keep its runtime path/bytes local; persist exact bytes with `.venv/bin/python -m
+saferev.registry_snapshot --snapshot data/collection_registry_v1/events.jsonl` after
+every registry write and before each checkpoint. Commit REGISTRY_SNAPSHOT.json and
+all content-addressed registry_snapshots/ archives/sidecars; retain older snapshots.
+Fresh checkouts must restore with `.venv/bin/python -m saferev.registry_snapshot
+--restore data/collection_registry_v1/REGISTRY_SNAPSHOT.json` before registry use.
+Missing or incompatible published prefixes fail explicitly, never create a new
+empty tracker. Do not stage the oversized active file or hide it with Git index flags.
 If sync fails, retain the local checkpoint, record the failure and retry only when
 actionable. No new background service is authorized. See docs/maintenance/GITHUB_SYNC.md.
 

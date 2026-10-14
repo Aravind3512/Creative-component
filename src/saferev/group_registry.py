@@ -18,6 +18,7 @@ from pydantic import AwareDatetime, BaseModel, ConfigDict, Field, model_validato
 
 from saferev.cap_policy import Digest, Text
 from saferev.capture_worker import _process_lock
+from saferev.registry_snapshot import guard_registry_snapshot
 
 SALT = b"saferev-evaluation-v1|2026-10-12|split-01"
 DOMAIN = b"saferev-component-v1\x00"
@@ -220,8 +221,10 @@ class GroupRegistry:
         self.lock = path.with_suffix(path.suffix + ".lock")
         if path.is_symlink() or self.lock.is_symlink():
             raise ValueError("Registry/log lock cannot be symlinks")
+        guard_registry_snapshot(path)
 
     def events(self) -> list[Event]:
+        guard_registry_snapshot(self.path)
         if not self.path.exists():
             return []
         data = self.path.read_bytes()

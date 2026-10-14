@@ -3249,3 +3249,47 @@ complete index/code. Step2.5 IN PROGRESS, all actual quotas still unfulfilled.
 Maintained code/docs staged diff checks pass; two original blank-context whitespace
 markers in the retained unified patch are preserved as patch syntax. Protected
 preexisting files accounted for, no missing/frozen-source/report changes.
+
+## October14,2026 — Step2.5 actual later intake and lossless GitHub size recovery
+
+The later four-root window closed and the pinned current membership transaction
+completed once:4attempts,1,946incoming records,50,736new LINK facts,10new assignment
+keys. Result/index retained under outputs/membership_runs/seq3-intake-20261014T223936Z/.
+Metadata audit verifies complete19,704version coverage,1,923components(1,622quarantine,
+29reserved,272development),50total keys,zero prohibited merge components and25capture/
+transport/database/config files unchanged.2173source-policy-ready WZDx observations
+are not pair counts; actual pair/sequence quota credit remains0pending inventory.
+No fresh source meaning/model/claim action. Captured/executed implementation hashes
+remain bound; original GroupRegistry/membership bytes archived before later changes,
+not silently declared identical to current source. Frozen assignment ASTs unchanged.
+
+Concrete persistence blocker: legitimate new links grew the active ledger above
+GitHub100MiB. Implemented src/saferev/registry_snapshot.py, test_registry_snapshot.py,
+GroupRegistry constructor/read prefix guard and a transitive membership dependency
+pin. Logical data path/bytes stay local unchanged. Latest Git trees use an explicitly
+mapped content-addressed gzip plus immutable sidecar/current marker; older plaintext
+Git history retained. No link discarded, fixture substituted, Git index hiding flag
+or separate tracker/service. Update .gitignore only for the oversized active file;
+all exact bytes remain in the repository representation. Snapshot after every
+registry write before checkpoint; restore explicitly on fresh checkout, with guard
+preventing an empty/stale registry and refusing overwrite of existing/later work.
+AGENTS, GitHub sync guidance, architecture and folder map record that requirement.
+
+Actual snapshot raw134,025,249bytes, SHA
+9dd876bb8bd0602cee84939759ea61d0953db7d01de180731eb931b91ed394e6, gzip23,825,285bytes.
+A temporary isolated restore reproduced every byte/hash and missing-ledger guard;
+disposable duplicate removed, active file untouched. Nine authored cases pass0.29s;
+full677tests19.26s, Ruff no-cache, strictMypy53files, frozenpilot and in-memory saved
+packet/replay/CAP reproduction pass. Existing AppTests included; no new UI/browser/
+server/install/platform or independent Astra review claim. Evidence:
+outputs/registry_snapshot_v1/, including old execution source bytes and actual restore.
+
+Earlier NWS import v1/v2 cards are stale and unexecuted; additive v3 now pins current
+code and the new complete registered index. Path outputs/nws_cohort_v1/
+actual_cohort_card_v3.json, SHA
+f595c95e93699279cceedcb53e24691dd425bc1159fbf4994e659dd705ed1b23.
+No body GET or active import before its original00:00UTC gate; same single-use run
+folder remains absent. Step2.5 IN PROGRESS; next save/verify the complete lossless
+checkpoint, then bound pair-inventory work or the NWS import when its window closes.
+Do not equate assigned groups with quota-contributing pairs/sequences or bypass
+quarantine, source context, reserved-reference method freeze or Steps3–4 limits.

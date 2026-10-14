@@ -1,0 +1,13 @@
+{
+  "status": "PREPARED_NOT_EXECUTED",
+  "card_path": "outputs/nws_cohort_v1/actual_cohort_card_v3.json",
+  "card_sha256": "f595c95e93699279cceedcb53e24691dd425bc1159fbf4994e659dd705ed1b23",
+  "not_before_utc": "2026-10-15T00:00:00Z",
+  "single_use_run_folder": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1",
+  "supersedes": "outputs/nws_cohort_v1/actual_cohort_card_v2.json",
+  "superseded_reason": "Later four-root intake changed complete registered index; delta-link/storage guard code and transitive dependency pins changed",
+  "all_attempts": 64,
+  "new_live_capture_authorized": false,
+  "source_policy_readiness_promotion": false,
+  "metadata_only": "Prepared from existing local v2 request and the already-logged current index/result; no new source reads or registry write"
+}

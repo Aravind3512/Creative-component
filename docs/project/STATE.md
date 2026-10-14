@@ -47,6 +47,41 @@ Receipt: docs/maintenance/GITHUB_SYNC_2026-10-14_RESULT.json. Its inventory desc
 that exact checkpoint; later receipt/context edits are subsequent commits. GitHub
 accepted two large registry files with warnings; check growth before future saves.
 
+## Latest2.5 checkpoint — later cohort imported; lossless oversized-ledger storage
+
+Actual seq3-intake-20261014T223936Z imported all4captures after22:44:36UTC:1,946new
+records,50,736new links,10new assignment keys. Complete index exactly covers19,704
+versions;1,923components(1,622quarantine,29reserved,272development),50totalkeys and
+zero prohibited merge components.25source/transport/database/config files hash-
+unchanged. Metadata-only audit retained; no semantic/model/claim action. Pair/sequence
+quota credit stays0 until a bound inventory;2173readyWZDx records are not2173pairs.
+Current index: outputs/membership_runs/seq3-intake-20261014T223936Z/metadata_index.jsonl,
+SHA319f997eea25d3f769e4345c2f4204d11529aa135447fa0edbf0cc2934103786.
+Audit: closure_metadata_audit.json beside it. New raw data/card/transport artifacts:
+data/collection_v2/ and outputs/collection_v2/seq3-intake-20261014T223936Z/.
+
+The active ledger reached134,025,249bytes, above GitHub100MiB. Exact bytes now have a
+23,825,285byte lossless gzip checkpoint, marker and immutable sidecar under
+ data/collection_registry_v1/registry_snapshots/ and REGISTRY_SNAPSHOT.json. Active
+runtime file remains local unchanged at events.jsonl; latest Git tree stores its
+lossless representation, older plaintext history retained. Fresh checkout MUST restore
+before registry use; guard fails for missing/incompatible published prefixes.
+Snapshot after EVERY registry write before GitHub save (see AGENTS/GITHUB_SYNC).
+Actual isolated restore reproduced exact size/SHA; no source data removed/replaced.
+New registry_snapshot.py and startup/read guard:677tests19.26s, focused9tests0.29s,
+Ruff, strictMypy53files, frozenpilot/reproduction pass. Original execution-code bytes
+retained, frozen assignment functions unchanged. Evidence: outputs/registry_snapshot_v1/.
+
+Current NWS conservative import card is outputs/nws_cohort_v1/actual_cohort_card_v3.json,
+SHAf595c95e93699279cceedcb53e24691dd425bc1159fbf4994e659dd705ed1b23.
+Earlier cards stale/unexecuted, retained. V3 pins current code and the new complete
+index; still must wait until October15 00:00UTC(October14 7pmChicago). Same single-use
+run folder outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1, absent.
+Next immediate action: verify snapshot save/GitHub transfer, then bound real-pair
+inventory work or NWS conservative import at its closed-window gate, followed by
+read-only result/index/event audit. No extra CAP/static GET authorized. Step2.5 and
+all per-source quota/reference gates remain incomplete; no Steps3–4 work.
+
 ## Active continuation — new bounded four-root capture, intake correction verified
 
 Fresh cohort seq3-intake-20261014T223936Z:4HTTP200,493,070transport/5,479,277decoded

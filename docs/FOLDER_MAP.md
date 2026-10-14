@@ -118,3 +118,5 @@ Closed NWS conservative cohort import: [contract, current card and offline check
 NWS import verification: [read-only proof/index/event audit and checks](../outputs/nws_cohort_audit_v1/README.md). No automatic repair or eligibility grant.
 
 Later bounded four-root intake: [cards and receipt audit](../outputs/collection_v2/seq3-intake-20261014T223936Z/transport_integrity.json). [General membership delta-link fix](../outputs/membership_delta_links_v1/README.md) preserves full screening without duplicate old ledger facts.
+
+Oversized active registry: [lossless checkpoint, restore command and actual proof](../outputs/registry_snapshot_v1/README.md). Git stores all bytes as content-addressed gzip/sidecars; restore the original events.jsonl path before collection on a fresh checkout.

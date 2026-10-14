@@ -52,3 +52,27 @@ location docs/maintenance/CLEANUP_PROMPT.md. The remote outputs/.DS_Store is alr
 removed locally and is excluded from the resulting tree. No source/report content
 is rewritten as part of the sync. Metadata-only file hashes/inventory document the
 snapshot without source semantic inspection.
+
+## Oversized active registry — October14
+
+The complete active ledger grew beyond GitHub's100MiB limit during the later real
+cohort. Its logical bytes remain local at data/collection_registry_v1/events.jsonl,
+which is intentionally ignored in new trees. All bytes are stored losslessly in
+data/collection_registry_v1/registry_snapshots/<raw-sha256>.jsonl.gz, with immutable
+JSON sidecars and current REGISTRY_SNAPSHOT.json. Older plaintext Git history and
+older compressed snapshots remain retained. This is the sole size-related storage
+representation exception; do not silently omit new evidence or other project files.
+
+After every registry write (including structural access logs), before staging/pushing,
+run `.venv/bin/python -m saferev.registry_snapshot --snapshot
+data/collection_registry_v1/events.jsonl`. Verify the active full SHA/size exactly
+match the current marker, then stage the marker/all new archives/sidecars. Prefix
+validation allows working appends but is not evidence they have been checkpointed;
+Git status cannot show changes to the ignored active file, so always snapshot it.
+
+Fresh checkouts must run `.venv/bin/python -m saferev.registry_snapshot --restore
+data/collection_registry_v1/REGISTRY_SNAPSHOT.json` after environment setup and before
+registry work. Restoration refuses to overwrite different/later local bytes. The
+registry guard rejects missing/incompatible published prefixes instead of creating
+an empty tracker. Source code and runtime path/schema remain intact. See
+outputs/registry_snapshot_v1/ for exact actual bytes/hash and isolated restore proof.

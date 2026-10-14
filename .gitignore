@@ -13,6 +13,9 @@ __pycache__/
 .coverage
 htmlcov/
 # Project data and retained evidence are versioned in the private GitHub repository.
+# The oversized active ledger is stored losslessly via REGISTRY_SNAPSHOT.json and
+# content-addressed gzip artifacts; restore before collection on a fresh checkout.
+/data/collection_registry_v1/events.jsonl
 work/
 
 # Regenerable presentation intermediates; retain final exports under outputs/.

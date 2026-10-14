@@ -459,3 +459,16 @@ only new/changed LINK facts append after prior/new resolution rules. Assignment/
 logic unchanged. Result includes new_link_events. Original source/patch/checks:
 outputs/membership_delta_links_v1/. Existing captured manifests remain historical;
 subsequent intake uses an explicit amendment and separately pinned current card.
+
+## Lossless oversized registry checkpoint — October14
+
+registry_snapshot.py streams the existing locked events.jsonl into a content-addressed
+gzip/immutable sidecar and atomically updates REGISTRY_SNAPSHOT.json. Active path/
+bytes unchanged; Git stores that lossless representation after100MiB exceeded.
+GroupRegistry validates the published prefix at startup/read/append, allowing later
+appends but rejecting missing/truncated/incompatible active data. Fresh checkout must
+restore first with python -m saferev.registry_snapshot --restore <marker>; restore
+verifies compressed/decoded size/hash and publishes only a missing file. No overwrite
+of different/later work. Re-snapshot after every write before checkpoint, including
+ACCESS logs. No background job/index hiding flags or assignment-schema changes.
+Current exact snapshot/actual isolated restore evidence: outputs/registry_snapshot_v1/.
