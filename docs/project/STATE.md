@@ -47,6 +47,23 @@ Receipt: docs/maintenance/GITHUB_SYNC_2026-10-14_RESULT.json. Its inventory desc
 that exact checkpoint; later receipt/context edits are subsequent commits. GitHub
 accepted two large registry files with warnings; check growth before future saves.
 
+## Latest2.5 checkpoint — read-only NWS body binding verified offline
+
+Added nws_body_binding.py: externally pinned approved card, manifest/controller/
+pending checks, full ordered attempt inventory and byte accounting, parent URI
+metadata replay, lock/path/hash/encoding checks with structural-only access logs.
+Body bytes are excluded from serialization; no policy/group/semantic permission
+granted. Existing index stubs still need explicit non-version attachment handling;
+never bypass quarantine or reinterpret stubs to fill quotas. Artifacts:
+outputs/nws_body_binding_v1/. Full647 tests(17.17s), focused13, Ruff, strict Mypy53
+files, frozen pilot and saved reproduction pass. No fresh actual body read, live
+request, model call or production registry mutation; no Astra review of this module.
+
+Approved NWS run below remains unexecuted until20:00UTC. Its card/manifest/dependency
+pins were rechecked unchanged after adding the separate reader. Next: execute the
+one bounded run inside its window, preserve its raw receipts and then apply typed
+structural binding; retain genuine failures/shortfalls and unresolved grouping gates.
+
 ## Current continuation — October14 — compression boundary corrected
 
 Astra findings2/3 are corrected in the current supported paths: bounded_http caps
@@ -61,8 +78,8 @@ was interrupted by a service flag; no independent fix-review pass is claimed.
 
 Live compression hold is resolved for the new v2 boundary only; any new four-root
 run still needs its own current additive hashed config/manifest/guard card. Quotas
-and reference freezes remain unmet. Next bounded2.5 task: typed NWS body receipt
-binding and metadata attachment handling; no source semantic delivery.
+and reference freezes remain unmet. Typed NWS receipt binding is now verified as recorded above; remaining2.5 work
+includes actual capture/binding and metadata attachment handling, no semantic delivery.
 
 Replacement NWS run explicitly approved: outputs/nws_body_capture_v2/
 nws_body_card_approved.json, SHA1358d3f0ccf7166cff8191b50e66f0430b58afc492b89d35136de09ab849ff20.

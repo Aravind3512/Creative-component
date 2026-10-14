@@ -32,7 +32,7 @@ numbered gate; any live capture remains bounded by an additive collection card.
 | 2.2 | Pin collection/capture/split contracts and implement offline-tested capture-only boundary | verified; v2 compression correction verified | October 13 closure below: disabled hashed card/schema/manifest and separate worker, 20 focused checks, 300 full combined tests, Ruff/strict Mypy 29 files, exact frozen reproduction, preservation and active schedule parity. No live capture or split assignment. |
 | 2.3 | Source-aware decoding and policy-eligible revision candidates | verified | October 13 offline policy gate closure: ten modules/190 focused boundaries, full 490 tests, Ruff/Mypy 40 files, official schema/package verification and preserved freezes. Real quotas/reservation/semantic truth not inferred; live context gaps retained. |
 | 2.4 | Conservative grouping, exposure registry and fresh reservation | verified | October 14 actual first intake gate: four bounded captures, complete metadata/exposure screening, 40 assignments/24 reserved WZDx candidate components, zero prohibited overlap or semantic delivery; shared-parent denial passes. outputs/step2_4_closure_v1/. Quota contributions remain zero; source exclusions retained. October14 registry race correction: outputs/registry_race_fix_v1/, three regressions/full621 tests; original single-writer evidence retained. |
-| 2.5 | Bounded live collection toward per-source targets | in progress | V2 bounded-decode/eof correction verified; current additive cards required. Replacement NWS body card explicitly approved for October14 20:00–October15 00:00UTC, one bounded run; no request yet. Next typed receipt/attachment intake and genuine quota evidence. |
+| 2.5 | Bounded live collection toward per-source targets | in progress | V2 bounded-decode/eof correction verified; current additive cards required. Replacement NWS body card explicitly approved for October14 20:00–October15 00:00UTC, one bounded run; no request yet. Typed body receipt reader verified offline; next actual bounded capture/binding, attachment intake and genuine quota evidence. |
 | 2.6 | Blinded silver references | pending | Two separate source-only passes, retained disagreements/failures, eligible references/exclusions and reserved-access prerequisite freeze; unresolved cross-stage dependencies block advancement. |
 | 2.7 | Freeze benchmark release and independently close Step 2 | pending | All four coverage targets, immutable manifests/labels/exposure accounting, reproduction, independent closure evidence and completed automation deletion. |
 
@@ -2987,3 +2987,45 @@ are valid, and implement typed body-receipt/index attachment intake offline. Fut
 root-feed runs require new guard-v2 cards. Quotas/source-context and method/input-
 transform freeze remain real gates; fixes/captures grant no credit. Step2 incomplete;
 scheduled continuation stays active. GitHub checkpoint records this milestone.
+
+
+## October14,2026 — Step2.5 NWS body receipt binder verified offline
+
+Continued after the compression-fix/GitHub checkpoint with a separate readonly
+nws_body_binding.py and13 regression cases in tests/test_nws_body_binding.py. The
+reader validates the externally pinned approved card, manifest/controller/pending
+receipts, all unique ordered attempt folders/results and byte charge totals; binds
+parent URL metadata and exact content/transport paths/hashes/encoding under an idle
+shared lock. Corrupt or failed captures cannot become usable; invalid controller
+metadata fails explicitly without repair. Body bytes are excluded from serialization
+and diagnostics do not echo raw content. Structural accesses are logged; no semantic
+reference delivery or policy/grouping/assignment API is introduced.
+
+Local inspection caught the need to retain checksum-decode failures as typed binding
+issues rather than an unhandled zlib exception; a coherently modified-wire checksum
+regression now covers it. Pending/result mismatch, duplicate keys, omitted attempts,
+path escape, hash corruption, active lock, failed HTTP and two-attempt accounting
+are also tested with authored mock captures. Store contents remain byte-identical
+after successful binding. Initial12-test run retained; final focused13 pass in2.21s.
+
+Full647 tests pass in17.17s (existing AppTests included), Ruff no-cache, strict
+Mypy53files, diff/frozen pilot and saved packet/replay/legacy CAP in-memory
+reproduction pass. Actual approved capture card/manifest/dependency hashes rechecked
+unchanged; this separate module does not invalidate that approval. No live request,
+actual fresh body read, model/claim/reference call or production registry mutation.
+No separate Astra review of this new reader. Artifacts/checks/preservation under
+outputs/nws_body_binding_v1/. No UI/browser/new-install or cross-platform claim.
+
+Step2.5 remains IN PROGRESS, not a closure: capture_usable is local byte consistency,
+not CAP policy eligibility/authentication/complete feed/semantic correctness. Native
+metadata/index-stub attachment design and full grouping/exposure screening remain
+required; stubs cannot be silently dropped or converted to real versions. Quotas and
+future reserved-reference method/input-transform freeze remain unmet.
+
+Next immediate action: run the one explicitly approved NWS card only October14
+20:00–October15 00:00UTC (Chicago3–7pm), with all original bounds and one fresh store;
+retain failures/partials/shortfalls, then bind receipts structurally before further
+source-policy/attachment work. At the offline checkpoint the window has not opened,
+no body store exists and no requests have executed. The existing five-hour schedule
+remains active; do not duplicate jobs or extend the window. Save this milestone to
+the approved GitHub repository.

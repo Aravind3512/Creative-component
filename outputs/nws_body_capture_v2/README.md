@@ -13,5 +13,6 @@ Approved card SHA256:1358d3f0ccf7166cff8191b50e66f0430b58afc492b89d35136de09ab84
 Status APPROVED_NOT_EXECUTED. Proposal/approval/manifest/pins remain separate files.
 No body request executed during preparation; store must remain absent until execution.
 Recheck all pins/window/single-use store before running; never extend or retry invisibly.
-Body receipts still need typed binding and metadata attachment/group screening before
+The offline typed reader is now available under outputs/nws_body_binding_v1/. Actual
+body receipts still need binding and metadata attachment/group screening before
 policy eligibility or semantic delivery. Capture is not pair/group/sequence credit.

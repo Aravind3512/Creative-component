@@ -1,0 +1,14 @@
+{
+  "command": [
+    ".venv/bin/mypy",
+    "--cache-dir=/dev/null",
+    "--strict",
+    "src",
+    "outputs/existing_capture_audit_v1/audit.py",
+    "outputs/collection_context_v1/acquire_approved_once.py",
+    "outputs/group_registry_v1/bootstrap.py",
+    "scripts/restore_research_data.py"
+  ],
+  "exit_code": 0,
+  "seconds": 8.593
+}

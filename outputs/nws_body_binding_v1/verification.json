@@ -1,0 +1,23 @@
+{
+  "status": "READONLY_BODY_BINDING_VERIFIED_OFFLINE",
+  "files": {
+    "src/saferev/nws_body_binding.py": "7e805aa159913b281a33abf0f196fecfd5a39a93fd797fca45ae6b5b24407423",
+    "tests/test_nws_body_binding.py": "e265f621446ea450d73024b01a64b2568517f840be7a81771c0c27324212c940"
+  },
+  "focused_tests": "13 passed in2.21s",
+  "full_tests": "647 passed in17.17s",
+  "mypy": "PASS53 files",
+  "ruff": "PASS",
+  "pilot": "FROZEN_INPUTS_VALID",
+  "reproduction": {
+    "packet": true,
+    "replay": true,
+    "legacy_cap": true,
+    "approved_capture_pins_still_match": true
+  },
+  "live_requests": 0,
+  "actual_fresh_body_reads": 0,
+  "production_registry_mutations": 0,
+  "source_policy_or_membership_eligibility": "NOT_GRANTED",
+  "independent_Astra_review": "NOT_PERFORMED; prior followup service flag preserved separately"
+}

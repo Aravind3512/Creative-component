@@ -406,3 +406,13 @@ reserves full output charge even when HTTPX discards a buffered decoded prefix.
 No source parse/semantic inference occurs at the transport layer. New membership
 cards pin the decoder; old cards/worker/pilot bytes remain untouched. See
 outputs/bounded_decode_fix_v1/ and replacement NWS card outputs/nws_body_capture_v2/.
+
+
+## Read-only NWS body binding — October14
+
+bind_nws_body checks stored approved card/controller/pending receipts and complete
+attempt inventory/accounting, then parent URI plan and exact body/transport hashes,
+paths and encoding. It holds the existing body lock shared/nonblocking and logs
+structural access in GroupRegistry. BodyBinding excludes body bytes from JSON and
+leaves source policy/attachment/grouping/benchmark status unassessed. No intake
+mutation, model delivery or live request. See outputs/nws_body_binding_v1/.
