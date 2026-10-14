@@ -794,3 +794,8 @@ API verified matching tree99915c680559831fa295c87c880775c73647fca2.
 All332changed files included. GitHub accepted the91.84MiBledger with a size warning;
 recheck future growth before saving. Receipt: outputs/nws_body_capture_v2/
 run_verification/github_checkpoint.json. No additional test run for receipt metadata.
+
+Attachment checkpoint c771115901a1e87c8cc7112c9d8264d5a4a0784d pushed to the
+authorized private GitHub repository; API verified matching tree
+36a474176a7db521bd2852f297f763471d4bc30b. Receipt: outputs/nws_attachment_v1/
+github_checkpoint.json. No additional tests for sync-receipt metadata.

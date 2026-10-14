@@ -3114,3 +3114,8 @@ Save this coherent verified checkpoint to the authorized private GitHub reposito
 Staged diff check: maintained code/docs pass. Whole staged evidence reports ten
 original trailing-whitespace diagnostics in two retained pytest failure logs;
 those raw log bytes are preserved, not reformatted to hide the failure record.
+
+Attachment checkpoint c771115901a1e87c8cc7112c9d8264d5a4a0784d pushed to the
+authorized private GitHub repository; API verified matching tree
+36a474176a7db521bd2852f297f763471d4bc30b. Receipt: outputs/nws_attachment_v1/
+github_checkpoint.json. No additional tests for sync-receipt metadata.
