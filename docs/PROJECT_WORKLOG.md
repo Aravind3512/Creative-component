@@ -3163,3 +3163,8 @@ Next immediate action after00:00UTC: recheck current v2 pins, execute once, reta
 all diagnostics, audit source/store/ledger/index preservation and snapshot coverage,
 then save to private GitHub. Inspect partial receipts/ledger before any recovery;
 never duplicate capture jobs or bypass the later reference-freeze dependency.
+
+Conservative cohort checkpoint83a1945653f6eb66b3e85b05bbd9e68c56726683 pushed;
+GitHub API verified treebc84a721a0ef611c9f62904ca02205eba7ecb7b4. All25changed
+files retained. Receipt: outputs/nws_cohort_v1/github_checkpoint.json. Actual import
+remains unexecuted until its closed-window gate. No repeat tests for sync metadata.
