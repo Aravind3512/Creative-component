@@ -3450,3 +3450,12 @@ Status: Step2.5 IN PROGRESS. Next immediate step: save all current evidence and 
 ledger snapshot to approved GitHub, then bounded source-context and coverage work.
 Do not reconsume CAP/static approval, force source readiness, loosen quotas/mirrors,
 start reserved references without the method freeze or cross into Steps3–4.
+
+Checkpointd7b352c1a4b27866c8d2ec900b90f299d2bae0bb pushed and GitHub API commit/tree
+verified (tree4e80f3ce9821980dc9837df2d992d66eabf87a87). All authored execution/evidence
+files saved. Exact active ledger147,550,528bytes, SHA
+e9c964fb9c4ec0d89b6b3dd01ed87b4d483b2cd6dd79957043dd347433441e6b, equals
+current marker; complete lossless25,811,529byte archive/sidecar retained with prior
+snapshots. No active import/test job. Receipt: outputs/nws_cohort_execution_v1/
+github_checkpoint.json (subsequent documentation checkpoint). Next: source-context
+evidence and bounded collection against current index; all Step2gates unchanged.

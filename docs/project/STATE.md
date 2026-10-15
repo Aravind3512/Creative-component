@@ -65,14 +65,17 @@ related-unexpired sets. One has protected unsupported/non-Actual-public failures
 No context/readiness/eligibility promotion. Last bound WZDx audit:1pair/1reserved
 contributor,0dev/0sequences (not a new post-import WZDx audit). All per-source quotas,
 global equivalence and reserved-reference method/input-transform freeze remain open.
-Next immediate action: save exact ledger/evidence checkpoint, then bounded source-
-context/collection work. No new CAP/static GET or Steps3–4 authorized by this result.
+Next immediate action: bounded source-context/collection work using this new current
+index; keep acquisition permissions and frozen gates explicit. No new CAP/static GET or Steps3–4 authorized by this result.
 
 Production sequence-selector/context-gap fixes verified before import:692tests20.90s,
 Ruff, strictMypy54files, frozenpilot and saved reproduction PASS; not rerun for this
 data-only import. Execution wrappers pass Ruff. GitHub verified code checkpoint:
 970c49ee1c72bfe2d74802a99051f17b74ff425a, tree8f936e01d650d25da6722c63656f562fc0f19db5.
-Actual import/evidence require a subsequent checkpoint. Source-only graph ready at
+Actual import/evidence saved and GitHub API SHA/tree verified at
+d7b352c1a4b27866c8d2ec900b90f299d2bae0bb, tree4e80f3ce9821980dc9837df2d992d66eabf87a87.
+Exact ledger147,550,528bytes/SHAe9c964fb9c4ec0d89b6b3dd01ed87b4d483b2cd6dd79957043dd347433441e6b
+saved losslessly; marker equals active bytes. No active job remains. Source-only graph ready at
 2026-10-15T05:20:55Z; four source paths no recorded coverage issue, best effort only.
 False symbol resolutions checked against exact source; tests/data not indexed.
 No new independent Astra review. Refresh lossless ledger snapshot after every append.
