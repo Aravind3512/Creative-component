@@ -47,27 +47,35 @@ Receipt: docs/maintenance/GITHUB_SYNC_2026-10-14_RESULT.json. Its inventory desc
 that exact checkpoint; later receipt/context edits are subsequent commits. GitHub
 accepted two large registry files with warnings; check growth before future saves.
 
-## Current recovery — October14 late evening; verified code, NWS import next
+## Current checkpoint — October15,2026; actual NWS import verified
 
-Step2.5 IN PROGRESS. Sequence path selector and typed NWS context-gap classification
-are implemented and verified: final692tests20.90s, focused13attachment/12sequence
-cases, Ruff, strictMypy54files, frozenpilot/saved reproduction pass. Evidence:
-outputs/sequence_paths_v1/ and outputs/nws_context_gap_fix_v1/. Real graph projection
-still gives0three-version sequences; no readiness/quota promotion. Hard unsupported,
-identity/clock/schema reasons remain protected. Metadata source blockers summarized
-in outputs/step2_source_blockers_v1/summary.json; source reports remain unchanged.
+Step2.5 remains IN PROGRESS. Single pinned cardv5 actual import completed after the
+closed window:64attempts,64new unready nodes,12,653new conservative links,0newkeys,
+0eligiblepairs/modelcalls/claimchanges. Separate post-import audit PASS verifies359
+proofs, exact committed prefix/event counters and complete current19,768record index.
+Current index: outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/metadata_index.jsonl
+SHAf521990ad49a672fd52f8a20c0d6450c7c798161a6ebe7759fd0df3a04b85bff.
+Components:1,592quarantined/29reserved/272development. Current index supersedes the
+older four-root index below; historical cards/results remain unchanged. No active
+import remains; do not rerun its single-use folder. Evidence:
+outputs/nws_cohort_execution_v1/{audit,summary,result_pin,execution_state}.json.
 
-Current NWS card v5: outputs/nws_cohort_v1/actual_cohort_card_v5.json, SHA
-ad280cdd02acfba7a057c298409ee5ea405730e063af0375978dcaa4df2fa3c3.
-Cardsv1–v4 stale/unexecuted, retained. Window closed00:00UTC October15.
-Next single-use run: outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1.
-Absent at recovery; checkpoint code first, then offline conservative import once and
-externally pinned result audit. No new live/body/static GET. Current complete index
-remains the later four-root cohort below until an actual verified import publishes.
-Codebase-memory available but0indexed projects; coverage unestablished, exact known
-source/test fallback only. No new independent Astra review claim. Snapshot every
-registry append before GitHub save. WZDx1boundpair/1reservedgroup/0dev/0sequences;
-all quotas and future reserved-reference freeze remain open. No Steps3–4 work.
+All64NWS bodies have unresolved dissemination context;48also require verified
+related-unexpired sets. One has protected unsupported/non-Actual-public failures.
+No context/readiness/eligibility promotion. Last bound WZDx audit:1pair/1reserved
+contributor,0dev/0sequences (not a new post-import WZDx audit). All per-source quotas,
+global equivalence and reserved-reference method/input-transform freeze remain open.
+Next immediate action: save exact ledger/evidence checkpoint, then bounded source-
+context/collection work. No new CAP/static GET or Steps3–4 authorized by this result.
+
+Production sequence-selector/context-gap fixes verified before import:692tests20.90s,
+Ruff, strictMypy54files, frozenpilot and saved reproduction PASS; not rerun for this
+data-only import. Execution wrappers pass Ruff. GitHub verified code checkpoint:
+970c49ee1c72bfe2d74802a99051f17b74ff425a, tree8f936e01d650d25da6722c63656f562fc0f19db5.
+Actual import/evidence require a subsequent checkpoint. Source-only graph ready at
+2026-10-15T05:20:55Z; four source paths no recorded coverage issue, best effort only.
+False symbol resolutions checked against exact source; tests/data not indexed.
+No new independent Astra review. Refresh lossless ledger snapshot after every append.
 
 ## Latest2.5 evidence — first group-bound real WZDx pair
 

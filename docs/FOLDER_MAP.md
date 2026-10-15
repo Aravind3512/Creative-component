@@ -17,8 +17,8 @@ files bound into research evidence keep their original paths and names.
 | [Step 1 scheduled prompt](PROJECT_WORK_PROMPT.md) | Preserved instructions for the completed, deleted automation |
 | [Step 2 scheduled prompt](STEP2_WORK_PROMPT.md) | Exact active five-hour continuation prompt; one numbered gate per run |
 
-Step 1's eight gates are verified. SEQ3 has begun Step 2 with the bounded existing
-capture audit (2.1); live collection remains pending. Follow
+Step 1's eight gates are verified. SEQ3 is in Step2.5: bounded captures and conservative
+imports are retained, but source eligibility/coverage and reference gates remain open. Follow
 current user instructions and the state/worklog instead of old scope wording in
 frozen requirements, reports or the historical scheduled prompt.
 
@@ -111,9 +111,9 @@ Current bounded decoding correction: [v2 boundary and checks](../outputs/bounded
 
 Read-only NWS body receipt binder: [contract, limitations and checks](../outputs/nws_body_binding_v1/README.md). Current source/policy/grouping gates remain separate.
 
-Read-only NWS attachment assessment: [provenance, limits and fixture checks](../outputs/nws_attachment_v1/README.md). Complete cohort acceptance remains pending.
+Read-only NWS attachment assessment: [provenance, limits and fixture checks](../outputs/nws_attachment_v1/README.md). Complete cohort metadata import is audited; source-policy eligibility remains pending.
 
-Closed NWS conservative cohort import: [contract, current card and offline checks](../outputs/nws_cohort_v1/README.md). Actual import waits for the pinned window to close.
+Closed NWS conservative cohort import: [contract, current card and offline checks](../outputs/nws_cohort_v1/README.md). Actualv5 import and post-import audit completed; source readiness remains blocked.
 
 NWS import verification: [read-only proof/index/event audit and checks](../outputs/nws_cohort_audit_v1/README.md). No automatic repair or eligibility grant.
 
@@ -123,4 +123,8 @@ Oversized active registry: [lossless checkpoint, restore command and actual proo
 
 Real WZDx evidence: [bound pair inventory, exclusions and current contribution](../outputs/real_wzdx_pair_audit_v1/README.md). One group-bound pair/one reserved contributing group; all coverage targets remain unmet. Full source report is sealed.
 
-NWS pending admission correction: [reason classification, protected failures and checks](../outputs/nws_pending_reason_fix_v1/README.md). Current local import card is v4; older cards remain historical.
+NWS pending admission correction: [reason classification, protected failures and checks](../outputs/nws_pending_reason_fix_v1/README.md). Actual import usedv5; older cards remain historical.
+
+Actual NWS import: [execution, fixed-code blockers and audit](../outputs/nws_cohort_execution_v1/README.md).
+Structural sequences: [selector checks and actual one-edge projection](../outputs/sequence_paths_v1/README.md).
+Typed NWS pending context: [classification fix and verification](../outputs/nws_context_gap_fix_v1/README.md).

@@ -1,0 +1,19 @@
+{
+  "status": "AUDITED_NWS_IMPORT_FIXED_CODE_SUMMARY",
+  "attempts": 64,
+  "nodes": 64,
+  "source_policy_ready_nodes": 0,
+  "hard_issue_counts": {
+    "ORDINARY_PUBLIC_CLAIM_CONTEXT_UNSUPPORTED": 1,
+    "SOURCE_NOT_ACTUAL_PUBLIC": 1
+  },
+  "context_gap_counts": {
+    "IPAWS_DISSEMINATION_CONTEXT_REQUIRED": 64,
+    "IPAWS_RELATED_UNEXPIRED_REFERENCE_SET_UNVERIFIED": 48,
+    "ORDINARY_PUBLIC_CONTEXT_UNSUPPORTED": 1
+  },
+  "registry_snapshot_sha256": "e9c964fb9c4ec0d89b6b3dd01ed87b4d483b2cd6dd79957043dd347433441e6b",
+  "new_real_pair_credit": 0,
+  "source_meaning_inspected": false,
+  "new_network_model_claim_calls": 0
+}

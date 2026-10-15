@@ -31,14 +31,14 @@ old LINK events. Final verification.json records659tests/11focused/Ruff/strictMy
 frozen pilot and in-memory saved-report reproduction. Existing AppTests were included;
 no UI change, browser/server/clean-install/platform or independent Astra review claim.
 
-Actual captured cohort has NOT been imported or semantically inspected by this code.
-The current local import card is actual_cohort_card_v2.json; its external SHA/run-folder
-pin is actual_cohort_card_v2_pin.json. Earliest execution: October15 00:00UTC, October14
-7pm Chicago. Original actual_cohort_card.json remains unexecuted and superseded because
-its code pin predates the delta-link correction. Never use that stale first card.
-Preparing these cards appended two logged structural ACCESS events only; original
-ledger bytes and source files are preserved. No new public GET is authorized.
+Actual captured cohort was imported once on October15 under additive cardv5, with
+its external pin in actual_cohort_card_v5_pin.json. Cardsv1–v4 remain stale/unexecuted
+historical preparation evidence. The original window closed before execution. No
+source meaning was inspected and no new GET was performed. See
+[actual execution and audit](../nws_cohort_execution_v1/README.md):64new unready nodes,
+12,653new conservative links,0newkeys,0eligiblepairs;359proof files verified.
 
-Next: after the window closes, recheck current dependencies and the v2 card pin, then
-execute once using the pinned single-use run folder. Retain failures, quarantine,
-zero eligibility and real source shortfalls; check ledger growth before GitHub save.
+Current index is in the single-use run folder
+outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/. Do not rerun it.
+Further source context, grouping/coverage and reference gates remain open. Runtime
+ledger exact bytes are saved losslessly under the documented snapshot convention.

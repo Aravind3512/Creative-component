@@ -3410,3 +3410,43 @@ its externally pinned result/index/event proofs. No new CAP/static download, sem
 access or eligibility is authorized by that import. Step2.5 remains IN PROGRESS;
 WZDx1pair/1reserved contributor,0dev/0sequences and all source quotas remain unmet.
 Reserved references still depend on the deferred method/input-transform freeze.
+
+## October15,2026 — Step2.5 actual closed-window NWS conservative import and audit
+
+Ran the existing pinned v5 card exactly once using retained64CAP body attempts; no
+new GET/model/claim call or semantic source inspection. Execution wrappers and logs
+are in outputs/nws_cohort_execution_v1/. Original single-use output:
+outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/. Retained all64
+attempt reports, pending start receipt, complete screening/index and committed result.
+
+Actual commit:64new unready records,12,653new conservative links,0new assignmentkeys,
+0eligiblepairs. Full currentindex19,768records, SHA
+f521990ad49a672fd52f8a20c0d6450c7c798161a6ebe7759fd0df3a04b85bff;
+components1,592quarantined/29reserved/272development. Audit externally pins saved
+card/result, verifies exact committed ledger prefix and359proof files, exact published
+index, everyattempt and actual VERSION/LINK counters. PASS; no recovery/reimport.
+Committed prefixSHA0be462bbe4303656f4ec39fc9a42fcef19aa9cf4476b988e6f7047170fbf9ffb.
+The existing pending.json is historical, not a claim that execution is still active.
+
+Metadata-only fixed-code aggregation logged separately:64IPAWS dissemination context
+gaps,48related-unexpired reference-set gaps. One body also retains unsupported public
+context/non-Actual-public hard failures. No errors were reclassified into acceptance;
+all64remain unready. NWS quota contribution0. Last WZDx bound audit remains historical
+1pair/1reserved contributor,0dev/0sequences; no new post-import WZDx quota assertion.
+Other source quotas, global equivalence and reserved reference freeze remain unmet.
+
+Full-registry repeated screening made this run expensive; actual wall time to result
+publication is in execution_state.json. Preserved the pinned implementation rather
+than changing it during execution. Production source unchanged after verified code
+checkpoint970c49e (GitHub API commit/tree verified); historical final692tests20.90s,
+Ruff, strictMypy54files, frozenpilot and saved reproduction not redundantly rerun.
+Execution scripts pass Ruff; retained logs/results are actual, not a semantic accuracy
+or service availability claim. Source-only graph now indexed; checked four paths and
+both-direction relevant traces, no recorded gaps, best-effort caveat. False sha256/
+next symbol resolutions resolved by exact source, tests/data not indexed. No new
+independent Astra review. Evidence: source_graph_checks.json.
+
+Status: Step2.5 IN PROGRESS. Next immediate step: save all current evidence and exact
+ledger snapshot to approved GitHub, then bounded source-context and coverage work.
+Do not reconsume CAP/static approval, force source readiness, loosen quotas/mirrors,
+start reserved references without the method freeze or cross into Steps3–4.

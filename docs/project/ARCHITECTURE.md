@@ -484,3 +484,11 @@ binding. Current one-edge WZDx graph yields no three-version path.
 NWS attachment assessments separate typed context_gaps from protected hard issues;
 pending context prefixes do not authorize readiness or erase unsupported failures.
 Current conservative import card is additivev5; historicalv1–v4 remain unexecuted.
+
+
+Actual October15 NWSv5 conservative import is complete and audited. Authoritative
+published index is outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/metadata_index.jsonl
+(SHAf521990ad49a672fd52f8a20c0d6450c7c798161a6ebe7759fd0df3a04b85bff),19,768records.
+Earlier current-card/index statements above are historical checkpoints. See
+outputs/nws_cohort_execution_v1/ for result pins,359proof audit and explicit blockers.
+No automatic source readiness/quota or semantic access is granted by import.
