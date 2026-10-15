@@ -1,0 +1,14 @@
+{
+  "status": "COMMITTED_AND_POST_AUDIT_PASSED",
+  "started_at_utc": "2026-10-15T13:00:18.072554+00:00",
+  "tool_session": 78031,
+  "run_folder": "outputs/membership_runs/seq3-intake-proposed-20261015T123000Z",
+  "card_sha256": "456ed672fb71789e7c5ce73aeda52f09be7ad425af48bb38d1f102caabf8b00d",
+  "recovery": "Do not launch a duplicate or reuse a partial run; inspect pending/result/failure and actual ledger first.",
+  "status_history": [
+    "RUNNING_NO_COMPLETION_CLAIM",
+    "COMMITTED_POST_AUDIT_PENDING"
+  ],
+  "result": "outputs/membership_runs/seq3-intake-proposed-20261015T123000Z/result.json",
+  "audit": "outputs/collection_v3_execution_v1/intake_audit.json"
+}

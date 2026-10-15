@@ -1,0 +1,6 @@
+{
+  "card_path": "outputs/collection_v3_execution_v1/membership_card.json",
+  "card_sha256": "456ed672fb71789e7c5ce73aeda52f09be7ad425af48bb38d1f102caabf8b00d",
+  "started_at": "2026-10-15T13:00:18.228398+00:00",
+  "status": "PENDING_NO_SEMANTIC_ACCESS"
+}

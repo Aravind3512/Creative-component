@@ -40,36 +40,42 @@ Exact saved prompt: docs/STEP2_WORK_PROMPT.md. No research work ran during setup
 First delivered heartbeat completed the context-gap audit. User then requested
 continuation; context provenance and current-index WZDx rebind below are verified.
 
-## Immediate approved action — October 15 single four-root capture
+## Current Step 2.5 checkpoint — third approved capture and intake verified
 
-User explicitly approved the proposed single capture in this chat. Additive children
-and exact proposal/approved pins are in outputs/collection_approved_v3/; original
-disabled proposal unchanged. Approved guard-card SHA
-cb2af83a4d268106724783e379f8a3c290520d28206bd8b8b93137b0ae4afce0.
-Only October 15 12:30–13:00 UTC / 07:30–08:00 Chicago: max four root GETs, one cycle,
-120s wall/20s request, 20MB response and 80MB transport/decoded aggregate caps
-separately, zero retries/redirects/CAP-body followups/static ZIP/model/claim calls.
-Actual approved capture returned inside the window on the 12:42UTC heartbeat: four
-HTTP200 root attempts,515,258transport bytes retained/5,622,528decoded bytes.
-Original store now exists and is consumed; NEVER rerun this single-use capture.
-Logs: outputs/collection_v3_execution_v1/capture.log and store guard_result.json.
-Byte/receipt audit PASS: all four bind, v2 transport redecoding exactly matches raw
-hashes/lengths; recorded cycle1.456792s and all resource/window bounds pass. Fresh
-44focused/692full tests17.76s, Ruff/strictMypy54files plus wrapper, frozen pilot and
-saved reproduction PASS. Source bodies sealed; no membership/credit/model/claim
-action yet. No new runner/service/schedule was created.
-Outside/missed window or budget/conflict failure must stop, never extend approval.
-Next gate: separate pinned MembershipCard ready at
-outputs/collection_v3_execution_v1/membership_card.json, SHA
-456ed672fb71789e7c5ce73aeda52f09be7ad425af48bb38d1f102caabf8b00d.
-Do not execute before13:00UTC/08:00Chicago; source window must close. Current index
-still19,768records/f521990a. Existing ZIP is only a conditional explicit-RT-version
-comparison via additive static card; absent/mismatch stays blocked, no new ZIP GET.
-Capture audit added one STRUCTURAL ACCESS only; latest exact ledger147,730,173bytes,
-SHAc985f4053cfcb8e02b5a221d23516198ee61ea7ae0d87e0356c0cdb2a564d978,
-lossless archive/sidecar independently decompressed exactly. Raw/transport/config/
-database capture bytes unchanged; old tracked files preserved except canonical
-records and marker. NWS context, quota and reference gates remain unchanged.
+October15 approved four-root capture completed12:43:53–12:43:54UTC, inside the
+12:30–13:00UTC window:4HTTP200,515,258transport/5,622,528decoded bytes. V2 guard and
+pinned bounded decoder; no retries/CAP-body followups/static ZIP/model/claim calls.
+Approval and store are consumed; never repeat this single-use capture. Four typed
+receipts and bounded transport redecoding match exact retained raw hashes/lengths;
+24capture files unchanged. Source fields remain sealed from semantic inspection.
+
+Separate pinned MembershipCard456ed672fb71789e7c5ce73aeda52f09be7ad425af48bb38d1f102caabf8b00d
+executed only after13:00UTC. Actual commit and separate post-audit PASS:1,931new
+records,4,383delta links,2assignment keys; complete current21,699record index:
+outputs/membership_runs/seq3-intake-proposed-20261015T123000Z/metadata_index.jsonl,
+SHAbcc27be3303a135590873d70f7387fba08b6a7a53a7c78c9deeb4cd640cf8f25.
+Audit verifies39original proofs, exact committed prefix and actual event/policy/
+index counters. Current components2,047quarantined/30reserved/273development;
+0prohibited split/exposure merges. WZDx source-ready records3,226 are not pairs.
+NWS631CAP-body stubs, IPAWS conditional context,143GTFS explicit-version proof gaps
+remain blocked. Original ZIP reused for explicit version comparison only; no fallback
+or current-static acquisition assertion. Old cards/raw/labels/source bytes preserved.
+
+Evidence: outputs/collection_v3_execution_v1/. Consumed intake run must not be retried.
+Latest ledger153,293,237bytes, SHAb65ffc3977158a9231547da5fbf699bd10595db0931f037d9348ed9475de71c1;
+lossless archives/sidecars for commit and audit retained; audit archive26,826,644bytes.
+Capture checkpointe9a7208af67499f96a0ba50d1da0aeb1ea1cf902 pushed/remote verified,
+tree93e67e4616003a505edda0d7e62cfb9a5563ce52. Actual intake save follows post-audit.
+
+New evidence wrappers pass Ruff/strictMypy; capture-focused44/full692tests17.76s,
+intake-preflight full692tests16.80s, frozen pilot and saved reproduction PASS.
+Production source/UI/frozen protocols unchanged; no semantic/accuracy claim.
+Usage before intake21%five-hour/19%weekly; after commit27%/20%, below80%/65% ceilings.
+Next immediate unit: receipt-bound three-observation WZDx policy inventory plus current
+exposure/group and frozen sequence selection. Prior1pair/1reserved/0dev/0sequences
+is historical to the older index until rebound; no new pair/sequence credit yet.
+Step2.5/all quotas/global equivalence/reserved-reference freeze remain incomplete.
+No more capture permission, Steps3–4, real claim execution or final runtime choice.
 
 ## Latest Step 2.5 checkpoint — WZDx contribution rebound; collection proposal history
 

@@ -3807,3 +3807,50 @@ action: preserve verified capture to approved GitHub, then execute the separatel
 pinned membership transaction only after13:00UTC with fresh usage/pins/currentindex/
 lock checks, followed by metadata/event/index audit. No pair/group/sequence quota
 promotion from capture alone. Usage7%five-hour/17%weekly before these checks.
+
+Capture checkpoint e9a7208af67499f96a0ba50d1da0aeb1ea1cf902 pushed and remote main
+SHA verified via git ls-remote; tree93e67e4616003a505edda0d7e62cfb9a5563ce52.
+All51changed/added files retained, including original raw/transport/database/config,
+source lock marker needed by the binding reader and exact ledger archive. Maintained
+docs/outputs diff checks pass; original raw bytes preserved without semantic review.
+Receipt outputs/collection_v3_execution_v1/github_capture_checkpoint.json.
+
+While waiting for the source window to close, prepared run_intake.py (early-time
+check before creating any run) and audit_intake.py (independent retained proof/event/
+index/accounting check; no recovery). Before actual execution, wrappers pass Ruff
+and strictMypy; existing full692tests16.80s pass again after adding these wrappers.
+The post-audit will separately require an externally pinned completed result, exact
+committed ledger prefix, original proof map/code/source hashes, actual VERSION/LINK/
+ASSIGNMENT counts, complete current registry/index equality, all four policy reports,
+component/exposure state and final CAS. Early draft E501 and object-narrowing Mypy
+diagnostics fixed without suppressions; no failed intake was consumed. No new core
+code/UI/protocol change. Actual wrappers are not claimed executed before13:00UTC.
+
+Actual intake launched after13:00UTC (controller start retained), tool session78031,
+using the pinned card/run folder above. Usage21%five-hour/19%weekly before dispatch.
+Status RUNNING; no completion/credit claim. Preserve partial run and never duplicate.
+Next immediate action: await transaction result/failure, snapshot exact ledger even
+if interrupted, then execute the separately prepared externally pinned post-auditor.
+
+Actual intake returned COMMITTED at the original single-use run. Reported1,931new
+records/4,383delta LINK events/2assignment keys; complete index claims21,699versions,
+SHAbcc27be3303a135590873d70f7387fba08b6a7a53a7c78c9deeb4cd640cf8f25.
+Exact committed ledgerSHA5857d26fc50e62f2d5a5359e19d04bde90733cf56131dfbc8a88d07d8d3f072f.
+Status COMMITTED_POST_AUDIT_PENDING; result externally pinned before independent
+metadata/event/index audit. No quota/semantic/closure claim; snapshot after commit
+started. Do not repeat transaction; audit before any coverage work.
+
+Separate post-intake audit PASS:39original proof files rehashed; actual1,931VERSION/
+4,383LINK/2ASSIGNMENT events match result and every imported version matches the
+complete21,699record published index. Full component state2,047quarantined/30reserved/
+273development,0prohibited split/exposure merges. Ready WZDx3,226records are not pair
+credit. NWS631CAP-body stubs, IPAWS100profile/dissemination gaps and143GTFS explicit-
+version/static-context gaps retained; no source meaning/model/claim call. All four
+policy inventories retained, free-form path/details kept out of aggregate output.
+Committed ledger5857d26f prefix retained; audit head b65ffc3977158a9231547da5fbf699bd10595db0931f037d9348ed9475de71c1,
+153,293,237bytes. Both commit/audit snapshots and older archives retained. Current
+indexbcc27be3 supersedesf521990a; source captures/old index bytes unchanged.
+Status: capture and actual membership/post-audit verified, Step2.5 IN PROGRESS.
+Next: save verified transaction/snapshots, then bound three-observation WZDx local
+policy/group/pair/sequence coverage before any new credit. Existing1pair contribution
+is historical until rebound. New code wrappers only; original production unchanged.

@@ -1,5 +1,25 @@
 # Approved third four-root capture — actual execution October 15, 2026
 
+## Current verified result
+
+The capture and its separate closed-window intake are complete. The post-intake
+audit verified all 39 original proof files, 1,931 added records, 4,383 added links
+and two assignment keys. The complete current index contains 21,699 records
+(SHA256 `bcc27be3303a135590873d70f7387fba08b6a7a53a7c78c9deeb4cd640cf8f25`).
+Current component counts are 2,047 quarantined, 30 reserved and 273 development;
+these counts do not establish contributing benchmark groups. WZDx has 3,226
+source-ready records; pair and sequence coverage requires the next separate audit.
+NWS CAP-body, IPAWS dissemination and GTFS explicit-version/static-context gaps
+remain unresolved. No model, semantic claim or reference-label execution occurred.
+
+`intake_verification.json` records the successful independent audit, exact lossless
+registry snapshots, unchanged capture bytes and actual checks. Final audit ledger:
+153,293,237 bytes, SHA256
+`b65ffc3977158a9231547da5fbf699bd10595db0931f037d9348ed9475de71c1`.
+Full preflight: 692 tests passed in 16.80 seconds; both intake wrappers pass Ruff
+and strict Mypy. Neither the capture nor the membership transaction may be rerun.
+The chronological notes below retain the original stopping points and results.
+
 The approved single capture ran at 12:43:53–12:43:54 UTC (07:43 Chicago), inside the
 12:30–13:00 UTC window. Exactly four HTTP 200 attempts: NWS active root, FEMA bounded
 top-100 archive slice, MBTA Alerts.pb and Iowa WZDx. Transport retained 515,258 bytes;
