@@ -3723,3 +3723,42 @@ snapshot-marker edits, all old WZDx proof/index/source bytes unchanged. Sync rec
 outputs/wzdx_group_rebind_v1/github_checkpoint.json saved in the following metadata
 checkpoint. Last pre-checkpoint usage68%five-hour/11%weekly; no new substantive unit
 started while the concrete new-window approval is pending. No test rerun for receipt.
+
+## October 15, 2026 — Explicit approval recorded for single four-root capture
+
+User answered "Approve this single bounded capture" to the concrete October15
+07:30–08:00Chicago proposal. Goal: preserve this authorization as additive executable
+cards without changing proposal bytes, scope or bounds. Current time08:21UTC is
+before the approved12:30–13:00UTC window. Usage72%five-hour/11%weekly on receipt.
+Existing checkout/main clean before edits; no repeated startup interview.
+
+Created outputs/collection_approved_v3/{capture_config_approved.json,
+collection_manifest_approved.json,guard_card_approved.json,approval_receipt.json,
+README.md}. Original proposal config/manifest/card hashes all unchanged. Approved
+config changes only live_enabled to true; approved manifest retains parent-proposal
+pin and exact human authorization. Four existing feeds, params, cohort/store name,
+window, guard/decoder hashes and resource bounds unchanged. Guard card binds new
+config/manifest SHA256s, cardSHA
+cb2af83a4d268106724783e379f8a3c290520d28206bd8b8b93137b0ae4afce0.
+Max4GET/onecycle,120s wall/20s individual,20MB perresponse/80MB aggregate transport
+and decoded caps separately,0retry/redirect/credential/model/claim actions. No
+individual CAP followups or static ZIP. Cohort/store retains the proposal's original
+"proposed" substring intentionally to preserve approved identity.
+
+Actual checks: existing CaptureConfig/GuardCard validation, every parent/child pin,
+current guard/decoder byte equality, future window and absent raw store. Invoked the
+actual guarded_capture entry point at the current early time; it raises exactly
+"Outside explicit capture UTC window" before creating worker/store/network client.
+Store still absent; no live capture or registry write occurred. JSON/instruction-only
+approval checkpoint: no unchanged software tests repeated (last full692tests18.57s
+and static/frozen/reproduction checks remain historical). Exact approved command and
+stop/recovery conditions documented. No separate waiting runner, service, new chat or
+extra schedule created; existing scheduled continuation reads the canonical next gate.
+
+Status: APPROVED_WAITING_FOR_WINDOW. Next immediate action: existing wake inside
+07:30–08:00Chicago checks fresh usage, pins, locks/store/concurrency and executes the
+single bounded capture once; if it misses/exhausts/conflicts, preserve the blocker and
+do not extend/retry invisibly. Audit receipts before preparing a separately pinned
+closed-cohort membership card. Step2.5 and all quota/context/reference gates remain
+incomplete; no Steps3–4 or real claim execution. Save this authorization checkpoint
+to the approved GitHub repository; runtime registry snapshot remains unchanged.

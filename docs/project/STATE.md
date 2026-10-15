@@ -40,7 +40,24 @@ Exact saved prompt: docs/STEP2_WORK_PROMPT.md. No research work ran during setup
 First delivered heartbeat completed the context-gap audit. User then requested
 continuation; context provenance and current-index WZDx rebind below are verified.
 
-## Latest Step 2.5 checkpoint — WZDx contribution rebound; disabled collection proposal
+## Immediate approved action — October 15 single four-root capture
+
+User explicitly approved the proposed single capture in this chat. Additive children
+and exact proposal/approved pins are in outputs/collection_approved_v3/; original
+disabled proposal unchanged. Approved guard-card SHA
+cb2af83a4d268106724783e379f8a3c290520d28206bd8b8b93137b0ae4afce0.
+Only October 15 12:30–13:00 UTC / 07:30–08:00 Chicago: max four root GETs, one cycle,
+120s wall/20s request, 20MB response and 80MB transport/decoded aggregate caps
+separately, zero retries/redirects/CAP-body followups/static ZIP/model/claim calls.
+Capture NOT executed; raw store absent. Existing scheduled wake within the window
+may execute once after fresh usage/hash/lock/store/concurrency checks; exact command
+in the approved README. Actual entry-point early-window rejection and schema/hash/
+proposal-preservation checks PASS. No new runner/service/schedule or registry write.
+Outside/missed window or budget/conflict failure must stop, never extend approval.
+Next gate is this approved capture, then retained receipt audit and separate closed-
+cohort intake preparation. NWS context, quota and reference gates remain unchanged.
+
+## Latest Step 2.5 checkpoint — WZDx contribution rebound; collection proposal history
 
 October 15: outputs/wzdx_group_rebind_v1/ rebinds the four previously audited local
 WZDx candidates to the current complete f521990a index (19,768 records) and full
