@@ -70,6 +70,10 @@ is false; raw store absent; existing models/schema/hash checks pass. No capture 
 new background runner started. New approval must be additive; expired windows need
 a fresh amendment. NWS context remains blocked and capture would not resolve it.
 Step 2.5 remains IN PROGRESS; Steps 3–4 and reference freeze gates unchanged.
+Checkpoint b86ba3f789312fb291093e89c47c434ef54d321f pushed and remote main verified,
+tree49de8ef5a87c40e4e09714555c988771f1081ad1. Receipt:
+outputs/wzdx_group_rebind_v1/github_checkpoint.json. No unchanged tests repeated
+for receipt metadata; last substantive-checkpoint usage 68% five-hour/11% weekly.
 
 ## Latest Step 2.5 checkpoint — NWS acquisition-context provenance inventory
 

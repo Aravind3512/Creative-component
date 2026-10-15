@@ -3713,3 +3713,13 @@ action: obtain approval for the concrete proposed capture window, then recheck u
 pins, store absence, locks and timing before any execution. Preserve NWS blockers,
 frozen references and Steps3–4 limits. Save verified artifacts and exact snapshot
 to the approved GitHub repository; no new background runner is authorized.
+
+Checkpoint b86ba3f789312fb291093e89c47c434ef54d321f pushed; independent git ls-remote
+returns exact main SHA (tree49de8ef5a87c40e4e09714555c988771f1081ad1). All29changed/
+added files retained, including current lossless ledger archive/sidecar, disabled
+proposal and earlier NWS sync receipt. Final diff checks and proposal hash/disabled-
+state checks passed; preserved1,330of1,333preexisting files with only state/worklog/
+snapshot-marker edits, all old WZDx proof/index/source bytes unchanged. Sync receipt
+outputs/wzdx_group_rebind_v1/github_checkpoint.json saved in the following metadata
+checkpoint. Last pre-checkpoint usage68%five-hour/11%weekly; no new substantive unit
+started while the concrete new-window approval is pending. No test rerun for receipt.
