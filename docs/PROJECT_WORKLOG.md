@@ -16,7 +16,8 @@ gate evidence; the October14 registry concurrency defect now has a verified work
 correction. The compression defects have a verified v2 current-path correction; frozen legacy
 network APIs remain restricted to historical reproduction.
 Three actual four-root intake transactions and one conservative NWS body import are
-retained. Current complete index:21,699records, bcc27be3. The three-capture WZDx audit
+retained. Fourth approved capture completed17:39UTC and byteaudit PASS; its separate
+closed-window intake is prepared and must wait until18:00UTC. Current complete index:21,699records, bcc27be3. The three-capture WZDx audit
 contributes2eligible pairs/1reserved/1development group/0sequences, with5local pairs
 quarantined. This replaces the historical1pair contribution, not an additive count.
 All64NWS body nodes remain unready; no NWS/IPAWS/GTFS quota promotion or new reference
@@ -36,7 +37,7 @@ requires explicit approval of an additive hashed card/window/resource bounds.
 | 2.2 | Pin collection/capture/split contracts and implement offline-tested capture-only boundary | verified; v2 compression correction verified | October 13 closure below: disabled hashed card/schema/manifest and separate worker, 20 focused checks, 300 full combined tests, Ruff/strict Mypy 29 files, exact frozen reproduction, preservation and active schedule parity. No live capture or split assignment. |
 | 2.3 | Source-aware decoding and policy-eligible revision candidates | verified | October 13 offline policy gate closure: ten modules/190 focused boundaries, full 490 tests, Ruff/Mypy 40 files, official schema/package verification and preserved freezes. Real quotas/reservation/semantic truth not inferred; live context gaps retained. |
 | 2.4 | Conservative grouping, exposure registry and fresh reservation | verified | October 14 actual first intake gate: four bounded captures, complete metadata/exposure screening, 40 assignments/24 reserved WZDx candidate components, zero prohibited overlap or semantic delivery; shared-parent denial passes. outputs/step2_4_closure_v1/. Quota contributions remain zero; source exclusions retained. October14 registry race correction: outputs/registry_race_fix_v1/, three regressions/full621 tests; original single-writer evidence retained. |
-| 2.5 | Bounded live collection toward per-source targets | in progress | Third approved four-root capture/intake and separate39-proof/event/index audit PASS (outputs/collection_v3_execution_v1/); current21,699record indexbcc27be3. Three-observation WZDx inventory (outputs/real_wzdx_three_capture_v1/):7local eligible pairs,2current group-bound pairs/1reserved/1dev group/0sequences,5quarantined; all quotas incomplete. NWS64unready body nodes plus new631body stubs, IPAWS profile/dissemination and GTFS143explicit-version/static-context gaps remain. New80focused/full692tests, Ruff/strictMypy/frozen reproduction and exact lossless ledger preservation PASS. All prior single-use captures/imports consumed; further live work requires a new explicitly approved additive card. |
+| 2.5 | Bounded live collection toward per-source targets | in progress | Fourth approved capture/byteaudit PASS at17:39UTC,4HTTP200; intake pending18:00UTC closure (outputs/collection_v4_execution_v1/). Third approved four-root capture/intake and separate39-proof/event/index audit PASS (outputs/collection_v3_execution_v1/); current21,699record indexbcc27be3. Three-observation WZDx inventory (outputs/real_wzdx_three_capture_v1/):7local eligible pairs,2current group-bound pairs/1reserved/1dev group/0sequences,5quarantined; all quotas incomplete. NWS64unready body nodes plus new631body stubs, IPAWS profile/dissemination and GTFS143explicit-version/static-context gaps remain. New80focused/full692tests, Ruff/strictMypy/frozen reproduction and exact lossless ledger preservation PASS. All prior single-use captures/imports consumed; further live work requires a new explicitly approved additive card. |
 | 2.6 | Blinded silver references | pending | Two separate source-only passes, retained disagreements/failures, eligible references/exclusions and reserved-access prerequisite freeze; unresolved cross-stage dependencies block advancement. |
 | 2.7 | Freeze benchmark release and independently close Step 2 | pending | All four coverage targets, immutable manifests/labels/exposure accounting, reproduction, independent closure evidence and completed automation deletion. |
 
@@ -3949,3 +3950,42 @@ work; retain evidence and active schedule without repeatedly probing blockers.
 Final proposal checkpoint:actualusage40%five-hour/22%weekly; both below80%/65%
 ceilings. Exact ledger snapshot refreshed/verifiedunchangedce4e608d; no new registry
 write or test rerun. Stop is an explicit new live-card approval gate, not exhaustion.
+
+### October15 — Step2.5: v4 single bounded capture explicitly approved
+
+Human answered "approved" to the savedv4 proposal, in its17:30–18:00UTC window.
+Created additive outputs/collection_approved_v4/ childconfig/manifest/guard with
+refreshed hashes; oldproposals/cards untouched. Preflight verified usage43%5h/22%
+weekly, currentindexbcc27be3, exactledgerce4e608d, code/decoderpins, absentstore
+and originaltracked-bytebaseline. Onecycle/4GETs/120s and allpriorbounds retained.
+Next: execute guardedcapture once, preserve everypartial/failure, then byteaudit;
+no intake until18:00UTC and separate current-index/dependency card/post-audit.
+
+Actual v4capture and byteaudit PASS. Exactly4HTTP200 at17:39:57–17:39:58UTC,
+497,578transport/5,266,128decoded bytes,1.793762sreceiptspan. All4receipts/config/
+rawtransport hashes, bounded v2 redecoding, request/window/byte bounds and24capture
+files preserved; no source parsing/meaning/model/claim call. Single-use approval
+consumed; never rerun store. One STRUCTURAL ACCESS event,0membership/paircredit.
+Evidence outputs/collection_v4_execution_v1/transport_integrity.json and capture.log.
+Current index still21,699bcc27be3, last verified WZDxcoverage2pairs/1dev/1reserved/
+0seq; fourthobservation not yet imported or credited. Prepared separate22dependency/
+currentindex/4receipt/database-bound MembershipCardSHA
+32bcd80c2822b0b7d4c0959dff48759c174f05c53e8e538c3820db78fe199597,
+new explicit-match-only offline staticcomparisonwindow17:30–18:00UTC, typed intake/
+post-audit wrappers. No newZIPGET, versionlessfallback or presentstatic assertion.
+Earliest actual intake18:00UTC; absent single-use run must remain absent until then.
+Next: finish check/preservation evidence and save capture; closed-window intake may
+resume at a later authorized wake with fresh usage/pins/index/concurrencychecks.
+
+V4verificationcomplete:44focusedtests3.10s/full692tests18.92s,Ruffno-cache,
+strictMypy54projectfiles+3evidencewrappers,frozenpilot and saved in-memory packet/
+replay/legacyCAP reproduction PASS. No productioncode/UI/protocol change or
+independentsemantic review. All1,475originaltrackedfiles bytepreserved except
+canonicaldocs/marker,all24capturefiles unchanged. Exactledger153,302,146bytesSHA
+25bf6bef73594a1abe871c48ccdbaf24a97ac4828d7a57c0b4af8341cc70f44d;
+26,828,828byte losslessarchive independentlydecompressed,olderarchives kept.
+Verification/preservation/READMEartifacts saved. Usage47%five-hour/23%weekly,
+below80%/65%ceilings. Currentdependency is18:00UTCwindowclosure,not usage orapproval.
+SavecoherentGitHubcheckpoint now. Next scheduledwake may perform alreadyauthorized
+pinned offlineintake/post-audit afterwindowcloses; no activewaiting/newservice.
+No newcapturepermission remains; no newpaircredit orlaterstageadvancement.

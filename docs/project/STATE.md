@@ -40,7 +40,32 @@ Exact saved prompt: docs/STEP2_WORK_PROMPT.md. No research work ran during setup
 First delivered heartbeat completed the context-gap audit. User then requested
 continuation; context provenance and current-index WZDx rebind below are verified.
 
-## Current Step 2.5 checkpoint — third intake and WZDx coverage verified
+## Current v4 capture verified — closed-window intake pending
+
+Human approved proposalv4 in-window. Additive approvedcards and actual evidence:
+outputs/collection_approved_v4/ and outputs/collection_v4_execution_v1/.
+Actual singlecycle17:39:57–17:39:58UTC,4HTTP200,497,578transport/5,266,128decodedbytes.
+Separate byte/receipt/bounded-redecode audit PASS; all24capturefiles unchanged.
+Approval consumed; never repeat capture/store. No source semantics/model/claimcall;
+one STRUCTURAL ACCESS event,0membership or newpaircredit. Current21,699indexbcc27be3
+and priorWZDx2pairs/1dev/1reserved/0seq remain until fourthcohort intake/coverageaudit.
+
+Separate MembershipCard32bcd80c2822b0b7d4c0959dff48759c174f05c53e8e538c3820db78fe199597
+prepared at outputs/collection_v4_execution_v1/membership_card.json, exactcurrent22
+code/protocolpins,4receiptIDs/config/database/index. Additive staticcontextcard only
+allows originalZIP explicitmatching realtimeversion in17:30–18:00UTC; no newZIP or
+versionlessfallback. Intake/post-audit wrappers prepared, not executed. Earliest
+actual intake18:00UTC (13:00Chicago), after sourcewindow closes. Keep absent runfolder
+outputs/membership_runs/seq3-intake-proposed-20261015T173000Z absent until then.
+Checks44focused3.10s/full692tests18.92s,Ruffno-cache,strictMypy54project+3wrappers,
+frozenpilot/savedreproduction PASS. Exactledger153,302,146bytesSHA25bf6bef73594a1abe871c48ccdbaf24a97ac4828d7a57c0b4af8341cc70f44d,
+losslessarchive26,828,828bytes exactdecompressionverified;olderarchivesretained.
+Usage47%5h/23%weekly; dependencyiswindowclosure,notnewapprovalorexhaustion.
+Next: save actualcapture/checks/snapshot; resume this pinned closed-cohort intake
+on a subsequent authorized wake after18:00UTC, with fresh actualusage/currentstate/
+code/material/indexchecks; preservepartial/failure and never replay consumedcapture.
+
+## Last complete intake/coverage — third cohort (fourth intake pending)
 
 October15 approved four-root capture completed12:43:53–12:43:54UTC, inside the
 12:30–13:00UTC window:4HTTP200,515,258transport/5,622,528decoded bytes. V2 guard and

@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "capture": "4 HTTP200, exact transport/receipt/decoded binding",
+  "focused": "44 passed in 3.10s",
+  "full_suite": "692 passed in 18.92s",
+  "ruff_no_cache": "PASS",
+  "strict_mypy_source_files": 54,
+  "strict_mypy_evidence_wrappers": 3,
+  "frozen_pilot": "FROZEN_INPUTS_VALID",
+  "saved_reproduction_and_preservation": {
+    "archive_sha256": "04fb1a3e20d37d46ce12ff683fdb441561db290c5d4ea4950d4239d9a586c578",
+    "capture_files_unchanged": 24,
+    "exact_snapshot_raw_bytes": 153302146,
+    "exact_snapshot_raw_sha256": "25bf6bef73594a1abe871c48ccdbaf24a97ac4828d7a57c0b4af8341cc70f44d",
+    "only_changed_tracked_files": [
+      "data/collection_registry_v1/REGISTRY_SNAPSHOT.json",
+      "docs/PROJECT_WORKLOG.md",
+      "docs/project/STATE.md"
+    ],
+    "saved_in_memory_reproduction": {
+      "legacy_cap": true,
+      "packet": true,
+      "replay": true
+    },
+    "source_semantic_inspection": false,
+    "static_context_card_schema": "PASS; exact original acquisition proof retained, only new explicit-match compatibility window",
+    "tracked_files_checked": 1475
+  },
+  "review": "Coordinator reviewed additive approval scope, unchanged guard/decoder/dependencies, copied audited wrapper changes, transport EOF/redecode, original source hashes, exact ledger prefix and retained failures. No independent semantic review or source accuracy claim.",
+  "intake_status": "PREPARED_NOT_EXECUTED; earliest 2026-10-15T18:00:00Z",
+  "usage_before_checkpoint": {
+    "five_hour_used_percent": 47,
+    "weekly_used_percent": 23
+  },
+  "log_sha256": {
+    "focused.log": "3ef200b9f85ba1d26d1f09079d6c2e738cdfae88a5c514a360a83d6185b43602",
+    "pytest.log": "60593505d94c27faf1e5f92eac01069b40ff642d6d341575e80d8b72f30a3785",
+    "ruff.log": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+    "mypy.log": "80244665c7088b2cce8820f63a43e8138804ae2a8a670798bf2704dd2a9a50a9",
+    "all_wrappers_ruff.log": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+    "all_wrappers_mypy.log": "8228fcc5ce46d42d01caf3cd941f4e9c5f2bcc372bb5b147a2f0572d2dd675a8",
+    "pilot.log": "ed72b5f01c44eeaf714276060af52b06bddd40c2e080a1c1df91f06a7220e948"
+  }
+}
