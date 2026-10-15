@@ -1,0 +1,103 @@
+{
+  "version": "step2-5-four-root-proposal-v4",
+  "status": "PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION",
+  "purpose": "One later bounded observation to test receipt-bound changed WZDx observations and possible sequences; retain other three root observations without claiming context resolution or independent coverage",
+  "parent_config": {
+    "path": "data/collection_v2/seq3-intake-proposed-20261015T123000Z/config.json",
+    "sha256": "8aea21cae6ae184410ee5494798d1f9bc08077b05acc7498052efaf11c0b51f4"
+  },
+  "cohort_id": "seq3-intake-proposed-20261015T173000Z",
+  "window_utc": {
+    "starts_at": "2026-10-15T17:30:00Z",
+    "ends_at": "2026-10-15T18:00:00Z"
+  },
+  "feeds": [
+    {
+      "family": "NWS",
+      "publisher": "National Weather Service",
+      "stream_id": "nws-configured-stream-v1",
+      "endpoint": "https://api.weather.gov/alerts/active",
+      "params": {},
+      "raw_format": "json",
+      "spec_context": "Receipt-bound source schema and policy/context checks required; capture grants no eligibility",
+      "static_feed_version": null
+    },
+    {
+      "family": "IPAWS",
+      "publisher": "FEMA IPAWS",
+      "stream_id": "ipaws-configured-stream-v1",
+      "endpoint": "https://www.fema.gov/api/open/v1/IpawsArchivedAlerts",
+      "params": {
+        "$top": "100",
+        "$orderby": "sent desc"
+      },
+      "raw_format": "json",
+      "spec_context": "Receipt-bound source schema and policy/context checks required; capture grants no eligibility",
+      "static_feed_version": null
+    },
+    {
+      "family": "GTFS_RT",
+      "publisher": "MBTA",
+      "stream_id": "gtfs-configured-stream-v1",
+      "endpoint": "https://cdn.mbta.com/realtime/Alerts.pb",
+      "params": {},
+      "raw_format": "pb",
+      "spec_context": "Receipt-bound source schema and policy/context checks required; capture grants no eligibility",
+      "static_feed_version": null
+    },
+    {
+      "family": "WZDX",
+      "publisher": "Iowa DOT",
+      "stream_id": "wzdx-configured-stream-v1",
+      "endpoint": "https://iowa-atms.cloud-q-free.com/api/rest/dataprism/wzdx/wzdxfeed",
+      "params": {},
+      "raw_format": "json",
+      "spec_context": "Receipt-bound source schema and policy/context checks required; capture grants no eligibility",
+      "static_feed_version": null
+    }
+  ],
+  "request_bounds": {
+    "cycles": 1,
+    "dispatch_attempts": 4,
+    "retries": 0,
+    "redirects": false,
+    "wall_seconds": 120,
+    "individual_timeout_seconds": 20,
+    "per_response_transport_bytes": 20000000,
+    "total_transport_bytes": 80000000,
+    "per_response_decoded_bytes": 20000000,
+    "total_decoded_charge_bytes": 80000000
+  },
+  "fresh_raw_store": "data/collection_v2/seq3-intake-proposed-20261015T173000Z",
+  "current_registry_index": {
+    "path": "outputs/membership_runs/seq3-intake-proposed-20261015T123000Z/metadata_index.jsonl",
+    "sha256": "bcc27be3303a135590873d70f7387fba08b6a7a53a7c78c9deeb4cd640cf8f25"
+  },
+  "capture_only": true,
+  "model_calls": 0,
+  "claim_changes": 0,
+  "stop_behavior": "One cycle only; stop on request/window/wall/byte exhaustion; preserve every partial/failure and never retry or extend invisibly",
+  "exclusions": [
+    "No individual CAP followups",
+    "No static ZIP acquisition",
+    "No source-body semantic inspection",
+    "No readiness/group/assignment/pair credit from capture alone",
+    "NWS dissemination/completeness remains unresolved"
+  ],
+  "approval_gate": "Requires explicit approval for this new collection window. Keep this disabled proposal unchanged; approval must be an additive child with refreshed hashes and live-enabled config. Expired proposals require new window cards, never edits in place.",
+  "implementation_sha256": "8c8fbc9d69e09cc43ce2ad6b258ac6c459766c406ab7f1541b6697436f4191c2",
+  "decoder_sha256": "c582bbb9b76010f8eecacf884467b2078b764d6494600fe40ebdb1a8d9195cfb",
+  "basis": {
+    "coverage_checkpoint": {
+      "path": "outputs/real_wzdx_three_capture_v1/coverage_checkpoint.json",
+      "sha256": "46d200cd2013e0f6307683ca1fbafb2af928d934011833d73f2c98e5ba31289e"
+    },
+    "wzdx_current_pairs": 2,
+    "wzdx_current_development_groups": 1,
+    "wzdx_current_reserved_groups": 1,
+    "wzdx_qualifying_sequences": 0,
+    "fact_response_can_support": "A later real observed feed version, receipt time and source-declared event clock/content comparison after separate structural intake and source-policy/group audit. It cannot establish complete source history or semantic truth.",
+    "four_root_reason": "The existing frozen CaptureConfig and capture_guard v2 contract requires exactly one feed per source family and four dispatch attempts. No new single-source worker or contract change is included.",
+    "context_limits": "NWS root advertises candidates, FEMA is a bounded slice, and MBTA may omit explicit static version. These roots alone cannot resolve dissemination/related-message completeness or static-version proof. No CAP-body, documentation or ZIP followup is included."
+  }
+}

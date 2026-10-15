@@ -81,8 +81,21 @@ controller,frozenpilot and saved in-memory reproduction PASS. Source/UI/protocol
 unchanged; no independent semantic review or accuracy claim. Usage36%five-hour/21%
 weekly after unit, below80%/65% ceilings. Step2.5/allsource quotas/global equivalence/
 reserved-reference freeze remain incomplete; Step2.6/2.7 and Steps3–4 not advanced.
-Next: save verified coverage, then prepare a disabled additive bounded future
-acquisition proposal addressing coverage/context gaps for explicit approval.
+Coverage checkpoint25d42868c8056bde9b26841b8cf1cd5ebe115214 pushed/remote verified,
+tree4c6da042e7b97d45618139ec0cbb03946df3e07c. New disabled proposal ready:
+outputs/collection_proposal_v4/, same four public roots, October15 17:30–18:00UTC
+(12:30–13:00Chicago),onecycle/4GETs/120s/20srequest/20MBresponse/80MBaggregate
+transport and decoded caps separately,no retries/redirects/followups/ZIP/modelcalls.
+CardSHA758aa73ea8d6e773bc38da3f9a4bb8e8bde9fbe0a3cd5a3d83c11b0314dd7d97.
+Schema/pins/disabled/store-absence verified; no worker or new network/model action.
+It may add no pairs and cannot resolve dissemination/completeness/static-version
+proofs from these roots alone. No tests repeated for JSON/docs-only proposal.
+Next immediate gate: explicit approval of this new endpoints/window/resource card.
+Only then create additive enabled child cards and recheck fresh usage/currentstate/
+hashes before a single guarded capture; if expired, prepare a fresh amendment.
+Final actual usage40%five-hour/22%weekly; stop is the new live-card approval gate,
+not exhaustion. No new live request before approval. Otherwise leave the schedule active and quiet
+on unchanged blockers; never replay old windows or silently renew approvals.
 All previous captures/imports are consumed; no more live permission, claim execution
 or final runtime choice. Do not replay stores or reinterpret old approvals.
 

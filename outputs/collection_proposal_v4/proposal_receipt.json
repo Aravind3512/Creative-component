@@ -1,0 +1,26 @@
+{
+  "status": "DISABLED_PROPOSAL_SCHEMA_HASH_AND_BOUNDS_CHECKS_PASSED",
+  "created_at_utc": "2026-10-15T13:19:03.358047+00:00",
+  "config": {
+    "path": "outputs/collection_proposal_v4/capture_config_proposed.json",
+    "sha256": "1a1f266d32308b972576d373dd6674a7755a468cb48b66e86fe87a78a8204ffe"
+  },
+  "manifest": {
+    "path": "outputs/collection_proposal_v4/collection_manifest_proposed.json",
+    "sha256": "af44097eea0316323707dfde6e214f26001a03f2d3a5379e189ae935f6761846"
+  },
+  "card": {
+    "path": "outputs/collection_proposal_v4/guard_card_proposed.json",
+    "sha256": "758aa73ea8d6e773bc38da3f9a4bb8e8bde9fbe0a3cd5a3d83c11b0314dd7d97"
+  },
+  "live_enabled": false,
+  "raw_store_absent": true,
+  "unchanged_four_root_feed_definitions": true,
+  "request_cycle_limit": 1,
+  "dispatch_attempt_limit": 4,
+  "guard_and_decoder_current_exact_hashes": true,
+  "current_index_hash_verified": true,
+  "worker_invoked": false,
+  "new_network_model_calls": 0,
+  "intake_or_quota_promotion": false
+}

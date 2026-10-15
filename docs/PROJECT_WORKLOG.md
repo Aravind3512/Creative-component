@@ -3909,3 +3909,43 @@ Next immediate action: preserve this verified coverage checkpoint, then prepare 
 reviewable additive disabled future acquisition proposal addressing actual coverage/
 context gaps. No further live operation until explicit endpoints/window/bounds
 approval; do not replay any consumed single-use capture or import.
+
+### October 15, 2026 — Step 2.5: next bounded collection proposal ready, disabled
+
+Verified three-observation coverage checkpoint25d42868c8056bde9b26841b8cf1cd5ebe115214
+pushed and remote main exact SHA verified; tree4c6da042e7b97d45618139ec0cbb03946df3e07c.
+Receipt outputs/real_wzdx_three_capture_v1/github_checkpoint.json.
+Goal: make the next acquisition concrete and reviewable without reusing consumed
+approval or implying that repeated root collection resolves missing context.
+Added outputs/collection_proposal_v4/: disabled CaptureConfig, additive manifest,
+GuardCard, schema/hash/bounds receipt and human-readable README. New windowOctober15
+17:30–18:00UTC(12:30–13:00Chicago) aligns next nominal heartbeat. Same four endpoint/
+parameter/publisher/stream definitions,1cycle/atmost4GETs/120stotal/20srequest,
+20MBresponse/80MBaggregate transport and decoded caps separately,0retries/redirects/
+CAPbody or documentation/ZIP followups/modelcalls/claims. Freshstore absent and
+live_enabled=false. Guard/decoder exact current hashes and currentindexbcc27be3
+checked. CardSHA758aa73ea8d6e773bc38da3f9a4bb8e8bde9fbe0a3cd5a3d83c11b0314dd7d97.
+
+Rationale/limits: a later real WZDx observation may create an eligible adjacent
+changed pair or sequence; it may also add zero credit. Existing frozen CaptureConfig/
+guardv2 requires exactly4families, so no unsupported single-source worker was
+invented. Other roots remain raw context-limited evidence: NWS/IPAWS dissemination/
+related-message completeness and missing GTFS static-version proofs cannot be
+closed by these root responses alone. No arbitrary context defaults or followups.
+Existing required-context proof specification remains authoritative; no validator
+or readiness transition is introduced. No source meaning/model/reference access.
+JSON/schema/hash/disabled/bounds/store checks PASS; no worker/network invoked.
+Production code unchanged, so prior passing692tests were not repeated for this
+proposal/receipt-only update. Current exact registry snapshot remainsce4e608d.
+
+Status:Step2.5 IN PROGRESS, actual coverage2WZDx pairs/1dev/1reserved/0seq; all source
+quotas and reference dependencies open. Next immediate gate: explicit approval for
+this precise newwindow/card under AGENTS.md and savedStep2policy. On approval create
+additive enabled childfiles/refreshedhashes and recheck actual usage/code/materials/
+window/store/locks/currenthumanstate before exactlyonecycle; source window must
+close before separately pinned intake/audit. If not approved or expired, no live
+work; retain evidence and active schedule without repeatedly probing blockers.
+
+Final proposal checkpoint:actualusage40%five-hour/22%weekly; both below80%/65%
+ceilings. Exact ledger snapshot refreshed/verifiedunchangedce4e608d; no new registry
+write or test rerun. Stop is an explicit new live-card approval gate, not exhaustion.

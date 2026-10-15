@@ -1,0 +1,9 @@
+{
+  "five_hour_used_percent": 40,
+  "weekly_used_percent": 22,
+  "five_hour_window_minutes": 300,
+  "weekly_window_minutes": 10080,
+  "ordinary_usage_allowed": true,
+  "substantive_work_stopped_for": "new live-window approval required, not usage exhaustion",
+  "no_reset_consumed": true
+}
