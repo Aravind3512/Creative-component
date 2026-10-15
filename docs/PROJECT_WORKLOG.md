@@ -3488,3 +3488,39 @@ software tests repeated for this documentation/sync task. Verify new links/diff 
 push this audit/navigation checkpoint to the approved private repository, then verify
 remote SHA/tree. Research next action remains bounded source-context/coverage work;
 Step2.5 and later gates remain incomplete.
+
+
+## October 15, 2026 — Current-chat series automation with corrected usage reserves
+
+Goal: resume authorized Step 2 work automatically in this chat every five hours,
+first five hours after activation, while retaining usage for other work. User
+reviewed the description and corrected the weekly threshold to 65% USED/35%
+remaining before authorizing creation. Five-hour threshold remains 80% USED/20%
+remaining; wrap-up targets 75%/60%, both account-wide and best effort. Missing meters
+block substantial work. User now permits successive verified Step 2 sub-steps within
+one run when dependencies/budget permit, superseding only the older per-run limit.
+
+No matching local automation.toml existed before creation; historical schedule
+records were not treated as a currently active local job. App tool created ACTIVE
+heartbeat `continue-saferev-usage-reserves` in chat
+`01a13e74-3db2-74b1-bcbf-6bac4ba9c01f`, recurrence every five hours. Creation time
+2026-10-15T02:42:47.890000-05:00; nominal first wake 2026-10-15T07:42:47.890000-05:00.
+The initial explicit-start argument was rejected by the tool before creation;
+retry used the supported interval-only recurrence. App view and stored configuration
+read-back confirm actual active status, recurrence, target and both corrected limits.
+No duplicate schedule, standalone cron or research run was created.
+
+Changed docs/STEP2_WORK_PROMPT.md to the exact saved prompt and current policy;
+updated docs/project/STATE.md with series owner/workspace/next gate; appended this
+worklog entry. Source/data/frozen evidence and registry bytes were not changed.
+Verification: config read-back and prompt parity, corrected threshold assertions,
+recurrence/target/status checks and documentation diff checks. No code changed;
+software tests were not rerun. Ceiling enforcement is best effort, not an atomic
+account cap, and local scheduling requires host/app availability. No reset credit
+or paid credit consumption is authorized.
+
+Status: schedule ACTIVE; Step 2.5 remains IN PROGRESS. Next immediate action:
+first wake checks both meters, reads current state, then resumes the earliest
+permitted Step 2.5 source-context/coverage unit. Existing approval windows, source
+readiness, reservation/reference freeze and Steps 3–4 boundaries remain unchanged.
+Save this instructions-only checkpoint under the existing GitHub policy.

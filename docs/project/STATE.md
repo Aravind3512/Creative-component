@@ -23,6 +23,22 @@ separate scoped contract and read-only diagnostics, without changing legacy/froz
 modules. Four-source policies are defined in outputs/source_policies_v1/. Evaluation definitions are frozen in outputs/evaluation_protocol_v1/. Final requirements Word export is docs/PROJECT_REQUIREMENTS.docx. Step 2 scheduled continuation is now authorized; real claim execution remains outside scope.
 
 
+## Active chat schedule — October 15, 2026
+
+User approved series continuation in this chat, heartbeat
+`continue-saferev-usage-reserves`, target `01a13e74-3db2-74b1-bcbf-6bac4ba9c01f`.
+Existing workspace/main; current owner is this series continuation workflow.
+ACTIVE, every five hours; nominal first wake October 15, 2026 at 07:42 AM CDT.
+Read-back verifies target, recurrence, status and prompt. Start from retained Step 2.5
+source-context/coverage work, not a consumed import. Stop at either 80% five-hour
+usage or 65% weekly usage (20%/35% remaining); wrap up around 75%/60%. Read real
+account-wide usage, defer substantial work when unavailable, and retain checkpoints.
+Multiple successive Step 2 sub-steps may proceed only after verification and saving,
+within budget. This supersedes the prior one-sub-step-per-run rule, not other gates.
+No Steps 3–4, new collection permission, runtime choice or real claim execution.
+Exact saved prompt: docs/STEP2_WORK_PROMPT.md. No research work ran during setup.
+Next gate: first scheduled wake checks meters and current dependencies before work.
+
 ## GitHub persistence — October 14, 2026
 
 User now authorizes GitHub checkpoint commits/pushes after meaningful verification
