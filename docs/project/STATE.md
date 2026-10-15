@@ -38,7 +38,38 @@ within budget. This supersedes the prior one-sub-step-per-run rule, not other ga
 No Steps 3–4, new collection permission, runtime choice or real claim execution.
 Exact saved prompt: docs/STEP2_WORK_PROMPT.md. No research work ran during setup.
 First delivered heartbeat completed the context-gap audit. User then requested
-continuation; the retained context-proof provenance inventory below is verified.
+continuation; context provenance and current-index WZDx rebind below are verified.
+
+## Latest Step 2.5 checkpoint — WZDx contribution rebound; disabled collection proposal
+
+October 15: outputs/wzdx_group_rebind_v1/ rebinds the four previously audited local
+WZDx candidates to the current complete f521990a index (19,768 records) and full
+registry exposure/components. All eight endpoint nodes equal the historical nodes;
+current group dispositions unchanged: one pair/one reserved contributing group,
+zero dev/zero sequences, three candidates quarantined. Zero new pairs, assignments,
+context/readiness promotions or semantic/model/collection actions. Original source
+snapshots and sealed policy inventory were hashed only; local policy verdict is
+inherited, not newly reproduced. Global equivalence/reference/coverage gates stay open.
+
+Rebind preserves all 1,333 preexisting files at publication and the entire prior
+ledger prefix, adding only two STRUCTURAL ACCESS events. Latest exact ledger:
+147,725,270 bytes, SHA
+76661790d647d3589d3947cfdae5af7455577d97384677712b53d564b6695201;
+lossless archive/sidecar saved and exactly decompressed. New focused36tests0.89s,
+full692tests18.57s, Ruff, strictMypy54files plus wrapper, frozen pilot and saved
+reproduction PASS. Production source/UI unchanged. NWS provenance checkpoint
+f2ec8e3009b4e054ce5986faffafedd3af5f97fb pushed and remote-ref verified, receipt
+outputs/nws_context_provenance_v1/github_checkpoint.json.
+
+Next immediate gate: explicit approval for the disabled, hash-bound proposal in
+outputs/collection_proposal_v3/. One later four-root cycle, four GETs maximum,
+October 15 12:30–13:00 UTC (07:30–08:00 Chicago), 120s wall/20s request timeout,
+20MB per-response and 80MB aggregate transport/decoded caps separately, no retries,
+redirects, CAP-body followups, static ZIP, model or claim actions. Config live_enabled
+is false; raw store absent; existing models/schema/hash checks pass. No capture or
+new background runner started. New approval must be additive; expired windows need
+a fresh amendment. NWS context remains blocked and capture would not resolve it.
+Step 2.5 remains IN PROGRESS; Steps 3–4 and reference freeze gates unchanged.
 
 ## Latest Step 2.5 checkpoint — NWS acquisition-context provenance inventory
 

@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "focused": "36 passed in 0.89s",
+  "full_suite": "692 passed in 18.57s",
+  "ruff": "PASS",
+  "strict_mypy_project_files": 54,
+  "strict_mypy_evidence_script": "PASS",
+  "frozen_pilot": "FROZEN_INPUTS_VALID",
+  "saved_reproduction": {
+    "packet": true,
+    "replay": true,
+    "legacy_cap": true
+  },
+  "lossless_archive_sha256": "2352a47e2fd825a04a9c4adfcafa3bff7b7736c7706f223ec40ac360fa9c704c",
+  "exact_decompressed_raw_sha256": "76661790d647d3589d3947cfdae5af7455577d97384677712b53d564b6695201",
+  "exact_decompressed_raw_bytes": 147725270,
+  "review": "Coordinator reviewed strict row schema, old/current node equality, current component exposure/assignment behavior, CAS/prefix and byte preservation; no independent semantic or source-policy re-evaluation",
+  "initial_diagnostics": "Two E501 lines after formatting fixed before execution. Short graph method lookup failed; exact qualified method lookup succeeded. False any/sha256 graph resolutions checked against exact source.",
+  "log_sha256": {
+    "pytest.log": "5efcee362ef2eaf310d5440ee0a342e8fb6442ae96e5a0a9d3862cb519ed2ff3",
+    "script_mypy.log": "5d4b6d285b77932e3d08212c3b4974d0a803f98ec60408ac6ccf6a063fa6c19e",
+    "execution.log": "85258580641b7367beb6f6a7351137fb17b1309d3fb4c8357ffb6db73ecce566",
+    "mypy.log": "80244665c7088b2cce8820f63a43e8138804ae2a8a670798bf2704dd2a9a50a9",
+    "ruff.log": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+    "pilot.log": "ed72b5f01c44eeaf714276060af52b06bddd40c2e080a1c1df91f06a7220e948",
+    "focused.log": "46622926ce7ece54a9d2e108013e6abda7fadce3ea021017a5a89a7ac5b1845d"
+  }
+}

@@ -33,7 +33,7 @@ numbered gate; any live capture remains bounded by an additive collection card.
 | 2.2 | Pin collection/capture/split contracts and implement offline-tested capture-only boundary | verified; v2 compression correction verified | October 13 closure below: disabled hashed card/schema/manifest and separate worker, 20 focused checks, 300 full combined tests, Ruff/strict Mypy 29 files, exact frozen reproduction, preservation and active schedule parity. No live capture or split assignment. |
 | 2.3 | Source-aware decoding and policy-eligible revision candidates | verified | October 13 offline policy gate closure: ten modules/190 focused boundaries, full 490 tests, Ruff/Mypy 40 files, official schema/package verification and preserved freezes. Real quotas/reservation/semantic truth not inferred; live context gaps retained. |
 | 2.4 | Conservative grouping, exposure registry and fresh reservation | verified | October 14 actual first intake gate: four bounded captures, complete metadata/exposure screening, 40 assignments/24 reserved WZDx candidate components, zero prohibited overlap or semantic delivery; shared-parent denial passes. outputs/step2_4_closure_v1/. Quota contributions remain zero; source exclusions retained. October14 registry race correction: outputs/registry_race_fix_v1/, three regressions/full621 tests; original single-writer evidence retained. |
-| 2.5 | Bounded live collection toward per-source targets | in progress | V2 bounded-decode/eof correction verified. Approved NWS run consumed:64 requests, all HTTP200,279,527 transport/decoded bytes, plan exhausted; 64/64structural bindings pass;324 capture files hash-unchanged. Later four-root intake verified;677tests and lossless ledger restore pass. WZDx inventory:4local pairs,1current group-bound pair/1reserved contributing group,0dev/0sequences; all quotas incomplete. Actual NWSv5 import/audit completed October15:64new unready records,12,653links,0newkeys,359proofs verified; dissemination/completeness context still blocks eligibility. Sequence/context-gap code:692tests, Ruff/Mypy/frozen reproduction pass. Older import cards remain historical. October15 bounded context-gap audit: outputs/nws_context_gap_audit_v1/ rebinds 64reports/359proofs/currentindex, 64dissemination/48completeness gaps unchanged; no resolution/promotion/quota credit, four structural ACCESS logs only; full692tests and static/reproduction checks pass. |
+| 2.5 | Bounded live collection toward per-source targets | in progress | V2 bounded-decode/eof correction verified. Approved NWS run consumed:64 requests, all HTTP200,279,527 transport/decoded bytes, plan exhausted; 64/64structural bindings pass;324 capture files hash-unchanged. Later four-root intake verified;677tests and lossless ledger restore pass. WZDx inventory:4local pairs,1current group-bound pair/1reserved contributing group,0dev/0sequences; all quotas incomplete. Actual NWSv5 import/audit completed October15:64new unready records,12,653links,0newkeys,359proofs verified; dissemination/completeness context still blocks eligibility. Sequence/context-gap code:692tests, Ruff/Mypy/frozen reproduction pass. Older import cards remain historical. October15 bounded context-gap audit: outputs/nws_context_gap_audit_v1/ rebinds 64reports/359proofs/currentindex, 64dissemination/48completeness gaps unchanged; no resolution/promotion/quota credit, four structural ACCESS logs only; full692tests and static/reproduction checks pass. Current-index WZDx rebind (outputs/wzdx_group_rebind_v1/): prior1pair/1reserved/0dev/0sequences remains valid on f521990a index; no new pairs. Next four-root proposal disabled, awaiting its explicit window approval. |
 | 2.6 | Blinded silver references | pending | Two separate source-only passes, retained disagreements/failures, eligible references/exclusions and reserved-access prerequisite freeze; unresolved cross-stage dependencies block advancement. |
 | 2.7 | Freeze benchmark release and independently close Step 2 | pending | All four coverage targets, immutable manifests/labels/exposure accounting, reproduction, independent closure evidence and completed automation deletion. |
 
@@ -3649,3 +3649,67 @@ IN PROGRESS and NWS proof gates remain blocked. Next independent permitted unit:
 rebind existing WZDx group-bound pair inventory against the current complete index
 and exposure/groups, without opening its sealed source-field inventory, new capture
 or semantic/readiness promotion. Save this verified evidence/snapshot to approved GitHub.
+
+NWS provenance checkpoint f2ec8e3009b4e054ce5986faffafedd3af5f97fb pushed and remote
+main ref verified with git ls-remote; tree81fbc3ed3d02b369367a9c7516e1adcff0b052c8.
+All25changed/added files retained, including exact ledger archive/sidecar. Receipt
+outputs/nws_context_provenance_v1/github_checkpoint.json saved in the next checkpoint.
+
+## October 15, 2026 — Step 2.5 current-index WZDx rebind and next collection proposal
+
+Goal: continue independent coverage work while NWS context proof is blocked, without
+inventing examples, inspecting sealed source meaning or repeating the old capture.
+Series/current main; usage61%five-hour/10%weekly before this unit,64%/10% before
+execution,65%/10% after. Added outputs/wzdx_group_rebind_v1/rebind.py and actual
+start, preservation/proof pins, per-pair rows, aggregate summary, graph/check logs,
+verification and README artifacts. Binds prior four metadata-only candidate rows,
+unchanged old/current indexes, raw snapshot hashes and sealed inventory SHA. Sealed
+source fields and raw-body meaning remain uninspected. Existing local-policy verdict
+is inherited explicitly; no new policy reproduction or independent semantic claim.
+
+Actual current-index loader proves full19,768record registry equality. All eight
+candidate endpoints exactly equal historical MetadataNodes and remain structural,
+real, source-ready and locally unblocked; full current components include all links,
+assignments and exposure. Current outcome unchanged:1group-bound pair/1reserved
+contributor,0development contributors/0sequences;3local candidates quarantined.
+New real pair credit0; global equivalence/reference/coverage targets still open.
+Duplicate/self pairs, changed endpoints, different components, changed pins, unexpected
+mutations and concurrent writers fail explicitly. Original byte prefix intact and
+all1,333preexisting tracked files unchanged at publication; exactly2allowed STRUCTURAL
+ACCESS events. No VERSION/LINK/CONTEXT/ASSIGNMENT event or readiness change.
+
+Refreshed exact ledger snapshot after access:147,725,270bytes/SHA
+76661790d647d3589d3947cfdae5af7455577d97384677712b53d564b6695201;
+25,850,017byte lossless archive independently decompresses to exact active size/SHA;
+all older snapshots retained. New focused36tests0.89s/full692tests18.57s (existing
+AppTests included), Ruff, strictMypy54sourcefiles plus wrapper, frozenpilot and exact
+in-memory packet/replay/legacy CAP reproduction PASS. Initial E501 formatting errors
+fixed before execution; short graph method lookup retried with exact qualified name.
+False any/sha256 graph targets resolved against exact source. Diagnostics retained.
+No production/UI change, external service measurement or independent semantic review.
+
+Prepared an additional disabled data-only proposal, outputs/collection_proposal_v3/:
+capture_config_proposed.json, collection_manifest_proposed.json, guard_card_proposed.json,
+proposal_receipt.json and README. Identical four feed definitions/params/stream IDs
+to the prior cohort; fresh absent store; live_enabled=false. New explicit window
+October15 12:30–13:00UTC/07:30–08:00Chicago, max4GETs/onecycle,120s wall,20s per
+request,20MB per response/80MB aggregate transport and decoded caps separately,
+0retries/redirects/credentials/model/claim calls. No CAP-body followup or static ZIP.
+Current capture_guardv2/decoder bytes pinned; existing CaptureConfig/GuardCard model
+validation, exact hashes, feed equality, disabled state and store-absence checks pass.
+No worker/network dispatch. No tests repeated for these final JSON/Markdown-only
+proposal artifacts after the verified evidence-wrapper suite.
+
+The saved collection policy requires an explicitly approved additive card; prior
+windows/requests are consumed or closed. This proposal does not authorize a new
+window, extend an old card or discharge NWS context. Approval must produce additive
+child files and refreshed pins, and expiration requires a fresh amendment. Capture
+could yield repeats or remain ineligible; no quota/sequence guarantee. A later
+closed-cohort intake needs its own code/current-index-bound membership card.
+
+Updated shared state/live tracker with renewed WZDx contribution and next gate.
+Status: rebind verified, proposal prepared/disabled, Step2.5 IN PROGRESS. Next immediate
+action: obtain approval for the concrete proposed capture window, then recheck usage,
+pins, store absence, locks and timing before any execution. Preserve NWS blockers,
+frozen references and Steps3–4 limits. Save verified artifacts and exact snapshot
+to the approved GitHub repository; no new background runner is authorized.

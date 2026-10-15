@@ -1,0 +1,25 @@
+{
+  "component_status_counts": {
+    "quarantined": 3,
+    "reserved": 1
+  },
+  "current_group_bound_pairs": 1,
+  "current_index_records": 19768,
+  "current_index_sha256": "f521990ad49a672fd52f8a20c0d6450c7c798161a6ebe7759fd0df3a04b85bff",
+  "development_contributing_groups": 0,
+  "global_equivalence_or_benchmark_closure": "NOT_ESTABLISHED",
+  "local_candidates": 4,
+  "new_context_or_readiness_promotions": 0,
+  "new_real_pairs": 0,
+  "new_structural_access_events": 2,
+  "pair_gate_status_changes": 0,
+  "preexisting_tracked_files_unchanged": 1333,
+  "qualifying_sequences_from_these_two_observations": 0,
+  "registry_after_sha256": "76661790d647d3589d3947cfdae5af7455577d97384677712b53d564b6695201",
+  "registry_before_sha256": "968650322ec2144a5460776fb9b2ab3b5016f8dc24a8c05ebc213939bd42924d",
+  "registry_preserved_prefix_bytes": 147722994,
+  "reserved_contributing_groups": 1,
+  "source_body_or_sealed_report_semantics_inspected": false,
+  "source_policy_verdict_reproduced_this_run": false,
+  "status": "SAVED_WZDX_CANDIDATES_REBOUND_TO_CURRENT_INDEX_NO_NEW_PAIR_CREDIT"
+}

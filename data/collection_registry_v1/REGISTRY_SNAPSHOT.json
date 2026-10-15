@@ -1,9 +1,9 @@
 {
   "version": "lossless-registry-gzip-v1",
   "runtime_file": "events.jsonl",
-  "raw_sha256": "968650322ec2144a5460776fb9b2ab3b5016f8dc24a8c05ebc213939bd42924d",
-  "raw_bytes": 147722994,
-  "archive_file": "registry_snapshots/968650322ec2144a5460776fb9b2ab3b5016f8dc24a8c05ebc213939bd42924d.jsonl.gz",
-  "archive_sha256": "3dbef403a19a231684d5bf95ff0a8f56af03b175b4a3110235d48efa883ade5b",
-  "archive_bytes": 25849435
+  "raw_sha256": "76661790d647d3589d3947cfdae5af7455577d97384677712b53d564b6695201",
+  "raw_bytes": 147725270,
+  "archive_file": "registry_snapshots/76661790d647d3589d3947cfdae5af7455577d97384677712b53d564b6695201.jsonl.gz",
+  "archive_sha256": "2352a47e2fd825a04a9c4adfcafa3bff7b7736c7706f223ec40ac360fa9c704c",
+  "archive_bytes": 25850017
 }

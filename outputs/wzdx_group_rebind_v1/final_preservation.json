@@ -1,0 +1,11 @@
+{
+  "preexisting_files": 1333,
+  "unchanged": 1330,
+  "expected_changes": [
+    "data/collection_registry_v1/REGISTRY_SNAPSHOT.json",
+    "docs/PROJECT_WORKLOG.md",
+    "docs/project/STATE.md"
+  ],
+  "old_wzdx_report_sealed_inventory_raw_snapshots_and_old_new_indexes_unchanged": true,
+  "disabled_proposal_pins_verified": true
+}

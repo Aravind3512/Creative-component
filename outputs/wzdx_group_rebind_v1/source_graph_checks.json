@@ -1,0 +1,44 @@
+{
+  "tier": "Verify",
+  "generation": "2026-10-15T05:20:55Z",
+  "project": "Users-aravindadari-Documents-Codex-2026-09-20-i-a-src",
+  "coverage": {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "project: Users-aravindadari-Documents-Codex-2026-09-20-i-a-src\nsignal: best_effort\nindexed_at: 2026-10-15T05:20:55Z\nmetadata:\n  generation: 2026-10-15T05:20:55Z\n  index_mode: full\n  recorded_at: 2026-10-15T05:20:55Z\n  recording_status: complete\n  ignored_files_stored: 0\n  ignored_files_total: 0\n  hash_records_complete: true\n  coverage_version: 3\n  generation_matches: true\npaths: 3  (cols: requested_path path status freshness recommended_action coverage)\n  saferev/group_registry.py saferev/group_registry.py no_recorded_issue metadata_match use_graph_with_best_effort_caveat []\n  saferev/metadata_index.py saferev/metadata_index.py no_recorded_issue metadata_match use_graph_with_best_effort_caveat []\n  saferev/mechanical_groups.py saferev/mechanical_groups.py no_recorded_issue metadata_match use_graph_with_best_effort_caveat []\npath_total: 3\npath_returned: 3\npath_has_more: false\nscopes: 0\nscope_total: 0\nscope_returned: 0\nscope_truncated: false\nhas_more: false\ncaveat: \"Best-effort signal only. No recorded issue does not prove graph or source completeness; read flagged source and qualify claims when metadata is changed or unavailable.\"\n"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "trace": {
+    "content": [
+      {
+        "type": "text",
+        "text": "function: Users-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.group_registry.GroupRegistry.components\ndirection: both\ncallees_total: 11\ncallees_total_relation: eq\ncallees: 11  (rows: name hop; qn = group prefix empty ? name : prefix + \".\" + name; \"\" marks empty prefix)\nUsers-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.group_registry:\n  Assignment 1\n  Component 1\nUsers-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.group_registry.GroupRegistry:\n  _state 1\nUsers-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.group_registry:\n  _canonical 1\n  component_bytes 1\n  encode_version 1\n  split_for_key 1\nUsers-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.specs.CAP-v1.2:\n  any 1\nUsers-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.specs.manifest:\n  sha256 1\nbuiltins:\n  len 1\nbuiltins.list:\n  append 1\ncallers_total: 3\ncallers_total_relation: eq\ncallers: 3  (rows: name hop; qn = group prefix empty ? name : prefix + \".\" + name; \"\" marks empty prefix)\nUsers-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.group_registry.GroupRegistry:\n  ingest_with_receipt 1\n  record_access 1\nUsers-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.nws_cohort:\n  _ingest 1\n"
+      }
+    ],
+    "isError": false
+  },
+  "initial_short_method_lookup": {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"error\":\"function not found\",\"function_name\":\"GroupRegistry.components\",\"hint\":\"Use search_graph(name_pattern=...) to find the exact qualified name, then pass it to trace_path.\"}"
+        }
+      ],
+      "structuredContent": {
+        "error": "function not found",
+        "function_name": "GroupRegistry.components",
+        "hint": "Use search_graph(name_pattern=...) to find the exact qualified name, then pass it to trace_path."
+      },
+      "isError": true
+    }
+  },
+  "limits": "Best effort; schemas/registry source only. Unrelated any/sha256 targets in trace resolved against exact source as built-in any and hashlib.sha256. No sealed report semantics inspected."
+}

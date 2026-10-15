@@ -1,0 +1,20 @@
+{
+  "status": "DISABLED_PROPOSAL_SCHEMA_AND_HASH_CHECKS_PASSED",
+  "created_at_utc": "2026-10-15T08:17:03.761213+00:00",
+  "config": {
+    "path": "outputs/collection_proposal_v3/capture_config_proposed.json",
+    "sha256": "709392b78acc1186fe5652e523607221cec520d1a5525ae7eaef3d51bb8a4a31"
+  },
+  "manifest": {
+    "path": "outputs/collection_proposal_v3/collection_manifest_proposed.json",
+    "sha256": "bd95a3e1a254437dc51cea2fe32b05d376ff96540388b6ff5e03430b68da7b10"
+  },
+  "card": {
+    "path": "outputs/collection_proposal_v3/guard_card_proposed.json",
+    "sha256": "3416c9d272aba01471b0585c41692e6d1afa9dfdd8f83c7a688823c394f296e8"
+  },
+  "unchanged_four_root_feed_definitions": true,
+  "live_enabled": false,
+  "raw_store_absent": true,
+  "new_network_model_calls": 0
+}
