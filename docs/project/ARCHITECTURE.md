@@ -472,3 +472,15 @@ verifies compressed/decoded size/hash and publishes only a missing file. No over
 of different/later work. Re-snapshot after every write before checkpoint, including
 ACCESS logs. No background job/index hiding flags or assignment-schema changes.
 Current exact snapshot/actual isolated restore evidence: outputs/registry_snapshot_v1/.
+
+
+### Structural sequence selection and NWS pending context
+
+sequence_paths.select_structural_sequences selects one longest immediate-successor
+path per source/component, using lexical version keys only to break length ties.
+It rejects cycles/cross-component identities, revalidates inputs and bounds graph
+size. Output grants zero real sequence quota credit without receipt/policy/group
+binding. Current one-edge WZDx graph yields no three-version path.
+NWS attachment assessments separate typed context_gaps from protected hard issues;
+pending context prefixes do not authorize readiness or erase unsupported failures.
+Current conservative import card is additivev5; historicalv1–v4 remain unexecuted.

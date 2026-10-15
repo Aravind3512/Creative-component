@@ -39,6 +39,7 @@ class NwsAttachmentAssessment(BaseModel):
     node: MetadataNode | None = None
     candidate_links: list[LinkEvidence] = Field(default_factory=list)
     issues: list[str] = Field(default_factory=list)
+    context_gaps: list[str] = Field(default_factory=list)
     proof_paths_hashes: dict[str, str] = Field(default_factory=dict)
     screened_registry_sha256: str | None = None
     retained_existing_records: int = 0
@@ -178,7 +179,7 @@ def assess_nws_attachment(
         if schema.status != "VALID_SYNTAX":
             answer.issues.append("CAP_SCHEMA_NOT_VALID")
         answer.issues.extend(i.reason for i in fields.issues)
-        answer.issues.extend(fields.policy_gaps)
+        answer.context_gaps.extend(fields.policy_gaps)
         answer.issues.extend(record.diagnostics)
         if record.identifier != unquote(urlparse(receipt.url).path.removeprefix("/alerts/")):
             answer.issues.append("ADVERTISED_IDENTIFIER_MISMATCH")
@@ -213,6 +214,10 @@ def assess_nws_attachment(
                     set(
                         [
                             "MEMBERSHIP_CHECK_PENDING: COMPLETE_COHORT_ACCEPTANCE_REQUIRED",
+                            *(
+                                f"MEMBERSHIP_CHECK_PENDING: CAP_POLICY_CONTEXT: {gap}"
+                                for gap in answer.context_gaps
+                            ),
                             *answer.issues,
                         ]
                     )
@@ -246,4 +251,5 @@ def assess_nws_attachment(
         raise ValueError("Registry changed during attachment screening; recompute snapshot")
     answer.screened_registry_sha256 = head
     answer.issues = sorted(set(answer.issues))
+    answer.context_gaps = sorted(set(answer.context_gaps))
     return NwsAttachmentAssessment.model_validate(answer.model_dump())

@@ -250,3 +250,21 @@ def test_pending_context_is_removable_but_identity_failures_are_not(tmp_path, mi
             _resolve(old, resolution, False)
     else:
         assert _resolve(old, resolution, False).reasons == remaining
+
+
+def test_typed_policy_gaps_do_not_become_permanent_or_hide_unsupported_context(tmp_path):
+    body = CAP.replace(b"<scope>Public</scope>", b"<scope>Public</scope><code>IPAWSv1.0</code>")
+    body = body.replace(b"<status>Actual</status>", b"<status>System</status>")
+    result = assess(fixture(tmp_path, body))
+    assert result.node is not None
+    assert "IPAWS_DISSEMINATION_CONTEXT_REQUIRED" in result.context_gaps
+    assert "IPAWS_DISSEMINATION_CONTEXT_REQUIRED" not in result.issues
+    assert (
+        "MEMBERSHIP_CHECK_PENDING: CAP_POLICY_CONTEXT: IPAWS_DISSEMINATION_CONTEXT_REQUIRED"
+        in result.node.version.reasons
+    )
+    assert "SOURCE_NOT_ACTUAL_PUBLIC" in result.issues
+    assert "SOURCE_NOT_ACTUAL_PUBLIC" in result.node.version.reasons
+    assert "ORDINARY_PUBLIC_CLAIM_CONTEXT_UNSUPPORTED" in result.issues
+    assert "ORDINARY_PUBLIC_CLAIM_CONTEXT_UNSUPPORTED" in result.node.version.reasons
+    assert not result.node.version.source_policy_ready

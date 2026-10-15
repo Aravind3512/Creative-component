@@ -1,0 +1,64 @@
+diff --git a/src/saferev/nws_attachment.py b/src/saferev/nws_attachment.py
+index d659145..bbe5e41 100644
+--- a/src/saferev/nws_attachment.py
++++ b/src/saferev/nws_attachment.py
+@@ -39,6 +39,7 @@ class NwsAttachmentAssessment(BaseModel):
+     node: MetadataNode | None = None
+     candidate_links: list[LinkEvidence] = Field(default_factory=list)
+     issues: list[str] = Field(default_factory=list)
++    context_gaps: list[str] = Field(default_factory=list)
+     proof_paths_hashes: dict[str, str] = Field(default_factory=dict)
+     screened_registry_sha256: str | None = None
+     retained_existing_records: int = 0
+@@ -178,7 +179,7 @@ def assess_nws_attachment(
+         if schema.status != "VALID_SYNTAX":
+             answer.issues.append("CAP_SCHEMA_NOT_VALID")
+         answer.issues.extend(i.reason for i in fields.issues)
+-        answer.issues.extend(fields.policy_gaps)
++        answer.context_gaps.extend(fields.policy_gaps)
+         answer.issues.extend(record.diagnostics)
+         if record.identifier != unquote(urlparse(receipt.url).path.removeprefix("/alerts/")):
+             answer.issues.append("ADVERTISED_IDENTIFIER_MISMATCH")
+@@ -213,6 +214,10 @@ def assess_nws_attachment(
+                     set(
+                         [
+                             "MEMBERSHIP_CHECK_PENDING: COMPLETE_COHORT_ACCEPTANCE_REQUIRED",
++                            *(
++                                f"MEMBERSHIP_CHECK_PENDING: CAP_POLICY_CONTEXT: {gap}"
++                                for gap in answer.context_gaps
++                            ),
+                             *answer.issues,
+                         ]
+                     )
+@@ -246,4 +251,5 @@ def assess_nws_attachment(
+         raise ValueError("Registry changed during attachment screening; recompute snapshot")
+     answer.screened_registry_sha256 = head
+     answer.issues = sorted(set(answer.issues))
++    answer.context_gaps = sorted(set(answer.context_gaps))
+     return NwsAttachmentAssessment.model_validate(answer.model_dump())
+diff --git a/tests/test_nws_attachment.py b/tests/test_nws_attachment.py
+index b4c4630..314fa9a 100644
+--- a/tests/test_nws_attachment.py
++++ b/tests/test_nws_attachment.py
+@@ -250,3 +250,21 @@ def test_pending_context_is_removable_but_identity_failures_are_not(tmp_path, mi
+             _resolve(old, resolution, False)
+     else:
+         assert _resolve(old, resolution, False).reasons == remaining
++
++
++def test_typed_policy_gaps_do_not_become_permanent_or_hide_unsupported_context(tmp_path):
++    body = CAP.replace(b"<scope>Public</scope>", b"<scope>Public</scope><code>IPAWSv1.0</code>")
++    body = body.replace(b"<status>Actual</status>", b"<status>System</status>")
++    result = assess(fixture(tmp_path, body))
++    assert result.node is not None
++    assert "IPAWS_DISSEMINATION_CONTEXT_REQUIRED" in result.context_gaps
++    assert "IPAWS_DISSEMINATION_CONTEXT_REQUIRED" not in result.issues
++    assert (
++        "MEMBERSHIP_CHECK_PENDING: CAP_POLICY_CONTEXT: IPAWS_DISSEMINATION_CONTEXT_REQUIRED"
++        in result.node.version.reasons
++    )
++    assert "SOURCE_NOT_ACTUAL_PUBLIC" in result.issues
++    assert "SOURCE_NOT_ACTUAL_PUBLIC" in result.node.version.reasons
++    assert "ORDINARY_PUBLIC_CLAIM_CONTEXT_UNSUPPORTED" in result.issues
++    assert "ORDINARY_PUBLIC_CLAIM_CONTEXT_UNSUPPORTED" in result.node.version.reasons
++    assert not result.node.version.source_policy_ready

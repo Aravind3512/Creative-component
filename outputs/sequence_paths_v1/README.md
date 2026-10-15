@@ -1,0 +1,1 @@
+Bounded deterministic structural path selector. Twelve focused cases pass; actual bound WZDx one-edge projection yields no sequence. Full691 tests18.77s passed before the later attachment fix. No source eligibility or quota granted.

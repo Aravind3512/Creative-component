@@ -47,22 +47,27 @@ Receipt: docs/maintenance/GITHUB_SYNC_2026-10-14_RESULT.json. Its inventory desc
 that exact checkpoint; later receipt/context edits are subsequent commits. GitHub
 accepted two large registry files with warnings; check growth before future saves.
 
-## Latest code correction — NWS pending reason, current import v4
+## Current recovery — October14 late evening; verified code, NWS import next
 
-Attachment pending admission reason now uses existing MEMBERSHIP_CHECK_PENDING:
-convention. Previously its bare marker was treated as permanent by context resolution.
-No real NWS bodies imported yet, so no recorded source/identity rewritten. Node remains
-unready/unresolved; identity/clock/schema failures remain protected and no eligibility
-is granted. Final679tests20.65s, focused12tests3.01s, Ruff, strictMypy53files, frozen
-pilot and saved reproduction pass. Evidence: outputs/nws_pending_reason_fix_v1/.
-Current card: outputs/nws_cohort_v1/actual_cohort_card_v4.json, SHA
-05804262767d372be11dd83fef9e3f5f3b47fb51e5cf029c52689a8348925fb6.
-Earlier v1–v3 cards stale/unexecuted. Same single-use NWS folder, not before00:00UTC.
-WZDx evidence below remains1group-bound pair/1reserved contributor; all quotas unmet.
-Replacement user AGENTS instructions apply. Codebase-memory skill installed/read,
-but graph MCP tools were not exposed; no graph/complete-impact claim. Current fix
-uses already-established exact source paths/tests. No new structural graph discovery
-performed, actual NWS import still pending and no runtime/provider chosen.
+Step2.5 IN PROGRESS. Sequence path selector and typed NWS context-gap classification
+are implemented and verified: final692tests20.90s, focused13attachment/12sequence
+cases, Ruff, strictMypy54files, frozenpilot/saved reproduction pass. Evidence:
+outputs/sequence_paths_v1/ and outputs/nws_context_gap_fix_v1/. Real graph projection
+still gives0three-version sequences; no readiness/quota promotion. Hard unsupported,
+identity/clock/schema reasons remain protected. Metadata source blockers summarized
+in outputs/step2_source_blockers_v1/summary.json; source reports remain unchanged.
+
+Current NWS card v5: outputs/nws_cohort_v1/actual_cohort_card_v5.json, SHA
+ad280cdd02acfba7a057c298409ee5ea405730e063af0375978dcaa4df2fa3c3.
+Cardsv1–v4 stale/unexecuted, retained. Window closed00:00UTC October15.
+Next single-use run: outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1.
+Absent at recovery; checkpoint code first, then offline conservative import once and
+externally pinned result audit. No new live/body/static GET. Current complete index
+remains the later four-root cohort below until an actual verified import publishes.
+Codebase-memory available but0indexed projects; coverage unestablished, exact known
+source/test fallback only. No new independent Astra review claim. Snapshot every
+registry append before GitHub save. WZDx1boundpair/1reservedgroup/0dev/0sequences;
+all quotas and future reserved-reference freeze remain open. No Steps3–4 work.
 
 ## Latest2.5 evidence — first group-bound real WZDx pair
 

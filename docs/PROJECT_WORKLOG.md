@@ -3373,3 +3373,40 @@ window closes, followed by the read-only import proof/index/event audit and a fr
 lossless ledger snapshot before GitHub save. Preserve all source/context/quarantine
 shortfalls and later reserved-reference method/input-transform freeze. Step2.5
 remains IN PROGRESS; do not use stale v3 card or declare full Step2 complete.
+
+## October14,2026 — Step2.5 structural sequences and typed NWS context gaps verified
+
+Added src/saferev/sequence_paths.py and tests/test_sequence_paths.py: bounded,
+deterministic longest successor path per source/component with lexicographic tie
+breaks, cycle/identity/model-copy validation, and zero automatic quota credit.
+Twelve authored focused cases pass; projection of the current one bound WZDx edge
+produces zero three-version sequences. Chronology must come from externally verified
+successor edges; lexical keys never establish time. Evidence: outputs/sequence_paths_v1/.
+
+Corrected src/saferev/nws_attachment.py and its regression test: typed policy_gaps
+are separate context_gaps with pending context prefixes, rather than permanent
+hard failures. Unsupported public context, identity, clock and schema failures stay
+protected. No source readiness, context acceptance, assignment or quota is granted.
+Final focused13tests2.46s/full692tests20.90s, Ruff no-cache, strictMypy54sourcefiles,
+frozen pilot and in-memory packet/replay/legacy CAP reproduction pass. Existing
+AppTests included; no UI change or independent new Astra review claim. Evidence:
+outputs/nws_context_gap_fix_v1/, including source preimage and patch.
+
+Metadata-only source blocker summary is outputs/step2_source_blockers_v1/summary.json:
+latest root cohort has zero source-passing IPAWS/NWS/GTFS records; WZDx1108 passing
+records are not pairs. IPAWS dissemination/completeness and GTFS static compatibility
+remain unresolved. NWS64 body import remains conservative and separate. Original
+source-policy reports were hashed and retained; no source meaning/model/claim call.
+Codebase-memory MCP now responds but list_projects returns0; coverage cannot be
+established without an indexed project. Exact known source/test fallback used; no
+graph-backed/exhaustive review claim and no whole evidence corpus indexing.
+
+Prepared additive NWS card v5, SHA
+ad280cdd02acfba7a057c298409ee5ea405730e063af0375978dcaa4df2fa3c3,
+at outputs/nws_cohort_v1/actual_cohort_card_v5.json. Cardsv1–v4 remain stale/unexecuted.
+Its original window is now closed; single-use run folder still absent at recovery.
+Next: checkpoint verified work, run this offline conservative import once, then audit
+its externally pinned result/index/event proofs. No new CAP/static download, semantic
+access or eligibility is authorized by that import. Step2.5 remains IN PROGRESS;
+WZDx1pair/1reserved contributor,0dev/0sequences and all source quotas remain unmet.
+Reserved references still depend on the deferred method/input-transform freeze.

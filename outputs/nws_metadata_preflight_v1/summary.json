@@ -1,0 +1,23 @@
+{
+  "status": "ONE_DETERMINISTIC_BODY_STRUCTURAL_PREFLIGHT_ONLY",
+  "selection": "First attempt in externally pinned complete ordered body cohort; no desired-outcome selection",
+  "attempt_id": "67dcf07b0fd44d019c8d0f2aca77e773",
+  "attachments": 1,
+  "decoded_metadata_node": true,
+  "issue_codes": [
+    "IPAWS_DISSEMINATION_CONTEXT_REQUIRED",
+    "ORDINARY_PUBLIC_CLAIM_CONTEXT_UNSUPPORTED",
+    "ORDINARY_PUBLIC_CONTEXT_UNSUPPORTED",
+    "SOURCE_NOT_ACTUAL_PUBLIC"
+  ],
+  "candidate_link_kind_counts": {
+    "POSSIBLE_MIRROR": 1
+  },
+  "source_policy_ready": false,
+  "membership": "NOT_COMMITTED",
+  "eligible_real_pairs": 0,
+  "source_meaning_inspected": false,
+  "new_network_model_claim_calls": 0,
+  "actual_cohort_import": false,
+  "scope_limits": "One structural preflight is not whole-cohort validation or a quota sample"
+}
