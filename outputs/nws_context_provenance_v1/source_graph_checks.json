@@ -1,0 +1,44 @@
+{
+  "tier": "Verify for known schema paths; bounded data inventory uses exact bytes",
+  "project": "Users-aravindadari-Documents-Codex-2026-09-20-i-a-src",
+  "generation": "2026-10-15T05:20:55Z",
+  "best_effort": true,
+  "results": {
+    "feed": {
+      "content": [
+        {
+          "type": "text",
+          "text": "name: FeedConfig\nqualified_name: Users-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.capture_worker.FeedConfig\nlabel: Class\nfile_path: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/capture_worker.py\nstart_line: 26\nend_line: 49\nsource_mode: full\nsource: |\n  class FeedConfig(BaseModel):\n      model_config = ConfigDict(extra=\"forbid\", strict=True)\n      family: Literal[\"NWS\", \"IPAWS\", \"GTFS_RT\", \"WZDX\"]\n      publisher: str = Field(min_length=1)\n      stream_id: str = Field(min_length=1)\n      endpoint: str\n      params: dict[str, str] = Field(default_factory=dict)\n      raw_format: Literal[\"json\", \"pb\"]\n      spec_context: str = Field(min_length=1)\n      static_feed_version: str | None = None\n  \n      @field_validator(\"endpoint\")\n      @classmethod\n      def https_only(cls, value: str) -> str:\n          uri = urlparse(value)\n          if (\n              uri.scheme != \"https\"\n              or not uri.hostname\n              or uri.username\n              or uri.password\n              or uri.fragment\n          ):\n              raise ValueError(\"Endpoint must be explicit HTTPS without credentials/fragment\")\n          return value\ncallers: 0\ncallees: 0\n"
+        }
+      ],
+      "isError": false
+    },
+    "config": {
+      "content": [
+        {
+          "type": "text",
+          "text": "name: CaptureConfig\nqualified_name: Users-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.capture_worker.CaptureConfig\nlabel: Class\nfile_path: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/capture_worker.py\nstart_line: 52\nend_line: 77\nsource_mode: full\nsource: |\n  class CaptureConfig(BaseModel):\n      model_config = ConfigDict(extra=\"forbid\", strict=True)\n      config_version: Literal[\"capture-worker-v1\"] = \"capture-worker-v1\"\n      cohort_id: str = Field(pattern=r\"^[a-zA-Z0-9_-]{1,64}$\")\n      starts_at: AwareDatetime\n      ends_at: AwareDatetime\n      feeds: list[FeedConfig] = Field(min_length=4, max_length=4)\n      poll_seconds: int = Field(default=900, ge=60, le=86400)\n      max_backoff_seconds: int = Field(default=3600, ge=60, le=86400)\n      timeout_seconds: int = Field(default=20, ge=1, le=120)\n      max_response_bytes: int = Field(default=20_000_000, ge=1, le=20_000_000)\n      max_total_bytes: int = Field(default=4_000_000_000, ge=1, le=4_000_000_000)\n      max_requests: int = Field(default=5000, ge=1, le=5000)\n      live_enabled: bool = False\n  \n      @model_validator(mode=\"after\")\n      def coherent(self) -> \"CaptureConfig\":\n          if self.ends_at <= self.starts_at or self.ends_at - self.starts_at > timedelta(days=7):\n              raise ValueError(\"Collection window must be positive and at most seven days\")\n          if {f.family for f in self.feeds} != {\"NWS\", \"IPAWS\", \"GTFS_RT\", \"WZDX\"}:\n              raise ValueError(\"Exactly one configuration per required source family\")\n          if len({f.stream_id for f in self.feeds}) != 4:\n              raise ValueError(\"Stream IDs must be distinct\")\n          if self.max_backoff_seconds < self.poll_seconds:\n              raise ValueError(\"Backoff ceiling must be at least the polling interval\")\n          return self\ncallers: 0\ncallees: 0\n"
+        }
+      ],
+      "isError": false
+    },
+    "receipt": {
+      "content": [
+        {
+          "type": "text",
+          "text": "name: CaptureReceipt\nqualified_name: Users-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.capture_binding.CaptureReceipt\nlabel: Class\nfile_path: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/capture_binding.py\nstart_line: 34\nend_line: 55\nsource_mode: full\nsource: |\n  class CaptureReceipt(BaseModel):\n      model_config = ConfigDict(extra=\"forbid\", strict=True)\n      id: StrictStr = Field(min_length=1)\n      stream: StrictStr\n      family: Literal[\"NWS\", \"IPAWS\", \"GTFS_RT\", \"WZDX\"]\n      endpoint: StrictStr\n      params: StrictStr\n      started: AwareDatetime\n      finished: AwareDatetime | None\n      status: Literal[\"PENDING\", \"CAPTURED\", \"FAILED\", \"INTERRUPTED\"]\n      http_status: StrictInt | None = Field(ge=100, le=599)\n      received: StrictInt | None = Field(ge=0)\n      charged: StrictInt = Field(ge=0)\n      raw_path: StrictStr | None\n      sha256: StrictStr | None = Field(pattern=r\"^[0-9a-f]{64}$\")\n      error: StrictStr | None\n      config_sha256: StrictStr = Field(pattern=r\"^[0-9a-f]{64}$\")\n      response_headers: StrictStr\n      truncated: StrictInt = Field(ge=0, le=1)\n      completeness: Literal[\"UNKNOWN\"]\n      decoding: Literal[\"NOT_DECODED\"]\n      exposure: Literal[\"STRUCTURAL_RAW_INTAKE\"]\ncallers: 0\ncallees: 0\n"
+        }
+      ],
+      "isError": false
+    },
+    "coverage": {
+      "content": [
+        {
+          "type": "text",
+          "text": "project: Users-aravindadari-Documents-Codex-2026-09-20-i-a-src\nsignal: best_effort\nindexed_at: 2026-10-15T05:20:55Z\nmetadata:\n  generation: 2026-10-15T05:20:55Z\n  index_mode: full\n  recorded_at: 2026-10-15T05:20:55Z\n  recording_status: complete\n  ignored_files_stored: 0\n  ignored_files_total: 0\n  hash_records_complete: true\n  coverage_version: 3\n  generation_matches: true\npaths: 5  (cols: requested_path path status freshness recommended_action coverage)\n  saferev/nws_body.py saferev/nws_body.py no_recorded_issue metadata_match use_graph_with_best_effort_caveat []\n  saferev/nws_body_binding.py saferev/nws_body_binding.py no_recorded_issue metadata_match use_graph_with_best_effort_caveat []\n  saferev/capture_worker.py saferev/capture_worker.py no_recorded_issue metadata_match use_graph_with_best_effort_caveat []\n  saferev/capture_binding.py saferev/capture_binding.py no_recorded_issue metadata_match use_graph_with_best_effort_caveat []\n  saferev/group_registry.py saferev/group_registry.py no_recorded_issue metadata_match use_graph_with_best_effort_caveat []\npath_total: 5\npath_returned: 5\npath_has_more: false\nscopes: 0\nscope_total: 0\nscope_returned: 0\nscope_truncated: false\nhas_more: false\ncaveat: \"Best-effort signal only. No recorded issue does not prove graph or source completeness; read flagged source and qualify claims when metadata is changed or unavailable.\"\n"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

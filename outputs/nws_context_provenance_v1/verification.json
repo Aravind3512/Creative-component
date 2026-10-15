@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "full_suite": "692 passed in 49.86s",
+  "focused": "66 passed in 11.24s",
+  "ruff": "PASS",
+  "mypy_project_files": 54,
+  "mypy_script": "PASS with MYPYPATH=src",
+  "frozen_pilot": "FROZEN_INPUTS_VALID",
+  "in_memory_saved_reproduction": {
+    "packet": true,
+    "replay": true,
+    "legacy_cap": true
+  },
+  "lossless_archive_sha256": "3dbef403a19a231684d5bf95ff0a8f56af03b175b4a3110235d48efa883ade5b",
+  "exact_decompressed_raw_sha256": "968650322ec2144a5460776fb9b2ab3b5016f8dc24a8c05ebc213939bd42924d",
+  "exact_decompressed_raw_bytes": 147722994,
+  "initial_lint_diagnostics": "Five E501 lines before formatting; two string lines remained after formatting and were wrapped before execution. No analysis failure or input repair.",
+  "review": "Coordinator reviewed bounded candidate selection, schema validation, read-only SQLite, CAS/prefix and unchanged-source checks; no independent review",
+  "log_sha256": {
+    "pytest.log": "7934500f421278e6830f826e30ef30f963246a530926bd124357adc67900c975",
+    "script_mypy.log": "5d4b6d285b77932e3d08212c3b4974d0a803f98ec60408ac6ccf6a063fa6c19e",
+    "execution.log": "78dd58c6a59cef20ab4f43f55b479091482f2555645b7afd9b54e33de97afc66",
+    "mypy.log": "80244665c7088b2cce8820f63a43e8138804ae2a8a670798bf2704dd2a9a50a9",
+    "ruff.log": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+    "pilot.log": "ed72b5f01c44eeaf714276060af52b06bddd40c2e080a1c1df91f06a7220e948",
+    "focused.log": "6f67f6f21e43d9e250e2d4a8c2e3af0deda174444703a46fe7cc76d736e668b0"
+  }
+}

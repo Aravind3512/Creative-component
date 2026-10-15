@@ -3598,3 +3598,54 @@ checkpoint. Final staged diff checks passed; final preservation comparison confi
 registry marker changed as intended. All source/report/index proof pins unchanged.
 Final pre-commit usage 50% five-hour/8% weekly. No unchanged tests rerun for this
 receipt documentation; Step 2.5 remains incomplete at the next gate above.
+
+## October 15, 2026 — Step 2.5 retained context-proof provenance inventory
+
+User requested resume working. Series/current checkout/main; usage 53% five-hour/8%
+weekly at startup, 57%/9% before verification and 59%/9% after. Goal: inventory the
+retained NWS acquisition metadata for source-bound dissemination/completeness proof
+before proposing acquisition or any context application. Preserved all prior work.
+
+Added outputs/nws_context_provenance_v1/inventory.py, its actual execution/start,
+protection/proof-pin/key-inventory/root-bound summaries and logs, source graph evidence,
+verification.json, README.md and REQUIRED_CONTEXT_PROOFS.md. The proof specification
+defines what would close each gap without authorizing a request or clearing a node.
+Inventory logs access before parsing the prior committed path/hash manifest and
+73 candidate files: 71 acquisition JSON files and two SQLite capture databases.
+SQLite uses read-only immutable URI mode, bounded NWS/IPAWS receipt queries and
+strict existing receipt/config models; all selected metadata pins match the earlier
+committed preservation inventory. No raw source body, ZIP or label interpretation.
+
+Findings: body acquisition selected exactly64advertised URLs and omitted397; all64
+selected URLs have matching successful receipts but completeness UNKNOWN. The two
+NWS root snapshots are /alerts/active; IPAWS roots use $top=100/$orderby=sent desc.
+Exactly one NWS/one IPAWS captured receipt per root, completeness UNKNOWN throughout.
+No explicit match for the seven named dissemination/provenance/coverage proof keys
+in this bounded JSON metadata scope. This is not universal proof absence or a claim
+that each omitted URL is a missing required predecessor. Reference/expiry identity
+and source-universe coverage must be demonstrated before completeness can be asserted;
+more downloads alone do not establish dissemination. No new network/model request,
+context resolution, readiness change or quota credit. No old card was modified.
+
+Actual validation: all1,311preexisting tracked files unchanged during publication,
+current f521990a index unchanged, exact prior147,709,392byte ledger prefix intact;
+two new allowed STRUCTURAL ACCESS events only and full chain valid. Previous full
+index-verification verdict inherited only under exact prefix/index/structural-tail
+checks, not rerun. New lossless ledger snapshot:147,722,994bytes/SHA
+968650322ec2144a5460776fb9b2ab3b5016f8dc24a8c05ebc213939bd42924d;
+25,849,435byte archive independently decompresses to exact active size/SHA. All
+older snapshots retained. Strict schema/hash checks and fixed-file counts prevent
+silent expansion; failure output and start receipts cannot be overwritten.
+
+Fresh focused66tests11.24s; full692tests49.86s including existing AppTests; Ruff PASS,
+strictMypy54sourcefiles and evidence script PASS; frozenpilot and exact in-memory
+packet/replay/legacy CAP reproduction PASS. Initial E501 formatting findings fixed
+before execution; diagnostics retained. No production/UI change or independent
+semantic review. Source-only graph covers five known schema/registry paths with no
+recorded issue (best effort); metadata/tests outside graph checked directly.
+
+Updated canonical state/worklog. Status: this inventory unit verified; Step2.5
+IN PROGRESS and NWS proof gates remain blocked. Next independent permitted unit:
+rebind existing WZDx group-bound pair inventory against the current complete index
+and exposure/groups, without opening its sealed source-field inventory, new capture
+or semantic/readiness promotion. Save this verified evidence/snapshot to approved GitHub.

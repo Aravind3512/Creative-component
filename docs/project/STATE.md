@@ -37,8 +37,35 @@ Multiple successive Step 2 sub-steps may proceed only after verification and sav
 within budget. This supersedes the prior one-sub-step-per-run rule, not other gates.
 No Steps 3–4, new collection permission, runtime choice or real claim execution.
 Exact saved prompt: docs/STEP2_WORK_PROMPT.md. No research work ran during setup.
-First delivered heartbeat checked both usage meters and completed the bounded
-context-gap audit below. Next gate: retained context-proof provenance inventory.
+First delivered heartbeat completed the context-gap audit. User then requested
+continuation; the retained context-proof provenance inventory below is verified.
+
+## Latest Step 2.5 checkpoint — NWS acquisition-context provenance inventory
+
+October 15: outputs/nws_context_provenance_v1/ inventories 73 externally pinned
+metadata files (71 JSON, two read-only capture databases). Two bounded roots use
+NWS active snapshots and IPAWS top-100 sent-desc archive slices. Body plan selected
+64 advertised URLs and omitted 397; all 64 selected receipts retain completeness
+UNKNOWN. Omitted URLs are not automatically missing required references. No explicit
+channel/provenance/coverage assertion in the seven searched key forms was found in
+this named metadata scope; this is not exhaustive source-body/repository absence.
+No gap resolved, node promoted, quota added, raw body interpreted or request made.
+
+REQUIRED_CONTEXT_PROOFS.md defines the missing source-bound dissemination/use and
+related-unexpired coverage evidence plus a reviewed application gate. More downloads
+alone do not establish dissemination. NWS remains blocked on evidence, with no new
+acquisition approved. Next independent Step 2.5 unit: rebind the saved WZDx pair/group
+inventory to the current index/exposure state; do not inspect the sealed source-field
+inventory or imply new pairs. Current index remains 19,768 records, same f521990a SHA.
+
+Inventory protected all 1,311 preexisting tracked files and adds exactly two allowed
+STRUCTURAL ACCESS events; complete prior ledger prefix and index unchanged. Exact
+ledger 147,722,994 bytes/SHA
+968650322ec2144a5460776fb9b2ab3b5016f8dc24a8c05ebc213939bd42924d;
+lossless snapshot/archive/sidecar and exact decompression verified. Fresh 66 focused
+tests11.24s/full692tests49.86s, Ruff, strictMypy54files plus evidence script, frozen
+pilot/in-memory saved reproduction PASS. Source/UI code unchanged. Usage start
+53% five-hour/8% weekly; 59%/9% after verification. Step 2.5 remains IN PROGRESS.
 
 ## Latest Step 2.5 checkpoint — retained NWS context-gap audit
 
