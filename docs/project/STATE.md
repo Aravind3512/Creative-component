@@ -2,7 +2,7 @@
 
 **Can Language Models Understand What an Update Actually Changes?**
 
-Checkpoint: **October 14, 2026 (America/Chicago)**. Package/internal prototype:
+Checkpoint: **October 15, 2026 (America/Chicago)**. Package/internal prototype:
 `saferev` / SafeRev. This is the authoritative compact handoff snapshot. The
 [worklog](../PROJECT_WORKLOG.md) is the single live subtask tracker and historical
 evidence record; the [requirements](../PROJECT_REQUIREMENTS.md) define acceptance.
@@ -46,6 +46,18 @@ including raw captures and database backups, for this save and future checkpoint
 Receipt: docs/maintenance/GITHUB_SYNC_2026-10-14_RESULT.json. Its inventory describes
 that exact checkpoint; later receipt/context edits are subsequent commits. GitHub
 accepted two large registry files with warnings; check growth before future saves.
+
+## Latest repository verification — October15,2026
+
+All1,286tracked baseline files match their committed content. Fetched origin/main
+and GitHub API commit/tree match locale7f7291; no missing/untracked project files.
+Requirements Markdown/Word, roadmap/worklog, active Step2 instructions and historical
+Step1 prompt are already present. Navigation and current tracker wording refreshed;
+frozen requirements/Word and research evidence unchanged. Full baseline hash inventory:
+docs/maintenance/GITHUB_SYNC_2026-10-15_AUDIT.json. Active147,550,528byte registry
+matches published marker and tracked lossless archive; runtime/secret/cache exclusions
+remain intentional. No research/API/code changes or test reruns for this docs audit.
+Next research action remains bounded Step2.5 source-context/coverage work below.
 
 ## Current checkpoint — October15,2026; actual NWS import verified
 

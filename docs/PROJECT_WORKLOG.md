@@ -2,7 +2,7 @@
 
 Project status and worklog. Existing internal prototype/package name: SafeRev.
 
-Last reviewed: **October 14, 2026 (America/Chicago)**. This is the running explanation of
+Last reviewed: **October 15, 2026 (America/Chicago)**. This is the running explanation of
 what was changed, why, what was verified, and what should happen next. Update it after
 every meaningful project task using [STEP2_WORK_PROMPT.md](STEP2_WORK_PROMPT.md).
 Historical entries describe the evidence available at that time; newer audits supersede
@@ -15,9 +15,10 @@ Current SEQ3 request: continue Step2. Steps2.1–2.4 have their documented histo
 gate evidence; the October14 registry concurrency defect now has a verified working
 correction. The compression defects have a verified v2 current-path correction; frozen legacy
 network APIs remain restricted to historical reproduction.
-One actual intake/reservation transaction exists; no quota-contributing eligible
-pairs or reference labels. The first NWS body window expired without execution; its separately approved
-replacement card is recorded in outputs/nws_body_capture_v2/.
+Two actual four-root intake transactions and one conservative NWS body import are
+retained. The last bound WZDx audit contributes1pair/1reserved group,0development
+groups/0sequences; quotas remain incomplete and no new reference labels exist. All64
+NWS body nodes remain unready after the audited v5 import; no new NWS quota credit.
 
 ## Step 2 live tracker
 
@@ -32,7 +33,7 @@ numbered gate; any live capture remains bounded by an additive collection card.
 | 2.2 | Pin collection/capture/split contracts and implement offline-tested capture-only boundary | verified; v2 compression correction verified | October 13 closure below: disabled hashed card/schema/manifest and separate worker, 20 focused checks, 300 full combined tests, Ruff/strict Mypy 29 files, exact frozen reproduction, preservation and active schedule parity. No live capture or split assignment. |
 | 2.3 | Source-aware decoding and policy-eligible revision candidates | verified | October 13 offline policy gate closure: ten modules/190 focused boundaries, full 490 tests, Ruff/Mypy 40 files, official schema/package verification and preserved freezes. Real quotas/reservation/semantic truth not inferred; live context gaps retained. |
 | 2.4 | Conservative grouping, exposure registry and fresh reservation | verified | October 14 actual first intake gate: four bounded captures, complete metadata/exposure screening, 40 assignments/24 reserved WZDx candidate components, zero prohibited overlap or semantic delivery; shared-parent denial passes. outputs/step2_4_closure_v1/. Quota contributions remain zero; source exclusions retained. October14 registry race correction: outputs/registry_race_fix_v1/, three regressions/full621 tests; original single-writer evidence retained. |
-| 2.5 | Bounded live collection toward per-source targets | in progress | V2 bounded-decode/eof correction verified. Approved NWS run consumed:64 requests, all HTTP200,279,527 transport/decoded bytes, plan exhausted; 64/64structural bindings pass;324 capture files hash-unchanged. Later four-root intake verified;677tests and lossless ledger restore pass. WZDx inventory:4local pairs,1current group-bound pair/1reserved contributing group,0dev/0sequences; all quotas incomplete. Current NWS v3 card waits00:00UTC; old cards stale. |
+| 2.5 | Bounded live collection toward per-source targets | in progress | V2 bounded-decode/eof correction verified. Approved NWS run consumed:64 requests, all HTTP200,279,527 transport/decoded bytes, plan exhausted; 64/64structural bindings pass;324 capture files hash-unchanged. Later four-root intake verified;677tests and lossless ledger restore pass. WZDx inventory:4local pairs,1current group-bound pair/1reserved contributing group,0dev/0sequences; all quotas incomplete. Actual NWSv5 import/audit completed October15:64new unready records,12,653links,0newkeys,359proofs verified; dissemination/completeness context still blocks eligibility. Sequence/context-gap code:692tests, Ruff/Mypy/frozen reproduction pass. Older import cards remain historical. |
 | 2.6 | Blinded silver references | pending | Two separate source-only passes, retained disagreements/failures, eligible references/exclusions and reserved-access prerequisite freeze; unresolved cross-stage dependencies block advancement. |
 | 2.7 | Freeze benchmark release and independently close Step 2 | pending | All four coverage targets, immutable manifests/labels/exposure accounting, reproduction, independent closure evidence and completed automation deletion. |
 
@@ -3459,3 +3460,31 @@ current marker; complete lossless25,811,529byte archive/sidecar retained with pr
 snapshots. No active import/test job. Receipt: outputs/nws_cohort_execution_v1/
 github_checkpoint.json (subsequent documentation checkpoint). Next: source-context
 evidence and bounded collection against current index; all Step2gates unchanged.
+
+## October15,2026 — GitHub completeness and requirements/plan document verification
+
+User requested confirmation that all project files and requirement/step-by-step plan
+documents are on GitHub and current. Fetched origin; locale7f7291 and origin/main
+match, GitHub API independently confirms commit/tree. Hashed all1,286tracked baseline
+files:0missing/mismatched,0untracked project files. Full path/size/SHA256/Git-blob
+inventory: docs/maintenance/GITHUB_SYNC_2026-10-15_AUDIT.json. Hashed bytes only; no
+sealed source semantics or label material inspected. Requirements Markdown/Word,
+worklog containing the roadmap/live tracker, activeStep2 prompt and historicalStep1
+prompt were already versioned; no duplicate plan or tracker created.
+
+Checked ignored project files: active registry is represented by its exact tracked
+lossless archive/sidecar, and remaining package metadata is generated. Runtime,
+credentials/caches and local review-link exclusions are intentional. Active ledger
+147,550,528bytes/SHAe9c964fb9c4ec0d89b6b3dd01ed87b4d483b2cd6dd79957043dd347433441e6b
+matches marker; archive hash/size matches and bounded streaming decompression
+reproduces the exact active size/SHA256. No registry write or snapshot refresh
+needed. Frozen requirements/Word, source captures and previous evidence unchanged.
+
+Found stale README Step2.3 status, worklog header/no-pair wording and prepared-v3
+tracker wording. Refreshed current navigation/status to actual Step2.5 evidence and
+added direct requirements/Word/step-by-step tracker links in rootREADME. Shared state
+checkpoint date and audit summary updated. Production code unchanged; no expensive
+software tests repeated for this documentation/sync task. Verify new links/diff and
+push this audit/navigation checkpoint to the approved private repository, then verify
+remote SHA/tree. Research next action remains bounded source-context/coverage work;
+Step2.5 and later gates remain incomplete.

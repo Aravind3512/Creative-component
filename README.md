@@ -7,11 +7,21 @@ For a new conversation, start with the [current state and handoff](docs/project/
 then the [architecture](docs/project/ARCHITECTURE.md) and
 [decision record](docs/project/DECISIONS.md). The worklog remains the single live tracker;
 older milestone notes below do not supersede its current authorization or evidence.
-Step 1 is complete. SEQ3 has completed the Step 2.1 capture audit and Step 2.2 offline
-worker gate. Step 2.3's [source decoding](outputs/source_decoding_v1/README.md) is in progress.
+Step 1 is complete. Step 2.1–2.4 have their recorded gate evidence; SEQ3 is working on
+Step 2.5 collection and coverage. The [actual NWS import and audit](outputs/nws_cohort_execution_v1/README.md)
+are complete, but required source context, coverage quotas and later reference gates remain open.
 [Scheduled Step 2 work](docs/STEP2_WORK_PROMPT.md)
 continues every five hours; live collection needs a bounded, verified live card.
 Maintenance guidance and the movement/removal manifest are grouped in the folder map.
+
+Requirements and step-by-step planning documents are included in this repository:
+
+- [Project requirements and completion roadmap](docs/PROJECT_REQUIREMENTS.md) · [Word export](docs/PROJECT_REQUIREMENTS.docx)
+- [Step-by-step progress tracker, acceptance gates and worklog](docs/PROJECT_WORKLOG.md#step-2-live-tracker)
+- [Active Step 2 work instructions](docs/STEP2_WORK_PROMPT.md)
+
+The requirements/export preserve the frozen specification. Current authorization,
+progress, blockers and next actions are maintained in the state and worklog.
 
 A local research application for exploring public-safety messages and generating
 evidence-backed LLM findings. The former four-zone revision scenario has been removed
