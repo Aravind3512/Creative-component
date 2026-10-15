@@ -1,0 +1,12 @@
+{
+  "attempts": 64,
+  "audited_registry_sha256": "2a94ca045b527d4458d3280559bae40487435b430c05779663bafad9664ca02c",
+  "current_index_records": 19768,
+  "eligible_real_pairs": 0,
+  "imported_records": 64,
+  "new_link_events": 12653,
+  "proof_files_verified": 359,
+  "registry_snapshot_sha256": "0be462bbe4303656f4ec39fc9a42fcef19aa9cf4476b988e6f7047170fbf9ffb",
+  "semantic_access": false,
+  "status": "CONSERVATIVE_IMPORT_VERIFIED_NO_ELIGIBILITY"
+}

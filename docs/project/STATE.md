@@ -37,7 +37,38 @@ Multiple successive Step 2 sub-steps may proceed only after verification and sav
 within budget. This supersedes the prior one-sub-step-per-run rule, not other gates.
 No Steps 3–4, new collection permission, runtime choice or real claim execution.
 Exact saved prompt: docs/STEP2_WORK_PROMPT.md. No research work ran during setup.
-Next gate: first scheduled wake checks meters and current dependencies before work.
+First delivered heartbeat checked both usage meters and completed the bounded
+context-gap audit below. Next gate: retained context-proof provenance inventory.
+
+## Latest Step 2.5 checkpoint — retained NWS context-gap audit
+
+October 15, 2026: current-chat series workflow completed a non-promoting evidence
+audit in outputs/nws_context_gap_audit_v1/. Fresh verifier PASS binds all 64 reports,
+359 original proofs and the complete current 19,768-record index (same f521990a SHA).
+Fixed gaps reproduce: 64 dissemination, 48 related-unexpired sets, one unsupported
+ordinary-public context; the two hard issue codes on that one attempt remain.
+No context gap discharged, readiness promoted, new quota credit, fresh CAP-body
+interpretation, collection request or model call. The bounded report is not an
+exhaustive search of other retained evidence. Existing capture/transport provenance
+is verified; it cannot establish dissemination or source-message completeness.
+
+Exact source shows validate_cap_fields retains declared-profile gaps independently
+of NWS carrier; the import path has no verified dissemination-context input. The
+separate context helper retains completeness/semantic/authentication limits. Next:
+bounded structural provenance inventory for candidate retained context/coverage
+proofs; then define missing proof or reviewed non-promoting validation path. Do not
+rerun v5 import or use new source acquisition without its explicit card.
+
+New checks: 27 focused tests, full 692 tests in 21.83s, Ruff, strict Mypy 54 source
+files plus evidence wrapper, frozen pilot and in-memory packet/replay/legacy CAP
+reproduction PASS. No production source/UI changed; no independent semantic review.
+All 1,287 preexisting tracked files unchanged during the audit. Exactly four
+STRUCTURAL ACCESS events, no membership/context/assignment changes; original ledger
+prefix intact. Latest ledger 147,709,392 bytes, SHA
+2bd4e0b8b61f715ff1e8d289e590e4c41c14618f51aaee2ccfe1a4534d892096;
+lossless snapshot/archive/sidecar retained and independently decompressed exactly.
+Usage observed 41% five-hour/6% weekly at startup; 48%/8% before checkpoint, below
+80%/65% ceilings. Step 2.5 remains IN PROGRESS; all later gates unchanged.
 
 ## GitHub persistence — October 14, 2026
 

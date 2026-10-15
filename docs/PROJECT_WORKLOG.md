@@ -33,7 +33,7 @@ numbered gate; any live capture remains bounded by an additive collection card.
 | 2.2 | Pin collection/capture/split contracts and implement offline-tested capture-only boundary | verified; v2 compression correction verified | October 13 closure below: disabled hashed card/schema/manifest and separate worker, 20 focused checks, 300 full combined tests, Ruff/strict Mypy 29 files, exact frozen reproduction, preservation and active schedule parity. No live capture or split assignment. |
 | 2.3 | Source-aware decoding and policy-eligible revision candidates | verified | October 13 offline policy gate closure: ten modules/190 focused boundaries, full 490 tests, Ruff/Mypy 40 files, official schema/package verification and preserved freezes. Real quotas/reservation/semantic truth not inferred; live context gaps retained. |
 | 2.4 | Conservative grouping, exposure registry and fresh reservation | verified | October 14 actual first intake gate: four bounded captures, complete metadata/exposure screening, 40 assignments/24 reserved WZDx candidate components, zero prohibited overlap or semantic delivery; shared-parent denial passes. outputs/step2_4_closure_v1/. Quota contributions remain zero; source exclusions retained. October14 registry race correction: outputs/registry_race_fix_v1/, three regressions/full621 tests; original single-writer evidence retained. |
-| 2.5 | Bounded live collection toward per-source targets | in progress | V2 bounded-decode/eof correction verified. Approved NWS run consumed:64 requests, all HTTP200,279,527 transport/decoded bytes, plan exhausted; 64/64structural bindings pass;324 capture files hash-unchanged. Later four-root intake verified;677tests and lossless ledger restore pass. WZDx inventory:4local pairs,1current group-bound pair/1reserved contributing group,0dev/0sequences; all quotas incomplete. Actual NWSv5 import/audit completed October15:64new unready records,12,653links,0newkeys,359proofs verified; dissemination/completeness context still blocks eligibility. Sequence/context-gap code:692tests, Ruff/Mypy/frozen reproduction pass. Older import cards remain historical. |
+| 2.5 | Bounded live collection toward per-source targets | in progress | V2 bounded-decode/eof correction verified. Approved NWS run consumed:64 requests, all HTTP200,279,527 transport/decoded bytes, plan exhausted; 64/64structural bindings pass;324 capture files hash-unchanged. Later four-root intake verified;677tests and lossless ledger restore pass. WZDx inventory:4local pairs,1current group-bound pair/1reserved contributing group,0dev/0sequences; all quotas incomplete. Actual NWSv5 import/audit completed October15:64new unready records,12,653links,0newkeys,359proofs verified; dissemination/completeness context still blocks eligibility. Sequence/context-gap code:692tests, Ruff/Mypy/frozen reproduction pass. Older import cards remain historical. October15 bounded context-gap audit: outputs/nws_context_gap_audit_v1/ rebinds 64reports/359proofs/currentindex, 64dissemination/48completeness gaps unchanged; no resolution/promotion/quota credit, four structural ACCESS logs only; full692tests and static/reproduction checks pass. |
 | 2.6 | Blinded silver references | pending | Two separate source-only passes, retained disagreements/failures, eligible references/exclusions and reserved-access prerequisite freeze; unresolved cross-stage dependencies block advancement. |
 | 2.7 | Freeze benchmark release and independently close Step 2 | pending | All four coverage targets, immutable manifests/labels/exposure accounting, reproduction, independent closure evidence and completed automation deletion. |
 
@@ -3524,3 +3524,66 @@ first wake checks both meters, reads current state, then resumes the earliest
 permitted Step 2.5 source-context/coverage unit. Existing approval windows, source
 readiness, reservation/reference freeze and Steps 3–4 boundaries remain unchanged.
 Save this instructions-only checkpoint under the existing GitHub policy.
+
+## October 15, 2026 — Step 2.5 retained NWS context-gap evidence audit
+
+Goal: establish what the retained v5 NWS import can support about its unresolved
+context, without new collection/model calls, source-body semantics, context
+resolution, readiness or quota promotion. Series workflow in the current chat/main;
+actual heartbeat supplied 2026-10-15T07:47:21.246Z (02:47 Chicago), earlier than the
+nominal first-wake estimate in the setup entry. That estimate was not an observed
+delivery guarantee. No schedule mutation was made during this research unit.
+Usage checks: 41% five-hour/6% weekly at startup, 43%/7% before execution, 46%/7%
+after audit and 48%/8% before checkpoint; both ceilings remain unapproached.
+
+Added outputs/nws_context_gap_audit_v1/audit_context.py and single-use start,
+preservation, import-reverification, per-attempt context matrix, fixed-code summary,
+proof pins, source-graph checks, software logs, verification and README artifacts.
+The evidence wrapper calls the existing import verifier rather than rerunning intake.
+Fresh checks bind 64 attempt reports, all 359 original proof files and complete
+19,768-record index to current registry versions. Externally pinned v5 card/result
+and index are unchanged. Findings reproduce 64 dissemination gaps, 48 related-
+unexpired-set gaps, one ordinary-public-context gap and its two preserved hard issue
+codes. Zero gaps discharged, records promoted or new pair/group/sequence credit.
+
+Concrete source finding: declared IPAWS-profile constraints are independent of NWS
+carrier family. CapCaptureContext binds capture/transport; assess_nws_attachment
+accepts no verified IpawsUseContext input and validate_cap_fields retains the
+profile gaps. The separate conditional checker requires source-only provenance for
+asserted channels/must-carry/originator context and keeps completeness, semantic and
+authentication limits. Verified complete registry inventory is not verified complete
+source-message acquisition. README distinguishes already-verified provenance from
+unresolved dissemination/completeness and non-removable hard failures. This is a
+bounded proof-bundle/code-path assessment, not proof that no other retained file
+could contain useful context evidence.
+
+Challenge/resolution: initial wrapper lint found one 101-character line; wrapped
+before execution. Initial standalone strict Mypy could not resolve the local package
+without its source path; MYPYPATH=src passes with no suppressions. Diagnostics and
+remediation retained in verification.json. Import verifier's shared implementation
+is disclosed; this is not an independent semantic audit. Source-only graph lookup,
+both-direction direct trace and five-path coverage have no recorded gaps (best
+effort); direct source also checked the import auditor and protected failure rule.
+False sha256/next graph resolutions were checked against exact code. No new
+independent agent review, browser/UI work, dependency install or source/model call.
+
+Actual checks: focused 27 passed in 4.04s; full 692 passed in 21.83s (including
+existing AppTests); repository Ruff PASS; strict Mypy PASS for 54 project source
+files and the evidence script; frozen pilot FROZEN_INPUTS_VALID; packet/replay/legacy
+CAP saved reports exactly reproduce in memory without overwriting them. Evidence
+script additionally proves all 1,287 preexisting tracked files hash-unchanged at its
+publication, exact original 147,550,528-byte ledger prefix intact, valid full chain,
+and exactly four new allowed STRUCTURAL ACCESS events from this session. No
+VERSION/LINK/CONTEXT/ASSIGNMENT event was added. The marker/archive/sidecar were then
+refreshed as required: active ledger 147,709,392 bytes, SHA
+2bd4e0b8b61f715ff1e8d289e590e4c41c14618f51aaee2ccfe1a4534d892096;
+25,844,693-byte lossless archive independently decompresses to exact size/SHA.
+Retained older snapshots and every source/raw/annotation/frozen evidence byte.
+
+Updated this canonical worklog and docs/project/STATE.md with actual results and
+next gate. Production code unchanged; no Step 2 gate newly closed. Status: Step 2.5
+IN PROGRESS. Next immediate action: log and inventory candidate retained source-bound
+dissemination and related-message coverage proofs, then specify any missing proof
+or separately reviewed non-promoting validation path. Do not repeat v5 import,
+erase hard failures, assert completeness from reference lists or start Steps 3–4.
+Save this verified evidence and exact registry snapshot to the approved GitHub.

@@ -1,0 +1,16 @@
+{
+  "current_complete_index_records": 19768,
+  "full_registry_chain_validated": true,
+  "index_sha256": "f521990ad49a672fd52f8a20c0d6450c7c798161a6ebe7759fd0df3a04b85bff",
+  "new_membership_context_assignment_events": 0,
+  "new_structural_access_events": 4,
+  "original_import_proof_files_verified": 359,
+  "preexisting_tracked_files_changed": [],
+  "protected_tracked_files": 1287,
+  "registry_after_sha256": "2bd4e0b8b61f715ff1e8d289e590e4c41c14618f51aaee2ccfe1a4534d892096",
+  "registry_before_sha256": "e9c964fb9c4ec0d89b6b3dd01ed87b4d483b2cd6dd79957043dd347433441e6b",
+  "registry_preserved_prefix_bytes": 147550528,
+  "report_inventory_contiguous": true,
+  "reports_bound_to_original_import": true,
+  "status": "PASS"
+}

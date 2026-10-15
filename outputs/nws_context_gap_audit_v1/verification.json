@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "focused": "27 passed in 4.04s",
+  "full_suite": "692 passed in 21.83s",
+  "ruff": "PASS",
+  "strict_mypy_project_files": 54,
+  "strict_mypy_evidence_script": "PASS with MYPYPATH=src",
+  "frozen_pilot": "FROZEN_INPUTS_VALID",
+  "saved_reproduction": {
+    "packet": true,
+    "replay": true,
+    "legacy_cap": true,
+    "new_live_requests": 0,
+    "fresh_nws_body_semantics_inspected": false
+  },
+  "snapshot_archive_sha256_verified": "b86de4aa774e4410295d89c33910942a6e740f97a1888214c31d61ee7add5093",
+  "snapshot_streaming_decompression_raw_sha256": "2bd4e0b8b61f715ff1e8d289e590e4c41c14618f51aaee2ccfe1a4534d892096",
+  "snapshot_streaming_decompression_raw_bytes": 147709392,
+  "review": "Coordinator reviewed exact source, contracts, explicit failure paths, index proof, preservation, event-only tail and published output; no independent reviewer invoked",
+  "limitations": [
+    "Original import auditor code is reused, not an independent reimplementation",
+    "No independent semantic accuracy or source completeness measurement",
+    "Only existing local environment tested; no new UI code",
+    "This evidence script appends ACCESS logs on execution and is deliberately single-use"
+  ],
+  "initial_check_diagnostics": [
+    {
+      "check": "Ruff",
+      "result": "E501: one 101-character line",
+      "resolution": "Wrapped source line; final Ruff passed before execution"
+    },
+    {
+      "check": "Strict Mypy evidence script without source path",
+      "result": "Three import-untyped diagnostics for saferev modules",
+      "resolution": "Set MYPYPATH=src; strict script check passed without suppressions"
+    }
+  ],
+  "log_sha256": {
+    "pytest.log": "5684401df28c594cac45c4901bdd1a99fc1386f5990ae994d905d120070fbddc",
+    "script_mypy.log": "5d4b6d285b77932e3d08212c3b4974d0a803f98ec60408ac6ccf6a063fa6c19e",
+    "mypy.log": "80244665c7088b2cce8820f63a43e8138804ae2a8a670798bf2704dd2a9a50a9",
+    "ruff.log": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+    "pilot.log": "ed72b5f01c44eeaf714276060af52b06bddd40c2e080a1c1df91f06a7220e948",
+    "focused.log": "11baa5f9f0a4e84fa43bda0c6fe75ff3f47161a48bff606fd975cf36834d556f"
+  }
+}

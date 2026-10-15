@@ -1,0 +1,11 @@
+{
+  "preexisting_files": 1287,
+  "unchanged": 1284,
+  "expected_canonical_marker_changes": [
+    "data/collection_registry_v1/REGISTRY_SNAPSHOT.json",
+    "docs/PROJECT_WORKLOG.md",
+    "docs/project/STATE.md"
+  ],
+  "all_report_source_and_index_proof_pins_unchanged": true,
+  "active_events_file_staged": false
+}

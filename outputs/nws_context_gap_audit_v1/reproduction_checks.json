@@ -1,0 +1,7 @@
+{
+  "packet": true,
+  "replay": true,
+  "legacy_cap": true,
+  "new_live_requests": 0,
+  "fresh_nws_body_semantics_inspected": false
+}

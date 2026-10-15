@@ -1,0 +1,21 @@
+{
+  "attempts": 64,
+  "context_gap_counts": {
+    "IPAWS_DISSEMINATION_CONTEXT_REQUIRED": 64,
+    "IPAWS_RELATED_UNEXPIRED_REFERENCE_SET_UNVERIFIED": 48,
+    "ORDINARY_PUBLIC_CONTEXT_UNSUPPORTED": 1
+  },
+  "context_gaps_discharged": 0,
+  "hard_issue_counts": {
+    "ORDINARY_PUBLIC_CLAIM_CONTEXT_UNSUPPORTED": 1,
+    "SOURCE_NOT_ACTUAL_PUBLIC": 1
+  },
+  "new_collection_network_or_model_calls": 0,
+  "new_quota_credit": 0,
+  "next_gate": "Identify source-bound dissemination/completeness proof and review a non-promoting validation path before any context resolution; no repeat import",
+  "nodes_promoted": 0,
+  "scope_limit": "64 pinned import reports, complete current index and original proof bundle; not an exhaustive search for context evidence elsewhere",
+  "semantic_inspection": false,
+  "source_bodies_decoded_by_this_audit": 0,
+  "status": "BOUNDED_RETAINED_NWS_CONTEXT_GAPS_VERIFIED_NO_RESOLUTION_GRANTED"
+}
