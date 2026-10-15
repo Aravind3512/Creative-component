@@ -1,0 +1,22 @@
+{
+  "attempt_id": "c00fd47f90fa4ba2af36f33a75d3b199",
+  "stream": "nws-configured-stream-v1",
+  "request_url": "https://api.weather.gov/alerts/active",
+  "started_at": "2026-10-15T12:43:53.017768+00:00",
+  "dispatch_attempted": true,
+  "config_sha256": "8aea21cae6ae184410ee5494798d1f9bc08077b05acc7498052efaf11c0b51f4",
+  "http_status": 200,
+  "response_headers": {
+    "content-type": "application/geo+json",
+    "content-encoding": "gzip",
+    "etag": "W/\"53da36e18b90f3f67c81039ec29ce726\"",
+    "date": "Thu, 15 Oct 2026 12:43:53 GMT"
+  },
+  "finished_at": "2026-10-15T12:43:53.355985+00:00",
+  "received_bytes": 187180,
+  "sha256": "5083fd0e42a85402fee765e065b87d98218758b32438b8d63b12b08c6a92d7ec",
+  "stream_exhausted": true,
+  "error": null,
+  "byte_layer": "HTTPX_TRANSPORT_BODY_BEFORE_DECODING",
+  "capture_completeness": "UNKNOWN"
+}

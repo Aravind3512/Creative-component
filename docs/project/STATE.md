@@ -49,13 +49,27 @@ cb2af83a4d268106724783e379f8a3c290520d28206bd8b8b93137b0ae4afce0.
 Only October 15 12:30–13:00 UTC / 07:30–08:00 Chicago: max four root GETs, one cycle,
 120s wall/20s request, 20MB response and 80MB transport/decoded aggregate caps
 separately, zero retries/redirects/CAP-body followups/static ZIP/model/claim calls.
-Capture NOT executed; raw store absent. Existing scheduled wake within the window
-may execute once after fresh usage/hash/lock/store/concurrency checks; exact command
-in the approved README. Actual entry-point early-window rejection and schema/hash/
-proposal-preservation checks PASS. No new runner/service/schedule or registry write.
+Actual approved capture returned inside the window on the 12:42UTC heartbeat: four
+HTTP200 root attempts,515,258transport bytes retained/5,622,528decoded bytes.
+Original store now exists and is consumed; NEVER rerun this single-use capture.
+Logs: outputs/collection_v3_execution_v1/capture.log and store guard_result.json.
+Byte/receipt audit PASS: all four bind, v2 transport redecoding exactly matches raw
+hashes/lengths; recorded cycle1.456792s and all resource/window bounds pass. Fresh
+44focused/692full tests17.76s, Ruff/strictMypy54files plus wrapper, frozen pilot and
+saved reproduction PASS. Source bodies sealed; no membership/credit/model/claim
+action yet. No new runner/service/schedule was created.
 Outside/missed window or budget/conflict failure must stop, never extend approval.
-Next gate is this approved capture, then retained receipt audit and separate closed-
-cohort intake preparation. NWS context, quota and reference gates remain unchanged.
+Next gate: separate pinned MembershipCard ready at
+outputs/collection_v3_execution_v1/membership_card.json, SHA
+456ed672fb71789e7c5ce73aeda52f09be7ad425af48bb38d1f102caabf8b00d.
+Do not execute before13:00UTC/08:00Chicago; source window must close. Current index
+still19,768records/f521990a. Existing ZIP is only a conditional explicit-RT-version
+comparison via additive static card; absent/mismatch stays blocked, no new ZIP GET.
+Capture audit added one STRUCTURAL ACCESS only; latest exact ledger147,730,173bytes,
+SHAc985f4053cfcb8e02b5a221d23516198ee61ea7ae0d87e0356c0cdb2a564d978,
+lossless archive/sidecar independently decompressed exactly. Raw/transport/config/
+database capture bytes unchanged; old tracked files preserved except canonical
+records and marker. NWS context, quota and reference gates remain unchanged.
 
 ## Latest Step 2.5 checkpoint — WZDx contribution rebound; collection proposal history
 

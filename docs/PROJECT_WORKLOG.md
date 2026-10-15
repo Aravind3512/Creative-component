@@ -3762,3 +3762,48 @@ do not extend/retry invisibly. Audit receipts before preparing a separately pinn
 closed-cohort membership card. Step2.5 and all quota/context/reference gates remain
 incomplete; no Steps3–4 or real claim execution. Save this authorization checkpoint
 to the approved GitHub repository; runtime registry snapshot remains unchanged.
+
+
+## October 15, 2026 — Step 2.5 approved third four-root capture returned
+
+12:42:58UTC heartbeat resumed the approved07:30–08:00Chicago single capture.
+Startup usage1%five-hour/16%weekly, clean main. Preflight approved card/config/
+manifest/guard/decoder/current-index pins, explicit window and absent store PASS;
+protected baseline hashes saved in outputs/collection_v3_execution_v1/. Executed
+pinned capture_guardv2 exactly once with four permitted public root GETs, inside
+window. Returned4HTTP200,515,258transport bytes and5,622,528decoded bytes. Raw/
+transport/SQLite/controller logs retained at the originally approved store path.
+No fresh semantic inspection, model/claim call or membership/eligibility promotion.
+Status: capture consumed; receipt/transport/preservation audit pending. Never rerun
+this store or reuse the exhausted request approval. Next immediate action: bind
+receipts and compare bounded transport redecoding to retained raw bytes, log
+structural access and prepare a separate closed-cohort membership card only after
+current source/index/code/static-context checks. Capture closure window13:00UTC.
+
+Byte/receipt audit now PASS, outputs/collection_v3_execution_v1/:4typed bound receipts,
+v2 bounded transport redecoding exactly matches all original raw hashes/lengths;
+24capture files preserved. Cycle receipt span1.456792s and each request within20s;
+515,258transport/5,622,528decoded bytes within card bounds. Single structural ACCESS
+before processing, no VERSION/LINK/CONTEXT/ASSIGNMENT. Source meanings uninspected.
+Fresh focused44tests3.08s/full692tests17.76s including existing AppTests, Ruff,
+strictMypy54sourcefiles plus audit wrapper, frozenpilot and in-memory packet/replay/
+legacy CAP reproduction PASS. No production/UI/frozen code changed. Verification
+logs/receipts retained; no independent semantic/source-completeness claim.
+
+Separate closed-cohort MembershipCard prepared, exact current22dependency pins,
+four sorted attempt IDs/database hash and current19,768record indexf521990a; cardSHA
+456ed672fb71789e7c5ce73aeda52f09be7ad425af48bb38d1f102caabf8b00d.
+No actual intake yet; do not consume run folder before13:00UTC. New static comparison
+card preserves original acquisition/ZIP/dataset/version proof, changes only declared
+compatibility window to this capture and keeps EXPLICIT_REALTIME_VERSION_MATCH_ONLY.
+No current-static acquisition assertion or versionless fallback; missing/mismatching
+RT version remains blocked. Old cards/protocols untouched; no new ZIP/CAP GET.
+
+Lossless ledger snapshot refreshed after audit:147,730,173bytes/SHA
+c985f4053cfcb8e02b5a221d23516198ee61ea7ae0d87e0356c0cdb2a564d978;
+25,851,408byte archive independently decompresses exactly. Older archives retained.
+Status: capture/transport verification complete; Step2.5 IN PROGRESS. Next immediate
+action: preserve verified capture to approved GitHub, then execute the separately
+pinned membership transaction only after13:00UTC with fresh usage/pins/currentindex/
+lock checks, followed by metadata/event/index audit. No pair/group/sequence quota
+promotion from capture alone. Usage7%five-hour/17%weekly before these checks.
