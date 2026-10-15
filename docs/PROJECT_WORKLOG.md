@@ -3587,3 +3587,14 @@ dissemination and related-message coverage proofs, then specify any missing proo
 or separately reviewed non-promoting validation path. Do not repeat v5 import,
 erase hard failures, assert completeness from reference lists or start Steps 3–4.
 Save this verified evidence and exact registry snapshot to the approved GitHub.
+
+Checkpoint 822b42e1b12c032fb289eb4ed1c13a1f4d8915a8 pushed to the authorized private
+repository; git ls-remote independently returns that exact main SHA. Commit's tree:
+1f0bba26ce7bf0cc2ceead481500000ed04d2b09. All 26 changed/added files, including
+the exact new ledger archive/sidecar, are retained. Sync receipt saved at
+outputs/nws_context_gap_audit_v1/github_checkpoint.json in a subsequent metadata
+checkpoint. Final staged diff checks passed; final preservation comparison confirms
+1,284 of 1,287 preexisting files unchanged, with only canonical state/worklog and
+registry marker changed as intended. All source/report/index proof pins unchanged.
+Final pre-commit usage 50% five-hour/8% weekly. No unchanged tests rerun for this
+receipt documentation; Step 2.5 remains incomplete at the next gate above.

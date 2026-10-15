@@ -69,6 +69,10 @@ prefix intact. Latest ledger 147,709,392 bytes, SHA
 lossless snapshot/archive/sidecar retained and independently decompressed exactly.
 Usage observed 41% five-hour/6% weekly at startup; 48%/8% before checkpoint, below
 80%/65% ceilings. Step 2.5 remains IN PROGRESS; all later gates unchanged.
+Evidence checkpoint 822b42e1b12c032fb289eb4ed1c13a1f4d8915a8 pushed to approved
+GitHub; remote main SHA verified (tree 1f0bba26ce7bf0cc2ceead481500000ed04d2b09).
+Receipt: outputs/nws_context_gap_audit_v1/github_checkpoint.json. No repeated tests
+for sync-receipt documentation; last pre-commit usage reading 50% five-hour/8% weekly.
 
 ## GitHub persistence — October 14, 2026
 

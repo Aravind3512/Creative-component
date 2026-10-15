@@ -42,8 +42,11 @@ text was not interpreted. No fresh body fields were extracted by this wrapper.
 - `source_graph_checks.json`: graph lookup, both-direction direct trace and exact-path
   coverage for five source paths; best effort. Exact source resolves two unrelated
   `sha256`/`next` symbol hits. Tests/data are outside the source-only graph.
-- Verification logs and `verification.json` record actual software checks. Prior
-  692-test results remain historical until the new run completes.
+- Verification logs and `verification.json` record 27 focused tests and a fresh
+  full run of 692 tests in 21.83 seconds, Ruff, strict Mypy, frozen pilot and saved
+  report reproduction. These checks do not measure semantic correctness.
+- `github_checkpoint.json` records the pushed evidence checkpoint and remote-ref
+  verification; its receipt is saved in a subsequent documentation checkpoint.
 
 ## Next immediate gate
 
