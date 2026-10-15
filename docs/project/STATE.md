@@ -40,7 +40,7 @@ Exact saved prompt: docs/STEP2_WORK_PROMPT.md. No research work ran during setup
 First delivered heartbeat completed the context-gap audit. User then requested
 continuation; context provenance and current-index WZDx rebind below are verified.
 
-## Current Step 2.5 checkpoint — third approved capture and intake verified
+## Current Step 2.5 checkpoint — third intake and WZDx coverage verified
 
 October15 approved four-root capture completed12:43:53–12:43:54UTC, inside the
 12:30–13:00UTC window:4HTTP200,515,258transport/5,622,528decoded bytes. V2 guard and
@@ -62,22 +62,31 @@ remain blocked. Original ZIP reused for explicit version comparison only; no fal
 or current-static acquisition assertion. Old cards/raw/labels/source bytes preserved.
 
 Evidence: outputs/collection_v3_execution_v1/. Consumed intake run must not be retried.
-Latest ledger153,293,237bytes, SHAb65ffc3977158a9231547da5fbf699bd10595db0931f037d9348ed9475de71c1;
-lossless archives/sidecars for commit and audit retained; audit archive26,826,644bytes.
-Capture checkpointe9a7208af67499f96a0ba50d1da0aeb1ea1cf902 pushed/remote verified,
-tree93e67e4616003a505edda0d7e62cfb9a5563ce52. Actual intake save follows post-audit.
+Latest ledger153,297,242bytes, SHAce4e608d1415241afdf4b87f4237c5cee6477cf7cfa2a44b3b9452d741d7c8e0;
+lossless26,827,461byte archive exactly decompressed, all older archives retained.
+Capture checkpointe9a7208 and actual intake0ba3d976df89bd45a2853074e4e28fcb122f8cd4
+pushed/remote verified; intake treed6c9a580dca914cd63fad98c655e5459ab1559af.
 
-New evidence wrappers pass Ruff/strictMypy; capture-focused44/full692tests17.76s,
-intake-preflight full692tests16.80s, frozen pilot and saved reproduction PASS.
-Production source/UI/frozen protocols unchanged; no semantic/accuracy claim.
-Usage before intake21%five-hour/19%weekly; after commit27%/20%, below80%/65% ceilings.
-Next immediate unit: receipt-bound three-observation WZDx policy inventory plus current
-exposure/group and frozen sequence selection. Prior1pair/1reserved/0dev/0sequences
-is historical to the older index until rebound; no new pair/sequence credit yet.
-Step2.5/all quotas/global equivalence/reserved-reference freeze remain incomplete.
-No more capture permission, Steps3–4, real claim execution or final runtime choice.
+Three-observation WZDx audit outputs/real_wzdx_three_capture_v1/ PASS:7local eligible
+changed pairs,2eligible current group-bound pairs,1development/1reserved contributing
+group,5quarantined local pairs,0qualifying three-version sequences. Whole inventory
+supersedes historical1pair count; do not add old pair IDs. Source-bearing output
+sealed; receipt/raw/code/index/group/exposure binding, exact reproduction and frozen
+version-key deduplication/sequence rules pass. No readiness/group membership mutation;
+exactly2STRUCTURAL ACCESS events. WZDx shortfalls48pairs/9dev/9reserved/3sequences.
+All1,442preexisting tracked files byte-preserved except canonical docs/snapshot marker.
 
-## Latest Step 2.5 checkpoint — WZDx contribution rebound; collection proposal history
+New80focusedtests2.32s/full692tests17.79s,Ruff no-cache,strictMypy54sourcefiles plus
+controller,frozenpilot and saved in-memory reproduction PASS. Source/UI/protocols
+unchanged; no independent semantic review or accuracy claim. Usage36%five-hour/21%
+weekly after unit, below80%/65% ceilings. Step2.5/allsource quotas/global equivalence/
+reserved-reference freeze remain incomplete; Step2.6/2.7 and Steps3–4 not advanced.
+Next: save verified coverage, then prepare a disabled additive bounded future
+acquisition proposal addressing coverage/context gaps for explicit approval.
+All previous captures/imports are consumed; no more live permission, claim execution
+or final runtime choice. Do not replay stores or reinterpret old approvals.
+
+## Historical Step 2.5 checkpoint — earlier WZDx rebind and proposal
 
 October 15: outputs/wzdx_group_rebind_v1/ rebinds the four previously audited local
 WZDx candidates to the current complete f521990a index (19,768 records) and full
