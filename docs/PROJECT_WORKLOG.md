@@ -44,7 +44,7 @@ requires explicit approval of an additive hashed card/window/resource bounds.
 | 2.2 | Pin collection/capture/split contracts and implement offline-tested capture-only boundary | verified; v2 compression correction verified | October 13 closure below: disabled hashed card/schema/manifest and separate worker, 20 focused checks, 300 full combined tests, Ruff/strict Mypy 29 files, exact frozen reproduction, preservation and active schedule parity. No live capture or split assignment. |
 | 2.3 | Source-aware decoding and policy-eligible revision candidates | verified | October 13 offline policy gate closure: ten modules/190 focused boundaries, full 490 tests, Ruff/Mypy 40 files, official schema/package verification and preserved freezes. Real quotas/reservation/semantic truth not inferred; live context gaps retained. |
 | 2.4 | Conservative grouping, exposure registry and fresh reservation | verified | October 14 actual first intake gate: four bounded captures, complete metadata/exposure screening, 40 assignments/24 reserved WZDx candidate components, zero prohibited overlap or semantic delivery; shared-parent denial passes. outputs/step2_4_closure_v1/. Quota contributions remain zero; source exclusions retained. October14 registry race correction: outputs/registry_race_fix_v1/, three regressions/full621 tests; original single-writer evidence retained. |
-| 2.5 | Bounded live collection toward per-source targets | in progress | Fifth intake/post-audit and current coverage PASS: 25,384 index 505abab2, 39 proofs, 0 prohibited merges. Five-observation WZDx 71 local changed pairs → 4 eligible pairs/2 dev/2 reserved/0 sequences; 67 quarantined pairs. Whole count supersedes historical 3-pair count. Only WZDx has source-ready registered records (5,319); NWS/IPAWS/GTFS none. Latest 580 NWS body stubs/100 IPAWS context gaps/126 GTFS version-static gaps retained. Full821 tests/static checks pass; authored input/INACTION/identity interfaces plus synthetic JSON presence reader verified, full method/reference freeze incomplete. Typed derivation/correspondence design retained; container-shape and authored geography-identifier subset verified; affected scope/time/value/target mapping pending. All three v5 cycles expired unexecuted at the 14:07 UTC wake; no open live authorization. New collection needs a separately approved additive hashed card. |
+| 2.5 | Bounded live collection toward per-source targets | in progress | Fifth intake/post-audit and current coverage PASS: 25,384 index 505abab2, 39 proofs, 0 prohibited merges. Five-observation WZDx 71 local changed pairs → 4 eligible pairs/2 dev/2 reserved/0 sequences; 67 quarantined pairs in24components: all67plausible mirrors,5alsoidentity/clock flags; fixed-code metadata only, no identity resolution. Whole count supersedes historical 3-pair count. Only WZDx has source-ready registered records (5,319); NWS/IPAWS/GTFS none. Latest 580 NWS body stubs/100 IPAWS context gaps/126 GTFS version-static gaps retained. Full821 tests/static checks pass; authored input/INACTION/identity interfaces plus synthetic JSON presence reader verified, full method/reference freeze incomplete. Typed derivation/correspondence design retained; container-shape and authored geography-identifier subset verified; affected scope/time/value/target mapping pending. All three v5 cycles expired unexecuted at the 14:07 UTC wake; no open live authorization. New collection needs a separately approved additive hashed card. |
 | 2.6 | Blinded silver references | pending | Two separate source-only passes, retained disagreements/failures, eligible references/exclusions and reserved-access prerequisite freeze; unresolved cross-stage dependencies block advancement. |
 | 2.7 | Freeze benchmark release and independently close Step 2 | pending | All four coverage targets, immutable manifests/labels/exposure accounting, reproduction, independent closure evidence and completed automation deletion. |
 
@@ -4810,3 +4810,49 @@ pending. Keep all sealed bodies/labels and failures; no identity/readiness/split
 quota promotion. Larger affected-scope/time/value/target/method/reference/runtime
 work remains, as do all-source targets and Step2.6/2.7. Check actual usage between
 units and stop before the80%/65%ceilings with persistence room. Automation remains.
+
+
+### October 16, 2026 — Step 2.5: current quarantine metadata dependency verified
+
+After geography checkpoint 55c4c38 was pushed and remote/tree verified, resumed
+one bounded metadata diagnostic at 29% five-hour / 62% weekly usage while the v7
+capture approval remained pending. Added outputs/wzdx_quarantine_diagnostic_v2/,
+derived from the retained v1 auditor. Only output/session, five-observation pinned
+inputs and exact cardinality40to71 changed; an additional child-record membership
+guard strengthens the old parent-only check. All prior guards remain. Source bodies,
+sealed policy inventory and labels were not delivered or semantically inspected.
+
+Verified 71 local changed pairs, including 67 quarantined pairs in 24 components.
+All 67 carry UNRESOLVED_PLAUSIBLE_MIRROR; five additionally carry
+SOURCE_IDENTITY_OR_EVENT_CLOCK_CONFLICT. These are code occurrences per pair, not
+independent failures or trials. Historical 37/8 counts concern an older population;
+all prior evidence/failures remain and none is discharged. Four accepted pairs
+retain eligible components with no reasons. No source identity, membership, readiness,
+assignment, split, quota, reference or semantic status was promoted. Current WZDx
+coverage stays4/2/2/0; complete index remains25,384/SHA505abab2.
+
+43 focused registry/group checks pass1.11s; full821includingcountregressions pass
+20.21s. Whole Ruff no-cache and strict auditor Mypy1file PASS; project strict Mypy60
+and frozen pilot/three reproductions from the preceding same-run unchanged-code
+unit remain valid. Exactly one STRUCTURAL ACCESS with empty source IDs; full prior
+177,393,074-byte ledger prefix f4cc5ea0 preserved. Latest177,394,688 bytes SHA
+b36e44ec098d830a0e6ebb7acf01c088d016f2217a451063712174e3b60351ec; lossless archive
+30,711,349 bytes SHA d27a2891c879aa01f30989cd985fdd1ddf9c0679c9a48b82d2b636412500ae66
+exactly decompresses. Retain all older archives/sidecars. Only expected snapshot
+marker changed among prior tracked files before continuity edits. No source/model/
+reference/claim or network call. Coordinator metadata review only.
+
+Recorded geography checkpoint diff-check exception separately in
+outputs/authored_geography_v1/diff_check_followup.json: maintained changes pass;
+three original pytest traceback whitespace diagnostics at lines9,10,19 remain
+byte-identical under the raw-evidence exception in GITHUB_SYNC.md. No maintained
+source/doc whitespace issue or false clean-raw claim; original failed fixture/log
+and all prior pins remain unchanged.
+
+At latest actual usage31%five-hour/63%weekly, finish verification/persistence and stop
+before another implementation/full-verification cycle risks the65%weekly ceiling.
+Next independent offline unit: authored affected-subentity selector comparison;
+source-dependent progress needs genuinely new identity/context proof, not repeated
+probing or promotion from copied metadata. V7 proposal stays disabled pending human
+approval; no new service or schedule change. Step2.5/2.6/2.7 remain incomplete and
+automation stays active. Preserve failures, all-source targets and sealed materials.

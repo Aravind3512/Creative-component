@@ -1,0 +1,20 @@
+{
+  "status": "PREFIX_AND_EXACT_SNAPSHOT_PASS",
+  "prior_prefix_sha256": "f4cc5ea0781437e030523fa141e4d3f82943be347ffabacf09c4ca8f5037a8ae",
+  "prior_prefix_bytes": 177393074,
+  "new_event_count": 1,
+  "new_event_top_keys": [
+    "event",
+    "previous",
+    "sha256"
+  ],
+  "head": "b36e44ec098d830a0e6ebb7acf01c088d016f2217a451063712174e3b60351ec",
+  "raw_bytes": 177394688,
+  "archive_sha256": "d27a2891c879aa01f30989cd985fdd1ddf9c0679c9a48b82d2b636412500ae66",
+  "archive_bytes": 30711349,
+  "archive_decompression_exact": true,
+  "old_tracked_changes_only_expected_marker": true,
+  "new_event_type": "ACCESS",
+  "access_kind": "STRUCTURAL",
+  "source_record_ids": []
+}

@@ -54,8 +54,12 @@ Five-observation current WZDx coverage: **4 eligible pairs / 2 development group
 2 reserved groups / 0 qualifying sequences**, shortfalls 46 / 8 / 8 / 3. Of 71
 locally policy-eligible changed pairs, 67 remain in quarantined components. These
 whole-inventory counts supersede the historical three-pair count; never add them.
-Evidence: `outputs/real_wzdx_five_capture_v1/`. The underlying new quarantine causes
-were not independently adjudicated; prior mirror/clock/exposure failures remain.
+Evidence: `outputs/real_wzdx_five_capture_v1/`. A fixed metadata diagnostic in
+`outputs/wzdx_quarantine_diagnostic_v2/` verifies 67 quarantined pairs / 24 components:
+all 67 carry plausible-mirror flags, five also identity/event-clock flags. No reason
+was discharged or semantically adjudicated; prior mirror/clock/exposure failures
+remain. Exactly one STRUCTURAL ACCESS, no membership/coverage change; full prior
+ledger prefix and exact new snapshot/decompression pass.
 
 Historical fourth-intake index was 23,550 / fbc7940d.
 Fourth intake committed once:1,851newrecords/14,327links/5assignmentkeys;39original
@@ -79,9 +83,9 @@ LatestNWS545body stubs/IPAWS100profilegaps/GTFS133explicitversion-staticgaps per
 Latest696tests21.47s,Ruffno-cache,strictMypy54projectfiles plus newauditors and frozen
 reproduction pass. Countfix adds4regressions; test-onlyruntime3.14Mypy passes, initial
 combined3.11numpy-stub diagnostic retained. Productioncode/UI/frozenprotocols unchanged.
-Latest exact ledger 177,393,074 bytes / SHA
-f4cc5ea0781437e030523fa141e4d3f82943be347ffabacf09c4ca8f5037a8ae;
-30,710,910-byte lossless archive exactly decompressed; all previous snapshots/raw/history
+Latest exact ledger 177,394,688 bytes / SHA
+b36e44ec098d830a0e6ebb7acf01c088d016f2217a451063712174e3b60351ec;
+30,711,349-byte lossless archive exactly decompressed; all previous snapshots/raw/history
 retained. Coverage/provenance/proposal checkpointfb69f8eac279ef742400cdd1d17cbece97c8c491
 pushed/remoteverified,tree73fd5d91a10698517c2c2a1066f52609f796bbd4.
 GitHub accepted62.21MiB sealedreport with a nonblocking50MiBrecommendationwarning;
@@ -1403,10 +1407,18 @@ window intake would follow the October 17 end, with a then-current separate card
 intake or audits. The five-hour schedule remains active and does not guarantee
 alignment with finite capture windows. Corpus, ledger and coverage are unchanged.
 
-The human requested continuation through actual Step 2 closure. Startup usage was
-18% five-hour / 61% weekly. Container structure and authored geography units are
-verified and checkpointed individually; geography checks read 25%/62%. Before more
-implementation, inspect only permitted current quarantine metadata to refine the
-remaining coverage dependency. Keep sources/labels sealed; no identity, readiness,
-quota or reference promotion. Check usage between units and preserve reserves before
-80%/65% ceilings. Step 2 remains incomplete; existing automation stays active.
+The human requested continuation through actual Step 2 closure. Container structure
+and authored geography units are verified and checkpointed. Current quarantine
+metadata is now bound: 67 pairs / 24 components, all possible mirrors, five also
+identity/clock conflicts. Source-bound identity proof remains required; no semantic
+promotion or count increase. Diagnostic prefix/archive checks pass; current ledger
+is b36e44ec / 177,394,688 bytes and the 25,384-record index is unchanged.
+
+At latest usage, 31% five-hour / 63% weekly. Save this bounded result and stop before
+another implementation/full-verification cycle risks the 65% weekly ceiling; leave
+persistence room. Next offline unit is affected-subentity selector comparison under
+the existing authored-only scope when actual usage permits. New v7 live approval is
+pending; no live capture may run without it. All-source coverage/context/equivalence,
+full method/input/reference/runtime and independent closure gates remain open.
+Step 2 is incomplete; the existing automation remains active. No reset credits or
+active reset waiting; never probe the same unchanged quarantine flags repeatedly.

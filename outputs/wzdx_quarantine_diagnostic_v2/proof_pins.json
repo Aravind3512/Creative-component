@@ -1,0 +1,9 @@
+{
+  "outputs/real_wzdx_five_capture_v1/coverage_checkpoint.json": "6c5b6c2e29ecf240f95dd4fda5abf7288e688c1b6815b128e1b6f63597d7d917",
+  "outputs/real_wzdx_five_capture_v1/group_bound_pair_rows.json": "015f90457c290b60b79a5fb5653f640415cd6f7f127b3d3c22a0cc5cf1cad4b6",
+  "outputs/membership_runs/seq3-intake-proposed-20261016T065500Z/metadata_index.jsonl": "505abab26f88cb712579fa589e4bd432d5565b2006f1a54ce5ec8190f4b522af",
+  "src/saferev/group_registry.py": "1fc5e0c4a158459daed76736c3779da241e88bc9a8e55e27ea655c5d40f57390",
+  "src/saferev/mechanical_groups.py": "8bb2545f98076c9beb699fd99d4e0e5ad589522cd5aa607cee3d550e2212eab6",
+  "outputs/wzdx_quarantine_diagnostic_v1/diagnose.py": "a92db4420aa2363e557e150317dd9efbe7df3a6fbfac37f2368d69889d77f362",
+  "outputs/wzdx_quarantine_diagnostic_v1/summary.json": "b3ac455d4e5d9f0ff8cbe5bdfc6f98c2637364469bbd2d9b1527a0c2c861f41f"
+}

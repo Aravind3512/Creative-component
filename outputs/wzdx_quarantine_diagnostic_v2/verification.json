@@ -1,0 +1,42 @@
+{
+  "status": "CURRENT_FIXED_METADATA_CODES_VERIFIED_NOT_IDENTITY_RESOLUTION",
+  "pins": {
+    "outputs/wzdx_quarantine_diagnostic_v2/summary.json": "df6e75cd126da3d67cf188490f163170b76fa082dfe40698bf7c2a7f4b9319c9",
+    "outputs/wzdx_quarantine_diagnostic_v2/auditor_mypy.txt": "5d4b6d285b77932e3d08212c3b4974d0a803f98ec60408ac6ccf6a063fa6c19e",
+    "outputs/wzdx_quarantine_diagnostic_v2/execution.txt": "9b94c7346e08d108381ecb29635d1826c68c0c2785bd8aed5f32b272eacae10f",
+    "outputs/wzdx_quarantine_diagnostic_v2/ruff.txt": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+    "outputs/wzdx_quarantine_diagnostic_v2/pair_component_codes.json": "693ee17e5eaa187c3473b4589c0bb3a135b41ce25cdfd2955292421c2b19f2c2",
+    "outputs/wzdx_quarantine_diagnostic_v2/preservation.json": "9db6cb6b5ef8a3f72522dc467294e72ff0bc10d6ac1135952983911db99cebfb",
+    "outputs/wzdx_quarantine_diagnostic_v2/focused.txt": "e96211e242693a4176c18f267341372808d56896f436b4d7145a848bcae6753d",
+    "outputs/wzdx_quarantine_diagnostic_v2/proof_pins.json": "7d501d4e45caaf9a037dfce9fea60a5f9485663303df4d9e3dc1feeae77483d5",
+    "outputs/wzdx_quarantine_diagnostic_v2/diagnose.py": "92ab757d06551239a8939f290778675d3102a7bbd27a55e5f3a24f5c0679e19b",
+    "outputs/wzdx_quarantine_diagnostic_v2/started.json": "07e42a09a2e00162b59faa0f441a6b305a024ce280d615720b4b69e1885e2532",
+    "outputs/wzdx_quarantine_diagnostic_v2/baseline.json": "392e009214b1d21e6b14118cb7f685636d7c2f87d06c7a83b9041d9215d15adf",
+    "outputs/wzdx_quarantine_diagnostic_v2/derivation.json": "52aa02fdd21f54899be14c3931d9b64e86f81262bb261fd267f86faa220d5807",
+    "outputs/wzdx_quarantine_diagnostic_v2/full_pytest.txt": "66b3458aa18486e338e14960595fd4340bc8b13c1cafa22ab4f7f5d40e77efc4",
+    "outputs/wzdx_quarantine_diagnostic_v2/registry_snapshot.json": "f917724deb959f681024c3b5c4ad240d579ca0f9de61644e92f9bb6b0a92158a",
+    "outputs/wzdx_quarantine_diagnostic_v2/README.md": "f1c9521304f0f85be4e1d5cfb546e95a6cdf1bdbdfab450c70bdde50d80c5a2c",
+    "outputs/wzdx_quarantine_diagnostic_v2/final_registry_snapshot.json": "f917724deb959f681024c3b5c4ad240d579ca0f9de61644e92f9bb6b0a92158a"
+  },
+  "checks": {
+    "focused": "43 passed in1.11s",
+    "full": "821 passed in20.21s includingcountregressions",
+    "ruff": "PASS whole repository no-cache",
+    "auditor_mypy": "PASS strict1file with explicit-package-bases",
+    "project_mypy": "Earlier unchanged-code strict60sourcefile PASS remains current",
+    "frozen_reproduction": "Earlier same-run pilot and three exact reproductions remain valid; frozen files unchanged"
+  },
+  "structural_access_events": 1,
+  "other_registry_events": 0,
+  "current_coverage": [
+    4,
+    2,
+    2,
+    0
+  ],
+  "source_body_or_reference_delivery": false,
+  "membership_readiness_or_quota_changes": 0,
+  "review": "COORDINATOR_METADATA_REVIEW_ONLY_NOT_SEMANTIC_ADJUDICATION",
+  "limits": "Code occurrences per pair, not independent failures/trials; historical 37/8 counts refer to an older population and are preserved, not discharged by current67/5 counts.",
+  "compressed_archive_sha256_verified": true
+}
