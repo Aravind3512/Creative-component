@@ -4159,3 +4159,14 @@ Finalpersistencecheck:actualusage28%five-hour/44%weekly,ordinaryusageallowed; be
 futurecard/config/manifesthashes and absentrawstores reverified. No creditreset or
 newlive/model/service call. Stop remainsnewcard/source-identity-proof gate, not
 usageexhaustion. Saveallownedcode/failure/provenance/evidence/historytogit checkpoint.
+
+Coverage/provenance/disabledproposal checkpointfb69f8eac279ef742400cdd1d17cbece97c8c491
+pushed and exactremoteSHAverified; tree73fd5d91a10698517c2c2a1066f52609f796bbd4.
+GitHub acceptedsealedpolicyreport62.21MiB with nonblocking50MiBrecommendation
+warning; bytesretained,not asyncfailure orquota/readinesspromotion. Receipt saved
+in outputs/real_wzdx_four_capture_v1/github_checkpoint.json. No unchangedtests
+repeated for this syncmetadata. Currentnextgate remains explicitfinitecycleapproval
+and unresolvedsource-identity/contextproof; scheduleactive,Step2notcomplete.
+
+Final sync-onlyusage31%five-hour/44%weekly; exactregistrysnapshot unchangedc3a6a54f.
+No substantiveunit/reset/creditspending during receiptpersistence.

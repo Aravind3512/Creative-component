@@ -68,7 +68,10 @@ combined3.11numpy-stub diagnostic retained. Productioncode/UI/frozenprotocols un
 Latest exactledger166,114,930bytes/SHA
 c3a6a54f1cc9d1f2d4940510ae5095b357d91fb73e61e449e1aa1d6a5a72d3b9;
 28,904,416byte losslessarchive exactlydecompressed,allprevioussnapshots/raw/history
-retained. Current finalcoverage/provenance checkpoint follows these verified results.
+retained. Coverage/provenance/proposal checkpointfb69f8eac279ef742400cdd1d17cbece97c8c491
+pushed/remoteverified,tree73fd5d91a10698517c2c2a1066f52609f796bbd4.
+GitHub accepted62.21MiB sealedreport with a nonblocking50MiBrecommendationwarning;
+all bytesretained. Receipt outputs/real_wzdx_four_capture_v1/github_checkpoint.json.
 
 Three finite futurecyclecards are **disabled**, outputs/collection_proposal_v5/:
 Oct16UTC03:30–04:00,08:30–09:00,13:30–14:00; ChicagoOct15 22:30–23:00,
@@ -82,7 +85,7 @@ only for approvedcycles, preserve proposalbytes and skip missedwindows. Recheck
 actualusage/currentinstructions/hashes/locks/stores percycle. Each closed-window
 intake needs its THEN-CURRENT index/dependencycard and original-result post-audit;
 use corrected pinned-prior count pattern. More snapshots may addzero and do not
-resolve the37mirrorpairs or other context gaps automatically. Lastusage28%5h/44%
+resolve the37mirrorpairs or other context gaps automatically. Lastusage31%5h/44%
 weekly; belowceilings. Proof/newcaptureapproval gates stop substantivework, not usage.
 Schedule remainsactive. Step2.5/alltargets/equivalence/referencefreeze incomplete;
 no Step2.6/2.7closure,Steps3–4,realclaimexecution or finalruntimechoice.
