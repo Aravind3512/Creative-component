@@ -535,3 +535,12 @@ unverified and execution disabled. The earlier packet/method files are unchanged
 Saved raw fixtures, packet, manifest/schema/result, review limits and check logs:
 outputs/authored_json_v1/. This does not implement the broader comparator, target
 correspondence, model methods, real-source extraction or complete freeze.
+
+
+`authored_structure.py::derive_authored_structure` binds additive container evidence
+to the exact externally pinned unchanged v1 scalar result and supplied immutable
+raw bytes. Full object key sets and array lengths/index domains preserve typed paths
+and empty/absent/null distinctions; a fresh walk reconciles scalar paths. Rows are
+charged before retention with a 1 MB combined receipt cap; source/node/depth/input
+checks are retained. No selector semantics, target mapping or real/reserved loader.
+Evidence: outputs/authored_structure_v1/; existing frozen modules stay unchanged.

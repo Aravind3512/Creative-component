@@ -44,7 +44,7 @@ requires explicit approval of an additive hashed card/window/resource bounds.
 | 2.2 | Pin collection/capture/split contracts and implement offline-tested capture-only boundary | verified; v2 compression correction verified | October 13 closure below: disabled hashed card/schema/manifest and separate worker, 20 focused checks, 300 full combined tests, Ruff/strict Mypy 29 files, exact frozen reproduction, preservation and active schedule parity. No live capture or split assignment. |
 | 2.3 | Source-aware decoding and policy-eligible revision candidates | verified | October 13 offline policy gate closure: ten modules/190 focused boundaries, full 490 tests, Ruff/Mypy 40 files, official schema/package verification and preserved freezes. Real quotas/reservation/semantic truth not inferred; live context gaps retained. |
 | 2.4 | Conservative grouping, exposure registry and fresh reservation | verified | October 14 actual first intake gate: four bounded captures, complete metadata/exposure screening, 40 assignments/24 reserved WZDx candidate components, zero prohibited overlap or semantic delivery; shared-parent denial passes. outputs/step2_4_closure_v1/. Quota contributions remain zero; source exclusions retained. October14 registry race correction: outputs/registry_race_fix_v1/, three regressions/full621 tests; original single-writer evidence retained. |
-| 2.5 | Bounded live collection toward per-source targets | in progress | Fifth intake/post-audit and current coverage PASS: 25,384 index 505abab2, 39 proofs, 0 prohibited merges. Five-observation WZDx 71 local changed pairs → 4 eligible pairs/2 dev/2 reserved/0 sequences; 67 quarantined pairs. Whole count supersedes historical 3-pair count. Only WZDx has source-ready registered records (5,319); NWS/IPAWS/GTFS none. Latest 580 NWS body stubs/100 IPAWS context gaps/126 GTFS version-static gaps retained. Full782 tests/static checks pass; authored input/INACTION/identity interfaces plus synthetic JSON presence reader verified, full method/reference freeze incomplete. Typed derivation/correspondence design retained; selector preflight found a container-shape evidence prerequisite; broader comparator/target mapping pending. All three v5 cycles expired unexecuted at the 14:07 UTC wake; no open live authorization. New collection needs a separately approved additive hashed card. |
+| 2.5 | Bounded live collection toward per-source targets | in progress | Fifth intake/post-audit and current coverage PASS: 25,384 index 505abab2, 39 proofs, 0 prohibited merges. Five-observation WZDx 71 local changed pairs → 4 eligible pairs/2 dev/2 reserved/0 sequences; 67 quarantined pairs. Whole count supersedes historical 3-pair count. Only WZDx has source-ready registered records (5,319); NWS/IPAWS/GTFS none. Latest 580 NWS body stubs/100 IPAWS context gaps/126 GTFS version-static gaps retained. Full800 tests/static checks pass; authored input/INACTION/identity interfaces plus synthetic JSON presence reader verified, full method/reference freeze incomplete. Typed derivation/correspondence design retained; additive container-shape prerequisite verified; broader comparator/target mapping pending. All three v5 cycles expired unexecuted at the 14:07 UTC wake; no open live authorization. New collection needs a separately approved additive hashed card. |
 | 2.6 | Blinded silver references | pending | Two separate source-only passes, retained disagreements/failures, eligible references/exclusions and reserved-access prerequisite freeze; unresolved cross-stage dependencies block advancement. |
 | 2.7 | Freeze benchmark release and independently close Step 2 | pending | All four coverage targets, immutable manifests/labels/exposure accounting, reproduction, independent closure evidence and completed automation deletion. |
 
@@ -4731,3 +4731,37 @@ at 60% weekly; hard ceilings stay 80% five-hour / 65% weekly. Do not probe expir
 capture stores or renew cards. Step 2.5/2.6/2.7 remain incomplete; keep the existing
 automation active. Broader comparison, source context/quotas/equivalence, method/
 reference freeze and delivery/runtime blockers remain open.
+
+
+### October 16, 2026 — Narrow offline prerequisite: container structure verified
+
+The human requested continuation until actual Step 2 closure. Resumed clean main
+4720c8d at actual 18% five-hour / 61% weekly usage and completed one bounded unit.
+Added src/saferev/authored_structure.py and tests/test_authored_structure.py with
+receipts/checks in outputs/authored_structure_v1/. No v1/frozen file changed.
+
+The additive boundary checks six external pins and immutable input bytes, reruns
+the unchanged v1 reader, then binds complete object key sets and array lengths/
+index domains to exact source hashes and typed paths. A fresh full walk reconciles
+all scalar leaves. Empty array/object, absent member and null remain distinct;
+no scope meaning or claim judgment is inferred. Incremental row charging caps the
+combined scalar-plus-structure output at 1 MB before excessive retention. Existing
+source/node/depth/input limits remain. Initial Ruff loop-closure warnings prompted
+a bounded iterator; original diagnostics remain. Coordinator review added mutable
+input rejection to prevent changes between pinned passes.
+
+18 structure cases / 175 focused tests pass in 1.22s; full 800 tests including prior
+count regressions pass in 20.39s. Whole Ruff no-cache and strict Mypy 59 source files
+pass; frozen pilot and exact saved packet/replay/CAP in-memory reproductions pass.
+No UI changes. Exact saved preflight scalar results reproduce; both structure
+outputs are retained. All earlier tracked files/dependencies stayed unchanged before
+continuity edits; real index/ledger/coverage unchanged. No model, real/reserved data,
+reference, registry, capture or claim call. Structural presence only, coordinator
+review only; no full method/input/runtime freeze or independent semantic claim.
+
+Next immediate action: checkpoint this verified prerequisite, check actual usage,
+then proceed only with a bounded authored selector/geography comparison unit if
+verification/persistence fit the remaining reserve. At checks: 20% five-hour / 61%
+weekly; 80%/65% hard ceilings remain. Source context/quotas/equivalence, time/value/
+correspondence, other methods, reference roles and Step 2.6/2.7 remain incomplete.
+All v5 cards remain expired; no new live authorization or service was created.

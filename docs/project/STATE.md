@@ -1378,10 +1378,13 @@ unverified. Existing frozen packet/methods/protocols are unchanged. Selector
 interface preflight is now saved in `outputs/selector_interface_preflight_v1/`.
 Two authored cases confirm that explicit empty identifier lists and absent lists
 have equal scalar path/type/value projections, although full receipts/hashes differ.
-This is a documented v1 scalar-contract limit, not a reader regression. Next unit:
-additive pinned container-shape receipts before selector mapping, preserving v1
-bytes and explicit empty/missing/null distinctions. The interface note predeclares
-bounds, checks and later mapping constraints; no comparator exists yet.
+This is a documented v1 scalar-contract limit, not a reader regression. The additive
+container-shape receipt is now verified in `outputs/authored_structure_v1/`, using
+`authored_structure.py` with unchanged v1 bytes. Exact key sets/index domains and
+empty/missing/null distinctions bind to raw/v1 hashes; combined evidence is capped.
+175 focused / 800 full tests (20.39s), Ruff no-cache, strict Mypy 59 files and frozen
+reproductions PASS. Next: authored selector/geography comparison over bound inputs;
+no comparator or target mapping exists yet.
 Broader time/value comparison and target correspondence remain separate gates.
 No NLP, real/reserved loader, model or claim execution; full freeze is incomplete.
 
@@ -1393,9 +1396,8 @@ additive hashed card. Never renew expired cards or replay consumed v6 captures,
 intake or audits. The five-hour schedule remains active and does not guarantee
 alignment with finite capture windows. Corpus, ledger and coverage are unchanged.
 
-The human resumed again after reader checkpoint 2a7b76b. Actual startup usage was
-15% five-hour / 60% weekly, so only the bounded selector interface preflight ran.
-Two synthetic existing-API derivations and the design are saved; no production code,
-tests, protocol or real-data state changed. Finish persistence at the weekly wrap-up
-point before the container-receipt implementation. Hard ceilings remain 80%/65%.
+The human requested continuation through actual Step 2 closure. Startup usage was
+18% five-hour / 61% weekly; one bounded structure prerequisite completed, with
+20%/61% at checks. Save/checkpoint each verified unit and recheck actual usage before
+advancing; retain the 80%/65% hard ceilings and leave verification/persistence room.
 No reset credits, active waiting, new service or schedule change. Step 2 is incomplete.
