@@ -87,7 +87,10 @@ pushed/remoteverified,tree73fd5d91a10698517c2c2a1066f52609f796bbd4.
 GitHub accepted62.21MiB sealedreport with a nonblocking50MiBrecommendationwarning;
 all bytesretained. Receipt outputs/real_wzdx_four_capture_v1/github_checkpoint.json.
 
-All three finite capture cycles were explicitly approved. Cycle 1 expired without execution; cycles 2–3 remain future at the October 16 06:36 UTC check.
+All three finite capture cycles were explicitly approved. Cycles 1–2 are now
+expired without execution; cycle 3 remains future at the October 16 11:37 UTC check.
+Evidence: `outputs/collection_v5_execution_v1/window_check_20261016T113707Z.json`.
+The earlier 06:36 UTC check below is historical.
 Human selected "Approve all three cycles" October15Chicago/October16 01:18UTC.
 Additive childcards/approval/validation: outputs/collection_approved_v5/; original
 proposalv5 bytes remain unchanged. Approved guard SHAs are in its README/receipt.
@@ -108,7 +111,7 @@ explicit-package-bases passes. The ledger is unchanged.
 Preparation checkpoint `b0392cdab00ff576309e5842031d11afdaaed1ac` was pushed to
 GitHub and verified against remote main and tree `e041c1f2cce047e14c2c89b20df5a97ee69d367c`.
 
-Latest scheduled wake: October 16, 2026 at 06:35 UTC (01:35 Chicago), after
+Historical scheduled wake: October 16, 2026 at 06:35 UTC (01:35 Chicago), after
 cycle 1's 03:30–04:00 UTC window closed. At 06:36 UTC its raw store and all actual
 preflight/capture/audit files were absent: **cycle 1 missed/expired, unexecuted**.
 Do not run it late or renew its window. All three approved card/config/manifest and
@@ -117,7 +120,7 @@ Evidence: `outputs/collection_v5_execution_v1/window_check_20261016T063604Z.json
 The delivered wake was outside the finite capture windows; a five-hour recurrence
 has not established exact alignment with those windows. No schedule change was made.
 
-Next: an existing wake or human resume inside **cycle 2, October 16 08:30–09:00 UTC
+Historical next action saved at 06:36 UTC (cycle 2 is now expired): an existing wake or human resume inside **cycle 2, October 16 08:30–09:00 UTC
 (03:30–04:00 Chicago)** may execute that card once, after fresh usage, instructions,
 code/material hashes, window, locks and store/concurrency checks. Cycle 3 remains
 13:30–14:00 UTC (08:30–09:00 Chicago). No active waiting; skip missed windows without
@@ -1354,10 +1357,19 @@ The narrow offline extension produced an authored packet boundary plus authored
 INACTION and typed-identity/relationship interfaces only. Full Step 2 is incomplete.
 Do not relabel these fixtures or interfaces as a benchmark/reference release.
 
-Next bounded offline unit needs an explicitly scoped typed field/raw derivation and
-claim-target mapping plan before implementation; no NLP or real/reserved loader is
-authorized by these fixture interfaces. The next live unit is only already-approved
-v5 cycle2 inside08:30–09:00UTC/03:30–04:00Chicago (cycle3 at13:30–14:00UTC), subject
-to fresh actual usage/pins/absence checks. Never replay consumed v6 capture/intake/
-audits or expired v5cycle1. Schedule remains active; no guarantee a wake aligns with
-those windows. Stop before a larger new phase if it would risk the usage reserves.
+The bounded typed field/raw derivation and claim-target mapping design is saved in
+`outputs/typed_mapping_plan_v1/PLAN.md`, with exact unchanged dependency pins and
+coordinator review limitations. No implementation or method freeze occurred. Next
+offline unit: additive synthetic JSON locator/typed observation manifest reader and
+adversarial boundary tests, before broader comparison or target matching; retain
+existing pinned modules. No NLP, real/reserved loader, model or claim execution.
+
+At 11:37 UTC / 06:37 Chicago, v5 cycles 1–2 have absent stores/execution artifacts
+and unchanged approved pins: expired, unexecuted. Only cycle 3 remains available
+inside 13:30–14:00 UTC / 08:30–09:00 Chicago, with fresh usage/pins/absence/concurrency
+checks. Never renew expired cards or replay consumed v6 capture/intake/audits.
+The existing five-hour schedule remains active; it provides no window-alignment
+guarantee. Current corpus/ledger/coverage remain unchanged. Actual usage startup
+71%/58%, later normal five-hour reset observed at 2%/58%; no reset credits consumed. The pre-checkpoint reading was 5%/59%.
+Checkpoint the design and missed-window evidence before a larger implementation
+phase near the weekly 60% wrap-up threshold. No substantive work at 80%/65% ceilings.

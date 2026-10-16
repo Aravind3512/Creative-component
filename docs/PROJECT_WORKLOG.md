@@ -44,7 +44,7 @@ requires explicit approval of an additive hashed card/window/resource bounds.
 | 2.2 | Pin collection/capture/split contracts and implement offline-tested capture-only boundary | verified; v2 compression correction verified | October 13 closure below: disabled hashed card/schema/manifest and separate worker, 20 focused checks, 300 full combined tests, Ruff/strict Mypy 29 files, exact frozen reproduction, preservation and active schedule parity. No live capture or split assignment. |
 | 2.3 | Source-aware decoding and policy-eligible revision candidates | verified | October 13 offline policy gate closure: ten modules/190 focused boundaries, full 490 tests, Ruff/Mypy 40 files, official schema/package verification and preserved freezes. Real quotas/reservation/semantic truth not inferred; live context gaps retained. |
 | 2.4 | Conservative grouping, exposure registry and fresh reservation | verified | October 14 actual first intake gate: four bounded captures, complete metadata/exposure screening, 40 assignments/24 reserved WZDx candidate components, zero prohibited overlap or semantic delivery; shared-parent denial passes. outputs/step2_4_closure_v1/. Quota contributions remain zero; source exclusions retained. October14 registry race correction: outputs/registry_race_fix_v1/, three regressions/full621 tests; original single-writer evidence retained. |
-| 2.5 | Bounded live collection toward per-source targets | in progress | Fifth intake/post-audit and current coverage PASS: 25,384 index 505abab2, 39 proofs, 0 prohibited merges. Five-observation WZDx 71 local changed pairs → 4 eligible pairs/2 dev/2 reserved/0 sequences; 67 quarantined pairs. Whole count supersedes historical 3-pair count. Only WZDx has source-ready registered records (5,319); NWS/IPAWS/GTFS none. Latest 580 NWS body stubs/100 IPAWS context gaps/126 GTFS version-static gaps retained. Full739 tests/static checks pass; authored input/INACTION prerequisites implemented, full method/reference freeze incomplete. V5 cycle 1 expired; cycles 2–3 retain original windows. |
+| 2.5 | Bounded live collection toward per-source targets | in progress | Fifth intake/post-audit and current coverage PASS: 25,384 index 505abab2, 39 proofs, 0 prohibited merges. Five-observation WZDx 71 local changed pairs → 4 eligible pairs/2 dev/2 reserved/0 sequences; 67 quarantined pairs. Whole count supersedes historical 3-pair count. Only WZDx has source-ready registered records (5,319); NWS/IPAWS/GTFS none. Latest 580 NWS body stubs/100 IPAWS context gaps/126 GTFS version-static gaps retained. Historical full748 tests/static checks pass; authored input/INACTION/identity interfaces implemented, full method/reference freeze incomplete. Typed derivation/correspondence design saved; no new code. V5 cycles 1–2 expired unexecuted; only cycle 3 retains its future window at 11:37 UTC. |
 | 2.6 | Blinded silver references | pending | Two separate source-only passes, retained disagreements/failures, eligible references/exclusions and reserved-access prerequisite freeze; unresolved cross-stage dependencies block advancement. |
 | 2.7 | Freeze benchmark release and independently close Step 2 | pending | All four coverage targets, immutable manifests/labels/exposure accounting, reproduction, independent closure evidence and completed automation deletion. |
 
@@ -4565,3 +4565,46 @@ prerequisites on a later run with actual usage recheck; next possible live captu
 is v5cycle2 in08:30–09:00UTC, not renewal of any expired/consumed card. Preserve all
 source/context/identity/clock/exposure exclusions. Step2 remains incomplete and
 automation remains active until actual independent2.7closure.
+
+
+### October 16, 2026 — Step 2.5: missed second window and bounded mapping design
+
+The scheduled wake at 11:34 UTC / 06:34 Chicago resumed clean main 839c57c.
+Startup usage was 71% five-hour / 58% weekly. A later reading observed the normal
+five-hour reset at 2% / 58%, followed by 4% / 58% and 5% / 59%. No active reset
+waiting or reset-credit consumption. At 11:37 UTC, all 12 approved card, config,
+manifest and auditor hashes matched preparation; all v5 stores and actual execution
+artifacts were absent. Cycles 1–2 are EXPIRED_UNEXECUTED. Cycle 2 closed at 09:00 UTC /
+04:00 Chicago before this wake. Cycle 3 remains future, 13:30–14:00 UTC /
+08:30–09:00 Chicago. Additive evidence:
+outputs/collection_v5_execution_v1/window_check_20261016T113707Z.json.
+No late capture, renewal, schedule change, source/model/claim call or registry write.
+The five-hour recurrence does not establish alignment with finite capture windows.
+
+Completed the precise next saved design unit in outputs/typed_mapping_plan_v1/.
+PLAN.md defines additive fixture-only raw-to-field locators, typed metadata
+comparison rules and a separate versioned target-correspondence manifest. Existing
+packet/method bytes remain pinned unchanged. The design distinguishes decoded
+character quotations from raw-byte provenance, identity from meaning, unknown/
+missing/inactive states, and explicit correspondence from text/value/geometry
+matching. It avoids expanding the frozen packet with unvalidated new keys.
+
+verification.json pins the design and ten unchanged contract, protocol, approval
+and fixture files against parent Git bytes. The window check verifies the current
+25,384-record index (505abab2) and 177,393,074-byte ledger (f4cc5ea0); WZDx coverage
+remains 4 eligible pairs / 2 development groups / 2 reserved groups / 0 sequences.
+Design/documentation only: no code, tests, schema or protocol changed; no tests
+rerun. Historical 748 tests, Ruff no-cache and strict Mypy for 57 source files remain
+the last software evidence. Diff checks pass. Coordinator design review only; no
+independent semantic review, source proof or complete method freeze. All context,
+equivalence, quota, reference, runtime and delivery gates remain open.
+
+Next immediate action: save this design and missed-window failure, then implement
+only the additive synthetic JSON locator/typed observation manifest reader in a
+later bounded unit. Its acceptance cases cover hash/path/type/ambiguity/unchecked
+copy/size boundaries before broader comparison or target matching. At 59% weekly,
+a new implementation and full verification phase risks the 60% wrap-up threshold;
+stop this run after persistence. Hard ceilings remain 80% five-hour or 65% weekly.
+Cycle 3 may execute only inside its original window with fresh preflight; no active
+waiting or new runner. Step 2.5/2.6/2.7 remain incomplete; the automation stays active.
+Preserve all previous failures and sealed sources.

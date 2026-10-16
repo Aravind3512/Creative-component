@@ -1,0 +1,32 @@
+{
+  "status": "DESIGN_ONLY_DEPENDENCIES_UNCHANGED",
+  "checked_at_utc": "2026-10-16T11:38:36.169244+00:00",
+  "parent_head": "839c57c84feee2228a3f68256cbf73766c054d19",
+  "plan_sha256": "d31d0f57035ee4677c2310abf864c439f80f11cb91a554941ecc6d8fade0fa90",
+  "dependency_sha256": {
+    "src/saferev/claim_contract.py": "009eae996f495ef5e8c8560539381a0035f8ddbebcec3a592917970a417f3c73",
+    "src/saferev/scoped_packet.py": "91e3636beda3087f5940b39a133be8b67ebe80019e64088c9b9ae85c8469cf2d",
+    "src/saferev/authored_metadata.py": "1e34ea9513f59e373580b19303179d689c873b6d209cab44283206933e0b0cac",
+    "src/saferev/authored_preserve_all.py": "20eccd4f821b9c183f763e6a986a73b29c4ea33cd2b859983860bc83dea10642",
+    "outputs/evaluation_protocol_v1/protocol.md": "7b95ed701b37349b3a9b26ccf483a40a447c8939d5aea7a1d4504fdf1906ebde",
+    "outputs/evaluation_protocol_v1/freeze.json": "0ce08ac8857af167695a3f5094f9866be5ea3af2b5cb48afb5be93568e637292",
+    "outputs/scoped_packet_prerequisite_v1/authorization.json": "ec9618f73ec08f1263016701032a3f56c42ef65401870a5c7bb43121f4d5d886",
+    "outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json": "9b1db247d3159eb31827b067588951114f52bcd01ed524d63dfe8bb0954fdf05",
+    "outputs/authored_metadata_v1/AUTHORED_METADATA_RESULT.json": "3080e5edac7952e8ed33c2840d70c93aa67f4dce290be0b79c374301d08a1fc8",
+    "outputs/authored_preserve_all_v1/AUTHORED_INACTION.json": "338cda7cd3008a262ef640ab1e7f694da5a46cab73238a4bf6462f5007445bfa"
+  },
+  "window_check": "outputs/collection_v5_execution_v1/window_check_20261016T113707Z.json",
+  "window_check_sha256": "b67d05e8ef3e17832ef54cf0f0d083b1a02767821ca6b3a21739bbc580262f91",
+  "review": "COORDINATOR_DESIGN_REVIEW_ONLY_NO_INDEPENDENT_CLOSURE",
+  "code_changed": false,
+  "tests": "NOT_RERUN_DOCUMENTATION_ONLY; historical latest 748 pytest, Ruff no-cache and strict Mypy 57 source files remain unchanged",
+  "source_model_or_claim_calls": 0,
+  "registry_writes": 0,
+  "current_index_records": 25384,
+  "current_wzdx_coverage": [
+    4,
+    2,
+    2,
+    0
+  ]
+}
