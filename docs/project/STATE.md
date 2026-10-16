@@ -87,10 +87,13 @@ pushed/remoteverified,tree73fd5d91a10698517c2c2a1066f52609f796bbd4.
 GitHub accepted62.21MiB sealedreport with a nonblocking50MiBrecommendationwarning;
 all bytesretained. Receipt outputs/real_wzdx_four_capture_v1/github_checkpoint.json.
 
-All three finite capture cycles were explicitly approved. Cycles 1–2 are now
-expired without execution; cycle 3 remains future at the October 16 11:37 UTC check.
-Evidence: `outputs/collection_v5_execution_v1/window_check_20261016T113707Z.json`.
-The earlier 06:36 UTC check below is historical.
+All three finite v5 capture cycles were explicitly approved and are now expired
+without execution. The final window closed October 16 at 14:00 UTC / 09:00 Chicago;
+this wake arrived at 14:07 UTC / 09:07 Chicago. All stores/execution artifacts are
+absent and original pins match. Evidence:
+`outputs/collection_v5_execution_v1/window_check_20261016T140831Z.json`.
+The earlier 06:36 and 11:37 UTC checks below are historical. No current live window
+is open; new collection requires a new explicitly approved additive hashed card.
 Human selected "Approve all three cycles" October15Chicago/October16 01:18UTC.
 Additive childcards/approval/validation: outputs/collection_approved_v5/; original
 proposalv5 bytes remain unchanged. Approved guard SHAs are in its README/receipt.
@@ -1364,12 +1367,16 @@ offline unit: additive synthetic JSON locator/typed observation manifest reader 
 adversarial boundary tests, before broader comparison or target matching; retain
 existing pinned modules. No NLP, real/reserved loader, model or claim execution.
 
-At 11:37 UTC / 06:37 Chicago, v5 cycles 1–2 have absent stores/execution artifacts
-and unchanged approved pins: expired, unexecuted. Only cycle 3 remains available
-inside 13:30–14:00 UTC / 08:30–09:00 Chicago, with fresh usage/pins/absence/concurrency
-checks. Never renew expired cards or replay consumed v6 capture/intake/audits.
-The existing five-hour schedule remains active; it provides no window-alignment
-guarantee. Current corpus/ledger/coverage remain unchanged. Actual usage startup
-71%/58%, later normal five-hour reset observed at 2%/58%; no reset credits consumed. The pre-checkpoint reading was 5%/59%.
-Checkpoint the design and missed-window evidence before a larger implementation
-phase near the weekly 60% wrap-up threshold. No substantive work at 80%/65% ceilings.
+Latest scheduled wake: October 16 at 14:07 UTC / 09:07 Chicago, after the final
+v5 window closed at 14:00 UTC / 09:00 Chicago. All three cycles are now expired,
+unexecuted, with absent stores/execution artifacts and unchanged pins. No open
+live authorization remains; future collection needs a new explicitly approved
+additive hashed card. Never renew expired cards or replay consumed v6 captures,
+intake or audits. The five-hour schedule remains active and does not guarantee
+alignment with finite capture windows. Corpus, ledger and coverage are unchanged.
+
+Actual startup usage is 7% five-hour / 59% weekly. Defer the larger synthetic-reader
+implementation and full test phase before risking the weekly 60% wrap-up threshold;
+keep the existing design as the precise next offline unit. Save missed-window status
+and stop this run after persistence. Hard ceilings remain 80%/65%; no reset credits,
+active reset waiting, new service or schedule change. Step 2 is incomplete.

@@ -44,7 +44,7 @@ requires explicit approval of an additive hashed card/window/resource bounds.
 | 2.2 | Pin collection/capture/split contracts and implement offline-tested capture-only boundary | verified; v2 compression correction verified | October 13 closure below: disabled hashed card/schema/manifest and separate worker, 20 focused checks, 300 full combined tests, Ruff/strict Mypy 29 files, exact frozen reproduction, preservation and active schedule parity. No live capture or split assignment. |
 | 2.3 | Source-aware decoding and policy-eligible revision candidates | verified | October 13 offline policy gate closure: ten modules/190 focused boundaries, full 490 tests, Ruff/Mypy 40 files, official schema/package verification and preserved freezes. Real quotas/reservation/semantic truth not inferred; live context gaps retained. |
 | 2.4 | Conservative grouping, exposure registry and fresh reservation | verified | October 14 actual first intake gate: four bounded captures, complete metadata/exposure screening, 40 assignments/24 reserved WZDx candidate components, zero prohibited overlap or semantic delivery; shared-parent denial passes. outputs/step2_4_closure_v1/. Quota contributions remain zero; source exclusions retained. October14 registry race correction: outputs/registry_race_fix_v1/, three regressions/full621 tests; original single-writer evidence retained. |
-| 2.5 | Bounded live collection toward per-source targets | in progress | Fifth intake/post-audit and current coverage PASS: 25,384 index 505abab2, 39 proofs, 0 prohibited merges. Five-observation WZDx 71 local changed pairs → 4 eligible pairs/2 dev/2 reserved/0 sequences; 67 quarantined pairs. Whole count supersedes historical 3-pair count. Only WZDx has source-ready registered records (5,319); NWS/IPAWS/GTFS none. Latest 580 NWS body stubs/100 IPAWS context gaps/126 GTFS version-static gaps retained. Historical full748 tests/static checks pass; authored input/INACTION/identity interfaces implemented, full method/reference freeze incomplete. Typed derivation/correspondence design saved; no new code. V5 cycles 1–2 expired unexecuted; only cycle 3 retains its future window at 11:37 UTC. |
+| 2.5 | Bounded live collection toward per-source targets | in progress | Fifth intake/post-audit and current coverage PASS: 25,384 index 505abab2, 39 proofs, 0 prohibited merges. Five-observation WZDx 71 local changed pairs → 4 eligible pairs/2 dev/2 reserved/0 sequences; 67 quarantined pairs. Whole count supersedes historical 3-pair count. Only WZDx has source-ready registered records (5,319); NWS/IPAWS/GTFS none. Latest 580 NWS body stubs/100 IPAWS context gaps/126 GTFS version-static gaps retained. Historical full748 tests/static checks pass; authored input/INACTION/identity interfaces implemented, full method/reference freeze incomplete. Typed derivation/correspondence design saved; no new code. All three v5 cycles expired unexecuted at the 14:07 UTC wake; no open live authorization. New collection needs a separately approved additive hashed card. |
 | 2.6 | Blinded silver references | pending | Two separate source-only passes, retained disagreements/failures, eligible references/exclusions and reserved-access prerequisite freeze; unresolved cross-stage dependencies block advancement. |
 | 2.7 | Freeze benchmark release and independently close Step 2 | pending | All four coverage targets, immutable manifests/labels/exposure accounting, reproduction, independent closure evidence and completed automation deletion. |
 
@@ -4608,3 +4608,39 @@ stop this run after persistence. Hard ceilings remain 80% five-hour or 65% weekl
 Cycle 3 may execute only inside its original window with fresh preflight; no active
 waiting or new runner. Step 2.5/2.6/2.7 remain incomplete; the automation stays active.
 Preserve all previous failures and sealed sources.
+
+
+### October 16, 2026 — Step 2.5: final approved v5 window expired unexecuted
+
+The heartbeat arrived at 14:07:12 UTC / 09:07:12 Chicago, after cycle 3 closed at
+14:00 UTC / 09:00 Chicago. Resumed clean main 26b1b72; actual account-wide usage
+was 7% five-hour / 59% weekly. Checked all three v5 stores and execution folders:
+no store or actual preflight/capture/audit artifact exists, and all 12 approved
+card/config/manifest/auditor hashes match preparation. All three cycles are now
+EXPIRED_UNEXECUTED. Additive structural evidence is saved in
+outputs/collection_v5_execution_v1/window_check_20261016T140831Z.json.
+No late capture or approval renewal; all original cards, failures and history remain.
+
+Rechecked exact current index SHA 505abab2 and ledger SHA f4cc5ea0 (177,393,074 bytes).
+Current 25,384 records and WZDx 4 eligible pairs / 2 development groups / 2 reserved
+groups / 0 qualifying sequences are unchanged. No source/model/reference/claim call,
+intake, registry write, readiness or coverage promotion. Only canonical status and
+a new window-check artifact changed. Documentation-only: no repeated software tests;
+the previous 748-test/static evidence remains historical. Run diff checks and the
+required exact registry snapshot before the authorized GitHub checkpoint.
+
+Challenge: wake delivery missed the final finite window. Preserve the failure rather
+than extending authority. The existing five-hour continuation does not guarantee
+capture-window alignment; no schedule change or additional service was made. No
+currently open collection authorization remains. Any new live collection requires a
+new concrete additive hashed card with explicit human approval; nothing is silently
+renewed. The already approved narrow offline prerequisite work remains authorized.
+
+Next immediate action: checkpoint this expired-window status, then stop this run
+before a larger synthetic-reader implementation/full verification phase near the
+60% weekly wrap-up threshold. The next offline unit remains the additive authored
+JSON locator/typed observation manifest reader in outputs/typed_mapping_plan_v1/PLAN.md,
+with no real/reserved loader, inference or claim execution. Future wakes must recheck
+actual usage and state; hard ceilings remain 80% five-hour / 65% weekly. Step 2.5,
+2.6 and 2.7 remain incomplete. Keep the existing automation active; do not repeatedly
+probe these unchanged expired stores or wait actively for a reset.

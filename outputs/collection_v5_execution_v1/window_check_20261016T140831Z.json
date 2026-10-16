@@ -1,0 +1,65 @@
+{
+  "checked_at_utc": "2026-10-16T14:08:31.353534+00:00",
+  "heartbeat_delivered_at_utc": "2026-10-16T14:07:12.724Z",
+  "head": "26b1b723aade7924302d96411fc551c07fe3c3aa",
+  "cycles": [
+    {
+      "cycle": 1,
+      "window": {
+        "starts_at": "2026-10-16T03:30:00+00:00",
+        "ends_at": "2026-10-16T04:00:00+00:00"
+      },
+      "store_exists": false,
+      "execution_artifacts_present": [],
+      "pins": {
+        "approved_card": true,
+        "approved_config": true,
+        "approved_manifest": true,
+        "audit_script": true
+      },
+      "status": "EXPIRED_UNEXECUTED"
+    },
+    {
+      "cycle": 2,
+      "window": {
+        "starts_at": "2026-10-16T08:30:00+00:00",
+        "ends_at": "2026-10-16T09:00:00+00:00"
+      },
+      "store_exists": false,
+      "execution_artifacts_present": [],
+      "pins": {
+        "approved_card": true,
+        "approved_config": true,
+        "approved_manifest": true,
+        "audit_script": true
+      },
+      "status": "EXPIRED_UNEXECUTED"
+    },
+    {
+      "cycle": 3,
+      "window": {
+        "starts_at": "2026-10-16T13:30:00+00:00",
+        "ends_at": "2026-10-16T14:00:00+00:00"
+      },
+      "store_exists": false,
+      "execution_artifacts_present": [],
+      "pins": {
+        "approved_card": true,
+        "approved_config": true,
+        "approved_manifest": true,
+        "audit_script": true
+      },
+      "status": "EXPIRED_UNEXECUTED"
+    }
+  ],
+  "index_sha256": "505abab26f88cb712579fa589e4bd432d5565b2006f1a54ce5ec8190f4b522af",
+  "ledger_sha256": "f4cc5ea0781437e030523fa141e4d3f82943be347ffabacf09c4ca8f5037a8ae",
+  "ledger_bytes": 177393074,
+  "five_hour_used_percent": 7,
+  "weekly_used_percent": 59,
+  "usage_source": "Actual account-wide codex windows: 300 and 10080 minutes at startup",
+  "source_or_model_calls": 0,
+  "registry_writes": 0,
+  "next_live_capture_authorization": "NONE_CURRENTLY_OPEN; new explicitly approved additive hashed card required; no renewal or late execution",
+  "offline_next_unit": "Existing typed_mapping_plan_v1 synthetic reader, deferred before larger implementation/check phase near weekly wrap-up threshold"
+}
