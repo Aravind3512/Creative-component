@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+    <identifier>urn:oid:2.49.0.1.840.0.94d18758e5a4d8cd361e1c02753601085061e565.001.1</identifier>
+    <sender>w-nws.webmaster@noaa.gov</sender>
+    <sent>2026-10-16T17:47:00-05:00</sent>
+    <status>Actual</status>
+    <msgType>Update</msgType>
+    <source>211803 v2.3.0</source>
+    <scope>Public</scope>
+    <code>IPAWSv1.0</code>
+    <references>w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.fd3c21272b94d4cca60c6ace65c73ec0b95fb83d.001.1,2026-10-16T02:07:00-05:00</references>
+    <info>
+        <language>en-US</language>
+        <category>Met</category>
+        <event>Coastal Flood Advisory</event>
+        <responseType>Monitor</responseType>
+        <urgency>Expected</urgency>
+        <severity>Minor</severity>
+        <certainty>Likely</certainty>
+        <eventCode>
+            <valueName>SAME</valueName>
+            <value>NWS</value>
+        </eventCode>
+        <eventCode>
+            <valueName>NationalWeatherService</valueName>
+            <value>CFY</value>
+        </eventCode>
+        <effective>2026-10-16T17:47:00-05:00</effective>
+        <onset>2026-10-16T17:47:00-05:00</onset>
+        <expires>2026-10-18T01:00:00-05:00</expires>
+        <senderName>NWS Brownsville TX</senderName>
+        <headline>Coastal Flood Advisory issued October 16 at 5:47PM CDT until October 18 at 7:00AM CDT by NWS Brownsville TX</headline>
+        <description>* WHAT...For the Coastal Flood Advisory, minor coastal flooding.
+For the High Surf Advisory, large breaking waves of 4 to 13
+feet in the surf zone. For the High Rip Current Risk,
+dangerous rip currents.
+
+* WHERE...Kenedy Island, Willacy Island and Cameron Island
+Counties.
+
+* WHEN...For the Coastal Flood Advisory, until 7 AM CDT Sunday.
+For the High Rip Current Risk, through Sunday morning.
+
+* IMPACTS...Nuisance flooding is expected, with water reaching
+or pushing into the dunes on South Padre Island. Vehicles,
+except those with four wheel drive and high wheel bases, will
+be unable to be driven on the beach. This includes locations
+north of Public Beach Access #3. Minor to moderate beach
+erosion is expected. Dangerous swimming and surfing conditions
+and localized beach erosion. Rip currents can sweep even the
+best swimmers away from shore into deeper water.
+</description>
+        <instruction>If travel is required, allow extra time as some roads may be
+closed. Do not drive around barricades or through water of
+unknown depth. Take the necessary actions to protect flood-prone
+property.
+
+Inexperienced swimmers should remain out of the water due to
+dangerous surf conditions.
+
+Swim near a lifeguard. If caught in a rip current, relax and
+float. Don't swim against the current. If able, swim in a
+direction following the shoreline. If unable to escape, face the
+shore and call or wave for help.</instruction>
+        <web>http://www.weather.gov</web>
+        <parameter>
+            <valueName>AWIPSidentifier</valueName>
+            <value>CFWBRO</value>
+        </parameter>
+        <parameter>
+            <valueName>WMOidentifier</valueName>
+            <value>WHUS44 KBRO 162247</value>
+        </parameter>
+        <parameter>
+            <valueName>NWSheadline</valueName>
+            <value>COASTAL FLOOD ADVISORY REMAINS IN EFFECT UNTIL 7 AM CDT SUNDAY... ...HIGH SURF ADVISORY REMAINS IN EFFECT UNTIL 7 AM CDT SUNDAY... ...HIGH RIP CURRENT RISK REMAINS IN EFFECT THROUGH SUNDAY MORNING</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>EAS</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>NWEM</value>
+        </parameter>
+        <parameter>
+            <valueName>VTEC</valueName>
+            <value>/O.CON.KBRO.CF.Y.0003.000000T0000Z-261018T1200Z/</value>
+        </parameter>
+        <parameter>
+            <valueName>eventEndingTime</valueName>
+            <value>2026-10-18T07:00:00-05:00</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>CMAS</value>
+        </parameter>
+        <parameter>
+            <valueName>expiredReferences</valueName>
+            <value>w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.376647c6720d7fbee8506ad949f58305a4a7e41b.001.1,2026-10-15T11:20:00-05:00</value>
+        </parameter>
+        <area>
+            <areaDesc>Kenedy Island; Willacy Island; Cameron Island</areaDesc>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048261</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048489</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048061</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ451</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ454</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ455</value>
+            </geocode>
+        </area>
+    </info>
+</alert>

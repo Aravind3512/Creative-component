@@ -52,18 +52,21 @@ DEPENDENCIES = (
 
 class MembershipCard(BaseModel):
     model_config = ConfigDict(extra="forbid", strict=True)
-    version: Literal["closed-cohort-membership-v1"]
+    version: Literal["closed-cohort-membership-v1", "sealed-cohort-membership-v2"]
     capture_store: Text
     config_sha256: Digest
     captures_db_sha256: Digest
     all_attempt_ids: list[Text] = Field(min_length=1, max_length=100)
     registry_index: FilePin
     static_context_card: FilePin | None = None
+    sealed_batch: FilePin | None = None
     dependency_hashes: dict[str, Digest]
     gtfs_identity_rule: Literal["dataset_id,zip_sha256,entity_id,content_sha256"]
 
     @model_validator(mode="after")
     def exact_sets(self) -> "MembershipCard":
+        if (self.version == "sealed-cohort-membership-v2") != (self.sealed_batch is not None):
+            raise ValueError("Only version 2 requires a separately pinned terminal-batch seal")
         if self.all_attempt_ids != sorted(set(self.all_attempt_ids)):
             raise ValueError("Cohort attempt IDs must be sorted and unique")
         if set(self.dependency_hashes) != set(DEPENDENCIES):
@@ -186,8 +189,18 @@ def _ingest(
         ):
             raise ValueError("Capture configuration/database differs from cohort pin")
         config = CaptureConfig.model_validate_json((store / "config.json").read_bytes())
-        if clock() < config.ends_at:
+        if card.version == "closed-cohort-membership-v1" and clock() < config.ends_at:
             raise ValueError("Cohort capture window has not ended")
+        if card.sealed_batch is not None:
+            from saferev.sealed_membership import verify_sealed_batch
+
+            verify_sealed_batch(
+                card.sealed_batch,
+                store,
+                card.config_sha256,
+                card.captures_db_sha256,
+                card.all_attempt_ids,
+            )
         with closing(
             sqlite3.connect((store / "captures.sqlite").resolve().as_uri() + "?mode=ro", uri=True)
         ) as db:
@@ -208,6 +221,12 @@ def _ingest(
             **card.dependency_hashes,
             **material,
         }
+        if card.sealed_batch is not None:
+            from saferev import sealed_membership
+
+            seal_path = Path(sealed_membership.__file__)
+            proof_hashes[str(seal_path)] = _digest(seal_path)
+            proof_hashes[card.sealed_batch.path] = card.sealed_batch.sha256
         for index, attempt in enumerate(attempts):
             assessment = assess_capture_policy(
                 store,
@@ -328,6 +347,14 @@ def _ingest(
         for path, digest in proof_hashes.items():
             if _digest(Path(path)) != digest:
                 raise ValueError(f"Membership proof changed before commit: {path}")
+        if card.sealed_batch is not None:
+            verify_sealed_batch(
+                card.sealed_batch,
+                store,
+                card.config_sha256,
+                card.captures_db_sha256,
+                card.all_attempt_ids,
+            )
         commit = registry.ingest_with_receipt(
             [n.version for n in incoming],
             delta_links,

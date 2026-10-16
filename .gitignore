@@ -24,3 +24,6 @@ work/
 
 # Lightweight local review links, not a second source tree.
 CODE_REVIEW/
+
+# Transient locks for the bounded research worker; jobs/raw attempts remain retained.
+*.worker.lock

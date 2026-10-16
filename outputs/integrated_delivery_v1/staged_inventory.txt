@@ -1,0 +1,144 @@
+ .gitignore                                         |      3 +
+ AGENTS.md                                          |     36 +-
+ app.py                                             |      7 +-
+ data/collection_registry_v1/REGISTRY_SNAPSHOT.json |     10 +-
+ ...303e96c8afbde4f064fe69b9ac15501f16ef5b3211.json |      9 +
+ ...96c8afbde4f064fe69b9ac15501f16ef5b3211.jsonl.gz |    Bin 0 -> 30713756 bytes
+ ...8ae8de0471818ef83ca19e8d69ddfb0266affcecd0.json |      9 +
+ ...de0471818ef83ca19e8d69ddfb0266affcecd0.jsonl.gz |    Bin 0 -> 32643211 bytes
+ ...afd16afc9eb4e89c3dece155b3e5a07eddb73dad67.json |      9 +
+ ...6afc9eb4e89c3dece155b3e5a07eddb73dad67.jsonl.gz |    Bin 0 -> 30714303 bytes
+ ...d44785f4e964aa9e5c7414117a33be58d3b490f2f7.json |      9 +
+ ...85f4e964aa9e5c7414117a33be58d3b490f2f7.jsonl.gz |    Bin 0 -> 30713477 bytes
+ ...63ed6c8270d1040f628cd707be360b88ff05943feb.json |      9 +
+ ...6c8270d1040f628cd707be360b88ff05943feb.jsonl.gz |    Bin 0 -> 30713843 bytes
+ ...7f99660356d24c4bbf41cd30ad51aeddfd844a9aca.json |      9 +
+ ...660356d24c4bbf41cd30ad51aeddfd844a9aca.jsonl.gz |    Bin 0 -> 30714027 bytes
+ ...602f908968efd4051cacce6e472a9aca018b2f986c.json |      9 +
+ ...908968efd4051cacce6e472a9aca018b2f986c.jsonl.gz |    Bin 0 -> 30713610 bytes
+ ...73fcb1093b1dc54e8985b6bcb8ab2f2fea87aa7b63.json |      9 +
+ ...b1093b1dc54e8985b6bcb8ab2f2fea87aa7b63.jsonl.gz |    Bin 0 -> 30713388 bytes
+ ...61bb6d97402f88b7bf44b42964550438cd1070b939.json |      9 +
+ ...6d97402f88b7bf44b42964550438cd1070b939.jsonl.gz |    Bin 0 -> 30714119 bytes
+ ...4e809650b3f446d3bd6829ef1194a4b2c5008b22a2.json |      9 +
+ ...9650b3f446d3bd6829ef1194a4b2c5008b22a2.jsonl.gz |    Bin 0 -> 30713939 bytes
+ ...46565d58ce3351be821f222980d95d3918c0777fc1.json |      9 +
+ ...5d58ce3351be821f222980d95d3918c0777fc1.jsonl.gz |    Bin 0 -> 30712840 bytes
+ ...40b52adc06ab3032fbbc147919b68ee245d3fad36d.json |      9 +
+ ...2adc06ab3032fbbc147919b68ee245d3fad36d.jsonl.gz |    Bin 0 -> 30714207 bytes
+ ...9ecc5a770ec94528c8979cc23107ec28496d482b56.json |      9 +
+ ...5a770ec94528c8979cc23107ec28496d482b56.jsonl.gz |    Bin 0 -> 30713095 bytes
+ ...0d6275ea888e69a029c5447d191c9750b8def12caa.json |      9 +
+ ...75ea888e69a029c5447d191c9750b8def12caa.jsonl.gz |    Bin 0 -> 30714875 bytes
+ ...6fbe9dcb1b060cb1fc1427f2f0a0db3effb9f4f45a.json |      9 +
+ ...9dcb1b060cb1fc1427f2f0a0db3effb9f4f45a.jsonl.gz |    Bin 0 -> 32645480 bytes
+ ...7123fed7462209700014a937df51399990e3c980c6.json |      9 +
+ ...fed7462209700014a937df51399990e3c980c6.jsonl.gz |    Bin 0 -> 32642758 bytes
+ ...5af336d2ef1bf4cc8ab823db97b0d3cffd73640ce1.json |      9 +
+ ...36d2ef1bf4cc8ab823db97b0d3cffd73640ce1.jsonl.gz |    Bin 0 -> 32645301 bytes
+ ...c2293b7ea7b355cad813bc80d99f1ba60de87dfc25.json |      9 +
+ ...3b7ea7b355cad813bc80d99f1ba60de87dfc25.jsonl.gz |    Bin 0 -> 30713273 bytes
+ ...5880123c940fbb960bf4864fe011e3c807457b5c04.json |   4764 +
+ ...ef521d4276d15af0797353d6.001.1-8e29f04a05f2.xml |    161 +
+ ...361e1c02753601085061e565.001.1-0e960591db69.xml |    130 +
+ ...361e1c02753601085061e565.001.3-2cb0bf3b4b3e.xml |    130 +
+ ...b8f855a3a38cb41069fc4d8e.001.1-59cbda7bc92b.xml |    131 +
+ ...b8f855a3a38cb41069fc4d8e.002.1-2d7ffda5b246.xml |    123 +
+ data/research_pipeline/model_config.json           |     11 +
+ docs/FOLDER_MAP.md                                 |      6 +
+ docs/INTEGRATED_WORKFLOW.md                        |    125 +
+ docs/PROJECT_REQUIREMENTS.md                       |     11 +-
+ docs/PROJECT_WORKLOG.md                            |    102 +-
+ docs/STEP2_WORK_PROMPT.md                          |     40 +-
+ docs/maintenance/GITHUB_SYNC.md                    |      2 +-
+ docs/maintenance/STATE_HISTORY_2026-10-16.md       |   1432 +
+ docs/project/ARCHITECTURE.md                       |     20 +
+ docs/project/DECISIONS.md                          |     11 +
+ docs/project/STATE.md                              |   1571 +-
+ outputs/collection_v7_intake_v2/README.md          |     32 +
+ .../actual_intake_summary.json                     |     13 +
+ outputs/collection_v7_intake_v2/auditor_mypy.txt   |      1 +
+ .../auditor_mypy_initial.txt                       |     14 +
+ .../final_registry_snapshot.json                   |      9 +
+ outputs/collection_v7_intake_v2/focused.txt        |      2 +
+ .../initial_seal_failure.json                      |      8 +
+ outputs/collection_v7_intake_v2/intake.txt         |      1 +
+ .../collection_v7_intake_v2/membership_card.json   |     46 +
+ outputs/collection_v7_intake_v2/post_audit.py      |     73 +
+ outputs/collection_v7_intake_v2/post_audit.txt     |      1 +
+ .../post_audit/auditor_derivation.json             |      8 +
+ .../post_audit/executed_wrapper_source.txt         |     57 +
+ .../post_audit/intake_audit.json                   |     45 +
+ .../post_audit/intake_audit_started.json           |      4 +
+ .../post_audit/wrapper_source_history.json         |      6 +
+ outputs/collection_v7_intake_v2/preflight.json     |     15 +
+ outputs/collection_v7_intake_v2/run_intake.py      |    106 +
+ outputs/collection_v7_intake_v2/seal.json          |     44 +
+ .../snapshot_integrity.json                        |      7 +
+ outputs/integrated_delivery_v1/README.md           |     57 +
+ .../authored_gateway_initial.py                    |    288 +
+ .../development_admission.json                     |     16 +
+ outputs/integrated_delivery_v1/focused.txt         |      2 +
+ outputs/integrated_delivery_v1/focused_final.txt   |      2 +
+ outputs/integrated_delivery_v1/frozen_pilot.txt    |     19 +
+ outputs/integrated_delivery_v1/full_pytest.txt     |     14 +
+ .../integrated_delivery_v1/full_pytest_final.txt   |     14 +
+ .../integrated_delivery_v1/full_pytest_initial.txt |    363 +
+ .../implementation_manifest.json                   |     71 +
+ .../request_manifest.json                          |    241 +
+ .../local_model_explicit_scope_v2/research.sqlite  |    Bin 0 -> 81920 bytes
+ .../local_model_explicit_scope_v2/result.json      |    309 +
+ .../local_model_pilot/request_manifest.json        |    209 +
+ .../local_model_pilot/research.sqlite              |    Bin 0 -> 77824 bytes
+ .../local_model_pilot/result.json                  |    289 +
+ .../local_model_pilot/server_loading_failure.txt   |      2 +
+ outputs/integrated_delivery_v1/mypy.txt            |      1 +
+ outputs/integrated_delivery_v1/mypy_final.txt      |      1 +
+ outputs/integrated_delivery_v1/ruff.txt            |      1 +
+ .../ruff_after_artifacts.txt                       |     49 +
+ outputs/integrated_delivery_v1/ruff_final.txt      |      1 +
+ outputs/integrated_delivery_v1/ruff_final_all.txt  |      1 +
+ .../runtime_preload_v1/inventory.raw               |      1 +
+ .../runtime_preload_v1/preload.py                  |    100 +
+ .../runtime_preload_v1/request.json                |     17 +
+ .../runtime_preload_v1/response.raw                |      1 +
+ .../runtime_preload_v1/result.json                 |     12 +
+ .../runtime_preload_v1/run.txt                     |      1 +
+ outputs/integrated_delivery_v1/ui_smoke.txt        |      2 +
+ .../walkthrough/GTFS_RT_packet.json                |      1 +
+ .../walkthrough/IPAWS_packet.json                  |      1 +
+ .../walkthrough/NWS_packet.json                    |      1 +
+ .../walkthrough/WZDX_packet.json                   |      1 +
+ .../walkthrough/research.sqlite                    |    Bin 0 -> 811008 bytes
+ .../walkthrough/walkthrough.json                   |      1 +
+ .../walkthrough_explicit_scope.txt                 |    122 +
+ .../walkthrough_explicit_scope/GTFS_RT_packet.json |      1 +
+ .../walkthrough_explicit_scope/IPAWS_packet.json   |      1 +
+ .../walkthrough_explicit_scope/NWS_packet.json     |      1 +
+ .../walkthrough_explicit_scope/WZDX_packet.json    |      1 +
+ .../walkthrough_explicit_scope/research.sqlite     |    Bin 0 -> 827392 bytes
+ .../walkthrough_explicit_scope/walkthrough.json    |      1 +
+ outputs/integrated_delivery_v1/walkthrough_run.txt |    122 +
+ .../seq3-intake-v7-sealed-v2/metadata_index.jsonl  |  27397 +
+ .../seq3-intake-v7-sealed-v2/pending.json          |      6 +
+ .../seq3-intake-v7-sealed-v2/policy_000.json       |  54809 ++
+ .../seq3-intake-v7-sealed-v2/policy_001.json       |   5712 +
+ .../seq3-intake-v7-sealed-v2/policy_002.json       |  25378 +
+ .../seq3-intake-v7-sealed-v2/policy_003.json       |   7837 +
+ .../seq3-intake-v7-sealed-v2/result.json           |   3659 +
+ .../seq3-intake-v7-sealed-v2/screening.json        | 628059 ++++++++++++++++++
+ src/saferev/checkpoint_registry.py                 |     60 +
+ src/saferev/membership.py                          |     31 +-
+ src/saferev/pipeline_ui.py                         |    152 +
+ src/saferev/research_admission.py                  |    166 +
+ src/saferev/research_contract.py                   |    259 +
+ src/saferev/research_demo.py                       |    294 +
+ src/saferev/research_model.py                      |    182 +
+ src/saferev/research_store.py                      |    404 +
+ src/saferev/research_worker.py                     |    348 +
+ src/saferev/sealed_membership.py                   |    126 +
+ tests/test_checkpoint_registry.py                  |     36 +
+ tests/test_pipeline_ui.py                          |     49 +
+ tests/test_research_pipeline.py                    |    438 +
+ tests/test_sealed_membership.py                    |    132 +
+ 143 files changed, 765869 insertions(+), 1483 deletions(-)

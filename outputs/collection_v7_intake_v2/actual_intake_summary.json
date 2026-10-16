@@ -1,0 +1,13 @@
+{
+  "status": "MEMBERSHIP_COMMITTED_NO_SEMANTIC_ACCESS",
+  "all_attempts": 4,
+  "incoming_records": 2013,
+  "new_assignment_keys": 10,
+  "new_link_events": 12951,
+  "registry_sha256": "f2002133a3d680a4da65c37123fed7462209700014a937df51399990e3c980c6",
+  "next_metadata_index": {
+    "path": "outputs/membership_runs/seq3-intake-v7-sealed-v2/metadata_index.jsonl",
+    "sha256": "afab41148f6d57f003d4d96feba1ebacad00962a0052911f76cb207fdd4b4bef"
+  },
+  "eligible_real_pairs": 0
+}

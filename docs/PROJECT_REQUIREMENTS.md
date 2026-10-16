@@ -5,7 +5,10 @@ Project requirements and completion roadmap. Version 0.2, October 12, 2026
 
 This document defines the research system we intend to finish, what already exists,
 and the evidence required to demonstrate each remaining capability. It is for the
-project team and client. The current authorized work is **Step 1 only**. Requirements
+project team and client. The original October 9 authority was **Step 1 only**; the October 16 user decision
+authorizes integrated Steps 3–4 development, bounded local Ollama and guarded local
+research replay alongside the unfinished Step 2 benchmark. Later exclusions below
+are historical; original acceptance targets remain unchanged. Requirements
 assigned to Steps 2–4 describe future work and do not authorize starting it.
 
 The system should identify exactly which claims a new message supports changing,
@@ -373,19 +376,19 @@ flowchart LR
 **Step 2 — Dataset and benchmark.** Audit captures; implement capture-only monitoring;
 identify revisions; group/reserve fresh data before tuning; label separately; freeze
 manifests. Completion requires DATA-03 and no prohibited split overlap. Shortfalls
-must be reported, not replaced with invented chains or fixtures. Not currently authorized.
+must be reported, not replaced with invented chains or fixtures. Development authorized by the October 16 amendment; research-release prerequisites remain.
 
 **Step 3 — Integrated system.** Add persistent jobs, scoped initial claims, provider-neutral
 proposals, separate review, guarded atomic execution, ledger and health/inspection UI.
 Completion requires a four-source development walkthrough and negative tests for scope,
 stale/replayed state, gaps, malformed output, outages and restart. Continuous inference
-waits for the runtime choice. Not currently authorized.
+waits for the runtime choice. Development authorized by the October 16 amendment; research-release prerequisites remain.
 
 **Step 4 — Evaluation and delivery.** Resolve MODEL-01, validate continuous operation,
 freeze configurations, execute predeclared comparisons on reserved data, report every
 outcome/denominator, analyze failures and deliver DEL-02. Changes informed by evaluation
 need a separately versioned follow-up experiment. Completion requires reproducibility,
-not favorable scores. Not currently authorized.
+not favorable scores. Development authorized by the October 16 amendment; research-release prerequisites remain.
 
 ## Original deliverable traceability
 

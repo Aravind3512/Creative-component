@@ -37,7 +37,7 @@ After meaningful verification and each completed step/sub-step:
    artifacts before staging; arrange an explicitly documented lossless storage
    mechanism if GitHub rejects their size.
 
-The existing five-hour Step 2 continuation automation follows this policy. This is
+The existing hourly integrated-delivery continuation automation follows this policy. This is
 checkpointing during authorized work, not a separate file-watching/background job.
 No new tests are needed for instructions-only checkpoints. Global skills remain
 installed globally; project instructions link them rather than copying them here.

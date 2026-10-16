@@ -1,5 +1,25 @@
 # Project instructions
 
+## Active delivery authority — October 16, 2026
+
+The user approved integrated Steps 3–4 development alongside the unfinished Step 2
+benchmark, bounded local Ollama calls, and guarded execution into an isolated local
+research catalog. Build usable end-to-end increments; a research coverage blocker
+does not block unrelated software work. Reserved data stays sealed until the frozen
+method/input/reference prerequisites pass. Model output never grants execution.
+Remove account-usage polling and percentage stops; do not buy/reset credits or incur
+hosted inference charges. Existing continuation is hourly in this chat/check-out.
+Finite hashed collection campaigns need one explicit approval for exact endpoints,
+windows and aggregate bounds, not repeated approval of each in-budget capture.
+Do not deploy, use GitLab, change credentials/accounts, download models automatically,
+install a permanent service, or revise the submitted Week 6 report.
+This authority supersedes older Step-2-only, one-substep-per-run, five-hour cadence,
+quota-stop and Step-2-completion automation rules below and in historical records.
+Keep the original research targets and frozen evidence intact. Delete the existing
+continuation only at verified overall project closure and reproducible final handoff.
+Group verification/checkpoints by usable increment; preserve required full code/UI
+checks without rerunning unchanged tests for prose-only saves.
+
 Project: **Can Language Models Understand What an Update Actually Changes?**
 The existing Python package/internal prototype remains `saferev` / SafeRev. Do not
 rename imports or migrate saved artifacts merely to change the display title.
@@ -22,13 +42,15 @@ Use `$project-handoff-resume` when starting a fresh chat from these saved record
 verify the handoff against the workspace before planning the next authorized task.
 
 Step 1 is complete; its live tracker remains in `docs/PROJECT_WORKLOG.md`.
-The user authorized scheduled Step 2 continuation every five hours and Step 2.2 now.
-Use docs/STEP2_WORK_PROMPT.md and the Step 2 tracker in docs/PROJECT_WORKLOG.md;
-resume one earliest unverified sub-step per run and stop/delete the schedule at actual
-Step 2 closure. Step 1 is not restarted. Live capture requires a separate additive
-hashed card with explicit public streams/windows/resource bounds after prerequisites
-pass; development scheduling is not an always-on feed service. Do not start Steps 3–4,
-real-data claim execution or final runtime selection. Follow mode restrictions.
+The user authorized hourly integrated delivery continuation in this existing chat.
+Use docs/STEP2_WORK_PROMPT.md and the single live worklog; complete useful verified
+increments and continue across authorized dependencies. Step 2 coverage and reference
+prerequisites remain gates for benchmark release, not for unrelated Steps 3–4 work.
+Finite live campaigns require additive hashed cards with explicit public streams,
+windows and aggregate bounds approved once per campaign. Development scheduling is
+not an always-on feed service. Real execution is confined to guarded local research;
+final evaluation/runtime freezes still precede reserved access. Retire the automation
+only at verified overall project closure. Follow mode restrictions.
 Start meaningful Step 1 reports with `### **Step 1 · Sub-step 1.x — Title**`.
 Start Step 2 reports with `### **Step 2 · Sub-step 2.x — Title**`.
 

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+    <identifier>urn:oid:2.49.0.1.840.0.a6b51a541adb50ccb8f855a3a38cb41069fc4d8e.002.1</identifier>
+    <sender>w-nws.webmaster@noaa.gov</sender>
+    <sent>2026-10-16T17:49:00-05:00</sent>
+    <status>Actual</status>
+    <msgType>Update</msgType>
+    <source>211803 v2.3.0</source>
+    <scope>Public</scope>
+    <code>IPAWSv1.0</code>
+    <references>w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.713cc7f5fff7880b550d3649b82974cd2dadfef7.001.1,2026-10-16T02:25:00-05:00</references>
+    <info>
+        <language>en-US</language>
+        <category>Met</category>
+        <event>Wind Advisory</event>
+        <responseType>Execute</responseType>
+        <urgency>Expected</urgency>
+        <severity>Moderate</severity>
+        <certainty>Likely</certainty>
+        <eventCode>
+            <valueName>SAME</valueName>
+            <value>NWS</value>
+        </eventCode>
+        <eventCode>
+            <valueName>NationalWeatherService</valueName>
+            <value>WIY</value>
+        </eventCode>
+        <effective>2026-10-16T17:49:00-05:00</effective>
+        <onset>2026-10-16T17:49:00-05:00</onset>
+        <expires>2026-10-17T13:00:00-05:00</expires>
+        <senderName>NWS Brownsville TX</senderName>
+        <headline>Wind Advisory issued October 16 at 5:49PM CDT until October 17 at 1:00PM CDT by NWS Brownsville TX</headline>
+        <description>* WHAT...North winds 20 to 30 mph with gusts up to 45 mph.
+
+* WHERE...Coastal Kenedy, Coastal Willacy, Coastal Cameron,
+Kenedy Island, Willacy Island and Cameron Island Counties.
+
+* WHEN...Until 1 PM CDT Saturday.
+
+* IMPACTS...Gusty winds could blow around unsecured objects.
+Tree limbs could be blown down and a few power outages may
+result.
+</description>
+        <instruction>Use extra caution when driving, especially if operating a high
+profile vehicle. Secure outdoor objects.</instruction>
+        <web>http://www.weather.gov</web>
+        <parameter>
+            <valueName>AWIPSidentifier</valueName>
+            <value>NPWBRO</value>
+        </parameter>
+        <parameter>
+            <valueName>WMOidentifier</valueName>
+            <value>WWUS74 KBRO 162249</value>
+        </parameter>
+        <parameter>
+            <valueName>NWSheadline</valueName>
+            <value>WIND ADVISORY REMAINS IN EFFECT UNTIL 1 PM CDT SATURDAY</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>EAS</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>NWEM</value>
+        </parameter>
+        <parameter>
+            <valueName>VTEC</valueName>
+            <value>/O.CON.KBRO.WI.Y.0007.000000T0000Z-261017T1800Z/</value>
+        </parameter>
+        <parameter>
+            <valueName>eventEndingTime</valueName>
+            <value>2026-10-17T13:00:00-05:00</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>CMAS</value>
+        </parameter>
+        <parameter>
+            <valueName>expiredReferences</valueName>
+            <value>w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.a95fa10693968086b6e6f96d4da2cb7440513aea.001.1,2026-10-15T10:46:00-05:00</value>
+        </parameter>
+        <area>
+            <areaDesc>Coastal Kenedy; Coastal Willacy; Coastal Cameron; Kenedy Island; Willacy Island; Cameron Island</areaDesc>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048261</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048489</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048061</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ351</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ354</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ355</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ451</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ454</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ455</value>
+            </geocode>
+        </area>
+    </info>
+</alert>

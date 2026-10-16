@@ -128,3 +128,9 @@ NWS pending admission correction: [reason classification, protected failures and
 Actual NWS import: [execution, fixed-code blockers and audit](../outputs/nws_cohort_execution_v1/README.md).
 Structural sequences: [selector checks and actual one-edge projection](../outputs/sequence_paths_v1/README.md).
 Typed NWS pending context: [classification fix and verification](../outputs/nws_context_gap_fix_v1/README.md).
+
+
+Integrated delivery guide: [local workflow](INTEGRATED_WORKFLOW.md).
+Historical handoff archive: [October 16 base state](maintenance/STATE_HISTORY_2026-10-16.md)
+(byte-preserved dated history, not a live tracker). Current implementation/evidence:
+`outputs/integrated_delivery_v1/`; additive terminal-batch intake: `outputs/collection_v7_intake_v2/`.

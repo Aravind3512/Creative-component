@@ -1,0 +1,49 @@
+E501 Line too long (106 > 100)
+  --> outputs/collection_v7_intake_v2/post_audit.py:40:101
+   |
+38 |                 "result_sha256": args.result_sha256,
+39 |                 "card_sha256": audit.CARD_SHA,
+40 |                 "changes": "New transaction paths/sessions; corrected prior-index count logic unchanged; "
+   |                                                                                                     ^^^^^^
+41 |                 "snapshot after each access write. No reuse of the consumed earlier audit.",
+42 |             },
+   |
+
+SIM117 [*] Use a single `with` statement with multiple contexts instead of nested `with` statements
+  --> outputs/integrated_delivery_v1/runtime_preload_v1/preload.py:69:13
+   |
+67 |               signal.signal(signal.SIGALRM, expired)
+68 |               signal.setitimer(signal.ITIMER_REAL, 180)
+69 | /             with (OUT / "response.raw").open("xb") as response_file:
+70 | |                 with client.stream(
+71 | |                     "POST", "http://127.0.0.1:11434/api/generate", json=request, timeout=180
+72 | |                 ) as response:
+   | |______________________________^
+73 |                       for chunk in response_chunks(response, 100000):
+74 |                           response_file.write(chunk)
+   |
+help: Combine `with` statements
+   |
+68 |             signal.setitimer(signal.ITIMER_REAL, 180)
+   -             with (OUT / "response.raw").open("xb") as response_file:
+   -                 with client.stream(
+   -                     "POST", "http://127.0.0.1:11434/api/generate", json=request, timeout=180
+   -                 ) as response:
+   -                     for chunk in response_chunks(response, 100000):
+   -                         response_file.write(chunk)
+   -                         response_file.flush()
+   -                         os.fsync(response_file.fileno())
+   -                     response.raise_for_status()
+69 +             with (OUT / "response.raw").open("xb") as response_file, client.stream(
+70 +                 "POST", "http://127.0.0.1:11434/api/generate", json=request, timeout=180
+71 +             ) as response:
+72 +                 for chunk in response_chunks(response, 100000):
+73 +                     response_file.write(chunk)
+74 +                     response_file.flush()
+75 +                     os.fsync(response_file.fileno())
+76 +                 response.raise_for_status()
+77 |             payload = json.loads((OUT / "response.raw").read_bytes())
+   |
+
+Found 2 errors.
+[*] 1 fixable with the `--fix` option.

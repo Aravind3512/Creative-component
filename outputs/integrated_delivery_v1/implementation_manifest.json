@@ -1,0 +1,71 @@
+{
+  "status": "DEVELOPMENT_IMPLEMENTATION_NOT_FINAL_RESEARCH_FREEZE",
+  "implementation_sha256": "4b9160317b45e39123a4d46baedfb72ef791af33b3c55e7807ac10eae5105f81",
+  "files": {
+    "src/saferev/research_contract.py": {
+      "sha256": "73b72b894a6c6d78bedaf030b9b8fc6bc0f7ab5ee1a2187a8ae241c25992f557",
+      "bytes": 10566
+    },
+    "src/saferev/research_store.py": {
+      "sha256": "5c0f213528ce7e8323dc45f454970ccaf3e2632dc88c7bfd96a01878c8b69fca",
+      "bytes": 16171
+    },
+    "src/saferev/research_model.py": {
+      "sha256": "4f63239a02e74815a5c5e0f5c4cf50c5418dbccec5a68e5d105b5cac4ec41f3a",
+      "bytes": 7659
+    },
+    "src/saferev/research_worker.py": {
+      "sha256": "b4facb483eef8be38bd0bd6b6a7c69fc9aae7f323545e0840535f0bbd920be62",
+      "bytes": 13680
+    },
+    "src/saferev/research_demo.py": {
+      "sha256": "dd4d1b113f7ee846993238209d8cf6d819ff1f105f347cc35cd30c906cc3b341",
+      "bytes": 10979
+    },
+    "src/saferev/research_admission.py": {
+      "sha256": "af36d998aa6e045c9952ad7d0c16c1f3879a9f93c4821e20b5aeb62ab4e07f47",
+      "bytes": 7212
+    },
+    "src/saferev/pipeline_ui.py": {
+      "sha256": "643183238e51e7f7d3fa03c4be39bb00e0717563a39c0266af0cfdc8ffb6187c",
+      "bytes": 6096
+    },
+    "src/saferev/sealed_membership.py": {
+      "sha256": "d42fd943d9e2f045d820358897de2d4444c547e16927495f8def332e2e8ac655",
+      "bytes": 5543
+    },
+    "src/saferev/checkpoint_registry.py": {
+      "sha256": "b1f6f0c3b3759cba357168a01020e7e2467daedca96b17ffeebcc7ef2b328754",
+      "bytes": 1654
+    }
+  },
+  "model_config": {
+    "provider": "ollama-local",
+    "model": "qwen3:4b",
+    "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "temperature": 0,
+    "num_ctx": 16384,
+    "num_predict": 4096,
+    "timeout_seconds": 90,
+    "max_input_characters": 40000,
+    "retries": 0
+  },
+  "real_data_semantic_evaluation": false,
+  "reference_production": false,
+  "checks": {
+    "full_pytest": "875 passed in 48.31s",
+    "ruff": "PASS no-cache",
+    "mypy": "PASS strict 69 source files",
+    "ui": "2 AppTest scenarios passed",
+    "frozen_pilot": "PASS"
+  },
+  "walkthrough": "outputs/integrated_delivery_v1/walkthrough_explicit_scope/walkthrough.json",
+  "local_pilot": "FAILED retained: ReadTimeout while model loading",
+  "real_development_admission": "DENIED before source delivery; shared protected envelope",
+  "future_gates": [
+    "safe source-bound real development views and ancestry/target mappings",
+    "runtime capacity/performance verification and method/input freeze",
+    "all four-source benchmark coverage and isolated silver references",
+    "final evaluation/report/reproducible handoff"
+  ]
+}

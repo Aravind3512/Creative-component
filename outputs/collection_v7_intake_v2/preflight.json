@@ -1,0 +1,15 @@
+{
+  "started_at": "2026-10-16T22:45:11.834586+00:00",
+  "card_sha256": "1c71af533024e85153da92314da660436f02067d9b1084d2beb0e8d771eab2ba",
+  "seal_sha256": "ff7cfc2cb0f8cda17e545b900cfb8402e1f8c24163af6a519a910fd7a057d9b6",
+  "prior_registry_sha256": "dfce9d230c4eaa21df2f919ecc5a770ec94528c8979cc23107ec28496d482b56",
+  "prior_registry_bytes": 177401477,
+  "network_requests": 0,
+  "model_calls": 0,
+  "source_semantic_access": false,
+  "controller_dependencies": {
+    "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/collection_v7_intake_v2/run_intake.py": "801794608d92e6b51f24f057177761378706ea0dd5c2fd2b7de2f0d105121d8d",
+    "src/saferev/checkpoint_registry.py": "b1f6f0c3b3759cba357168a01020e7e2467daedca96b17ffeebcc7ef2b328754",
+    "src/saferev/sealed_membership.py": "d42fd943d9e2f045d820358897de2d4444c547e16927495f8def332e2e8ac655"
+  }
+}

@@ -553,3 +553,23 @@ sets compare with lossless ordering; missing/invalid/unknown/description-only ro
 remain unassessed. Context/inventory and prior/intended hash are retained, with no
 mutations, semantics, source authentication or real execution. Existing modules are
 unchanged. Evidence/schema/examples/checks: outputs/authored_geography_v1/.
+
+
+## Integrated research workflow — October 16 amendment
+
+Current software now includes the persistent scoped research pipeline and a fifth
+Streamlit Pipeline tab. See ../INTEGRATED_WORKFLOW.md for current commands, contracts,
+resource/failure limits and development/benchmark boundaries. ResearchStore atomically
+commits catalog CAS, job status and immutable before/after ledger; raw model chunks
+are committed before parsing. A project-wide process lock limits research model calls
+to one. Worker CLI requires explicit job/runtime bounds and never installs a service.
+ResearchPermit is external to model output. Guarded replay uses ScopedClaim directly;
+legacy state.py behavior and old freezes remain.
+
+Registered WZDx development delivery rechecks the complete index and protected raw
+envelopes, returning inspection-only packets until real ancestry/target mappings pass.
+Actual shared-envelope admission was denied before source opening. Membership v2
+uses a separately pinned terminal-batch seal; v1 retains its end-window check.
+CheckpointRegistry snapshots membership/access writes outside inherited locks.
+Model pipeline verification is authored/deterministic so far; the actual qwen3:4b
+pilot timed out during cold loading, with its failure preserved.

@@ -11,12 +11,18 @@ older counts without erasing them.
 Current migration status: private GitHub checkpoint persistence is authorized and
 verified; follow docs/maintenance/GITHUB_SYNC.md. Step1 remains complete.
 
-Current SEQ3 request: continue Step2. Steps2.1–2.4 have their documented historical
+Current authority (October 16): integrated Steps 3–4 development and isolated guarded
+research replay alongside Step 2; hourly continuation, no account usage polling or
+percentage stops. Original benchmark targets and protected splits remain unchanged.
+The next software milestone is a persistent end-to-end research pipeline.
+
+Previous SEQ3 request: continue Step2. Steps2.1–2.4 have their documented historical
 gate evidence; the October14 registry concurrency defect now has a verified working
 correction. The compression defects have a verified v2 current-path correction; frozen legacy
 network APIs remain restricted to historical reproduction.
 Five four-root intake transactions and one conservative NWS body import are retained.
-A sixth four-root observation (approved v7) is byte-verified and sealed, not yet intaken.
+The sixth observation (approved v7) is now intaken through a separately pinned sealed-v2
+transaction and independently audited:27,397current versions/afab4114; no new pair credit.
 The fifth capture and its closed-window intake passed separate byte and metadata
 audits; current five-observation WZDx coverage is 4 eligible pairs / 2 development
 groups / 2 reserved groups / 0 qualifying sequences, with 67 quarantined local pairs.
@@ -34,9 +40,9 @@ in progress; allsource targets, global equivalence and reference gates remain op
 ## Step 2 live tracker
 
 This extends the same project-wide tracker; it does not replace the verified Step 1
-history or restart the deleted automation. The user now authorizes Step 2 scheduled
-continuation every five hours and Step 2.2 work immediately. Work proceeds one bounded unit at a time; October15 approval permits successive
-verified/checkpointed Step2 units within actual usage limits. Any live capture still
+history or restart the deleted automation. The historical October 13 scope authorized Step 2 and Step 2.2 immediately.
+October 16 integrated delivery authority above now governs continuation. Work proceeds one bounded unit at a time; October15 approval permits successive
+verified/checkpointed Step2 units without account-usage percentage stops. Any live capture still
 requires explicit approval of an additive hashed card/window/resource bounds.
 
 | Sub-step | Deliverable | Status | Acceptance evidence |
@@ -45,9 +51,9 @@ requires explicit approval of an additive hashed card/window/resource bounds.
 | 2.2 | Pin collection/capture/split contracts and implement offline-tested capture-only boundary | verified; v2 compression correction verified | October 13 closure below: disabled hashed card/schema/manifest and separate worker, 20 focused checks, 300 full combined tests, Ruff/strict Mypy 29 files, exact frozen reproduction, preservation and active schedule parity. No live capture or split assignment. |
 | 2.3 | Source-aware decoding and policy-eligible revision candidates | verified | October 13 offline policy gate closure: ten modules/190 focused boundaries, full 490 tests, Ruff/Mypy 40 files, official schema/package verification and preserved freezes. Real quotas/reservation/semantic truth not inferred; live context gaps retained. |
 | 2.4 | Conservative grouping, exposure registry and fresh reservation | verified | October 14 actual first intake gate: four bounded captures, complete metadata/exposure screening, 40 assignments/24 reserved WZDx candidate components, zero prohibited overlap or semantic delivery; shared-parent denial passes. outputs/step2_4_closure_v1/. Quota contributions remain zero; source exclusions retained. October14 registry race correction: outputs/registry_race_fix_v1/, three regressions/full621 tests; original single-writer evidence retained. |
-| 2.5 | Bounded live collection toward per-source targets | in progress | Fifth intake/post-audit and current coverage PASS: 25,384 index 505abab2, 39 proofs, 0 prohibited merges. Five-observation WZDx 71 local changed pairs → 4 eligible pairs/2 dev/2 reserved/0 sequences; 67 quarantined pairs in24components: all67plausible mirrors,5alsoidentity/clock flags; fixed-code metadata only, no identity resolution. Whole count supersedes historical 3-pair count. Only WZDx has source-ready registered records (5,319); NWS/IPAWS/GTFS none. Latest 580 NWS body stubs/100 IPAWS context gaps/126 GTFS version-static gaps retained. Full821 tests/static checks pass; authored input/INACTION/identity interfaces plus synthetic JSON presence reader verified, full method/reference freeze incomplete. Typed derivation/correspondence design retained; container-shape and authored geography-identifier subset verified; affected scope/time/value/target mapping pending. All v5 cycles expired unexecuted. Human approved v7; its one capture/byte audit passed and is consumed. Closed-window intake waits until October17 15:20UTC plus fresh usage/current-index checks. |
+| 2.5 | Bounded live collection toward per-source targets | in progress | Fifth intake/post-audit and current coverage PASS: 25,384 index 505abab2, 39 proofs, 0 prohibited merges. Five-observation WZDx 71 local changed pairs → 4 eligible pairs/2 dev/2 reserved/0 sequences; 67 quarantined pairs in24components: all67plausible mirrors,5alsoidentity/clock flags; fixed-code metadata only, no identity resolution. Whole count supersedes historical 3-pair count. Only WZDx has source-ready registered records (5,319); NWS/IPAWS/GTFS none. Latest 580 NWS body stubs/100 IPAWS context gaps/126 GTFS version-static gaps retained. Full821 tests/static checks pass; authored input/INACTION/identity interfaces plus synthetic JSON presence reader verified, full method/reference freeze incomplete. Typed derivation/correspondence design retained; container-shape and authored geography-identifier subset verified; affected scope/time/value/target mapping pending. All v5 cycles expired unexecuted. Human approved v7; its one capture/byte audit passed and is consumed. Additive sealed-v2 intake completed early:2,013new versions;27,397current index afab4114;37proofs verified, zero prohibited merges. Six-observation coverage not yet rebound. |
 | 2.6 | Blinded silver references | pending | Two separate source-only passes, retained disagreements/failures, eligible references/exclusions and reserved-access prerequisite freeze; unresolved cross-stage dependencies block advancement. |
-| 2.7 | Freeze benchmark release and independently close Step 2 | pending | All four coverage targets, immutable manifests/labels/exposure accounting, reproduction, independent closure evidence and completed automation deletion. |
+| 2.7 | Freeze benchmark release and independently close Step 2 | pending | All four coverage targets, immutable manifests/labels/exposure accounting, reproduction, independent closure evidence. Automation continues through overall project closure. |
 
 ## Historical Step 1 authorization and tracker
 
@@ -4902,3 +4908,85 @@ service/schedule or reset-credit consumption. Preserve exact evidence and failur
 Final preservation usage: **8% five-hour / 65% weekly USED**. Weekly ceiling reached;
 substantive work stopped. Finish only the authorized GitHub persistence, then let
 future scheduled wakes recheck actual limits. No active waiting or reset credits.
+
+
+### **Step 2 · Sub-step 2.5 — Integrated delivery implementation, October 16**
+
+User approved the full acceleration plan: integrated Steps 3–4 beside the unfinished
+benchmark; bounded existing local Ollama; guarded local research execution; campaign
+approvals; hourly same-chat continuation; no account usage polling/percentage stops.
+Updated AGENTS, requirements authority, decisions and exact saved automation prompt.
+Actual automation update/readback confirms ACTIVE hourly with unchanged chat/id.
+Prior stage exclusions/quota rules remain historical, not active constraints.
+
+Implemented persistent scoped pipeline/contracts, SQLite jobs/raw attempts/artifacts/
+atomic state-history, provider-neutral bounded local inference, five comparison paths,
+foreground worker/recovery and Streamlit Pipeline queue/run/stop/refresh/history.
+Files: src/saferev/research_{contract,store,model,worker,demo,admission}.py,
+pipeline_ui.py, checkpoint_registry.py, sealed_membership.py; app.py and membership.py.
+Guide: docs/INTEGRATED_WORKFLOW.md. Kept legacy/frozen executor/model/capture paths.
+
+Twenty authored source-family/method combinations are executable. Direct/structured
+apply eight bounded authored updates; metadata defers; preserve-all is INACTION;
+replace-all is an isolated comparison. These are software checks, not real benchmark
+coverage or reference accuracy. Original walkthrough/code is retained; explicit-source
+scope mapping is demonstrated separately. Actual local qwen3:4b inventory verified
+(digest359d7dd4); one source-bearing authored pilot timed out at extraction while
+loading. Its request, raw-unobserved status and failure are preserved; no repair or
+resample. Server log confirms client cancellation before model loading finished.
+
+The registered development loader's actual eligible development-pair admission was
+DENIED before source opening because its raw envelope is shared with protected
+records. Both access writes were exactly snapshotted. This remains a safe-view/mapping
+dependency, not permission to weaken isolation. No new real model calls or claim changes.
+
+Verification: final full875passed48.31s, focused50passed6.87s, seal/membership19passed4.68s,
+UI AppTest2passed6.09s, Ruffno-cache/strictMypy69files/frozenpilotpreflight PASS. Initial
+full869pass/2fail50.05s retained: mocks collided with the actual inference lock; test
+locks are now isolated, and overlapping real requests are separately rejected.
+
+Membership v2 separately pins a complete terminal batch so the authorization horizon
+need not delay intake; v1 retains its closed-window rule. Initial real seal preflight
+found approved-file versus canonical-worker JSON whitespace; original failure retained,
+correct binding and regression pass. Approved/consumed v7 is now intaking once through
+this additive v2 path, no new network/model calls. Do not restart while active.
+
+Canonical state is now compact; preserved its prior1,432-line version byte-for-byte
+from base eb07b399 in docs/maintenance/STATE_HISTORY_2026-10-16.md, with navigation.
+This avoids repeatedly loading dated scope/quota instructions on every hourly wake.
+No duplicate tracker; all historical worklog/evidence remains.
+
+Next immediate action: finish and separately verify the active v7 intake, save all exact
+registry snapshots, diagnose cold startup with a bounded empty-prompt preload and
+checkpoint software plus actual data status. Then continue independent real-view/
+ancestry/target/runtime prerequisites. Full Step2 and final research delivery remain
+incomplete; no final benchmark/method/reference/runtime freeze or accuracy claim.
+
+
+### **Step 2 · Sub-step 2.5 — Early v7 intake independently verified, October 16**
+
+The additive sealed-v2 intake completed before the wider authorization horizon closed:
+2,013 incoming records/12,951 links/10 assignments; current index27,397/afab4114.
+Separate corrected post-audit verifies37proof files, prior25,384+2,013 cardinality,
+all source/event/index/component counters, zero prohibited merge components. Current
+components3,339quarantined/277development/24reserved; WZDx6,459source-ready records,
+other families still zero. This removes the unnecessary wait until October17 10:20am
+Chicago. No public requests, semantic inspection, model calls or pair credit in intake.
+Capture, intake and new post-audit are all consumed; preserve old cards and failures.
+Every membership/access write was exactly snapshotted, including precommit and audit
+logs. The last verified4/2/2/0 coverage belongs to the prior five-observation index;
+no sixth-observation pair/sequence count is inferred.
+
+Actual20s empty-request preload succeeded, followed by a NEW explicit-source-scope
+authored local case under unchanged pinned model/settings. It too timed out during
+extraction, no output body observed. Both original failures remain; no repair/resample
+or semantic success claim. Current runtime requires capacity/compact-schema work, not
+more unchanged attempts. Full875tests/Ruff/Mypy69files/UI and frozenpilot PASS; artifacts
+include an initial auxiliary Mypy failure from dynamic module attributes/import roots,
+then the typed inspected interface and corrected source-path check. Executed auditor
+source bytes/pin are retained separately; the actual audit was not repeated.
+
+Next immediate step: verify exact latest snapshot, save coherent GitHub checkpoint,
+then improve the provider-native compact output/host-binding interface and real-data
+safe-view/target prerequisites. Do not resume micro-increments or repeat unchanged
+collection/model failures. Step2/full research release remain incomplete.

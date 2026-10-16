@@ -8,6 +8,7 @@ from typing import cast
 import streamlit as st
 
 from saferev.ollama_client import DEFAULT_MODEL, OllamaClientError, analyze_alert, available_models
+from saferev.pipeline_ui import render_pipeline
 from saferev.research_ui import render_research
 from saferev.schemas import AnalysisRecord, NormalizedMessage
 from saferev.sources import SOURCES, SourceBatch, SourceError, SourceSpec, fetch_source
@@ -350,8 +351,8 @@ def main() -> None:
     workspace = initialize()
     render_sidebar(workspace)
     render_overview(workspace)
-    alerts, connections, history, research = st.tabs(
-        ["Alert workspace", "API connections", "Analysis history", "Revision research"]
+    alerts, connections, history, research, pipeline = st.tabs(
+        ["Alert workspace", "API connections", "Analysis history", "Revision research", "Pipeline"]
     )
     for error in workspace.errors.values():
         st.error(error)
@@ -364,6 +365,8 @@ def main() -> None:
     with research:
         messages = [message for batch in workspace.batches.values() for message in batch.messages]
         render_research(messages)
+    with pipeline:
+        render_pipeline()
 
 
 if __name__ == "__main__":

@@ -245,3 +245,14 @@ derivation, source authenticity or clean role isolation. It is not a completed
 method freeze. Revalidate model instances directly under revalidate_instances=always
 at this boundary: dumping first can silently discard unknown unchecked-copy extras.
 Retain the draft finding/regressions; do not retroactively call the draft validated.
+
+
+## October 16 — Integrated delivery authority
+
+User approved software-first delivery with benchmark work alongside, bounded existing
+local Ollama/qwen3:4b, guarded isolated research replay, finite campaign approvals,
+hourly existing-chat continuation, and removal of account usage checks/percentage stops.
+Research quotas/freezes/isolation remain; execution permission stays outside model
+output. No downloads, hosted charges, deployment, GitLab or Week 6 report changes.
+Software usability and research readiness are separate gates; overall project closure
+ends the existing automation. This supersedes earlier stage and quota-stop policies.

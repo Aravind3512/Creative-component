@@ -1,0 +1,8 @@
+{
+  "status": "PREFLIGHT_FAILED_NO_MEMBERSHIP_MUTATION",
+  "error": "Seal is not bound to a single-use four-request guard configuration",
+  "cause": "Initial seal compared approved JSON file bytes to CaptureWorker's canonical JSON encoding. The approved config has different whitespace; both must be independently pinned and structurally bound.",
+  "resolution": "Validate original approved file pin, parse CaptureConfig and bind canonical worker bytes, matching the existing byte auditor. Added a regression for this distinction.",
+  "network_requests": 0,
+  "model_calls": 0
+}

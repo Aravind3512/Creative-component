@@ -1,0 +1,8 @@
+{
+  "parent_path": "outputs/collection_v6_execution_v1/post_intake_audit_v2/audit_intake.py",
+  "parent_sha256": "c8bbd5fd06029e748f16960fa304289cc0290f71554ac5ca70969f399cb74f0b",
+  "wrapper_sha256": "a634d56b51bd18e1d37622c90e21987fce491d258283531c63be900c8410d370",
+  "result_sha256": "355636b2ec308d6fe659b87061ef9884a113a964edf34659f4980fbfa80a9ae8",
+  "card_sha256": "1c71af533024e85153da92314da660436f02067d9b1084d2beb0e8d771eab2ba",
+  "changes": "New transaction paths/sessions; corrected prior-index count logic unchanged; snapshot after each access write. No reuse of the consumed earlier audit."
+}
