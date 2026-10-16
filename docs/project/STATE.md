@@ -168,8 +168,16 @@ Evidence/schema/authored packet: `outputs/scoped_packet_prerequisite_v1/`. Focus
 Ruff no-cache, strict Mypy 55 files, frozen pilot/saved reproduction passed. Retained
 draft trust-boundary finding and two regressions (model_dump discarded unchecked
 extra fields; direct recursive instance validation now rejects them). Coordinator
-review only. Next narrow unit: authored preserve-all INACTION boundary. Full method
-freeze and Step 2.6 prerequisites are still incomplete.
+review only. Authored preserve-all boundary is now implemented in
+`src/saferev/authored_preserve_all.py`, with synthetic result/checks in
+`outputs/authored_preserve_all_v1/`. It preserves full prior snapshots/inventory,
+emits INACTION with no semantic decision, and reports NOT_EXECUTED and unverified
+isolation. Inactive, header-only Cancel and empty/unknown cases pass. Focused 114
+method/packet/contract tests and full 739 tests including count regressions pass;
+Ruff no-cache and strict Mypy 56 source files pass. No existing frozen code was
+changed. This is only an authored intention boundary; the other four methods,
+real extraction/target mapping, runtime/role/delivery manifests and full method
+freeze remain incomplete. Next live task remains the v6 intake after 07:25 UTC.
 
 ## Verified v4 capture — intake execution below this active status
 

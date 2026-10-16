@@ -4407,3 +4407,34 @@ Next narrow offline unit: implement/review the authored preserve-all INACTION
 method boundary without turning inaction into semantic PRESERVE. The v6 intake
 remains separately authorized only after 07:25 UTC / 02:25 Chicago, following a
 fresh actual usage/current-index/store/dependency/concurrency check.
+
+### October 16, 2026 — Narrow offline prerequisite: preserve-all intention boundary
+
+Completed the next bounded unit under the explicit narrow offline approval after
+the packet prerequisite checkpoint fa3563c was pushed and remote/tree verified.
+Added src/saferev/authored_preserve_all.py and tests/test_authored_preserve_all.py.
+The method validates externally pinned fixture bytes and transform/method file
+hashes, then returns immutable hashed INACTION intention bytes preserving every
+prior scoped claim/inventory flag and exact intended/prior state hash. It produces
+no semantic decision, no actual execution and no claim of isolated delivery.
+Header-only Cancel creates no all-clear/retraction; inactive history and unknown/
+partial/empty inventories are retained. No real/reserved data, labels, inference,
+source extraction, registry write, claim execution or runtime choice.
+
+Saved synthetic AUTHORED_INACTION.json and exact input/source/test/result/approval
+pins plus limitations in outputs/authored_preserve_all_v1/. Initial seven baseline
+tests/full 735 pass retained; added four boundary scenarios for inactive state,
+header-only cancellation and complete/unknown empty inventories. Final 114 focused
+method/packet/claim-contract tests pass in 0.38s; full 739 tests including prior
+count regressions pass in 17.33s. Whole-repository Ruff no-cache and strict Mypy 56
+source files pass. Existing production/frozen modules unchanged; prior exact
+frozen pilot/packet/replay/CAP checks remain valid. No UI changes. Coordinator
+review only; no independent semantic or release closure claim.
+
+Updated architecture/state; registry/current 23,550 index unchanged by this unit.
+Actual usage at checks: 42% five-hour / 53% weekly. This is an authored intention
+interface, not a complete five-method comparison or method freeze. Other methods,
+real scoped extraction/target mapping, runtime/role delivery manifests, all four
+source targets/context/equivalence and two reference passes remain open. Next
+live task is v6 intake after 07:25 UTC / 02:25 Chicago with fresh usage, current
+index/dependency/store/concurrency checks and a separately pinned actual result.

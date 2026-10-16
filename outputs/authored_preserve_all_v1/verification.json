@@ -1,0 +1,23 @@
+{
+  "status": "PASS_AUTHORED_PRESERVE_ALL_INTENTION_ONLY_NOT_APPLIED_OR_SEMANTIC_SUCCESS",
+  "verified_at_utc": "2026-10-16T07:15:00.983544+00:00",
+  "method_sha256": "20eccd4f821b9c183f763e6a986a73b29c4ea33cd2b859983860bc83dea10642",
+  "test_sha256": "280d58ea57d6732a7283d5edfe7ec7c500f5c0f02f938d954d556cf2d6c99846",
+  "input_packet_sha256": "9b1db247d3159eb31827b067588951114f52bcd01ed524d63dfe8bb0954fdf05",
+  "input_transform_sha256": "91e3636beda3087f5940b39a133be8b67ebe80019e64088c9b9ae85c8469cf2d",
+  "result_sha256": "338cda7cd3008a262ef640ab1e7f694da5a46cab73238a4bf6462f5007445bfa",
+  "prior_state_sha256": "3bd7bb6551e3793f3e6b43d7b881cc36c59ab095b220d3d8bf57d7340d6ff2ca",
+  "authorization": {
+    "path": "outputs/scoped_packet_prerequisite_v1/authorization.json",
+    "sha256": "ec9618f73ec08f1263016701032a3f56c42ef65401870a5c7bb43121f4d5d886"
+  },
+  "focused_packet_method_contract_tests": "114 passed in 0.38s",
+  "full_suite_plus_count_regressions": "739 passed in 17.33s",
+  "ruff_no_cache": "PASS whole repository",
+  "strict_mypy": "56 source files PASS",
+  "checks": "INACTION/no semantic judgment/no applied result; full scoped active/inactive snapshots and partial/unknown/empty inventories preserved; header-only Cancel makes no retraction/all-clear; all external pins checked; modified input fails without repair.",
+  "frozen_dependencies": "Prior exact frozen pilot/packet/replay/CAP checks remain current; no existing production/frozen module was modified by this new method.",
+  "registry_source_reference_model_claim_calls": 0,
+  "review": "Coordinator reviewed pure fixture intention boundary and focused/full tests. No independent reviewer, human gold, semantic accuracy or real benchmark result.",
+  "remaining": "Real scoped extraction/target mapping, other four methods/adapters, all method/runtime/config/delivery freezes, source coverage/context/equivalence, two reference passes and independent Step2 closure remain incomplete."
+}

@@ -507,3 +507,10 @@ execution_authorized=false are accepted. No real source loader, extraction, mode
 delivery/inference, registry write, application replay or runtime selection exists
 on this path. Source transform file pin is not a complete dependency/runtime freeze.
 Authored schema/example and actual tests/limits: outputs/scoped_packet_prerequisite_v1/.
+
+`authored_preserve_all.py::preserve_all_authored` accepts only externally pinned
+authored packet bytes and transform/method code pins. It returns immutable hashed
+INACTION intention bytes, full prior claims/inventory and unchanged intended-state
+hash; no semantic PRESERVE judgment, mutation, inference or applied-state result.
+It is a narrow fixture prerequisite, not the five-method benchmark implementation.
+Evidence: outputs/authored_preserve_all_v1/.
