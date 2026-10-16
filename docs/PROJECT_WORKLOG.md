@@ -2,7 +2,7 @@
 
 Project status and worklog. Existing internal prototype/package name: SafeRev.
 
-Last reviewed: **October 15, 2026 (America/Chicago)**. This is the running explanation of
+Last reviewed: **October 16, 2026 (America/Chicago)**. This is the running explanation of
 what was changed, why, what was verified, and what should happen next. Update it after
 every meaningful project task using [STEP2_WORK_PROMPT.md](STEP2_WORK_PROMPT.md).
 Historical entries describe the evidence available at that time; newer audits supersede
@@ -4260,3 +4260,50 @@ Next immediate action: an existing wake or human resume during cycle 2's October
 fresh usage/time/hash/store/concurrency checks. Cycle 3 remains 13:30–14:00 UTC.
 Skip any missed window without renewal. All source/context/mirror/reference gaps
 remain; Step 2.5 stays in progress and the automation remains active.
+
+### October 16, 2026 — Step 2.5: approved new finite capture and closure assessment
+
+Human requested continuation through Step 2 completion. Actual startup 06:38 UTC:
+clean main 3ae18e2; usage 2% five-hour / 47% weekly. Goal: prepare one newly approved
+collection unit and expose the complete acceptance path rather than equate record
+counts or passing tests with the benchmark release.
+
+Created immutable disabled proposal outputs/collection_proposal_v6/ for October 16
+06:55–07:25 UTC / 01:55–02:25 Chicago. Human explicitly answered "Approve this single
+bounded capture". Saved additive enabled config, manifest, guard card and exact
+approval receipt in outputs/collection_approved_v6/. Approved guard SHA
+d7e8c7e6eeea7c38005628e8c1f4ec1786612e94e3d176c7c755508b2a520366. Same four public
+roots; max 4 GETs / 120s / 20 MB per response / 80 MB aggregate transport and decoded
+caps separately. No retries, redirects, followups, ZIP downloads or model calls.
+No other approval is renewed: v5 cycle 1 remains expired, cycles 2–3 unchanged.
+
+Prepared outputs/collection_v6_execution_v1/verify_capture.py from the verified v4
+byte auditor with exactly five constant substitutions. Checks: focused 44 tests
+2.40s; full 696 tests including count regressions 17.79s; Ruff no-cache; strict Mypy
+55 files; frozen pilot and exact in-memory source-only development packet, saved
+decision replay and legacy CAP audit reproduction passed. Actual execution files
+and raw store are absent at preparation. Initial draft strict Python-mode datetime
+validation failed before card creation: retained diagnostic and used JSON validation.
+An assumed parent session literal also failed before auditor creation; retained that
+diagnostic, preserved already-saved approved cards and resumed exact derivation.
+No failed attempt was replaced; no live request or registry write occurred.
+
+Saved outputs/step2_closure_assessment_v1/ with hash-pinned coordinator assessment,
+coverage/acceptance table and a concrete reference prerequisite scope decision.
+Reviewed frozen protocol and exact current source paths after graph/coverage lookup
+(generation October 15 05:20 UTC, best effort; no recorded issue for cited paths).
+No sealed source inventory, reference answer or fresh source semantics was opened.
+WZDx remains 3 eligible pairs / 2 development groups / 1 reserved group / 0 sequences;
+all other source/context/mirror/coverage/reference gates remain open.
+
+The frozen reference procedure requires method/input-transform freeze and resolved
+section 7 manifest before reserved semantic inspection. The recorded scope excludes
+Steps 3–4; asked a specific narrow offline prerequisite extension asynchronously,
+with proposed boundary in REFERENCE_DEPENDENCY_DECISION.md. That decision is pending;
+no dependent implementation, runtime choice, model call or real claim execution.
+
+Next immediate action: save this preparation, then execute v6 once inside its exact
+window after fresh actual usage/time/code/material/store/concurrency checks. Preserve
+raw/failed evidence, run the byte auditor, snapshot and checkpoint. After the window
+closes at 07:25 UTC, separately pin then-current-index intake and use the corrected
+pinned-prior-count post-auditor. Step 2.5 and Step 2 remain incomplete.

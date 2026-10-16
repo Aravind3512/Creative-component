@@ -1,0 +1,27 @@
+{
+  "status": "APPROVED_BYTE_AUDITOR_PREPARED_NO_CAPTURE",
+  "approval_receipt": {
+    "path": "outputs/collection_approved_v6/approval_receipt.json",
+    "sha256": "1e4ef897e03fe0cae6f8284e6411219e7c6ca4bd8e96e5044d787494e7954faf"
+  },
+  "approved_card": {
+    "path": "outputs/collection_approved_v6/guard_card_approved.json",
+    "sha256": "d7e8c7e6eeea7c38005628e8c1f4ec1786612e94e3d176c7c755508b2a520366"
+  },
+  "parent_auditor": {
+    "path": "outputs/collection_v4_execution_v1/verify_capture.py",
+    "sha256": "6606298498ddc2f61366f74eab3099931cca0b0c976e20911ef4ba2fdd3facf9"
+  },
+  "audit_script": {
+    "path": "outputs/collection_v6_execution_v1/verify_capture.py",
+    "sha256": "b2b9ddf0aa8e593f463afafb453b5145a47ee3551d636707ddc19f3ea2bf1823"
+  },
+  "parameter_only_derivation": [
+    "OUT = Path(\"outputs/collection_v4_execution_v1\")",
+    "STORE = Path(\"data/collection_v2/seq3-intake-proposed-20261015T173000Z\")",
+    "CARD = Path(\"outputs/collection_approved_v4/guard_card_approved.json\")",
+    "CARD_SHA = \"75ffa9742daad6d8c240ed20246c9a0a6b0ae052286c662b6267608249bfd36a\"",
+    "SESSION = \"current-chat-approved-fourth-capture-byte-audit-20261015-v1\""
+  ],
+  "actual_preflight_baseline_audit_not_started": true
+}

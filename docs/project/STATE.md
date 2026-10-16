@@ -116,6 +116,38 @@ Step 2.5, all-source targets and reference prerequisites remain incomplete; Step
 and separately bind closed-window intake to the then-current index/dependencies,
 using the corrected pinned-prior-count verifier. Preserve all earlier failures.
 
+## Human-directed continuation and approved v6 capture — October 16
+
+The human requested continued work through Step 2 completion and explicitly approved
+one new bounded capture: **October 16 06:55–07:25 UTC / 01:55–02:25 Chicago**.
+Original disabled proposal `outputs/collection_proposal_v6/` is preserved. Additive
+approval receipt/config/manifest/card: `outputs/collection_approved_v6/`. Approved
+GuardCard SHA `d7e8c7e6eeea7c38005628e8c1f4ec1786612e94e3d176c7c755508b2a520366`.
+Same four public roots; four GETs maximum, 120 seconds, 20 MB per response and
+80 MB aggregate transport/decoded caps separately; no retries, redirects, followups,
+ZIP downloads or model calls. V5 cycle 1 stays expired; cycles 2–3 keep their windows.
+
+`outputs/collection_v6_execution_v1/` contains a byte auditor derived from the
+verified v4 parent by exactly five parameter substitutions. Checks: 44 focused
+tests in 2.40s, full 696 tests in 17.79s, Ruff no-cache, strict Mypy 55 files, frozen
+pilot and exact in-memory legacy packet/replay/CAP reproductions passed. Retained
+draft JSON-mode/session-literal diagnostics; no source/protocol changes. No actual
+preflight/baseline/audit or raw store exists at preparation. Do not reuse old baselines.
+
+Next immediate live unit is this v6 capture once inside its approved window after
+fresh actual usage, time, pins, concurrency and absent-store checks. Preserve all
+results, byte audit and registry snapshot, then checkpoint. Separate intake only
+after 07:25 UTC, using the then-current complete index and corrected count verifier.
+
+Closure assessment: `outputs/step2_closure_assessment_v1/` pins reviewed evidence.
+Step 2 remains incomplete. More snapshots cannot alone close source context, mirror
+identity, all-source coverage or reference gates. Frozen protocol sections 1/3/4/7
+require method/input-transform freeze and a resolved run manifest before reserved
+reference inspection; current later-stage exclusions remain binding. A specific
+narrow offline prerequisite extension was asked asynchronously and is **pending**.
+No such implementation or reserved reference work has started; no runtime choice,
+model call or real-data claim execution is implied by the completion request.
+
 ## Verified v4 capture — intake execution below this active status
 
 Human approved proposalv4 in-window. Additive approvedcards and actual evidence:

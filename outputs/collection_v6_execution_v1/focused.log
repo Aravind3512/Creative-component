@@ -1,0 +1,12 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.14.3, pytest-9.1.1, pluggy-1.6.0
+rootdir: /Users/aravindadari/Documents/Codex/2026-09-20/i-a
+configfile: pyproject.toml
+plugins: anyio-4.15.1
+collected 44 items
+
+tests/test_capture_guard.py ..........                                   [ 22%]
+tests/test_bounded_http.py .......                                       [ 38%]
+tests/test_capture_binding.py ...........................                [100%]
+
+============================== 44 passed in 2.40s ==============================

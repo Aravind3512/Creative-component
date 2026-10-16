@@ -1,0 +1,1 @@
+{"status":"INITIAL_PREPARATION_SCHEMA_DIAGNOSTIC","detail":"Strict model_validate rejects JSON datetime strings in Python mode; no card files or worker created. Switched to model_validate_json to validate the serialized card format; no schema suppression."}

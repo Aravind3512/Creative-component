@@ -1,0 +1,96 @@
+{
+  "status": "PARTIALLY_MEETS_GOAL_STEP2_NOT_COMPLETE",
+  "assessed_at_utc": "2026-10-16T06:44:11.654455+00:00",
+  "goal": "Complete Step 2 without changing frozen targets or bypassing source, exposure, reference or scope gates",
+  "baseline_head": "3ae18e2a41d3f1121c464075d7e2d749a9c6f2c1",
+  "evidence_sha256": {
+    "docs/PROJECT_REQUIREMENTS.md": "2696840e2809aae18b807d8e5d64b47403d1671cba2590690f3c73625eab3e64",
+    "docs/project/DECISIONS.md": "8fcffdb7cde0f820adb4214470c725660a25a47c91ac399a0abb19a28f53045f",
+    "outputs/evaluation_protocol_v1/protocol.md": "7b95ed701b37349b3a9b26ccf483a40a447c8939d5aea7a1d4504fdf1906ebde",
+    "outputs/evaluation_protocol_v1/freeze.json": "0ce08ac8857af167695a3f5094f9866be5ea3af2b5cb48afb5be93568e637292",
+    "outputs/real_wzdx_four_capture_v1/coverage_checkpoint.json": "dfd91781366a29de7d8e5c2bf6bc8b50954e0d34e6e2a4c902a848f39ffa1325",
+    "outputs/nws_context_provenance_v1/REQUIRED_CONTEXT_PROOFS.md": "cc1aea89aae0534776d2c218586b5998a2af2056abad357ed20dcf039aee7e48",
+    "outputs/nws_context_provenance_v1/summary.json": "32066ddd772ef471a4c0394a159b8bb24fd9655deeea5e9ee2599f21dd91548e",
+    "outputs/wzdx_mirror_provenance_v1/summary.json": "757e8394b1f282ac4394d147efcf6cab95eb4a970235ac4c2bc64362ece7a08c",
+    "outputs/collection_v4_post_audit_v2/verification.json": "3a70f7db5224ec0fab11445eebf8b59dead0979cc7fa3448e2bbdfb0c19d60c7",
+    "outputs/collection_approved_v6/approval_receipt.json": "1e4ef897e03fe0cae6f8284e6411219e7c6ca4bd8e96e5044d787494e7954faf",
+    "src/saferev/group_registry.py": "1fc5e0c4a158459daed76736c3779da241e88bc9a8e55e27ea655c5d40f57390",
+    "src/saferev/ipaws_context.py": "3e0543aa0982df47fb3e099e5cbe3cadd2774d7f79565da64c6137e6def5a400",
+    "src/saferev/static_acceptance.py": "fe34328d468cc48850396c81b8a38c03d553a08e700682cde2a1c5abc1f56bb6"
+  },
+  "coverage": {
+    "WZDX": {
+      "eligible_pairs": 3,
+      "development_groups": 2,
+      "reserved_groups": 1,
+      "qualifying_sequences": 0,
+      "shortfalls": {
+        "pairs": 47,
+        "development_groups": 8,
+        "reserved_groups": 9,
+        "sequences": 3
+      }
+    },
+    "NWS_IPAWS_GTFS_RT": {
+      "status": "NO_CURRENT_ACCEPTED_COVERAGE_CLOSURE_ESTABLISHED_IN_REVIEWED_EVIDENCE",
+      "note": "Do not convert raw record counts, context-gap counts or absent current closure proof into invented eligible counts."
+    }
+  },
+  "critical_path": [
+    "Run only explicitly approved finite captures inside their windows; verify bytes and keep partial failures.",
+    "After each window closes, perform separately pinned current-index intake and non-promoting source-policy coverage audit.",
+    "Establish source-bound NWS/IPAWS dissemination and related-message completeness; explicit GTFS static-version compatibility; reviewed WZDx identity/mirror evidence with protected clock conflicts and exposure retained.",
+    "Verify per-source 50/10/10/3 targets and global overlap/grouping; never count repeats/mirrors/fixtures as independent coverage.",
+    "Resolve cross-stage method/input-transform freeze and manifest/role/delivery prerequisites before reserved reference production.",
+    "Run two isolated source-only reference passes, preserve every raw response/failure/disagreement and bind eligibility/exclusions.",
+    "Freeze all release evidence, reproduce and independently verify Step2.7 before completion and automation deletion."
+  ],
+  "findings": [
+    {
+      "severity": "MAJOR",
+      "confidence": "HIGH",
+      "criterion": "DATA-03",
+      "fact": "Current accepted WZDx evidence is 3/2/1/0 against 50/10/10/3. Additional root snapshots have no guaranteed eligible yield.",
+      "acceptance": "Current-index-bound, source-eligible deduplicated per-source target and sequence evidence; mirror/clock/exposure exclusions retained."
+    },
+    {
+      "severity": "MAJOR",
+      "confidence": "HIGH",
+      "criterion": "SOURCE-01/02 and DATA-01/02",
+      "fact": "Retained NWS acquisition metadata did not establish dissemination or related-unexpired completeness; explicit MBTA static-version requirement remains; 37 WZDx pairs remain mirror-limited.",
+      "acceptance": "Source-bound exact identity/context proof, reviewed validation before separate transition, with all residual gaps and hard failures retained."
+    },
+    {
+      "severity": "MAJOR",
+      "confidence": "HIGH",
+      "criterion": "Frozen protocol sections 1,3,4,7; no Steps3\u20134 scope constraint",
+      "fact": "Reserved reference production requires methods/input transforms frozen and section7 run manifest resolved. The protocol itself assigns unresolved implementation to Steps2\u20133 and runtime to Step4; current authorization excludes starting those later stages. This is a real sequencing dependency, not permission to waive the freeze.",
+      "acceptance": "A specifically authorized prerequisite path and verified freeze/manifest/delivery evidence, or an explicitly versioned user-approved change to the dependency contract; do not edit the original frozen protocol."
+    },
+    {
+      "severity": "MAJOR",
+      "confidence": "HIGH",
+      "criterion": "ANN-01 and Step2.7",
+      "fact": "No current all-source two-pass reference release or independent Step2 closure evidence is established by the reviewed artifacts. Historical pilot and passing tests do not supply it.",
+      "acceptance": "Two isolated source-only passes for eligible tasks; raw attempts, exclusions and disagreement records; immutable release and independent closure."
+    }
+  ],
+  "limits": [
+    "Coordinator assessment using supplied requirements and retained summary/code evidence; not independent semantic adjudication.",
+    "No source bodies, sealed inventories, reference answers or model predictions parsed for this assessment.",
+    "No claim of exhaustive repository search, universal mirror independence, source authenticity or semantic accuracy.",
+    "No new source/context/readiness/identity/split/coverage/label transition is authorized by this assessment."
+  ],
+  "graph_verification": {
+    "project": "Users-aravindadari-Documents-Codex-2026-09-20-i-a-src",
+    "generation": "2026-10-15T05:20:55Z",
+    "paths": [
+      "saferev/group_registry.py",
+      "saferev/ipaws_context.py",
+      "saferev/static_acceptance.py"
+    ],
+    "coverage": "metadata_match/no_recorded_issue, best effort only; cited exact source inspected"
+  },
+  "actual_checks": "Artifact pins and exact code/protocol clauses; current index and ledger hashes checked at this run startup; no full suite repeated for this assessment.",
+  "live_capture_or_model_or_registry_calls": 0
+}
