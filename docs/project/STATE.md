@@ -1374,9 +1374,14 @@ The bounded design is retained in `outputs/typed_mapping_plan_v1/PLAN.md`.
 The additive synthetic JSON locator/typed observation manifest reader is now
 implemented and verified, with exact fixtures/checks in `outputs/authored_json_v1/`.
 It binds presence only; source authenticity, semantic support and isolation remain
-unverified. Existing frozen packet/methods/protocols are unchanged. Next offline
-unit: predeclare the authored selector/geography comparison interface using bound
-observations, retaining unknown status/namespaces and no semantic operations.
+unverified. Existing frozen packet/methods/protocols are unchanged. Selector
+interface preflight is now saved in `outputs/selector_interface_preflight_v1/`.
+Two authored cases confirm that explicit empty identifier lists and absent lists
+have equal scalar path/type/value projections, although full receipts/hashes differ.
+This is a documented v1 scalar-contract limit, not a reader regression. Next unit:
+additive pinned container-shape receipts before selector mapping, preserving v1
+bytes and explicit empty/missing/null distinctions. The interface note predeclares
+bounds, checks and later mapping constraints; no comparator exists yet.
 Broader time/value comparison and target correspondence remain separate gates.
 No NLP, real/reserved loader, model or claim execution; full freeze is incomplete.
 
@@ -1388,8 +1393,9 @@ additive hashed card. Never renew expired cards or replay consumed v6 captures,
 intake or audits. The five-hour schedule remains active and does not guarantee
 alignment with finite capture windows. Corpus, ledger and coverage are unchanged.
 
-The human subsequently requested immediate continuation. Actual startup usage was
-9% five-hour / 59% weekly; one bounded synthetic-reader unit completed. At final
-checks usage was 13%/60%, the weekly wrap-up threshold. Finish persistence and stop
-before the next comparison unit; hard ceilings remain 80%/65%. No reset credits,
-active reset waiting, new service or schedule change. Step 2 remains incomplete.
+The human resumed again after reader checkpoint 2a7b76b. Actual startup usage was
+15% five-hour / 60% weekly, so only the bounded selector interface preflight ran.
+Two synthetic existing-API derivations and the design are saved; no production code,
+tests, protocol or real-data state changed. Finish persistence at the weekly wrap-up
+point before the container-receipt implementation. Hard ceilings remain 80%/65%.
+No reset credits, active waiting, new service or schedule change. Step 2 is incomplete.

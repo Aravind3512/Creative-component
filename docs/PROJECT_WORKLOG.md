@@ -44,7 +44,7 @@ requires explicit approval of an additive hashed card/window/resource bounds.
 | 2.2 | Pin collection/capture/split contracts and implement offline-tested capture-only boundary | verified; v2 compression correction verified | October 13 closure below: disabled hashed card/schema/manifest and separate worker, 20 focused checks, 300 full combined tests, Ruff/strict Mypy 29 files, exact frozen reproduction, preservation and active schedule parity. No live capture or split assignment. |
 | 2.3 | Source-aware decoding and policy-eligible revision candidates | verified | October 13 offline policy gate closure: ten modules/190 focused boundaries, full 490 tests, Ruff/Mypy 40 files, official schema/package verification and preserved freezes. Real quotas/reservation/semantic truth not inferred; live context gaps retained. |
 | 2.4 | Conservative grouping, exposure registry and fresh reservation | verified | October 14 actual first intake gate: four bounded captures, complete metadata/exposure screening, 40 assignments/24 reserved WZDx candidate components, zero prohibited overlap or semantic delivery; shared-parent denial passes. outputs/step2_4_closure_v1/. Quota contributions remain zero; source exclusions retained. October14 registry race correction: outputs/registry_race_fix_v1/, three regressions/full621 tests; original single-writer evidence retained. |
-| 2.5 | Bounded live collection toward per-source targets | in progress | Fifth intake/post-audit and current coverage PASS: 25,384 index 505abab2, 39 proofs, 0 prohibited merges. Five-observation WZDx 71 local changed pairs → 4 eligible pairs/2 dev/2 reserved/0 sequences; 67 quarantined pairs. Whole count supersedes historical 3-pair count. Only WZDx has source-ready registered records (5,319); NWS/IPAWS/GTFS none. Latest 580 NWS body stubs/100 IPAWS context gaps/126 GTFS version-static gaps retained. Full782 tests/static checks pass; authored input/INACTION/identity interfaces plus synthetic JSON presence reader verified, full method/reference freeze incomplete. Typed derivation/correspondence design retained; broader comparator/target mapping pending. All three v5 cycles expired unexecuted at the 14:07 UTC wake; no open live authorization. New collection needs a separately approved additive hashed card. |
+| 2.5 | Bounded live collection toward per-source targets | in progress | Fifth intake/post-audit and current coverage PASS: 25,384 index 505abab2, 39 proofs, 0 prohibited merges. Five-observation WZDx 71 local changed pairs → 4 eligible pairs/2 dev/2 reserved/0 sequences; 67 quarantined pairs. Whole count supersedes historical 3-pair count. Only WZDx has source-ready registered records (5,319); NWS/IPAWS/GTFS none. Latest 580 NWS body stubs/100 IPAWS context gaps/126 GTFS version-static gaps retained. Full782 tests/static checks pass; authored input/INACTION/identity interfaces plus synthetic JSON presence reader verified, full method/reference freeze incomplete. Typed derivation/correspondence design retained; selector preflight found a container-shape evidence prerequisite; broader comparator/target mapping pending. All three v5 cycles expired unexecuted at the 14:07 UTC wake; no open live authorization. New collection needs a separately approved additive hashed card. |
 | 2.6 | Blinded silver references | pending | Two separate source-only passes, retained disagreements/failures, eligible references/exclusions and reserved-access prerequisite freeze; unresolved cross-stage dependencies block advancement. |
 | 2.7 | Freeze benchmark release and independently close Step 2 | pending | All four coverage targets, immutable manifests/labels/exposure accounting, reproduction, independent closure evidence and completed automation deletion. |
 
@@ -4690,3 +4690,44 @@ five-hour / 60% weekly: begin wrapping now, save verification/context and stop b
 another unit. Hard ceilings stay 80%/65%; no reset credits or active reset waiting.
 All expired live cards remain expired. Keep the existing automation active until
 actual independent Step 2 closure; no additional service or schedule change.
+
+
+### October 16, 2026 — Narrow offline prerequisite: selector interface preflight
+
+The human requested resume. Clean main 2a7b76b, actual 15% five-hour / 60% weekly
+usage: completed only the bounded saved interface preflight at the wrap-up point.
+Saved outputs/selector_interface_preflight_v1/INTERFACE.md, preflight.json and two
+exact synthetic case folders, each with raw blobs, manifest, packet and result.
+No existing code, tests, schemas, frozen protocol or previous evidence changed.
+
+Found an integration prerequisite: the v1 JSON reader records scalar leaves but
+intentionally omits empty containers. Two synthetic variants (identifiers: [] versus
+absent identifiers, both UNKNOWN) pass the pinned existing reader and have equal
+scalar path/type/value projections. Full source/raw/packet/manifest/result hashes
+are different and retained; no equal-byte claim is made. Scalar presence alone
+cannot establish empty-list shape for a receipt-only selector consumer. This is a
+limit of the documented scalar-only contract, not a v1 bug or semantic finding.
+
+Predeclared an additive pinned container-shape receipt (complete object key sets,
+array lengths/index domains, typed paths, raw/v1 result binding and explicit empty/
+absent/null distinctions) before selector mapping. Preserve existing v1 bytes and
+require bounded input/node/depth/output plus cross-receipt reconciliation checks.
+The note also fixes later selector constraints: exact namespaces/kinds/status/reasons,
+no guessed empty/global/alias mapping, all direct parents, and no claim operations.
+This is a design/preflight result; container/comparison code is not implemented.
+
+Both existing-API derivations pass; exact synthetic raw returns are saved before
+inspection. All previous tracked files stayed unchanged before continuity edits.
+Dependency and new artifact hashes are retained. No production/test/schema changes,
+so full tests/static checks were not repeated; historical 782 tests and Mypy 58-file/
+Ruff/frozen reproduction evidence remains valid for the unchanged software. No
+real/reserved source, model, reference, registry write, claim execution or capture;
+real index/coverage remain unchanged. Coordinator structural review only.
+
+Next immediate action: save this dependency finding and interface checkpoint, then
+implement only the additive authored container-shape receipt with required rejection
+and preservation checks when actual usage permits a full bounded unit. Wrap up now
+at 60% weekly; hard ceilings stay 80% five-hour / 65% weekly. Do not probe expired
+capture stores or renew cards. Step 2.5/2.6/2.7 remain incomplete; keep the existing
+automation active. Broader comparison, source context/quotas/equivalence, method/
+reference freeze and delivery/runtime blockers remain open.

@@ -1,0 +1,1 @@
+{"schema_version": "authored-json-fields-v1", "payload": {"fields": ["Open"], "selector": {"status": "UNKNOWN", "reason": "Authored fixture omits selector identity"}}}

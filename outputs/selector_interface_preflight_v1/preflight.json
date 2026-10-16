@@ -1,0 +1,107 @@
+{
+  "checked_at_utc": "2026-10-16T14:59:31.706536+00:00",
+  "parent_head": "2a7b76bac689afe0a11a41a78c5e1dc37ca5237b",
+  "status": "SELECTOR_INTERFACE_PREFLIGHT_FOUND_CONTAINER_EVIDENCE_DEPENDENCY",
+  "material_kind": "AUTHORED_FIXTURE",
+  "cases": [
+    {
+      "case": "explicit_empty_list",
+      "derivation": "PASS",
+      "raw_container_present": true,
+      "raw_identifiers": [],
+      "scalar_projection": [
+        {
+          "path": [
+            "fields",
+            0
+          ],
+          "type": "string",
+          "value": "Open"
+        },
+        {
+          "path": [
+            "selector",
+            "status"
+          ],
+          "type": "string",
+          "value": "UNKNOWN"
+        },
+        {
+          "path": [
+            "selector",
+            "reason"
+          ],
+          "type": "string",
+          "value": "Authored fixture omits selector identity"
+        }
+      ],
+      "result_sha256": "dcddf5c8c77484a2ea4f01ec0ee8d0d6bdc888db7a9b271c76a81cb4ca949d63"
+    },
+    {
+      "case": "missing_list",
+      "derivation": "PASS",
+      "raw_container_present": false,
+      "raw_identifiers": "ABSENT",
+      "scalar_projection": [
+        {
+          "path": [
+            "fields",
+            0
+          ],
+          "type": "string",
+          "value": "Open"
+        },
+        {
+          "path": [
+            "selector",
+            "status"
+          ],
+          "type": "string",
+          "value": "UNKNOWN"
+        },
+        {
+          "path": [
+            "selector",
+            "reason"
+          ],
+          "type": "string",
+          "value": "Authored fixture omits selector identity"
+        }
+      ],
+      "result_sha256": "c2b4771b8b6ab8b51364f0ba076c0f236cc237d7cf680fc860efb3a266bb8e7a"
+    }
+  ],
+  "same_scalar_path_type_value_projection": true,
+  "complete_receipt_or_source_identity_bytes_equal": false,
+  "projection_limit": "Projection intentionally excludes raw/source/packet/manifest hashes. Full receipts distinguish bytes but do not declare container presence/type or prove an empty identifier list to a receipt-only selector consumer.",
+  "v1_contract_status": "CORRECT_FOR_DECLARED_SCALAR_PRESENCE_SCOPE; not a regression or semantic failure",
+  "next_unit": "Additive bounded container-shape receipt from pinned synthetic raw bytes before receipt-only selector mapping; do not alter v1 frozen bytes",
+  "source_model_reference_or_claim_calls": 0,
+  "registry_writes": 0,
+  "review": "COORDINATOR_STRUCTURAL_REVIEW_ONLY",
+  "usage_at_startup": {
+    "five_hour_used_percent": 15,
+    "weekly_used_percent": 60
+  },
+  "pinned_dependencies": {
+    "src/saferev/authored_json.py": "807433adde33d6badad370ee8ece79ad86b49fb5428c808a3e1f98478f33aff0",
+    "tests/test_authored_json.py": "928cb1c16e9ad0e485236b66ce2ba2c89cad8cf8a53e2d3873594ce33dc6f8f0",
+    "src/saferev/scoped_packet.py": "91e3636beda3087f5940b39a133be8b67ebe80019e64088c9b9ae85c8469cf2d",
+    "src/saferev/claim_contract.py": "009eae996f495ef5e8c8560539381a0035f8ddbebcec3a592917970a417f3c73",
+    "outputs/typed_mapping_plan_v1/PLAN.md": "d31d0f57035ee4677c2310abf864c439f80f11cb91a554941ecc6d8fade0fa90",
+    "outputs/scoped_packet_prerequisite_v1/authorization.json": "ec9618f73ec08f1263016701032a3f56c42ef65401870a5c7bb43121f4d5d886"
+  },
+  "artifact_pins": {
+    "explicit_empty_list/AUTHORED_RESULT.json": "dcddf5c8c77484a2ea4f01ec0ee8d0d6bdc888db7a9b271c76a81cb4ca949d63",
+    "explicit_empty_list/AUTHORED_RAW_01.json": "c071399c5073389bef72f9e6be3f544fff6fbceae9f8c8b1ab3be4b29b4e1837",
+    "explicit_empty_list/AUTHORED_RAW_00.json": "89002e1ffacb6e2b8a217740d3a724e37ac2f3c1455adcb2f1919150564dc41f",
+    "explicit_empty_list/AUTHORED_PACKET.json": "807a1f733c5a0447b05557e871e3938407c797e35f4d2266a1ccba5284c056d7",
+    "explicit_empty_list/AUTHORED_MANIFEST.json": "e86ecfb52b319087d5b2b7776128462ad1e2c9cf1be570c9e67be2507334f922",
+    "missing_list/AUTHORED_RESULT.json": "c2b4771b8b6ab8b51364f0ba076c0f236cc237d7cf680fc860efb3a266bb8e7a",
+    "missing_list/AUTHORED_RAW_01.json": "c071399c5073389bef72f9e6be3f544fff6fbceae9f8c8b1ab3be4b29b4e1837",
+    "missing_list/AUTHORED_RAW_00.json": "91f2e8cb110e50469dd47031df1ee77506476e562d792d7fd4d26f27a4801de3",
+    "missing_list/AUTHORED_PACKET.json": "34823296a3da8f4161c4e4049eb8a050a1957380a9ccf0c95334f40545acfd0f",
+    "missing_list/AUTHORED_MANIFEST.json": "3236d437424a9f6eab0893b979a3e64decca1b7cd576bd1c10d4de6c49e109c5"
+  },
+  "interface_sha256": "e795693389ed08ccb5ec85e2b19138120280e2d7fee8de5eaac33eb398ffc661"
+}
