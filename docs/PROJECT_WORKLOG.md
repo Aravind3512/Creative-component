@@ -4525,3 +4525,43 @@ other three families have no source-policy-ready registered records, allsource
 quotas/context/equivalence/reference/method/runtime manifests remain unresolved.
 V5cycles2–3 retain original08:30–09:00/13:30–14:00UTC approval; no new live card,
 renewal, always-on feed service or schedule change.
+
+### October 16, 2026 — Narrow offline prerequisite: typed identity/relationship subset
+
+After coverage checkpoint8f1ac41 was pushed and exact remote/tree verified, usage
+65%five-hour/57%weekly allowed one small bounded prerequisite. Added
+src/saferev/authored_metadata.py and tests/test_authored_metadata.py. Declared fixed
+input subset: typed identities/relationship context only, five identity fields,
+every available direct predecessor. Metadata observations never become semantic
+changes: CANCEL→NOT_ASSESSED, other relations→DEFER with explicit unmapped meaning.
+All missing context and prior-inventory uncertainty retained; no mutations/applied
+state, natural-language entailment, all-clear, invented parent or claim addition.
+
+Saved synthetic result and external packet/transform/method/test/approval pins in
+outputs/authored_metadata_v1/. Initial formatting/import diagnostics retained then
+formatted. Nine new cases cover exact typed differences, ignored natural-language
+changes, header-only cancellation, missing-source deferral, all-parent retention,
+new-alert non-invention and all three external pins. 123focusedtests0.42s, full748
+includingcountregressions19.14s, whole Ruffno-cache/strictMypy57sourcefiles PASS.
+Prior frozen pilot/packet/replay/CAP evidence remains valid with all existing
+production/frozen files unchanged. No UI change. Coordinator review only; no
+independent semantic or full metadata-method completion claim.
+
+Broader typed scope/time/value metadata mapping, real raw-field derivation/scoped
+extraction/target correspondence, direct/structured/aggressive adapters, runtime/
+role/delivery manifest and full method/reference freeze remain incomplete. The
+interfaces accept authored fixtures only and never read real/reserved inputs.
+No source, model, reference-label, registry or claim call occurred in this unit.
+Current real index/coverage unchanged:25384 and WZDx4/2/2/0.
+
+Recorded actual GitHub coverage acceptance in its github_checkpoint.json: sealed
+81,156,941-byte report accepted with nonblocking77.40MiB/50MiBrecommendation warning;
+all bytes retained, not a sync failure or quota promotion. No unchanged tests were
+repeated for that receipt. Last actualusage68%five-hour/57%weekly after tests.
+
+Next: save this bounded unit and verified handoff before a larger mapping phase
+that may not fit the reserves. Continue only already-authorized Step2/narrow offline
+prerequisites on a later run with actual usage recheck; next possible live capture
+is v5cycle2 in08:30–09:00UTC, not renewal of any expired/consumed card. Preserve all
+source/context/identity/clock/exposure exclusions. Step2 remains incomplete and
+automation remains active until actual independent2.7closure.

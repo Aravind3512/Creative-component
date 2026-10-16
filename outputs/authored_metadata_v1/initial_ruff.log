@@ -1,0 +1,41 @@
+I001 [*] Import block is un-sorted or un-formatted
+  --> tests/test_authored_metadata.py:3:1
+   |
+ 1 |   """Only authored fixture metadata; no real source, labels, models or replay."""
+ 2 |
+ 3 | / import hashlib
+ 4 | | import json
+ 5 | | from pathlib import Path
+ 6 | |
+ 7 | | import pytest
+ 8 | |
+ 9 | | import saferev.authored_metadata as module
+10 | | from saferev.authored_metadata import AuthoredMetadataResult, compare_authored_metadata
+11 | | from saferev.claim_contract import SourceReference
+12 | | from saferev.scoped_packet import (
+13 | |     AuthoredScopedPacket, freeze_authored_packet, read_authored_packet,
+14 | | )
+   | |_^
+15 |
+16 |   ROOT = Path("outputs/scoped_packet_prerequisite_v1")
+   |
+help: Organize imports
+   |
+12 | from saferev.scoped_packet import (
+   -     AuthoredScopedPacket, freeze_authored_packet, read_authored_packet,
+13 +     AuthoredScopedPacket,
+14 +     freeze_authored_packet,
+15 +     read_authored_packet,
+16 | )
+   |
+
+E501 Line too long (101 > 100)
+  --> tests/test_authored_metadata.py:61:101
+   |
+59 |     assert first["relationship_observations"] == second["relationship_observations"]
+60 |     assert first["claim_decision"] == second["claim_decision"] == "DEFER"
+61 |     assert second["input_subset"] == "TYPED_SOURCE_IDENTITIES_AND_DECLARED_RELATIONSHIP_CONTEXT_ONLY"
+   |                                                                                                     ^
+
+Found 2 errors.
+[*] 1 fixable with the `--fix` option.

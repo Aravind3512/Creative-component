@@ -514,3 +514,11 @@ INACTION intention bytes, full prior claims/inventory and unchanged intended-sta
 hash; no semantic PRESERVE judgment, mutation, inference or applied-state result.
 It is a narrow fixture prerequisite, not the five-method benchmark implementation.
 Evidence: outputs/authored_preserve_all_v1/.
+
+`authored_metadata.py::compare_authored_metadata` implements only a declared
+fixture typed-identity/relationship subset. It compares five SourceIdentity fields
+for every available direct predecessor, preserves missing/unknown context and
+returns DEFER or lifecycle-only NOT_ASSESSED without mutations or NLP. External
+packet/transform/method pins and immutable bounded output are checked. It is not
+full scope/time/value mapping, raw derivation or the complete metadata-only method.
+Evidence: outputs/authored_metadata_v1/.

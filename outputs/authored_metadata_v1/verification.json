@@ -1,0 +1,32 @@
+{
+  "status": "PASS_AUTHORED_IDENTITY_RELATIONSHIP_SUBSET_ONLY",
+  "verified_at_utc": "2026-10-16T07:50:23.939325+00:00",
+  "source_sha256": "1e34ea9513f59e373580b19303179d689c873b6d209cab44283206933e0b0cac",
+  "test_sha256": "28a0ec053f720ef4c8d8c9e1ac0830b43e27902337ced12fd95890ba45f15b33",
+  "input_packet_sha256": "9b1db247d3159eb31827b067588951114f52bcd01ed524d63dfe8bb0954fdf05",
+  "input_transform_sha256": "91e3636beda3087f5940b39a133be8b67ebe80019e64088c9b9ae85c8469cf2d",
+  "result_sha256": "3080e5edac7952e8ed33c2840d70c93aa67f4dce290be0b79c374301d08a1fc8",
+  "authorization": {
+    "path": "outputs/scoped_packet_prerequisite_v1/authorization.json",
+    "sha256": "ec9618f73ec08f1263016701032a3f56c42ef65401870a5c7bb43121f4d5d886"
+  },
+  "fixed_identity_fields": [
+    "family",
+    "provider_id",
+    "message_id",
+    "version_id",
+    "raw_sha256"
+  ],
+  "fixed_decision_mapping": {
+    "CANCEL": "NOT_ASSESSED",
+    "NEW_ALERT_UPDATE_OTHER": "DEFER; identity differences have no declared semantic mapping"
+  },
+  "focused_tests": "123 passed in 0.42s",
+  "full_suite_plus_count_regressions": "748 passed in 19.14s",
+  "ruff_no_cache": "PASS whole repository",
+  "strict_mypy": "57 source files PASS",
+  "existing_frozen_code": "Unchanged; previous frozen pilot/packet/replay/CAP evidence retained",
+  "review": "Coordinator reviewed exact typed subset, all-parent context retention, no natural-language entailment, explicit gap/inventory retention, externally pinned immutable bytes and no mutations. Authored tests only; no independent semantic/closure claim.",
+  "real_source_reserved_label_model_registry_claim_calls": 0,
+  "remaining": "Broader typed scope/time/value metadata mapping, real raw derivation/extraction/target inventory, direct/structured/aggressive method adapters, runtime/role/config/delivery manifest and full reference/method freeze incomplete."
+}

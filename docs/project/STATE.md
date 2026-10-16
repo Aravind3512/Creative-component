@@ -210,9 +210,15 @@ emits INACTION with no semantic decision, and reports NOT_EXECUTED and unverifie
 isolation. Inactive, header-only Cancel and empty/unknown cases pass. Focused 114
 method/packet/contract tests and full 739 tests including count regressions pass;
 Ruff no-cache and strict Mypy 56 source files pass. No existing frozen code was
-changed. This is only an authored intention boundary; the other four methods,
-real extraction/target mapping, runtime/role/delivery manifests and full method
-freeze remain incomplete. V6 intake and coverage are now complete for their bounded
+changed. This is only an authored intention boundary. A further fixture-only identity/
+relationship metadata interface now exists in `src/saferev/authored_metadata.py`;
+its fixed five-field subset returns DEFER or lifecycle-only NOT_ASSESSED and never
+uses natural language to infer changes. All parents/missing context and prior-state
+uncertainty are retained. Evidence: `outputs/authored_metadata_v1/`. Focused123tests
+0.42s/full748tests19.14s, whole Ruffno-cache/strictMypy57files PASS. Broader typed
+scope/time/value mapping, real raw derivation/extraction/target inventories, direct/
+structured/aggressive adapters and full runtime/role/delivery/method freeze remain
+incomplete. No actual/reserved reference or real claim work has started. V6 intake and coverage are now complete for their bounded
 gates; next optional live captures remain only the approved v5 cycles 2–3.
 
 ## Verified v4 capture — intake execution below this active status
@@ -1338,3 +1344,20 @@ original captured implementation retained with explicit intake amendment. This m
 the earlier NWS conservative import card v2 stale; DO NOT EXECUTE it. Prepare a new
 card after corrected code and current complete index are fixed. Capture/store receipts
 and all original cards are retained unchanged. No quota claim.
+
+## Current stop/resume boundary — October 16, 2026
+
+V6 capture, fifth intake/corrected audit and five-observation current coverage are
+verified and checkpointed. WZDx4pairs/2development/2reserved/0sequences and current
+25,384-record index remain; the other three families have no policy-ready records.
+The narrow offline extension produced an authored packet boundary plus authored
+INACTION and typed-identity/relationship interfaces only. Full Step 2 is incomplete.
+Do not relabel these fixtures or interfaces as a benchmark/reference release.
+
+Next bounded offline unit needs an explicitly scoped typed field/raw derivation and
+claim-target mapping plan before implementation; no NLP or real/reserved loader is
+authorized by these fixture interfaces. The next live unit is only already-approved
+v5 cycle2 inside08:30–09:00UTC/03:30–04:00Chicago (cycle3 at13:30–14:00UTC), subject
+to fresh actual usage/pins/absence checks. Never replay consumed v6 capture/intake/
+audits or expired v5cycle1. Schedule remains active; no guarantee a wake aligns with
+those windows. Stop before a larger new phase if it would risk the usage reserves.
