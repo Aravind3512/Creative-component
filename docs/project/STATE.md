@@ -2,7 +2,7 @@
 
 **Can Language Models Understand What an Update Actually Changes?**
 
-Checkpoint: **October 15, 2026 (America/Chicago)**. Package/internal prototype:
+Checkpoint: **October 16, 2026 (America/Chicago)**. Package/internal prototype:
 `saferev` / SafeRev. This is the authoritative compact handoff snapshot. The
 [worklog](../PROJECT_WORKLOG.md) is the single live subtask tracker and historical
 evidence record; the [requirements](../PROJECT_REQUIREMENTS.md) define acceptance.
@@ -73,7 +73,7 @@ pushed/remoteverified,tree73fd5d91a10698517c2c2a1066f52609f796bbd4.
 GitHub accepted62.21MiB sealedreport with a nonblocking50MiBrecommendationwarning;
 all bytesretained. Receipt outputs/real_wzdx_four_capture_v1/github_checkpoint.json.
 
-All three finite capturecycles are **explicitly approved**, awaiting their windows.
+All three finite capture cycles were explicitly approved. Cycle 1 expired without execution; cycles 2–3 remain future at the October 16 06:36 UTC check.
 Human selected "Approve all three cycles" October15Chicago/October16 01:18UTC.
 Additive childcards/approval/validation: outputs/collection_approved_v5/; original
 proposalv5 bytes remain unchanged. Approved guard SHAs are in its README/receipt.
@@ -94,18 +94,27 @@ explicit-package-bases passes. The ledger is unchanged.
 Preparation checkpoint `b0392cdab00ff576309e5842031d11afdaaed1ac` was pushed to
 GitHub and verified against remote main and tree `e041c1f2cce047e14c2c89b20df5a97ee69d367c`.
 
-Next: existing scheduledwake inside firstwindow may execute cycle1 exactlyonce,
-only after fresh usage/latestinstructions/hash/window/lock/store/concurrencychecks.
-No activewaiting. Skip expired/missedwindows; never silentlyrenew. Per-cycle capture
-and later closed-window THEN-CURRENT index/dependency-bound intake/audit prerequisites
-remain; use corrected pinned-prior-count verifier. Preserve raw/failures/exposure;
-no automatic identity/context/readiness/reference/claim or quota promotion.
-Allthree configurations are live-enabled for their future approvedwindows; none has
-executed. ProposalbatchSHAe32b80df75572beced7fa2fd1a03d72709b0a4ba427974e4f4e1922a22d3cfcb.
-Usage33%5h/44%weekly atapproval,belowceilings. Waiting is for the approvedwindow,
-not missing permission or exhaustion. Schedule active; Step2.5/allsource targets/
-equivalence/referencefreeze incomplete. No Step2.6/2.7closure,Steps3–4,realclaim
-execution or finalruntimechoice. Current23,550index/3pairs/2dev/1reserved/0seq unchanged.
+Latest scheduled wake: October 16, 2026 at 06:35 UTC (01:35 Chicago), after
+cycle 1's 03:30–04:00 UTC window closed. At 06:36 UTC its raw store and all actual
+preflight/capture/audit files were absent: **cycle 1 missed/expired, unexecuted**.
+Do not run it late or renew its window. All three approved card/config/manifest and
+auditor hashes match preparation; the current index and ledger hashes are unchanged.
+Evidence: `outputs/collection_v5_execution_v1/window_check_20261016T063604Z.json`.
+The delivered wake was outside the finite capture windows; a five-hour recurrence
+has not established exact alignment with those windows. No schedule change was made.
+
+Next: an existing wake or human resume inside **cycle 2, October 16 08:30–09:00 UTC
+(03:30–04:00 Chicago)** may execute that card once, after fresh usage, instructions,
+code/material hashes, window, locks and store/concurrency checks. Cycle 3 remains
+13:30–14:00 UTC (08:30–09:00 Chicago). No active waiting; skip missed windows without
+renewal. Keep the existing schedule active. No capture, model call, registry write,
+intake, readiness or coverage promotion occurred during this wake. Startup usage:
+0% five-hour / 47% weekly, below 80% / 65% ceilings. Current 23,550-record index and
+WZDx 3 eligible pairs / 2 development groups / 1 reserved group / 0 sequences remain.
+Step 2.5, all-source targets and reference prerequisites remain incomplete; Steps
+2.6–2.7 have not advanced. After any actual capture, retain its byte audit/snapshot
+and separately bind closed-window intake to the then-current index/dependencies,
+using the corrected pinned-prior-count verifier. Preserve all earlier failures.
 
 ## Verified v4 capture — intake execution below this active status
 
