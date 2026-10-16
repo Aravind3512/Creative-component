@@ -1,0 +1,316 @@
+E501 Line too long (106 > 100)
+   --> src/saferev/authored_geography.py:142:101
+    |
+140 |         observations.append({
+141 |             "source": source.model_dump(mode="json"), "root_path": root.path,
+142 |             "status": status, "geography": None if selector is None else selector.model_dump(mode="json"),
+    |                                                                                                     ^^^^^^
+143 |         })
+144 |     current = keys[packet.context.current_source.raw_sha256]
+    |
+
+E501 Line too long (107 > 100)
+   --> src/saferev/authored_geography.py:163:101
+    |
+161 |         "intended_mutations": [], "prior_state_sha256": prior.prior_state_sha256,
+162 |         "intended_state_sha256": prior.prior_state_sha256,
+163 |         "prior_inventory": packet.prior_inventory, "prior_inventory_reason": packet.prior_inventory_reason,
+    |                                                                                                     ^^^^^^^
+164 |         "semantic_support": "NOT_VERIFIED", "source_authenticity": "NOT_VERIFIED",
+165 |         "isolation": "NOT_ESTABLISHED_BY_THIS_BOUNDARY", "actual_execution": "NOT_EXECUTED",
+    |
+
+E501 Line too long (120 > 100)
+  --> tests/test_authored_geography.py:31:101
+   |
+31 | def fixture(geographies: tuple[object, ...], relation: str = "UPDATE") -> tuple[bytes, bytes, bytes, tuple[bytes, ...]]:
+   |                                                                                                     ^^^^^^^^^^^^^^^^^^^^
+32 |     packet = json.loads(Path('outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json').read_bytes())
+33 |     if len(geographies) == 3:
+   |
+
+E501 Line too long (104 > 100)
+  --> tests/test_authored_geography.py:32:101
+   |
+31 | def fixture(geographies: tuple[object, ...], relation: str = "UPDATE") -> tuple[bytes, bytes, bytes, tuple[bytes, ...]]:
+32 |     packet = json.loads(Path('outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json').read_bytes())
+   |                                                                                                     ^^^^
+33 |     if len(geographies) == 3:
+34 |         doc = copy.deepcopy(packet['documents'][1])
+   |
+
+E702 Multiple statements on one line (semicolon)
+  --> tests/test_authored_geography.py:41:15
+   |
+39 |         packet['context']['declared_predecessors'].append({**doc['source'], 'identity_reason':None})
+40 |     packet['context']['relation'] = relation
+41 |     sources=[];raws=[];replacements={}
+   |               ^
+42 |     for doc,geo in zip(packet['documents'],geographies,strict=True):
+43 |         payload={'fields':[field['text'] for field in doc['fields']]}
+   |
+
+E702 Multiple statements on one line (semicolon)
+  --> tests/test_authored_geography.py:41:23
+   |
+39 |         packet['context']['declared_predecessors'].append({**doc['source'], 'identity_reason':None})
+40 |     packet['context']['relation'] = relation
+41 |     sources=[];raws=[];replacements={}
+   |                       ^
+42 |     for doc,geo in zip(packet['documents'],geographies,strict=True):
+43 |         payload={'fields':[field['text'] for field in doc['fields']]}
+   |
+
+E701 Multiple statements on one line (colon)
+  --> tests/test_authored_geography.py:44:29
+   |
+42 |     for doc,geo in zip(packet['documents'],geographies,strict=True):
+43 |         payload={'fields':[field['text'] for field in doc['fields']]}
+44 |         if geo is not ABSENT:payload['geo']=geo
+   |                             ^
+45 |         raw=json.dumps({'schema_version':'authored-json-fields-v1','payload':payload}).encode()
+46 |         replacements[doc['source']['raw_sha256']]=sha(raw)
+   |
+
+E701 Multiple statements on one line (colon)
+  --> tests/test_authored_geography.py:51:47
+   |
+49 |         def walk(value:object,path:list[str|int])->None:
+50 |             if isinstance(value,dict):
+51 |                 for key,child in value.items():walk(child,[*path,key])
+   |                                               ^
+52 |             elif isinstance(value,list):
+53 |                 for index,child in enumerate(value):walk(child,[*path,index])
+   |
+
+E701 Multiple statements on one line (colon)
+  --> tests/test_authored_geography.py:53:52
+   |
+51 |                 for key,child in value.items():walk(child,[*path,key])
+52 |             elif isinstance(value,list):
+53 |                 for index,child in enumerate(value):walk(child,[*path,index])
+   |                                                    ^
+54 |             else:
+55 |                 address=None
+   |
+
+B023 Function definition does not bind loop variable `doc`
+  --> tests/test_authored_geography.py:57:27
+   |
+55 | …     address=None
+56 | …     if path[0]=='fields':
+57 | …         field=doc['fields'][path[1]]
+   |                 ^^^
+58 | …         address={'field_path':field['field_path'],'field_index':field['field_index']}
+59 | …     locators.append({'path':path,'scalar_type':{str:'string',int:'integer',float:'number',bool:'boolean',type(None):'null'}[type(val…
+   |
+
+B023 Function definition does not bind loop variable `locators`
+  --> tests/test_authored_geography.py:59:17
+   |
+57 | …                 field=doc['fields'][path[1]]
+58 | …                 address={'field_path':field['field_path'],'field_index':field['field_index']}
+59 | …             locators.append({'path':path,'scalar_type':{str:'string',int:'integer',float:'number',bool:'boolean',type(None):'null'}[…
+   |               ^^^^^^^^
+60 | …     walk(payload,[])
+61 | …     sources.append({'source':doc['source'],'locators':locators})
+   |
+
+E701 Multiple statements on one line (colon)
+  --> tests/test_authored_geography.py:64:36
+   |
+62 |     def replace(node:object)->None:
+63 |         if isinstance(node,dict):
+64 |             if 'raw_sha256' in node:node['raw_sha256']=replacements[node['raw_sha256']]
+   |                                    ^
+65 |             for value in node.values():replace(value)
+66 |         elif isinstance(node,list):
+   |
+
+E701 Multiple statements on one line (colon)
+  --> tests/test_authored_geography.py:65:39
+   |
+63 |         if isinstance(node,dict):
+64 |             if 'raw_sha256' in node:node['raw_sha256']=replacements[node['raw_sha256']]
+65 |             for value in node.values():replace(value)
+   |                                       ^
+66 |         elif isinstance(node,list):
+67 |             for value in node:replace(value)
+   |
+
+E701 Multiple statements on one line (colon)
+  --> tests/test_authored_geography.py:67:30
+   |
+65 |             for value in node.values():replace(value)
+66 |         elif isinstance(node,list):
+67 |             for value in node:replace(value)
+   |                              ^
+68 |     replace(packet)
+69 |     frozen=freeze_authored_packet(AuthoredScopedPacket.model_validate(packet),expected_transform_sha256=packet['transform_sha256'])
+   |
+
+E702 Multiple statements on one line (semicolon)
+  --> tests/test_authored_geography.py:71:42
+   |
+69 |     frozen=freeze_authored_packet(AuthoredScopedPacket.model_validate(packet),expected_transform_sha256=packet['transform_sha256'])
+70 |     manifest={'manifest_version':'authored-json-locators-v1','raw_schema':'authored-json-fields-v1','material_kind':'AUTHORED_FIXTURE'…
+71 |     encoded=json.dumps(manifest).encode();raw_tuple=tuple(raws)
+   |                                          ^
+72 |     pins=dict(expected_manifest_sha256=sha(encoded),expected_packet_sha256=frozen.sha256,expected_transform_sha256=manifest['transform…
+73 |     scalar=derive_authored_json(encoded,frozen.payload,raw_tuple,**pins)
+   |
+
+E501 Line too long (435 > 100)
+  --> tests/test_authored_geography.py:76:101
+   |
+74 | …
+75 | …_result_sha256=scalar.sha256,expected_structure_sha256=structure_pin)
+76 | …E',**{k.removeprefix('expected_'):v for k,v in pin…t['documents']],'execution_authorized':False}
+   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^…^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+77 | …
+   |
+
+E702 Multiple statements on one line (semicolon)
+  --> tests/test_authored_geography.py:87:25
+   |
+86 | def test_identifier_order_is_lossless_without_semantic_operations()->None:
+87 |     reversed_geo=known();reversed_geo['identifiers']=list(reversed(reversed_geo['identifiers']))
+   |                         ^
+88 |     result=run(fixture((known(),reversed_geo)))
+89 |     assert result['relationships'][0]['identifier_observation']=='IDENTIFIERS_EQUAL'
+   |
+
+E501 Line too long (120 > 100)
+  --> tests/test_authored_geography.py:97:101
+   |
+95 | def test_namespaces_are_not_aliased_and_all_parents_are_retained()->None:
+96 |     result=run(fixture((known(),known('other-publisher'),known())))
+97 |     assert [r['identifier_observation'] for r in result['relationships']]==['IDENTIFIERS_DIFFERENT','IDENTIFIERS_EQUAL']
+   |                                                                                                     ^^^^^^^^^^^^^^^^^^^^
+
+E501 Line too long (110 > 100)
+   --> tests/test_authored_geography.py:102:101
+    |
+100 | @pytest.mark.parametrize(('value','status'),[
+101 |     (ABSENT,'UNMAPPED_ROOT_ABSENT'),(None,'UNMAPPED_TYPED_GEOGRAPHY'),
+102 |     ({'status':'UNKNOWN','identifiers':[],'description':None,'reason':'Authored unknown'},'DECLARED_UNKNOWN'),
+    |                                                                                                     ^^^^^^^^^^
+103 |     ({'status':'UNKNOWN','description':None,'reason':'List absent'},'UNMAPPED_TYPED_GEOGRAPHY'),
+104 |     ({'status':'KNOWN','identifiers':[],'description':'Zone described in prose','reason':None},'UNMAPPED_DESCRIPTION_ONLY'),
+    |
+
+E501 Line too long (124 > 100)
+   --> tests/test_authored_geography.py:104:101
+    |
+102 |     ({'status':'UNKNOWN','identifiers':[],'description':None,'reason':'Authored unknown'},'DECLARED_UNKNOWN'),
+103 |     ({'status':'UNKNOWN','description':None,'reason':'List absent'},'UNMAPPED_TYPED_GEOGRAPHY'),
+104 |     ({'status':'KNOWN','identifiers':[],'description':'Zone described in prose','reason':None},'UNMAPPED_DESCRIPTION_ONLY'),
+    |                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^
+105 | ])
+106 | def test_unmapped_unknown_and_description_only_do_not_become_global(value:object,status:str)->None:
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> tests/test_authored_geography.py:120:30
+    |
+118 | def test_mapping_dependency_pin_drift_is_rejected(pin:str)->None:
+119 |     mapping,*rest=fixture((known(),known()))
+120 |     value=json.loads(mapping);value[pin+'_sha256']='0'*64
+    |                              ^
+121 |     with pytest.raises(ValueError):run((json.dumps(value).encode(),*rest))
+    |
+
+E701 Multiple statements on one line (colon)
+   --> tests/test_authored_geography.py:121:35
+    |
+119 |     mapping,*rest=fixture((known(),known()))
+120 |     value=json.loads(mapping);value[pin+'_sha256']='0'*64
+121 |     with pytest.raises(ValueError):run((json.dumps(value).encode(),*rest))
+    |                                   ^
+
+E701 Multiple statements on one line (colon)
+   --> tests/test_authored_geography.py:126:35
+    |
+124 | def test_external_mapping_pin_duplicates_roots_and_unchecked_extras_fail()->None:
+125 |     data=fixture((known(),known()))
+126 |     with pytest.raises(ValueError):compare_authored_geography(*data,expected_mapping_sha256='0'*64)
+    |                                   ^
+127 |     mapping=json.loads(data[0]);mapping['roots'].pop()
+128 |     with pytest.raises(ValueError,match='every direct parent'):run((json.dumps(mapping).encode(),*data[1:]))
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> tests/test_authored_geography.py:127:32
+    |
+125 |     data=fixture((known(),known()))
+126 |     with pytest.raises(ValueError):compare_authored_geography(*data,expected_mapping_sha256='0'*64)
+127 |     mapping=json.loads(data[0]);mapping['roots'].pop()
+    |                                ^
+128 |     with pytest.raises(ValueError,match='every direct parent'):run((json.dumps(mapping).encode(),*data[1:]))
+129 |     mapping=json.loads(data[0]);mapping['roots'][1]=copy.deepcopy(mapping['roots'][0])
+    |
+
+E701 Multiple statements on one line (colon)
+   --> tests/test_authored_geography.py:128:63
+    |
+126 |     with pytest.raises(ValueError):compare_authored_geography(*data,expected_mapping_sha256='0'*64)
+127 |     mapping=json.loads(data[0]);mapping['roots'].pop()
+128 |     with pytest.raises(ValueError,match='every direct parent'):run((json.dumps(mapping).encode(),*data[1:]))
+    |                                                               ^
+129 |     mapping=json.loads(data[0]);mapping['roots'][1]=copy.deepcopy(mapping['roots'][0])
+130 |     with pytest.raises(ValueError,match='uniquely cover'):run((json.dumps(mapping).encode(),*data[1:]))
+    |
+
+E501 Line too long (108 > 100)
+   --> tests/test_authored_geography.py:128:101
+    |
+126 |     with pytest.raises(ValueError):compare_authored_geography(*data,expected_mapping_sha256='0'*64)
+127 |     mapping=json.loads(data[0]);mapping['roots'].pop()
+128 |     with pytest.raises(ValueError,match='every direct parent'):run((json.dumps(mapping).encode(),*data[1:]))
+    |                                                                                                     ^^^^^^^^
+129 |     mapping=json.loads(data[0]);mapping['roots'][1]=copy.deepcopy(mapping['roots'][0])
+130 |     with pytest.raises(ValueError,match='uniquely cover'):run((json.dumps(mapping).encode(),*data[1:]))
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> tests/test_authored_geography.py:129:32
+    |
+127 |     mapping=json.loads(data[0]);mapping['roots'].pop()
+128 |     with pytest.raises(ValueError,match='every direct parent'):run((json.dumps(mapping).encode(),*data[1:]))
+129 |     mapping=json.loads(data[0]);mapping['roots'][1]=copy.deepcopy(mapping['roots'][0])
+    |                                ^
+130 |     with pytest.raises(ValueError,match='uniquely cover'):run((json.dumps(mapping).encode(),*data[1:]))
+131 |     checked=GeographyMapping.model_validate(json.loads(data[0]))
+    |
+
+E701 Multiple statements on one line (colon)
+   --> tests/test_authored_geography.py:130:58
+    |
+128 |     with pytest.raises(ValueError,match='every direct parent'):run((json.dumps(mapping).encode(),*data[1:]))
+129 |     mapping=json.loads(data[0]);mapping['roots'][1]=copy.deepcopy(mapping['roots'][0])
+130 |     with pytest.raises(ValueError,match='uniquely cover'):run((json.dumps(mapping).encode(),*data[1:]))
+    |                                                          ^
+131 |     checked=GeographyMapping.model_validate(json.loads(data[0]))
+132 |     checked.roots[0]=checked.roots[0].model_copy(update={'reference_answers':'reject'})
+    |
+
+E501 Line too long (103 > 100)
+   --> tests/test_authored_geography.py:130:101
+    |
+128 |     with pytest.raises(ValueError,match='every direct parent'):run((json.dumps(mapping).encode(),*data[1:]))
+129 |     mapping=json.loads(data[0]);mapping['roots'][1]=copy.deepcopy(mapping['roots'][0])
+130 |     with pytest.raises(ValueError,match='uniquely cover'):run((json.dumps(mapping).encode(),*data[1:]))
+    |                                                                                                     ^^^
+131 |     checked=GeographyMapping.model_validate(json.loads(data[0]))
+132 |     checked.roots[0]=checked.roots[0].model_copy(update={'reference_answers':'reject'})
+    |
+
+E701 Multiple statements on one line (colon)
+   --> tests/test_authored_geography.py:133:35
+    |
+131 |     checked=GeographyMapping.model_validate(json.loads(data[0]))
+132 |     checked.roots[0]=checked.roots[0].model_copy(update={'reference_answers':'reject'})
+133 |     with pytest.raises(ValueError):GeographyMapping.model_validate(checked)
+    |                                   ^
+
+Found 30 errors.

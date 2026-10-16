@@ -1,0 +1,33 @@
+.F...............                                                        [100%]
+=================================== FAILURES ===================================
+_________ test_namespaces_are_not_aliased_and_all_parents_are_retained _________
+
+    def test_namespaces_are_not_aliased_and_all_parents_are_retained() -> None:
+>       result = run(fixture((known(), known("other-publisher"), known())))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_authored_geography.py:170: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_authored_geography.py:106: in fixture
+    replace(packet)
+tests/test_authored_geography.py:101: in replace
+    replace(value)
+tests/test_authored_geography.py:104: in replace
+    replace(value)
+tests/test_authored_geography.py:101: in replace
+    replace(value)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+node = {'family': 'WZDX', 'message_id': 'another-parent', 'provider_id': 'authored-provider', 'raw_sha256': 'c72f4cfb46b684690679c46346963e3de5b6b1bfa69fbf2f7a3f102066d96fd8', ...}
+
+    def replace(node: object) -> None:
+        if isinstance(node, dict):
+            if "raw_sha256" in node:
+>               node["raw_sha256"] = replacements[node["raw_sha256"]]
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E               KeyError: 'c72f4cfb46b684690679c46346963e3de5b6b1bfa69fbf2f7a3f102066d96fd8'
+
+tests/test_authored_geography.py:99: KeyError
+=========================== short test summary info ============================
+FAILED tests/test_authored_geography.py::test_namespaces_are_not_aliased_and_all_parents_are_retained
+1 failed, 16 passed in 0.36s

@@ -1383,21 +1383,30 @@ container-shape receipt is now verified in `outputs/authored_structure_v1/`, usi
 `authored_structure.py` with unchanged v1 bytes. Exact key sets/index domains and
 empty/missing/null distinctions bind to raw/v1 hashes; combined evidence is capped.
 175 focused / 800 full tests (20.39s), Ruff no-cache, strict Mypy 59 files and frozen
-reproductions PASS. Next: authored selector/geography comparison over bound inputs;
-no comparator or target mapping exists yet.
+reproductions PASS. The authored geography-identifier subset is now verified in
+`outputs/authored_geography_v1/`: all parents, exact namespaces, unknown/unmapped
+context and no claim operations. 196 focused / 821 full tests (19.28s), Ruff no-cache,
+strict Mypy 60 files and frozen reproductions PASS. This is not full affected scope,
+time/value comparison or target mapping.
 Broader time/value comparison and target correspondence remain separate gates.
 No NLP, real/reserved loader, model or claim execution; full freeze is incomplete.
 
 Latest scheduled wake: October 16 at 14:07 UTC / 09:07 Chicago, after the final
 v5 window closed at 14:00 UTC / 09:00 Chicago. All three cycles are now expired,
 unexecuted, with absent stores/execution artifacts and unchanged pins. No open
-live authorization remains; future collection needs a new explicitly approved
-additive hashed card. Never renew expired cards or replay consumed v6 captures,
+live authorization remains. A disabled new v7 proposal is saved in
+`outputs/collection_proposal_v7/`: ONE capture total, October 16 15:20 UTC through
+October 17 15:20 UTC (10:20 a.m. to 10:20 a.m. Chicago), same 4 GET/120s/20 MB per
+response/80 MB aggregate transport/decoded limits. Guard SHA82023c09…750e431;
+explicit approval is pending. No capture, service or schedule change ran. Closed-
+window intake would follow the October 17 end, with a then-current separate card. Never renew expired cards or replay consumed v6 captures,
 intake or audits. The five-hour schedule remains active and does not guarantee
 alignment with finite capture windows. Corpus, ledger and coverage are unchanged.
 
 The human requested continuation through actual Step 2 closure. Startup usage was
-18% five-hour / 61% weekly; one bounded structure prerequisite completed, with
-20%/61% at checks. Save/checkpoint each verified unit and recheck actual usage before
-advancing; retain the 80%/65% hard ceilings and leave verification/persistence room.
-No reset credits, active waiting, new service or schedule change. Step 2 is incomplete.
+18% five-hour / 61% weekly. Container structure and authored geography units are
+verified and checkpointed individually; geography checks read 25%/62%. Before more
+implementation, inspect only permitted current quarantine metadata to refine the
+remaining coverage dependency. Keep sources/labels sealed; no identity, readiness,
+quota or reference promotion. Check usage between units and preserve reserves before
+80%/65% ceilings. Step 2 remains incomplete; existing automation stays active.

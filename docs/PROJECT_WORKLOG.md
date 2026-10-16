@@ -44,7 +44,7 @@ requires explicit approval of an additive hashed card/window/resource bounds.
 | 2.2 | Pin collection/capture/split contracts and implement offline-tested capture-only boundary | verified; v2 compression correction verified | October 13 closure below: disabled hashed card/schema/manifest and separate worker, 20 focused checks, 300 full combined tests, Ruff/strict Mypy 29 files, exact frozen reproduction, preservation and active schedule parity. No live capture or split assignment. |
 | 2.3 | Source-aware decoding and policy-eligible revision candidates | verified | October 13 offline policy gate closure: ten modules/190 focused boundaries, full 490 tests, Ruff/Mypy 40 files, official schema/package verification and preserved freezes. Real quotas/reservation/semantic truth not inferred; live context gaps retained. |
 | 2.4 | Conservative grouping, exposure registry and fresh reservation | verified | October 14 actual first intake gate: four bounded captures, complete metadata/exposure screening, 40 assignments/24 reserved WZDx candidate components, zero prohibited overlap or semantic delivery; shared-parent denial passes. outputs/step2_4_closure_v1/. Quota contributions remain zero; source exclusions retained. October14 registry race correction: outputs/registry_race_fix_v1/, three regressions/full621 tests; original single-writer evidence retained. |
-| 2.5 | Bounded live collection toward per-source targets | in progress | Fifth intake/post-audit and current coverage PASS: 25,384 index 505abab2, 39 proofs, 0 prohibited merges. Five-observation WZDx 71 local changed pairs → 4 eligible pairs/2 dev/2 reserved/0 sequences; 67 quarantined pairs. Whole count supersedes historical 3-pair count. Only WZDx has source-ready registered records (5,319); NWS/IPAWS/GTFS none. Latest 580 NWS body stubs/100 IPAWS context gaps/126 GTFS version-static gaps retained. Full800 tests/static checks pass; authored input/INACTION/identity interfaces plus synthetic JSON presence reader verified, full method/reference freeze incomplete. Typed derivation/correspondence design retained; additive container-shape prerequisite verified; broader comparator/target mapping pending. All three v5 cycles expired unexecuted at the 14:07 UTC wake; no open live authorization. New collection needs a separately approved additive hashed card. |
+| 2.5 | Bounded live collection toward per-source targets | in progress | Fifth intake/post-audit and current coverage PASS: 25,384 index 505abab2, 39 proofs, 0 prohibited merges. Five-observation WZDx 71 local changed pairs → 4 eligible pairs/2 dev/2 reserved/0 sequences; 67 quarantined pairs. Whole count supersedes historical 3-pair count. Only WZDx has source-ready registered records (5,319); NWS/IPAWS/GTFS none. Latest 580 NWS body stubs/100 IPAWS context gaps/126 GTFS version-static gaps retained. Full821 tests/static checks pass; authored input/INACTION/identity interfaces plus synthetic JSON presence reader verified, full method/reference freeze incomplete. Typed derivation/correspondence design retained; container-shape and authored geography-identifier subset verified; affected scope/time/value/target mapping pending. All three v5 cycles expired unexecuted at the 14:07 UTC wake; no open live authorization. New collection needs a separately approved additive hashed card. |
 | 2.6 | Blinded silver references | pending | Two separate source-only passes, retained disagreements/failures, eligible references/exclusions and reserved-access prerequisite freeze; unresolved cross-stage dependencies block advancement. |
 | 2.7 | Freeze benchmark release and independently close Step 2 | pending | All four coverage targets, immutable manifests/labels/exposure accounting, reproduction, independent closure evidence and completed automation deletion. |
 
@@ -4765,3 +4765,48 @@ verification/persistence fit the remaining reserve. At checks: 20% five-hour / 6
 weekly; 80%/65% hard ceilings remain. Source context/quotas/equivalence, time/value/
 correspondence, other methods, reference roles and Step 2.6/2.7 remain incomplete.
 All v5 cards remain expired; no new live authorization or service was created.
+
+
+### October 16, 2026 — Narrow offline prerequisite: authored geography identifiers
+
+After structure checkpoint 5a36acf was pushed and remote/tree verified, actual
+usage22%five-hour/61%weekly permitted one bounded authored geography unit. Added
+src/saferev/authored_geography.py and tests/test_authored_geography.py. An externally
+pinned fixture mapping covers current and every available direct parent exactly;
+all source/packet/scalar/structure implementation/result pins are checked. Geography
+is reconstructed from validated scalar/container receipts, with no missing-member
+defaults. Exact namespace/identifier/kind sets compare with lossless ordering only.
+Unknown, absent, invalid and description-only roots remain unassessed/unmapped;
+no alias, geometry or natural-language meaning is inferred. Every parent and full
+missing-direct/older context plus inventory/prior-state uncertainty is retained.
+CANCEL is NOT_ASSESSED, other relations DEFER; mutations empty, actual NOT_EXECUTED.
+
+Saved complete synthetic equal/different-namespace cases, input/mapping schema,
+result bytes and pins in outputs/authored_geography_v1/. Initial third-parent fixture
+failed because one mutable identity dictionary occurred twice during recursive hash
+replacement; detached fixture copy fixes it, original traceback retained. Formatting
+diagnostics remain. 21 new cases / 196 focused tests pass1.10s; full821includingcount
+regressions pass19.28s; whole Ruff no-cache and strict Mypy60sourcefiles PASS. Frozen
+pilot and all three exact in-memory reproductions pass; no UI change. Coordinator
+software review only; no independent semantic/closure claim. All previous tracked
+inputs and production/frozen code stayed unchanged before continuity edits. No real/
+reserved source, model, reference, registry, capture or claim call in this unit.
+
+Prepared a separate disabled additive proposal outputs/collection_proposal_v7/ for
+ONE four-root capture during October16 15:20UTC–October17 15:20UTC (10:20a.m. today
+to10:20a.m. tomorrow Chicago). Four GETs/120s/20MB per response/80MB aggregate for
+transport and decoded layers separately, no retries/redirects/followups/ZIP/model.
+V2 guard/decoder/schema and absent-store checks pass; no actual preflight or capture.
+Card SHA82023c093772109fc8aeea2313436cfd4fe2ea17259c47c947b111c4a750e431. New human
+approval requested explicitly; pending, no authority inferred from the completion
+request. Wider finite timing changes no request budget, cannot alone close context/
+mirror/quota/reference gates, and closed-window intake waits until October17 end.
+All earlier expired/consumed cards stay unchanged. No service or schedule change.
+
+At geography checks usage25%five-hour/62%weekly. Next immediate action: save this
+verified unit and pending proposal, then inspect only bounded permitted current
+quarantine metadata to refine remaining coverage dependencies while approval is
+pending. Keep all sealed bodies/labels and failures; no identity/readiness/split/
+quota promotion. Larger affected-scope/time/value/target/method/reference/runtime
+work remains, as do all-source targets and Step2.6/2.7. Check actual usage between
+units and stop before the80%/65%ceilings with persistence room. Automation remains.

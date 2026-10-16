@@ -1,0 +1,19 @@
+{
+  "status": "FROZEN_INPUTS_VALID",
+  "protocol_id": "headline-source-only-pilot-v1",
+  "protocol_file_sha256": "183b365582d462fc45015b9cd7762de3b542fa13a5d796b9b242fdd320aadd15",
+  "packet_canonical_sha256": "6708e4a05cd8ff06111de8153d707931d77c4f05b3268ac62d70dbf92f2bb4e4",
+  "schema_canonical_sha256": "33030f6d69650b7b263b6f863e64dd396bb633e1cdb3b4ba4f5198b670a012e5",
+  "task_utf8_sha256": "7f22f8838cdb8a07c0aad7f6a8562e5e5e24405ed6bd8b3813285d6e78503b52",
+  "task_utf8_bytes": 86959,
+  "target_indices": [
+    1,
+    5,
+    9,
+    10,
+    14
+  ],
+  "execution_enabled": false,
+  "model_called": false,
+  "meaning": "Preflight only: no proposal generated and no semantic review performed."
+}

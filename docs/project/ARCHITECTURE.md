@@ -544,3 +544,12 @@ and empty/absent/null distinctions; a fresh walk reconciles scalar paths. Rows a
 charged before retention with a 1 MB combined receipt cap; source/node/depth/input
 checks are retained. No selector semantics, target mapping or real/reserved loader.
 Evidence: outputs/authored_structure_v1/; existing frozen modules stay unchanged.
+
+
+`authored_geography.py::compare_authored_geography` rederives externally pinned
+scalar/container evidence and validates every current/direct-parent geography root
+from an externally pinned fixture mapping. Exact machine namespace/identifier/kind
+sets compare with lossless ordering; missing/invalid/unknown/description-only roots
+remain unassessed. Context/inventory and prior/intended hash are retained, with no
+mutations, semantics, source authentication or real execution. Existing modules are
+unchanged. Evidence/schema/examples/checks: outputs/authored_geography_v1/.

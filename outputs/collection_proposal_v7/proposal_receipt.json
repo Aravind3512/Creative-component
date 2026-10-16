@@ -1,0 +1,35 @@
+{
+  "status": "PROPOSED_DISABLED_NOT_AUTHORIZED",
+  "created_at_utc": "2026-10-16T15:14:15.457433+00:00",
+  "config": {
+    "path": "outputs/collection_proposal_v7/capture_config_proposed.json",
+    "sha256": "7bbac86c34b6dc38a095ef38afcc9947b229fd1be24edb5c69c75eb082f689c5"
+  },
+  "manifest": {
+    "path": "outputs/collection_proposal_v7/collection_manifest_proposed.json",
+    "sha256": "2623d0eed1d28fa9bcba80c508caa40cd8841605478522699b913517f23675b8"
+  },
+  "guard_card": {
+    "path": "outputs/collection_proposal_v7/guard_card_proposed.json",
+    "sha256": "82023c093772109fc8aeea2313436cfd4fe2ea17259c47c947b111c4a750e431"
+  },
+  "window_chicago": "October16 10:20 a.m. to October17 10:20 a.m. CDT; ONE capture total within that window",
+  "one_cycle_maxima": {
+    "cycles": 1,
+    "dispatch_attempts": 4,
+    "retries": 0,
+    "redirects": false,
+    "wall_seconds": 120,
+    "individual_timeout_seconds": 20,
+    "per_response_transport_bytes": 20000000,
+    "total_transport_bytes": 80000000,
+    "per_response_decoded_bytes": 20000000,
+    "total_decoded_charge_bytes": 80000000
+  },
+  "current_usage_used_percent": {
+    "five_hour": 25,
+    "weekly": 62
+  },
+  "validation": "CaptureConfig/GuardCard schema and pinned implementation/decoder plus absent store PASS. No capture/preflight/intake invoked.",
+  "approval_required": "Explicit approval of this saved new finite window/card. General Step2 completion instruction does not amend exhausted or expired capture cards. Additive enabled children only after approval."
+}
