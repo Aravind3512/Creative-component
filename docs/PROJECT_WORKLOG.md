@@ -15,12 +15,14 @@ Current SEQ3 request: continue Step2. Steps2.1–2.4 have their documented histo
 gate evidence; the October14 registry concurrency defect now has a verified working
 correction. The compression defects have a verified v2 current-path correction; frozen legacy
 network APIs remain restricted to historical reproduction.
-Four four-root intake transactions and one conservative NWS body import are retained.
-A fifth four-root capture (v6) is byte-verified; intake is prepared but not executed,
-with earliest permitted invocation October 16 07:25 UTC / 02:25 Chicago.
-The current verified index contains23,550records (fbc7940d). Fourth-intake verification
+Five four-root intake transactions and one conservative NWS body import are retained.
+The fifth capture and its closed-window intake passed separate byte and metadata
+audits; five-observation coverage remains pending the current-index rebind.
+The current verified index contains 25,384 records (505abab2), after the fifth
+intake and successful corrected post-audit. Five-observation coverage rebind is
+pending; preceding four-observation counts remain historical. Fourth-intake verification
 includes a preserved failed stale-baseline audit and a separate corrected passing
-verifier. Current WZDx coverage:3eligiblepairs,2developmentgroups,1reservedgroup and
+verifier. Historical four-observation WZDx coverage:3eligiblepairs,2developmentgroups,1reservedgroup and
 0qualifyingsequences. Of40localchangedpairs,37remain quarantined across21components;
 all have possible-mirror uncertainty,8also identity/clock conflicts. Bounded provenance
 found1,267unresolvededges/498endpoints and17exact retainedrawfiles; no identity was
@@ -41,7 +43,7 @@ requires explicit approval of an additive hashed card/window/resource bounds.
 | 2.2 | Pin collection/capture/split contracts and implement offline-tested capture-only boundary | verified; v2 compression correction verified | October 13 closure below: disabled hashed card/schema/manifest and separate worker, 20 focused checks, 300 full combined tests, Ruff/strict Mypy 29 files, exact frozen reproduction, preservation and active schedule parity. No live capture or split assignment. |
 | 2.3 | Source-aware decoding and policy-eligible revision candidates | verified | October 13 offline policy gate closure: ten modules/190 focused boundaries, full 490 tests, Ruff/Mypy 40 files, official schema/package verification and preserved freezes. Real quotas/reservation/semantic truth not inferred; live context gaps retained. |
 | 2.4 | Conservative grouping, exposure registry and fresh reservation | verified | October 14 actual first intake gate: four bounded captures, complete metadata/exposure screening, 40 assignments/24 reserved WZDx candidate components, zero prohibited overlap or semantic delivery; shared-parent denial passes. outputs/step2_4_closure_v1/. Quota contributions remain zero; source exclusions retained. October14 registry race correction: outputs/registry_race_fix_v1/, three regressions/full621 tests; original single-writer evidence retained. |
-| 2.5 | Bounded live collection toward per-source targets | in progress | Fourth intake/v2 audit PASS:23,550indexfbc7940d,39proofs; original v1 verifier failure retained. Four-observation WZDx:40localpairs,3eligible currentpairs/2dev/1reserved/0seq;37quarantined in21components,all unresolvedmirrors,8also identity/clockconflicts. Bounded metadata/rawprovenance:1,267edges/498endpoints,17rawfilesexactSHA;0resolutions. 696tests and Ruff/strictMypy/frozen checks PASS. LatestNWS545stubs/IPAWS100contextgaps/GTFS133version-staticgaps persist. All3finitecyclecards explicitlyapproved in outputs/collection_approved_v5/; cycle1 missed/expired unexecuted at October16 06:36UTC check, cycles2–3 future. Proposalv5 unchanged. No Step2.6/2.7 advancement. |
+| 2.5 | Bounded live collection toward per-source targets | in progress | Fifth intake/post-audit PASS: 25,384-record index 505abab2, 1,834 incoming, 12,360 links, 5 assignment keys, 39 proofs, 0 prohibited merges. Five-observation coverage controller prepared, not run; prior four-observation 3 pairs/2 dev/1 reserved/0 sequences is historical until rebind. Current only WZDx has policy-ready registered records (5,319); latest 580 NWS body stubs/100 IPAWS context gaps/126 GTFS version-static gaps remain. Narrow offline authored packet and INACTION boundary approved/implemented; full 739 tests/static checks pass, full method/input/reference freeze incomplete. V5 cycle 1 missed; cycles 2–3 retain original windows. |
 | 2.6 | Blinded silver references | pending | Two separate source-only passes, retained disagreements/failures, eligible references/exclusions and reserved-access prerequisite freeze; unresolved cross-stage dependencies block advancement. |
 | 2.7 | Freeze benchmark release and independently close Step 2 | pending | All four coverage targets, immutable manifests/labels/exposure accounting, reproduction, independent closure evidence and completed automation deletion. |
 
@@ -4438,3 +4440,48 @@ real scoped extraction/target mapping, runtime/role delivery manifests, all four
 source targets/context/equivalence and two reference passes remain open. Next
 live task is v6 intake after 07:25 UTC / 02:25 Chicago with fresh usage, current
 index/dependency/store/concurrency checks and a separately pinned actual result.
+
+### October 16, 2026 — Step 2.5: fifth intake and corrected post-audit PASS
+
+After approved v6 window closed, actual preflight at 07:25:25 UTC verified usage
+49% five-hour / 54% weekly, clean main 4c41951, then-current 23,550 index, exact
+card/dependency/config/DB/all24capture pins, absent run and 1,794 tracked-file
+baseline. Executed intake once. Original result SHA
+35e0ab8b6d41c52080e930208fa1ffb1312694be4134958b88f120f0e42e8a9e:
+1,834 new VERSION records / 12,360 LINK events / five assignment keys. Complete
+current index 25,384 / SHA505abab26f88cb712579fa589e4bd432d5565b2006f1a54ce5ec8190f4b522af.
+No source-semantic delivery, model or claim call. Snapshotted committed registry
+ce78ffb9 before original result was separately pinned and post-audited once.
+
+Corrected v2 post-audit PASS: prior count derived from exact pinned JSONL23550 plus
+incoming1834 equals25384; all39originalproofs, actualevents and full index/version/
+component gates pass. Components2807quarantined/20reserved/274development,0prohibited
+merges. All24capture files unchanged; old tracked files changed only expected marker.
+Source-ready registered records: WZDx5319; no ready NWS/IPAWS/GTFS records in current
+index. Readiness is necessary, not eligible-pair credit. Latest cohort retains580NWS
+body stubs,100IPAWScontextgaps and126GTFSexplicitversion/static gaps plus all hard
+exclusions; no unknown was defaulted. Prior three-pair WZDx coverage is historical
+until rebound to this new index/component state. Never add historicalcounts.
+
+Exact committed and post-audit snapshots/decompression proofs retained in v6
+execution folder; latest raw177,388,101bytes SHA07fe4bd52abb51f3b99de3bb3c1cae35c6f25693486ea4e4659a1dd49c2ffb2f,
+archive30,709,807bytes SHAdf2dc0e5dcbf630328d9cb900367a0c7eaf04b769426c1d773dd6559aad2f73d.
+All previous archives/history/failures retained. Original v4 stale-count failure
+remains intact; new intake reused corrected pinned-count gate, not literal19768.
+
+Prepared additive outputs/real_wzdx_five_capture_v1/inventory.py while intake ran;
+no inventory/access invocation yet. Parent four-capture function AST gates match
+exactly after only count/descriptive string changes; original four capture pins
+remain, fifth from actual v6 byte audit/card. Eight source paths have no recorded
+graph issue, best effort, generation2026-10-15T05:20:55Z; source pins retained.
+65focused tests3.01s/full739tests17.09s, whole Ruffno-cache/strictMypy60files PASS.
+No frozen/production code altered in this phase. A process-list inspection was
+sandbox-denied; no escalation/retry was needed and intake continued normally.
+
+Next immediate action: save verified intake, then run five-observation controller
+once with external successful intake-audit SHA
+00e772351ed669f2ef948273538a52cd15e1c21b3cb39a57437a6b3c11d5445e.
+Keep source output sealed, snapshot after STRUCTURAL access, preserve all failures,
+check current receipt/policy/index/exposure/group binding and frozen sequence rules,
+then checkpoint actual counts. New conflicts may reduce prior contributions.
+Step2.5/2.6/2.7 remain incomplete; no coverage or semantic claim from intake alone.

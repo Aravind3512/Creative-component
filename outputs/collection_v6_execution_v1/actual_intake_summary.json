@@ -1,0 +1,13 @@
+{
+  "status": "MEMBERSHIP_COMMITTED_NO_SEMANTIC_ACCESS",
+  "all_attempts": 4,
+  "incoming_records": 1834,
+  "new_assignment_keys": 5,
+  "new_link_events": 12360,
+  "registry_sha256": "ce78ffb92d82c81d09acb2803c2a0499060c613fd3dad80a3536fd41e132fa8d",
+  "next_metadata_index": {
+    "path": "outputs/membership_runs/seq3-intake-proposed-20261016T065500Z/metadata_index.jsonl",
+    "sha256": "505abab26f88cb712579fa589e4bd432d5565b2006f1a54ce5ec8190f4b522af"
+  },
+  "eligible_real_pairs": 0
+}

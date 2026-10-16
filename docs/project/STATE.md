@@ -40,17 +40,27 @@ Exact saved prompt: docs/STEP2_WORK_PROMPT.md. No research work ran during setup
 First delivered heartbeat completed the context-gap audit. User then requested
 continuation; context provenance and current-index WZDx rebind below are verified.
 
-## Current Step 2.5 — fourth intake, coverage and bounded provenance verified
+## Current Step 2.5 — fifth intake verified; five-observation coverage pending
 
-Current complete index: **23,550 records**, outputs/membership_runs/seq3-intake-proposed-20261015T173000Z/metadata_index.jsonl,
-SHA fbc7940d7e02779031f34ec3d56021a205d53087df610283e54e714308dcf6b0.
+Current complete index: **25,384 records**,
+`outputs/membership_runs/seq3-intake-proposed-20261016T065500Z/metadata_index.jsonl`,
+SHA `505abab26f88cb712579fa589e4bd432d5565b2006f1a54ce5ec8190f4b522af`.
+Fifth intake committed once: 1,834 new records, 12,360 links, five assignment keys;
+separate corrected post-audit verifies 39 proofs and prior 23,550 + incoming 1,834.
+Components: 2,807 quarantined / 20 reserved / 274 development; zero prohibited
+merge components. Only WZDx has policy-ready registered records (5,319); other three
+families have none. Readiness alone is not eligible pair/group/sequence coverage.
+Current coverage is pending rebind to this index; previous three-pair contribution
+below is historical, not automatically current. Evidence: v6 execution/intake audit.
+
+Historical fourth-intake index was 23,550 / fbc7940d.
 Fourth intake committed once:1,851newrecords/14,327links/5assignmentkeys;39original
 proofs verified. Original post-audit failed on a copied19768baseline; its code/log/
 error/snapshot remain unchanged. Additive outputs/collection_v4_post_audit_v2/ derives
 the count from the exact pinned21,699prior index and passes all original gates.
 Checkpoint60100fad913439d1c47d62cd9aa2ecd1f92ec697 pushed/remote verified.
 
-Four-observation WZDx coverage is **3eligiblepairs,2developmentgroups,1reservedgroup,
+Historical four-observation WZDx coverage was **3eligiblepairs,2developmentgroups,1reservedgroup,
 0qualifyingsequences**;40localchangedpairs include37quarantined candidates. Whole
 count supersedes previousinventories,never additive historicalpairIDs. Shortfalls:
 47pairs/8devgroups/9reservedgroups/3sequences. All37quarantinedpairs/21components have
@@ -65,9 +75,9 @@ LatestNWS545body stubs/IPAWS100profilegaps/GTFS133explicitversion-staticgaps per
 Latest696tests21.47s,Ruffno-cache,strictMypy54projectfiles plus newauditors and frozen
 reproduction pass. Countfix adds4regressions; test-onlyruntime3.14Mypy passes, initial
 combined3.11numpy-stub diagnostic retained. Productioncode/UI/frozenprotocols unchanged.
-Latest exact ledger 166,119,822 bytes / SHA
-e83bf4448d9e9824db4751c362e2f0cd1a1bcc4c58efefa2a99862fbf70353e2;
-28,905,784-byte lossless archive exactly decompressed; all previous snapshots/raw/history
+Latest exact ledger 177,388,101 bytes / SHA
+07fe4bd52abb51f3b99de3bb3c1cae35c6f25693486ea4e4659a1dd49c2ffb2f;
+30,709,807-byte lossless archive exactly decompressed; all previous snapshots/raw/history
 retained. Coverage/provenance/proposal checkpointfb69f8eac279ef742400cdd1d17cbece97c8c491
 pushed/remoteverified,tree73fd5d91a10698517c2c2a1066f52609f796bbd4.
 GitHub accepted62.21MiB sealedreport with a nonblocking50MiBrecommendationwarning;
@@ -135,17 +145,28 @@ All 1,710 preexisting tracked files stayed unchanged during capture/audit. One
 STRUCTURAL ACCESS only; no source semantics/model/claim, membership or coverage
 credit. Approval/store and byte-audit folder are consumed; never replay them.
 
-Separate membership card `6eb19101809abb01c00a58974010fcf778eaf8df61d5886f1f080dbbf5165082`,
-run_intake.py and corrected v2 post-auditor are prepared, **not executed**. Earliest
-intake is **07:25 UTC / 02:25 Chicago**, after the window closes. Before invocation,
-recheck current complete 23,550-record index, dependencies, source bytes, usage and
-concurrency; preserve this card and make an additive amendment if superseded.
-The static context card allows only the original ZIP with explicit realtime version
-match, no versionless fallback/new download. Expected early-window refusal smoke
-passed before creating any intake attempt or changing the ledger. Focused 15 tests
-2.52s/full 696 tests 17.52s, Ruff no-cache, strict Mypy 57 files, frozen pilot/saved
-reproductions pass. No actual intake start/run/result exists. All prior failures and
-draft diagnostics remain. See the execution README for exact continuation commands.
+V6 intake executed once after 07:25 UTC, with fresh 49% five-hour / 54% weekly
+usage, exact then-current index/code/store pins and 1,794 tracked-file baseline.
+Actual result `35e0ab8b6d41c52080e930208fa1ffb1312694be4134958b88f120f0e42e8a9e`:
+1,834 new records / 12,360 links / five assignment keys. Corrected v2 post-audit
+PASS: complete 25,384-record index, all 39 original proofs, zero prohibited merges.
+All 24 capture files and prior tracked inputs preserved; exact committed/post-audit
+snapshots retained and decompression verified. Do not rerun intake or its auditor.
+Latest cohort: 580 NWS body stubs, 100 IPAWS context gaps, 126 GTFS version/static
+gaps; all original exclusions and hard failures retained. No pair/reference credit.
+Checks for prepared coverage controller: 65 focused tests 3.01s/full 739 tests
+17.09s, whole-repository Ruff no-cache, strict Mypy 60 files PASS. Existing frozen
+inputs unchanged. `outputs/real_wzdx_five_capture_v1/` controller is prepared and its
+function AST gates match the verified four-observation parent, with only a fifth
+receipt/config/database/raw pin and count/descriptive parameters added.
+
+Next: checkpoint this verified intake, then run the fifth-observation coverage
+controller once against exact successful audit SHA
+`00e772351ed669f2ef948273538a52cd15e1c21b3cb39a57437a6b3c11d5445e`.
+Source output stays sealed; fresh STRUCTURAL access precedes parsing. Snapshot
+registry after writes, preserve failures, compute current group-bound counts and
+checkpoint. This can reduce prior contributions if new conflicts quarantine them;
+never add historical counts. No model, claim or membership promotion by the audit.
 
 Closure assessment: `outputs/step2_closure_assessment_v1/` pins reviewed evidence.
 Step 2 remains incomplete. More snapshots cannot alone close source context, mirror

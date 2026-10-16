@@ -1,0 +1,49 @@
+{
+  "status": "PASS_ACTUAL_V6_INTAKE_AND_CORRECTED_POST_AUDIT",
+  "result_sha256": "35e0ab8b6d41c52080e930208fa1ffb1312694be4134958b88f120f0e42e8a9e",
+  "membership_card_sha256": "6eb19101809abb01c00a58974010fcf778eaf8df61d5886f1f080dbbf5165082",
+  "post_audit_sha256": "00e772351ed669f2ef948273538a52cd15e1c21b3cb39a57437a6b3c11d5445e",
+  "prior_records": 23550,
+  "incoming_records": 1834,
+  "complete_current_records": 25384,
+  "current_index": {
+    "path": "outputs/membership_runs/seq3-intake-proposed-20261016T065500Z/metadata_index.jsonl",
+    "sha256": "505abab26f88cb712579fa589e4bd432d5565b2006f1a54ce5ec8190f4b522af"
+  },
+  "new_links": 12360,
+  "new_assignment_keys": 5,
+  "original_proofs": 39,
+  "prohibited_merge_components": 0,
+  "all_24_original_capture_files_unchanged": true,
+  "original_tracked_files_checked": 1794,
+  "changed_prior_tracked_files": [
+    "data/collection_registry_v1/REGISTRY_SNAPSHOT.json"
+  ],
+  "exact_lossless_snapshots": [
+    {
+      "version": "lossless-registry-gzip-v1",
+      "runtime_file": "events.jsonl",
+      "raw_sha256": "ce78ffb92d82c81d09acb2803c2a0499060c613fd3dad80a3536fd41e132fa8d",
+      "raw_bytes": 177380782,
+      "archive_file": "registry_snapshots/ce78ffb92d82c81d09acb2803c2a0499060c613fd3dad80a3536fd41e132fa8d.jsonl.gz",
+      "archive_sha256": "d99feef7ef458a056b86d92ed041ce136bd96d1666466e05d2d6c959aba20d99",
+      "archive_bytes": 30707008
+    },
+    {
+      "version": "lossless-registry-gzip-v1",
+      "runtime_file": "events.jsonl",
+      "raw_sha256": "07fe4bd52abb51f3b99de3bb3c1cae35c6f25693486ea4e4659a1dd49c2ffb2f",
+      "raw_bytes": 177388101,
+      "archive_file": "registry_snapshots/07fe4bd52abb51f3b99de3bb3c1cae35c6f25693486ea4e4659a1dd49c2ffb2f.jsonl.gz",
+      "archive_sha256": "df2dc0e5dcbf630328d9cb900367a0c7eaf04b769426c1d773dd6559aad2f73d",
+      "archive_bytes": 30709807
+    }
+  ],
+  "source_ready_registered_records_by_family": {
+    "WZDX": 5319
+  },
+  "policy_ready_is_not_pair_coverage": true,
+  "no_new_pair_or_sequence_credit": true,
+  "checks": "65 focused 3.01s/full739 17.09s, whole Ruffno-cache/strictMypy60files PASS; frozen inputs unchanged",
+  "review": "Coordinator verified copied count helper and every original proof/event/current-index/component gate; no semantic truth or independent closure claim."
+}

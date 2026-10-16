@@ -1,0 +1,10 @@
+{
+  "status": "ORIGINAL_ACTUAL_INTAKE_RESULT_PINNED_BEFORE_POST_AUDIT",
+  "result": {
+    "path": "outputs/membership_runs/seq3-intake-proposed-20261016T065500Z/result.json",
+    "sha256": "35e0ab8b6d41c52080e930208fa1ffb1312694be4134958b88f120f0e42e8a9e"
+  },
+  "card_sha256": "6eb19101809abb01c00a58974010fcf778eaf8df61d5886f1f080dbbf5165082",
+  "actual_membership_committed": true,
+  "source_semantics_model_or_claim_calls": 0
+}
