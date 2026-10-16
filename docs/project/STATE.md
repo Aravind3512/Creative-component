@@ -151,10 +151,25 @@ Closure assessment: `outputs/step2_closure_assessment_v1/` pins reviewed evidenc
 Step 2 remains incomplete. More snapshots cannot alone close source context, mirror
 identity, all-source coverage or reference gates. Frozen protocol sections 1/3/4/7
 require method/input-transform freeze and a resolved run manifest before reserved
-reference inspection; current later-stage exclusions remain binding. A specific
-narrow offline prerequisite extension was asked asynchronously and is **pending**.
-No such implementation or reserved reference work has started; no runtime choice,
-model call or real-data claim execution is implied by the completion request.
+reference inspection; current later-stage exclusions remain binding. The human subsequently explicitly approved the narrow offline prerequisite work;
+receipt: `outputs/scoped_packet_prerequisite_v1/authorization.json`. This exception
+covers only offline method/input-transform implementation/review needed for the
+freeze. Reserved material, model calls, runtime/provider selection and real-data
+claim execution remain excluded; general Steps 3–4 are not authorized.
+
+First bounded prerequisite implemented: `src/saferev/scoped_packet.py` and authored
+fixtures/tests in `tests/test_scoped_packet.py`. Exact source/context/prior-state
+binding, uncertainty, citation ranges, current-version leakage and unchecked-copy
+extras are checked before detached canonical bytes/hash are returned. Fixture-only
+material kind and literal false execution flag are enforced. Supplied fields are
+not raw-validated or semantically authenticated, and no real/reserved packet exists.
+Evidence/schema/authored packet: `outputs/scoped_packet_prerequisite_v1/`. Focused
+103 packet/contract tests and full 728 tests including count regressions passed;
+Ruff no-cache, strict Mypy 55 files, frozen pilot/saved reproduction passed. Retained
+draft trust-boundary finding and two regressions (model_dump discarded unchecked
+extra fields; direct recursive instance validation now rejects them). Coordinator
+review only. Next narrow unit: authored preserve-all INACTION boundary. Full method
+freeze and Step 2.6 prerequisites are still incomplete.
 
 ## Verified v4 capture — intake execution below this active status
 

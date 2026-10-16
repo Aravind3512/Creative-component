@@ -4360,3 +4360,50 @@ every registry write and checkpoint. Only after verified intake, bind a separate
 source-policy/group coverage audit. Current accepted coverage/index are unchanged.
 Pending human decision on narrow offline reference prerequisites remains pending;
 no later-stage implementation started. Step 2.5 and Step 2 are incomplete.
+
+### October 16, 2026 — Narrow offline prerequisite: authored scoped input boundary
+
+Human explicitly approved "the narrow offline prerequisite work" after the updated
+AGENTS instructions. Recorded exact authorization and exclusions in
+outputs/scoped_packet_prerequisite_v1/authorization.json and DECISIONS.md. This
+specific exception authorizes offline method/input-transform prerequisites only;
+reserved material, models, runtime/provider selection, real-data execution and
+general later-stage work remain excluded. No original protocol or capture card
+was amended by the exception. Goal: provide a bounded, exact prior-state/input
+interface needed before method comparison, using only synthetic authored fixtures.
+
+Added src/saferev/scoped_packet.py and tests/test_scoped_packet.py. The fixture-only
+packet validates exact current/direct/bounded-older/prior-provenance document set,
+prior citation ranges, unique claims/identities, native-version conflicts, missing
+source contradictions, prior-current leakage and explicit inventory uncertainty.
+It returns detached canonical byte payload and packet/prior-state hashes, verifies
+external packet/transform pins and bounds serialization while encoding. Unknown
+scope/time remains unknown; no lexical/semantic source normalization is inferred.
+Execution flag must be literal false. No real/reserved material mode, source file
+loader, inference, extraction, registry mutation, claim execution or provider choice.
+
+Initial 23 focused tests passed; one Ruff E501 was retained then formatted. Review
+found a material draft boundary defect: model_dump before revalidation discarded
+unknown unchecked-copy attributes (including a reference_answers key). Saved exact
+reproduction in review_finding.json, changed to direct recursive instance validation
+and added top-level/nested regressions. No real packet/model/release used the draft.
+Added source/conflict/uncertainty/digest/delivery-key/size/current-leakage tests; final
+103 focused packet/contract tests pass in 0.33s; full 728 tests including four prior
+count regressions pass in 18.68s. Full-repository Ruff no-cache and strict Mypy 55
+source files pass. Frozen pilot and exact in-memory legacy packet/replay/CAP checks
+pass with preserved original bytes. No UI change or UI smoke needed.
+
+Saved synthetic AUTHORED_PACKET.json, schema, exact source/test/contract/packet/state
+pins, authorization, original diagnostics and verification in
+outputs/scoped_packet_prerequisite_v1/. Updated architecture and shared state.
+Coordinator review only; no independent semantic/closure claim. Supplied fields
+remain explicitly NOT_RAW_VALIDATED; top-level key rejection is not evidence that
+arbitrary string content is label-free or that role delivery is isolated. A fixture
+COMPLETE inventory is an authored assertion. This is one interface prerequisite,
+not a full method/input freeze or Step 2.6 advancement. Ledger and real index
+unchanged by this unit. Actual usage before checks: 37% five-hour / 52% weekly.
+
+Next narrow offline unit: implement/review the authored preserve-all INACTION
+method boundary without turning inaction into semantic PRESERVE. The v6 intake
+remains separately authorized only after 07:25 UTC / 02:25 Chicago, following a
+fresh actual usage/current-index/store/dependency/concurrency check.

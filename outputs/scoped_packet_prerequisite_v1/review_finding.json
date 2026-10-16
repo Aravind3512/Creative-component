@@ -1,0 +1,11 @@
+{
+  "status": "FOUND_AND_FIXED_DRAFT_TRUST_BOUNDARY_DEFECT",
+  "finding": "Dumping an unchecked model copy before validation discarded unknown extra attributes, including an injected reference_answers key.",
+  "reproduction_before_fix": {
+    "direct_instance_revalidation": "REFUSED",
+    "freeze_using_model_dump": "ACCEPTED"
+  },
+  "fix": "Revalidate the instance directly under ContractModel revalidate_instances=always, preserving extra-field rejection through nested models.",
+  "regressions": "Top-level and nested unchecked extra-answer copies must fail.",
+  "scope": "Authored draft only; no real/reserved packet, model call, registry write or release used the draft."
+}

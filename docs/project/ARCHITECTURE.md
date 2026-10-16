@@ -492,3 +492,18 @@ published index is outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015
 Earlier current-card/index statements above are historical checkpoints. See
 outputs/nws_cohort_execution_v1/ for result pins,359proof audit and explicit blockers.
 No automatic source readiness/quota or semantic access is granted by import.
+
+## Authored scoped input boundary — October 16, 2026
+
+`scoped_packet.py` provides AuthoredScopedPacket, freeze_authored_packet and
+read_authored_packet for the narrowly authorized offline freeze prerequisite. It
+reuses claim_contract models, checks exact source-document/context/prior-provenance
+coverage and prior citation bindings, retains inventory/scope/time uncertainty,
+and returns immutable canonical bytes plus external packet/prior-state hashes.
+Unknown unchecked-copy extras fail recursive instance validation; current-version
+prior-state leakage and native identity conflicts fail explicitly. Input encoding
+is bounded to one MB while streaming JSON fragments. Only AUTHORED_FIXTURE and
+execution_authorized=false are accepted. No real source loader, extraction, model
+delivery/inference, registry write, application replay or runtime selection exists
+on this path. Source transform file pin is not a complete dependency/runtime freeze.
+Authored schema/example and actual tests/limits: outputs/scoped_packet_prerequisite_v1/.

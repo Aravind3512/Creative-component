@@ -228,3 +228,20 @@ explicit even when one edge violates time order; do not silently prune the bad e
 and advertise the other as clean lineage. Identity/time-order candidate status and
 supplied metadata completeness do not mean full policy/XSD/profile or benchmark
 eligibility. Keep 2.3 open for those boundaries plus transit/road implementations.
+
+## Narrow offline reference prerequisite exception — October 16, 2026
+
+The human explicitly answered "Approve the narrow offline prerequisite work" to
+the saved decision in outputs/step2_closure_assessment_v1/. This permits offline
+implementation/review only of the method/input-transform prerequisites needed
+before reserved reference production. The exception does not permit opening
+reserved material, invoking models, selecting final runtime/provider, executing
+real-data claims or general Steps 3–4 work. Original frozen evaluation protocol
+bytes and its dependency/coverage/reference gates remain intact. Authorization
+receipt: outputs/scoped_packet_prerequisite_v1/authorization.json.
+
+The first boundary is authored-fixture-only and explicitly does not prove raw-field
+derivation, source authenticity or clean role isolation. It is not a completed
+method freeze. Revalidate model instances directly under revalidate_instances=always
+at this boundary: dumping first can silently discard unknown unchecked-copy extras.
+Retain the draft finding/regressions; do not retroactively call the draft validated.
