@@ -1,0 +1,24 @@
+{
+  "status": "APPROVAL_AND_BYTE_AUDITOR_PREPARED_NO_CAPTURE",
+  "approved_card": {
+    "path": "outputs/collection_approved_v7/guard_card_approved.json",
+    "sha256": "45b83bb46db75e7a41ff9c6e069d495f4f4854e5b9eb214a55627556094c8f9e"
+  },
+  "parent_auditor": {
+    "path": "outputs/collection_v6_execution_v1/verify_capture.py",
+    "sha256": "b2b9ddf0aa8e593f463afafb453b5145a47ee3551d636707ddc19f3ea2bf1823"
+  },
+  "auditor_sha256": "2ee163f8b55c8f9ffe979be5e298c1698e51619f2b0cf926b0a62261af74f324",
+  "function_and_class_asts_identical_to_verified_parent": true,
+  "only_changes": [
+    "OUT",
+    "STORE",
+    "CARD",
+    "CARD_SHA",
+    "SESSION"
+  ],
+  "window_utc": {
+    "starts_at": "2026-10-16T15:20:00+00:00",
+    "ends_at": "2026-10-17T15:20:00+00:00"
+  }
+}

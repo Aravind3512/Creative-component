@@ -1,0 +1,117 @@
+{
+  "version": "step2-5-four-root-proposal-v7",
+  "status": "APPROVED_SINGLE_BOUNDED_CAPTURE",
+  "purpose": "One capture at an eligible wake during a finite 24-hour approval window. This changes window flexibility only, not the one-cycle four-request budget. May add a changed observation; cannot alone resolve context/mirror/coverage/reference gates. Does not renew any v5/v6 approval.",
+  "parent_config": {
+    "path": "data/collection_v2/seq3-intake-proposed-20261016T065500Z/config.json",
+    "sha256": "ac183aa36a323d34447568224c5553d45084609c652a77071c7599b956a52f20"
+  },
+  "cohort_id": "seq3-intake-proposed-20261016T152000Z",
+  "window_utc": {
+    "starts_at": "2026-10-16T15:20:00+00:00",
+    "ends_at": "2026-10-17T15:20:00+00:00"
+  },
+  "feeds": [
+    {
+      "family": "NWS",
+      "publisher": "National Weather Service",
+      "stream_id": "nws-configured-stream-v1",
+      "endpoint": "https://api.weather.gov/alerts/active",
+      "params": {},
+      "raw_format": "json",
+      "spec_context": "Receipt-bound source schema and policy/context checks required; capture grants no eligibility",
+      "static_feed_version": null
+    },
+    {
+      "family": "IPAWS",
+      "publisher": "FEMA IPAWS",
+      "stream_id": "ipaws-configured-stream-v1",
+      "endpoint": "https://www.fema.gov/api/open/v1/IpawsArchivedAlerts",
+      "params": {
+        "$top": "100",
+        "$orderby": "sent desc"
+      },
+      "raw_format": "json",
+      "spec_context": "Receipt-bound source schema and policy/context checks required; capture grants no eligibility",
+      "static_feed_version": null
+    },
+    {
+      "family": "GTFS_RT",
+      "publisher": "MBTA",
+      "stream_id": "gtfs-configured-stream-v1",
+      "endpoint": "https://cdn.mbta.com/realtime/Alerts.pb",
+      "params": {},
+      "raw_format": "pb",
+      "spec_context": "Receipt-bound source schema and policy/context checks required; capture grants no eligibility",
+      "static_feed_version": null
+    },
+    {
+      "family": "WZDX",
+      "publisher": "Iowa DOT",
+      "stream_id": "wzdx-configured-stream-v1",
+      "endpoint": "https://iowa-atms.cloud-q-free.com/api/rest/dataprism/wzdx/wzdxfeed",
+      "params": {},
+      "raw_format": "json",
+      "spec_context": "Receipt-bound source schema and policy/context checks required; capture grants no eligibility",
+      "static_feed_version": null
+    }
+  ],
+  "request_bounds": {
+    "cycles": 1,
+    "dispatch_attempts": 4,
+    "retries": 0,
+    "redirects": false,
+    "wall_seconds": 120,
+    "individual_timeout_seconds": 20,
+    "per_response_transport_bytes": 20000000,
+    "total_transport_bytes": 80000000,
+    "per_response_decoded_bytes": 20000000,
+    "total_decoded_charge_bytes": 80000000
+  },
+  "fresh_raw_store": "data/collection_v2/seq3-intake-proposed-20261016T152000Z",
+  "capture_only": true,
+  "model_calls": 0,
+  "claim_changes": 0,
+  "stop_behavior": "One cycle only; stop on request/window/wall/byte exhaustion; preserve every partial/failure and never retry or extend invisibly",
+  "exclusions": [
+    "No individual CAP followups",
+    "No static ZIP acquisition",
+    "No source-body semantic inspection",
+    "No readiness/group/assignment/pair credit from capture alone",
+    "NWS dissemination/completeness remains unresolved"
+  ],
+  "approval_gate": "Requires explicit approval for this new collection window. Keep this disabled proposal unchanged; approval must be an additive child with refreshed hashes and live-enabled config. Expired proposals require new window cards, never edits in place.",
+  "implementation_sha256": "8c8fbc9d69e09cc43ce2ad6b258ac6c459766c406ab7f1541b6697436f4191c2",
+  "decoder_sha256": "c582bbb9b76010f8eecacf884467b2078b764d6494600fe40ebdb1a8d9195cfb",
+  "basis": {
+    "coverage_checkpoint": {
+      "path": "outputs/real_wzdx_five_capture_v1/coverage_checkpoint.json",
+      "sha256": "6c5b6c2e29ecf240f95dd4fda5abf7288e688c1b6815b128e1b6f63597d7d917"
+    },
+    "mirror_provenance": {
+      "path": "outputs/wzdx_mirror_provenance_v1/summary.json",
+      "sha256": "757e8394b1f282ac4394d147efcf6cab95eb4a970235ac4c2bc64362ece7a08c"
+    },
+    "coverage": {
+      "eligible_pairs": 4,
+      "development_groups": 2,
+      "reserved_groups": 2,
+      "qualifying_sequences": 0
+    },
+    "limits": "67 local WZDx pairs are quarantined; five-observation current total is4/2/2/0. Other three sources have no source-policy-ready registered records. Another capture cannot alone establish context, mirror identity or semantic reference closure."
+  },
+  "proposal_baseline_registry_index": {
+    "path": "outputs/membership_runs/seq3-intake-proposed-20261016T065500Z/metadata_index.jsonl",
+    "sha256": "505abab26f88cb712579fa589e4bd432d5565b2006f1a54ce5ec8190f4b522af"
+  },
+  "index_pin_role": "Proposal baseline only; each later intake needs a separate card bound to the then-current complete index/dependencies. Never reuse an earlier membership card.",
+  "parent_proposal": {
+    "path": "outputs/collection_proposal_v6/collection_manifest_proposed.json",
+    "sha256": "1546be28a01bac645b1d2d58dd8bda03586249b07ac318ba33bd3f3372e4d097"
+  },
+  "human_approval": "Approve this single bounded capture",
+  "proposal_manifest": {
+    "path": "outputs/collection_proposal_v7/collection_manifest_proposed.json",
+    "sha256": "2623d0eed1d28fa9bcba80c508caa40cd8841605478522699b913517f23675b8"
+  }
+}

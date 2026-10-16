@@ -1,0 +1,8 @@
+{
+  "attempt_id": "8d6155db68b04c50a2d580814e8f8c86",
+  "stream": "gtfs-configured-stream-v1",
+  "request_url": "https://cdn.mbta.com/realtime/Alerts.pb",
+  "started_at": "2026-10-16T22:02:42.295331+00:00",
+  "dispatch_attempted": true,
+  "config_sha256": "fd1f01f196afa4694f5ee67539d41f0b060a3633efe92c6670b775365d7beb2e"
+}

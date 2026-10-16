@@ -1,0 +1,61 @@
+{
+  "status": "APPROVED_SINGLE_CAPTURE_AND_BYTE_AUDIT_PASS",
+  "checked_at_utc": "2026-10-16T22:04:27.437661+00:00",
+  "capture_files_preserved": 24,
+  "old_regular_files_preserved": 1961,
+  "symlink_targets_preserved": 0,
+  "old_tracked_change_only_expected_snapshot_marker": true,
+  "exact_archive_decompression": true,
+  "registry": {
+    "version": "lossless-registry-gzip-v1",
+    "runtime_file": "events.jsonl",
+    "raw_sha256": "c1fb6e12d1f9058848f86d86b70a9868245120c5b71448fdc69c30af2752f76c",
+    "raw_bytes": 177399580,
+    "archive_file": "registry_snapshots/c1fb6e12d1f9058848f86d86b70a9868245120c5b71448fdc69c30af2752f76c.jsonl.gz",
+    "archive_sha256": "64a56256b7035f7f855bbe26bc5115a52b5fb4a12c13c620caf37fa9ff4f4976",
+    "archive_bytes": 30712720
+  },
+  "source_meaning_or_reference_delivery": false,
+  "model_or_claim_calls": 0,
+  "membership_intake_run": false,
+  "index_sha256": "505abab26f88cb712579fa589e4bd432d5565b2006f1a54ce5ec8190f4b522af",
+  "coverage_credit": 0,
+  "checks": {
+    "focused": "17 passed in2.79s",
+    "full": "821 passed in18.60s includingcountregressions",
+    "ruff": "PASS whole repository no-cache",
+    "auditor_mypy": "PASS strict1file",
+    "project_mypy": "Prior strict60-source-file result remains valid; original project files unchanged",
+    "auditor_function_AST": "Identical to verified v6 parent; only five control constants changed"
+  },
+  "review": "COORDINATOR_BYTE_INTEGRITY_REVIEW_NOT_SEMANTIC_OR_INDEPENDENT_CLOSURE",
+  "pins": {
+    "outputs/collection_v7_execution_v1/preparation.json": "5879cc824c8b0c56533efa61c46ec659f437b73a725d15f51fb60eb6e6b9940c",
+    "outputs/collection_v7_execution_v1/auditor_mypy.txt": "5d4b6d285b77932e3d08212c3b4974d0a803f98ec60408ac6ccf6a063fa6c19e",
+    "outputs/collection_v7_execution_v1/protected_before.json": "5e38ab7479219472ef49f68a54ff0520e02131f20734886cd720e456301d2e5f",
+    "outputs/collection_v7_execution_v1/capture_stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/collection_v7_execution_v1/ruff.txt": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+    "outputs/collection_v7_execution_v1/protected_symlinks_before.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "outputs/collection_v7_execution_v1/audit_started.json": "b095d8413ef3edec86a9c5bb7cbdd7c358454935abebb2172b40c37099c5ef70",
+    "outputs/collection_v7_execution_v1/actual_preflight.json": "fff607b33e2761de036620c2c7e5957d75e4abd8398b44ad2f3fd017d8240e2a",
+    "outputs/collection_v7_execution_v1/focused.txt": "094ea0f9d90ccb7a5d95993e1a41e0b361fa19b3918ff8f1eed2923a2b6a0426",
+    "outputs/collection_v7_execution_v1/byte_audit.txt": "f06141274c70236c16c1d377765ac65621130f4741d49b825aa82f18db1deba8",
+    "outputs/collection_v7_execution_v1/README.md": "8b2eaa875eb3d4169b49c1c9aa03db3d9be6c282e10c188acccfa25fe096b1f2",
+    "outputs/collection_v7_execution_v1/actual_capture.json": "a91ea66996f5a050601d835ce59dec5560592d8756af2de7737b2a1814e035e0",
+    "outputs/collection_v7_execution_v1/store_hashes_before_audit.json": "52116990100e24cec0d1bf52cfe661f1220b336debaf5b06da01b4adc79199f8",
+    "outputs/collection_v7_execution_v1/verify_capture.py": "2ee163f8b55c8f9ffe979be5e298c1698e51619f2b0cf926b0a62261af74f324",
+    "outputs/collection_v7_execution_v1/final_registry_snapshot.json": "1ff244c528b57d0aa6ffd15e4a247a9568bdd9c994c1525f2c583764e3843d6a",
+    "outputs/collection_v7_execution_v1/full_pytest.txt": "8aea51e76f50ba8f6e154c6a157dc063f2a2a31b9e190ab12c1f60b3b9c2e627",
+    "outputs/collection_v7_execution_v1/registry_snapshot.json": "1ff244c528b57d0aa6ffd15e4a247a9568bdd9c994c1525f2c583764e3843d6a",
+    "outputs/collection_v7_execution_v1/transport_integrity.json": "c16b73fc9d811b0e9937f982b76e9476147c029533310490aac734e6083bbeee"
+  },
+  "usage_immediate_pre_dispatch_recheck": {
+    "five_hour_used_percent": 4,
+    "weekly_used_percent": 64
+  },
+  "usage_at_final_preservation": {
+    "five_hour_used_percent": 8,
+    "weekly_used_percent": 65
+  },
+  "substantive_work_stopped_at_weekly_ceiling": true
+}

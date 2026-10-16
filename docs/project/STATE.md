@@ -83,9 +83,9 @@ LatestNWS545body stubs/IPAWS100profilegaps/GTFS133explicitversion-staticgaps per
 Latest696tests21.47s,Ruffno-cache,strictMypy54projectfiles plus newauditors and frozen
 reproduction pass. Countfix adds4regressions; test-onlyruntime3.14Mypy passes, initial
 combined3.11numpy-stub diagnostic retained. Productioncode/UI/frozenprotocols unchanged.
-Latest exact ledger 177,394,688 bytes / SHA
-b36e44ec098d830a0e6ebb7acf01c088d016f2217a451063712174e3b60351ec;
-30,711,349-byte lossless archive exactly decompressed; all previous snapshots/raw/history
+Latest exact ledger 177,399,580 bytes / SHA
+c1fb6e12d1f9058848f86d86b70a9868245120c5b71448fdc69c30af2752f76c;
+30,712,720-byte lossless archive exactly decompressed; all previous snapshots/raw/history
 retained. Coverage/provenance/proposal checkpointfb69f8eac279ef742400cdd1d17cbece97c8c491
 pushed/remoteverified,tree73fd5d91a10698517c2c2a1066f52609f796bbd4.
 GitHub accepted62.21MiB sealedreport with a nonblocking50MiBrecommendationwarning;
@@ -1395,30 +1395,38 @@ time/value comparison or target mapping.
 Broader time/value comparison and target correspondence remain separate gates.
 No NLP, real/reserved loader, model or claim execution; full freeze is incomplete.
 
-Latest scheduled wake: October 16 at 14:07 UTC / 09:07 Chicago, after the final
-v5 window closed at 14:00 UTC / 09:00 Chicago. All three cycles are now expired,
-unexecuted, with absent stores/execution artifacts and unchanged pins. No open
-live authorization remains. A disabled new v7 proposal is saved in
-`outputs/collection_proposal_v7/`: ONE capture total, October 16 15:20 UTC through
-October 17 15:20 UTC (10:20 a.m. to 10:20 a.m. Chicago), same 4 GET/120s/20 MB per
-response/80 MB aggregate transport/decoded limits. Guard SHA82023c09…750e431;
-explicit approval is pending. No capture, service or schedule change ran. Closed-
-window intake would follow the October 17 end, with a then-current separate card. Never renew expired cards or replay consumed v6 captures,
-intake or audits. The five-hour schedule remains active and does not guarantee
-alignment with finite capture windows. Corpus, ledger and coverage are unchanged.
+All v5 windows remain expired unexecuted; v6 remains consumed. The human explicitly
+approved the saved v7 card. Additive approved children/receipt are retained in
+`outputs/collection_approved_v7/`, original proposal unchanged. Approved card SHA
+45b83bb46db75e7a41ff9c6e069d495f4f4854e5b9eb214a55627556094c8f9e.
+Actual one-cycle capture completed October16 22:02:41–22:02:42 UTC /17:02 Chicago:
+4 GETs /4HTTP200, 577,831 transport /5,933,190 decoded bytes in1.376155s. Separate
+byte audit passes all original gates and preserves24capture files/1,961prior tracked
+files. Evidence: `outputs/collection_v7_execution_v1/`. Capture/store/auditor are
+consumed; never replay. No readiness/coverage/intake or semantic promotion.
+
+The approved window closes October17 15:20 UTC /10:20 a.m. Chicago. Next immediate
+live-data action is closed-window intake only after that time and a fresh actual
+usage/current full-index/dependency/concurrency check plus a separately pinned card.
+Use the corrected prior-count verifier; do not reuse any earlier membership card.
+The current25,384-index and WZDx4/2/2/0 stay unchanged. No new service/schedule change.
 
 The human requested continuation through actual Step 2 closure. Container structure
 and authored geography units are verified and checkpointed. Current quarantine
 metadata is now bound: 67 pairs / 24 components, all possible mirrors, five also
 identity/clock conflicts. Source-bound identity proof remains required; no semantic
 promotion or count increase. Diagnostic prefix/archive checks pass; current ledger
-is b36e44ec / 177,394,688 bytes and the 25,384-record index is unchanged.
+was b36e44ec before the new byte-audit ACCESS; latest ledger is c1fb6e12 /
+177,399,580 bytes, exactly snapshotted/decompressed. The25,384-record index is unchanged.
 
-At latest usage, 31% five-hour / 63% weekly. Save this bounded result and stop before
-another implementation/full-verification cycle risks the 65% weekly ceiling; leave
-persistence room. Next offline unit is affected-subentity selector comparison under
-the existing authored-only scope when actual usage permits. New v7 live approval is
-pending; no live capture may run without it. All-source coverage/context/equivalence,
-full method/input/reference/runtime and independent closure gates remain open.
-Step 2 is incomplete; the existing automation remains active. No reset credits or
-active reset waiting; never probe the same unchanged quarantine flags repeatedly.
+V7 approval startup usage was1%five-hour/64%weekly, immediate pre-dispatch recheck
+4%/64%, audit check5%/64%. Finish preservation/GitHub checkpoint and stop new
+substantive work before the65%weekly ceiling; no intake before window closure.
+Next offline prerequisite remains affected-subentity selector comparison when
+actual usage permits. All-source coverage/context/equivalence, full method/input/
+reference/runtime and independent closure gates remain open. Step2 is incomplete;
+existing automation stays active. No reset credits or active reset waiting.
+
+Final preservation usage: **8% five-hour / 65% weekly USED**. Weekly ceiling reached;
+substantive work stopped. Finish only the authorized GitHub persistence, then let
+future scheduled wakes recheck actual limits. No active waiting or reset credits.

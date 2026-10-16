@@ -16,6 +16,7 @@ gate evidence; the October14 registry concurrency defect now has a verified work
 correction. The compression defects have a verified v2 current-path correction; frozen legacy
 network APIs remain restricted to historical reproduction.
 Five four-root intake transactions and one conservative NWS body import are retained.
+A sixth four-root observation (approved v7) is byte-verified and sealed, not yet intaken.
 The fifth capture and its closed-window intake passed separate byte and metadata
 audits; current five-observation WZDx coverage is 4 eligible pairs / 2 development
 groups / 2 reserved groups / 0 qualifying sequences, with 67 quarantined local pairs.
@@ -44,7 +45,7 @@ requires explicit approval of an additive hashed card/window/resource bounds.
 | 2.2 | Pin collection/capture/split contracts and implement offline-tested capture-only boundary | verified; v2 compression correction verified | October 13 closure below: disabled hashed card/schema/manifest and separate worker, 20 focused checks, 300 full combined tests, Ruff/strict Mypy 29 files, exact frozen reproduction, preservation and active schedule parity. No live capture or split assignment. |
 | 2.3 | Source-aware decoding and policy-eligible revision candidates | verified | October 13 offline policy gate closure: ten modules/190 focused boundaries, full 490 tests, Ruff/Mypy 40 files, official schema/package verification and preserved freezes. Real quotas/reservation/semantic truth not inferred; live context gaps retained. |
 | 2.4 | Conservative grouping, exposure registry and fresh reservation | verified | October 14 actual first intake gate: four bounded captures, complete metadata/exposure screening, 40 assignments/24 reserved WZDx candidate components, zero prohibited overlap or semantic delivery; shared-parent denial passes. outputs/step2_4_closure_v1/. Quota contributions remain zero; source exclusions retained. October14 registry race correction: outputs/registry_race_fix_v1/, three regressions/full621 tests; original single-writer evidence retained. |
-| 2.5 | Bounded live collection toward per-source targets | in progress | Fifth intake/post-audit and current coverage PASS: 25,384 index 505abab2, 39 proofs, 0 prohibited merges. Five-observation WZDx 71 local changed pairs → 4 eligible pairs/2 dev/2 reserved/0 sequences; 67 quarantined pairs in24components: all67plausible mirrors,5alsoidentity/clock flags; fixed-code metadata only, no identity resolution. Whole count supersedes historical 3-pair count. Only WZDx has source-ready registered records (5,319); NWS/IPAWS/GTFS none. Latest 580 NWS body stubs/100 IPAWS context gaps/126 GTFS version-static gaps retained. Full821 tests/static checks pass; authored input/INACTION/identity interfaces plus synthetic JSON presence reader verified, full method/reference freeze incomplete. Typed derivation/correspondence design retained; container-shape and authored geography-identifier subset verified; affected scope/time/value/target mapping pending. All three v5 cycles expired unexecuted at the 14:07 UTC wake; no open live authorization. New collection needs a separately approved additive hashed card. |
+| 2.5 | Bounded live collection toward per-source targets | in progress | Fifth intake/post-audit and current coverage PASS: 25,384 index 505abab2, 39 proofs, 0 prohibited merges. Five-observation WZDx 71 local changed pairs → 4 eligible pairs/2 dev/2 reserved/0 sequences; 67 quarantined pairs in24components: all67plausible mirrors,5alsoidentity/clock flags; fixed-code metadata only, no identity resolution. Whole count supersedes historical 3-pair count. Only WZDx has source-ready registered records (5,319); NWS/IPAWS/GTFS none. Latest 580 NWS body stubs/100 IPAWS context gaps/126 GTFS version-static gaps retained. Full821 tests/static checks pass; authored input/INACTION/identity interfaces plus synthetic JSON presence reader verified, full method/reference freeze incomplete. Typed derivation/correspondence design retained; container-shape and authored geography-identifier subset verified; affected scope/time/value/target mapping pending. All v5 cycles expired unexecuted. Human approved v7; its one capture/byte audit passed and is consumed. Closed-window intake waits until October17 15:20UTC plus fresh usage/current-index checks. |
 | 2.6 | Blinded silver references | pending | Two separate source-only passes, retained disagreements/failures, eligible references/exclusions and reserved-access prerequisite freeze; unresolved cross-stage dependencies block advancement. |
 | 2.7 | Freeze benchmark release and independently close Step 2 | pending | All four coverage targets, immutable manifests/labels/exposure accounting, reproduction, independent closure evidence and completed automation deletion. |
 
@@ -4856,3 +4857,48 @@ source-dependent progress needs genuinely new identity/context proof, not repeat
 probing or promotion from copied metadata. V7 proposal stays disabled pending human
 approval; no new service or schedule change. Step2.5/2.6/2.7 remain incomplete and
 automation stays active. Preserve failures, all-source targets and sealed materials.
+
+
+### October 16, 2026 — Step 2.5: approved v7 capture and byte audit verified
+
+The human explicitly selected “Approve this single bounded capture” for saved v7
+card82023c09…750e431, covering one four-root capture October16 15:20–October17 15:20UTC.
+Startup usage1%five-hour/64%weekly. Original proposal preserved; additive enabled
+config/manifest/card/receipt saved in outputs/collection_approved_v7/. Approved card
+45b83bb46db75e7a41ff9c6e069d495f4f4854e5b9eb214a55627556094c8f9e. No old card renewed.
+Prepared outputs/collection_v7_execution_v1/verify_capture.py from verified v6 parent;
+only five control constants differ and every function/class AST matches exactly.
+17 focused guard/decoder checks pass2.79s, full821includingcountregressions pass
+18.60s, whole Ruffno-cache/strictauditorMypy PASS; unchanged project/frozen evidence
+remains current. No UI change. Immediate usage recheck4%/64%; actual preflight verifies
+approved window/code/decoder/input pins, unused store, clean old tracked state and
+1,961-file hash baseline. No other implementation/intake unit was launched.
+
+Executed the single capture once at22:02:41.466481–22:02:42.842636UTC/17:02Chicago.
+Four GETs/fourHTTP200; 577,831transport/5,933,190decoded bytes in1.376155s. No retry,
+redirect, followup, ZIP, model or claim call. Raw responses preserved before source
+interpretation. Separate byte audit PASS: all receipts, EOF/encoding/decoded hashes,
+window/time/byte budgets; all24capture files and prior1,961tracked files unchanged.
+Auditor/store/capture are consumed; never replay. Bodies remain sealed; no source
+meaning, reference, membership, readiness or coverage promotion. Coordinator byte
+integrity review only, no semantic/independent closure claim.
+
+Exactly one STRUCTURAL ACCESS; prior ledger prefix preserved. Latest177,399,580bytes
+SHA c1fb6e12d1f9058848f86d86b70a9868245120c5b71448fdc69c30af2752f76c; lossless archive
+30,712,720bytes SHA64a56256b7035f7f855bbe26bc5115a52b5fb4a12c13c620caf37fa9ff4f4976
+compressed SHA and exact decompression pass. Older snapshots/sidecars/raw/failures
+retained. Only expected snapshot marker changed among prior tracked files before
+continuity updates. Current complete index25,384/505abab2 and WZDx4/2/2/0 unchanged.
+
+Next immediate action: save verified capture/audit and stop new substantive work
+near65%weekly (audit reading5%five-hour/64%weekly). The window closes October17
+15:20UTC/10:20a.m.Chicago; no intake before that time. Then require fresh actualusage,
+full then-current index/dependency/store/concurrency gates, separate hashed intake
+card and corrected pinned-prior-count post-audit. Never reuse prior membership runs.
+Offline affected-subentity comparison and all source/context/equivalence/reference
+and independent closure gates remain incomplete. Keep automation active; no new
+service/schedule or reset-credit consumption. Preserve exact evidence and failures.
+
+Final preservation usage: **8% five-hour / 65% weekly USED**. Weekly ceiling reached;
+substantive work stopped. Finish only the authorized GitHub persistence, then let
+future scheduled wakes recheck actual limits. No active waiting or reset credits.
