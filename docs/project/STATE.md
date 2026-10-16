@@ -91,6 +91,8 @@ Checks passed: 44 focused tests (5.06s), full 696 tests (39.79s), Ruff no-cache,
 strict Mypy for 54 project files and three auditors, frozen pilot and saved
 reproductions. The initial Mypy namespace diagnostic is retained; the check with
 explicit-package-bases passes. The ledger is unchanged.
+Preparation checkpoint `b0392cdab00ff576309e5842031d11afdaaed1ac` was pushed to
+GitHub and verified against remote main and tree `e041c1f2cce047e14c2c89b20df5a97ee69d367c`.
 
 Next: existing scheduledwake inside firstwindow may execute cycle1 exactlyonce,
 only after fresh usage/latestinstructions/hash/window/lock/store/concurrencychecks.

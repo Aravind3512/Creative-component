@@ -4224,8 +4224,12 @@ duplicate module names because the three scripts share a basename; retained
 without suppression or source changes. The exact ledger c3a6a54f is unchanged;
 no registry writes occurred. The final usage check was 46% five-hour / 46% weekly.
 
-Next immediate step: save this verified preparation, then the existing scheduled wake
-inside the first window can execute cycle 1 once after fresh usage/time/hash/store/
+Preparation checkpoint `b0392cdab00ff576309e5842031d11afdaaed1ac` was pushed to the
+authorized private GitHub repository. Remote main and tree
+`e041c1f2cce047e14c2c89b20df5a97ee69d367c` match locally; workspace was clean.
+
+Next immediate step: the existing scheduled wake inside the first window can execute
+cycle 1 once after fresh usage/time/hash/store/
 concurrency checks. Preserve the actual byte audit and registry snapshot, checkpoint,
 then perform a separate intake bound to the current index after the window closes.
 Do not actively wait or create another service. Skip missed windows without renewal.
