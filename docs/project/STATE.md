@@ -40,33 +40,52 @@ Exact saved prompt: docs/STEP2_WORK_PROMPT.md. No research work ran during setup
 First delivered heartbeat completed the context-gap audit. User then requested
 continuation; context provenance and current-index WZDx rebind below are verified.
 
-## Current Step 2.5 — fourth intake verified by additive corrected audit
+## Current Step 2.5 — fourth intake, coverage and bounded provenance verified
 
-October15Chicago/October16UTC: fourth closed-cohort intakeCOMMITTED. Successful
-separate audit outputs/collection_v4_post_audit_v2/intake_audit.json verifies39proofs,
-1,851newrecords/14,327links/5assignmentkeys; prior21,699 pluscohort=current23,550.
-Currentindex outputs/membership_runs/seq3-intake-proposed-20261015T173000Z/metadata_index.jsonl,
-SHAfbc7940d7e02779031f34ec3d56021a205d53087df610283e54e714308dcf6b0.
-Currentcomponents2,292quarantined/25reserved/271development,0prohibitedmerges.
-4,295readyWZDxrecords are notpaircredit. Latest545NWSbody stubs,100IPAWScontextgaps,
-133GTFSexplicitversion/staticgaps remain; no source/model/reference/claimexecution.
+Current complete index: **23,550 records**, outputs/membership_runs/seq3-intake-proposed-20261015T173000Z/metadata_index.jsonl,
+SHA fbc7940d7e02779031f34ec3d56021a205d53087df610283e54e714308dcf6b0.
+Fourth intake committed once:1,851newrecords/14,327links/5assignmentkeys;39original
+proofs verified. Original post-audit failed on a copied19768baseline; its code/log/
+error/snapshot remain unchanged. Additive outputs/collection_v4_post_audit_v2/ derives
+the count from the exact pinned21,699prior index and passes all original gates.
+Checkpoint60100fad913439d1c47d62cd9aa2ecd1f92ec697 pushed/remote verified.
 
-Originalpost-audit FAILED duecopied19768literalbaseline instead ofpinned21,699.
-Failurecode/log/error/start/snapshot retainedunchanged; intakeNEVERreplayed. Separate
-v2verifier derivescountfrom exactpinnedpriorbytes, retains allotherproof/event/index/
-componentgates.4regressionsPASS3.19s/full696tests30.36s,Ruffno-cache,strictMypy54project
-andv2auditor3.11PASS;test-onlyruntime3.14typecheckPASS. Initialcombined3.11numpy-stub
-diagnostic retained separately, no suppressions. Verification.json recordslimits.
-Threeexactlosslessledgerarchives kept:commitcb45ed27,failed3907116d,successful
-51692d8cfc513ce95f344bf380785ecae5e63062b5223269a5d8ddf4ae91dcbf.
-Allpriortrackedbytesexceptcanonicaldocs/marker preserved;24capturefiles unchanged.
+Four-observation WZDx coverage is **3eligiblepairs,2developmentgroups,1reservedgroup,
+0qualifyingsequences**;40localchangedpairs include37quarantined candidates. Whole
+count supersedes previousinventories,never additive historicalpairIDs. Shortfalls:
+47pairs/8devgroups/9reservedgroups/3sequences. All37quarantinedpairs/21components have
+unresolvedpossiblemirrors;8alsoidentity/eventclockconflicts. Bounded provenance
+covers1,267edges/498endpoints (328exposedlegacy,170freshstructural) and17exactretained
+rawfiles/23,954,991bytes. No identityresolved,source-body semantics/referenceanswers
+delivered,readiness/context/link/split promoted or protectedconflict/exposure erased.
+Evidence: outputs/real_wzdx_four_capture_v1/,wzdx_quarantine_diagnostic_v1/,
+wzdx_mirror_provenance_v1/. Source-bound identity/context proof remains a blocker.
+LatestNWS545body stubs/IPAWS100profilegaps/GTFS133explicitversion-staticgaps persist.
 
-Next: saveintake/failure/correctioncheckpoint, then run preparedfour-observation
-WZDxcoverage at outputs/real_wzdx_four_capture_v1/ against successfulv2audit/current
-registry. Controllerrequires amendedv2auditpin; it has NOT executed. Prior2pairs/
-1dev/1reserved/0seq are historical tothreecaptureindex, awaitingcurrentgrouprebind.
-Step2.5 remainsinprogress,alltargets/references/global-equivalence gates open.
-No furtherlivecaptureapproval remains, no Steps3–4 or finalruntimechoice.
+Latest696tests21.47s,Ruffno-cache,strictMypy54projectfiles plus newauditors and frozen
+reproduction pass. Countfix adds4regressions; test-onlyruntime3.14Mypy passes, initial
+combined3.11numpy-stub diagnostic retained. Productioncode/UI/frozenprotocols unchanged.
+Latest exactledger166,114,930bytes/SHA
+c3a6a54f1cc9d1f2d4940510ae5095b357d91fb73e61e449e1aa1d6a5a72d3b9;
+28,904,416byte losslessarchive exactlydecompressed,allprevioussnapshots/raw/history
+retained. Current finalcoverage/provenance checkpoint follows these verified results.
+
+Three finite futurecyclecards are **disabled**, outputs/collection_proposal_v5/:
+Oct16UTC03:30–04:00,08:30–09:00,13:30–14:00; ChicagoOct15 22:30–23:00,
+Oct16 03:30–04:00,08:30–09:00. Each4GETmax/120s/20srequest/20MBresponse/80MBtransport
+anddecodedaggregatecaps separately; batch12GETmax/360s/240MB perlayer. Samefourroots,
+no retries/redirects/followups/ZIP/model/claims. Schema/pins/disabled/absentstorechecks
+PASS; no newcapture/service started. BatchSHA
+e32b80df75572beced7fa2fd1a03d72709b0a4ba427974e4f4e1922a22d3cfcb.
+Next: explicit approval of all3fixedcycles orfirstonly. Create additiveenabledchildren
+only for approvedcycles, preserve proposalbytes and skip missedwindows. Recheck
+actualusage/currentinstructions/hashes/locks/stores percycle. Each closed-window
+intake needs its THEN-CURRENT index/dependencycard and original-result post-audit;
+use corrected pinned-prior count pattern. More snapshots may addzero and do not
+resolve the37mirrorpairs or other context gaps automatically. Lastusage28%5h/44%
+weekly; belowceilings. Proof/newcaptureapproval gates stop substantivework, not usage.
+Schedule remainsactive. Step2.5/alltargets/equivalence/referencefreeze incomplete;
+no Step2.6/2.7closure,Steps3–4,realclaimexecution or finalruntimechoice.
 
 ## Verified v4 capture — intake execution below this active status
 

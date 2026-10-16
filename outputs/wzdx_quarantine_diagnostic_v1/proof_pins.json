@@ -1,0 +1,5 @@
+{
+  "outputs/real_wzdx_four_capture_v1/coverage_checkpoint.json": "dfd91781366a29de7d8e5c2bf6bc8b50954e0d34e6e2a4c902a848f39ffa1325",
+  "outputs/real_wzdx_four_capture_v1/group_bound_pair_rows.json": "1051ab6a8ba8986149e3c04599a6b965fd2e46301d3557af3cadad06ecb8a57c",
+  "src/saferev/group_registry.py": "1fc5e0c4a158459daed76736c3779da241e88bc9a8e55e27ea655c5d40f57390"
+}

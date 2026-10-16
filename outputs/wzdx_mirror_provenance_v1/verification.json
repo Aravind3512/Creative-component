@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "target_components": 21,
+  "endpoints": 498,
+  "raw_files_exact": 17,
+  "raw_bytes_hashed": 23954991,
+  "full_suite": "696 passed in21.47s",
+  "ruff_no_cache": "PASS",
+  "strict_mypy_project54_and_auditor": "PASS",
+  "prior_tracked_files_checked": 1576,
+  "only_changed_prior_tracked_files": [
+    "data/collection_registry_v1/REGISTRY_SNAPSHOT.json",
+    "docs/PROJECT_WORKLOG.md",
+    "docs/project/STATE.md"
+  ],
+  "three_structural_access_events_only": true,
+  "entire_prior_ledger_prefix_preserved": true,
+  "exact_snapshot_raw_sha256": "c3a6a54f1cc9d1f2d4940510ae5095b357d91fb73e61e449e1aa1d6a5a72d3b9",
+  "exact_snapshot_raw_bytes": 166114930,
+  "no_identity_resolution_or_reference_claim": true,
+  "review": "Coordinator verified target-only component membership, opaque metadata clue categories, retained raw SHA/byte cap and complete current-index binding. Raw presence/copy keys do not establish identity proof or semantic truth."
+}

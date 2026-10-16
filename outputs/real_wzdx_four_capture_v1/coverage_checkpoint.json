@@ -1,0 +1,70 @@
+{
+  "candidate_dispositions": {
+    "CHANGED_OBSERVATION": 40,
+    "CLOCK_CONTENT_CONFLICT": 1821,
+    "CLOCK_ONLY_OBSERVATION": 1,
+    "REPEAT": 1201
+  },
+  "captures": 4,
+  "development_contributing_groups": 2,
+  "eligible_current_group_bound_pairs": 3,
+  "global_cross_source_equivalence": "NOT_COMPLETE; counts are not independent trials",
+  "local_policy_eligible_pairs": 40,
+  "pair_identity": "Whole four-observation inventory uses ordered frozen version keys; do not add historical pair-ID counts to this total",
+  "proof_paths_hashes": {
+    "data/collection_v1/seq3-intake-20261014T051154Z/captures.sqlite": "979d31cde2ec7f4a39b9e291b41ec7fcc7c30ce0f982c8548e582fe37d8130a6",
+    "data/collection_v1/seq3-intake-20261014T051154Z/config.json": "1ef4d4a2e8ec262744ec603f7df7be5b6dd085ea36559556a6efde77a6719fac",
+    "data/collection_v1/seq3-intake-20261014T051154Z/raw/2d99105949d12b3a1c08324b4cd4381dc87b51ecf8cabfd9cc4e71f10fe21cce": "2d99105949d12b3a1c08324b4cd4381dc87b51ecf8cabfd9cc4e71f10fe21cce",
+    "data/collection_v2/seq3-intake-20261014T223936Z/captures.sqlite": "47b8241b78efee155e471b0177b0a61cc2d14a2e631348ddf654cec752ad4029",
+    "data/collection_v2/seq3-intake-20261014T223936Z/config.json": "5def070ced150cb3a7687ddb17319f297d96dae3f27e74a28984b525cf07e60a",
+    "data/collection_v2/seq3-intake-20261014T223936Z/raw/af20702f5467970ca71878425a12480d9a807c3922683942554ad6fc00843a00": "af20702f5467970ca71878425a12480d9a807c3922683942554ad6fc00843a00",
+    "data/collection_v2/seq3-intake-proposed-20261015T123000Z/captures.sqlite": "d85f569dab7857894f64789b99185d6bdc66fc35068e4287fdad8312df63c8ed",
+    "data/collection_v2/seq3-intake-proposed-20261015T123000Z/config.json": "8aea21cae6ae184410ee5494798d1f9bc08077b05acc7498052efaf11c0b51f4",
+    "data/collection_v2/seq3-intake-proposed-20261015T123000Z/raw/cad807faee40b4711b5eacf0994a9459a04abc7ada02ac35eaab8f0acfc6dcb7": "cad807faee40b4711b5eacf0994a9459a04abc7ada02ac35eaab8f0acfc6dcb7",
+    "data/collection_v2/seq3-intake-proposed-20261015T173000Z/captures.sqlite": "d983e71a64b9da3dabbde4216518022d7da149f7b4893111af7a955269ed4796",
+    "data/collection_v2/seq3-intake-proposed-20261015T173000Z/config.json": "aee845daeff6513f81df7f62d853b97f0a24d5fb3b6756021120336e1144ac20",
+    "data/collection_v2/seq3-intake-proposed-20261015T173000Z/raw/8f4f2e8e9fb0543de69cbbb272a2e6d6a87b3eb99bb9af3c064719a6549fd2e6": "8f4f2e8e9fb0543de69cbbb272a2e6d6a87b3eb99bb9af3c064719a6549fd2e6",
+    "outputs/collection_v4_post_audit_v2/intake_audit.json": "d210576fae1c60b2c7c202707a47f3c88514abc6887d592071ab256d5e55c36f",
+    "outputs/membership_runs/seq3-intake-proposed-20261015T173000Z/metadata_index.jsonl": "fbc7940d7e02779031f34ec3d56021a205d53087df610283e54e714308dcf6b0",
+    "outputs/real_wzdx_four_capture_v1/inventory.py": "451ffb7db3a26e820a320f87ae09efbada689efde6dccb0b5ffebde7e25702b9",
+    "src/saferev/capture_binding.py": "19f0a200d81c2a50b4160758ad9ffb1a709b921809b86eedad5652e2fc4321ee",
+    "src/saferev/group_registry.py": "1fc5e0c4a158459daed76736c3779da241e88bc9a8e55e27ea655c5d40f57390",
+    "src/saferev/mechanical_groups.py": "8bb2545f98076c9beb699fd99d4e0e5ad589522cd5aa607cee3d550e2212eab6",
+    "src/saferev/metadata_index.py": "85fb55389043a0a601fb49c97e89bdd2352c8293bb4a7a5bee6029281080cbbe",
+    "src/saferev/policy_inventory.py": "ddb538c1de46315efdc35cc329dcb323808b0e1a4b4955028eba08e68fe15306",
+    "src/saferev/sequence_paths.py": "b10b2835744e7ad00f025e6e0f5ef9e41bc3cfe9958f0e411acb4469504658f0",
+    "src/saferev/source_schema.py": "d00c184685049033a34c5f13cc93b5397b4ac267aa43c326e9ac7bd51f7194f5",
+    "src/saferev/specs/manifest.json": "41b21561b34ddefeff28e38429cda20db84824bfcd54badf07386de928548746",
+    "src/saferev/wzdx_policy.py": "bcddd58807a3f185560c0e40411d4d4f8819f24d7a8671aea72d7b28d66eb7cf"
+  },
+  "qualifying_three_version_sequences": 0,
+  "quarantined_local_pairs": 37,
+  "reference_labels_or_model_claim_calls": 0,
+  "registered_index": {
+    "path": "outputs/membership_runs/seq3-intake-proposed-20261015T173000Z/metadata_index.jsonl",
+    "sha256": "fbc7940d7e02779031f34ec3d56021a205d53087df610283e54e714308dcf6b0"
+  },
+  "registry_snapshot_sha256": "05fc742d8505d8a25da1400a2eb032e4562c94a3b1aa0742bb92e11da59d7e56",
+  "reserved_contributing_groups": 1,
+  "shortfalls": {
+    "development_groups": 8,
+    "pairs": 47,
+    "reserved_groups": 9,
+    "sequences": 3
+  },
+  "snapshot_context_gap_counts": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "snapshot_issue_counts": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "source_inventory_reproduced_exactly_in_memory": true,
+  "source_meaning_inspected": false,
+  "status": "FOUR_REAL_WZDX_OBSERVATIONS_CURRENT_GROUP_BOUND_COVERAGE"
+}

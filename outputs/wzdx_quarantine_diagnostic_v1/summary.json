@@ -1,0 +1,14 @@
+{
+  "eligibility_or_membership_changes": 0,
+  "limits": "Counts are code occurrences per pair, not distinct failures or independent trials. No reason is discharged by this diagnostic.",
+  "local_pairs": 40,
+  "pair_occurrences_by_component_reason_code": {
+    "SOURCE_IDENTITY_OR_EVENT_CLOCK_CONFLICT": 8,
+    "UNRESOLVED_PLAUSIBLE_MIRROR": 37
+  },
+  "quarantined_contributing_components": 21,
+  "quarantined_pairs": 37,
+  "registry_sha256": "db9905a0853022e7d049b4790b0e6c90b6b93920b1f2e91fc8915b19bba87033",
+  "source_body_or_reference_delivery": false,
+  "status": "FIXED_METADATA_QUARANTINE_CODES_VERIFIED"
+}

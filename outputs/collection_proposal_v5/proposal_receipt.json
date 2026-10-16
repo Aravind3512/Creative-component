@@ -1,0 +1,30 @@
+{
+  "status": "THREE_DISABLED_CARDS_SCHEMA_HASH_BOUNDS_AND_STORE_CHECKS_PASSED",
+  "batch": {
+    "path": "outputs/collection_proposal_v5/batch_proposal.json",
+    "sha256": "e32b80df75572beced7fa2fd1a03d72709b0a4ba427974e4f4e1922a22d3cfcb"
+  },
+  "cycle_card_pins": [
+    {
+      "path": "outputs/collection_proposal_v5/cycle_01/guard_card_proposed.json",
+      "sha256": "7abf0a15ca064009d08cd02e1268b70e1ccfd68dc7c39737d4282a5877cc7ba4"
+    },
+    {
+      "path": "outputs/collection_proposal_v5/cycle_02/guard_card_proposed.json",
+      "sha256": "70e7921c14c9c334248455546371075c0de023261c663a160c3cec4fa0060b46"
+    },
+    {
+      "path": "outputs/collection_proposal_v5/cycle_03/guard_card_proposed.json",
+      "sha256": "946a13b124cf05d3c917ba9fd9b43264d22b047a4610cb4f57b83bd12eea2554"
+    }
+  ],
+  "all_configs_live_enabled": false,
+  "all_raw_stores_absent": true,
+  "all_three_feed_definitions_identical_to_parent": true,
+  "guard_and_decoder_pins_verified": true,
+  "total_request_max": 12,
+  "total_transport_cap": 240000000,
+  "total_decoded_charge_cap": 240000000,
+  "new_network_worker_model_or_service_calls": 0,
+  "production_code_changes": false
+}

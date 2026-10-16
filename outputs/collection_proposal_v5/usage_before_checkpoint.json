@@ -1,0 +1,11 @@
+{
+  "five_hour_used_percent": 28,
+  "weekly_used_percent": 44,
+  "five_hour_duration_minutes": 300,
+  "weekly_duration_minutes": 10080,
+  "ordinary_usage_allowed": true,
+  "ceiling_five_hour_used_percent": 80,
+  "ceiling_weekly_used_percent": 65,
+  "stop_gate": "No new live approval; retained mirror evidence did not resolve identity/context proofs",
+  "reset_credits_consumed": false
+}

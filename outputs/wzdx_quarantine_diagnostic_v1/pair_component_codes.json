@@ -1,0 +1,417 @@
+[
+  {
+    "component": "3a4e4256c358b9b3ccf543ace85d14135027b1c83d38ea18e24a08db922de97a",
+    "component_reason_codes": [
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:2e2941268adda2508a14c45de947c8e6d0c94ee268edcb00aa2d6997564a8340"
+  },
+  {
+    "component": "3a4e4256c358b9b3ccf543ace85d14135027b1c83d38ea18e24a08db922de97a",
+    "component_reason_codes": [
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:56c42fca0dd6be9bae3c71c8155784344951cc0365f0b161bee6d7206f37d127"
+  },
+  {
+    "component": "22883fa7bd5c701e411c770b22238321f008c75d357a781a127fa1c6c4482540",
+    "component_reason_codes": [
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:690988e4d920b47a4ffb8cedf95e753c91d4477b91fd109565d7831602f226c0"
+  },
+  {
+    "component": "9d4c21513e980b60efea98e862212a5a929e9d9930371ddbcaa2e133c0887409",
+    "component_reason_codes": [
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:eacd647d95dabf2fcabc8fe556f9dc37c1543d94706b38993ead1aa0607481c3"
+  },
+  {
+    "component": "f9a53f51994d6b9490e5e413fe9d61437b4c161b2e8dd02dc0c807a410fa131b",
+    "component_reason_codes": [
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:13183810d045ded3e6374f735baa5820912e35be12f5554b0fb0903826ba37c4"
+  },
+  {
+    "component": "7aecf458b8211d4440ea950791289bc08058e2f53e143c594eab422e113464ef",
+    "component_reason_codes": [
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:62cc6781a14367a2d93f2c13d3c31f1b1518ae7e44821fe7fdd09dde69b07af0"
+  },
+  {
+    "component": "8e59bcb6e8c7486263af75208d908442026cf869afe08f78555840ed339ae456",
+    "component_reason_codes": [
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:d548c944b1b60f111d0eb1fcf695cfba444b5b7e35c81cbae44a406b14bfbbeb"
+  },
+  {
+    "component": "e6a1a498d2a2a12636bfd07e2e05d74f29d768ba3fb784cc1862ba4ceb0d9610",
+    "component_reason_codes": [
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:1e5ff6beac01f8536a743fe6f24290e5be44de4c249aa9ca70c8462592cec858"
+  },
+  {
+    "component": "8b1f1780eb687f251ba92fb94e58e8378480b1fe080b2da6408cbe220bb71ddd",
+    "component_reason_codes": [
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:82150d33a971596b421cf9c4c1d564849e40b809858563aa0006ac8afbb70da2"
+  },
+  {
+    "component": "9e7e3bb5a3898fa5a65bf251b823107f53f04e38c000f1faaf42f7022446f2e2",
+    "component_reason_codes": [
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:16ca477cecd67bc4b8ad222e06fb195e33a1d737f9d5f7175431a6e7a3f067e7"
+  },
+  {
+    "component": "1f2ec5e9fd6223b2d2d06db05be1250cc7dc983ec384cee691f7891bcdc41a95",
+    "component_reason_codes": [
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:2684672662d9209a9b6d239f0156c3849b8a18ab6d52b3359c67722affee90b7"
+  },
+  {
+    "component": "1f2ec5e9fd6223b2d2d06db05be1250cc7dc983ec384cee691f7891bcdc41a95",
+    "component_reason_codes": [
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:fde8d233a69bf908d672ec6f03137ee5244b9442a1a66f4ddc35677c17f08b5a"
+  },
+  {
+    "component": "b281ddf8289d8057c21ed7e84b411070731b6046248e4aae53c5322cc9fc7a0b",
+    "component_reason_codes": [
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:c9f4fc55dafe0f9e0b487518909247709b50bc659073691bc3543f9cfcbf0d0e"
+  },
+  {
+    "component": "d037b20aefd88466ec82d67bdfdc27b70340487cdd6d8ca638856411621e1ff2",
+    "component_reason_codes": [
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:084b533de81bf55332d08f5dd51441139161846ebfe0cd437faeee189e19d004"
+  },
+  {
+    "component": "b5d0410c288b76b5d4bdba855ea190d6acd48e5cce6d120d490ae8bf661f08fa",
+    "component_reason_codes": [
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:29e30d04a80d8bb76dd7e090f1bcaf5f912bdfb34b949cf802d38c7dfa04ccc5"
+  },
+  {
+    "component": "2daddbab089853f487ef9d9203c6f2ea6fae367c5768ab656cd0b951ba5e7800",
+    "component_reason_codes": [
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:2d12639c3c7998afb4cf2062f99257125eb21c7b3c6085758813b652522c1193"
+  },
+  {
+    "component": "2daddbab089853f487ef9d9203c6f2ea6fae367c5768ab656cd0b951ba5e7800",
+    "component_reason_codes": [
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:94e056d4bf96f05fcc46031e74dab783d87fe87318c82750146784fc5a033ef2"
+  },
+  {
+    "component": "2daddbab089853f487ef9d9203c6f2ea6fae367c5768ab656cd0b951ba5e7800",
+    "component_reason_codes": [
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:a8138ab0c0fdaa02e598847b4b0cdb0642f23ba55c8443cbfa5cf3a6557ca892"
+  },
+  {
+    "component": "2daddbab089853f487ef9d9203c6f2ea6fae367c5768ab656cd0b951ba5e7800",
+    "component_reason_codes": [
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:2341321c3cd1c8cd259635fe34367afb6632d7ebc4d5b27f871117779c6d5964"
+  },
+  {
+    "component": "2daddbab089853f487ef9d9203c6f2ea6fae367c5768ab656cd0b951ba5e7800",
+    "component_reason_codes": [
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:34620a71497d438d9df2dc0a53c9b83fd2082e6f5bb24b2ef07797495d5ed51a"
+  },
+  {
+    "component": "2daddbab089853f487ef9d9203c6f2ea6fae367c5768ab656cd0b951ba5e7800",
+    "component_reason_codes": [
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:de2fe5fe83618e177c967b98481613ad5886e1431555a5d0bc4f93deb7c38662"
+  },
+  {
+    "component": "2daddbab089853f487ef9d9203c6f2ea6fae367c5768ab656cd0b951ba5e7800",
+    "component_reason_codes": [
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:dde4e7ddc4b72e19008eef3997e9cd3d230f7985e02f7fa885e073efaa99b68b"
+  },
+  {
+    "component": "2daddbab089853f487ef9d9203c6f2ea6fae367c5768ab656cd0b951ba5e7800",
+    "component_reason_codes": [
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:9350b563bf52979b84ca0a1e06213fde19fcb4775bda11c84bd1f9e29a3492d4"
+  },
+  {
+    "component": "2daddbab089853f487ef9d9203c6f2ea6fae367c5768ab656cd0b951ba5e7800",
+    "component_reason_codes": [
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:f7f54d525c048a88f70dd82bc615a55ab476a8da66d6aca9cef7fabdad83a0d6"
+  },
+  {
+    "component": "2daddbab089853f487ef9d9203c6f2ea6fae367c5768ab656cd0b951ba5e7800",
+    "component_reason_codes": [
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:b2b02f8b761da0c8a86137cb2673074891dc073603c109d90698526c1f554223"
+  },
+  {
+    "component": "ded3ed7017b127b36ec182c7346ff3df209a4532af678ce77d791ac6d3a29e6e",
+    "component_reason_codes": [
+      "SOURCE_IDENTITY_OR_EVENT_CLOCK_CONFLICT",
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:d729c02c926d5ecd91bc39ac41be87ce0f83c693bba9e7cf8cf96c7352a15f8b"
+  },
+  {
+    "component": "ded3ed7017b127b36ec182c7346ff3df209a4532af678ce77d791ac6d3a29e6e",
+    "component_reason_codes": [
+      "SOURCE_IDENTITY_OR_EVENT_CLOCK_CONFLICT",
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:37423c77fa9f5a1968c6f8e1a9216e3aea74674532fe62744ed7bdd09a9a0bdc"
+  },
+  {
+    "component": "210b8bd405a934147b0f8fb0d7988e73469168b9ccd8babb9407075c9d874d18",
+    "component_reason_codes": [
+      "SOURCE_IDENTITY_OR_EVENT_CLOCK_CONFLICT",
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:8b2effb6c7c4903b3b69a5c81fab58952248be89ad33a6de6fa7581d7d6261f5"
+  },
+  {
+    "component": "210b8bd405a934147b0f8fb0d7988e73469168b9ccd8babb9407075c9d874d18",
+    "component_reason_codes": [
+      "SOURCE_IDENTITY_OR_EVENT_CLOCK_CONFLICT",
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:b322a8d17e3a4ac670afe14f5906da1e1b83f38a1409f1c3d9a423efe6bc6f6e"
+  },
+  {
+    "component": "b4728a8eaef45cded050c95268d24b9c9a92267749d223a7dc3ee5126ff3c7e4",
+    "component_reason_codes": [
+      "SOURCE_IDENTITY_OR_EVENT_CLOCK_CONFLICT",
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:aeec639bd9155d41c84d0e93ad2af76ad508aef80c7bc2bba836469f17dd1a01"
+  },
+  {
+    "component": "b4728a8eaef45cded050c95268d24b9c9a92267749d223a7dc3ee5126ff3c7e4",
+    "component_reason_codes": [
+      "SOURCE_IDENTITY_OR_EVENT_CLOCK_CONFLICT",
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:3c246332cf03cea8bdd0375c27c34532e553baf8350695d54cf5226ee18528a0"
+  },
+  {
+    "component": "f9a17c2a4de97a368af9344dd60cff8da08ba1c0b7d798138aeebb599b1dd4a1",
+    "component_reason_codes": [
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:9a9b69e9967303651be1599094915bc5befb97ba86f3627a58cc413ffbdb8438"
+  },
+  {
+    "component": "f9a17c2a4de97a368af9344dd60cff8da08ba1c0b7d798138aeebb599b1dd4a1",
+    "component_reason_codes": [
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:10396f684885c84b15d809749ce3a2eaba7b693513d1af59654b3d4e20144c3f"
+  },
+  {
+    "component": "eaebae2edc7827ce6e6fbcfc56a29371f81787187c55299203be1bb6ceafa8b4",
+    "component_reason_codes": [
+      "SOURCE_IDENTITY_OR_EVENT_CLOCK_CONFLICT",
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:e6b5dd8e0832a3e88a38e5301eaa57a1489d8c4a755318627a002a4cb838540e"
+  },
+  {
+    "component": "c281cca5e4efd2ce206c350daa6b3436ee506e94c54d96eb492b3f0b713f7759",
+    "component_reason_codes": [
+      "SOURCE_IDENTITY_OR_EVENT_CLOCK_CONFLICT",
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:51b6d922a21a2223ebf1b7bffebed02934184ffb679223559d85a5aefd596120"
+  },
+  {
+    "component": "47efd7a20ae13ee725c06f98c11e3c9f127fe6230bd6ec87d8a99d65f520d68a",
+    "component_reason_codes": [
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:dac3bbf7ee6323bf9d2f562d91c2714d920b2519e3c0029588be4397750c5bd8"
+  },
+  {
+    "component": "47efd7a20ae13ee725c06f98c11e3c9f127fe6230bd6ec87d8a99d65f520d68a",
+    "component_reason_codes": [
+      "UNRESOLVED_PLAUSIBLE_MIRROR"
+    ],
+    "component_status": "quarantined",
+    "original_pair_exclusion_codes": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:67edf10e42236f419ef5567458833044c64ae4c983cefe04ced14eb37def3283"
+  }
+]

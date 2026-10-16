@@ -15,14 +15,15 @@ Current SEQ3 request: continue Step2. Steps2.1–2.4 have their documented histo
 gate evidence; the October14 registry concurrency defect now has a verified working
 correction. The compression defects have a verified v2 current-path correction; frozen legacy
 network APIs remain restricted to historical reproduction.
-Four actual four-root intake transactions and one conservative NWS body import are
-retained. Fourth intake and additive corrected post-audit PASS:23,550current records,
-indexfbc7940d. Original failed stale-baseline verifier and all evidence are preserved.
-Current component state changed; historical three-capture WZDx2pairs/1reserved/1dev/
-0sequences require current-index rebind before credit. Latest intake itself grants
-zero pair/sequence credit. All64NWS body nodes remain unready; latest545NWSbody stubs,
-100IPAWScontextgaps,133GTFSexplicit-version/staticgaps remain. No reference labels
-or semantic claims; every source target and Step2.6/2.7 prerequisite remains open.
+Four four-root intake transactions and one conservative NWS body import are retained.
+The current verified index contains23,550records (fbc7940d). Fourth-intake verification
+includes a preserved failed stale-baseline audit and a separate corrected passing
+verifier. Current WZDx coverage:3eligiblepairs,2developmentgroups,1reservedgroup and
+0qualifyingsequences. Of40localchangedpairs,37remain quarantined across21components;
+all have possible-mirror uncertainty,8also identity/clock conflicts. Bounded provenance
+found1,267unresolvededges/498endpoints and17exact retainedrawfiles; no identity was
+resolved or exposure erased. LatestNWS/IPAWS/GTFScontextgaps persist. Step2.5 remains
+in progress; allsource targets, global equivalence and reference gates remain open.
 
 ## Step 2 live tracker
 
@@ -38,7 +39,7 @@ requires explicit approval of an additive hashed card/window/resource bounds.
 | 2.2 | Pin collection/capture/split contracts and implement offline-tested capture-only boundary | verified; v2 compression correction verified | October 13 closure below: disabled hashed card/schema/manifest and separate worker, 20 focused checks, 300 full combined tests, Ruff/strict Mypy 29 files, exact frozen reproduction, preservation and active schedule parity. No live capture or split assignment. |
 | 2.3 | Source-aware decoding and policy-eligible revision candidates | verified | October 13 offline policy gate closure: ten modules/190 focused boundaries, full 490 tests, Ruff/Mypy 40 files, official schema/package verification and preserved freezes. Real quotas/reservation/semantic truth not inferred; live context gaps retained. |
 | 2.4 | Conservative grouping, exposure registry and fresh reservation | verified | October 14 actual first intake gate: four bounded captures, complete metadata/exposure screening, 40 assignments/24 reserved WZDx candidate components, zero prohibited overlap or semantic delivery; shared-parent denial passes. outputs/step2_4_closure_v1/. Quota contributions remain zero; source exclusions retained. October14 registry race correction: outputs/registry_race_fix_v1/, three regressions/full621 tests; original single-writer evidence retained. |
-| 2.5 | Bounded live collection toward per-source targets | in progress | Fourth actual capture/intake and additive v2 post-audit PASS:39proofs,1,851newrecords,14,327links,5assignmentkeys,current23,550indexfbc7940d. Original v1 count-verifier failure retained; no intake retry. Corrected pinned-prior count plus4regressions/full696tests/Ruff/strictMypyPASS. Currentcomponents2,292quarantined/25reserved/271development,0prohibitedmerges. Four-observation WZDx inventory prepared, not run; historical2pairs/1dev/1reserved/0seq awaits rebind. NWS64unready bodies/latest545stubs,IPAWS100contextgaps,GTFS133version/staticgaps unresolved. All targets/references/global-equivalence gates incomplete; no further live approval. Evidence outputs/collection_v4_execution_v1/ and outputs/collection_v4_post_audit_v2/. |
+| 2.5 | Bounded live collection toward per-source targets | in progress | Fourth intake/v2 audit PASS:23,550indexfbc7940d,39proofs; original v1 verifier failure retained. Four-observation WZDx:40localpairs,3eligible currentpairs/2dev/1reserved/0seq;37quarantined in21components,all unresolvedmirrors,8also identity/clockconflicts. Bounded metadata/rawprovenance:1,267edges/498endpoints,17rawfilesexactSHA;0resolutions. 696tests and Ruff/strictMypy/frozen checks PASS. LatestNWS545stubs/IPAWS100contextgaps/GTFS133version-staticgaps persist. Three finite futurecyclecards are disabled in outputs/collection_proposal_v5/; explicit newwindow approval required. No Step2.6/2.7 advancement. |
 | 2.6 | Blinded silver references | pending | Two separate source-only passes, retained disagreements/failures, eligible references/exclusions and reserved-access prerequisite freeze; unresolved cross-stage dependencies block advancement. |
 | 2.7 | Freeze benchmark release and independently close Step 2 | pending | All four coverage targets, immutable manifests/labels/exposure accounting, reproduction, independent closure evidence and completed automation deletion. |
 
@@ -4061,3 +4062,100 @@ snapshots (commitcb45ed27,failedpostaudit3907116d,successfulv251692d8c). Allpree
 trackedbytes unchanged exceptcanonicaldocs/marker;24capturefiles unchanged.
 Nextsaveverifiedintake/failure/correctioncheckpoint,then execute additivefour-
 observationWZDx inventory against successfulv2audit and current23,550index.
+
+Fourthactualintake/correctedpostaudit checkpoint60100fad913439d1c47d62cd9aa2ecd1f92ec697
+pushed and remoteSHAverified; treee257202862de48f596fd8d106109fe6b1c6fbd9a.
+Usage14%5h/41%weekly before nextboundedunit. Preparedfour-observationWZDxcontroller
+requires successfulv2audit/currentregistry51692d8c; originalfailedv1remainsretained.
+Nextexecuteonce against source-onlyreceipts and current23,550index/groupstate,
+then snapshotACCESSwrites and verifywholeinventorycounts withoutadding oldpairs.
+
+Four-observationWZDx inventoryPASS:40local eligiblechangedpairs,3currentgroup-bound
+pairs/2development/1reservedcontributinggroup/0qualifyingseq,37localpairsquarantined.
+Wholefour-observationcount supersedesprevious2pairs; do notsumhistoricalpairIDs.
+1,821clock/contentconflicts,1,201repeats,1clock-only observation remainineligible.
+All4snapshot-levelissues/gapszero doesnotwaive individualfailures. Exactsourcepolicy
+reproducedtwice in memory; sourcebearingoutputremainssealed. Currentindexfbc7940d/
+group/exposure/versionkey/receiptbinding verified.2STRUCTURAL ACCESS events only,
+originalledgerprefix/alltrackedbytesexceptworklog/markerpreserved; newlossless
+snapshot05fc742d8505d8a25da1400a2eb032e4562c94a3b1aa0742bb92e11da59d7e56
+exactlydecompressed. Shortfall47pairs/8dev/9reserved/3seq. Nextboundedunit: inspect
+fixedmetadata quarantinecausecodes for37localpairs without promotion or newsource
+access, then checkpointbothresults. No newlivepermission or Step2closure.
+
+Fixed-code quarantine diagnosticPASS (outputs/wzdx_quarantine_diagnostic_v1/):
+37quarantinedlocalpairs in21components allhaveUNRESOLVED_PLAUSIBLE_MIRROR;8also
+haveSOURCE_IDENTITY_OR_EVENT_CLOCK_CONFLICT. OpaqueIDs/fixedcodes only, no source
+fields/labels/referenceanswerdelivery. Theseare codeoccurrences perpair, not
+independentfailures. Exactfrozen source deliberately overgroups scope/native clues;
+mirroridentityneeds reviewedprovenanceproof and contextcannoteraseclockfailures.
+No codeclearing,promotion,linkresolution,membership/split orquota mutation.
+1STRUCTURAL ACCESS only;priorfullledgerprefixandnewlosslesssnapshot verified.
+696tests22.10s,Ruffno-cache,strictMypy54project+diagnosticPASS;initialE501 fixed
+beforeexecution withoriginaldiagnosticretained. Sourcegraph3pathsbest-effortcurrent
+metadata matched; exactsourcechecked. Nextresearchscope: retainededge/provenance
+inventory21components,non-promoting first. Newliveobservations requireexplicit
+additivewindowcards and mayaddzero; none currentlyapproved.
+
+Continuing usefuldependencypermittedwork: boundednon-promoting mirror-provenance
+inventory for21diagnosedcomponents only, outputs/wzdx_mirror_provenance_v1/.
+PreparedtypedcontrollerpassesRuff/strictMypy. It inspectsmetadataedgeclues and
+hashes atmost64retainedrawfiles/250MB,neverparsingsourcefields ormodelanswers.
+Compareexactscope/nativekey/copykey/namespace metadata separately; noneisautomatic
+identityproof orauthoritytoresolvemirrors. Actualcontrollerdispatchedonce; full696
+checks running. No source/model/network or context/membership mutation requested.
+Nextactualresult/snapshot, preserve allfailure/uncertainty, then checkpointresults.
+
+Bounded21component mirror-provenance inventoryPASS:1,267unresolvedmirror edges,
+498endpoints(328exposedlegacy/semantic,170realpublic/structural);1,119scopeclues,
+148native-keyclues,216sharedcopy-keyclues,220samecompletenamespace,1,047unknownscope.
+148edgesretain protectedidentity/clockconflict. Countsare overlappingmetadata
+properties,not independentproofs. All17rawfiles exactSHA,23,954,991bytes hashed;
+no bodyparse,labeldelivery,newnetwork/model oridentityresolution. Currentallowed
+metadata/bytes do notprovide a reviewedsource-bound mirrorresolutionproof; new
+identities/source-history cannotbeinferred fromscope/copy alone. Legacyexposure
+andprotectedconflicts remainbinding.0newcredit/promotion.3STRUCTURAL ACCESS only,
+fullpriorledgerprefix/exactlosslesssnapshot preserved;allpreexistingtrackedbytes
+exceptdocs/marker unchanged.696tests21.47s,Ruffno-cache/strictMypyPASS. Latestledger
+c3a6a54f1cc9d1f2d4940510ae5095b357d91fb73e61e449e1aa1d6a5a72d3b9.
+Nextproofgate: reviewedsource/issuer/stream/nativeidentity evidence and frozenrule,
+non-promoting assessment first. Furthercollection towardnewuncontaminatedgroups
+requires explicit additivewindow/resource approval and maycontributezero.
+
+### October15,2026 — Step2.5: coverage/provenance complete; finite future proposal ready
+
+Outputs/real_wzdx_four_capture_v1/,wzdx_quarantine_diagnostic_v1/ and
+wzdx_mirror_provenance_v1/ retain actual source-policy/group/sequence accounting,
+fixed quarantine causes and bounded original metadata/byte provenance. Coverage is
+3eligiblepairs/2dev/1reserved/0seq,not40localcandidates and not historicaltotals added.
+No further identity resolution is supported by this bounded metadata/byte evidence;
+reviewed source-bound proof and all protected conflict/exposure gates remain.
+All original raw/failure/history bytes and content-addressed snapshots are preserved.
+Current exactledger166,114,930bytes/SHA
+c3a6a54f1cc9d1f2d4940510ae5095b357d91fb73e61e449e1aa1d6a5a72d3b9,
+archive28,904,416bytes. Latest full696tests21.47s and staticchecks PASS.
+
+Prepared outputs/collection_proposal_v5/ as three DISABLED finite cyclecards for
+Oct16UTC03:30–04:00,08:30–09:00,13:30–14:00 (ChicagoOct15 22:30–23:00,
+Oct16 03:30–04:00 and08:30–09:00). Eachsamefourroots/4GETmax/120s/20srequest/
+20MBresponse/80MBaggregate transport and decoded caps separately. Entirebatch
+12GETmax/360s/240MBtransport/240MBdecoded. No retries/redirects/followups/ZIP/model/
+claims, always retain failures. Approval may coverall3 orfirstonly; no standing
+feedpermission, missedwindows notrenewed. BatchSHA
+e32b80df75572beced7fa2fd1a03d72709b0a4ba427974e4f4e1922a22d3cfcb.
+ThreeexistingCaptureConfig/GuardCard schema/hash/disabled/storeabsence/code checks
+PASS, no worker/network/newservice/model invoked. JSON/docs only, no unchanged
+suite repeated. Proposalbaselineindex doesnot replace separatelypinned current
+indexcard for eachlaterintake. Corrected pinned-prior verifierpattern remainsrequired.
+
+Status:Step2.5 IN PROGRESS. Next live gate: explicit approvalofall3finitecycles or
+firstonly, with fresh usage/pins/window/currenthumanstate checks before eachcycle.
+Identity/context gaps are not waived by approval or by additional rootsnapshots.
+Lastusage27%five-hour/43%weekly,below80%/65%ceilings; stoppingpoint is proof/newlive
+approval gates,not usageexhaustion. Keep scheduleactive,quiet onunchangedblockers.
+
+Finalpersistencecheck:actualusage28%five-hour/44%weekly,ordinaryusageallowed; below
+80%/65%ceilings. Exactlatestregistrysnapshotrefreshedunchangedc3a6a54f,all3disabled
+futurecard/config/manifesthashes and absentrawstores reverified. No creditreset or
+newlive/model/service call. Stop remainsnewcard/source-identity-proof gate, not
+usageexhaustion. Saveallownedcode/failure/provenance/evidence/historytogit checkpoint.
