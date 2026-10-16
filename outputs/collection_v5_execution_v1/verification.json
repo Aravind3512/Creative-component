@@ -1,0 +1,20 @@
+{
+  "status": "PASS_AUDITORS_PREPARED_NO_CAPTURE_EXECUTION",
+  "three_exact_parameter_only_derivations_verified": true,
+  "all_windows_future_and_rawstores_absent": true,
+  "actual_capture_preflight_or_audit_not_started": true,
+  "focused": "44 passed in5.06s",
+  "full_suite_plus_regressions": "696 passed in39.79s",
+  "ruff_no_cache": "PASS",
+  "strict_mypy_source_files": 54,
+  "strict_mypy_auditors": "PASS3files with explicit-package-bases",
+  "initial_tooling_diagnostic": "Initial combinedMypy saw duplicate verify_capture module names; original mypy.log retained, explicitnamespacepackage bases resolve file mapping without suppressions or code changes.",
+  "frozen_reproduction": {
+    "packet": true,
+    "replay": true,
+    "legacy_cap": true
+  },
+  "current_ledger_unchanged": true,
+  "network_model_membership_or_new_capture_calls": 0,
+  "review": "Coordinator compared each derived script byte-for-byte with the verified v4 parent after exactlyfive constant substitutions; receipt/bounded-decoder/EOF/budget/window/CAS/preservation logic unchanged. This prepares verification, not a result or credit claim."
+}

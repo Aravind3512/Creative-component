@@ -83,6 +83,15 @@ anddecodedaggregatecaps separately; batch12GETmax/360s/240MBperlayer. Samefourro
 no retries/redirects/followups/ZIP/model/claims. Schema/parent/code/decoderpins and
 absentstore/futurewindow checks PASS. No capture,service,chat or schedulechange.
 
+Pre-window preparation completed October 15 Chicago / October 16 ~03:00 UTC:
+`outputs/collection_v5_execution_v1/` contains three typed byte auditors, proofs of
+derivation from the verified v4 parent with only five constants changed, and execution
+instructions. No capture has run; actual preflight/baseline/audit files remain absent.
+Checks passed: 44 focused tests (5.06s), full 696 tests (39.79s), Ruff no-cache,
+strict Mypy for 54 project files and three auditors, frozen pilot and saved
+reproductions. The initial Mypy namespace diagnostic is retained; the check with
+explicit-package-bases passes. The ledger is unchanged.
+
 Next: existing scheduledwake inside firstwindow may execute cycle1 exactlyonce,
 only after fresh usage/latestinstructions/hash/window/lock/store/concurrencychecks.
 No activewaiting. Skip expired/missedwindows; never silentlyrenew. Per-cycle capture

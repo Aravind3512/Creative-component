@@ -4200,3 +4200,33 @@ must use THEN-CURRENT complete index/dependencycard and separate actualresultaud
 corrected pinned-prior-count pattern required. Current23,550index/3WZDxeligiblepairs/
 2dev/1reserved/0seq unchanged;37mirrors/context/exposure/clock/referencegates stayopen.
 Step2.5 remainsinprogress, no laterstage authority or quota/readinesspromotion.
+
+### October 15, 2026 — Step 2.5: pre-window byte-audit preparation
+
+The human requested resume at 02:59 UTC October 16 (21:59 Chicago October 15), before
+the first approved 03:30–04:00 UTC window. Startup usage was 41% five-hour / 45% weekly;
+HEAD 15b8966 was clean. Added `outputs/collection_v5_execution_v1/` with three typed
+byte-verification scripts and preparation, validation, logs and execution instructions.
+Each derives exactly from the verified v4 auditor by five constant substitutions for
+its approved card/hash/store/output/session; verified parent/cycle hashes and compared
+all remaining bytes. This prepares evidence verification for the approved windows.
+
+No guard/worker/network/model invocation, raw-store creation, grouping, readiness or
+quota change occurred. Actual preflight/baseline/audit files remain absent; generate
+them fresh only inside the matching window. All three approved cards retain their
+exact future windows, with original proposals preserved.
+
+Checks passed: 44 focused tests in 5.06s, full 696 tests in 39.79s, Ruff no-cache,
+strict Mypy for 54 project files and three auditors, frozen pilot and exact saved
+packet/replay/legacy CAP reproductions. The initial combined Mypy check reported
+duplicate module names because the three scripts share a basename; retained
+`mypy.log` and used `--explicit-package-bases` to map the namespace modules correctly,
+without suppression or source changes. The exact ledger c3a6a54f is unchanged;
+no registry writes occurred. The final usage check was 46% five-hour / 46% weekly.
+
+Next immediate step: save this verified preparation, then the existing scheduled wake
+inside the first window can execute cycle 1 once after fresh usage/time/hash/store/
+concurrency checks. Preserve the actual byte audit and registry snapshot, checkpoint,
+then perform a separate intake bound to the current index after the window closes.
+Do not actively wait or create another service. Skip missed windows without renewal.
+Step 2.5 remains incomplete.
