@@ -1,0 +1,16 @@
+{
+  "status": "PASS_ACTUAL_COVERAGE_PREFLIGHT",
+  "checked_at_utc": "2026-10-16T07:36:22.116617+00:00",
+  "intake_audit": {
+    "path": "outputs/collection_v6_execution_v1/post_intake_audit_v2/intake_audit.json",
+    "sha256": "00e772351ed669f2ef948273538a52cd15e1c21b3cb39a57437a6b3c11d5445e"
+  },
+  "registry_before_sha256": "07fe4bd52abb51f3b99de3bb3c1cae35c6f25693486ea4e4659a1dd49c2ffb2f",
+  "protected_tracked_files": 1830,
+  "usage": {
+    "five_hour_used_percent": 60,
+    "weekly_used_percent": 56
+  },
+  "git_head": "5d1f0148bda3999b36d748e5d92f4985755890e3",
+  "source_output_policy": "SEALED; only fixed codes/opaque IDs/aggregate counts delivered"
+}

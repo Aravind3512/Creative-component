@@ -40,7 +40,7 @@ Exact saved prompt: docs/STEP2_WORK_PROMPT.md. No research work ran during setup
 First delivered heartbeat completed the context-gap audit. User then requested
 continuation; context provenance and current-index WZDx rebind below are verified.
 
-## Current Step 2.5 — fifth intake verified; five-observation coverage pending
+## Current Step 2.5 — fifth intake and current coverage verified
 
 Current complete index: **25,384 records**,
 `outputs/membership_runs/seq3-intake-proposed-20261016T065500Z/metadata_index.jsonl`,
@@ -50,8 +50,12 @@ separate corrected post-audit verifies 39 proofs and prior 23,550 + incoming 1,8
 Components: 2,807 quarantined / 20 reserved / 274 development; zero prohibited
 merge components. Only WZDx has policy-ready registered records (5,319); other three
 families have none. Readiness alone is not eligible pair/group/sequence coverage.
-Current coverage is pending rebind to this index; previous three-pair contribution
-below is historical, not automatically current. Evidence: v6 execution/intake audit.
+Five-observation current WZDx coverage: **4 eligible pairs / 2 development groups /
+2 reserved groups / 0 qualifying sequences**, shortfalls 46 / 8 / 8 / 3. Of 71
+locally policy-eligible changed pairs, 67 remain in quarantined components. These
+whole-inventory counts supersede the historical three-pair count; never add them.
+Evidence: `outputs/real_wzdx_five_capture_v1/`. The underlying new quarantine causes
+were not independently adjudicated; prior mirror/clock/exposure failures remain.
 
 Historical fourth-intake index was 23,550 / fbc7940d.
 Fourth intake committed once:1,851newrecords/14,327links/5assignmentkeys;39original
@@ -75,9 +79,9 @@ LatestNWS545body stubs/IPAWS100profilegaps/GTFS133explicitversion-staticgaps per
 Latest696tests21.47s,Ruffno-cache,strictMypy54projectfiles plus newauditors and frozen
 reproduction pass. Countfix adds4regressions; test-onlyruntime3.14Mypy passes, initial
 combined3.11numpy-stub diagnostic retained. Productioncode/UI/frozenprotocols unchanged.
-Latest exact ledger 177,388,101 bytes / SHA
-07fe4bd52abb51f3b99de3bb3c1cae35c6f25693486ea4e4659a1dd49c2ffb2f;
-30,709,807-byte lossless archive exactly decompressed; all previous snapshots/raw/history
+Latest exact ledger 177,393,074 bytes / SHA
+f4cc5ea0781437e030523fa141e4d3f82943be347ffabacf09c4ca8f5037a8ae;
+30,710,910-byte lossless archive exactly decompressed; all previous snapshots/raw/history
 retained. Coverage/provenance/proposal checkpointfb69f8eac279ef742400cdd1d17cbece97c8c491
 pushed/remoteverified,tree73fd5d91a10698517c2c2a1066f52609f796bbd4.
 GitHub accepted62.21MiB sealedreport with a nonblocking50MiBrecommendationwarning;
@@ -160,13 +164,23 @@ inputs unchanged. `outputs/real_wzdx_five_capture_v1/` controller is prepared an
 function AST gates match the verified four-observation parent, with only a fifth
 receipt/config/database/raw pin and count/descriptive parameters added.
 
-Next: checkpoint this verified intake, then run the fifth-observation coverage
-controller once against exact successful audit SHA
-`00e772351ed669f2ef948273538a52cd15e1c21b3cb39a57437a6b3c11d5445e`.
-Source output stays sealed; fresh STRUCTURAL access precedes parsing. Snapshot
-registry after writes, preserve failures, compute current group-bound counts and
-checkpoint. This can reduce prior contributions if new conflicts quarantine them;
-never add historical counts. No model, claim or membership promotion by the audit.
+Fifth-observation coverage controller completed once, using the externally pinned
+successful audit. All five source-policy inventories reproduce exactly in memory;
+source-bearing 81,156,941-byte report stays sealed. Actual current coverage is
+4 pairs / 2 development / 2 reserved / 0 sequences from 71 local changed candidates;
+67 noncontributing rows are in quarantined components. Repeats 1,615 / clock-only 1
+/ clock-content conflicts 2,363 do not contribute. Whole snapshots have zero issue/
+context-gap counts; individual conflicts and source-history limits are retained.
+Both new events are STRUCTURAL ACCESS only; all 1,830 prior tracked inputs and full
+prior ledger prefix are preserved, and the exact final archive/decompression passes.
+No source meanings/labels/model/claim calls or readiness/membership changes occurred.
+Checks: 65 focused3.01s/full73917.09s, whole Ruffno-cache/strictMypy60files PASS.
+
+Next: save this verified coverage checkpoint, then continue only a bounded approved
+offline method/input prerequisite while actual usage permits. Do not start 2.6 or
+promote any source context/mirror proof. V5 cycles 2–3 retain their original finite
+windows (08:30–09:00 and 13:30–14:00 UTC). More snapshots cannot alone discharge
+NWS/IPAWS dissemination/completeness, GTFS explicit-version or WZDx identity gaps.
 
 Closure assessment: `outputs/step2_closure_assessment_v1/` pins reviewed evidence.
 Step 2 remains incomplete. More snapshots cannot alone close source context, mirror
@@ -198,7 +212,8 @@ method/packet/contract tests and full 739 tests including count regressions pass
 Ruff no-cache and strict Mypy 56 source files pass. No existing frozen code was
 changed. This is only an authored intention boundary; the other four methods,
 real extraction/target mapping, runtime/role/delivery manifests and full method
-freeze remain incomplete. Next live task remains the v6 intake after 07:25 UTC.
+freeze remain incomplete. V6 intake and coverage are now complete for their bounded
+gates; next optional live captures remain only the approved v5 cycles 2–3.
 
 ## Verified v4 capture — intake execution below this active status
 

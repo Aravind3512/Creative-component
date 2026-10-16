@@ -17,10 +17,11 @@ correction. The compression defects have a verified v2 current-path correction; 
 network APIs remain restricted to historical reproduction.
 Five four-root intake transactions and one conservative NWS body import are retained.
 The fifth capture and its closed-window intake passed separate byte and metadata
-audits; five-observation coverage remains pending the current-index rebind.
+audits; current five-observation WZDx coverage is 4 eligible pairs / 2 development
+groups / 2 reserved groups / 0 qualifying sequences, with 67 quarantined local pairs.
 The current verified index contains 25,384 records (505abab2), after the fifth
-intake and successful corrected post-audit. Five-observation coverage rebind is
-pending; preceding four-observation counts remain historical. Fourth-intake verification
+intake and successful corrected post-audit. Five-observation coverage is verified
+against the same current index; preceding four-observation counts remain historical. Fourth-intake verification
 includes a preserved failed stale-baseline audit and a separate corrected passing
 verifier. Historical four-observation WZDx coverage:3eligiblepairs,2developmentgroups,1reservedgroup and
 0qualifyingsequences. Of40localchangedpairs,37remain quarantined across21components;
@@ -43,7 +44,7 @@ requires explicit approval of an additive hashed card/window/resource bounds.
 | 2.2 | Pin collection/capture/split contracts and implement offline-tested capture-only boundary | verified; v2 compression correction verified | October 13 closure below: disabled hashed card/schema/manifest and separate worker, 20 focused checks, 300 full combined tests, Ruff/strict Mypy 29 files, exact frozen reproduction, preservation and active schedule parity. No live capture or split assignment. |
 | 2.3 | Source-aware decoding and policy-eligible revision candidates | verified | October 13 offline policy gate closure: ten modules/190 focused boundaries, full 490 tests, Ruff/Mypy 40 files, official schema/package verification and preserved freezes. Real quotas/reservation/semantic truth not inferred; live context gaps retained. |
 | 2.4 | Conservative grouping, exposure registry and fresh reservation | verified | October 14 actual first intake gate: four bounded captures, complete metadata/exposure screening, 40 assignments/24 reserved WZDx candidate components, zero prohibited overlap or semantic delivery; shared-parent denial passes. outputs/step2_4_closure_v1/. Quota contributions remain zero; source exclusions retained. October14 registry race correction: outputs/registry_race_fix_v1/, three regressions/full621 tests; original single-writer evidence retained. |
-| 2.5 | Bounded live collection toward per-source targets | in progress | Fifth intake/post-audit PASS: 25,384-record index 505abab2, 1,834 incoming, 12,360 links, 5 assignment keys, 39 proofs, 0 prohibited merges. Five-observation coverage controller prepared, not run; prior four-observation 3 pairs/2 dev/1 reserved/0 sequences is historical until rebind. Current only WZDx has policy-ready registered records (5,319); latest 580 NWS body stubs/100 IPAWS context gaps/126 GTFS version-static gaps remain. Narrow offline authored packet and INACTION boundary approved/implemented; full 739 tests/static checks pass, full method/input/reference freeze incomplete. V5 cycle 1 missed; cycles 2–3 retain original windows. |
+| 2.5 | Bounded live collection toward per-source targets | in progress | Fifth intake/post-audit and current coverage PASS: 25,384 index 505abab2, 39 proofs, 0 prohibited merges. Five-observation WZDx 71 local changed pairs → 4 eligible pairs/2 dev/2 reserved/0 sequences; 67 quarantined pairs. Whole count supersedes historical 3-pair count. Only WZDx has source-ready registered records (5,319); NWS/IPAWS/GTFS none. Latest 580 NWS body stubs/100 IPAWS context gaps/126 GTFS version-static gaps retained. Full739 tests/static checks pass; authored input/INACTION prerequisites implemented, full method/reference freeze incomplete. V5 cycle 1 expired; cycles 2–3 retain original windows. |
 | 2.6 | Blinded silver references | pending | Two separate source-only passes, retained disagreements/failures, eligible references/exclusions and reserved-access prerequisite freeze; unresolved cross-stage dependencies block advancement. |
 | 2.7 | Freeze benchmark release and independently close Step 2 | pending | All four coverage targets, immutable manifests/labels/exposure accounting, reproduction, independent closure evidence and completed automation deletion. |
 
@@ -4485,3 +4486,42 @@ Keep source output sealed, snapshot after STRUCTURAL access, preserve all failur
 check current receipt/policy/index/exposure/group binding and frozen sequence rules,
 then checkpoint actual counts. New conflicts may reduce prior contributions.
 Step2.5/2.6/2.7 remain incomplete; no coverage or semantic claim from intake alone.
+
+### October 16, 2026 — Step 2.5: five-observation current WZDx coverage verified
+
+After intake checkpoint5d1f014 was pushed and exact remote/tree verified, rechecked
+usage60%five-hour/56%weekly, clean Git, complete25384index and exact successful
+post-audit/registry pins. Ran outputs/real_wzdx_five_capture_v1/inventory.py once;
+all original receipt/policy/native-key/current-index/exposure/group/sequence gates
+retained. Source-bearing output remains sealed and reproduces exactly twice in
+memory; no source semantics/label/model/claim or membership/context transition.
+
+Actual whole-five-observation coverage:71unique local policy-eligible changed pairs,
+4eligible current group-bound pairs /2developmentgroups /2reservedgroups /0qualifying
+sequences. All67noncontributing rows have quarantined component status. Shortfalls
+against50/10/10/3 are46/8/8/3. Historical four-observation3pair count is superseded,
+not additive. Repeats1615,clock-only1,clock/contentconflicts2363 do not contribute.
+Whole-snapshot issue/context-gap counts are0for all5; individual failures/global
+equivalence/complete-history/authenticity/semantic limits remain. No new quarantine
+cause was independently adjudicated or old exposure/identity/clock failure erased.
+
+Verification pins all source/config/receipt/SQLite/current-index/controller bytes,
+71unique opaque rows/4accepted and0sequence paths, full prior177,388,101byte ledger
+prefix, exactly2STRUCTURAL ACCESS and no other event type. All1830preexisting
+tracked files unchanged except expected snapshot marker. Final ledger177,393,074
+bytes SHA f4cc5ea0781437e030523fa141e4d3f82943be347ffabacf09c4ca8f5037a8ae; lossless
+archive30,710,910bytes SHA759e96d243c2178a8f88a63201edf4be7938927470b83b23e6849f91b91290eb
+exactly decompresses. All prior snapshots/evidence/failures retained. Source-bearing
+sealed report81,156,941bytes is retained without model delivery.
+
+65focused tests3.01s/full73917.09s, whole Ruffno-cache/strictMypy60files PASS from
+controller preparation; no code changed afterward and no unchanged test rerun.
+Original frozen inputs unchanged. Coordinator review only; no independent accuracy
+or Step2closure claim. Latestusage61%five-hour/56%weekly after coverage.
+
+Next immediate action: save actual coverage, then a bounded narrow offline method/
+input prerequisite may continue if actual usage permits. Step2.5 remains incomplete:
+other three families have no source-policy-ready registered records, allsource
+quotas/context/equivalence/reference/method/runtime manifests remain unresolved.
+V5cycles2–3 retain original08:30–09:00/13:30–14:00UTC approval; no new live card,
+renewal, always-on feed service or schedule change.

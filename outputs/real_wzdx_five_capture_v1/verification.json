@@ -1,0 +1,35 @@
+{
+  "status": "PASS_CURRENT_FIVE_OBSERVATION_COVERAGE",
+  "current_index": {
+    "path": "outputs/membership_runs/seq3-intake-proposed-20261016T065500Z/metadata_index.jsonl",
+    "sha256": "505abab26f88cb712579fa589e4bd432d5565b2006f1a54ce5ec8190f4b522af"
+  },
+  "unique_local_pair_rows": 71,
+  "eligible_current_group_bound_pairs": 4,
+  "quarantined_pairs": 67,
+  "development_groups": 2,
+  "reserved_groups": 2,
+  "qualifying_sequences": 0,
+  "all_source_proof_pins_unchanged": true,
+  "prior_full_ledger_prefix_retained": true,
+  "new_events": "2 STRUCTURAL ACCESS only; no membership/context/identity/readiness/assignment changes",
+  "exact_lossless_snapshot": {
+    "version": "lossless-registry-gzip-v1",
+    "runtime_file": "events.jsonl",
+    "raw_sha256": "f4cc5ea0781437e030523fa141e4d3f82943be347ffabacf09c4ca8f5037a8ae",
+    "raw_bytes": 177393074,
+    "archive_file": "registry_snapshots/f4cc5ea0781437e030523fa141e4d3f82943be347ffabacf09c4ca8f5037a8ae.jsonl.gz",
+    "archive_sha256": "759e96d243c2178a8f88a63201edf4be7938927470b83b23e6849f91b91290eb",
+    "archive_bytes": 30710910
+  },
+  "source_inventory_sealed_bytes": 81156941,
+  "source_inventory_reproduced_exactly_in_memory": true,
+  "protected_tracked_files": 1830,
+  "only_prior_tracked_changes": [
+    "data/collection_registry_v1/REGISTRY_SNAPSHOT.json"
+  ],
+  "checks": "65 focused3.01s/full73917.09s; whole Ruffno-cache; strictMypy60files; original frozen inputs unchanged",
+  "review": "Coordinator checked parameter/AST derivation and actual opaque rows/counters/pins/prefix/exposure/group/sequence evidence; no independent semantic/closure claim.",
+  "source_meaning_labels_model_claim_calls": 0,
+  "scope_limits": "Five-observation count supersedes historical four-observation count; not additive, not complete source history or independent accuracy. Other three families have no policy-ready registered records; all source/context/reference/method freeze gates remain."
+}
