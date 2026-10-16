@@ -39,7 +39,7 @@ requires explicit approval of an additive hashed card/window/resource bounds.
 | 2.2 | Pin collection/capture/split contracts and implement offline-tested capture-only boundary | verified; v2 compression correction verified | October 13 closure below: disabled hashed card/schema/manifest and separate worker, 20 focused checks, 300 full combined tests, Ruff/strict Mypy 29 files, exact frozen reproduction, preservation and active schedule parity. No live capture or split assignment. |
 | 2.3 | Source-aware decoding and policy-eligible revision candidates | verified | October 13 offline policy gate closure: ten modules/190 focused boundaries, full 490 tests, Ruff/Mypy 40 files, official schema/package verification and preserved freezes. Real quotas/reservation/semantic truth not inferred; live context gaps retained. |
 | 2.4 | Conservative grouping, exposure registry and fresh reservation | verified | October 14 actual first intake gate: four bounded captures, complete metadata/exposure screening, 40 assignments/24 reserved WZDx candidate components, zero prohibited overlap or semantic delivery; shared-parent denial passes. outputs/step2_4_closure_v1/. Quota contributions remain zero; source exclusions retained. October14 registry race correction: outputs/registry_race_fix_v1/, three regressions/full621 tests; original single-writer evidence retained. |
-| 2.5 | Bounded live collection toward per-source targets | in progress | Fourth intake/v2 audit PASS:23,550indexfbc7940d,39proofs; original v1 verifier failure retained. Four-observation WZDx:40localpairs,3eligible currentpairs/2dev/1reserved/0seq;37quarantined in21components,all unresolvedmirrors,8also identity/clockconflicts. Bounded metadata/rawprovenance:1,267edges/498endpoints,17rawfilesexactSHA;0resolutions. 696tests and Ruff/strictMypy/frozen checks PASS. LatestNWS545stubs/IPAWS100contextgaps/GTFS133version-staticgaps persist. Three finite futurecyclecards are disabled in outputs/collection_proposal_v5/; explicit newwindow approval required. No Step2.6/2.7 advancement. |
+| 2.5 | Bounded live collection toward per-source targets | in progress | Fourth intake/v2 audit PASS:23,550indexfbc7940d,39proofs; original v1 verifier failure retained. Four-observation WZDx:40localpairs,3eligible currentpairs/2dev/1reserved/0seq;37quarantined in21components,all unresolvedmirrors,8also identity/clockconflicts. Bounded metadata/rawprovenance:1,267edges/498endpoints,17rawfilesexactSHA;0resolutions. 696tests and Ruff/strictMypy/frozen checks PASS. LatestNWS545stubs/IPAWS100contextgaps/GTFS133version-staticgaps persist. All3finitefuturecyclecards explicitlyapproved and waiting in outputs/collection_approved_v5/; proposalv5 unchanged. No Step2.6/2.7 advancement. |
 | 2.6 | Blinded silver references | pending | Two separate source-only passes, retained disagreements/failures, eligible references/exclusions and reserved-access prerequisite freeze; unresolved cross-stage dependencies block advancement. |
 | 2.7 | Freeze benchmark release and independently close Step 2 | pending | All four coverage targets, immutable manifests/labels/exposure accounting, reproduction, independent closure evidence and completed automation deletion. |
 
@@ -4170,3 +4170,33 @@ and unresolvedsource-identity/contextproof; scheduleactive,Step2notcomplete.
 
 Final sync-onlyusage31%five-hour/44%weekly; exactregistrysnapshot unchangedc3a6a54f.
 No substantiveunit/reset/creditspending during receiptpersistence.
+
+### October15,2026 — Step2.5: all three finite capture cycles explicitly approved
+
+Human selected "Approve all three cycles" for proposalv5 batchSHA
+ e32b80df75572beced7fa2fd1a03d72709b0a4ba427974e4f4e1922a22d3cfcb.
+At actual01:18UTC October16 (20:18Chicago October15), all three windows remain future.
+Usage33%five-hour/44%weekly; cleanHEAD8adb7b7. Created additive approved childconfig/
+manifest/GuardCard files under outputs/collection_approved_v5/cycle_01..03 and a
+shared approval_receipt.json/validation.json/README. Parent proposals unchanged;
+config onlylive_enabled false->true. All three existing schema models, code/decoder/
+parent hashes, unchanged endpoint/resourcebounds and absentstores verified. No
+capture/worker/model/network/newservice or schedulechange. No redundanttests for
+JSON/docs-only authorization persistence; lastpassingfull696 checks retained.
+
+Approved windows:Oct16UTC03:30–04:00,08:30–09:00,13:30–14:00; ChicagoOct15 22:30–23:00,
+Oct16 03:30–04:00,08:30–09:00. Eachsinglecycle4GETmax/120s/20srequest/20MBresponse/
+80MBaggregate transport and decoded caps separately; batch12GET/360s/240MBperlayer.
+No retries/redirects/followups/ZIP/model/claims. Approved guard SHAs:
+1:5c5de79f3b1bd488c43391db2297a0f9c6d9a6736b7daf90dccf337b32f5c6f7
+2:37b3feb95a8a3853d5fd1fb106581c53d219abe30613f87318816352bcbcc3c2
+3:64e4fa4fd0911639af07b2e8b8b34fa6b63b3c0c7e4e64b36a70937e7a258cbe
+
+Next immediate action: existing scheduled wake inside firstwindow may execute the
+first approvedcard ONCE after fresh usage/currentinstructions/code/material/window/
+lock/storechecks. Never activelywait or create separate runner. Missing/expired
+windows are skipped, never renewed; keep all failed/partial evidence. Later intake
+must use THEN-CURRENT complete index/dependencycard and separate actualresultaudit;
+corrected pinned-prior-count pattern required. Current23,550index/3WZDxeligiblepairs/
+2dev/1reserved/0seq unchanged;37mirrors/context/exposure/clock/referencegates stayopen.
+Step2.5 remainsinprogress, no laterstage authority or quota/readinesspromotion.

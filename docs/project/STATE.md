@@ -73,22 +73,28 @@ pushed/remoteverified,tree73fd5d91a10698517c2c2a1066f52609f796bbd4.
 GitHub accepted62.21MiB sealedreport with a nonblocking50MiBrecommendationwarning;
 all bytesretained. Receipt outputs/real_wzdx_four_capture_v1/github_checkpoint.json.
 
-Three finite futurecyclecards are **disabled**, outputs/collection_proposal_v5/:
-Oct16UTC03:30–04:00,08:30–09:00,13:30–14:00; ChicagoOct15 22:30–23:00,
+All three finite capturecycles are **explicitly approved**, awaiting their windows.
+Human selected "Approve all three cycles" October15Chicago/October16 01:18UTC.
+Additive childcards/approval/validation: outputs/collection_approved_v5/; original
+proposalv5 bytes remain unchanged. Approved guard SHAs are in its README/receipt.
+Windows:Oct16UTC03:30–04:00,08:30–09:00,13:30–14:00; ChicagoOct15 22:30–23:00,
 Oct16 03:30–04:00,08:30–09:00. Each4GETmax/120s/20srequest/20MBresponse/80MBtransport
-anddecodedaggregatecaps separately; batch12GETmax/360s/240MB perlayer. Samefourroots,
-no retries/redirects/followups/ZIP/model/claims. Schema/pins/disabled/absentstorechecks
-PASS; no newcapture/service started. BatchSHA
-e32b80df75572beced7fa2fd1a03d72709b0a4ba427974e4f4e1922a22d3cfcb.
-Next: explicit approval of all3fixedcycles orfirstonly. Create additiveenabledchildren
-only for approvedcycles, preserve proposalbytes and skip missedwindows. Recheck
-actualusage/currentinstructions/hashes/locks/stores percycle. Each closed-window
-intake needs its THEN-CURRENT index/dependencycard and original-result post-audit;
-use corrected pinned-prior count pattern. More snapshots may addzero and do not
-resolve the37mirrorpairs or other context gaps automatically. Lastusage31%5h/44%
-weekly; belowceilings. Proof/newcaptureapproval gates stop substantivework, not usage.
-Schedule remainsactive. Step2.5/alltargets/equivalence/referencefreeze incomplete;
-no Step2.6/2.7closure,Steps3–4,realclaimexecution or finalruntimechoice.
+anddecodedaggregatecaps separately; batch12GETmax/360s/240MBperlayer. Samefourroots,
+no retries/redirects/followups/ZIP/model/claims. Schema/parent/code/decoderpins and
+absentstore/futurewindow checks PASS. No capture,service,chat or schedulechange.
+
+Next: existing scheduledwake inside firstwindow may execute cycle1 exactlyonce,
+only after fresh usage/latestinstructions/hash/window/lock/store/concurrencychecks.
+No activewaiting. Skip expired/missedwindows; never silentlyrenew. Per-cycle capture
+and later closed-window THEN-CURRENT index/dependency-bound intake/audit prerequisites
+remain; use corrected pinned-prior-count verifier. Preserve raw/failures/exposure;
+no automatic identity/context/readiness/reference/claim or quota promotion.
+Allthree configurations are live-enabled for their future approvedwindows; none has
+executed. ProposalbatchSHAe32b80df75572beced7fa2fd1a03d72709b0a4ba427974e4f4e1922a22d3cfcb.
+Usage33%5h/44%weekly atapproval,belowceilings. Waiting is for the approvedwindow,
+not missing permission or exhaustion. Schedule active; Step2.5/allsource targets/
+equivalence/referencefreeze incomplete. No Step2.6/2.7closure,Steps3–4,realclaim
+execution or finalruntimechoice. Current23,550index/3pairs/2dev/1reserved/0seq unchanged.
 
 ## Verified v4 capture — intake execution below this active status
 

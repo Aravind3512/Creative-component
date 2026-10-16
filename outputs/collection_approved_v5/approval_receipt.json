@@ -1,0 +1,118 @@
+{
+  "status": "ALL_THREE_FINITE_CYCLES_APPROVED_WAITING_FOR_WINDOWS",
+  "human_answer": "Approve all three cycles",
+  "recorded_at_utc": "2026-10-16T01:19:35.447919+00:00",
+  "chat_id": "01a13e74-3db2-74b1-bcbf-6bac4ba9c01f",
+  "proposal_batch": {
+    "path": "outputs/collection_proposal_v5/batch_proposal.json",
+    "sha256": "e32b80df75572beced7fa2fd1a03d72709b0a4ba427974e4f4e1922a22d3cfcb"
+  },
+  "cycles": [
+    {
+      "cycle": 1,
+      "approved_config": {
+        "path": "outputs/collection_approved_v5/cycle_01/capture_config_approved.json",
+        "sha256": "7bbd2e78bd21787d89b7758b6530dd8bcd091680dce764fd34a7722d671ced14"
+      },
+      "approved_manifest": {
+        "path": "outputs/collection_approved_v5/cycle_01/collection_manifest_approved.json",
+        "sha256": "c9cd5988053e9094cd3f458ba5b001c8dcafa44faf31f88e3e73148c2bda9a2b"
+      },
+      "approved_card": {
+        "path": "outputs/collection_approved_v5/cycle_01/guard_card_approved.json",
+        "sha256": "5c5de79f3b1bd488c43391db2297a0f9c6d9a6736b7daf90dccf337b32f5c6f7"
+      },
+      "window_utc": {
+        "starts_at": "2026-10-16T03:30:00+00:00",
+        "ends_at": "2026-10-16T04:00:00+00:00"
+      },
+      "window_chicago": {
+        "starts_at": "2026-10-15T22:30:00-05:00",
+        "ends_at": "2026-10-15T23:00:00-05:00"
+      },
+      "fresh_raw_store": "data/collection_v2/seq3-intake-proposed-20261016T033000Z",
+      "status": "APPROVED_WAITING_FOR_WINDOW",
+      "resource_bounds_unchanged": true
+    },
+    {
+      "cycle": 2,
+      "approved_config": {
+        "path": "outputs/collection_approved_v5/cycle_02/capture_config_approved.json",
+        "sha256": "e75daef790839609713005f28308437bfa3937d412de07a02e4947cb99e9571a"
+      },
+      "approved_manifest": {
+        "path": "outputs/collection_approved_v5/cycle_02/collection_manifest_approved.json",
+        "sha256": "3516ee30d40a5c32204066c6aa0232c7e16951bbbe357b056a1b291056ae1b4a"
+      },
+      "approved_card": {
+        "path": "outputs/collection_approved_v5/cycle_02/guard_card_approved.json",
+        "sha256": "37b3feb95a8a3853d5fd1fb106581c53d219abe30613f87318816352bcbcc3c2"
+      },
+      "window_utc": {
+        "starts_at": "2026-10-16T08:30:00+00:00",
+        "ends_at": "2026-10-16T09:00:00+00:00"
+      },
+      "window_chicago": {
+        "starts_at": "2026-10-16T03:30:00-05:00",
+        "ends_at": "2026-10-16T04:00:00-05:00"
+      },
+      "fresh_raw_store": "data/collection_v2/seq3-intake-proposed-20261016T083000Z",
+      "status": "APPROVED_WAITING_FOR_WINDOW",
+      "resource_bounds_unchanged": true
+    },
+    {
+      "cycle": 3,
+      "approved_config": {
+        "path": "outputs/collection_approved_v5/cycle_03/capture_config_approved.json",
+        "sha256": "6516f8102dd859805fcdc169e32e3339a630b498ef34749343a61507b4a28ecf"
+      },
+      "approved_manifest": {
+        "path": "outputs/collection_approved_v5/cycle_03/collection_manifest_approved.json",
+        "sha256": "9555d47ebc2e04c416078778600ee41af04fe50e5bbe32766fd19d8f4c39b1e8"
+      },
+      "approved_card": {
+        "path": "outputs/collection_approved_v5/cycle_03/guard_card_approved.json",
+        "sha256": "64e4fa4fd0911639af07b2e8b8b34fa6b63b3c0c7e4e64b36a70937e7a258cbe"
+      },
+      "window_utc": {
+        "starts_at": "2026-10-16T13:30:00+00:00",
+        "ends_at": "2026-10-16T14:00:00+00:00"
+      },
+      "window_chicago": {
+        "starts_at": "2026-10-16T08:30:00-05:00",
+        "ends_at": "2026-10-16T09:00:00-05:00"
+      },
+      "fresh_raw_store": "data/collection_v2/seq3-intake-proposed-20261016T133000Z",
+      "status": "APPROVED_WAITING_FOR_WINDOW",
+      "resource_bounds_unchanged": true
+    }
+  ],
+  "entire_batch_maxima": {
+    "cycles": 3,
+    "get_attempts": 12,
+    "wall_seconds": 360,
+    "aggregate_transport_bytes": 240000000,
+    "aggregate_decoded_charge_bytes": 240000000
+  },
+  "per_cycle": {
+    "get_attempts_max": 4,
+    "wall_seconds_max": 120,
+    "request_timeout_seconds": 20,
+    "response_transport_bytes_max": 20000000,
+    "response_decoded_bytes_max": 20000000,
+    "aggregate_transport_bytes_max": 80000000,
+    "aggregate_decoded_charge_bytes_max": 80000000,
+    "retries": 0,
+    "redirects": false,
+    "model_calls": 0,
+    "claim_changes": 0
+  },
+  "usage_at_approval": {
+    "five_hour_used_percent": 33,
+    "weekly_used_percent": 44
+  },
+  "approval_scope_extended": false,
+  "prior_proposal_bytes_preserved": true,
+  "capture_worker_or_new_service_started": false,
+  "execution": "Use existing scheduled continuation only. Per cycle recheck latest instructions/actual usage/pins/window/locks/store absence; execute at most once inside exact window. Skip expired windows; no renewal. Separate then-current index/dependency intake cards and original-result audits remain required after closure. All other Step2 gates remain."
+}
