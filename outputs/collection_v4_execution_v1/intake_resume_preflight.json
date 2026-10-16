@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-10-16T00:09:08.363108+00:00",
+  "card": {
+    "path": "outputs/collection_v4_execution_v1/membership_card.json",
+    "sha256": "32bcd80c2822b0b7d4c0959dff48759c174f05c53e8e538c3820db78fe199597"
+  },
+  "original_24_capture_files_unchanged": true,
+  "dependency_pins": 22,
+  "complete_index_pin_verified": true,
+  "ledger_sha256": "25bf6bef73594a1abe871c48ccdbaf24a97ac4828d7a57c0b4af8341cc70f44d",
+  "window_closed": true,
+  "single_use_run_absent": true,
+  "usage": {
+    "five_hour_used_percent": 0,
+    "weekly_used_percent": 39
+  },
+  "no_model_or_network_call": true
+}

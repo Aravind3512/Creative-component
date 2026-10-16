@@ -1,4 +1,11 @@
-# Fourth approved bounded capture — verified, intake pending
+# Fourth approved bounded capture and intake — current status below
+
+Current intake status: COMMITTED_AND_ADDITIVE_V2_POST_AUDIT_PASSED. Actual1,851new
+records/14,327links/5assignmentkeys,current23,550recordindexfbc7940d. The original
+postauditor failed on its stale literal priorcount; all failure bytes are preserved.
+Successful additive verifier and exact proof/event/index/component checks are in
+`outputs/collection_v4_post_audit_v2/README.md`. No transaction was repeated.
+The capture/pending-intake notes below describe the earlier checkpoint.
 
 The human approved disabled proposal v4 while its October 15 17:30–18:00 UTC
 window was open. Additive approved config/manifest/card are retained in

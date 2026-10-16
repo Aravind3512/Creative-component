@@ -1,0 +1,14 @@
+{
+  "status": "COMMITTED_AND_ADDITIVE_V2_POST_AUDIT_PASSED",
+  "result_or_credit_claim": false,
+  "run_folder": "outputs/membership_runs/seq3-intake-proposed-20261015T173000Z",
+  "capture_must_never_repeat": true,
+  "status_history": [
+    "RUNNING",
+    "COMMITTED_POST_AUDIT_PENDING",
+    "COMMITTED_POST_AUDIT_FAILED_STALE_BASELINE",
+    "COMMITTED_AND_ADDITIVE_V2_POST_AUDIT_PASSED"
+  ],
+  "successful_audit_path": "outputs/collection_v4_post_audit_v2/intake_audit.json",
+  "failed_audit_retained": true
+}

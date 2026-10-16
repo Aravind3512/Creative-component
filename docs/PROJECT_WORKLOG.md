@@ -15,13 +15,14 @@ Current SEQ3 request: continue Step2. Steps2.1–2.4 have their documented histo
 gate evidence; the October14 registry concurrency defect now has a verified working
 correction. The compression defects have a verified v2 current-path correction; frozen legacy
 network APIs remain restricted to historical reproduction.
-Three actual four-root intake transactions and one conservative NWS body import are
-retained. Fourth approved capture completed17:39UTC and byteaudit PASS; its separate
-closed-window intake is prepared and must wait until18:00UTC. Current complete index:21,699records, bcc27be3. The three-capture WZDx audit
-contributes2eligible pairs/1reserved/1development group/0sequences, with5local pairs
-quarantined. This replaces the historical1pair contribution, not an additive count.
-All64NWS body nodes remain unready; no NWS/IPAWS/GTFS quota promotion or new reference
-labels. Context and every per-source target remain unresolved.
+Four actual four-root intake transactions and one conservative NWS body import are
+retained. Fourth intake and additive corrected post-audit PASS:23,550current records,
+indexfbc7940d. Original failed stale-baseline verifier and all evidence are preserved.
+Current component state changed; historical three-capture WZDx2pairs/1reserved/1dev/
+0sequences require current-index rebind before credit. Latest intake itself grants
+zero pair/sequence credit. All64NWS body nodes remain unready; latest545NWSbody stubs,
+100IPAWScontextgaps,133GTFSexplicit-version/staticgaps remain. No reference labels
+or semantic claims; every source target and Step2.6/2.7 prerequisite remains open.
 
 ## Step 2 live tracker
 
@@ -37,7 +38,7 @@ requires explicit approval of an additive hashed card/window/resource bounds.
 | 2.2 | Pin collection/capture/split contracts and implement offline-tested capture-only boundary | verified; v2 compression correction verified | October 13 closure below: disabled hashed card/schema/manifest and separate worker, 20 focused checks, 300 full combined tests, Ruff/strict Mypy 29 files, exact frozen reproduction, preservation and active schedule parity. No live capture or split assignment. |
 | 2.3 | Source-aware decoding and policy-eligible revision candidates | verified | October 13 offline policy gate closure: ten modules/190 focused boundaries, full 490 tests, Ruff/Mypy 40 files, official schema/package verification and preserved freezes. Real quotas/reservation/semantic truth not inferred; live context gaps retained. |
 | 2.4 | Conservative grouping, exposure registry and fresh reservation | verified | October 14 actual first intake gate: four bounded captures, complete metadata/exposure screening, 40 assignments/24 reserved WZDx candidate components, zero prohibited overlap or semantic delivery; shared-parent denial passes. outputs/step2_4_closure_v1/. Quota contributions remain zero; source exclusions retained. October14 registry race correction: outputs/registry_race_fix_v1/, three regressions/full621 tests; original single-writer evidence retained. |
-| 2.5 | Bounded live collection toward per-source targets | in progress | Fourth approved capture/byteaudit PASS at17:39UTC,4HTTP200; intake pending18:00UTC closure (outputs/collection_v4_execution_v1/). Third approved four-root capture/intake and separate39-proof/event/index audit PASS (outputs/collection_v3_execution_v1/); current21,699record indexbcc27be3. Three-observation WZDx inventory (outputs/real_wzdx_three_capture_v1/):7local eligible pairs,2current group-bound pairs/1reserved/1dev group/0sequences,5quarantined; all quotas incomplete. NWS64unready body nodes plus new631body stubs, IPAWS profile/dissemination and GTFS143explicit-version/static-context gaps remain. New80focused/full692tests, Ruff/strictMypy/frozen reproduction and exact lossless ledger preservation PASS. All prior single-use captures/imports consumed; further live work requires a new explicitly approved additive card. |
+| 2.5 | Bounded live collection toward per-source targets | in progress | Fourth actual capture/intake and additive v2 post-audit PASS:39proofs,1,851newrecords,14,327links,5assignmentkeys,current23,550indexfbc7940d. Original v1 count-verifier failure retained; no intake retry. Corrected pinned-prior count plus4regressions/full696tests/Ruff/strictMypyPASS. Currentcomponents2,292quarantined/25reserved/271development,0prohibitedmerges. Four-observation WZDx inventory prepared, not run; historical2pairs/1dev/1reserved/0seq awaits rebind. NWS64unready bodies/latest545stubs,IPAWS100contextgaps,GTFS133version/staticgaps unresolved. All targets/references/global-equivalence gates incomplete; no further live approval. Evidence outputs/collection_v4_execution_v1/ and outputs/collection_v4_post_audit_v2/. |
 | 2.6 | Blinded silver references | pending | Two separate source-only passes, retained disagreements/failures, eligible references/exclusions and reserved-access prerequisite freeze; unresolved cross-stage dependencies block advancement. |
 | 2.7 | Freeze benchmark release and independently close Step 2 | pending | All four coverage targets, immutable manifests/labels/exposure accounting, reproduction, independent closure evidence and completed automation deletion. |
 
@@ -3989,3 +3990,74 @@ below80%/65%ceilings. Currentdependency is18:00UTCwindowclosure,not usage orappr
 SavecoherentGitHubcheckpoint now. Next scheduledwake may perform alreadyauthorized
 pinned offlineintake/post-audit afterwindowcloses; no activewaiting/newservice.
 No newcapturepermission remains; no newpaircredit orlaterstageadvancement.
+
+### October15 — Step2.5: resume fourth closed-cohort intake
+
+At00:08UTC October16 (October15Chicago), latest human saidresume. Usage0%five-hour/
+39%weekly; currentHEAD7abeb868,cleanworkspace, sourcewindowclosed. Exactcard32bcd80c,
+22dependencies,currentindexbcc27be3,original24capturefiles,config/database andledger
+25bf6bef verifiedunchanged. Absent singleuserun confirmed. No repeatedcapture/new
+network/model action. Prepared intake stateRUNNING, no result/creditclaim. Nextexecute
+pinned offlineintake once, snapshot everyregistrywrite and auditactualresult before
+coverage; preserve partial/failure without replay. Existing692tests remain lastchecks;
+no sourcecodechange or redundant tests just for executing the verifiedwrapper.
+
+Duringactualintake, prepared outputs/real_wzdx_four_capture_v1/inventory.py as an
+additive controller, fourth externallypinnedreceipt/config/raw/database and current
+v4postaudit dependency. Same frozenreceipt/policy/namespace/group/exposure/versionkey/
+sequence gates; no productionmodulechange or sourceaccess yet. ControllerRuff and
+strictMypy PASS;80focusedtests6.10s/full692tests31.37s,projectRuffno-cache/Mypy54files
+and frozenpilot PASS. Derivation records inheritedgraphscope, not freshgraphclaims.
+Actual intake stillRUNNING, no result/coveragecreditclaim. Nextawaitactualcommit/
+failure,snapshotexactregistry,then externalsresultpinandseparatepostaudit.
+
+Actual fourthintake returned MEMBERSHIP_COMMITTED_NO_SEMANTIC_ACCESS. Reported1,851
+newrecords/14,327deltaLINK/5assignmentkeys; completeindexpath outputs/membership_runs/
+seq3-intake-proposed-20261015T173000Z/metadata_index.jsonl, SHA
+fbc7940d7e02779031f34ec3d56021a205d53087df610283e54e714308dcf6b0.
+Committedledgercb45ed274d4c0abe699d3c61af9adb69d802e4f7e8bd5eb5ea53724e250eed31
+snapshotted beforepostaudit. Externalresultpinab7f163d4d82806de47ea8e27b66bdd8c357dd183f138cb4e80bde0405d307d6.
+Separatepostaudit dispatched; statusCOMMITTED_POST_AUDIT_PENDING, no coveragecredit.
+Usage5%five-hour/40%weekly beforeaudit. Never rerun actualtransaction.
+
+FourthpostauditFAILED at copied literalbaseline19768,afteractualevent/indexvalidation.
+The v4priorindex is pinnedbcc27be3 with21,699records; wrapper was copied fromv3
+without updating itscountgate. This is verifiercodebug,not evidence of rejected
+transaction orpermission toignoregate. Preserve outputs/collection_v4_execution_v1/
+audit_intake.py,intake_audit_started.json,intake_audit.log,intake_audit_failure.json
+and failed-audit registry snapshot unchanged. Actualintake remainsCOMMITTED; no
+retry/recovery/re-import or coveragecredit. Nextadditive corrected verifier must
+derive priorcount from exactpinned priorindex, recheck originalproofs/events/current
+fullindex and component gates with meaningful regressionchecks beforecertification.
+
+Added outputs/collection_v4_post_audit_v2/ as separate verifier, preserving v1
+failedattempt/code/outputbytes and allcommitproofs. Countgate derives actualprior
+rows from card-pinned indexSHA, rejects changedbytes/empty/negative/mismatch; no
+gatewaived orhardcodedreplacement.4focusedregressions PASS3.19s (differentprior
+sizes including21,699,stale19768total,changedpriorbytes,empty/negative). Auditor
+strictMypy3.11 andRuffPASS. Initial combined Mypyincludingtestfile hit third-party
+numpy stub requiring3.12 under project3.11target; originaldiagnosticretained.
+Test-onlyruntime3.14typecheck isseparate; project/auditor target remains3.11.
+Fullproject+4regressionchecks inprogress. V2actualaudit dispatched once against
+sameexternalresultab7f163d afterusage9%5h/41%weekly; nointake replay. Coverage
+controlleramended onlyto requiresuccessfulv2audit, amendedRuff/MypyPASS; v1dependency
+derivationand amendmentboth retained. Nextactualv2auditresult/snapshot beforecredit.
+
+Correctedverifierchecks complete:fullproject+regression696passed30.36s;Ruffno-cache,
+strictprojectMypy54files/auditor3.11PASS;test-onlyMypyactualruntime3.14PASS.
+Originalcombined3.11numpy-stub diagnostic preserved, no suppressions or testfailure
+erased. Actualv2postaudit remainsrunning until execution.json/result exists.
+
+Additivev2 actualpostauditPASS:39originalproofs,1,851VERSION/14,327LINK/5ASSIGNMENT
+events verified,prior21,699 pluscohort equals completecurrent23,550nodes. Index
+fbc7940d7e02779031f34ec3d56021a205d53087df610283e54e714308dcf6b0
+at outputs/membership_runs/seq3-intake-proposed-20261015T173000Z/metadata_index.jsonl.
+Currentcomponents2,292quarantined/25reserved/271development,0prohibitedmerges.
+4,295source-readyWZDxrecords are notpairs. Latestcohort545CAPbody stubs,100IPAWS
+dissemination/profilegaps,133GTFSexplicitversion/staticgaps retainfailures. Prior
+WZDx2paircontribution mustberebound to changed currentcomponentstate beforecredit.
+Verification retainsoriginalfailedv1auditor/log/error and3exactlosslessregistry
+snapshots (commitcb45ed27,failedpostaudit3907116d,successfulv251692d8c). Allpreexisting
+trackedbytes unchanged exceptcanonicaldocs/marker;24capturefiles unchanged.
+Nextsaveverifiedintake/failure/correctioncheckpoint,then execute additivefour-
+observationWZDx inventory against successfulv2audit and current23,550index.

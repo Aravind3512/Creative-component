@@ -1,0 +1,46 @@
+{
+  "attempts": 4,
+  "audited_registry_sha256": "51692d8cfc513ce95f344bf380785ecae5e63062b5223269a5d8ddf4ae91dcbf",
+  "committed_registry_sha256": "cb45ed274d4c0abe699d3c61af9adb69d802e4f7e8bd5eb5ea53724e250eed31",
+  "component_status_counts": {
+    "development": 271,
+    "quarantined": 2292,
+    "reserved": 25
+  },
+  "components": 2588,
+  "current_index": {
+    "path": "outputs/membership_runs/seq3-intake-proposed-20261015T173000Z/metadata_index.jsonl",
+    "sha256": "fbc7940d7e02779031f34ec3d56021a205d53087df610283e54e714308dcf6b0"
+  },
+  "current_registered_versions": 23550,
+  "incoming_records": 1851,
+  "limits": "Source-policy/membership checks are not semantic truth, pair coverage or references",
+  "new_assignment_keys": 5,
+  "new_link_events": 14327,
+  "new_pair_or_sequence_credit": 0,
+  "original_proof_files_reverified": 39,
+  "policy_context_gap_codes": {
+    "ALL_RELATED_UNEXPIRED_MESSAGES_COMPLETENESS_UNVERIFIED": 15,
+    "DISSEMINATION_CHANNELS_UNKNOWN": 100,
+    "GUBERNATORIAL_MUST_CARRY_CONTEXT_UNKNOWN": 100,
+    "IPAWS_DISSEMINATION_CONTEXT_REQUIRED": 100,
+    "IPAWS_RELATED_UNEXPIRED_REFERENCE_SET_UNVERIFIED": 15,
+    "NO_BODY_LIFECYCLE_ONLY": 7,
+    "PATH_OR_DETAIL_RETAINED": 151,
+    "REALTIME_VERSION_PROOF_UNSATISFIED": 133,
+    "SINGLE_INCIDENT_AND_IMMEDIATE_PUBLIC_RELEASE_SEMANTICS_UNVERIFIED": 100,
+    "STATIC_CONTEXT_UNKNOWN": 133
+  },
+  "policy_exclusion_codes": {
+    "CAP_BODY_RECEIPTS_REQUIRED": 545,
+    "PATH_OR_DETAIL_RETAINED": 178,
+    "RAW_CONTAINER_NOT_A_SOURCE_VERSION": 4
+  },
+  "prior_registered_versions": 21699,
+  "prohibited_merge_components": 0,
+  "source_meaning_inspected": false,
+  "source_ready_records_by_family": {
+    "WZDX": 4295
+  },
+  "status": "ACTUAL_CLOSED_COHORT_METADATA_AND_EVENTS_VERIFIED"
+}

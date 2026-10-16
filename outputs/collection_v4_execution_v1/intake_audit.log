@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/collection_v4_execution_v1/audit_intake.py", line 214, in <module>
+    audit(args.result_sha256)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/collection_v4_execution_v1/audit_intake.py", line 151, in audit
+    raise ValueError("Current complete version count differs from prior index plus cohort")
+ValueError: Current complete version count differs from prior index plus cohort

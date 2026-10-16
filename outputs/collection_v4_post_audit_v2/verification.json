@@ -1,0 +1,62 @@
+{
+  "complete_current_records": 23550,
+  "corrected_intake_audit": "ACTUAL_CLOSED_COHORT_METADATA_AND_EVENTS_VERIFIED",
+  "focused_regressions": "4 passed in 3.19s",
+  "full_suite_plus_regressions": "696 passed in 30.36s",
+  "initial_combined_mypy_diagnostic": "Retained mypy.log: numpy stub requires3.12 under3.11 target; separated actual runtime test checking without suppressions",
+  "new_assignment_keys": 5,
+  "new_links": 14327,
+  "new_records": 1851,
+  "only_changed_prior_tracked_files": [
+    "data/collection_registry_v1/REGISTRY_SNAPSHOT.json",
+    "docs/PROJECT_WORKLOG.md",
+    "docs/project/STATE.md"
+  ],
+  "original_24_capture_files_unchanged": true,
+  "original_failed_audit_pins": {
+    "outputs/collection_v4_execution_v1/audit_intake.py": "549a3e3e3fd73e3a6fb5bf393e0a19f4ca5f60dde443aa8c99158a54f1ccd601",
+    "outputs/collection_v4_execution_v1/failed_post_audit_registry_snapshot.json": "63bb116be8833e0da6f78123656e0efc0f106a9513330ee3aad391d31cedcce8",
+    "outputs/collection_v4_execution_v1/intake_audit.log": "1deeb1b77ff5ab5ae2bd103ee6623ab683c2a3623702351c7a65e731c899ed7b",
+    "outputs/collection_v4_execution_v1/intake_audit_failure.json": "4a9e02451a77cfa801c269a8b06dfd212ec98dade88b47ee3f0e46dcc95c7a65",
+    "outputs/collection_v4_execution_v1/intake_audit_started.json": "5cdc3b808e8220d88d87d7fef06e02ce981805ee5199691d0c3fcb1a17b156fc"
+  },
+  "original_proofs": 39,
+  "original_tracked_files_checked": 1533,
+  "prior_records": 21699,
+  "project_ruff_no_cache": "PASS",
+  "review": "Coordinator verified separate v2 output/source pin, variable pinned-prior count, unchanged remaining proof/event/current-index/component gates and regression coverage. No independent semantic review.",
+  "semantic_review_or_quota_credit": false,
+  "status": "PASS",
+  "strict_mypy_auditor_python_3_11": "PASS",
+  "strict_mypy_project_files": 54,
+  "test_only_mypy_actual_python_3_14": "PASS",
+  "three_exact_lossless_snapshots": [
+    {
+      "archive_bytes": 28898830,
+      "archive_file": "registry_snapshots/cb45ed274d4c0abe699d3c61af9adb69d802e4f7e8bd5eb5ea53724e250eed31.jsonl.gz",
+      "archive_sha256": "250c73acae1aee680f0a4e8536e5886c6890b0356061856ae5157f42ab23173b",
+      "raw_bytes": 166088935,
+      "raw_sha256": "cb45ed274d4c0abe699d3c61af9adb69d802e4f7e8bd5eb5ea53724e250eed31",
+      "runtime_file": "events.jsonl",
+      "version": "lossless-registry-gzip-v1"
+    },
+    {
+      "archive_bytes": 28901665,
+      "archive_file": "registry_snapshots/3907116d787d8347eeeb928bb9657d09f90ca95ed3abb6c902fb6581a03803d0.jsonl.gz",
+      "archive_sha256": "00bf439c1b0cb439915935cac594342476f0ac1481767501c3e66503cd59d6a1",
+      "raw_bytes": 166096266,
+      "raw_sha256": "3907116d787d8347eeeb928bb9657d09f90ca95ed3abb6c902fb6581a03803d0",
+      "runtime_file": "events.jsonl",
+      "version": "lossless-registry-gzip-v1"
+    },
+    {
+      "archive_bytes": 28901995,
+      "archive_file": "registry_snapshots/51692d8cfc513ce95f344bf380785ecae5e63062b5223269a5d8ddf4ae91dcbf.jsonl.gz",
+      "archive_sha256": "96592b70b72b31efc1c785e546a1c988e0df1fe51f6a4f60dae7bc449160fff7",
+      "raw_bytes": 166103597,
+      "raw_sha256": "51692d8cfc513ce95f344bf380785ecae5e63062b5223269a5d8ddf4ae91dcbf",
+      "runtime_file": "events.jsonl",
+      "version": "lossless-registry-gzip-v1"
+    }
+  ]
+}

@@ -40,7 +40,35 @@ Exact saved prompt: docs/STEP2_WORK_PROMPT.md. No research work ran during setup
 First delivered heartbeat completed the context-gap audit. User then requested
 continuation; context provenance and current-index WZDx rebind below are verified.
 
-## Current v4 capture verified — closed-window intake pending
+## Current Step 2.5 — fourth intake verified by additive corrected audit
+
+October15Chicago/October16UTC: fourth closed-cohort intakeCOMMITTED. Successful
+separate audit outputs/collection_v4_post_audit_v2/intake_audit.json verifies39proofs,
+1,851newrecords/14,327links/5assignmentkeys; prior21,699 pluscohort=current23,550.
+Currentindex outputs/membership_runs/seq3-intake-proposed-20261015T173000Z/metadata_index.jsonl,
+SHAfbc7940d7e02779031f34ec3d56021a205d53087df610283e54e714308dcf6b0.
+Currentcomponents2,292quarantined/25reserved/271development,0prohibitedmerges.
+4,295readyWZDxrecords are notpaircredit. Latest545NWSbody stubs,100IPAWScontextgaps,
+133GTFSexplicitversion/staticgaps remain; no source/model/reference/claimexecution.
+
+Originalpost-audit FAILED duecopied19768literalbaseline instead ofpinned21,699.
+Failurecode/log/error/start/snapshot retainedunchanged; intakeNEVERreplayed. Separate
+v2verifier derivescountfrom exactpinnedpriorbytes, retains allotherproof/event/index/
+componentgates.4regressionsPASS3.19s/full696tests30.36s,Ruffno-cache,strictMypy54project
+andv2auditor3.11PASS;test-onlyruntime3.14typecheckPASS. Initialcombined3.11numpy-stub
+diagnostic retained separately, no suppressions. Verification.json recordslimits.
+Threeexactlosslessledgerarchives kept:commitcb45ed27,failed3907116d,successful
+51692d8cfc513ce95f344bf380785ecae5e63062b5223269a5d8ddf4ae91dcbf.
+Allpriortrackedbytesexceptcanonicaldocs/marker preserved;24capturefiles unchanged.
+
+Next: saveintake/failure/correctioncheckpoint, then run preparedfour-observation
+WZDxcoverage at outputs/real_wzdx_four_capture_v1/ against successfulv2audit/current
+registry. Controllerrequires amendedv2auditpin; it has NOT executed. Prior2pairs/
+1dev/1reserved/0seq are historical tothreecaptureindex, awaitingcurrentgrouprebind.
+Step2.5 remainsinprogress,alltargets/references/global-equivalence gates open.
+No furtherlivecaptureapproval remains, no Steps3–4 or finalruntimechoice.
+
+## Verified v4 capture — intake execution below this active status
 
 Human approved proposalv4 in-window. Additive approvedcards and actual evidence:
 outputs/collection_approved_v4/ and outputs/collection_v4_execution_v1/.
