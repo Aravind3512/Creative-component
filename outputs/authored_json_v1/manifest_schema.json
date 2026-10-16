@@ -1,0 +1,208 @@
+{
+  "$defs": {
+    "FieldAddress": {
+      "additionalProperties": false,
+      "properties": {
+        "field_path": {
+          "maxLength": 500,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Field Path",
+          "type": "string"
+        },
+        "field_index": {
+          "minimum": 0,
+          "title": "Field Index",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "field_path",
+        "field_index"
+      ],
+      "title": "FieldAddress",
+      "type": "object"
+    },
+    "JsonFixtureSource": {
+      "additionalProperties": false,
+      "properties": {
+        "source": {
+          "$ref": "#/$defs/SourceIdentity"
+        },
+        "locators": {
+          "items": {
+            "$ref": "#/$defs/JsonLocator"
+          },
+          "maxItems": 4096,
+          "minItems": 1,
+          "title": "Locators",
+          "type": "array"
+        }
+      },
+      "required": [
+        "source",
+        "locators"
+      ],
+      "title": "JsonFixtureSource",
+      "type": "object"
+    },
+    "JsonLocator": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "items": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "integer"
+              }
+            ]
+          },
+          "maxItems": 32,
+          "minItems": 1,
+          "title": "Path",
+          "type": "array"
+        },
+        "scalar_type": {
+          "enum": [
+            "string",
+            "integer",
+            "number",
+            "boolean",
+            "null"
+          ],
+          "title": "Scalar Type",
+          "type": "string"
+        },
+        "normalized_field": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/FieldAddress"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "path",
+        "scalar_type",
+        "normalized_field"
+      ],
+      "title": "JsonLocator",
+      "type": "object"
+    },
+    "SourceIdentity": {
+      "additionalProperties": false,
+      "properties": {
+        "family": {
+          "enum": [
+            "NWS",
+            "IPAWS",
+            "GTFS_RT",
+            "WZDX"
+          ],
+          "title": "Family",
+          "type": "string"
+        },
+        "provider_id": {
+          "maxLength": 500,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Provider Id",
+          "type": "string"
+        },
+        "message_id": {
+          "maxLength": 500,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "version_id": {
+          "maxLength": 500,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Version Id",
+          "type": "string"
+        },
+        "raw_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Raw Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "family",
+        "provider_id",
+        "message_id",
+        "version_id",
+        "raw_sha256"
+      ],
+      "title": "SourceIdentity",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "manifest_version": {
+      "const": "authored-json-locators-v1",
+      "title": "Manifest Version",
+      "type": "string"
+    },
+    "raw_schema": {
+      "const": "authored-json-fields-v1",
+      "title": "Raw Schema",
+      "type": "string"
+    },
+    "material_kind": {
+      "const": "AUTHORED_FIXTURE",
+      "title": "Material Kind",
+      "type": "string"
+    },
+    "packet_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Packet Sha256",
+      "type": "string"
+    },
+    "transform_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Transform Sha256",
+      "type": "string"
+    },
+    "derivation_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Derivation Sha256",
+      "type": "string"
+    },
+    "sources": {
+      "items": {
+        "$ref": "#/$defs/JsonFixtureSource"
+      },
+      "maxItems": 32,
+      "minItems": 1,
+      "title": "Sources",
+      "type": "array"
+    },
+    "execution_authorized": {
+      "const": false,
+      "default": false,
+      "title": "Execution Authorized",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "manifest_version",
+    "raw_schema",
+    "material_kind",
+    "packet_sha256",
+    "transform_sha256",
+    "derivation_sha256",
+    "sources"
+  ],
+  "title": "AuthoredJsonManifest",
+  "type": "object"
+}

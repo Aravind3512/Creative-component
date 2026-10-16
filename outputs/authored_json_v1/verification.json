@@ -1,0 +1,69 @@
+{
+  "checked_at_utc": "2026-10-16T14:32:52.372826+00:00",
+  "parent_head": "3409e6bcebe3f1d248f13809406b1f4b2be4e2bf",
+  "status": "AUTHORED_FIXTURE_PRESENCE_BOUNDARY_VERIFIED_NOT_FULL_METHOD_FREEZE",
+  "review": "COORDINATOR_ONLY_NOT_INDEPENDENT_SEMANTIC_REVIEW",
+  "pins": {
+    "outputs/authored_json_v1/AUTHORED_MANIFEST.json": "5525f01d1f01aa7fa2ec4d6f87671a1b53377d40cad2815dfb0043105e2eef62",
+    "outputs/authored_json_v1/AUTHORED_PACKET.json": "8dc9ea29acb7e3e9c4716eccf019a5ca2b2ddd228b0c1d632fc821196a749e06",
+    "outputs/authored_json_v1/AUTHORED_RAW_00.json": "23a45acd55c521a492c0a908c94a832f1d46b4290e995a42f37eaa4518ab9364",
+    "outputs/authored_json_v1/AUTHORED_RAW_01.json": "c071399c5073389bef72f9e6be3f544fff6fbceae9f8c8b1ab3be4b29b4e1837",
+    "outputs/authored_json_v1/AUTHORED_RESULT.json": "08478f6e35ee34caf84dd0ed8c547823e6f60d64a889f35909693e47c79119fa",
+    "outputs/authored_json_v1/README.md": "69ed75a8c24ad586380b63fd519a7df9f1f63a3124682e64fb3fe7ecbf7ae296",
+    "outputs/authored_json_v1/focused.txt": "4038a2a8ec139c960982a33fda5b8bc048253751f97a2022564c628e952abaf5",
+    "outputs/authored_json_v1/focused_expansion.txt": "e7cc6bfc2ee9cb8fe9d272471a15943beee36bcf54f23e07a84cfd8e840755bd",
+    "outputs/authored_json_v1/focused_final.txt": "c45a03835ddd9896949de2a3672e1de2fa33f1e3413dbefd128b8ba0159ef254",
+    "outputs/authored_json_v1/focused_initial.txt": "66cc078cc8ebf35e386cbc2ca44f5876ce414a6eabfa3961da7f1d18d9263f06",
+    "outputs/authored_json_v1/frozen_pilot.txt": "ed72b5f01c44eeaf714276060af52b06bddd40c2e080a1c1df91f06a7220e948",
+    "outputs/authored_json_v1/frozen_reproduction.json": "e2689f5f32e66840db27c4f93a14a5590b5556ea074fb4f40e61dfc63a1a2896",
+    "outputs/authored_json_v1/full_pytest.txt": "bb29e44010e7f64cbec65f2f2911a476c517fd8c36f28e3e2ec12f29f4a0c28c",
+    "outputs/authored_json_v1/full_pytest_final.txt": "d1179a2bd7f3f9c74f796ba9b4ddb2295fb37addb42c100742f147eac5092fc5",
+    "outputs/authored_json_v1/initial_ruff.txt": "1162ad1c5a46973fe1db17714f1785b7698d1781f2ff210cbd05511b8d3670ca",
+    "outputs/authored_json_v1/manifest_schema.json": "630b59f19f283f621f8f575ca971972c16287dd252b0ed7d5c3efd374ea73b48",
+    "outputs/authored_json_v1/mypy.txt": "8797c60315242ee16057cb107ea1ec62e2678d358c86bc2be797e23d87e87578",
+    "outputs/authored_json_v1/mypy_initial.txt": "8797c60315242ee16057cb107ea1ec62e2678d358c86bc2be797e23d87e87578",
+    "outputs/authored_json_v1/ruff.txt": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+    "outputs/authored_json_v1/ruff_final.txt": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+    "src/saferev/authored_json.py": "807433adde33d6badad370ee8ece79ad86b49fb5428c808a3e1f98478f33aff0",
+    "tests/test_authored_json.py": "928cb1c16e9ad0e485236b66ce2ba2c89cad8cf8a53e2d3873594ce33dc6f8f0"
+  },
+  "unchanged_dependencies": {
+    "src/saferev/claim_contract.py": "009eae996f495ef5e8c8560539381a0035f8ddbebcec3a592917970a417f3c73",
+    "src/saferev/scoped_packet.py": "91e3636beda3087f5940b39a133be8b67ebe80019e64088c9b9ae85c8469cf2d",
+    "src/saferev/authored_metadata.py": "1e34ea9513f59e373580b19303179d689c873b6d209cab44283206933e0b0cac",
+    "src/saferev/authored_preserve_all.py": "20eccd4f821b9c183f763e6a986a73b29c4ea33cd2b859983860bc83dea10642",
+    "outputs/evaluation_protocol_v1/protocol.md": "7b95ed701b37349b3a9b26ccf483a40a447c8939d5aea7a1d4504fdf1906ebde",
+    "outputs/evaluation_protocol_v1/freeze.json": "0ce08ac8857af167695a3f5094f9866be5ea3af2b5cb48afb5be93568e637292",
+    "outputs/scoped_packet_prerequisite_v1/authorization.json": "ec9618f73ec08f1263016701032a3f56c42ef65401870a5c7bb43121f4d5d886",
+    "outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json": "9b1db247d3159eb31827b067588951114f52bcd01ed524d63dfe8bb0954fdf05",
+    "outputs/authored_metadata_v1/AUTHORED_METADATA_RESULT.json": "3080e5edac7952e8ed33c2840d70c93aa67f4dce290be0b79c374301d08a1fc8",
+    "outputs/authored_preserve_all_v1/AUTHORED_INACTION.json": "338cda7cd3008a262ef640ab1e7f694da5a46cab73238a4bf6462f5007445bfa"
+  },
+  "current_index_sha256": "505abab26f88cb712579fa589e4bd432d5565b2006f1a54ce5ec8190f4b522af",
+  "registry_sha256": "f4cc5ea0781437e030523fa141e4d3f82943be347ffabacf09c4ca8f5037a8ae",
+  "source_model_reference_or_claim_calls": 0,
+  "registry_writes": 0,
+  "checks": {
+    "focused": "157 passed in 0.68s; 34 new-reader cases",
+    "full": "782 passed in 19.14s including retained count-gate regressions",
+    "ruff": "PASS whole repository no-cache after final added expansion regression",
+    "mypy": "PASS strict 58 source files",
+    "frozen_pilot": "PASS",
+    "in_memory_reproductions": "PASS all three",
+    "ui": "UNCHANGED; no UI smoke rerun"
+  },
+  "limitations": [
+    "Only explicitly tagged synthetic JSON and supplied packet assertions; tags do not prove isolation/authenticity",
+    "No comparator, target matcher, inference, real/reserved loader or execution",
+    "Decoded JSON path proves structural presence, not semantic mapping or raw byte offsets"
+  ],
+  "usage_at_final_checks": {
+    "five_hour_used_percent": 13,
+    "weekly_used_percent": 60
+  },
+  "review_notes": [
+    "Output expansion guard added after coordinator review and passed from under 20 KB raw input; final full suite rerun after that added regression.",
+    "Immutable bounded result contains no semantic decision or operation. Existing packet source_derivation assertion remains unchanged.",
+    "No independent semantic/role-isolation review or real-source readiness claim."
+  ]
+}

@@ -522,3 +522,16 @@ returns DEFER or lifecycle-only NOT_ASSESSED without mutations or NLP. External
 packet/transform/method pins and immutable bounded output are checked. It is not
 full scope/time/value mapping, raw derivation or the complete metadata-only method.
 Evidence: outputs/authored_metadata_v1/.
+
+
+`authored_json.py::derive_authored_json` is an additive fixture-only presence
+boundary. Externally pinned manifest/packet/transform/implementation hashes bind
+caller-supplied raw bytes to exact SourceIdentity hashes, typed scalar JSON paths
+and every normalized SourceField. Duplicate keys/sources/paths/bindings, coercion,
+missing fields, nonfinite numbers, excessive nodes/depth/bytes and expanded output
+fail explicitly. It accepts no source path/URL or real/reserved loader. Immutable
+output reports presence/provenance only, with authenticity/semantics/isolation
+unverified and execution disabled. The earlier packet/method files are unchanged.
+Saved raw fixtures, packet, manifest/schema/result, review limits and check logs:
+outputs/authored_json_v1/. This does not implement the broader comparator, target
+correspondence, model methods, real-source extraction or complete freeze.

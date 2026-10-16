@@ -225,7 +225,17 @@ uncertainty are retained. Evidence: `outputs/authored_metadata_v1/`. Focused123t
 scope/time/value mapping, real raw derivation/extraction/target inventories, direct/
 structured/aggressive adapters and full runtime/role/delivery/method freeze remain
 incomplete. No actual/reserved reference or real claim work has started. V6 intake and coverage are now complete for their bounded
-gates; next optional live captures remain only the approved v5 cycles 2–3.
+gates. All v5 windows subsequently expired unexecuted; no open live card remains.
+
+Additional narrow prerequisite: `authored_json.py` now checks synthetic raw JSON
+presence through externally pinned manifests, typed scalar locators and exact field
+bindings. Two synthetic blobs/packet/manifest/schema/result and review evidence are
+in `outputs/authored_json_v1/`. It does not alter the earlier packet's supplied-field
+assertion or implement semantic extraction/target correspondence. Final 157 focused
+checks / 782 full tests (19.14s), Ruff no-cache, strict Mypy 58 source files, frozen
+pilot and all three in-memory reproductions PASS. Every earlier tracked dependency,
+current index and ledger remained unchanged before continuity updates. No source,
+model, registry or claim work occurred. Coordinator review only.
 
 ## Verified v4 capture — intake execution below this active status
 
@@ -1360,12 +1370,15 @@ The narrow offline extension produced an authored packet boundary plus authored
 INACTION and typed-identity/relationship interfaces only. Full Step 2 is incomplete.
 Do not relabel these fixtures or interfaces as a benchmark/reference release.
 
-The bounded typed field/raw derivation and claim-target mapping design is saved in
-`outputs/typed_mapping_plan_v1/PLAN.md`, with exact unchanged dependency pins and
-coordinator review limitations. No implementation or method freeze occurred. Next
-offline unit: additive synthetic JSON locator/typed observation manifest reader and
-adversarial boundary tests, before broader comparison or target matching; retain
-existing pinned modules. No NLP, real/reserved loader, model or claim execution.
+The bounded design is retained in `outputs/typed_mapping_plan_v1/PLAN.md`.
+The additive synthetic JSON locator/typed observation manifest reader is now
+implemented and verified, with exact fixtures/checks in `outputs/authored_json_v1/`.
+It binds presence only; source authenticity, semantic support and isolation remain
+unverified. Existing frozen packet/methods/protocols are unchanged. Next offline
+unit: predeclare the authored selector/geography comparison interface using bound
+observations, retaining unknown status/namespaces and no semantic operations.
+Broader time/value comparison and target correspondence remain separate gates.
+No NLP, real/reserved loader, model or claim execution; full freeze is incomplete.
 
 Latest scheduled wake: October 16 at 14:07 UTC / 09:07 Chicago, after the final
 v5 window closed at 14:00 UTC / 09:00 Chicago. All three cycles are now expired,
@@ -1375,8 +1388,8 @@ additive hashed card. Never renew expired cards or replay consumed v6 captures,
 intake or audits. The five-hour schedule remains active and does not guarantee
 alignment with finite capture windows. Corpus, ledger and coverage are unchanged.
 
-Actual startup usage is 7% five-hour / 59% weekly. Defer the larger synthetic-reader
-implementation and full test phase before risking the weekly 60% wrap-up threshold;
-keep the existing design as the precise next offline unit. Save missed-window status
-and stop this run after persistence. Hard ceilings remain 80%/65%; no reset credits,
-active reset waiting, new service or schedule change. Step 2 is incomplete.
+The human subsequently requested immediate continuation. Actual startup usage was
+9% five-hour / 59% weekly; one bounded synthetic-reader unit completed. At final
+checks usage was 13%/60%, the weekly wrap-up threshold. Finish persistence and stop
+before the next comparison unit; hard ceilings remain 80%/65%. No reset credits,
+active reset waiting, new service or schedule change. Step 2 remains incomplete.

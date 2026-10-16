@@ -44,7 +44,7 @@ requires explicit approval of an additive hashed card/window/resource bounds.
 | 2.2 | Pin collection/capture/split contracts and implement offline-tested capture-only boundary | verified; v2 compression correction verified | October 13 closure below: disabled hashed card/schema/manifest and separate worker, 20 focused checks, 300 full combined tests, Ruff/strict Mypy 29 files, exact frozen reproduction, preservation and active schedule parity. No live capture or split assignment. |
 | 2.3 | Source-aware decoding and policy-eligible revision candidates | verified | October 13 offline policy gate closure: ten modules/190 focused boundaries, full 490 tests, Ruff/Mypy 40 files, official schema/package verification and preserved freezes. Real quotas/reservation/semantic truth not inferred; live context gaps retained. |
 | 2.4 | Conservative grouping, exposure registry and fresh reservation | verified | October 14 actual first intake gate: four bounded captures, complete metadata/exposure screening, 40 assignments/24 reserved WZDx candidate components, zero prohibited overlap or semantic delivery; shared-parent denial passes. outputs/step2_4_closure_v1/. Quota contributions remain zero; source exclusions retained. October14 registry race correction: outputs/registry_race_fix_v1/, three regressions/full621 tests; original single-writer evidence retained. |
-| 2.5 | Bounded live collection toward per-source targets | in progress | Fifth intake/post-audit and current coverage PASS: 25,384 index 505abab2, 39 proofs, 0 prohibited merges. Five-observation WZDx 71 local changed pairs → 4 eligible pairs/2 dev/2 reserved/0 sequences; 67 quarantined pairs. Whole count supersedes historical 3-pair count. Only WZDx has source-ready registered records (5,319); NWS/IPAWS/GTFS none. Latest 580 NWS body stubs/100 IPAWS context gaps/126 GTFS version-static gaps retained. Historical full748 tests/static checks pass; authored input/INACTION/identity interfaces implemented, full method/reference freeze incomplete. Typed derivation/correspondence design saved; no new code. All three v5 cycles expired unexecuted at the 14:07 UTC wake; no open live authorization. New collection needs a separately approved additive hashed card. |
+| 2.5 | Bounded live collection toward per-source targets | in progress | Fifth intake/post-audit and current coverage PASS: 25,384 index 505abab2, 39 proofs, 0 prohibited merges. Five-observation WZDx 71 local changed pairs → 4 eligible pairs/2 dev/2 reserved/0 sequences; 67 quarantined pairs. Whole count supersedes historical 3-pair count. Only WZDx has source-ready registered records (5,319); NWS/IPAWS/GTFS none. Latest 580 NWS body stubs/100 IPAWS context gaps/126 GTFS version-static gaps retained. Full782 tests/static checks pass; authored input/INACTION/identity interfaces plus synthetic JSON presence reader verified, full method/reference freeze incomplete. Typed derivation/correspondence design retained; broader comparator/target mapping pending. All three v5 cycles expired unexecuted at the 14:07 UTC wake; no open live authorization. New collection needs a separately approved additive hashed card. |
 | 2.6 | Blinded silver references | pending | Two separate source-only passes, retained disagreements/failures, eligible references/exclusions and reserved-access prerequisite freeze; unresolved cross-stage dependencies block advancement. |
 | 2.7 | Freeze benchmark release and independently close Step 2 | pending | All four coverage targets, immutable manifests/labels/exposure accounting, reproduction, independent closure evidence and completed automation deletion. |
 
@@ -4644,3 +4644,49 @@ with no real/reserved loader, inference or claim execution. Future wakes must re
 actual usage and state; hard ceilings remain 80% five-hour / 65% weekly. Step 2.5,
 2.6 and 2.7 remain incomplete. Keep the existing automation active; do not repeatedly
 probe these unchanged expired stores or wait actively for a reset.
+
+
+### October 16, 2026 — Narrow offline prerequisite: synthetic JSON presence reader
+
+The human requested immediate continuation after all v5 windows expired. Resumed
+clean main 3409e6b at actual 9% five-hour / 59% weekly usage and completed one bounded
+unit from outputs/typed_mapping_plan_v1/PLAN.md under the existing narrow offline
+approval. Added src/saferev/authored_json.py and tests/test_authored_json.py; existing
+packet, methods, production paths and frozen protocols remain unchanged.
+
+The reader checks external manifest/packet/transform/derivation hashes and supplied
+raw blobs against exact source hashes. A separate versioned manifest covers every
+synthetic scalar leaf and every normalized packet field with unambiguous typed JSON
+paths. Strict scalar types preserve bool/int/float/string/null distinctions. Duplicate
+keys, ambiguous sources, missing or duplicate paths/field bindings, mismatched text,
+nonfinite values, unchecked nested extras and excessive inputs fail explicitly.
+Node/depth/aggregate input and incremental output caps bound expansion. Decoded
+character presence is distinct from a raw byte offset; raw bytes remain retained.
+It emits immutable presence observations, no claim decision or operation intentions.
+
+Saved two exact synthetic raw blobs, packet, manifest/schema/result, all pins,
+original formatting diagnostics and check/review evidence in outputs/authored_json_v1/.
+Coordinator review added an output-expansion regression: less than 20 KB raw input
+cannot expand beyond the 1 MB output cap. Final 34 reader cases / 157 combined
+focused tests pass in 0.68s. Full 782 tests including prior count regressions pass
+in 19.14s; whole Ruff no-cache and strict Mypy 58 source files pass. Frozen pilot
+and exact in-memory saved packet/replay/CAP reproduction all pass without overwrites.
+No UI changes. Initial 21 reader cases/full 781 pass and Ruff diagnostics are retained;
+final checks include the added expansion case. All ten prior dependency hashes,
+old tracked files and exact real index/registry bytes were unchanged before canonical
+continuity edits. Current 25,384 index and WZDx 4/2/2/0 coverage are unchanged.
+
+Limits: authored JSON presence is not authenticity, semantic mapping, clean delivery
+or a complete source-aware transform. Tags cannot prove arbitrary content label-free;
+packet supplied-field assertions are not promoted. No real/reserved input, model,
+reference, registry write, new capture or claim execution; no runtime selection or
+independent semantic review. Broader selector/time/value comparison, target mapping,
+other methods, role manifests, all-source quotas/context and Step 2.6/2.7 remain open.
+
+Next immediate action: checkpoint this verified unit, then predeclare the authored
+selector/geography comparison interface using bound observations, preserving unknown
+status/namespaces and avoiding claim operations. At final checks usage is 13%
+five-hour / 60% weekly: begin wrapping now, save verification/context and stop before
+another unit. Hard ceilings stay 80%/65%; no reset credits or active reset waiting.
+All expired live cards remain expired. Keep the existing automation active until
+actual independent Step 2 closure; no additional service or schedule change.

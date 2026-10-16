@@ -1,0 +1,55 @@
+{
+  "manifest_version": "authored-json-locators-v1",
+  "raw_schema": "authored-json-fields-v1",
+  "material_kind": "AUTHORED_FIXTURE",
+  "packet_sha256": "8dc9ea29acb7e3e9c4716eccf019a5ca2b2ddd228b0c1d632fc821196a749e06",
+  "transform_sha256": "91e3636beda3087f5940b39a133be8b67ebe80019e64088c9b9ae85c8469cf2d",
+  "derivation_sha256": "807433adde33d6badad370ee8ece79ad86b49fb5428c808a3e1f98478f33aff0",
+  "sources": [
+    {
+      "source": {
+        "family": "WZDX",
+        "message_id": "current",
+        "provider_id": "authored-provider",
+        "raw_sha256": "23a45acd55c521a492c0a908c94a832f1d46b4290e995a42f37eaa4518ab9364",
+        "version_id": "1"
+      },
+      "locators": [
+        {
+          "path": [
+            "fields",
+            0
+          ],
+          "scalar_type": "string",
+          "normalized_field": {
+            "field_path": "status",
+            "field_index": 0
+          }
+        }
+      ]
+    },
+    {
+      "source": {
+        "family": "WZDX",
+        "message_id": "old",
+        "provider_id": "authored-provider",
+        "raw_sha256": "c071399c5073389bef72f9e6be3f544fff6fbceae9f8c8b1ab3be4b29b4e1837",
+        "version_id": "1"
+      },
+      "locators": [
+        {
+          "path": [
+            "fields",
+            0
+          ],
+          "scalar_type": "string",
+          "normalized_field": {
+            "field_path": "status",
+            "field_index": 0
+          }
+        }
+      ]
+    }
+  ],
+  "execution_authorized": false
+}
