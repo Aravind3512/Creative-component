@@ -1,0 +1,29 @@
+{
+  "status": "APPROVED_SINGLE_USE_CAPTURE_PREFLIGHT_PASSED",
+  "checked_at_utc": "2026-10-16T06:55:30.175726+00:00",
+  "approved_card": {
+    "path": "outputs/collection_approved_v6/guard_card_approved.json",
+    "sha256": "d7e8c7e6eeea7c38005628e8c1f4ec1786612e94e3d176c7c755508b2a520366"
+  },
+  "approved_window_start": "2026-10-16T06:55:00+00:00",
+  "approved_window_end": "2026-10-16T07:25:00+00:00",
+  "store": "data/collection_v2/seq3-intake-proposed-20261016T065500Z",
+  "store_absent": true,
+  "current_index": {
+    "path": "outputs/membership_runs/seq3-intake-proposed-20261015T173000Z/metadata_index.jsonl",
+    "sha256": "fbc7940d7e02779031f34ec3d56021a205d53087df610283e54e714308dcf6b0"
+  },
+  "registry_sha256_unchanged": "c3a6a54f1cc9d1f2d4940510ae5095b357d91fb73e61e449e1aa1d6a5a72d3b9",
+  "protected_tracked_files": 1710,
+  "usage": {
+    "checked_at_utc": "2026-10-16T06:55:10+00:00",
+    "five_hour_used_percent": 18,
+    "weekly_used_percent": 49,
+    "ordinary_usage_allowed": true,
+    "source": "get_usage_limits.rateLimitsByLimitId.codex; windows identified by 300/10080 minute duration"
+  },
+  "max_requests": 4,
+  "max_wall_seconds": 120,
+  "git_head": "cae96c9d3b97978c83eefd535633900516963fd7",
+  "concurrency": "Clean checkout; guard and registry retain their existing process locks/CAS. No raw store exists."
+}

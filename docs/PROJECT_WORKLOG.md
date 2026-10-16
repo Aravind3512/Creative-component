@@ -16,6 +16,8 @@ gate evidence; the October14 registry concurrency defect now has a verified work
 correction. The compression defects have a verified v2 current-path correction; frozen legacy
 network APIs remain restricted to historical reproduction.
 Four four-root intake transactions and one conservative NWS body import are retained.
+A fifth four-root capture (v6) is byte-verified; intake is prepared but not executed,
+with earliest permitted invocation October 16 07:25 UTC / 02:25 Chicago.
 The current verified index contains23,550records (fbc7940d). Fourth-intake verification
 includes a preserved failed stale-baseline audit and a separate corrected passing
 verifier. Current WZDx coverage:3eligiblepairs,2developmentgroups,1reservedgroup and
@@ -4307,3 +4309,54 @@ window after fresh actual usage/time/code/material/store/concurrency checks. Pre
 raw/failed evidence, run the byte auditor, snapshot and checkpoint. After the window
 closes at 07:25 UTC, separately pin then-current-index intake and use the corrected
 pinned-prior-count post-auditor. Step 2.5 and Step 2 remain incomplete.
+
+### October 16, 2026 — Step 2.5: v6 capture completed and byte-verified
+
+Actual preflight at 06:55:30 UTC verified the approved in-window card, exact code/
+decoder/config/manifest pins, absent store, current complete index and unchanged
+ledger, clean Git and 1,710 tracked-file hashes. Usage before dispatch: 18% five-hour
+/ 49% weekly. This human-directed foreground run paused using interruptible clock
+sleeps until the approved window; no background process/service or schedule change
+was created. This was not a replay or renewal of expired v5 cycle 1.
+
+Captured once at 06:55:33.155490–06:55:35.099000 UTC (01:55 Chicago), inside the
+06:55–07:25 UTC window: 4 GETs, all 4 HTTP 200, 526,218 transport / 5,452,595 decoded
+bytes, 1.94351s receipt span. No retries, redirects, followups, ZIP downloads, model
+or claim calls. Retained raw/config/SQLite/transport/decoder/receipts under
+data/collection_v2/seq3-intake-proposed-20261016T065500Z/. This store/approval is
+consumed; never rerun it. Separate outputs/collection_v6_execution_v1/ byte audit
+passed exact bounded redecoding/EOF/hash/budget/time/receipt/preservation gates; all
+24 capture files and 1,710 prior tracked files unchanged. One STRUCTURAL ACCESS,
+no membership/context/split/readiness or pair/sequence credit.
+
+Registry snapshot: 166,119,822 bytes SHA e83bf4448d9e9824db4751c362e2f0cd1a1bcc4c58efefa2a99862fbf70353e2;
+28,905,784-byte archive SHA ec757f7b7ce0879bbce87e5d798e5a498f4e02740ef3a7fe70cd965a050c9c7e.
+Verified exact decompression/full raw hash and size, retained all older archives.
+Saved actual verification, preservation, logs and continuation README in execution
+folder. At 06:56 UTC actual usage was 21% five-hour / 50% weekly.
+
+Prepared separate membership card 6eb19101809abb01c00a58974010fcf778eaf8df61d5886f1f080dbbf5165082
+and run/post-audit wrappers bound to the current 23,550-record index, new config/DB/
+four receipt IDs and all 22 code/protocol dependencies. This is preparation only;
+recheck that index is then-current before use and retain an additive amendment if
+superseded. Static context uses original retained ZIP with explicit realtime-version
+match only, no new download or unknown-version promotion. Corrected v2 post-auditor
+derives prior cardinality from pinned JSONL; remaining proof/event/index/component
+gates preserved. Early-window boundary smoke intentionally refused before creating
+any actual intake attempt/run/receipt and left the ledger unchanged; log retained.
+
+Checks for new wrappers: 15 focused membership/count tests 2.52s, full 696 tests
+17.52s, Ruff no-cache and strict Mypy 57 files PASS. Earlier same-unit frozen pilot
+and exact saved packet/replay/CAP reproduction remain valid with unchanged frozen
+bytes; no redundant repetitions after JSON/docs saves. Codebase graph path coverage
+for membership/source_acceptance had no recorded issue, best effort; exact source
+read. Coordinator review only, no independent semantic/closure review claimed.
+
+Next immediate action: after 07:25 UTC / 02:25 Chicago, fresh usage/current-state/
+index/code/store/concurrency check, save intake preservation/preflight, execute
+run_intake.py once, preserve/pin actual result and snapshot, then run corrected
+post_intake_audit_v2/audit_intake.py once with external result SHA. Snapshot after
+every registry write and checkpoint. Only after verified intake, bind a separate
+source-policy/group coverage audit. Current accepted coverage/index are unchanged.
+Pending human decision on narrow offline reference prerequisites remains pending;
+no later-stage implementation started. Step 2.5 and Step 2 are incomplete.

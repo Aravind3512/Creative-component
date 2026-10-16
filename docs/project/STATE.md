@@ -65,9 +65,9 @@ LatestNWS545body stubs/IPAWS100profilegaps/GTFS133explicitversion-staticgaps per
 Latest696tests21.47s,Ruffno-cache,strictMypy54projectfiles plus newauditors and frozen
 reproduction pass. Countfix adds4regressions; test-onlyruntime3.14Mypy passes, initial
 combined3.11numpy-stub diagnostic retained. Productioncode/UI/frozenprotocols unchanged.
-Latest exactledger166,114,930bytes/SHA
-c3a6a54f1cc9d1f2d4940510ae5095b357d91fb73e61e449e1aa1d6a5a72d3b9;
-28,904,416byte losslessarchive exactlydecompressed,allprevioussnapshots/raw/history
+Latest exact ledger 166,119,822 bytes / SHA
+e83bf4448d9e9824db4751c362e2f0cd1a1bcc4c58efefa2a99862fbf70353e2;
+28,905,784-byte lossless archive exactly decompressed; all previous snapshots/raw/history
 retained. Coverage/provenance/proposal checkpointfb69f8eac279ef742400cdd1d17cbece97c8c491
 pushed/remoteverified,tree73fd5d91a10698517c2c2a1066f52609f796bbd4.
 GitHub accepted62.21MiB sealedreport with a nonblocking50MiBrecommendationwarning;
@@ -127,17 +127,25 @@ Same four public roots; four GETs maximum, 120 seconds, 20 MB per response and
 80 MB aggregate transport/decoded caps separately; no retries, redirects, followups,
 ZIP downloads or model calls. V5 cycle 1 stays expired; cycles 2–3 keep their windows.
 
-`outputs/collection_v6_execution_v1/` contains a byte auditor derived from the
-verified v4 parent by exactly five parameter substitutions. Checks: 44 focused
-tests in 2.40s, full 696 tests in 17.79s, Ruff no-cache, strict Mypy 55 files, frozen
-pilot and exact in-memory legacy packet/replay/CAP reproductions passed. Retained
-draft JSON-mode/session-literal diagnostics; no source/protocol changes. No actual
-preflight/baseline/audit or raw store exists at preparation. Do not reuse old baselines.
+Actual capture completed **06:55:33–06:55:35 UTC / 01:55:33–01:55:35 Chicago**:
+4 GETs / 4 HTTP 200; 526,218 transport bytes / 5,452,595 decoded bytes / 1.94351s.
+`outputs/collection_v6_execution_v1/` retains actual preflight/baseline, 24 capture
+files, separate passing byte audit and exact registry snapshot/decompression proof.
+All 1,710 preexisting tracked files stayed unchanged during capture/audit. One
+STRUCTURAL ACCESS only; no source semantics/model/claim, membership or coverage
+credit. Approval/store and byte-audit folder are consumed; never replay them.
 
-Next immediate live unit is this v6 capture once inside its approved window after
-fresh actual usage, time, pins, concurrency and absent-store checks. Preserve all
-results, byte audit and registry snapshot, then checkpoint. Separate intake only
-after 07:25 UTC, using the then-current complete index and corrected count verifier.
+Separate membership card `6eb19101809abb01c00a58974010fcf778eaf8df61d5886f1f080dbbf5165082`,
+run_intake.py and corrected v2 post-auditor are prepared, **not executed**. Earliest
+intake is **07:25 UTC / 02:25 Chicago**, after the window closes. Before invocation,
+recheck current complete 23,550-record index, dependencies, source bytes, usage and
+concurrency; preserve this card and make an additive amendment if superseded.
+The static context card allows only the original ZIP with explicit realtime version
+match, no versionless fallback/new download. Expected early-window refusal smoke
+passed before creating any intake attempt or changing the ledger. Focused 15 tests
+2.52s/full 696 tests 17.52s, Ruff no-cache, strict Mypy 57 files, frozen pilot/saved
+reproductions pass. No actual intake start/run/result exists. All prior failures and
+draft diagnostics remain. See the execution README for exact continuation commands.
 
 Closure assessment: `outputs/step2_closure_assessment_v1/` pins reviewed evidence.
 Step 2 remains incomplete. More snapshots cannot alone close source context, mirror
