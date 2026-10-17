@@ -5225,3 +5225,8 @@ authorized feature: source chains, explicit gaps and prior/next scoped change as
 on authored inputs, followed by admitted real development examples. Original research
 coverage/reference/runtime gates stay unchanged. Evidence/remote receipt live in
 outputs/restructure_r1_baseline_v3/.
+
+R1 persistence receipt: c9f68177b4617f819b2e30132c936fdb42a7df52 was pushed and
+remote-SHA/tree verified; working tree was clean after release commit. The owned
+temporary export was removed after byte-equivalence proof, leaving original data and
+environment intact. Receipt: outputs/restructure_r1_baseline_v3/github_checkpoint.json.
