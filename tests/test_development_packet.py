@@ -8,6 +8,8 @@ import pytest
 
 from saferev.development_packet import build_saved_packet, source_fields
 
+pytestmark = pytest.mark.usefixtures("frozen_pilot_workspace")
+
 
 def test_saved_packet_is_reproducible_source_only(monkeypatch):
     original = Path.read_bytes

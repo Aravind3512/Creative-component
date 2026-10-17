@@ -240,6 +240,13 @@ class ResearchStore:
 
     def save_artifact(self, job_id: str, stage: str, value: dict[str, object]) -> None:
         with self._db() as db:
+            old = db.execute(
+                "SELECT sha256 FROM research_artifact WHERE job_id=? AND stage=?", (job_id, stage)
+            ).fetchone()
+            if old is not None:
+                if old[0] != digest(value):
+                    raise ValueError("Cannot replace a different retained stage artifact")
+                return
             db.execute(
                 "INSERT INTO research_artifact VALUES (?,?,?,?)",
                 (job_id, stage, canonical(value).decode(), digest(value)),

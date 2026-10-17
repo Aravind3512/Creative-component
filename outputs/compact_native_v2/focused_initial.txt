@@ -1,0 +1,36 @@
+.............F........................................................   [100%]
+=================================== FAILURES ===================================
+________ test_unknown_scope_cannot_be_applied_after_compact_conversion _________
+
+    def test_unknown_scope_cannot_be_applied_after_compact_conversion():
+        packet = fixture_packet("WZDX")
+        data = packet.model_dump(mode="json")
+        import json
+    
+        for d in data["documents"]:
+            next(f for f in d["fields"] if f["field_path"] == "geography")["text"] = json.dumps(
+                {"status": "UNKNOWN", "identifiers": [], "description": None, "reason": "No geography"}
+            )
+        data["prior_claims"][0]["geography"] = {
+            "status": "UNKNOWN",
+            "identifiers": [],
+            "description": None,
+            "reason": "No geography",
+        }
+        packet = ResearchPacket.model_validate(data)
+        extraction = declared_extraction(packet)
+        proposal = bind_assessment(native(packet), packet, extraction)
+        review = bind_review(
+            NativeReview(verdict="SUPPORTED", reason="test", limitations="test"), proposal
+        )
+        permit = make_permit(packet, "test", "structured", CompactGateway().configuration())
+>       with pytest.raises(ValueError, match="Unresolved geography"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'Unresolved geography'
+E         Actual message: 'REPLACE requires unresolved catalog/peer review: authored-WZDX-access'
+
+tests/test_research_native.py:125: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_research_native.py::test_unknown_scope_cannot_be_applied_after_compact_conversion
+1 failed, 69 passed in 7.03s

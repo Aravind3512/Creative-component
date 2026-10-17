@@ -1,0 +1,30 @@
+{
+  "observed_at_chicago": "2026-10-16T22:20:22.847106-05:00",
+  "head": "b8d967588a24315092cc685a40201286a0d8f2e0",
+  "branch": "main",
+  "inventory_entries": 2396,
+  "top_level_counts": {
+    ".gitignore": 1,
+    "AGENTS.md": 1,
+    "CODE_REVIEW": 6,
+    "README.md": 1,
+    "app.py": 1,
+    "data": 756,
+    "docs": 21,
+    "outputs": 1458,
+    "pyproject.toml": 1,
+    "requirements-cloud.txt": 1,
+    "scripts": 1,
+    "src": 85,
+    "tests": 63
+  },
+  "source_modules": 72,
+  "test_files": 63,
+  "excluded_paths": [
+    ".ruff_cache/",
+    ".venv/",
+    ".git/",
+    "src/saferev/__pycache__/"
+  ],
+  "inventory_scope": "Project file paths and lstat sizes only. No raw/reserved content opened for inventory. Excludes environment, Git internals, caches, secret filenames; no symlink traversal. Directory scan is not atomic; newly generated summary files may postdate it."
+}

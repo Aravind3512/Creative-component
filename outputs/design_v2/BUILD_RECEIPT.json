@@ -1,0 +1,16 @@
+{
+  "output": "output/pdf/Creative_Component_Design_Draft_V2.pdf",
+  "sha256": "b08df1d2a77bb70c3f932329f9134e99e2e7e2828df2cb4bedb2d7d67aa7d4b0",
+  "original_v1_path": "/Users/aravindadari/Downloads/Creative_Component_Draft.pdf",
+  "original_v1_sha256": "115d67ee83b02c0e9a76bb8b9f3a28f366994f17b7cf84a8710279a93fdc3a7a",
+  "intended_pages": 5,
+  "status": "VERIFIED",
+  "source_baseline": "b8d9675 plus explicitly identified working changes",
+  "new_application_checks": "NOT_RUN_DOCUMENTATION_ONLY",
+  "infrastructure_status": "PLANNED_ACCESS_PENDING",
+  "actual_pages": 5,
+  "page_numbers": "PASS",
+  "visual_review": "Page 5 re-rendered and inspected after removal of the annotated Design basis section; other pages retain the checked layout",
+  "revision": "Removed marked Design basis section and repository/source paragraphs from page 5",
+  "original_v1_preserved": true
+}

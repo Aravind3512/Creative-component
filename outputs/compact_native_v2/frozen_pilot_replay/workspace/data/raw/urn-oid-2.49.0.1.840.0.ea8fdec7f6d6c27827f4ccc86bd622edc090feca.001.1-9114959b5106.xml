@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+    <identifier>urn:oid:2.49.0.1.840.0.ea8fdec7f6d6c27827f4ccc86bd622edc090feca.001.1</identifier>
+    <sender>w-nws.webmaster@noaa.gov</sender>
+    <sent>2026-09-22T10:23:00-05:00</sent>
+    <status>Actual</status>
+    <msgType>Update</msgType>
+    <source>211803 v2.3.0</source>
+    <scope>Public</scope>
+    <code>IPAWSv1.0</code>
+    <references>w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.71acef68e750c8547dad09860588c21c7c3f0f6f.001.1,2026-09-21T11:15:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.002.1,2026-09-21T20:35:00-05:00</references>
+    <info>
+        <language>en-US</language>
+        <category>Met</category>
+        <event>Flood Warning</event>
+        <responseType>Avoid</responseType>
+        <urgency>Immediate</urgency>
+        <severity>Severe</severity>
+        <certainty>Observed</certainty>
+        <eventCode>
+            <valueName>SAME</valueName>
+            <value>FLS</value>
+        </eventCode>
+        <eventCode>
+            <valueName>NationalWeatherService</valueName>
+            <value>FLW</value>
+        </eventCode>
+        <effective>2026-09-22T10:23:00-05:00</effective>
+        <onset>2026-09-22T10:23:00-05:00</onset>
+        <expires>2026-09-23T10:30:00-05:00</expires>
+        <senderName>NWS Quad Cities IA IL</senderName>
+        <headline>Flood Warning issued September 22 at 10:23AM CDT by NWS Quad Cities IA IL</headline>
+        <description>...The Flood Warning continues for the following rivers in Iowa...
+
+Wapsipinicon River near De Witt 4S affecting Scott and Clinton
+Counties.
+
+* WHAT...Major flooding is occurring and major flooding is forecast.
+
+* WHERE...Wapsipinicon River near De Witt 4S.
+
+* WHEN...Until further notice.
+
+* IMPACTS...At 13.0 feet, Water affects many residences along the
+river.
+
+* ADDITIONAL DETAILS...
+- At 9:30 AM CDT Tuesday the stage was 13.1 feet.
+- Forecast...The river is expected to rise to a crest of 13.2 feet
+this evening.
+- Flood stage is 11.0 feet.
+</description>
+        <instruction>
+
+Turn around, don't drown when encountering flooded roads. Most flood
+deaths occur in vehicles.
+
+Motorists should not attempt to drive around barricades or drive cars
+through flooded areas.
+
+Caution is urged when walking near riverbanks.
+
+The next statement will be issued by Wednesday morning.</instruction>
+        <web>http://www.weather.gov</web>
+        <parameter>
+            <valueName>AWIPSidentifier</valueName>
+            <value>FLSDVN</value>
+        </parameter>
+        <parameter>
+            <valueName>WMOidentifier</valueName>
+            <value>WGUS83 KDVN 221523</value>
+        </parameter>
+        <parameter>
+            <valueName>NWSheadline</valueName>
+            <value>FLOOD WARNING REMAINS IN EFFECT UNTIL FURTHER NOTICE</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>EAS</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>NWEM</value>
+        </parameter>
+        <parameter>
+            <valueName>EAS-ORG</valueName>
+            <value>WXR</value>
+        </parameter>
+        <parameter>
+            <valueName>VTEC</valueName>
+            <value>/O.CON.KDVN.FL.W.0067.000000T0000Z-000000T0000Z/</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>CMAS</value>
+        </parameter>
+        <parameter>
+            <valueName>expiredReferences</valueName>
+            <value>w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.72a1004c19fca4f45e91e42577309569e2d692fd.001.1,2026-09-20T20:27:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.6a87f4831d29bc973fd3fa9dce6f99e736badc38.001.1,2026-09-20T09:40:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.c10ba31e9363469b68935b3938561fa711696fb9.001.1,2026-09-19T20:57:00-05:00</value>
+        </parameter>
+        <area>
+            <areaDesc>Clinton, IA; Scott, IA</areaDesc>
+            <polygon>42.0,-90.9 41.84,-90.71 41.77,-90.33 41.69,-90.35 41.71,-90.8 41.85,-90.9 42.0,-90.9</polygon>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>019045</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>019163</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>IAC045</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>IAC163</value>
+            </geocode>
+        </area>
+    </info>
+</alert>

@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+    <identifier>urn:oid:2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.004.1</identifier>
+    <sender>w-nws.webmaster@noaa.gov</sender>
+    <sent>2026-09-22T10:38:00-05:00</sent>
+    <status>Actual</status>
+    <msgType>Update</msgType>
+    <source>211803 v2.3.0</source>
+    <scope>Public</scope>
+    <code>IPAWSv1.0</code>
+    <references>w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.004.1,2026-09-21T20:54:00-05:00</references>
+    <info>
+        <language>en-US</language>
+        <category>Met</category>
+        <event>Flood Warning</event>
+        <responseType>Avoid</responseType>
+        <urgency>Immediate</urgency>
+        <severity>Severe</severity>
+        <certainty>Observed</certainty>
+        <eventCode>
+            <valueName>SAME</valueName>
+            <value>FLS</value>
+        </eventCode>
+        <eventCode>
+            <valueName>NationalWeatherService</valueName>
+            <value>FLW</value>
+        </eventCode>
+        <effective>2026-09-22T10:38:00-05:00</effective>
+        <onset>2026-09-22T10:38:00-05:00</onset>
+        <expires>2026-09-23T10:45:00-05:00</expires>
+        <senderName>NWS Quad Cities IA IL</senderName>
+        <headline>Flood Warning issued September 22 at 10:38AM CDT until September 24 at 3:00PM CDT by NWS Quad Cities IA IL</headline>
+        <description>...The Flood Warning is extended for the following rivers in Iowa...
+
+Cedar River near Conesville affecting Louisa and Muscatine
+Counties.
+
+Iowa River at Oakville affecting Louisa County.
+
+Iowa River at Wapello affecting Louisa County.
+
+Iowa River near Lone Tree affecting Louisa, Johnson and Washington
+Counties.
+
+* WHAT...Minor flooding is occurring.
+
+* WHERE...Iowa River near Lone Tree.
+
+* WHEN...Until Thursday afternoon.
+
+* IMPACTS...At 16.0 feet, Flood waters affect parts of Lola Lane and
+Y Avenue. River Junction Access Park is closed.
+
+* ADDITIONAL DETAILS...
+- At 10:00 AM CDT Tuesday the stage was 16.4 feet.
+- Forecast...The river is expected to rise to a crest of 17.0 feet
+tomorrow morning. It will then fall below flood stage Thursday
+morning.
+- Flood stage is 16.0 feet.
+</description>
+        <instruction>
+
+Turn around, don't drown when encountering flooded roads. Most flood
+deaths occur in vehicles.
+
+Motorists should not attempt to drive around barricades or drive cars
+through flooded areas.
+
+Caution is urged when walking near riverbanks.
+
+The next statement will be issued by Wednesday morning.</instruction>
+        <web>http://www.weather.gov</web>
+        <parameter>
+            <valueName>AWIPSidentifier</valueName>
+            <value>FLSDVN</value>
+        </parameter>
+        <parameter>
+            <valueName>WMOidentifier</valueName>
+            <value>WGUS83 KDVN 221538</value>
+        </parameter>
+        <parameter>
+            <valueName>NWSheadline</valueName>
+            <value>FLOOD WARNING NOW IN EFFECT UNTIL THURSDAY AFTERNOON</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>EAS</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>NWEM</value>
+        </parameter>
+        <parameter>
+            <valueName>EAS-ORG</valueName>
+            <value>WXR</value>
+        </parameter>
+        <parameter>
+            <valueName>VTEC</valueName>
+            <value>/O.EXT.KDVN.FL.W.0069.000000T0000Z-260924T2000Z/</value>
+        </parameter>
+        <parameter>
+            <valueName>eventEndingTime</valueName>
+            <value>2026-09-24T15:00:00-05:00</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>CMAS</value>
+        </parameter>
+        <parameter>
+            <valueName>expiredReferences</valueName>
+            <value>w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.779ddad3291cf0d7d067b864b710bfc2cb8f054e.001.1,2026-09-21T09:44:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.eafce17bc52cdd7cd047be12ae0de76db9df02d3.002.1,2026-09-20T19:31:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.90625f20b81714ca03c7f91ccd8721e4f874b72b.001.1,2026-09-20T10:02:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.4e0ba0ffdd9c2c4b2ecfc5093c95deeddf10c60b.001.1,2026-09-20T05:43:00-05:00</value>
+        </parameter>
+        <area>
+            <areaDesc>Johnson, IA; Louisa, IA; Washington, IA</areaDesc>
+            <polygon>41.4,-91.51 41.48,-91.55 41.49,-91.47 41.36,-91.38 41.33,-91.42 41.4,-91.51</polygon>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>019103</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>019115</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>019183</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>IAC103</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>IAC115</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>IAC183</value>
+            </geocode>
+        </area>
+    </info>
+</alert>

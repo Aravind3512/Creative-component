@@ -42,6 +42,9 @@ def authored():
     return batch
 
 
+pytestmark = pytest.mark.usefixtures("frozen_pilot_workspace")
+
+
 def test_real_packet_dry_run_never_claims_semantic_verification(authored):
     original = deepcopy(authored)
     result = check_saved_proposals(ProposalBatch.model_validate(authored))

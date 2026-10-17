@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+    <identifier>urn:oid:2.49.0.1.840.0.5a1541b9193001ff5dbb02ca227dc1af3eb9256b.002.1</identifier>
+    <sender>w-nws.webmaster@noaa.gov</sender>
+    <sent>2026-09-22T03:43:00-06:00</sent>
+    <status>Actual</status>
+    <msgType>Update</msgType>
+    <source>211803 v2.3.0</source>
+    <scope>Public</scope>
+    <code>IPAWSv1.0</code>
+    <references>w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.edeb8a3896765abd79d0240e68192d0f76464e69.002.1,2026-09-21T18:07:00-06:00</references>
+    <info>
+        <language>en-US</language>
+        <category>Met</category>
+        <event>Flood Watch</event>
+        <responseType>Prepare</responseType>
+        <urgency>Future</urgency>
+        <severity>Severe</severity>
+        <certainty>Possible</certainty>
+        <eventCode>
+            <valueName>SAME</valueName>
+            <value>FFA</value>
+        </eventCode>
+        <eventCode>
+            <valueName>NationalWeatherService</valueName>
+            <value>FAA</value>
+        </eventCode>
+        <effective>2026-09-22T03:43:00-06:00</effective>
+        <onset>2026-09-22T12:00:00-06:00</onset>
+        <expires>2026-09-22T12:00:00-06:00</expires>
+        <senderName>NWS El Paso Tx/Santa Teresa NM</senderName>
+        <headline>Flood Watch issued September 22 at 3:43AM MDT until September 23 at 7:00PM MDT by NWS El Paso Tx/Santa Teresa NM</headline>
+        <description>* WHAT...Flooding caused by excessive rainfall continues to be
+possible.
+
+* WHERE...Portions of New Mexico, including the following areas,
+Central Grant County/Silver City Area, East Central Tularosa
+Basin/Alamogordo, East Slopes Sacramento Mountains Below 7500 Feet,
+Eastern Black Range Foothills, Lowlands of the Bootheel, Northern
+Dona Ana County, Otero Mesa, Sacramento Mountains Above 7500 Feet,
+Sierra County Lakes, Southeast Tularosa Basin, Southern Dona Ana
+County/Mesilla Valley, Southern Gila Foothills/Mimbres Valley,
+Southern Gila Region Highlands/Black Range, Southwest Desert/Lower
+Gila River Valley, Southwest Desert/Mimbres Basin, Uplands of the
+Bootheel, Upper Gila River Valley, West Central Tularosa
+Basin/White Sands and West Slopes Sacramento Mountains Below 7500
+Feet and southwest Texas, including the following areas,
+Eastern/Central El Paso County, Northern Hudspeth Highlands/Hueco
+Mountains, Rio Grande Valley of Eastern El Paso/Western Hudspeth
+Counties and Western El Paso County.
+
+* WHEN...From noon MDT today through Wednesday evening.
+
+* IMPACTS...Excessive runoff may result in flooding of arroyos,
+rivers, streams, and other low-lying and flood-prone locations.
+Flooding may occur in poor drainage and urban areas. Low-water
+crossings may be flooded, resulting in road closures.
+
+* ADDITIONAL DETAILS...
+- An early season back door cool front will interact with a late
+season plume of deep tropical moisture, bringing several rounds
+of thunderstorms with torrential downpours to the region Tuesday
+afternoon through Wednesday evening. Repeated thunderstorms may
+tend to focus in one or two areas, resulting in higher end
+precipitation totals. The most critical period with the heaviest
+rain potential will likely be Tuesday night into Wednesday
+morning.
+- http://www.weather.gov/safety/flood
+</description>
+        <instruction>You should monitor later forecasts and be alert for possible Flood
+Warnings. Those living in areas prone to flooding should be prepared
+to take action should flooding develop.</instruction>
+        <web>http://www.weather.gov</web>
+        <parameter>
+            <valueName>AWIPSidentifier</valueName>
+            <value>FFAEPZ</value>
+        </parameter>
+        <parameter>
+            <valueName>WMOidentifier</valueName>
+            <value>WGUS64 KEPZ 220943</value>
+        </parameter>
+        <parameter>
+            <valueName>NWSheadline</valueName>
+            <value>FLOOD WATCH REMAINS IN EFFECT FROM NOON MDT TODAY THROUGH WEDNESDAY EVENING</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>EAS</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>NWEM</value>
+        </parameter>
+        <parameter>
+            <valueName>EAS-ORG</valueName>
+            <value>WXR</value>
+        </parameter>
+        <parameter>
+            <valueName>VTEC</valueName>
+            <value>/O.CON.KEPZ.FA.A.0013.260922T1800Z-260924T0100Z/</value>
+        </parameter>
+        <parameter>
+            <valueName>eventEndingTime</valueName>
+            <value>2026-09-23T19:00:00-06:00</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>CMAS</value>
+        </parameter>
+        <parameter>
+            <valueName>expiredReferences</valueName>
+            <value>w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.ec890a65357c664d2e02985743e29d39b95308f3.002.1,2026-09-21T11:52:00-06:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.ec890a65357c664d2e02985743e29d39b95308f3.001.1,2026-09-21T11:52:00-06:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.e3530ab6e1bf472bce3bf4fb4183e06b889379aa.002.1,2026-09-21T14:04:00-06:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.611c0fc9ca6484f952a2fdb208df69cba885d389.001.1,2026-09-20T23:18:00-06:00</value>
+        </parameter>
+        <area>
+            <areaDesc>Upper Gila River Valley; Southern Gila Foothills/Mimbres Valley; Southwest Desert/Lower Gila River Valley; Lowlands of the Bootheel; Uplands of the Bootheel; Southwest Desert/Mimbres Basin; Eastern Black Range Foothills; Sierra County Lakes; Northern Dona Ana County; Southern Dona Ana County/Mesilla Valley; West Slopes Sacramento Mountains Below 7500 Feet; Sacramento Mountains Above 7500 Feet; East Slopes Sacramento Mountains Below 7500 Feet; Otero Mesa; Central Grant County/Silver City Area; Southern Gila Region Highlands/Black Range; West Central Tularosa Basin/White Sands; East Central Tularosa Basin/Alamogordo; Southeast Tularosa Basin; Western El Paso County; Eastern/Central El Paso County; Northern Hudspeth Highlands/Hueco Mountains; Rio Grande Valley of Eastern El Paso/Western Hudspeth Counties</areaDesc>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>035017</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>035023</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>035029</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>035051</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>035013</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>035035</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048141</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048229</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>NMZ401</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>NMZ403</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>NMZ404</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>NMZ405</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>NMZ406</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>NMZ407</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>NMZ408</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>NMZ409</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>NMZ410</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>NMZ411</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>NMZ414</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>NMZ415</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>NMZ416</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>NMZ417</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>NMZ425</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>NMZ426</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>NMZ427</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>NMZ428</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>NMZ429</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ418</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ419</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ420</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ423</value>
+            </geocode>
+        </area>
+    </info>
+</alert>

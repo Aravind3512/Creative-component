@@ -1,0 +1,22 @@
+{
+  "src/saferev/research_native.py": {
+    "retained_source": "outputs/compact_native_v2/executed_source/research_native.py.txt",
+    "sha256": "d9a5d0aa37395c2bac714d5ec94c549f4ef2bf551af11c254c551c7f76f04195"
+  },
+  "src/saferev/research_model.py": {
+    "retained_source": "outputs/compact_native_v2/executed_source/research_model.py.txt",
+    "sha256": "2080df84e8469507adb5892e9e1aec63c6278ad6a77e307cd9cb3f8a1d260549"
+  },
+  "src/saferev/research_worker.py": {
+    "retained_source": "outputs/compact_native_v2/executed_source/research_worker.py.txt",
+    "sha256": "ef4327f9ef03706d2a04c9e63f94d65b839f40b897cf10e350d8a1493fe5c91d"
+  },
+  "src/saferev/research_contract.py": {
+    "retained_source": "outputs/compact_native_v2/executed_source/research_contract.py.txt",
+    "sha256": "197093d7d40c69934eaae395ee4a59fe043cc7b9bfd8adef23896d02ac48a6cd"
+  },
+  "src/saferev/research_store.py": {
+    "retained_source": "outputs/compact_native_v2/executed_source/research_store.py.txt",
+    "sha256": "2c0e6f8c5934a94d4289ab0d0ba3527296e28b3d2b5eb2bcb04d4d20f5d3067f"
+  }
+}

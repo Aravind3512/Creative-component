@@ -65,6 +65,14 @@ layout test. Preserve concurrent changes; never reset or clean the checkout.
 
 ## Remaining organization sequence
 
+October 17 disposition: the source/model/workflow assessment is now recorded in
+BOUNDARY_BASELINE_R1.md and MODULE_OWNERSHIP.tsv. Every current module has an owner
+and explicit retain/move disposition. Remaining core modules stay at established
+paths because of source hashes, sibling assets, public imports and historical
+evidence; do not treat earlier future-move suggestions below as a required bulk
+migration. R1 baseline closure additionally requires a reproducible staged-source
+export check and persistence of the retained development work/failures.
+
 ### Second bounded move: offline research presentation
 
 Map established October 17 before mutation: `src/saferev/research_ui.py` implementation

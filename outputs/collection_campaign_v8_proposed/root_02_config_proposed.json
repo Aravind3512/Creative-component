@@ -1,0 +1,58 @@
+{
+  "config_version": "capture-worker-v1",
+  "cohort_id": "campaign-v8-roots-02",
+  "starts_at": "2026-10-17T16:00:00Z",
+  "ends_at": "2026-10-18T08:00:00Z",
+  "feeds": [
+    {
+      "family": "NWS",
+      "publisher": "National Weather Service",
+      "stream_id": "nws-configured-stream-v1",
+      "endpoint": "https://api.weather.gov/alerts/active",
+      "params": {},
+      "raw_format": "json",
+      "spec_context": "Receipt-bound source schema and policy/context checks required; capture grants no eligibility",
+      "static_feed_version": null
+    },
+    {
+      "family": "IPAWS",
+      "publisher": "FEMA IPAWS",
+      "stream_id": "ipaws-configured-stream-v1",
+      "endpoint": "https://www.fema.gov/api/open/v1/IpawsArchivedAlerts",
+      "params": {
+        "$top": "100",
+        "$orderby": "sent desc"
+      },
+      "raw_format": "json",
+      "spec_context": "Receipt-bound source schema and policy/context checks required; capture grants no eligibility",
+      "static_feed_version": null
+    },
+    {
+      "family": "GTFS_RT",
+      "publisher": "MBTA",
+      "stream_id": "gtfs-configured-stream-v1",
+      "endpoint": "https://cdn.mbta.com/realtime/Alerts.pb",
+      "params": {},
+      "raw_format": "pb",
+      "spec_context": "Receipt-bound source schema and policy/context checks required; capture grants no eligibility",
+      "static_feed_version": null
+    },
+    {
+      "family": "WZDX",
+      "publisher": "Iowa DOT",
+      "stream_id": "wzdx-configured-stream-v1",
+      "endpoint": "https://iowa-atms.cloud-q-free.com/api/rest/dataprism/wzdx/wzdxfeed",
+      "params": {},
+      "raw_format": "json",
+      "spec_context": "Receipt-bound source schema and policy/context checks required; capture grants no eligibility",
+      "static_feed_version": null
+    }
+  ],
+  "poll_seconds": 900,
+  "max_backoff_seconds": 3600,
+  "timeout_seconds": 20,
+  "max_response_bytes": 20000000,
+  "max_total_bytes": 80000000,
+  "max_requests": 4,
+  "live_enabled": false
+}

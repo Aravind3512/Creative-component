@@ -135,6 +135,11 @@ Historical handoff archive: [October 16 base state](maintenance/STATE_HISTORY_20
 (byte-preserved dated history, not a live tracker). Current implementation/evidence:
 `outputs/integrated_delivery_v1/`; additive terminal-batch intake: `outputs/collection_v7_intake_v2/`.
 
+Independent design Draft Version2: [PDF](../output/pdf/Creative_Component_Design_Draft_V2.pdf),
+[editable source and build/verification](../outputs/design_v2/). Describes implemented
+local software and a planned server/GPU target with optional cloud; resource access
+is not yet confirmed. Original Version1 remains unchanged.
+
 ## Active presentation boundary — October 17, 2026
 
 Implementations: src/saferev/ui/pipeline.py and src/saferev/ui/research.py. Existing
@@ -142,3 +147,11 @@ pipeline_ui.py/research_ui.py imports and app.py launch remain compatible. The f
 requirements are docs/project/FORWARD_REQUIREMENTS_AND_DELIVERY_PLAN_2026-10-16.md;
 exact moves/rollback are docs/maintenance/RESTRUCTURE_R1_MAP.md. Fresh milestone evidence:
 outputs/restructure_r1_ui_v2/. Keep the worklog as the only execution tracker.
+
+## R1 baseline and next feature — October 17, 2026
+
+Ownership: [module map](maintenance/MODULE_OWNERSHIP.tsv); retained core constraints:
+[boundary baseline](maintenance/BOUNDARY_BASELINE_R1.md). Full reproducible staged-source
+verification: outputs/restructure_r1_baseline_v3/. R1 is complete with the documented
+pinned-path exceptions; R2 source revision chains and prior/next change assessment
+are next. The canonical worklog/state remain authoritative for execution status.

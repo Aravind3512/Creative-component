@@ -1,0 +1,1141 @@
+........................................................................ [  8%]
+........................................................................ [ 16%]
+........................................................................ [ 24%]
+........................................................................ [ 32%]
+........................................................................ [ 40%]
+................................F....F.................................. [ 48%]
+........................................................................ [ 56%]
+..............................................................F....FFFFF [ 64%]
+FFFFFFFFFFFF..........................................FFFFFFFFFF.F...... [ 72%]
+........................................................................ [ 80%]
+........................................................................ [ 88%]
+........................................................................ [ 96%]
+................................                                         [100%]
+=================================== FAILURES ===================================
+________________ test_saved_packet_is_reproducible_source_only _________________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x117c25a90>
+
+    def test_saved_packet_is_reproducible_source_only(monkeypatch):
+        original = Path.read_bytes
+    
+        def guarded_read(path):
+            if path.name.startswith(("v2_updates_a", "v2_updates_b", "v2_cancels_", "audit.json")):
+                raise AssertionError("annotation answers must not be read")
+            return original(path)
+    
+        monkeypatch.setattr(Path, "read_bytes", guarded_read)
+>       packet = build_saved_packet()
+                 ^^^^^^^^^^^^^^^^^^^^
+
+tests/test_development_packet.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def build_saved_packet() -> dict[str, object]:
+        """Rebuild audit, manifest and frozen split before selecting development targets."""
+        hashes: dict[str, str] = {}
+    
+        def read(path: str) -> bytes:
+            data = _safe_file(Path.cwd(), path).read_bytes()
+            hashes[path] = hashlib.sha256(data).hexdigest()
+            return data
+    
+        def read_object(path: str) -> dict[str, object]:
+            value = json.loads(read(path))
+            if not isinstance(value, dict):
+                raise ValueError("expected a JSON object")
+            return value
+    
+        audit_path = "outputs/CAP_cancellation_audit.json"
+        manifest_path = "outputs/CAP_source_completeness_groups.json"
+        policy_path = "outputs/CAP_event_split_policy.json"
+        audit = read_object(audit_path)
+        manifest = read_object(manifest_path)
+        policy = read_object(policy_path)
+        saved_split = read_object("outputs/CAP_event_level_dev_test_split.json")
+        if manifest.get("source_audit_sha256") != hashes[audit_path]:
+            raise ValueError("manifest audit hash mismatch")
+        if policy.get("source_manifest_sha256") != hashes[manifest_path]:
+            raise ValueError("policy manifest hash mismatch")
+        current_audit, messages = audit_saved_cap(Path("data/raw"))
+        if current_audit != audit:
+>           raise ValueError("saved audit is stale relative to raw sources")
+E           ValueError: saved audit is stale relative to raw sources
+
+src/saferev/development_packet.py:68: ValueError
+______________________ test_stale_target_binding_rejected ______________________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x117c256d0>
+
+    def test_stale_target_binding_rejected(monkeypatch):
+        original = Path.read_bytes
+    
+        def changed_read(path):
+            data = original(path)
+            if path.name == "v2_update_targets.json":
+                value = json.loads(data)
+                value["source_audit_sha256"] = "0" * 64
+                return json.dumps(value).encode()
+            return data
+    
+        monkeypatch.setattr(Path, "read_bytes", changed_read)
+>       with pytest.raises(ValueError, match="target manifest audit hash mismatch"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'target manifest audit hash mismatch'
+E         Actual message: 'saved audit is stale relative to raw sources'
+
+tests/test_development_packet.py:80: AssertionError
+______ test_preflight_rebuilds_identical_source_only_task_without_writes _______
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x112618bb0>
+
+    def test_preflight_rebuilds_identical_source_only_task_without_writes(monkeypatch):
+        original_open = Path.open
+        source_packet = json.loads(pilot.PACKET.read_bytes())
+        permitted_reads = {
+            *source_packet["input_sha256"],
+            *pilot.FROZEN_FILES,
+            str(pilot.PROTOCOL),
+            *(str(Path("src/saferev") / name) for name in pilot.CODE_FILES),
+        }
+        root = Path.cwd()
+        seen = set()
+    
+        def guarded_open(path, mode="r", *args, **kwargs):
+            assert not any(flag in mode for flag in "wax+"), "preflight must not write"
+            relative = str(path.resolve().relative_to(root))
+            assert relative in permitted_reads, f"unexpected input: {relative}"
+            seen.add(relative)
+            return original_open(path, mode, *args, **kwargs)
+    
+        monkeypatch.setattr(Path, "open", guarded_open)
+>       report, task = pilot.check_protocol()
+                       ^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_pilot_protocol.py:41: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/saferev/pilot_protocol.py:191: in check_protocol
+    expected, task = prepare_protocol()
+                     ^^^^^^^^^^^^^^^^^^
+src/saferev/pilot_protocol.py:82: in prepare_protocol
+    if packet_digest(packet) != packet_digest(build_saved_packet()):
+                                              ^^^^^^^^^^^^^^^^^^^^
+src/saferev/development_packet.py:66: in build_saved_packet
+    current_audit, messages = audit_saved_cap(Path("data/raw"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/saferev/corpus_audit.py:25: in audit_saved_cap
+    message = parse_cap_xml(path.read_bytes(), path, source=source)
+                            ^^^^^^^^^^^^^^^^^
+/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py:777: in read_bytes
+    with self.open(mode='rb', buffering=0) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+path = PosixPath('data/raw/urn-oid-2.49.0.1.840.0.87a430b5aa1e7332ef521d4276d15af0797353d6.001.1-8e29f04a05f2.xml')
+mode = 'rb', args = (), kwargs = {'buffering': 0}
+
+    def guarded_open(path, mode="r", *args, **kwargs):
+        assert not any(flag in mode for flag in "wax+"), "preflight must not write"
+        relative = str(path.resolve().relative_to(root))
+>       assert relative in permitted_reads, f"unexpected input: {relative}"
+E       AssertionError: unexpected input: data/raw/urn-oid-2.49.0.1.840.0.87a430b5aa1e7332ef521d4276d15af0797353d6.001.1-8e29f04a05f2.xml
+E       assert 'data/raw/urn-oid-2.49.0.1.840.0.87a430b5aa1e7332ef521d4276d15af0797353d6.001.1-8e29f04a05f2.xml' in {'data/raw/ipaws-00a5c9db24b351c6eb4bd4abdd7a7714c1a30d9fdaf7bf9e7f65db451a7ebe74.xml', 'data/raw/ipaws-1179547bbd1a3f...17f6ffe51b784f05644ab.xml', 'data/raw/ipaws-19dab8287c11ef03440d9abf10455161483e84eaa6f1001a0cca464dd30c0da1.xml', ...}
+
+tests/test_pilot_protocol.py:36: AssertionError
+_____________ test_new_schema_metadata_cannot_inject_saved_answers _____________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1117cd080>
+
+    def test_new_schema_metadata_cannot_inject_saved_answers(monkeypatch):
+        changed = json.loads(pilot.SCHEMA.read_bytes())
+        changed["$defs"]["HeadlineProposal"]["examples"] = [{"decision": "saved answer"}]
+        monkeypatch.setattr(pilot.ProposalBatch, "model_json_schema", lambda: changed)
+>       with pytest.raises(ValueError, match="differs from current contract"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'differs from current contract'
+E         Actual message: 'saved audit is stale relative to raw sources'
+
+tests/test_pilot_protocol.py:83: AssertionError
+_ test_manifest_config_and_unknown_metadata_drift_rejected[None-execution_enabled-True] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1117cd320>
+section = None, key = 'execution_enabled', value = True
+
+    @pytest.mark.parametrize(
+        "section,key,value",
+        [
+            (None, "execution_enabled", True),
+            (None, "execution_enabled", 0),
+            (None, "unexpected_metadata", "saved answer"),
+            ("model_request", "model", "unapproved model"),
+            ("model_request", "fork_turns", "all"),
+            ("model_request", "provider_substitution_allowed", 0),
+            ("retry_policy", "maximum_attempts", 3),
+            ("retry_policy", "maximum_transient_retries", True),
+            ("validation_runtime", "pydantic", "changed version"),
+            ("output_policy", "unexpected_metadata", "repair JSON silently"),
+        ],
+    )
+    def test_manifest_config_and_unknown_metadata_drift_rejected(monkeypatch, section, key, value):
+        manifest = json.loads(pilot.PROTOCOL.read_bytes())
+        destination = manifest if section is None else manifest[section]
+        destination[key] = value
+        replace_read(monkeypatch, pilot.PROTOCOL, json.dumps(manifest).encode())
+>       with pytest.raises(ValueError, match="frozen pilot protocol differs"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'frozen pilot protocol differs'
+E         Actual message: 'saved audit is stale relative to raw sources'
+
+tests/test_pilot_protocol.py:107: AssertionError
+_ test_manifest_config_and_unknown_metadata_drift_rejected[None-execution_enabled-0] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1117cd4e0>
+section = None, key = 'execution_enabled', value = 0
+
+    @pytest.mark.parametrize(
+        "section,key,value",
+        [
+            (None, "execution_enabled", True),
+            (None, "execution_enabled", 0),
+            (None, "unexpected_metadata", "saved answer"),
+            ("model_request", "model", "unapproved model"),
+            ("model_request", "fork_turns", "all"),
+            ("model_request", "provider_substitution_allowed", 0),
+            ("retry_policy", "maximum_attempts", 3),
+            ("retry_policy", "maximum_transient_retries", True),
+            ("validation_runtime", "pydantic", "changed version"),
+            ("output_policy", "unexpected_metadata", "repair JSON silently"),
+        ],
+    )
+    def test_manifest_config_and_unknown_metadata_drift_rejected(monkeypatch, section, key, value):
+        manifest = json.loads(pilot.PROTOCOL.read_bytes())
+        destination = manifest if section is None else manifest[section]
+        destination[key] = value
+        replace_read(monkeypatch, pilot.PROTOCOL, json.dumps(manifest).encode())
+>       with pytest.raises(ValueError, match="frozen pilot protocol differs"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'frozen pilot protocol differs'
+E         Actual message: 'saved audit is stale relative to raw sources'
+
+tests/test_pilot_protocol.py:107: AssertionError
+_ test_manifest_config_and_unknown_metadata_drift_rejected[None-unexpected_metadata-saved answer] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x117a57930>
+section = None, key = 'unexpected_metadata', value = 'saved answer'
+
+    @pytest.mark.parametrize(
+        "section,key,value",
+        [
+            (None, "execution_enabled", True),
+            (None, "execution_enabled", 0),
+            (None, "unexpected_metadata", "saved answer"),
+            ("model_request", "model", "unapproved model"),
+            ("model_request", "fork_turns", "all"),
+            ("model_request", "provider_substitution_allowed", 0),
+            ("retry_policy", "maximum_attempts", 3),
+            ("retry_policy", "maximum_transient_retries", True),
+            ("validation_runtime", "pydantic", "changed version"),
+            ("output_policy", "unexpected_metadata", "repair JSON silently"),
+        ],
+    )
+    def test_manifest_config_and_unknown_metadata_drift_rejected(monkeypatch, section, key, value):
+        manifest = json.loads(pilot.PROTOCOL.read_bytes())
+        destination = manifest if section is None else manifest[section]
+        destination[key] = value
+        replace_read(monkeypatch, pilot.PROTOCOL, json.dumps(manifest).encode())
+>       with pytest.raises(ValueError, match="frozen pilot protocol differs"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'frozen pilot protocol differs'
+E         Actual message: 'saved audit is stale relative to raw sources'
+
+tests/test_pilot_protocol.py:107: AssertionError
+_ test_manifest_config_and_unknown_metadata_drift_rejected[model_request-model-unapproved model] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x117a2fbd0>
+section = 'model_request', key = 'model', value = 'unapproved model'
+
+    @pytest.mark.parametrize(
+        "section,key,value",
+        [
+            (None, "execution_enabled", True),
+            (None, "execution_enabled", 0),
+            (None, "unexpected_metadata", "saved answer"),
+            ("model_request", "model", "unapproved model"),
+            ("model_request", "fork_turns", "all"),
+            ("model_request", "provider_substitution_allowed", 0),
+            ("retry_policy", "maximum_attempts", 3),
+            ("retry_policy", "maximum_transient_retries", True),
+            ("validation_runtime", "pydantic", "changed version"),
+            ("output_policy", "unexpected_metadata", "repair JSON silently"),
+        ],
+    )
+    def test_manifest_config_and_unknown_metadata_drift_rejected(monkeypatch, section, key, value):
+        manifest = json.loads(pilot.PROTOCOL.read_bytes())
+        destination = manifest if section is None else manifest[section]
+        destination[key] = value
+        replace_read(monkeypatch, pilot.PROTOCOL, json.dumps(manifest).encode())
+>       with pytest.raises(ValueError, match="frozen pilot protocol differs"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'frozen pilot protocol differs'
+E         Actual message: 'saved audit is stale relative to raw sources'
+
+tests/test_pilot_protocol.py:107: AssertionError
+_ test_manifest_config_and_unknown_metadata_drift_rejected[model_request-fork_turns-all] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1117cda20>
+section = 'model_request', key = 'fork_turns', value = 'all'
+
+    @pytest.mark.parametrize(
+        "section,key,value",
+        [
+            (None, "execution_enabled", True),
+            (None, "execution_enabled", 0),
+            (None, "unexpected_metadata", "saved answer"),
+            ("model_request", "model", "unapproved model"),
+            ("model_request", "fork_turns", "all"),
+            ("model_request", "provider_substitution_allowed", 0),
+            ("retry_policy", "maximum_attempts", 3),
+            ("retry_policy", "maximum_transient_retries", True),
+            ("validation_runtime", "pydantic", "changed version"),
+            ("output_policy", "unexpected_metadata", "repair JSON silently"),
+        ],
+    )
+    def test_manifest_config_and_unknown_metadata_drift_rejected(monkeypatch, section, key, value):
+        manifest = json.loads(pilot.PROTOCOL.read_bytes())
+        destination = manifest if section is None else manifest[section]
+        destination[key] = value
+        replace_read(monkeypatch, pilot.PROTOCOL, json.dumps(manifest).encode())
+>       with pytest.raises(ValueError, match="frozen pilot protocol differs"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'frozen pilot protocol differs'
+E         Actual message: 'saved audit is stale relative to raw sources'
+
+tests/test_pilot_protocol.py:107: AssertionError
+_ test_manifest_config_and_unknown_metadata_drift_rejected[model_request-provider_substitution_allowed-0] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1117cda90>
+section = 'model_request', key = 'provider_substitution_allowed', value = 0
+
+    @pytest.mark.parametrize(
+        "section,key,value",
+        [
+            (None, "execution_enabled", True),
+            (None, "execution_enabled", 0),
+            (None, "unexpected_metadata", "saved answer"),
+            ("model_request", "model", "unapproved model"),
+            ("model_request", "fork_turns", "all"),
+            ("model_request", "provider_substitution_allowed", 0),
+            ("retry_policy", "maximum_attempts", 3),
+            ("retry_policy", "maximum_transient_retries", True),
+            ("validation_runtime", "pydantic", "changed version"),
+            ("output_policy", "unexpected_metadata", "repair JSON silently"),
+        ],
+    )
+    def test_manifest_config_and_unknown_metadata_drift_rejected(monkeypatch, section, key, value):
+        manifest = json.loads(pilot.PROTOCOL.read_bytes())
+        destination = manifest if section is None else manifest[section]
+        destination[key] = value
+        replace_read(monkeypatch, pilot.PROTOCOL, json.dumps(manifest).encode())
+>       with pytest.raises(ValueError, match="frozen pilot protocol differs"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'frozen pilot protocol differs'
+E         Actual message: 'saved audit is stale relative to raw sources'
+
+tests/test_pilot_protocol.py:107: AssertionError
+_ test_manifest_config_and_unknown_metadata_drift_rejected[retry_policy-maximum_attempts-3] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1117cdb70>
+section = 'retry_policy', key = 'maximum_attempts', value = 3
+
+    @pytest.mark.parametrize(
+        "section,key,value",
+        [
+            (None, "execution_enabled", True),
+            (None, "execution_enabled", 0),
+            (None, "unexpected_metadata", "saved answer"),
+            ("model_request", "model", "unapproved model"),
+            ("model_request", "fork_turns", "all"),
+            ("model_request", "provider_substitution_allowed", 0),
+            ("retry_policy", "maximum_attempts", 3),
+            ("retry_policy", "maximum_transient_retries", True),
+            ("validation_runtime", "pydantic", "changed version"),
+            ("output_policy", "unexpected_metadata", "repair JSON silently"),
+        ],
+    )
+    def test_manifest_config_and_unknown_metadata_drift_rejected(monkeypatch, section, key, value):
+        manifest = json.loads(pilot.PROTOCOL.read_bytes())
+        destination = manifest if section is None else manifest[section]
+        destination[key] = value
+        replace_read(monkeypatch, pilot.PROTOCOL, json.dumps(manifest).encode())
+>       with pytest.raises(ValueError, match="frozen pilot protocol differs"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'frozen pilot protocol differs'
+E         Actual message: 'saved audit is stale relative to raw sources'
+
+tests/test_pilot_protocol.py:107: AssertionError
+_ test_manifest_config_and_unknown_metadata_drift_rejected[retry_policy-maximum_transient_retries-True] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1183b1400>
+section = 'retry_policy', key = 'maximum_transient_retries', value = True
+
+    @pytest.mark.parametrize(
+        "section,key,value",
+        [
+            (None, "execution_enabled", True),
+            (None, "execution_enabled", 0),
+            (None, "unexpected_metadata", "saved answer"),
+            ("model_request", "model", "unapproved model"),
+            ("model_request", "fork_turns", "all"),
+            ("model_request", "provider_substitution_allowed", 0),
+            ("retry_policy", "maximum_attempts", 3),
+            ("retry_policy", "maximum_transient_retries", True),
+            ("validation_runtime", "pydantic", "changed version"),
+            ("output_policy", "unexpected_metadata", "repair JSON silently"),
+        ],
+    )
+    def test_manifest_config_and_unknown_metadata_drift_rejected(monkeypatch, section, key, value):
+        manifest = json.loads(pilot.PROTOCOL.read_bytes())
+        destination = manifest if section is None else manifest[section]
+        destination[key] = value
+        replace_read(monkeypatch, pilot.PROTOCOL, json.dumps(manifest).encode())
+>       with pytest.raises(ValueError, match="frozen pilot protocol differs"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'frozen pilot protocol differs'
+E         Actual message: 'saved audit is stale relative to raw sources'
+
+tests/test_pilot_protocol.py:107: AssertionError
+_ test_manifest_config_and_unknown_metadata_drift_rejected[validation_runtime-pydantic-changed version] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1183756a0>
+section = 'validation_runtime', key = 'pydantic', value = 'changed version'
+
+    @pytest.mark.parametrize(
+        "section,key,value",
+        [
+            (None, "execution_enabled", True),
+            (None, "execution_enabled", 0),
+            (None, "unexpected_metadata", "saved answer"),
+            ("model_request", "model", "unapproved model"),
+            ("model_request", "fork_turns", "all"),
+            ("model_request", "provider_substitution_allowed", 0),
+            ("retry_policy", "maximum_attempts", 3),
+            ("retry_policy", "maximum_transient_retries", True),
+            ("validation_runtime", "pydantic", "changed version"),
+            ("output_policy", "unexpected_metadata", "repair JSON silently"),
+        ],
+    )
+    def test_manifest_config_and_unknown_metadata_drift_rejected(monkeypatch, section, key, value):
+        manifest = json.loads(pilot.PROTOCOL.read_bytes())
+        destination = manifest if section is None else manifest[section]
+        destination[key] = value
+        replace_read(monkeypatch, pilot.PROTOCOL, json.dumps(manifest).encode())
+>       with pytest.raises(ValueError, match="frozen pilot protocol differs"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'frozen pilot protocol differs'
+E         Actual message: 'saved audit is stale relative to raw sources'
+
+tests/test_pilot_protocol.py:107: AssertionError
+_ test_manifest_config_and_unknown_metadata_drift_rejected[output_policy-unexpected_metadata-repair JSON silently] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1117cdcc0>
+section = 'output_policy', key = 'unexpected_metadata'
+value = 'repair JSON silently'
+
+    @pytest.mark.parametrize(
+        "section,key,value",
+        [
+            (None, "execution_enabled", True),
+            (None, "execution_enabled", 0),
+            (None, "unexpected_metadata", "saved answer"),
+            ("model_request", "model", "unapproved model"),
+            ("model_request", "fork_turns", "all"),
+            ("model_request", "provider_substitution_allowed", 0),
+            ("retry_policy", "maximum_attempts", 3),
+            ("retry_policy", "maximum_transient_retries", True),
+            ("validation_runtime", "pydantic", "changed version"),
+            ("output_policy", "unexpected_metadata", "repair JSON silently"),
+        ],
+    )
+    def test_manifest_config_and_unknown_metadata_drift_rejected(monkeypatch, section, key, value):
+        manifest = json.loads(pilot.PROTOCOL.read_bytes())
+        destination = manifest if section is None else manifest[section]
+        destination[key] = value
+        replace_read(monkeypatch, pilot.PROTOCOL, json.dumps(manifest).encode())
+>       with pytest.raises(ValueError, match="frozen pilot protocol differs"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'frozen pilot protocol differs'
+E         Actual message: 'saved audit is stale relative to raw sources'
+
+tests/test_pilot_protocol.py:107: AssertionError
+_______________________ test_checker_code_drift_rejected _______________________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1189770e0>
+
+    def test_checker_code_drift_rejected(monkeypatch):
+        path = Path("src/saferev/proposal_dry_run.py")
+        replace_read(monkeypatch, path, path.read_bytes() + b"\n# changed checker\n")
+>       with pytest.raises(ValueError, match="frozen pilot protocol differs"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'frozen pilot protocol differs'
+E         Actual message: 'saved audit is stale relative to raw sources'
+
+tests/test_pilot_protocol.py:114: AssertionError
+____________ test_ambiguous_manifest_json_rejected[[]-JSON object] _____________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x11b6e24a0>
+content = b'[]', match = 'JSON object'
+
+    @pytest.mark.parametrize(
+        "content,match",
+        [(b"[]", "JSON object"), (b'{"a":{"b":1,"b":2}}', "duplicate JSON key")],
+    )
+    def test_ambiguous_manifest_json_rejected(monkeypatch, content, match):
+        replace_read(monkeypatch, pilot.PROTOCOL, content)
+>       with pytest.raises(ValueError, match=match):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'JSON object'
+E         Actual message: 'saved audit is stale relative to raw sources'
+
+tests/test_pilot_protocol.py:124: AssertionError
+_ test_ambiguous_manifest_json_rejected[{"a":{"b":1,"b":2}}-duplicate JSON key] _
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1117cdef0>
+content = b'{"a":{"b":1,"b":2}}', match = 'duplicate JSON key'
+
+    @pytest.mark.parametrize(
+        "content,match",
+        [(b"[]", "JSON object"), (b'{"a":{"b":1,"b":2}}', "duplicate JSON key")],
+    )
+    def test_ambiguous_manifest_json_rejected(monkeypatch, content, match):
+        replace_read(monkeypatch, pilot.PROTOCOL, content)
+>       with pytest.raises(ValueError, match=match):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'duplicate JSON key'
+E         Actual message: 'saved audit is stale relative to raw sources'
+
+tests/test_pilot_protocol.py:124: AssertionError
+_____________________ test_outside_project_input_rejected ______________________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x11b8efe70>
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-30/test_outside_project_input_rej0')
+
+    def test_outside_project_input_rejected(monkeypatch, tmp_path):
+        outside = tmp_path / "protocol.json"
+        outside.write_bytes(pilot.PROTOCOL.read_bytes())
+        monkeypatch.setattr(pilot, "PROTOCOL", outside)
+>       with pytest.raises(ValueError, match="inside the project"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'inside the project'
+E         Actual message: 'saved audit is stale relative to raw sources'
+
+tests/test_pilot_protocol.py:132: AssertionError
+________________ test_cli_exact_task_or_preflight_report[False] ________________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x11b9596a0>
+capsys = <_pytest.capture.CaptureFixture object at 0x11ba106e0>
+task_only = False
+
+    @pytest.mark.parametrize("task_only", [False, True])
+    def test_cli_exact_task_or_preflight_report(monkeypatch, capsys, task_only):
+        monkeypatch.setattr("sys.argv", ["pilot_protocol"] + (["--task"] if task_only else []))
+>       pilot.main()
+
+tests/test_pilot_protocol.py:139: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/saferev/pilot_protocol.py:214: in main
+    report, task = check_protocol()
+                   ^^^^^^^^^^^^^^^^
+src/saferev/pilot_protocol.py:191: in check_protocol
+    expected, task = prepare_protocol()
+                     ^^^^^^^^^^^^^^^^^^
+src/saferev/pilot_protocol.py:82: in prepare_protocol
+    if packet_digest(packet) != packet_digest(build_saved_packet()):
+                                              ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def build_saved_packet() -> dict[str, object]:
+        """Rebuild audit, manifest and frozen split before selecting development targets."""
+        hashes: dict[str, str] = {}
+    
+        def read(path: str) -> bytes:
+            data = _safe_file(Path.cwd(), path).read_bytes()
+            hashes[path] = hashlib.sha256(data).hexdigest()
+            return data
+    
+        def read_object(path: str) -> dict[str, object]:
+            value = json.loads(read(path))
+            if not isinstance(value, dict):
+                raise ValueError("expected a JSON object")
+            return value
+    
+        audit_path = "outputs/CAP_cancellation_audit.json"
+        manifest_path = "outputs/CAP_source_completeness_groups.json"
+        policy_path = "outputs/CAP_event_split_policy.json"
+        audit = read_object(audit_path)
+        manifest = read_object(manifest_path)
+        policy = read_object(policy_path)
+        saved_split = read_object("outputs/CAP_event_level_dev_test_split.json")
+        if manifest.get("source_audit_sha256") != hashes[audit_path]:
+            raise ValueError("manifest audit hash mismatch")
+        if policy.get("source_manifest_sha256") != hashes[manifest_path]:
+            raise ValueError("policy manifest hash mismatch")
+        current_audit, messages = audit_saved_cap(Path("data/raw"))
+        if current_audit != audit:
+>           raise ValueError("saved audit is stale relative to raw sources")
+E           ValueError: saved audit is stale relative to raw sources
+
+src/saferev/development_packet.py:68: ValueError
+________________ test_cli_exact_task_or_preflight_report[True] _________________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x11baf3770>
+capsys = <_pytest.capture.CaptureFixture object at 0x118aab890>
+task_only = True
+
+    @pytest.mark.parametrize("task_only", [False, True])
+    def test_cli_exact_task_or_preflight_report(monkeypatch, capsys, task_only):
+        monkeypatch.setattr("sys.argv", ["pilot_protocol"] + (["--task"] if task_only else []))
+>       pilot.main()
+
+tests/test_pilot_protocol.py:139: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/saferev/pilot_protocol.py:214: in main
+    report, task = check_protocol()
+                   ^^^^^^^^^^^^^^^^
+src/saferev/pilot_protocol.py:191: in check_protocol
+    expected, task = prepare_protocol()
+                     ^^^^^^^^^^^^^^^^^^
+src/saferev/pilot_protocol.py:82: in prepare_protocol
+    if packet_digest(packet) != packet_digest(build_saved_packet()):
+                                              ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def build_saved_packet() -> dict[str, object]:
+        """Rebuild audit, manifest and frozen split before selecting development targets."""
+        hashes: dict[str, str] = {}
+    
+        def read(path: str) -> bytes:
+            data = _safe_file(Path.cwd(), path).read_bytes()
+            hashes[path] = hashlib.sha256(data).hexdigest()
+            return data
+    
+        def read_object(path: str) -> dict[str, object]:
+            value = json.loads(read(path))
+            if not isinstance(value, dict):
+                raise ValueError("expected a JSON object")
+            return value
+    
+        audit_path = "outputs/CAP_cancellation_audit.json"
+        manifest_path = "outputs/CAP_source_completeness_groups.json"
+        policy_path = "outputs/CAP_event_split_policy.json"
+        audit = read_object(audit_path)
+        manifest = read_object(manifest_path)
+        policy = read_object(policy_path)
+        saved_split = read_object("outputs/CAP_event_level_dev_test_split.json")
+        if manifest.get("source_audit_sha256") != hashes[audit_path]:
+            raise ValueError("manifest audit hash mismatch")
+        if policy.get("source_manifest_sha256") != hashes[manifest_path]:
+            raise ValueError("policy manifest hash mismatch")
+        current_audit, messages = audit_saved_cap(Path("data/raw"))
+        if current_audit != audit:
+>           raise ValueError("saved audit is stale relative to raw sources")
+E           ValueError: saved audit is stale relative to raw sources
+
+src/saferev/development_packet.py:68: ValueError
+_________ test_real_packet_dry_run_never_claims_semantic_verification __________
+
+authored = {'protocol_version': 'headline-proposal-dry-run-v1', 'packet_sha256': '6708e4a05cd8ff06111de8153d707931d77c4f05b3268ac...ouisa, and Washington counties, Iowa', ...}, 'decision': 'APPLY', 'reason': 'Authored structural fixture only.', ...}]}
+
+    def test_real_packet_dry_run_never_claims_semantic_verification(authored):
+        original = deepcopy(authored)
+>       result = check_saved_proposals(ProposalBatch.model_validate(authored))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_proposal_dry_run.py:47: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/saferev/proposal_dry_run.py:72: in check_saved_proposals
+    packet = build_saved_packet()
+             ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def build_saved_packet() -> dict[str, object]:
+        """Rebuild audit, manifest and frozen split before selecting development targets."""
+        hashes: dict[str, str] = {}
+    
+        def read(path: str) -> bytes:
+            data = _safe_file(Path.cwd(), path).read_bytes()
+            hashes[path] = hashlib.sha256(data).hexdigest()
+            return data
+    
+        def read_object(path: str) -> dict[str, object]:
+            value = json.loads(read(path))
+            if not isinstance(value, dict):
+                raise ValueError("expected a JSON object")
+            return value
+    
+        audit_path = "outputs/CAP_cancellation_audit.json"
+        manifest_path = "outputs/CAP_source_completeness_groups.json"
+        policy_path = "outputs/CAP_event_split_policy.json"
+        audit = read_object(audit_path)
+        manifest = read_object(manifest_path)
+        policy = read_object(policy_path)
+        saved_split = read_object("outputs/CAP_event_level_dev_test_split.json")
+        if manifest.get("source_audit_sha256") != hashes[audit_path]:
+            raise ValueError("manifest audit hash mismatch")
+        if policy.get("source_manifest_sha256") != hashes[manifest_path]:
+            raise ValueError("policy manifest hash mismatch")
+        current_audit, messages = audit_saved_cap(Path("data/raw"))
+        if current_audit != audit:
+>           raise ValueError("saved audit is stale relative to raw sources")
+E           ValueError: saved audit is stale relative to raw sources
+
+src/saferev/development_packet.py:68: ValueError
+_______ test_rejects_mismatched_proposals[hash-different source packet] ________
+
+authored = {'protocol_version': 'headline-proposal-dry-run-v1', 'packet_sha256': '00000000000000000000000000000000000000000000000...ouisa, and Washington counties, Iowa', ...}, 'decision': 'APPLY', 'reason': 'Authored structural fixture only.', ...}]}
+change = 'hash', match = 'different source packet'
+
+    @pytest.mark.parametrize(
+        "change,match",
+        [
+            ("hash", "different source packet"),
+            ("scope", "scope differs"),
+            ("duplicate", "exactly once"),
+            ("wrong_field", "indexed headline"),
+            ("quote", "quote absent"),
+            ("value", "explicit value"),
+        ],
+    )
+    def test_rejects_mismatched_proposals(authored, change, match):
+        item = authored["items"][0]
+        if change == "hash":
+            authored["packet_sha256"] = "0" * 64
+        elif change == "scope":
+            item["claim_question"]["geography"] = "Unrelated county"
+        elif change == "duplicate":
+            authored["items"][1] = deepcopy(item)
+        elif change == "wrong_field":
+            item["child_evidence"]["field"] = "alert/info[1]/description[1]"
+        elif change == "quote":
+            item["child_evidence"]["quote"] = "invented quotation"
+        else:
+            item["new_value"] = "invented value"
+>       with pytest.raises(ValueError, match=match):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'different source packet'
+E         Actual message: 'saved audit is stale relative to raw sources'
+
+tests/test_proposal_dry_run.py:83: AssertionError
+____________ test_rejects_mismatched_proposals[scope-scope differs] ____________
+
+authored = {'protocol_version': 'headline-proposal-dry-run-v1', 'packet_sha256': '6708e4a05cd8ff06111de8153d707931d77c4f05b3268ac...ouisa, and Washington counties, Iowa', ...}, 'decision': 'APPLY', 'reason': 'Authored structural fixture only.', ...}]}
+change = 'scope', match = 'scope differs'
+
+    @pytest.mark.parametrize(
+        "change,match",
+        [
+            ("hash", "different source packet"),
+            ("scope", "scope differs"),
+            ("duplicate", "exactly once"),
+            ("wrong_field", "indexed headline"),
+            ("quote", "quote absent"),
+            ("value", "explicit value"),
+        ],
+    )
+    def test_rejects_mismatched_proposals(authored, change, match):
+        item = authored["items"][0]
+        if change == "hash":
+            authored["packet_sha256"] = "0" * 64
+        elif change == "scope":
+            item["claim_question"]["geography"] = "Unrelated county"
+        elif change == "duplicate":
+            authored["items"][1] = deepcopy(item)
+        elif change == "wrong_field":
+            item["child_evidence"]["field"] = "alert/info[1]/description[1]"
+        elif change == "quote":
+            item["child_evidence"]["quote"] = "invented quotation"
+        else:
+            item["new_value"] = "invented value"
+>       with pytest.raises(ValueError, match=match):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'scope differs'
+E         Actual message: 'saved audit is stale relative to raw sources'
+
+tests/test_proposal_dry_run.py:83: AssertionError
+__________ test_rejects_mismatched_proposals[duplicate-exactly once] ___________
+
+authored = {'protocol_version': 'headline-proposal-dry-run-v1', 'packet_sha256': '6708e4a05cd8ff06111de8153d707931d77c4f05b3268ac...ouisa, and Washington counties, Iowa', ...}, 'decision': 'APPLY', 'reason': 'Authored structural fixture only.', ...}]}
+change = 'duplicate', match = 'exactly once'
+
+    @pytest.mark.parametrize(
+        "change,match",
+        [
+            ("hash", "different source packet"),
+            ("scope", "scope differs"),
+            ("duplicate", "exactly once"),
+            ("wrong_field", "indexed headline"),
+            ("quote", "quote absent"),
+            ("value", "explicit value"),
+        ],
+    )
+    def test_rejects_mismatched_proposals(authored, change, match):
+        item = authored["items"][0]
+        if change == "hash":
+            authored["packet_sha256"] = "0" * 64
+        elif change == "scope":
+            item["claim_question"]["geography"] = "Unrelated county"
+        elif change == "duplicate":
+            authored["items"][1] = deepcopy(item)
+        elif change == "wrong_field":
+            item["child_evidence"]["field"] = "alert/info[1]/description[1]"
+        elif change == "quote":
+            item["child_evidence"]["quote"] = "invented quotation"
+        else:
+            item["new_value"] = "invented value"
+>       with pytest.raises(ValueError, match=match):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'exactly once'
+E         Actual message: 'saved audit is stale relative to raw sources'
+
+tests/test_proposal_dry_run.py:83: AssertionError
+_______ test_rejects_mismatched_proposals[wrong_field-indexed headline] ________
+
+authored = {'protocol_version': 'headline-proposal-dry-run-v1', 'packet_sha256': '6708e4a05cd8ff06111de8153d707931d77c4f05b3268ac...ouisa, and Washington counties, Iowa', ...}, 'decision': 'APPLY', 'reason': 'Authored structural fixture only.', ...}]}
+change = 'wrong_field', match = 'indexed headline'
+
+    @pytest.mark.parametrize(
+        "change,match",
+        [
+            ("hash", "different source packet"),
+            ("scope", "scope differs"),
+            ("duplicate", "exactly once"),
+            ("wrong_field", "indexed headline"),
+            ("quote", "quote absent"),
+            ("value", "explicit value"),
+        ],
+    )
+    def test_rejects_mismatched_proposals(authored, change, match):
+        item = authored["items"][0]
+        if change == "hash":
+            authored["packet_sha256"] = "0" * 64
+        elif change == "scope":
+            item["claim_question"]["geography"] = "Unrelated county"
+        elif change == "duplicate":
+            authored["items"][1] = deepcopy(item)
+        elif change == "wrong_field":
+            item["child_evidence"]["field"] = "alert/info[1]/description[1]"
+        elif change == "quote":
+            item["child_evidence"]["quote"] = "invented quotation"
+        else:
+            item["new_value"] = "invented value"
+>       with pytest.raises(ValueError, match=match):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'indexed headline'
+E         Actual message: 'saved audit is stale relative to raw sources'
+
+tests/test_proposal_dry_run.py:83: AssertionError
+____________ test_rejects_mismatched_proposals[quote-quote absent] _____________
+
+authored = {'protocol_version': 'headline-proposal-dry-run-v1', 'packet_sha256': '6708e4a05cd8ff06111de8153d707931d77c4f05b3268ac...ouisa, and Washington counties, Iowa', ...}, 'decision': 'APPLY', 'reason': 'Authored structural fixture only.', ...}]}
+change = 'quote', match = 'quote absent'
+
+    @pytest.mark.parametrize(
+        "change,match",
+        [
+            ("hash", "different source packet"),
+            ("scope", "scope differs"),
+            ("duplicate", "exactly once"),
+            ("wrong_field", "indexed headline"),
+            ("quote", "quote absent"),
+            ("value", "explicit value"),
+        ],
+    )
+    def test_rejects_mismatched_proposals(authored, change, match):
+        item = authored["items"][0]
+        if change == "hash":
+            authored["packet_sha256"] = "0" * 64
+        elif change == "scope":
+            item["claim_question"]["geography"] = "Unrelated county"
+        elif change == "duplicate":
+            authored["items"][1] = deepcopy(item)
+        elif change == "wrong_field":
+            item["child_evidence"]["field"] = "alert/info[1]/description[1]"
+        elif change == "quote":
+            item["child_evidence"]["quote"] = "invented quotation"
+        else:
+            item["new_value"] = "invented value"
+>       with pytest.raises(ValueError, match=match):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'quote absent'
+E         Actual message: 'saved audit is stale relative to raw sources'
+
+tests/test_proposal_dry_run.py:83: AssertionError
+___________ test_rejects_mismatched_proposals[value-explicit value] ____________
+
+authored = {'protocol_version': 'headline-proposal-dry-run-v1', 'packet_sha256': '6708e4a05cd8ff06111de8153d707931d77c4f05b3268ac...ouisa, and Washington counties, Iowa', ...}, 'decision': 'APPLY', 'reason': 'Authored structural fixture only.', ...}]}
+change = 'value', match = 'explicit value'
+
+    @pytest.mark.parametrize(
+        "change,match",
+        [
+            ("hash", "different source packet"),
+            ("scope", "scope differs"),
+            ("duplicate", "exactly once"),
+            ("wrong_field", "indexed headline"),
+            ("quote", "quote absent"),
+            ("value", "explicit value"),
+        ],
+    )
+    def test_rejects_mismatched_proposals(authored, change, match):
+        item = authored["items"][0]
+        if change == "hash":
+            authored["packet_sha256"] = "0" * 64
+        elif change == "scope":
+            item["claim_question"]["geography"] = "Unrelated county"
+        elif change == "duplicate":
+            authored["items"][1] = deepcopy(item)
+        elif change == "wrong_field":
+            item["child_evidence"]["field"] = "alert/info[1]/description[1]"
+        elif change == "quote":
+            item["child_evidence"]["quote"] = "invented quotation"
+        else:
+            item["new_value"] = "invented value"
+>       with pytest.raises(ValueError, match=match):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'explicit value'
+E         Actual message: 'saved audit is stale relative to raw sources'
+
+tests/test_proposal_dry_run.py:83: AssertionError
+___________________________ test_defer_has_no_values ___________________________
+
+authored = {'protocol_version': 'headline-proposal-dry-run-v1', 'packet_sha256': '6708e4a05cd8ff06111de8153d707931d77c4f05b3268ac...on, Louisa, and Washington counties, Iowa', ...}, 'decision': 'DEFER', 'reason': 'Authored structural fixture only.'}]}
+
+    def test_defer_has_no_values(authored):
+        for item in authored["items"]:
+            item["decision"] = "DEFER"
+            for field in ("old_value", "new_value", "parent_evidence", "child_evidence"):
+                item.pop(field)
+>       assert len(check_saved_proposals(ProposalBatch.model_validate(authored))["items"]) == 5
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_proposal_dry_run.py:92: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/saferev/proposal_dry_run.py:72: in check_saved_proposals
+    packet = build_saved_packet()
+             ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def build_saved_packet() -> dict[str, object]:
+        """Rebuild audit, manifest and frozen split before selecting development targets."""
+        hashes: dict[str, str] = {}
+    
+        def read(path: str) -> bytes:
+            data = _safe_file(Path.cwd(), path).read_bytes()
+            hashes[path] = hashlib.sha256(data).hexdigest()
+            return data
+    
+        def read_object(path: str) -> dict[str, object]:
+            value = json.loads(read(path))
+            if not isinstance(value, dict):
+                raise ValueError("expected a JSON object")
+            return value
+    
+        audit_path = "outputs/CAP_cancellation_audit.json"
+        manifest_path = "outputs/CAP_source_completeness_groups.json"
+        policy_path = "outputs/CAP_event_split_policy.json"
+        audit = read_object(audit_path)
+        manifest = read_object(manifest_path)
+        policy = read_object(policy_path)
+        saved_split = read_object("outputs/CAP_event_level_dev_test_split.json")
+        if manifest.get("source_audit_sha256") != hashes[audit_path]:
+            raise ValueError("manifest audit hash mismatch")
+        if policy.get("source_manifest_sha256") != hashes[manifest_path]:
+            raise ValueError("policy manifest hash mismatch")
+        current_audit, messages = audit_saved_cap(Path("data/raw"))
+        if current_audit != audit:
+>           raise ValueError("saved audit is stale relative to raw sources")
+E           ValueError: saved audit is stale relative to raw sources
+
+src/saferev/development_packet.py:68: ValueError
+______________ test_preserve_requires_same_value_and_both_quotes _______________
+
+authored = {'protocol_version': 'headline-proposal-dry-run-v1', 'packet_sha256': '6708e4a05cd8ff06111de8153d707931d77c4f05b3268ac...sa, and Washington counties, Iowa', ...}, 'decision': 'PRESERVE', 'reason': 'Authored structural fixture only.', ...}]}
+
+    def test_preserve_requires_same_value_and_both_quotes(authored):
+        for item in authored["items"]:
+            item["decision"] = "PRESERVE"
+            item["old_value"] = item["new_value"] = "Flood Warning"
+>       result = check_saved_proposals(ProposalBatch.model_validate(authored))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_proposal_dry_run.py:102: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/saferev/proposal_dry_run.py:72: in check_saved_proposals
+    packet = build_saved_packet()
+             ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def build_saved_packet() -> dict[str, object]:
+        """Rebuild audit, manifest and frozen split before selecting development targets."""
+        hashes: dict[str, str] = {}
+    
+        def read(path: str) -> bytes:
+            data = _safe_file(Path.cwd(), path).read_bytes()
+            hashes[path] = hashlib.sha256(data).hexdigest()
+            return data
+    
+        def read_object(path: str) -> dict[str, object]:
+            value = json.loads(read(path))
+            if not isinstance(value, dict):
+                raise ValueError("expected a JSON object")
+            return value
+    
+        audit_path = "outputs/CAP_cancellation_audit.json"
+        manifest_path = "outputs/CAP_source_completeness_groups.json"
+        policy_path = "outputs/CAP_event_split_policy.json"
+        audit = read_object(audit_path)
+        manifest = read_object(manifest_path)
+        policy = read_object(policy_path)
+        saved_split = read_object("outputs/CAP_event_level_dev_test_split.json")
+        if manifest.get("source_audit_sha256") != hashes[audit_path]:
+            raise ValueError("manifest audit hash mismatch")
+        if policy.get("source_manifest_sha256") != hashes[manifest_path]:
+            raise ValueError("policy manifest hash mismatch")
+        current_audit, messages = audit_saved_cap(Path("data/raw"))
+        if current_audit != audit:
+>           raise ValueError("saved audit is stale relative to raw sources")
+E           ValueError: saved audit is stale relative to raw sources
+
+src/saferev/development_packet.py:68: ValueError
+_______________________ test_cli_smoke_on_authored_input _______________________
+
+authored = {'protocol_version': 'headline-proposal-dry-run-v1', 'packet_sha256': '6708e4a05cd8ff06111de8153d707931d77c4f05b3268ac...ouisa, and Washington counties, Iowa', ...}, 'decision': 'APPLY', 'reason': 'Authored structural fixture only.', ...}]}
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-30/test_cli_smoke_on_authored_inp0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x11bddc280>
+capsys = <_pytest.capture.CaptureFixture object at 0x11bc21a90>
+
+    def test_cli_smoke_on_authored_input(authored, tmp_path, monkeypatch, capsys):
+        path = tmp_path / "proposals.json"
+        path.write_text(json.dumps(authored))
+        monkeypatch.setattr("sys.argv", ["dry_run", "--proposals", str(path)])
+>       main()
+
+tests/test_proposal_dry_run.py:113: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/saferev/proposal_dry_run.py:142: in main
+    result = check_saved_proposals(
+src/saferev/proposal_dry_run.py:72: in check_saved_proposals
+    packet = build_saved_packet()
+             ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def build_saved_packet() -> dict[str, object]:
+        """Rebuild audit, manifest and frozen split before selecting development targets."""
+        hashes: dict[str, str] = {}
+    
+        def read(path: str) -> bytes:
+            data = _safe_file(Path.cwd(), path).read_bytes()
+            hashes[path] = hashlib.sha256(data).hexdigest()
+            return data
+    
+        def read_object(path: str) -> dict[str, object]:
+            value = json.loads(read(path))
+            if not isinstance(value, dict):
+                raise ValueError("expected a JSON object")
+            return value
+    
+        audit_path = "outputs/CAP_cancellation_audit.json"
+        manifest_path = "outputs/CAP_source_completeness_groups.json"
+        policy_path = "outputs/CAP_event_split_policy.json"
+        audit = read_object(audit_path)
+        manifest = read_object(manifest_path)
+        policy = read_object(policy_path)
+        saved_split = read_object("outputs/CAP_event_level_dev_test_split.json")
+        if manifest.get("source_audit_sha256") != hashes[audit_path]:
+            raise ValueError("manifest audit hash mismatch")
+        if policy.get("source_manifest_sha256") != hashes[manifest_path]:
+            raise ValueError("policy manifest hash mismatch")
+        current_audit, messages = audit_saved_cap(Path("data/raw"))
+        if current_audit != audit:
+>           raise ValueError("saved audit is stale relative to raw sources")
+E           ValueError: saved audit is stale relative to raw sources
+
+src/saferev/development_packet.py:68: ValueError
+_____________________ test_saved_packet_tampering_rejected _____________________
+
+authored = {'protocol_version': 'headline-proposal-dry-run-v1', 'packet_sha256': '6708e4a05cd8ff06111de8153d707931d77c4f05b3268ac...ouisa, and Washington counties, Iowa', ...}, 'decision': 'APPLY', 'reason': 'Authored structural fixture only.', ...}]}
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x11bbdb7e0>
+
+    def test_saved_packet_tampering_rejected(authored, monkeypatch):
+        read_bytes = Path.read_bytes
+    
+        def changed(path):
+            data = read_bytes(path)
+            if path.name == "development_packet.json":
+                packet = json.loads(data)
+                packet["execution_enabled"] = True
+                return json.dumps(packet).encode()
+            return data
+    
+        monkeypatch.setattr(Path, "read_bytes", changed)
+>       with pytest.raises(ValueError, match="saved development packet differs"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'saved development packet differs'
+E         Actual message: 'saved audit is stale relative to raw sources'
+
+tests/test_proposal_dry_run.py:136: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_development_packet.py::test_saved_packet_is_reproducible_source_only
+FAILED tests/test_development_packet.py::test_stale_target_binding_rejected
+FAILED tests/test_pilot_protocol.py::test_preflight_rebuilds_identical_source_only_task_without_writes
+FAILED tests/test_pilot_protocol.py::test_new_schema_metadata_cannot_inject_saved_answers
+FAILED tests/test_pilot_protocol.py::test_manifest_config_and_unknown_metadata_drift_rejected[None-execution_enabled-True]
+FAILED tests/test_pilot_protocol.py::test_manifest_config_and_unknown_metadata_drift_rejected[None-execution_enabled-0]
+FAILED tests/test_pilot_protocol.py::test_manifest_config_and_unknown_metadata_drift_rejected[None-unexpected_metadata-saved answer]
+FAILED tests/test_pilot_protocol.py::test_manifest_config_and_unknown_metadata_drift_rejected[model_request-model-unapproved model]
+FAILED tests/test_pilot_protocol.py::test_manifest_config_and_unknown_metadata_drift_rejected[model_request-fork_turns-all]
+FAILED tests/test_pilot_protocol.py::test_manifest_config_and_unknown_metadata_drift_rejected[model_request-provider_substitution_allowed-0]
+FAILED tests/test_pilot_protocol.py::test_manifest_config_and_unknown_metadata_drift_rejected[retry_policy-maximum_attempts-3]
+FAILED tests/test_pilot_protocol.py::test_manifest_config_and_unknown_metadata_drift_rejected[retry_policy-maximum_transient_retries-True]
+FAILED tests/test_pilot_protocol.py::test_manifest_config_and_unknown_metadata_drift_rejected[validation_runtime-pydantic-changed version]
+FAILED tests/test_pilot_protocol.py::test_manifest_config_and_unknown_metadata_drift_rejected[output_policy-unexpected_metadata-repair JSON silently]
+FAILED tests/test_pilot_protocol.py::test_checker_code_drift_rejected - Asser...
+FAILED tests/test_pilot_protocol.py::test_ambiguous_manifest_json_rejected[[]-JSON object]
+FAILED tests/test_pilot_protocol.py::test_ambiguous_manifest_json_rejected[{"a":{"b":1,"b":2}}-duplicate JSON key]
+FAILED tests/test_pilot_protocol.py::test_outside_project_input_rejected - As...
+FAILED tests/test_pilot_protocol.py::test_cli_exact_task_or_preflight_report[False]
+FAILED tests/test_pilot_protocol.py::test_cli_exact_task_or_preflight_report[True]
+FAILED tests/test_proposal_dry_run.py::test_real_packet_dry_run_never_claims_semantic_verification
+FAILED tests/test_proposal_dry_run.py::test_rejects_mismatched_proposals[hash-different source packet]
+FAILED tests/test_proposal_dry_run.py::test_rejects_mismatched_proposals[scope-scope differs]
+FAILED tests/test_proposal_dry_run.py::test_rejects_mismatched_proposals[duplicate-exactly once]
+FAILED tests/test_proposal_dry_run.py::test_rejects_mismatched_proposals[wrong_field-indexed headline]
+FAILED tests/test_proposal_dry_run.py::test_rejects_mismatched_proposals[quote-quote absent]
+FAILED tests/test_proposal_dry_run.py::test_rejects_mismatched_proposals[value-explicit value]
+FAILED tests/test_proposal_dry_run.py::test_defer_has_no_values - ValueError:...
+FAILED tests/test_proposal_dry_run.py::test_preserve_requires_same_value_and_both_quotes
+FAILED tests/test_proposal_dry_run.py::test_cli_smoke_on_authored_input - Val...
+FAILED tests/test_proposal_dry_run.py::test_saved_packet_tampering_rejected
+31 failed, 865 passed in 28.46s

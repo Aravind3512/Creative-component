@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+    <identifier>urn:oid:2.49.0.1.840.0.3ed01defc641d77d7fa593c1e7abf9598913a661.002.1</identifier>
+    <sender>w-nws.webmaster@noaa.gov</sender>
+    <sent>2026-09-21T21:09:00-05:00</sent>
+    <status>Actual</status>
+    <msgType>Update</msgType>
+    <source>211803 v2.3.0</source>
+    <scope>Public</scope>
+    <code>IPAWSv1.0</code>
+    <references>w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.d210340ea192127be7321c503468af3276db047e.001.1,2026-09-21T11:47:00-05:00</references>
+    <info>
+        <language>en-US</language>
+        <category>Met</category>
+        <event>Flood Warning</event>
+        <responseType>Avoid</responseType>
+        <urgency>Immediate</urgency>
+        <severity>Severe</severity>
+        <certainty>Observed</certainty>
+        <eventCode>
+            <valueName>SAME</valueName>
+            <value>FLS</value>
+        </eventCode>
+        <eventCode>
+            <valueName>NationalWeatherService</valueName>
+            <value>FLW</value>
+        </eventCode>
+        <effective>2026-09-21T21:09:00-05:00</effective>
+        <onset>2026-09-23T13:00:00-05:00</onset>
+        <expires>2026-09-22T21:15:00-05:00</expires>
+        <senderName>NWS Quad Cities IA IL</senderName>
+        <headline>Flood Warning issued September 21 at 9:09PM CDT until September 25 at 7:00PM CDT by NWS Quad Cities IA IL</headline>
+        <description>...The Flood Warning continues for the following rivers in
+Illinois...Iowa...
+
+Mississippi River at Gladstone LD18 affecting Des Moines and
+Henderson Counties.
+
+Mississippi River at Burlington affecting Hancock, Des Moines, Lee
+and Henderson Counties.
+
+...The Flood Warning is extended for the following rivers in
+Illinois...Iowa...
+
+Mississippi River at Keithsburg affecting Louisa, Mercer, Des
+Moines and Henderson Counties.
+
+* WHAT...Minor flooding is forecast.
+
+* WHERE...Mississippi River at Keithsburg.
+
+* WHEN...From Wednesday afternoon to Friday evening.
+
+* IMPACTS...At 14.5 feet, Water affects low lying areas in Oquawka.
+
+* ADDITIONAL DETAILS...
+- At 8:30 PM CDT Monday the stage was 12.1 feet.
+- Forecast...The river is expected to rise above flood stage early
+Wednesday afternoon to a crest of 14.3 feet early Thursday
+morning. It will then fall below flood stage early Friday
+morning.
+- Flood stage is 14.0 feet.
+</description>
+        <instruction>
+
+Caution is urged when walking near riverbanks.
+
+The next statement will be issued by Tuesday evening.</instruction>
+        <web>http://www.weather.gov</web>
+        <parameter>
+            <valueName>AWIPSidentifier</valueName>
+            <value>FLSDVN</value>
+        </parameter>
+        <parameter>
+            <valueName>WMOidentifier</valueName>
+            <value>WGUS83 KDVN 220209</value>
+        </parameter>
+        <parameter>
+            <valueName>NWSheadline</valueName>
+            <value>FLOOD WARNING NOW IN EFFECT FROM WEDNESDAY AFTERNOON TO FRIDAY EVENING</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>EAS</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>NWEM</value>
+        </parameter>
+        <parameter>
+            <valueName>EAS-ORG</valueName>
+            <value>WXR</value>
+        </parameter>
+        <parameter>
+            <valueName>VTEC</valueName>
+            <value>/O.EXT.KDVN.FL.W.0077.260923T1800Z-260926T0000Z/</value>
+        </parameter>
+        <parameter>
+            <valueName>eventEndingTime</valueName>
+            <value>2026-09-25T19:00:00-05:00</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>CMAS</value>
+        </parameter>
+        <area>
+            <areaDesc>Des Moines, IA; Louisa, IA; Henderson, IL; Mercer, IL</areaDesc>
+            <polygon>41.17,-91.06 41.16,-90.97 41.08,-90.91 40.91,-90.94 40.94,-90.99 41.17,-91.06</polygon>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>019057</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>019115</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>017071</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>017131</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>IAC057</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>IAC115</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>ILC071</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>ILC131</value>
+            </geocode>
+        </area>
+    </info>
+</alert>

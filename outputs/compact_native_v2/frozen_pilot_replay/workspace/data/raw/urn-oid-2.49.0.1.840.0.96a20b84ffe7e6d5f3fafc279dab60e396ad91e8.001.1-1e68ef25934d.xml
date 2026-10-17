@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+    <identifier>urn:oid:2.49.0.1.840.0.96a20b84ffe7e6d5f3fafc279dab60e396ad91e8.001.1</identifier>
+    <sender>w-nws.webmaster@noaa.gov</sender>
+    <sent>2026-09-23T15:39:00-05:00</sent>
+    <status>Actual</status>
+    <msgType>Alert</msgType>
+    <source>211803 v2.3.0</source>
+    <scope>Public</scope>
+    <code>IPAWSv1.0</code>
+    <info>
+        <language>en-US</language>
+        <category>Met</category>
+        <event>Flood Watch</event>
+        <responseType>Prepare</responseType>
+        <urgency>Future</urgency>
+        <severity>Severe</severity>
+        <certainty>Possible</certainty>
+        <eventCode>
+            <valueName>SAME</valueName>
+            <value>FFA</value>
+        </eventCode>
+        <eventCode>
+            <valueName>NationalWeatherService</valueName>
+            <value>FAA</value>
+        </eventCode>
+        <effective>2026-09-23T15:39:00-05:00</effective>
+        <onset>2026-09-23T15:39:00-05:00</onset>
+        <expires>2026-09-24T03:30:00-05:00</expires>
+        <senderName>NWS Midland/Odessa TX</senderName>
+        <headline>Flood Watch issued September 23 at 3:39PM CDT until September 25 at 7:00AM CDT by NWS Midland/Odessa TX</headline>
+        <description>* WHAT...Flash flooding caused by excessive rainfall.
+
+* WHERE...A portion of southwest Texas, including the following
+areas, Chinati Mountains, Davis Mountains, Davis Mountains
+Foothills, Marfa Plateau and Presidio Valley.
+
+* WHEN...Through Friday morning.
+
+* IMPACTS...Excessive runoff may result in flooding of rivers,
+creeks, streams, and other low-lying and flood-prone locations.
+Flooding may occur in poor drainage and urban areas. Low-water
+crossings may be flooded.
+
+* ADDITIONAL DETAILS...
+- Additional rounds of numerous to widespread showers and
+thunderstorms will develop over the Watch area this afternoon
+through Thursday night. Heavy rainfall may quickly result in
+areas of flash flooding.
+- http://www.weather.gov/safety/flood
+</description>
+        <instruction>You should monitor later forecasts and be prepared to take action
+should Flash Flood Warnings be issued.</instruction>
+        <web>http://www.weather.gov</web>
+        <parameter>
+            <valueName>AWIPSidentifier</valueName>
+            <value>FFAMAF</value>
+        </parameter>
+        <parameter>
+            <valueName>WMOidentifier</valueName>
+            <value>WGUS64 KMAF 232039</value>
+        </parameter>
+        <parameter>
+            <valueName>NWSheadline</valueName>
+            <value>FLOOD WATCH IN EFFECT THROUGH FRIDAY MORNING</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>EAS</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>NWEM</value>
+        </parameter>
+        <parameter>
+            <valueName>EAS-ORG</valueName>
+            <value>WXR</value>
+        </parameter>
+        <parameter>
+            <valueName>VTEC</valueName>
+            <value>/O.EXA.KMAF.FA.A.0005.000000T0000Z-260925T1200Z/</value>
+        </parameter>
+        <parameter>
+            <valueName>eventEndingTime</valueName>
+            <value>2026-09-25T07:00:00-05:00</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>CMAS</value>
+        </parameter>
+        <area>
+            <areaDesc>Chinati Mountains; Marfa Plateau; Davis Mountains; Davis Mountains Foothills; Presidio Valley</areaDesc>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048377</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048243</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048043</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048109</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048389</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ275</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ276</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ277</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ278</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ281</value>
+            </geocode>
+        </area>
+    </info>
+</alert>

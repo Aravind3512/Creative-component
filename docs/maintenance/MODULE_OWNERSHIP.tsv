@@ -1,0 +1,76 @@
+path	owner	move_decision	direct_test_files
+src/saferev/__init__.py	package	retain_existing_path; feature grouping documented; future moves need pin/caller review	-
+src/saferev/agent_annotation_audit.py	historical_research	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_agent_annotation_audit.py,tests/test_agent_annotation_v2.py,tests/test_agent_annotation_v2_audit.py,tests/test_agent_annotation_v2_update_audit.py
+src/saferev/agent_annotation_v2.py	historical_research	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_agent_annotation_v2.py,tests/test_agent_annotation_v2_audit.py,tests/test_agent_annotation_v2_update_audit.py,tests/test_decision_replay.py
+src/saferev/agent_annotation_v2_audit.py	historical_research	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_agent_annotation_v2_audit.py,tests/test_agent_annotation_v2_update_audit.py,tests/test_decision_replay.py
+src/saferev/agent_annotation_v2_update_audit.py	historical_research	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_agent_annotation_v2_update_audit.py
+src/saferev/annotations.py	contracts_and_change	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_annotations.py
+src/saferev/authored_geography.py	input_transform	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_authored_geography.py
+src/saferev/authored_json.py	input_transform	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_authored_geography.py,tests/test_authored_json.py,tests/test_authored_structure.py
+src/saferev/authored_metadata.py	input_transform	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_authored_metadata.py
+src/saferev/authored_preserve_all.py	input_transform	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_authored_preserve_all.py
+src/saferev/authored_structure.py	input_transform	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_authored_geography.py,tests/test_authored_structure.py
+src/saferev/benchmark.py	contracts_and_change	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_benchmark.py
+src/saferev/bounded_http.py	http_transport	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_bounded_http.py
+src/saferev/campaign_choice.py	collection_and_context	retain_existing_path; feature grouping documented; future moves need pin/caller review	-
+src/saferev/cap.py	source_ingestion_and_policy	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_analysis.py,tests/test_app.py,tests/test_cap.py,tests/test_sources.py
+src/saferev/cap_carrier.py	source_ingestion_and_policy	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_cap_carrier.py
+src/saferev/cap_policy.py	source_ingestion_and_policy	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_cap_policy.py,tests/test_cap_validation.py,tests/test_ipaws_context.py,tests/test_policy_inventory.py,tests/test_source_schema.py
+src/saferev/cap_validation.py	source_ingestion_and_policy	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_cap_validation.py
+src/saferev/capture_binding.py	collection_and_context	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_capture_binding.py,tests/test_capture_guard.py
+src/saferev/capture_guard.py	collection_and_context	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_capture_guard.py
+src/saferev/capture_worker.py	collection_and_context	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_cap_carrier.py,tests/test_capture_binding.py,tests/test_capture_guard.py,tests/test_capture_worker.py,tests/test_fresh_intake.py,tests/test_membership.py,tests/test_static_acceptance.py
+src/saferev/chains.py	contracts_and_change	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_annotations.py,tests/test_cap.py,tests/test_chains.py,tests/test_research_ui.py
+src/saferev/checkpoint_registry.py	registry_and_membership	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_checkpoint_registry.py
+src/saferev/claim_contract.py	contracts_and_change	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_authored_metadata.py,tests/test_claim_contract.py,tests/test_research_pipeline.py
+src/saferev/corpus_audit.py	historical_research	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_corpus_audit.py
+src/saferev/decision_replay.py	historical_research	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_decision_replay.py
+src/saferev/development_packet.py	historical_research	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_development_packet.py
+src/saferev/eval_split.py	historical_research	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_eval_split.py
+src/saferev/fresh_intake.py	collection_and_context	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_fresh_intake.py,tests/test_nws_attachment.py,tests/test_static_acceptance.py
+src/saferev/frozen_reproduction.py	historical_research	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/conftest.py
+src/saferev/group_registry.py	registry_and_membership	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_checkpoint_registry.py,tests/test_fresh_intake.py,tests/test_group_registry.py,tests/test_mechanical_groups.py,tests/test_membership.py,tests/test_metadata_index.py,tests/test_nws_attachment.py,tests/test_nws_body_binding.py,tests/test_nws_cohort.py,tests/test_nws_cohort_audit.py,tests/test_registry_snapshot.py,tests/test_research_pipeline.py,tests/test_sealed_membership.py,tests/test_static_acceptance.py
+src/saferev/gtfs_policy.py	source_ingestion_and_policy	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_gtfs_policy.py,tests/test_policy_inventory.py
+src/saferev/http.py	http_transport	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_sources.py
+src/saferev/ipaws_context.py	source_ingestion_and_policy	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_ipaws_context.py
+src/saferev/mechanical_groups.py	registry_and_membership	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_fresh_intake.py,tests/test_mechanical_groups.py,tests/test_membership.py,tests/test_metadata_index.py,tests/test_nws_cohort.py,tests/test_research_pipeline.py
+src/saferev/membership.py	registry_and_membership	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_membership.py,tests/test_sealed_membership.py
+src/saferev/metadata_index.py	registry_and_membership	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_fresh_intake.py,tests/test_membership.py,tests/test_metadata_index.py
+src/saferev/nws_attachment.py	collection_and_context	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_nws_attachment.py
+src/saferev/nws_body.py	collection_and_context	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_nws_attachment.py,tests/test_nws_body.py,tests/test_nws_body_binding.py
+src/saferev/nws_body_binding.py	collection_and_context	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_nws_body_binding.py
+src/saferev/nws_cohort.py	collection_and_context	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_nws_cohort.py
+src/saferev/nws_cohort_audit.py	collection_and_context	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_nws_cohort_audit.py
+src/saferev/ollama_client.py	model_integration	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_analysis.py,tests/test_state.py
+src/saferev/pilot_protocol.py	historical_research	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_pilot_protocol.py
+src/saferev/pipeline_ui.py	presentation	already_grouped_or_compatibility	tests/test_ui_layout.py
+src/saferev/policy_inventory.py	source_ingestion_and_policy	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_policy_inventory.py
+src/saferev/proposal_adapter.py	contracts_and_change	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_proposal_adapter.py
+src/saferev/proposal_dry_run.py	historical_research	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_proposal_dry_run.py
+src/saferev/recovery_audit.py	historical_research	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_recovery_audit.py
+src/saferev/registry_snapshot.py	registry_and_membership	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_registry_snapshot.py
+src/saferev/research_admission.py	research_workflow	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_research_pipeline.py
+src/saferev/research_contract.py	research_workflow	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_research_native.py,tests/test_research_pipeline.py
+src/saferev/research_demo.py	research_workflow	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_research_native.py,tests/test_research_pipeline.py
+src/saferev/research_model.py	model_integration	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_research_pipeline.py
+src/saferev/research_native.py	model_integration	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_research_native.py
+src/saferev/research_store.py	research_workflow	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_pipeline_ui.py,tests/test_research_native.py,tests/test_research_pipeline.py
+src/saferev/research_ui.py	presentation	already_grouped_or_compatibility	tests/test_research_ui.py,tests/test_ui_layout.py
+src/saferev/research_worker.py	research_workflow	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_research_native.py,tests/test_research_pipeline.py
+src/saferev/schemas.py	contracts_and_change	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_analysis.py,tests/test_annotations.py,tests/test_app.py,tests/test_benchmark.py,tests/test_chains.py,tests/test_claim_contract.py,tests/test_proposal_adapter.py,tests/test_source_manifest.py,tests/test_state.py
+src/saferev/scoped_packet.py	input_transform	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_authored_geography.py,tests/test_authored_json.py,tests/test_authored_metadata.py,tests/test_authored_preserve_all.py,tests/test_scoped_packet.py
+src/saferev/sealed_membership.py	registry_and_membership	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_sealed_membership.py
+src/saferev/sequence_paths.py	contracts_and_change	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_sequence_paths.py
+src/saferev/source_acceptance.py	source_ingestion_and_policy	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_source_acceptance.py
+src/saferev/source_manifest.py	historical_research	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_source_manifest.py
+src/saferev/source_schema.py	source_ingestion_and_policy	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_source_schema.py
+src/saferev/sources.py	source_ingestion_and_policy	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_app.py,tests/test_sources.py
+src/saferev/state.py	contracts_and_change	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_claim_contract.py,tests/test_state.py
+src/saferev/static_acceptance.py	collection_and_context	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_nws_attachment.py,tests/test_nws_body.py,tests/test_sealed_membership.py,tests/test_source_acceptance.py,tests/test_static_acceptance.py
+src/saferev/static_context.py	collection_and_context	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_static_acceptance.py,tests/test_static_context.py
+src/saferev/storage.py	persistence	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_analysis.py,tests/test_app.py,tests/test_chains.py,tests/test_state.py
+src/saferev/transit.py	source_ingestion_and_policy	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_sources.py
+src/saferev/ui/__init__.py	presentation	already_grouped_or_compatibility	-
+src/saferev/ui/pipeline.py	presentation	already_grouped_or_compatibility	-
+src/saferev/ui/research.py	presentation	already_grouped_or_compatibility	-
+src/saferev/wzdx_policy.py	source_ingestion_and_policy	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_membership.py,tests/test_policy_inventory.py,tests/test_source_schema.py,tests/test_wzdx_policy.py

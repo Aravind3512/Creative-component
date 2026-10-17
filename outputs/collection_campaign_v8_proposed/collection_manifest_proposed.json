@@ -1,0 +1,19 @@
+{
+  "status": "PROPOSED_DISABLED",
+  "purpose": "Three finite roots plus a targeted NWS context batch",
+  "starts_at": "2026-10-17T00:00:00+00:00",
+  "ends_at": "2026-10-19T00:00:00+00:00",
+  "max_requests": 28,
+  "max_wall_seconds": 450,
+  "max_transport_bytes": 256000000,
+  "max_decoded_bytes": 256000000,
+  "retries": 0,
+  "model_calls": 0,
+  "zip_downloads": 0,
+  "preconditions": [
+    "Explicit aggregate campaign approval",
+    "Screen six newly arrived exploratory raw artifacts against the full registry",
+    "Current scope/state/code/pin and single-use store checks"
+  ],
+  "limits": "No independent coverage promised; preserve failures and context/mirror gaps"
+}

@@ -31,6 +31,7 @@ def implementation_pin() -> str:
         "research_contract.py",
         "research_store.py",
         "research_model.py",
+        "research_native.py",
         "research_worker.py",
         "research_admission.py",
         "claim_contract.py",

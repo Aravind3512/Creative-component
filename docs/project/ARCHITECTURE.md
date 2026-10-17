@@ -607,3 +607,26 @@ Draft campaign/design builder formatting preserves executable AST except removal
 unused TA_LEFT import; original/formatted bytes are retained in outputs/restructure_r1_ui_v2/.
 No builder execution or generated-output change occurred. This is an incremental
 presentation milestone; other feature groups await their own dependency/path mapping.
+
+## R1 retained-core boundary profile — October 17, 2026
+
+The release layout is UI grouping plus feature-oriented ownership inside the existing
+PyPA src package. docs/maintenance/MODULE_OWNERSHIP.tsv enumerates all75package files;
+BOUNDARY_BASELINE_R1.md records responsibilities, direct import observations, pin/asset
+constraints and retained-path exceptions. This is the selected bounded R1 disposition,
+not a mandate to refactor all historical code into new packages. New R2 code should
+get a feature owner without moving frozen method bytes or adding cosmetic facades.
+
+Current compact interface preserves raw native output and host-bound scoped provenance;
+its literal-field extraction supports authored fixtures only. Frozen reproduction
+replays original declared inputs separately from a growing runtime corpus. Campaign
+choice/cards remain draft/unqualified and unapproved; code retention grants no execution.
+The development model config is not a final provider/runtime selection. Tests and
+failed attempts are retained with this baseline. No hosted or always-on service added.
+
+Baseline proof: exported staged source, explicit candidate PYTHONPATH/import checks,
+full907tests, Ruff, strict Mypy75files and worker CLI/resources. Existing venv reused;
+no wheel-install claim. Exact tree and byte-equivalence receipt are in
+outputs/restructure_r1_baseline_v3/. Source-free future chain assessment must preserve
+structural versus semantic distinctions; existing storage/fingerprint and fixture-CLI
+couplings are documented rather than erased by directory changes.

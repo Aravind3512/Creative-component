@@ -1,0 +1,174 @@
+{
+  "version": "finite-collection-campaign-v1",
+  "status": "PROPOSED_NOT_APPROVED",
+  "collection_manifest": {
+    "path": "outputs/collection_campaign_v9_proposed/collection_manifest_proposed.json",
+    "sha256": "759266f0f0e4449f1f1722168105863d70153f83f00beb9fbaa79d1a859bbef8"
+  },
+  "children": [
+    {
+      "kind": "FOUR_ROOT_SINGLE_USE",
+      "card": {
+        "path": "outputs/collection_campaign_v9_proposed/root_01_guard_proposed.json",
+        "sha256": "9c8573c8f68b2f8dd0681dc0e1b11b81fc5344d8ced392756bf3492ae44c7096"
+      },
+      "store": "data/collection_v2/campaign-v9-roots-01",
+      "starts_at": "2026-10-17T00:00:00+00:00",
+      "ends_at": "2026-10-17T16:00:00+00:00"
+    },
+    {
+      "kind": "FOUR_ROOT_SINGLE_USE",
+      "card": {
+        "path": "outputs/collection_campaign_v9_proposed/root_02_guard_proposed.json",
+        "sha256": "9477f10eec21f32da37725e11bb2d57fc480250db8e526344102a87bddda145b"
+      },
+      "store": "data/collection_v2/campaign-v9-roots-02",
+      "starts_at": "2026-10-17T16:00:00+00:00",
+      "ends_at": "2026-10-18T08:00:00+00:00"
+    },
+    {
+      "kind": "FOUR_ROOT_SINGLE_USE",
+      "card": {
+        "path": "outputs/collection_campaign_v9_proposed/root_03_guard_proposed.json",
+        "sha256": "175156183cc0a1cf98a647cad710cfa6ba0984b66bbbb7dae7ffc86ee63bd3f1"
+      },
+      "store": "data/collection_v2/campaign-v9-roots-03",
+      "starts_at": "2026-10-18T08:00:00+00:00",
+      "ends_at": "2026-10-19T00:00:00+00:00"
+    },
+    {
+      "kind": "CHOOSE_EXACTLY_ONE_BODY_SLOT_AT_MOST",
+      "options": [
+        {
+          "kind": "NWS_ADVERTISED_BODIES_SINGLE_CHOICE",
+          "card": {
+            "path": "outputs/collection_campaign_v9_proposed/nws_body_slot_00_proposed.json",
+            "sha256": "034c0f7a62fba47dbcad3326bf6c74df04b10366c12ba4f80c3bebe4369f9491"
+          },
+          "store": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/nws_body_v2/campaign-v9-nws-context-00",
+          "starts_at": "2026-10-17T00:00:00+00:00",
+          "ends_at": "2026-10-17T06:00:00+00:00",
+          "selected_urls": 16
+        },
+        {
+          "kind": "NWS_ADVERTISED_BODIES_SINGLE_CHOICE",
+          "card": {
+            "path": "outputs/collection_campaign_v9_proposed/nws_body_slot_01_proposed.json",
+            "sha256": "5c2a3cba280676bf9bf99aba9f4baa096a566cf599f8719a999bfcbcdffb103e"
+          },
+          "store": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/nws_body_v2/campaign-v9-nws-context-01",
+          "starts_at": "2026-10-17T06:00:00+00:00",
+          "ends_at": "2026-10-17T12:00:00+00:00",
+          "selected_urls": 16
+        },
+        {
+          "kind": "NWS_ADVERTISED_BODIES_SINGLE_CHOICE",
+          "card": {
+            "path": "outputs/collection_campaign_v9_proposed/nws_body_slot_02_proposed.json",
+            "sha256": "f1964680e8995e03cc179d0fcb62ce08f22c39d41c566f718d533f73470c58d2"
+          },
+          "store": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/nws_body_v2/campaign-v9-nws-context-02",
+          "starts_at": "2026-10-17T12:00:00+00:00",
+          "ends_at": "2026-10-17T18:00:00+00:00",
+          "selected_urls": 16
+        },
+        {
+          "kind": "NWS_ADVERTISED_BODIES_SINGLE_CHOICE",
+          "card": {
+            "path": "outputs/collection_campaign_v9_proposed/nws_body_slot_03_proposed.json",
+            "sha256": "cbb99828487ff5652c1e7028db8c19d69ad31f172d13d35266687cca25f7e6ea"
+          },
+          "store": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/nws_body_v2/campaign-v9-nws-context-03",
+          "starts_at": "2026-10-17T18:00:00+00:00",
+          "ends_at": "2026-10-18T00:00:00+00:00",
+          "selected_urls": 16
+        },
+        {
+          "kind": "NWS_ADVERTISED_BODIES_SINGLE_CHOICE",
+          "card": {
+            "path": "outputs/collection_campaign_v9_proposed/nws_body_slot_04_proposed.json",
+            "sha256": "ec7e9df0f4a810e0e0e679b769e0f8b68b589e50de96a2ef17be91b89f560def"
+          },
+          "store": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/nws_body_v2/campaign-v9-nws-context-04",
+          "starts_at": "2026-10-18T00:00:00+00:00",
+          "ends_at": "2026-10-18T06:00:00+00:00",
+          "selected_urls": 16
+        },
+        {
+          "kind": "NWS_ADVERTISED_BODIES_SINGLE_CHOICE",
+          "card": {
+            "path": "outputs/collection_campaign_v9_proposed/nws_body_slot_05_proposed.json",
+            "sha256": "c142bd455d7248bdf4eae0cdd8d8462c1358f9a5f4535c9a139560ee3d68a3b9"
+          },
+          "store": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/nws_body_v2/campaign-v9-nws-context-05",
+          "starts_at": "2026-10-18T06:00:00+00:00",
+          "ends_at": "2026-10-18T12:00:00+00:00",
+          "selected_urls": 16
+        },
+        {
+          "kind": "NWS_ADVERTISED_BODIES_SINGLE_CHOICE",
+          "card": {
+            "path": "outputs/collection_campaign_v9_proposed/nws_body_slot_06_proposed.json",
+            "sha256": "2f43e16a9002f2d713f0450b993aaaa4585a51ac6af022070e14c44f5dbba32d"
+          },
+          "store": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/nws_body_v2/campaign-v9-nws-context-06",
+          "starts_at": "2026-10-18T12:00:00+00:00",
+          "ends_at": "2026-10-18T18:00:00+00:00",
+          "selected_urls": 16
+        },
+        {
+          "kind": "NWS_ADVERTISED_BODIES_SINGLE_CHOICE",
+          "card": {
+            "path": "outputs/collection_campaign_v9_proposed/nws_body_slot_07_proposed.json",
+            "sha256": "b3acbaaccdf7a03f8c8fd8b92b882e38d770547435d6987038c825b8f0246055"
+          },
+          "store": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/nws_body_v2/campaign-v9-nws-context-07",
+          "starts_at": "2026-10-18T18:00:00+00:00",
+          "ends_at": "2026-10-19T00:00:00+00:00",
+          "selected_urls": 16
+        }
+      ],
+      "choice_receipt_required_before_approval_and_dispatch": true
+    }
+  ],
+  "max_requests": 28,
+  "max_wall_seconds": 450,
+  "max_transport_bytes": 256000000,
+  "max_decoded_bytes": 256000000,
+  "approval_covers": "one use of each root plus at most ONE body slot of eight; no renewals",
+  "source_endpoints": [
+    {
+      "NWS": "https://api.weather.gov/alerts/active"
+    },
+    {
+      "IPAWS": "https://www.fema.gov/api/open/v1/IpawsArchivedAlerts"
+    },
+    {
+      "GTFS_RT": "https://cdn.mbta.com/realtime/Alerts.pb"
+    },
+    {
+      "WZDX": "https://iowa-atms.cloud-q-free.com/api/rest/dataprism/wzdx/wzdxfeed"
+    }
+  ],
+  "extra_cap_endpoints": [
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0-KEEPALIVE-32007",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.00492b89c315f5115237d6507493f3890c59f05e.001.1",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0102843d75ecf5c8efce3bbb90291fc98fa94c78.001.1",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.02433403d67da49b5cc2423968056bfc67d0b03d.001.1",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0243d23112c78a66ede071e74d4113e0ba0872fb.001.2",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0243d23112c78a66ede071e74d4113e0ba0872fb.002.1",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.027af167b82546c6bca300e87ddb224bfb163ead.001.2",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.02bc3950ab75c815ac1a5ce9e0163bd695d212cb.001.1",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.03769da8c360eb86557e3ffdffffde3aefe56a78.001.1",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.043e526ba99173bab5765fe70c250fb71763cf99.001.1",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.04c71a3c698c50e82c918e28a95f9cb565c9ebff.001.1",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.04c71a3c698c50e82c918e28a95f9cb565c9ebff.001.2",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.04c71a3c698c50e82c918e28a95f9cb565c9ebff.002.1",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.04c71a3c698c50e82c918e28a95f9cb565c9ebff.003.1",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.04c71a3c698c50e82c918e28a95f9cb565c9ebff.004.1",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.05e194d212cd8c4d626db73622ffdb155b37ff3c.001.1"
+  ],
+  "model_calls": 0,
+  "zip_downloads": 0,
+  "retries": 0
+}

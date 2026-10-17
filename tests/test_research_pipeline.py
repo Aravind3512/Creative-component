@@ -436,3 +436,27 @@ def test_two_model_calls_cannot_overlap(tmp_path, monkeypatch):
             )
             == {}
         )
+
+
+def test_compressed_model_inventory_is_bounded_before_inference(tmp_path, monkeypatch):
+    import gzip
+
+    monkeypatch.setattr("saferev.research_model.tempfile.gettempdir", lambda: str(tmp_path))
+    calls = []
+
+    def handler(request):
+        calls.append(request.url.path)
+        return httpx.Response(
+            200,
+            headers={"Content-Encoding": "gzip"},
+            stream=httpx.ByteStream(gzip.compress(b"x" * 100001)),
+        )
+
+    with (
+        httpx.Client(transport=httpx.MockTransport(handler)) as client,
+        pytest.raises(httpx.DecodingError),
+    ):
+        LocalOllama(ModelConfig(digest="a" * 64), client).generate(
+            "extract", {}, {}, timeout=2, raw_sink=lambda b: None
+        )
+    assert calls == ["/api/tags"]

@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+    <identifier>urn:oid:2.49.0.1.840.0.fd820fa8e82bcafc1afa9714aefb8bd68b4a9950.001.1</identifier>
+    <sender>w-nws.webmaster@noaa.gov</sender>
+    <sent>2026-09-20T20:20:00-05:00</sent>
+    <status>Actual</status>
+    <msgType>Alert</msgType>
+    <source>211803 v2.3.0</source>
+    <scope>Public</scope>
+    <code>IPAWSv1.0</code>
+    <info>
+        <language>en-US</language>
+        <category>Met</category>
+        <event>Special Weather Statement</event>
+        <responseType>Execute</responseType>
+        <urgency>Expected</urgency>
+        <severity>Moderate</severity>
+        <certainty>Observed</certainty>
+        <eventCode>
+            <valueName>SAME</valueName>
+            <value>SPS</value>
+        </eventCode>
+        <eventCode>
+            <valueName>NationalWeatherService</valueName>
+            <value>SPS</value>
+        </eventCode>
+        <effective>2026-09-20T20:20:00-05:00</effective>
+        <onset>2026-09-20T20:20:00-05:00</onset>
+        <expires>2026-09-20T21:00:00-05:00</expires>
+        <senderName>NWS Fort Worth TX</senderName>
+        <headline>Special Weather Statement issued September 20 at 8:20PM CDT by NWS Fort Worth TX</headline>
+        <description>At 818 PM CDT, Doppler radar was tracking an outflow boundary along
+a line extending from near Quinlan to Rowlett to near Hickory Creek.
+Movement was south at 20 mph.
+
+HAZARD...Winds in excess of 40 mph.
+
+SOURCE...Radar indicated.
+
+IMPACT...Gusty winds could knock down tree limbs and blow around
+unsecured objects.
+
+Strong winds will be near...Dallas, Garland, Irving, Mesquite,
+Carrollton, Richardson, Grapevine, Coppell, Rockwall, and Farmers
+Branch around 825 PM CDT. Forney and Highland Park around 830 PM CDT.
+Balch Springs, Dallas Love Field, and DFW Intl Airport around 835 PM
+CDT. Terrell around 840 PM CDT.
+
+Other locations impacted by these storms include Heartland, Lawrence,
+St. Paul, Lake Ray Hubbard, Elmo, Cash, Sand Branch, Union Valley,
+Branch, and White Rock Lake.
+</description>
+        <instruction>If outdoors, consider seeking shelter inside a building.</instruction>
+        <web>http://www.weather.gov</web>
+        <parameter>
+            <valueName>AWIPSidentifier</valueName>
+            <value>SPSFWD</value>
+        </parameter>
+        <parameter>
+            <valueName>WMOidentifier</valueName>
+            <value>WWUS84 KFWD 210120</value>
+        </parameter>
+        <parameter>
+            <valueName>NWSheadline</valueName>
+            <value>Strong outflow winds from collapsing thunderstorms will impact portions of Rockwall, southwestern Hunt, northern Kaufman, southern Collin and Dallas Counties through 900 PM CDT</value>
+        </parameter>
+        <parameter>
+            <valueName>eventMotionDescription</valueName>
+            <value>2026-09-21T01:18:00-00:00...storm...008DEG...19KT...32.98,-96.17 32.88,-96.55 33.08,-97.01</value>
+        </parameter>
+        <parameter>
+            <valueName>maxWindGust</valueName>
+            <value>40 MPH</value>
+        </parameter>
+        <parameter>
+            <valueName>maxHailSize</valueName>
+            <value>0.00</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>EAS</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>NWEM</value>
+        </parameter>
+        <parameter>
+            <valueName>EAS-ORG</valueName>
+            <value>WXR</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>CMAS</value>
+        </parameter>
+        <area>
+            <areaDesc>Collin; Hunt; Dallas; Rockwall; Kaufman</areaDesc>
+            <polygon>32.58,-96.6 32.77,-97.03 32.99,-97.03 32.99,-96.85 33.14,-96.84 33.09,-96.09 32.7,-96.08 32.58,-96.6</polygon>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048085</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048231</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048113</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048397</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048257</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ104</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ105</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ119</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ120</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ121</value>
+            </geocode>
+        </area>
+    </info>
+</alert>

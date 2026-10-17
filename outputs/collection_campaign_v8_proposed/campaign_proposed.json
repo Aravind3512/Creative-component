@@ -1,0 +1,91 @@
+{
+  "version": "finite-collection-campaign-v1",
+  "status": "PROPOSED_NOT_APPROVED",
+  "collection_manifest": {
+    "path": "outputs/collection_campaign_v8_proposed/collection_manifest_proposed.json",
+    "sha256": "58eb180b2ed84821c13aa62055c509b532087702ef70345c8a1605fdefd1d161"
+  },
+  "children": [
+    {
+      "kind": "FOUR_ROOT_SINGLE_USE",
+      "card": {
+        "path": "outputs/collection_campaign_v8_proposed/root_01_guard_proposed.json",
+        "sha256": "6816d65212b3a8d1a85a48eb7eed9ea743878b3ae1a073b1c688c4c52785223a"
+      },
+      "store": "data/collection_v2/campaign-v8-roots-01",
+      "starts_at": "2026-10-17T00:00:00+00:00",
+      "ends_at": "2026-10-17T16:00:00+00:00"
+    },
+    {
+      "kind": "FOUR_ROOT_SINGLE_USE",
+      "card": {
+        "path": "outputs/collection_campaign_v8_proposed/root_02_guard_proposed.json",
+        "sha256": "8091af82bcbb16c80f8e5663b09a1635500158fb69c5927a30c0f29e05de940c"
+      },
+      "store": "data/collection_v2/campaign-v8-roots-02",
+      "starts_at": "2026-10-17T16:00:00+00:00",
+      "ends_at": "2026-10-18T08:00:00+00:00"
+    },
+    {
+      "kind": "FOUR_ROOT_SINGLE_USE",
+      "card": {
+        "path": "outputs/collection_campaign_v8_proposed/root_03_guard_proposed.json",
+        "sha256": "740c31e8ada1442433e8186403f9f60ab97692851e95fba1e5ce17316f80178a"
+      },
+      "store": "data/collection_v2/campaign-v8-roots-03",
+      "starts_at": "2026-10-18T08:00:00+00:00",
+      "ends_at": "2026-10-19T00:00:00+00:00"
+    },
+    {
+      "kind": "NWS_ADVERTISED_BODIES_SINGLE_USE",
+      "card": {
+        "path": "outputs/collection_campaign_v8_proposed/nws_body_card_proposed.json",
+        "sha256": "bf695de8ec1fbd82d73184804cd32a396e70db80aef20d3fa1fd754d257cecab"
+      },
+      "store": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/nws_body_v2/campaign-v8-nws-context",
+      "starts_at": "2026-10-17T00:00:00+00:00",
+      "ends_at": "2026-10-17T06:00:00+00:00",
+      "selected_urls": 16
+    }
+  ],
+  "max_requests": 28,
+  "max_wall_seconds": 450,
+  "max_transport_bytes": 256000000,
+  "max_decoded_bytes": 256000000,
+  "approval_covers": "one use of each listed child only; no renewals",
+  "source_endpoints": [
+    {
+      "NWS": "https://api.weather.gov/alerts/active"
+    },
+    {
+      "IPAWS": "https://www.fema.gov/api/open/v1/IpawsArchivedAlerts"
+    },
+    {
+      "GTFS_RT": "https://cdn.mbta.com/realtime/Alerts.pb"
+    },
+    {
+      "WZDX": "https://iowa-atms.cloud-q-free.com/api/rest/dataprism/wzdx/wzdxfeed"
+    }
+  ],
+  "extra_cap_endpoints": [
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0-KEEPALIVE-32007",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.00492b89c315f5115237d6507493f3890c59f05e.001.1",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0102843d75ecf5c8efce3bbb90291fc98fa94c78.001.1",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.02433403d67da49b5cc2423968056bfc67d0b03d.001.1",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0243d23112c78a66ede071e74d4113e0ba0872fb.001.2",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0243d23112c78a66ede071e74d4113e0ba0872fb.002.1",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.027af167b82546c6bca300e87ddb224bfb163ead.001.2",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.02bc3950ab75c815ac1a5ce9e0163bd695d212cb.001.1",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.03769da8c360eb86557e3ffdffffde3aefe56a78.001.1",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.043e526ba99173bab5765fe70c250fb71763cf99.001.1",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.04c71a3c698c50e82c918e28a95f9cb565c9ebff.001.1",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.04c71a3c698c50e82c918e28a95f9cb565c9ebff.001.2",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.04c71a3c698c50e82c918e28a95f9cb565c9ebff.002.1",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.04c71a3c698c50e82c918e28a95f9cb565c9ebff.003.1",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.04c71a3c698c50e82c918e28a95f9cb565c9ebff.004.1",
+    "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.05e194d212cd8c4d626db73622ffdb155b37ff3c.001.1"
+  ],
+  "model_calls": 0,
+  "zip_downloads": 0,
+  "retries": 0
+}

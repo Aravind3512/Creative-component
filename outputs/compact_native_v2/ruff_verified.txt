@@ -1,0 +1,14 @@
+SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+   --> tests/test_research_pipeline.py:455:5
+    |
+453 |           )
+454 |
+455 | /     with httpx.Client(transport=httpx.MockTransport(handler)) as client:
+456 | |         with pytest.raises(httpx.DecodingError):
+    | |________________________________________________^
+457 |               LocalOllama(ModelConfig(digest="a" * 64), client).generate(
+458 |                   "extract", {}, {}, timeout=2, raw_sink=lambda b: None
+    |
+help: Combine `with` statements
+
+Found 1 error.

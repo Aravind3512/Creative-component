@@ -257,6 +257,23 @@ output. No downloads, hosted charges, deployment, GitLab or Week 6 report change
 Software usability and research readiness are separate gates; overall project closure
 ends the existing automation. This supersedes earlier stage and quota-stop policies.
 
+## October 16, 2026 — Planned research server and GPU target (design draft only)
+
+The user intends to request GPU/server access and cloud access if needed, and asked
+that independent design DraftV2 incorporate this direction. Plan a private research
+server/GPU environment, preferably co-locating app/worker/storage/inference, subject
+to the actual institutional allocation or scheduler. Contact route: client first,
+Dr.Mitra if suitable resources are unavailable. Hardware/VRAM/hours/accounts are not
+yet granted; no provisioned server, deployment or purchased cloud is implied.
+
+Preserve the local Streamlit/SQLite implementation as the baseline. PostgreSQL is
+conditional on a demonstrated shared/multi-host need; model/runtime choice and
+concurrency require a measured development pilot on allocated hardware before freeze.
+Cloud use requires a concrete need, data/access plan and approved bounds. Additional
+compute does not relax source coverage, protected data, independent references or
+semantic gates. Artifact: output/pdf/Creative_Component_Design_Draft_V2.pdf; authoring
+and exact original/new hashes: outputs/design_v2/BUILD_RECEIPT.json.
+
 ## October 17 — Preserve executed driver; lint active draft authoring
 
 Retain the executed lossless_input_v4 driver bytes with one exact-file Ruff E501
@@ -265,3 +282,17 @@ Format the two active draft authoring builders with exact originals retained; pr
 nonimport AST and generated artifacts. No directory-wide lint exclusions or weakened
 application tests. Presentation gets a UI owner with explicit old-path compatibility;
 core/frozen modules remain unmoved pending dependency and source-pin mapping.
+
+## October 17 — Close R1 with pinned-core retention and reproducible baseline
+
+Choose physical UI grouping and complete feature ownership mapping, retaining existing
+core paths. Evidence-bound sibling hashes, model lock root and schema resources make
+a bulk migration unnecessary risk. Future moves require a feature benefit, exact
+impact map and additive source-identity handling. Folder tidiness cannot justify
+rewriting a frozen protocol or saved attempt.
+
+Adopt inspected retained compact/native/reproduction code and draft artifacts into
+the development checkpoint with failures and unfinished status intact. Qualify the
+source baseline using an isolated staged-tree export and existing environment; do not
+call this a fresh wheel install, semantic validation or campaign approval. R1 closure
+unblocks R2 chain/change design, not reserved access or benchmark release.

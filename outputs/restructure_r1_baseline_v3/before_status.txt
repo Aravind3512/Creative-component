@@ -1,0 +1,31 @@
+## main...origin/main
+ M data/research_pipeline/model_config.json
+ M docs/FOLDER_MAP.md
+ M docs/PROJECT_WORKLOG.md
+ M docs/project/DECISIONS.md
+ M docs/project/STATE.md
+ M src/saferev/research_contract.py
+ M src/saferev/research_model.py
+ M src/saferev/research_store.py
+ M src/saferev/research_worker.py
+ M tests/test_development_packet.py
+ M tests/test_pilot_protocol.py
+ M tests/test_proposal_dry_run.py
+ M tests/test_research_pipeline.py
+?? docs/maintenance/MODULE_OWNERSHIP.tsv
+?? output/
+?? outputs/collection_campaign_v8_proposed/
+?? outputs/collection_campaign_v9_proposed/
+?? outputs/compact_native_v2/
+?? outputs/design_v2/
+?? outputs/integrated_delivery_v1/github_checkpoint.json
+?? outputs/integrated_delivery_v1/model_config_scoped_v1.json
+?? outputs/integrated_delivery_v1/mypy_native_initial.txt
+?? outputs/project_summary_20261016/
+?? outputs/restructure_r1_baseline_v3/
+?? outputs/restructure_r1_ui_v2/github_checkpoint.json
+?? src/saferev/campaign_choice.py
+?? src/saferev/frozen_reproduction.py
+?? src/saferev/research_native.py
+?? tests/conftest.py
+?? tests/test_research_native.py

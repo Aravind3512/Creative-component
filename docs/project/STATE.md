@@ -3,8 +3,57 @@
 Project: **Can Language Models Understand What an Update Actually Changes?**
 Package: `saferev` / SafeRev. Updated October 16, 2026 (America/Chicago).
 Existing checkout/main: `/Users/aravindadari/Documents/Codex/2026-09-20/i-a`.
-Base HEAD: `eb07b399dab0a59024b534ddd6a0724d1a61b14c`.
+Verified checkout HEAD at October 16 startup: `b8d967588a24315092cc685a40201286a0d8f2e0`.
 The worklog is the single live tracker; this file is the compact recovery summary.
+
+## Latest release checkpoint — October 17: R1 baseline complete
+
+Current series workflow completed R1 using physical UI grouping plus explicit
+feature ownership/retain-in-place decisions for pinned core modules. This section
+supersedes older R1-in-progress/unstaged-baseline statements below. Module map:
+docs/maintenance/MODULE_OWNERSHIP.tsv; reasons: BOUNDARY_BASELINE_R1.md in that folder.
+All75package modules and64test/support files are mapped; source hashes, assets,
+CLI/import/config paths and original requirements/evidence remain preserved.
+
+Retained compact-native, frozen-reproduction and draft campaign code/config/tests,
+design documents and original failures are now adopted into the reproducible
+development baseline, not promoted to semantic success or campaign approval.
+No runtime implementation was changed in this closing boundary audit. Original
+per-source targets, reserved-access gates and final-runtime prerequisites stay open.
+
+Fresh isolated staged-source export:907tests passed/31.08s; whole Ruff passes with
+the documented exact archived-driver E501 exception; strict Mypy75files passes;
+worker CLI help and candidate-source/resource imports pass. Existing venv reused;
+wheel/new-environment/server qualification remains untested. Tested candidate tree:
+bc8e7fb087a7d19045b8b739155350c1b94254e0; final source/test/resource/config bytes match.
+Evidence: outputs/restructure_r1_baseline_v3/. Historical raw-output whitespace is
+retained separately from maintained-code/doc diff checks.
+
+Next immediate step: R2 source revision-chain design and assessment. Reuse policies
+and structural paths, expose missing/ambiguous ancestry, then bind previous/current
+scoped claims and show changed/preserved/deferred outcomes. Begin with authored
+source-only cases; real development inputs still require safe-view/target admission.
+Do not repeat retained failed model runs or execute unapproved/expired campaigns.
+Further physical moves are feature-driven, not a prerequisite cleanup project.
+
+## Current startup checkpoint — October 16
+
+The user explicitly selected **series work** in this chat. Owner: current project-start
+workflow; workspace/branch: existing checkout above, `main`. Startup scope is recovery
+and next-step identification; no implementation, model run or collection was dispatched.
+Existing modified/untracked code, tests, registry archives and design artifacts are
+preserved; their ownership is not inferred from Git status. The separate hourly
+continuation's saved chat identity and authority are unchanged.
+
+Fresh read-only checks verified Git status/HEAD and read retained evidence. The saved
+GitHub receipt records b8d9675 as pushed/remote-verified; the older not-checkpointed
+paragraph below is superseded, without a fresh remote check here. Compact native work
+already exists in the working tree, superseding the older instruction to implement
+it from scratch. Saved test logs differ by stage (899 final, 903 release, later 904
+reported in the summary); none was rerun at startup or establishes the current tree's
+status. Next gate: establish ownership of the unfinished compact changes, reconcile
+their actual verification against current bytes and retained review failures, then
+resume a bounded development increment under the existing delivery authority.
 
 ## Active authority
 
@@ -141,6 +190,33 @@ settled choices: `docs/project/DECISIONS.md`; single tracker/history:
 `docs/PROJECT_WORKLOG.md`; requirements: `docs/PROJECT_REQUIREMENTS.md`.
 The prior 1,432-line state is preserved byte-for-byte from the base commit in
 `docs/maintenance/STATE_HISTORY_2026-10-16.md`; read only relevant historical sections.
+
+## Dated descriptive inventory — October 16
+
+User-requested project summary: `outputs/project_summary_20261016/SUMMARY.md`, with
+2,396 metadata-only file entries, all72package modules/63test-support files and135
+verified local links. This is a dated report, not a replacement tracker. It distinguishes
+newer uncommitted compact-interface/campaign work from this saved handoff and identifies
+`outputs/integrated_delivery_v1/github_checkpoint.json`'s b8d9675 pushed/remote-verified
+receipt, which supersedes the older not-checkpointed statement above. Newer compact
+logs include proposal success/review timeouts and unchanged catalogs; no model-backed
+end-to-end success is established. Saved904test passes and a latest Ruff error are
+reported as retained evidence, not checks rerun for the summary. No source/code/model/
+collection action was performed by this documentation task; next development authority
+and benchmark gates are unchanged. See the dated worklog entry for scope and limits.
+
+## Design Version 2 — October 16
+
+Independent user-requested draft: `output/pdf/Creative_Component_Design_Draft_V2.pdf`
+(5pages; compact revision, rendered/layout/text checks pass). Editable authoring and verification:
+`outputs/design_v2/`. Original September13 Draft1 PDF preserved unchanged. User plans
+to request GPU and server access, cloud if necessary: V2 describes that future target,
+client first then Dr.Mitra if unavailable, while access/hardware remain unconfirmed.
+This is planning authority, not provisioning/deployment/purchases or automatic model
+changes. Current implementation remains local Streamlit/SQLite; future server model/
+runtime qualification and any database migration have explicit gates. Next design
+step is user/client review and exact resource assumptions; existing research status
+is unchanged. See the dated live-worklog entry for verification and retained limits.
 
 ## R1 checkpoint — October 16: first UI group
 

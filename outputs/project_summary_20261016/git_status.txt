@@ -1,0 +1,29 @@
+ M data/collection_registry_v1/REGISTRY_SNAPSHOT.json
+ M data/research_pipeline/model_config.json
+ M src/saferev/research_contract.py
+ M src/saferev/research_model.py
+ M src/saferev/research_store.py
+ M src/saferev/research_worker.py
+ M tests/test_development_packet.py
+ M tests/test_pilot_protocol.py
+ M tests/test_proposal_dry_run.py
+ M tests/test_research_pipeline.py
+?? data/collection_registry_v1/registry_snapshots/35307d7a0917957a588a468ff2e3c2f9d1734ac962f8aa110f7e1a96af5ed6e3.json
+?? data/collection_registry_v1/registry_snapshots/35307d7a0917957a588a468ff2e3c2f9d1734ac962f8aa110f7e1a96af5ed6e3.jsonl.gz
+?? data/collection_registry_v1/registry_snapshots/468902c92ae928cbdbd4d2fc45880593624007eccedf2d08e48a113b9b2508f0.json
+?? data/collection_registry_v1/registry_snapshots/468902c92ae928cbdbd4d2fc45880593624007eccedf2d08e48a113b9b2508f0.jsonl.gz
+?? data/collection_registry_v1/registry_snapshots/b1d2eaa3fbbaa744aa9313c22294fdc11386171f4e54c1e881b358c1107b61b3.json
+?? data/collection_registry_v1/registry_snapshots/b1d2eaa3fbbaa744aa9313c22294fdc11386171f4e54c1e881b358c1107b61b3.jsonl.gz
+?? data/collection_registry_v1/registry_snapshots/de432172459c5591826c8e46dc7230ee80f0be413daeb8b89cb66694f053f54b.json
+?? data/collection_registry_v1/registry_snapshots/de432172459c5591826c8e46dc7230ee80f0be413daeb8b89cb66694f053f54b.jsonl.gz
+?? outputs/collection_campaign_v8_proposed/
+?? outputs/collection_campaign_v9_proposed/
+?? outputs/compact_native_v2/
+?? outputs/integrated_delivery_v1/github_checkpoint.json
+?? outputs/integrated_delivery_v1/model_config_scoped_v1.json
+?? outputs/integrated_delivery_v1/mypy_native_initial.txt
+?? src/saferev/campaign_choice.py
+?? src/saferev/frozen_reproduction.py
+?? src/saferev/research_native.py
+?? tests/conftest.py
+?? tests/test_research_native.py

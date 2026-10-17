@@ -1,0 +1,1800 @@
+{
+  "modules": [
+    {
+      "path": "src/saferev/__init__.py",
+      "description": "SafeRev Demo-1 package.",
+      "public_symbols": [],
+      "lines": 1
+    },
+    {
+      "path": "src/saferev/agent_annotation_audit.py",
+      "description": "Validate model-produced CAP annotations without treating them as gold labels.",
+      "public_symbols": [
+        "CandidateLink",
+        "AgentEvidence",
+        "AgentAnnotation",
+        "AgentRun",
+        "validate_run",
+        "audit_runs",
+        "main"
+      ],
+      "lines": 219
+    },
+    {
+      "path": "src/saferev/agent_annotation_v2.py",
+      "description": "Versioned shape for agent-only CAP revision annotations.",
+      "public_symbols": [
+        "ClaimTarget",
+        "AgentAnnotationV2"
+      ],
+      "lines": 86
+    },
+    {
+      "path": "src/saferev/agent_annotation_v2_audit.py",
+      "description": "Check v2 lifecycle-only Cancel labels against saved CAP source records.",
+      "public_symbols": [
+        "AgentV2Run",
+        "validate_cancel_run",
+        "audit_cancel_runs",
+        "main"
+      ],
+      "lines": 120
+    },
+    {
+      "path": "src/saferev/agent_annotation_v2_update_audit.py",
+      "description": "Check targeted v2 Update labels against raw CAP records and fixed targets.",
+      "public_symbols": [
+        "UpdateTarget",
+        "UpdateTargetManifest",
+        "validate_update_run",
+        "audit_update_runs",
+        "main"
+      ],
+      "lines": 189
+    },
+    {
+      "path": "src/saferev/annotations.py",
+      "description": "Draft human annotations bound to immutable normalized source snapshots.",
+      "public_symbols": [
+        "AnnotationDraft",
+        "create_annotation"
+      ],
+      "lines": 98
+    },
+    {
+      "path": "src/saferev/authored_geography.py",
+      "description": "Authored geography-identifier observations; no semantic claim operations.",
+      "public_symbols": [
+        "GeographyRoot",
+        "GeographyMapping",
+        "AuthoredGeographyResult",
+        "compare_authored_geography"
+      ],
+      "lines": 196
+    },
+    {
+      "path": "src/saferev/authored_json.py",
+      "description": "Pinned synthetic JSON locators; presence checks only, no real-source loader.",
+      "public_symbols": [
+        "FieldAddress",
+        "JsonLocator",
+        "JsonFixtureSource",
+        "AuthoredJsonManifest",
+        "AuthoredJsonResult",
+        "derive_authored_json"
+      ],
+      "lines": 223
+    },
+    {
+      "path": "src/saferev/authored_metadata.py",
+      "description": "Authored identity/relationship-only metadata differences, with no entailment.",
+      "public_symbols": [
+        "AuthoredMetadataResult",
+        "compare_authored_metadata"
+      ],
+      "lines": 103
+    },
+    {
+      "path": "src/saferev/authored_preserve_all.py",
+      "description": "Authored preserve-all intention only; INACTION is not semantic PRESERVE.",
+      "public_symbols": [
+        "AuthoredInactionResult",
+        "preserve_all_authored"
+      ],
+      "lines": 74
+    },
+    {
+      "path": "src/saferev/authored_structure.py",
+      "description": "Additive synthetic container evidence, bound to the unchanged scalar reader.",
+      "public_symbols": [
+        "AuthoredStructureResult",
+        "derive_authored_structure"
+      ],
+      "lines": 138
+    },
+    {
+      "path": "src/saferev/benchmark.py",
+      "description": "Controlled revision fixtures, offline replay, and an honest preserve-all baseline.",
+      "public_symbols": [
+        "ReplayCase",
+        "ReplayResult",
+        "BaselineScore",
+        "preserve_proposal",
+        "replay_case",
+        "score_baseline",
+        "controlled_cases"
+      ],
+      "lines": 244
+    },
+    {
+      "path": "src/saferev/bounded_http.py",
+      "description": "Output-capped content decoding for current HTTP boundaries; no network on import.",
+      "public_symbols": [
+        "DecodedLimitError",
+        "decode_chunks",
+        "response_chunks",
+        "read_response"
+      ],
+      "lines": 93
+    },
+    {
+      "path": "src/saferev/campaign_choice.py",
+      "description": "Validate a finite campaign and durably reserve its one-of-many body slot.",
+      "public_symbols": [
+        "read_pin",
+        "mapping",
+        "sequence",
+        "validate_campaign",
+        "reserve_body_slot"
+      ],
+      "lines": 146
+    },
+    {
+      "path": "src/saferev/cap.py",
+      "description": "Bounded, immutable NWS CAP 1.2 ingestion.",
+      "public_symbols": [
+        "CapIngestError",
+        "parse_cap_xml",
+        "save_raw_cap",
+        "fetch_live_cap"
+      ],
+      "lines": 221
+    },
+    {
+      "path": "src/saferev/cap_carrier.py",
+      "description": "Receipt-bound CAP carrier inspection; no requests, claims or eligibility decision.",
+      "public_symbols": [
+        "CarrierModel",
+        "EmbeddedCap",
+        "CarrierIssue",
+        "CarrierInspection",
+        "inspect_cap_carrier"
+      ],
+      "lines": 177
+    },
+    {
+      "path": "src/saferev/cap_policy.py",
+      "description": "Additive offline CAP decoding/strict-reference checkpoint for Step 2.3.",
+      "public_symbols": [
+        "PolicyModel",
+        "CapCaptureContext",
+        "CapSource",
+        "XmlNode",
+        "CapTime",
+        "CapInfo",
+        "CapRecord",
+        "CapDecode",
+        "CapReferenceCandidate",
+        "CapAncestry",
+        "CapInspection",
+        "decode_cap",
+        "inspect_cap",
+        "build_legacy_cap_report",
+        "main"
+      ],
+      "lines": 579
+    },
+    {
+      "path": "src/saferev/cap_validation.py",
+      "description": "Conservative CAP field checks beside the immutable structural decoder.",
+      "public_symbols": [
+        "FieldIssue",
+        "CapFieldValidation",
+        "validate_cap_fields"
+      ],
+      "lines": 315
+    },
+    {
+      "path": "src/saferev/capture_binding.py",
+      "description": "Read-only capture receipt binding, separate from frozen capture and source policy.",
+      "public_symbols": [
+        "CaptureReceipt",
+        "ReceiptBinding",
+        "bind_capture"
+      ],
+      "lines": 177
+    },
+    {
+      "path": "src/saferev/capture_guard.py",
+      "description": "One bounded four-source cycle with durable pre-decoding transport evidence.",
+      "public_symbols": [
+        "GuardCard",
+        "guarded_capture",
+        "main"
+      ],
+      "lines": 372
+    },
+    {
+      "path": "src/saferev/capture_worker.py",
+      "description": "Bounded capture-only worker; immutable content and durable attempt receipts.",
+      "public_symbols": [
+        "FeedConfig",
+        "CaptureConfig",
+        "CaptureWorker",
+        "main"
+      ],
+      "lines": 341
+    },
+    {
+      "path": "src/saferev/chains.py",
+      "description": "Conservative, bounded linking of source messages by explicit references.",
+      "public_symbols": [
+        "ReferenceLink",
+        "ChainInspection",
+        "inspect_references",
+        "controlled_messages"
+      ],
+      "lines": 194
+    },
+    {
+      "path": "src/saferev/checkpoint_registry.py",
+      "description": "Registry boundary that persists exact bytes after each public write operation.",
+      "public_symbols": [
+        "CheckpointRegistry"
+      ],
+      "lines": 60
+    },
+    {
+      "path": "src/saferev/claim_contract.py",
+      "description": "Additive scoped-claim v1 contracts and read-only structural diagnostics.",
+      "public_symbols": [
+        "ContractModel",
+        "SourceIdentity",
+        "SourceReference",
+        "reference_matches",
+        "ScopeIdentifier",
+        "Geography",
+        "AffectedScope",
+        "TimeBound",
+        "ValidityPeriod",
+        "FieldQuotation",
+        "ScopedClaim",
+        "SourceContext",
+        "Support",
+        "ClaimOperation",
+        "NoChangeEvidence",
+        "LifecycleAssessment",
+        "ClaimAssessment",
+        "claim_content",
+        "CatalogDiagnostic",
+        "inspect_candidate",
+        "SourceField",
+        "SourceDocument",
+        "AssessmentInspection",
+        "inspect_assessment",
+        "CompatibilityRow",
+        "compatibility_matrix",
+        "LegacyInspection",
+        "inspect_legacy_claim"
+      ],
+      "lines": 777
+    },
+    {
+      "path": "src/saferev/corpus_audit.py",
+      "description": "Read-only audit of saved CAP XML and candidate reference links.",
+      "public_symbols": [
+        "audit_saved_cap",
+        "main"
+      ],
+      "lines": 114
+    },
+    {
+      "path": "src/saferev/decision_replay.py",
+      "description": "Compare preserve-all behavior with saved silver decisions, without scoring accuracy.",
+      "public_symbols": [
+        "ReplayPair",
+        "build_decision_replay",
+        "build_saved_report",
+        "main"
+      ],
+      "lines": 312
+    },
+    {
+      "path": "src/saferev/development_packet.py",
+      "description": "Build source-only development inputs; never load annotation decisions or execute edits.",
+      "public_symbols": [
+        "source_fields",
+        "build_saved_packet",
+        "main"
+      ],
+      "lines": 163
+    },
+    {
+      "path": "src/saferev/eval_split.py",
+      "description": "Freeze a conservative, source-manifest-bound CAP candidate split.",
+      "public_symbols": [
+        "build_eval_split",
+        "main"
+      ],
+      "lines": 182
+    },
+    {
+      "path": "src/saferev/fresh_intake.py",
+      "description": "Logged receipt-bound structural metadata, separate from reservation/semantics.",
+      "public_symbols": [
+        "IntakeIssue",
+        "StructuralIntake",
+        "inspect_fresh_capture"
+      ],
+      "lines": 359
+    },
+    {
+      "path": "src/saferev/frozen_reproduction.py",
+      "description": "Replay original pinned pilot inputs separately from a growing runtime corpus.",
+      "public_symbols": [
+        "prepare_frozen_workspace",
+        "main"
+      ],
+      "lines": 77
+    },
+    {
+      "path": "src/saferev/group_registry.py",
+      "description": "Exact frozen v1 assignment and append-only conservative exposure registry.",
+      "public_symbols": [
+        "Model",
+        "VersionFields",
+        "encode_version",
+        "component_bytes",
+        "split_for_key",
+        "VersionRecord",
+        "LinkEvidence",
+        "Assignment",
+        "Component",
+        "RegistryCommit",
+        "Access",
+        "Event",
+        "ContextResolution",
+        "GroupRegistry"
+      ],
+      "lines": 603
+    },
+    {
+      "path": "src/saferev/gtfs_policy.py",
+      "description": "Source-aware GTFS service-alert snapshots and conservative adjacent candidates.",
+      "public_symbols": [
+        "Model",
+        "StaticScope",
+        "GtfsContext",
+        "GtfsSource",
+        "GtfsEntity",
+        "GtfsSnapshot",
+        "GtfsCandidate",
+        "GtfsInspection",
+        "decode_gtfs",
+        "inspect_gtfs"
+      ],
+      "lines": 453
+    },
+    {
+      "path": "src/saferev/http.py",
+      "description": "Small bounded HTTP boundary shared by source adapters.",
+      "public_symbols": [
+        "read_response"
+      ],
+      "lines": 33
+    },
+    {
+      "path": "src/saferev/ipaws_context.py",
+      "description": "Explicit conditional IPAWS field checks; unknown dissemination stays unknown.",
+      "public_symbols": [
+        "IpawsUseContext",
+        "IpawsContextCheck",
+        "check_ipaws_context"
+      ],
+      "lines": 140
+    },
+    {
+      "path": "src/saferev/mechanical_groups.py",
+      "description": "Preregistered metadata-only grouping and complete exposed-raw bootstrap.",
+      "public_symbols": [
+        "MetadataNode",
+        "token",
+        "screen_links",
+        "build_legacy_nodes"
+      ],
+      "lines": 410
+    },
+    {
+      "path": "src/saferev/membership.py",
+      "description": "Closed-cohort policy/exposure transaction with pinned inputs and retained receipts.",
+      "public_symbols": [
+        "MembershipCard",
+        "ingest_closed_cohort"
+      ],
+      "lines": 394
+    },
+    {
+      "path": "src/saferev/metadata_index.py",
+      "description": "Pinned complete metadata-index screening; no decoding or automatic assignment.",
+      "public_symbols": [
+        "load_registered_index",
+        "screen_registered_intake"
+      ],
+      "lines": 84
+    },
+    {
+      "path": "src/saferev/nws_attachment.py",
+      "description": "Read-only NWS body metadata assessment; retained index stubs are never replaced.",
+      "public_symbols": [
+        "AdvertisementAttachment",
+        "NwsAttachmentAssessment",
+        "assess_nws_attachment"
+      ],
+      "lines": 255
+    },
+    {
+      "path": "src/saferev/nws_body.py",
+      "description": "Bounded advertised NWS CAP-body plans and capture receipts; no semantic access.",
+      "public_symbols": [
+        "Model",
+        "IndexPin",
+        "UrlEntry",
+        "NwsBodyCard",
+        "validate_body_url",
+        "select_urls",
+        "prepare_card",
+        "decode_transport",
+        "capture_bodies"
+      ],
+      "lines": 579
+    },
+    {
+      "path": "src/saferev/nws_body_binding.py",
+      "description": "Read-only binding of sealed NWS body receipts; no policy/assignment/semantic delivery.",
+      "public_symbols": [
+        "BodyPending",
+        "BodyReceipt",
+        "BodyBinding",
+        "bind_nws_body"
+      ],
+      "lines": 373
+    },
+    {
+      "path": "src/saferev/nws_cohort.py",
+      "description": "Closed NWS cohort conservative import; no readiness promotion or new assignment.",
+      "public_symbols": [
+        "NwsCohortCard",
+        "ingest_nws_cohort"
+      ],
+      "lines": 269
+    },
+    {
+      "path": "src/saferev/nws_cohort_audit.py",
+      "description": "Read-only verification of a completed conservative NWS import, never recovery.",
+      "public_symbols": [
+        "NwsImportAudit",
+        "audit_nws_import"
+      ],
+      "lines": 243
+    },
+    {
+      "path": "src/saferev/ollama_client.py",
+      "description": "Minimal synchronous client for schema-constrained Ollama revisions.",
+      "public_symbols": [
+        "OllamaClientError",
+        "source_context",
+        "evidence_options",
+        "analyze_alert",
+        "available_models",
+        "generate_revision"
+      ],
+      "lines": 249
+    },
+    {
+      "path": "src/saferev/pilot_protocol.py",
+      "description": "Preflight frozen pilot inputs and render a source-only task; never run a model.",
+      "public_symbols": [
+        "prepare_protocol",
+        "check_protocol",
+        "main"
+      ],
+      "lines": 222
+    },
+    {
+      "path": "src/saferev/pipeline_ui.py",
+      "description": "Inspect and control bounded local research jobs from Streamlit.",
+      "public_symbols": [
+        "research_directory",
+        "launch_worker",
+        "render_pipeline"
+      ],
+      "lines": 152
+    },
+    {
+      "path": "src/saferev/policy_inventory.py",
+      "description": "Cross-source local-pair policy gate; no quota, split, label or claim execution.",
+      "public_symbols": [
+        "PairPolicy",
+        "PolicyInventory",
+        "build_policy_inventory"
+      ],
+      "lines": 191
+    },
+    {
+      "path": "src/saferev/proposal_adapter.py",
+      "description": "Explicit-value adapter v1 for controlled fixtures, not real CAP claim extraction.",
+      "public_symbols": [
+        "FixtureMessage",
+        "FixtureSourcePair",
+        "ExplicitReplacement",
+        "ExplicitValueProposal",
+        "FixtureAdapterResult",
+        "apply_fixture_proposal"
+      ],
+      "lines": 237
+    },
+    {
+      "path": "src/saferev/proposal_dry_run.py",
+      "description": "Read-only structural checks for supplied proposals on the five-target pilot.",
+      "public_symbols": [
+        "FieldCitation",
+        "HeadlineProposal",
+        "ProposalBatch",
+        "packet_digest",
+        "check_saved_proposals",
+        "main"
+      ],
+      "lines": 150
+    },
+    {
+      "path": "src/saferev/recovery_audit.py",
+      "description": "Check saved NWS feed envelopes for exact missing CAP predecessors.",
+      "public_symbols": [
+        "build_recovery_audit",
+        "main"
+      ],
+      "lines": 184
+    },
+    {
+      "path": "src/saferev/registry_snapshot.py",
+      "description": "Lossless GitHub storage for a large append-only ledger; active path stays local.",
+      "public_symbols": [
+        "RegistrySnapshot",
+        "guard_registry_snapshot",
+        "create_registry_snapshot",
+        "restore_registry_snapshot",
+        "main"
+      ],
+      "lines": 235
+    },
+    {
+      "path": "src/saferev/research_admission.py",
+      "description": "Fail-closed registered development delivery; never open protected aggregate bytes.",
+      "public_symbols": [
+        "admitted_documents",
+        "verify_development_packet",
+        "development_packet"
+      ],
+      "lines": 166
+    },
+    {
+      "path": "src/saferev/research_contract.py",
+      "description": "Development pipeline contracts; model judgments never grant execution authority.",
+      "public_symbols": [
+        "implementation_pin",
+        "canonical",
+        "digest",
+        "catalog_hash",
+        "validate_catalog",
+        "DevelopmentProof",
+        "ResearchPacket",
+        "ExtractedCatalog",
+        "SemanticReview",
+        "ResearchPermit",
+        "validate_quotes",
+        "validate_extraction",
+        "guarded_replay"
+      ],
+      "lines": 260
+    },
+    {
+      "path": "src/saferev/research_demo.py",
+      "description": "Four clearly authored source fixtures and a source-derived deterministic walkthrough.",
+      "public_symbols": [
+        "fixture_packet",
+        "make_permit",
+        "AuthoredGateway",
+        "main"
+      ],
+      "lines": 294
+    },
+    {
+      "path": "src/saferev/research_model.py",
+      "description": "Bounded provider-neutral inference, with durable raw bytes before parsing.",
+      "public_symbols": [
+        "ModelConfig",
+        "ModelGateway",
+        "parse_json",
+        "LocalOllama"
+      ],
+      "lines": 232
+    },
+    {
+      "path": "src/saferev/research_native.py",
+      "description": "Compact model-native decisions with explicit host-side scoped provenance binding.",
+      "public_symbols": [
+        "NativeOperation",
+        "NativeAssessment",
+        "NativeReview",
+        "declared_extraction",
+        "bind_assessment",
+        "bind_review",
+        "compact_sources",
+        "expand_sources"
+      ],
+      "lines": 258
+    },
+    {
+      "path": "src/saferev/research_store.py",
+      "description": "SQLite job/attempt/state ledger for the isolated local research workflow.",
+      "public_symbols": [
+        "Job",
+        "ResearchStore"
+      ],
+      "lines": 411
+    },
+    {
+      "path": "src/saferev/research_ui.py",
+      "description": "Streamlit views for bounded, offline revision research.",
+      "public_symbols": [
+        "render_research"
+      ],
+      "lines": 414
+    },
+    {
+      "path": "src/saferev/research_worker.py",
+      "description": "Bounded, restartable foreground research worker; no installed service or feed loop.",
+      "public_symbols": [
+        "InferenceFailure",
+        "metadata_differences",
+        "process_job",
+        "run_worker",
+        "main"
+      ],
+      "lines": 420
+    },
+    {
+      "path": "src/saferev/schemas.py",
+      "description": "Typed boundary models for SafeRev Demo-1.",
+      "public_symbols": [
+        "StrictModel",
+        "Decision",
+        "Operation",
+        "RawMessage",
+        "NormalizedMessage",
+        "EvidenceFinding",
+        "AlertAnalysis",
+        "AnalysisRecord",
+        "Claim",
+        "RevisionOperation",
+        "RevisionProposal"
+      ],
+      "lines": 154
+    },
+    {
+      "path": "src/saferev/scoped_packet.py",
+      "description": "Offline authored input packets; no extraction, inference, delivery or execution.",
+      "public_symbols": [
+        "AuthoredScopedPacket",
+        "FrozenAuthoredPacket",
+        "freeze_authored_packet",
+        "read_authored_packet"
+      ],
+      "lines": 171
+    },
+    {
+      "path": "src/saferev/sealed_membership.py",
+      "description": "Versioned terminal-batch sealing, separate from a capture authorization horizon.",
+      "public_symbols": [
+        "SealedBatch",
+        "sha",
+        "inventory",
+        "seal_capture_batch",
+        "verify_sealed_batch"
+      ],
+      "lines": 126
+    },
+    {
+      "path": "src/saferev/sequence_paths.py",
+      "description": "Frozen protocol \u00a72 path selection, not real-source eligibility verification.",
+      "public_symbols": [
+        "SuccessorEdge",
+        "StructuralSequence",
+        "select_structural_sequences"
+      ],
+      "lines": 150
+    },
+    {
+      "path": "src/saferev/source_acceptance.py",
+      "description": "Recomputed receipt-bound source-policy decisions; membership remains separate.",
+      "public_symbols": [
+        "RecordAcceptance",
+        "SourceAcceptance",
+        "assess_capture_policy"
+      ],
+      "lines": 236
+    },
+    {
+      "path": "src/saferev/source_manifest.py",
+      "description": "Saved-CAP reference completeness and conservative evaluation review groups.",
+      "public_symbols": [
+        "build_source_manifest",
+        "main"
+      ],
+      "lines": 205
+    },
+    {
+      "path": "src/saferev/source_schema.py",
+      "description": "Pinned offline CAP XSD and WZDx 4.0 JSON Schema checks.",
+      "public_symbols": [
+        "SchemaAsset",
+        "AssetManifest",
+        "SchemaIssue",
+        "SchemaResult",
+        "validate_cap_schema",
+        "validate_wzdx_schema"
+      ],
+      "lines": 153
+    },
+    {
+      "path": "src/saferev/sources.py",
+      "description": "Public alert feeds normalized into one inspectable message format.",
+      "public_symbols": [
+        "SourceSpec",
+        "SourceError",
+        "SourceBatch",
+        "validate_feed_url",
+        "save_payload",
+        "fetch_source"
+      ],
+      "lines": 267
+    },
+    {
+      "path": "src/saferev/state.py",
+      "description": "Deterministic, all-or-nothing claim state transitions.",
+      "public_symbols": [
+        "seeded_state",
+        "apply_revision",
+        "deterministic_fallback"
+      ],
+      "lines": 160
+    },
+    {
+      "path": "src/saferev/static_acceptance.py",
+      "description": "Pinned static acquisition and explicit fresh GTFS version acceptance; no network.",
+      "public_symbols": [
+        "Model",
+        "FilePin",
+        "StaticAcceptanceCard",
+        "StaticAcceptance",
+        "assess_static_context"
+      ],
+      "lines": 254
+    },
+    {
+      "path": "src/saferev/static_context.py",
+      "description": "One explicitly approved bounded static-context acquisition; no realtime worker.",
+      "public_symbols": [
+        "Window",
+        "Bounds",
+        "StaticCard",
+        "acquire_static_context"
+      ],
+      "lines": 356
+    },
+    {
+      "path": "src/saferev/storage.py",
+      "description": "Small sqlite3 persistence boundary for successful Demo-1 revisions.",
+      "public_symbols": [
+        "message_fingerprint",
+        "save_analysis",
+        "recent_analyses",
+        "StorageError",
+        "initialize_database",
+        "save_demo_run"
+      ],
+      "lines": 147
+    },
+    {
+      "path": "src/saferev/transit.py",
+      "description": "Decode GTFS-Realtime service alerts, retaining routes, stops and time windows.",
+      "public_symbols": [
+        "parse_transit"
+      ],
+      "lines": 101
+    },
+    {
+      "path": "src/saferev/wzdx_policy.py",
+      "description": "Version-specific WZDx 4.0 raw-envelope recovery and event-clock diagnostics.",
+      "public_symbols": [
+        "Model",
+        "WzdxContext",
+        "WzdxSource",
+        "WzdxFeature",
+        "WzdxSnapshot",
+        "WzdxCandidate",
+        "WzdxInspection",
+        "decode_wzdx",
+        "inspect_wzdx"
+      ],
+      "lines": 538
+    }
+  ],
+  "tests": [
+    {
+      "path": "tests/conftest.py",
+      "description": "Frozen pilot tests explicitly replay their original manifest, never the live corpus.",
+      "test_functions": []
+    },
+    {
+      "path": "tests/test_agent_annotation_audit.py",
+      "description": "Model labels remain auditable without being promoted to ground truth.",
+      "test_functions": [
+        "test_audit_reports_missing_direct_parent_and_model_disagreement",
+        "test_quote_must_appear_in_declared_field",
+        "test_candidate_cannot_be_omitted_or_duplicated",
+        "test_audited_reference_must_be_declared_by_child"
+      ]
+    },
+    {
+      "path": "tests/test_agent_annotation_v2.py",
+      "description": "The frozen silver-label shape keeps lifecycle and claim decisions distinct.",
+      "test_functions": [
+        "test_header_only_cancel_records_lifecycle_without_all_clear",
+        "test_claim_decision_requires_target",
+        "test_lifecycle_only_record_cannot_claim_semantic_evidence",
+        "test_unknown_current_condition_is_deferred_separately_from_cancellation",
+        "test_preserve_needs_positive_basis_and_source_evidence",
+        "test_missing_predecessor_blocks_apply"
+      ]
+    },
+    {
+      "path": "tests/test_agent_annotation_v2_audit.py",
+      "description": "A v2 Cancel label must match the raw CAP relationship it describes.",
+      "test_functions": [
+        "test_lifecycle_only_cancel_pass_is_audited_without_semantic_gold",
+        "test_cancel_with_body_cannot_be_silently_treated_as_header_only",
+        "test_forged_parent_tuple_is_rejected",
+        "test_every_cancel_candidate_must_appear_once"
+      ]
+    },
+    {
+      "path": "tests/test_agent_annotation_v2_update_audit.py",
+      "description": "Targeted Update labels need exact linkage, context, and paired source evidence.",
+      "test_functions": [
+        "test_complete_pair_with_exact_quotes_passes",
+        "test_missing_direct_parent_forces_defer",
+        "test_quote_from_wrong_field_or_record_is_rejected",
+        "test_fixed_target_cannot_change_between_annotators"
+      ]
+    },
+    {
+      "path": "tests/test_analysis.py",
+      "description": "Ensure model output is bound to evidence and durable source snapshots.",
+      "test_functions": [
+        "test_model_reads_selected_alert_and_returns_exact_evidence",
+        "test_header_only_cancel_cannot_be_sent_for_llm_analysis",
+        "test_invalid_evidence_rejects_entire_analysis",
+        "test_truncated_generation_is_rejected_even_if_json_valid",
+        "test_saved_result_includes_original_source_and_unique_id",
+        "test_persistence_failure_is_wrapped"
+      ]
+    },
+    {
+      "path": "tests/test_annotations.py",
+      "description": "",
+      "test_functions": [
+        "test_annotation_pins_snapshots_and_serializes_as_draft",
+        "test_annotation_snapshots_do_not_follow_later_source_mutation",
+        "test_metadata_is_not_accepted_as_evidence",
+        "test_rejects_mismatched_fingerprint_or_invalid_vocabulary",
+        "test_evidence_must_be_exact_and_come_from_update_text",
+        "test_cancellation_draft_accepts_exact_declared_reference"
+      ]
+    },
+    {
+      "path": "tests/test_app.py",
+      "description": "UI integration checks for selection isolation and recoverable failures.",
+      "test_functions": [
+        "test_ui_removes_seed_scenario_and_isolates_selected_analysis",
+        "test_failed_persistence_does_not_publish_analysis",
+        "test_refresh_failure_keeps_previous_snapshot",
+        "test_header_only_cancel_is_visible_but_cannot_be_analyzed"
+      ]
+    },
+    {
+      "path": "tests/test_authored_geography.py",
+      "description": "Authored machine-selector metadata, not reference claims or semantic proof.",
+      "test_functions": [
+        "test_identifier_order_is_lossless_without_semantic_operations",
+        "test_namespaces_are_not_aliased_and_all_parents_are_retained",
+        "test_unmapped_unknown_and_description_only_do_not_become_global",
+        "test_cancel_metadata_is_not_an_all_clear",
+        "test_mapping_dependency_pin_drift_is_rejected",
+        "test_external_mapping_pin_duplicates_roots_and_unchecked_extras_fail",
+        "test_description_changes_do_not_drive_machine_identifier_observation",
+        "test_invalid_selector_shape_stays_unmapped",
+        "test_duplicate_mapping_keys_and_oversized_mapping_are_rejected"
+      ]
+    },
+    {
+      "path": "tests/test_authored_json.py",
+      "description": "Synthetic presence/provenance boundaries, never semantic evaluation.",
+      "test_functions": [
+        "test_exact_fixture_presence_is_not_semantics_or_execution",
+        "test_external_pins_reject_drift",
+        "test_raw_failure_is_retained_as_failure_without_repair",
+        "test_changed_raw_or_packet_bytes_rejected",
+        "test_locator_and_source_ambiguity_rejected",
+        "test_manifest_duplicate_keys_and_unchecked_nested_extras_rejected",
+        "test_input_bounds_fail_before_parsing",
+        "test_scalar_types_do_not_coerce",
+        "test_duplicate_normalized_binding_and_missing_source_rejected",
+        "test_node_and_depth_bounds",
+        "test_escaped_text_presence_retains_original_raw_bytes",
+        "test_result_expansion_is_bounded_even_with_small_raw_input"
+      ]
+    },
+    {
+      "path": "tests/test_authored_metadata.py",
+      "description": "Only authored fixture metadata; no real source, labels, models or replay.",
+      "test_functions": [
+        "test_typed_identity_differences_are_not_semantic_operations",
+        "test_natural_language_changes_do_not_change_metadata_judgment",
+        "test_header_only_cancel_never_becomes_retraction_or_all_clear",
+        "test_missing_source_is_not_a_zero_change_observation",
+        "test_all_declared_available_parents_retained_without_picking_one",
+        "test_new_alert_does_not_invent_predecessor_or_claim_addition",
+        "test_each_external_pin_is_required"
+      ]
+    },
+    {
+      "path": "tests/test_authored_preserve_all.py",
+      "description": "Synthetic prior-state intentions; no sources, models, reference labels or replay.",
+      "test_functions": [
+        "test_preserve_all_is_inaction_without_semantic_or_applied_success",
+        "test_full_scoped_prior_state_and_uncertainty_preserved",
+        "test_input_unchanged_and_result_deterministic",
+        "test_all_external_pins_checked",
+        "test_modified_input_not_silently_repaired",
+        "test_boundary_cases_do_not_become_semantic_preserve_or_retraction"
+      ]
+    },
+    {
+      "path": "tests/test_authored_structure.py",
+      "description": "Authored container evidence only; no semantic selector mapping.",
+      "test_functions": [
+        "test_explicit_empty_and_absent_are_distinct_without_semantic_judgment",
+        "test_all_external_pins_reject_drift",
+        "test_raw_tampering_duplicate_keys_and_omitted_source_fail",
+        "test_prior_scalar_receipt_reproduces_exactly_and_result_is_immutable",
+        "test_container_types_and_typed_paths_remain_distinct",
+        "test_many_empty_containers_cannot_expand_receipts_without_bound",
+        "test_mutable_input_cannot_change_between_bound_passes",
+        "test_existing_node_depth_and_input_caps_remain_enforced"
+      ]
+    },
+    {
+      "path": "tests/test_benchmark.py",
+      "description": "Offline scoring tests check outcomes, not model or real-world performance.",
+      "test_functions": [
+        "test_example_replay_preserves_other_claim_and_does_not_mutate_fixture",
+        "test_each_controlled_example_matches_declared_state",
+        "test_invalid_evidence_rejects_without_partial_state",
+        "test_exact_quote_can_still_support_wrong_semantic_proposal",
+        "test_preserve_all_does_not_get_credit_for_required_deferral",
+        "test_baseline_has_transparent_denominators_and_no_fake_zero_rate",
+        "test_empty_or_duplicate_case_set_is_not_misleading"
+      ]
+    },
+    {
+      "path": "tests/test_bounded_http.py",
+      "description": "Compression boundary regressions: authored bytes and mock HTTP only.",
+      "test_functions": [
+        "test_encoding_boundary_checks_across_chunks_and_at_exact_limit",
+        "test_decoder_allocation_is_capped_before_httpx_can_expand",
+        "test_unknown_or_chained_encodings_are_explicit_failures",
+        "test_shared_http_rejects_gzip_trailer_loss_but_accepts_complete_representation"
+      ]
+    },
+    {
+      "path": "tests/test_cap.py",
+      "description": "Tests for offline CAP normalization and bounded NWS ingestion.",
+      "test_functions": [
+        "test_header_only_cancel_preserves_reference_without_inventing_alert_text",
+        "test_header_only_non_cancel_still_requires_info_block",
+        "test_cap_fixture_normalizes_required_fields_without_mutation",
+        "test_invalid_cap_fails_closed",
+        "test_raw_cap_storage_is_content_addressed_and_immutable",
+        "test_fetch_live_cap_uses_index_then_preserves_exact_xml",
+        "test_fetch_rejects_invalid_state_without_request"
+      ]
+    },
+    {
+      "path": "tests/test_cap_carrier.py",
+      "description": "Carrier provenance and failure retention through the frozen worker, offline only.",
+      "test_functions": [
+        "test_parent_and_derived_hashes_and_issuer_are_distinct",
+        "test_bad_row_does_not_erase_next_row",
+        "test_invalid_envelope_retains_bound_raw",
+        "test_invalid_xml_is_retained_alongside_valid_xml",
+        "test_json_escapes_preserve_derived_unicode_and_newlines",
+        "test_surrogate_transform_failure_is_retained",
+        "test_identical_archive_rows_keep_each_provenance",
+        "test_nws_feature_is_not_a_cap_body",
+        "test_other_sources_cannot_be_relabelled_cap",
+        "test_failed_or_truncated_envelope_is_not_extracted",
+        "test_row_bound_preserves_envelope",
+        "test_encoding_conflict_keeps_derivative_without_repair",
+        "test_oversize_cap_preserves_parent_without_parsing",
+        "test_unknown_nws_shape_does_not_gain_body_context"
+      ]
+    },
+    {
+      "path": "tests/test_cap_policy.py",
+      "description": "Negative and preservation checks for the additive CAP structural checkpoint.",
+      "test_functions": [
+        "test_all_languages_areas_geometry_and_extensions_retained",
+        "test_defaults_distinguish_missing_and_explicit_blank_time",
+        "test_absent_effective_defaults_to_sent_without_inventing_onset_expiry",
+        "test_malformed_reference_never_falls_back_to_identifier",
+        "test_utc_normalized_reference_matches_preserving_original_clock_spelling",
+        "test_namespace_does_not_cross_streams_or_families",
+        "test_conflicting_identity_alternatives_cannot_select_parent_or_child",
+        "test_self_tied_and_future_references_rejected",
+        "test_multiple_parents_and_missing_older_ancestry_are_distinct",
+        "test_header_only_cancel_does_not_retract_claims_or_invent_all_clear",
+        "test_duplicate_captures_retain_receipts_without_last_write_provenance",
+        "test_nonconformant_times_retained_without_eligible_identity",
+        "test_entity_declarations_fail_before_expansion",
+        "test_failed_duplicate_singleton_retains_nodes_and_hash",
+        "test_unchecked_context_or_data_hash_change_fails_explicitly",
+        "test_record_roundtrip_does_not_enable_execution",
+        "test_mutual_declared_cycle_cannot_be_repaired_by_dropping_future_edge",
+        "test_resource_failure_retains_input_identity",
+        "test_bodyless_update_and_nonpublic_context_are_explicit_gaps",
+        "test_profile_code_is_retained_without_asserting_ipaws_conformance",
+        "test_unsupported_xml_encoding_is_a_retained_failure_not_batch_abort"
+      ]
+    },
+    {
+      "path": "tests/test_cap_validation.py",
+      "description": "CAP field/profile diagnostics retain evidence and avoid conformance claims.",
+      "test_functions": [
+        "test_retention_and_explicit_limits",
+        "test_enum_and_scalar_failure",
+        "test_required_body_field_and_order",
+        "test_distribution_conditions",
+        "test_polygon_geometry_failure",
+        "test_circle_geometry_failure",
+        "test_altitude_conditions",
+        "test_time_unknown_and_reversed_validity",
+        "test_declared_profile_checks_do_not_certify_conditional_context",
+        "test_profile_blocks_with_distinct_codes_are_retained",
+        "test_public_test_and_header_cancel_remain_unassessed",
+        "test_unknown_extension_duplicate_and_mixed_text"
+      ]
+    },
+    {
+      "path": "tests/test_capture_binding.py",
+      "description": "Offline receipt binding checks, using the unchanged worker and mock transport.",
+      "test_functions": [
+        "test_worker_receipt_binding_is_read_only",
+        "test_corrupt_receipt_retained_with_failure",
+        "test_partial_and_failed_capture_keeps_body_but_is_unusable",
+        "test_content_substitution",
+        "test_external_path_is_not_read",
+        "test_missing_store_not_created",
+        "test_configuration_pin_and_missing_attempt",
+        "test_active_capture_lock_is_respected",
+        "test_card_charge_bound"
+      ]
+    },
+    {
+      "path": "tests/test_capture_guard.py",
+      "description": "Durable partials and bounds around the unchanged capture worker.",
+      "test_functions": [
+        "test_single_cycle_binds_transport_and_worker_attempts_without_decoding",
+        "test_transport_failure_keeps_partial_and_failed_worker_receipt",
+        "test_interrupt_keeps_partial_and_marks_pending_attempt_interrupted",
+        "test_transport_byte_exhaustion_stops_further_dispatch",
+        "test_wall_deadline_preserves_partial_and_stops_dispatch",
+        "test_existing_store_and_bad_pin_cannot_repeat_requests",
+        "test_gzip_capture_checks_trailer_and_preserves_original_transport",
+        "test_decoder_pin_mismatch_cannot_dispatch",
+        "test_decode_failure_cannot_reuse_buffered_output_budget"
+      ]
+    },
+    {
+      "path": "tests/test_capture_worker.py",
+      "description": "Capture-only worker boundary tests use controlled HTTP transports and temp stores.",
+      "test_functions": [
+        "test_duplicate_content_keeps_each_capture_and_restart_schedule",
+        "test_oversize_retains_bounded_partial_and_error",
+        "test_http_error_body_status_and_backoff_survive_restart",
+        "test_resource_limit_survives_restart",
+        "test_interrupted_attempt_keeps_reserved_charge",
+        "test_window_blocks_network",
+        "test_disabled_card_blocks_network",
+        "test_changed_config_or_binding_fails",
+        "test_concurrent_cycle_is_rejected",
+        "test_unchecked_config_and_credentials_rejected",
+        "test_store_cannot_put_new_objects_into_legacy_raw",
+        "test_symlinked_store_child_cannot_retarget_database",
+        "test_timeout_is_durable_and_headers_are_retained",
+        "test_window_expiry_between_feeds_prevents_late_request",
+        "test_raw_save_failure_preserves_pending_attempt_for_recovery",
+        "test_transport_failure_keeps_conservative_budget_charge",
+        "test_redirect_is_not_followed",
+        "test_unbound_existing_database_is_not_adopted",
+        "test_request_count_limit_survives_restart"
+      ]
+    },
+    {
+      "path": "tests/test_chains.py",
+      "description": "",
+      "test_functions": [
+        "test_resolves_cap_tuple_and_deduplicates_identical_snapshot",
+        "test_cap_tuple_does_not_cross_source_and_fingerprint_ignores_raw_path",
+        "test_bare_ids_are_source_scoped_and_missing_reference_is_reported",
+        "test_conflicting_same_source_identifier_is_ambiguous",
+        "test_rejects_non_chronological_and_self_references",
+        "test_controlled_batch_has_resolved_and_missing_cap_references",
+        "test_message_batch_is_bounded"
+      ]
+    },
+    {
+      "path": "tests/test_checkpoint_registry.py",
+      "description": "Every public registry write, including denied access, has an exact snapshot.",
+      "test_functions": [
+        "test_registry_commit_and_denied_access_are_both_snapshotted"
+      ]
+    },
+    {
+      "path": "tests/test_claim_contract.py",
+      "description": "Authored synthetic contract examples, not real-source extraction or silver labels.",
+      "test_functions": [
+        "test_operation_roundtrip_and_read_only_snapshot_binding",
+        "test_missing_explicit_dimensions_rejected",
+        "test_strict_claim_inputs",
+        "test_claim_checksum_citation_binding_and_index_range",
+        "test_naive_or_invalid_time_rejected",
+        "test_unknown_scope_and_time_is_explicit_and_roundtrips",
+        "test_operation_shapes_rejected",
+        "test_unsupported_assessment_decisions",
+        "test_preserve_requires_explicit_named_no_change_support",
+        "test_direct_gaps_block_claim_judgment_and_older_gaps_remain_local",
+        "test_context_rejects_fabricated_new_alert_predecessor_and_duplicate_identity",
+        "test_header_only_cancellation_changes_lifecycle_without_claim_assertion",
+        "test_lifecycle_and_provenance_bindings_rejected",
+        "test_exact_quote_must_bind_index_offsets_source_and_full_checksum",
+        "test_stale_expected_snapshot_is_reported_and_catalog_is_not_mutated",
+        "test_catalog_new_exact_duplicate_id_conflict_content_duplicate_overlap",
+        "test_catalog_unknown_scope_or_time_and_different_identifiers_require_review",
+        "test_disjoint_periods_do_not_report_value_conflict",
+        "test_add_collision_is_read_only_unresolved_issue",
+        "test_unchecked_nested_model_copies_revalidated_at_every_read_only_boundary",
+        "test_legacy_shape_remains_valid_without_scope_projection_or_execution",
+        "test_schema_and_example_artifacts_are_generated_contracts",
+        "test_datetime_objects_accept_aware_only",
+        "test_numeric_time_coercion_rejected",
+        "test_authorization_rejects_nonliteral_false",
+        "test_missing_predecessor_keeps_unknown_raw_identity_without_fabrication",
+        "test_peer_adds_cannot_hide_duplicate_or_conflicting_content",
+        "test_replacement_conflict_checks_other_claims_and_peers",
+        "test_unknown_scope_add_requires_review_with_empty_catalog",
+        "test_target_provenance_must_be_available_direct_context",
+        "test_numeric_or_invalid_datetime_strings_do_not_coerce",
+        "test_unknown_version_and_assessment_extra_fields_rejected",
+        "test_multiple_target_or_add_ids_are_rejected",
+        "test_quotation_presence_can_pass_for_semantically_wrong_value",
+        "test_source_document_ambiguity_rejected_without_mutation",
+        "test_context_rejects_overlapping_unknown_reference_and_unmatched_available",
+        "test_one_reference_cannot_match_multiple_available_raw_versions"
+      ]
+    },
+    {
+      "path": "tests/test_corpus_audit.py",
+      "description": "The saved-corpus audit reports candidates without inventing chain verification.",
+      "test_functions": [
+        "test_audit_counts_header_only_cancel_and_keeps_failures_visible",
+        "test_ipaws_name_is_marked_archived_by_local_corpus_convention"
+      ]
+    },
+    {
+      "path": "tests/test_decision_replay.py",
+      "description": "Decision replay must expose gaps and avoid turning lifecycle labels into claim scores.",
+      "test_functions": [
+        "test_cancel_only_subset_has_no_claim_denominator_or_accuracy",
+        "test_direct_and_older_gaps_remain_separate_and_baseline_does_not_defer",
+        "test_reordering_never_changes_the_report",
+        "test_bad_coverage_or_claim_alignment_is_rejected",
+        "test_disagreement_is_retained_without_majority_or_prose_scoring",
+        "test_loader_rejects_stale_manifest_before_replaying",
+        "test_cli_cannot_overwrite_original_input",
+        "test_cli_writes_explicit_replay_metadata",
+        "test_cli_protects_originals_not_used_by_report"
+      ]
+    },
+    {
+      "path": "tests/test_development_packet.py",
+      "description": "Source packets must retain provenance and exclude saved model answers.",
+      "test_functions": [
+        "test_saved_packet_is_reproducible_source_only",
+        "test_indexed_fields_preserve_multiple_info_blocks",
+        "test_invalid_headline_sources_rejected",
+        "test_stale_target_binding_rejected"
+      ]
+    },
+    {
+      "path": "tests/test_eval_split.py",
+      "description": "A source-bound split must keep review groups intact and preserve missing context.",
+      "test_functions": [
+        "test_whole_group_split_keeps_direct_and_older_gaps_visible",
+        "test_pair_cannot_move_outside_declared_group",
+        "test_missing_group_assignment_is_rejected",
+        "test_shared_message_cannot_cross_split",
+        "test_cli_rejects_policy_for_a_different_manifest"
+      ]
+    },
+    {
+      "path": "tests/test_fresh_intake.py",
+      "description": "Receipt-to-metadata integration uses only mock HTTP and temporary stores.",
+      "test_functions": [
+        "test_nws_metadata_retains_body_gate_and_never_assigns",
+        "test_capture_store_unchanged_by_inspection",
+        "test_access_precedes_binding_and_decode",
+        "test_ipaws_utf8_parent_field_and_body_hash_retained",
+        "test_bad_ipaws_row_kept_and_later_row_survives",
+        "test_malformed_nws_keeps_carrier_failure_and_raw_container",
+        "test_gtfs_declared_config_static_version_is_not_context_proof",
+        "test_wzdx_distinct_clock_metadata_keys_and_scope",
+        "test_bad_binary_or_road_body_is_retained_not_repaired",
+        "test_non_success_capture_is_not_decoded",
+        "test_tampered_raw_cannot_produce_metadata",
+        "test_wrong_pin_and_active_capture_fail_after_logging",
+        "test_legacy_folder_is_not_adopted_as_fresh",
+        "test_receipt_bridge_screens_exposed_overlap_before_assignment",
+        "test_utf16_index_cannot_bypass_carrier_utf8_gate",
+        "test_tied_wzdx_event_clock_with_distinct_contents_is_blocked",
+        "test_unsupported_wzdx_version_is_not_labeled_four_zero"
+      ]
+    },
+    {
+      "path": "tests/test_group_registry.py",
+      "description": "Synthetic metadata exercises v1 bytes/inheritance; no production quota records.",
+      "test_functions": [
+        "test_exact_length_prefix_utf8_domain_and_salt",
+        "test_unique_unsigned_sort_and_no_unicode_normalization",
+        "test_missing_identity_and_static_context_block_encoding",
+        "test_initial_freeze_and_later_version_inherit_without_rerandomizing",
+        "test_repeat_capture_retained_without_new_key_or_membership",
+        "test_same_split_merge_retains_both_keys_and_lexical_primary",
+        "test_opposing_split_merge_is_quarantined_and_keeps_initial_keys",
+        "test_exposed_fixture_and_uncertain_exposure_are_development_only",
+        "test_unresolved_mirror_to_exposed_and_missing_context_quarantined",
+        "test_unresolved_membership_and_source_policy_not_ready_block_reservation",
+        "test_semantic_access_to_reserved_denied_and_denial_retained",
+        "test_development_access_logged_and_empty_semantic_inventory_cannot_bypass",
+        "test_duplicate_id_conflict_unknown_links_and_hash_tamper_fail_closed",
+        "test_interrupted_log_tail_is_preserved_not_ignored",
+        "test_unchecked_bad_input_and_uppercase_digest_rejected",
+        "test_explicit_static_context_resolution_is_additive_and_preserves_identity",
+        "test_context_cannot_promote_legacy_or_erase_clock_conflict",
+        "test_resolving_mirror_keeps_original_failure_evidence",
+        "test_development_access_cannot_release_shared_protected_parent"
+      ]
+    },
+    {
+      "path": "tests/test_gtfs_policy.py",
+      "description": "Source-specific snapshot diagnostics and conservative GTFS ordering, offline.",
+      "test_functions": [
+        "test_all_selectors_and_periods_preserved",
+        "test_new_periods_ignore_deprecated_active_without_erasing_it",
+        "test_impact_containment_failure",
+        "test_empty_and_reversed_periods_and_direction",
+        "test_header_and_duplicate_failures",
+        "test_static_and_receipt_context_cannot_be_fabricated_by_default",
+        "test_adjacent_changed_content_collapses_repeats_not_captures",
+        "test_selector_order_only_is_repeat",
+        "test_tied_conflicts_and_stale_arrivals_never_set_precedence",
+        "test_absence_and_reappearance_are_not_restoration_or_bridged_revision",
+        "test_bad_snapshot_and_changed_namespace_break_relationships",
+        "test_raw_hash_and_future_clock_failures_retained",
+        "test_deletion_flag_and_selector_resource_bound_are_explicit",
+        "test_unknown_wire_field_is_not_treated_as_absent"
+      ]
+    },
+    {
+      "path": "tests/test_ipaws_context.py",
+      "description": "Conditional IPAWS requirements require explicit context, not inferred channels.",
+      "test_functions": [
+        "test_unknown_channels_remain_unknown_no_profile_defaults",
+        "test_conditional_assertion_without_provenance_and_unchecked_copy_rejected",
+        "test_eas_originator_requirement_and_expected_correspondence",
+        "test_event_code_conditional_cardinality_and_format",
+        "test_gubernatorial_parameter_and_cmamtext_bounds",
+        "test_broadcast_type_does_not_assert_audio_text_agreement"
+      ]
+    },
+    {
+      "path": "tests/test_mechanical_groups.py",
+      "description": "Structural grouping fixtures never contribute to real benchmark coverage.",
+      "test_functions": [
+        "test_exact_copy_across_cap_carriers_is_grouped",
+        "test_conflicting_native_version_blocks_reservation",
+        "test_unknown_scope_anchor_connects_all_known_scopes",
+        "test_known_scope_opaque_id_alone_does_not_assert_mirror",
+        "test_exact_complete_scope_is_unresolved_not_lineage",
+        "test_malformed_or_non_numeric_offset_references_never_link",
+        "test_explicit_reference_links_exact_tuple_without_pair_claim",
+        "test_vtec_only_from_named_parameter",
+        "test_legacy_bootstrap_accounts_failures_empty_and_good_material",
+        "test_bad_archive_row_retained_and_next_row_decoded",
+        "test_embedded_encoding_conflict_not_reinterpreted",
+        "test_fresh_folder_cannot_be_bootstrapped_as_legacy",
+        "test_unknown_mirror_between_fresh_records_never_assigned"
+      ]
+    },
+    {
+      "path": "tests/test_membership.py",
+      "description": "Closed-cohort transaction integration; every store/assignment is synthetic.",
+      "test_functions": [
+        "test_full_cohort_assignment_and_next_index_are_consistent",
+        "test_later_cohort_does_not_duplicate_unchanged_old_link_events",
+        "test_omitted_attempts_fail_and_keep_pending_failure_evidence",
+        "test_active_window_cannot_be_declared_closed",
+        "test_dependency_pin_drift_and_existing_run_never_overwrite",
+        "test_guarded_registry_commit_refuses_stale_snapshot",
+        "test_known_exposed_content_never_gets_fresh_assignment",
+        "test_tied_clock_different_content_never_assigns",
+        "test_concurrent_exposed_copy_rejects_membership_without_assignment",
+        "test_membership_receipt_stays_bound_to_commit_when_another_writer_follows"
+      ]
+    },
+    {
+      "path": "tests/test_metadata_index.py",
+      "description": "Pinned index and complete old/fresh screening, using temporary synthetic records.",
+      "test_functions": [
+        "test_pinned_index_exact_coverage_and_logged_access",
+        "test_hash_mismatch_is_logged_and_fails",
+        "test_empty_truncated_or_invalid_index_never_skips_records",
+        "test_duplicate_index_records_rejected",
+        "test_symlink_index_rejected",
+        "test_partial_existing_index_cannot_screen_fresh",
+        "test_fresh_metadata_screen_does_not_assign_or_hide_exposed_overlap",
+        "test_exposed_or_reused_incoming_ids_rejected"
+      ]
+    },
+    {
+      "path": "tests/test_nws_attachment.py",
+      "description": "Authored captures only: advertisement attachments cannot bypass quarantine.",
+      "test_functions": [
+        "test_separate_body_retains_stubs_and_conservative_mirror_link",
+        "test_bad_or_mismatched_cap_never_gains_readiness",
+        "test_failed_http_does_not_decode_or_attach",
+        "test_incomplete_current_index_rejected",
+        "test_complete_index_without_advertising_stub_is_not_an_attachment",
+        "test_reference_advertisement_does_not_imply_same_version",
+        "test_concurrent_writer_invalidates_readonly_screen_snapshot",
+        "test_pending_context_is_removable_but_identity_failures_are_not",
+        "test_typed_policy_gaps_do_not_become_permanent_or_hide_unsupported_context"
+      ]
+    },
+    {
+      "path": "tests/test_nws_body.py",
+      "description": "NWS endpoint expansion is proposed-only until separately authorized.",
+      "test_functions": [
+        "test_selection_is_advertised_only_deduplicated_bounded_with_provenance",
+        "test_unapproved_proposal_never_dispatches",
+        "test_approved_fixture_retains_wire_body_and_request_receipts",
+        "test_partial_transport_error_is_retained_without_retry",
+        "test_compression_expansion_and_truncation_are_bounded",
+        "test_changed_selection_cannot_add_requests",
+        "test_uncertain_transport_failure_consumes_reserved_budget",
+        "test_interruption_retains_partial_and_cannot_restart_in_new_store"
+      ]
+    },
+    {
+      "path": "tests/test_nws_body_binding.py",
+      "description": "Typed body provenance: authored temporary captures, no live or semantic review.",
+      "test_functions": [
+        "test_body_wire_pending_controller_bind_readonly_without_delivery",
+        "test_body_content_corruption_retains_unusable_receipt",
+        "test_controller_or_request_tampering_fails_explicitly",
+        "test_failed_http_body_is_retained_but_not_usable",
+        "test_active_capture_lock_prevents_reading",
+        "test_complete_two_attempt_accounting_and_attempt_id_validation"
+      ]
+    },
+    {
+      "path": "tests/test_nws_cohort.py",
+      "description": "Closed cohort transaction tests use authored captures and isolated ledgers only.",
+      "test_functions": [
+        "test_whole_cohort_links_fresh_bodies_and_preserves_stubs",
+        "test_failed_attempt_retained_without_manufacturing_version",
+        "test_existing_identical_link_facts_are_not_appended_again",
+        "test_precommit_gate_retains_failure_without_version_mutation",
+        "test_active_capture_lock_blocks_import",
+        "test_concurrent_writer_before_audit_prevents_commit",
+        "test_duplicate_job_folder_cannot_reimport",
+        "test_change_after_final_audit_cannot_import_versions"
+      ]
+    },
+    {
+      "path": "tests/test_nws_cohort_audit.py",
+      "description": "Post-import verification uses authored captures and temporary ledgers only.",
+      "test_functions": [
+        "test_completed_import_and_repeated_structural_audits",
+        "test_changed_or_missing_proofs_never_get_success",
+        "test_later_version_event_cannot_reuse_old_snapshot_completion",
+        "test_saved_counter_with_new_file_pin_cannot_override_committed_events",
+        "test_writer_during_proof_hashing_invalidates_audit"
+      ]
+    },
+    {
+      "path": "tests/test_pilot_protocol.py",
+      "description": "Freeze identity and isolation checks; no fresh model predictions are generated here.",
+      "test_functions": [
+        "test_preflight_rebuilds_identical_source_only_task_without_writes",
+        "test_changed_frozen_input_rejected",
+        "test_rebuilt_source_drift_rejected",
+        "test_new_schema_metadata_cannot_inject_saved_answers",
+        "test_manifest_config_and_unknown_metadata_drift_rejected",
+        "test_checker_code_drift_rejected",
+        "test_ambiguous_manifest_json_rejected",
+        "test_outside_project_input_rejected",
+        "test_cli_exact_task_or_preflight_report"
+      ]
+    },
+    {
+      "path": "tests/test_pipeline_ui.py",
+      "description": "AppTest smoke of the persistent workflow and isolated source walkthrough.",
+      "test_functions": [
+        "test_pipeline_queue_inspection_and_explicit_stop",
+        "test_ui_launches_bounded_worker_and_displays_applied_history"
+      ]
+    },
+    {
+      "path": "tests/test_policy_inventory.py",
+      "description": "Integrated schema/provenance/relationship gates do not create quotas or labels.",
+      "test_functions": [
+        "test_valid_local_pair_does_not_become_real_or_reserved",
+        "test_unbound_copy_never_qualifies",
+        "test_signed_syntax_does_not_authenticate_or_block_valid_local_pair",
+        "test_invalid_geometry_and_profile_field_are_gate_failures",
+        "test_header_cancel_is_separate_lifecycle_not_revision_quota",
+        "test_missing_parent_retained_not_repaired",
+        "test_empty_inventory_is_unassessed_not_complete_step_two",
+        "test_gtfs_known_context_changes_and_unknown_context_deferral",
+        "test_wzdx_formal_schema_failure_blocks_an_otherwise_ordered_local_pair"
+      ]
+    },
+    {
+      "path": "tests/test_proposal_adapter.py",
+      "description": "Controlled execution and rejection cases; none measures real-data model accuracy.",
+      "test_functions": [
+        "test_replacement_changes_only_named_value_and_provenance_on_a_copy",
+        "test_changed_state_snapshot_is_rejected_without_mutation",
+        "test_duplicate_state_and_replayed_replacement_are_rejected",
+        "test_misrouted_proposal_is_rejected",
+        "test_matching_state_still_requires_parent_provenance",
+        "test_evidence_must_appear_on_the_correct_source_side",
+        "test_missing_direct_reference_requires_explicit_deferral",
+        "test_older_ancestry_gap_is_retained_without_blocking_local_replacement",
+        "test_header_only_cancel_is_lifecycle_only_and_keeps_claims_active",
+        "test_non_apply_decisions_cannot_smuggle_replacement_values",
+        "test_defer_requires_an_active_target_from_the_parent",
+        "test_boundary_revalidates_unchecked_models",
+        "test_pair_reference_and_relation_are_checked_even_without_a_claim_edit",
+        "test_pair_cycle_is_rejected_at_boundary",
+        "test_exact_quote_does_not_establish_semantic_support_for_the_target"
+      ]
+    },
+    {
+      "path": "tests/test_proposal_dry_run.py",
+      "description": "Contract tests use authored inputs, not fresh model predictions.",
+      "test_functions": [
+        "test_real_packet_dry_run_never_claims_semantic_verification",
+        "test_rejects_mismatched_proposals",
+        "test_defer_has_no_values",
+        "test_preserve_requires_same_value_and_both_quotes",
+        "test_cli_smoke_on_authored_input",
+        "test_unchecked_model_copy_is_revalidated",
+        "test_saved_packet_tampering_rejected",
+        "test_invalid_operation_shape_rejected"
+      ]
+    },
+    {
+      "path": "tests/test_recovery_audit.py",
+      "description": "Saved-envelope recovery audit distinguishes content from a pointer to content.",
+      "test_functions": [
+        "test_reference_mention_does_not_recover_missing_predecessor",
+        "test_primary_feature_is_only_a_recovery_candidate",
+        "test_invalid_envelope_rejected",
+        "test_unrecognized_vtec_yields_no_event_key"
+      ]
+    },
+    {
+      "path": "tests/test_registry_snapshot.py",
+      "description": "Lossless checkpoint safety uses temporary authored bytes and no network.",
+      "test_functions": [
+        "test_lossless_fresh_clone_restore_guard_and_existing_instance",
+        "test_new_append_retains_prefix_and_all_prior_snapshots",
+        "test_restore_never_overwrites_existing_work",
+        "test_corrupt_archive_never_publishes_partial_runtime_file",
+        "test_changed_or_truncated_active_prefix_is_rejected",
+        "test_manifest_rejects_archive_path_escape"
+      ]
+    },
+    {
+      "path": "tests/test_research_native.py",
+      "description": "Compact native outputs are bound explicitly; earlier raw failures are never repaired.",
+      "test_functions": [
+        "test_compact_pipeline_binds_raw_native_and_full_scoped_results",
+        "test_missing_declared_fields_are_not_replaced_with_defaults",
+        "test_unknown_scope_cannot_be_applied_after_compact_conversion",
+        "test_native_unknown_ids_duplicates_and_authorization_are_failures",
+        "test_ambiguous_target_correspondence_is_not_guessed",
+        "test_retained_derived_artifacts_are_idempotent_but_never_replaced",
+        "test_native_inconsistent_decision_is_schema_failure_before_host_binding",
+        "test_source_table_is_lossless_and_keeps_field_text_and_citations",
+        "test_source_table_rejects_ambiguous_input_and_invalid_references",
+        "test_unimplemented_extraction_is_failure_not_semantic_deferral",
+        "test_native_unmappable_output_is_failed_without_review_or_resampling"
+      ]
+    },
+    {
+      "path": "tests/test_research_pipeline.py",
+      "description": "Stateful end-to-end and adversarial boundaries for the local research pipeline.",
+      "test_functions": [
+        "test_four_source_pipeline_methods_and_raw_history",
+        "test_stale_queued_job_does_not_apply_twice",
+        "test_duplicate_admission_is_one_job_before_execution",
+        "test_guards_reject_without_mutating_any_claim",
+        "test_missing_parent_is_explicit_defer_without_mutation",
+        "test_cancel_lifecycle_does_not_reopen_or_retract",
+        "test_unrelated_claim_preserved_and_atomic_rejection",
+        "test_no_resampling_of_interrupted_attempt_and_raw_prefix_survives",
+        "test_resume_between_completed_stages_without_repeating_inference",
+        "test_stop_and_resume_are_explicit_and_bounded",
+        "test_malformed_attempt_preserved_without_repair_call",
+        "test_changed_model_configuration_rejects_before_call",
+        "test_external_execution_flag_stays_outside_model_output",
+        "test_real_material_cannot_enter_via_fixture_admission",
+        "test_model_gateway_retains_invalid_http_body_before_failure",
+        "test_duplicate_json_and_missing_model_are_terminal",
+        "test_worker_process_deadline_retains_failure",
+        "test_full_expected_state_is_checked_at_commit",
+        "test_duplicate_completed_job_returns_same_receipt_without_reapplication",
+        "test_valid_quotation_does_not_override_negative_semantic_review",
+        "test_shared_protected_parent_is_denied_before_raw_open",
+        "test_two_model_calls_cannot_overlap",
+        "test_compressed_model_inventory_is_bounded_before_inference"
+      ]
+    },
+    {
+      "path": "tests/test_research_ui.py",
+      "description": "Offline Streamlit checks for revision research views.",
+      "test_functions": [
+        "test_empty_fetched_alert_mode_explains_requirement",
+        "test_controlled_reference_inspector_resolves_declared_chain",
+        "test_normalized_json_upload_parser_is_bounded_and_typed",
+        "test_controlled_replay_and_preserve_baseline_are_offline",
+        "test_annotation_draft_saves_and_invalidates_export_on_edit"
+      ]
+    },
+    {
+      "path": "tests/test_restore_research_data.py",
+      "description": "Migration-only source-bundle trust-boundary checks.",
+      "test_functions": [
+        "test_restore_is_idempotent",
+        "test_unsafe_member_rejected",
+        "test_hash_mismatch_rejected_before_writes",
+        "test_existing_conflict_prevents_all_writes",
+        "test_destination_symlink_rejected"
+      ]
+    },
+    {
+      "path": "tests/test_scoped_packet.py",
+      "description": "Authored fixtures only; no real/reserved material, labels, inference or execution.",
+      "test_functions": [
+        "test_roundtrip_preserves_unknowns_and_original_input",
+        "test_frozen_bytes_detach_from_mutable_model",
+        "test_unchecked_nested_copy_revalidated",
+        "test_unchecked_top_level_copy_revalidated",
+        "test_unchecked_copy_cannot_silently_drop_extra_answer_field",
+        "test_ambiguous_or_unbound_document_set_refused",
+        "test_prior_duplicate_id_and_bad_quote_refused",
+        "test_missing_predecessor_cannot_hide_in_prior_provenance",
+        "test_inventory_unknown_is_not_empty_complete",
+        "test_prior_hash_includes_inventory_and_full_scope",
+        "test_external_hash_and_transform_pins_required",
+        "test_noncanonical_json_refused_even_with_matching_digest",
+        "test_reserved_material_and_answer_fields_rejected",
+        "test_bounded_payload_and_text",
+        "test_bound_checked_during_serialization",
+        "test_prior_state_cannot_leak_current_version",
+        "test_execution_flag_requires_literal_false",
+        "test_empty_complete_prior_remains_a_deliberate_assertion",
+        "test_canonical_wire_format_has_no_answer_fields_and_execution_disabled"
+      ]
+    },
+    {
+      "path": "tests/test_sealed_membership.py",
+      "description": "Early admission requires a separately pinned complete terminal-batch seal.",
+      "test_functions": [
+        "test_terminal_single_use_batch_can_be_sealed_before_window_end",
+        "test_changes_to_any_sealed_inventory_or_receipt_are_rejected",
+        "test_active_capture_cannot_be_sealed",
+        "test_early_v2_membership_and_old_v1_window_behavior",
+        "test_seal_binds_approved_configuration_semantics_and_canonical_worker_bytes"
+      ]
+    },
+    {
+      "path": "tests/test_sequence_paths.py",
+      "description": "Source-free graph tests; structural paths cannot manufacture real quota credit.",
+      "test_functions": [
+        "test_four_versions_select_one_path_without_sliding_windows_or_all_pairs",
+        "test_longest_path_then_lexical_tie_independent_of_input_order",
+        "test_opaque_key_order_never_replaces_successor_direction",
+        "test_multiple_paths_in_one_component_choose_only_one_and_sources_stay_separate",
+        "test_duplicate_edges_do_not_multiply_sequences_and_two_versions_are_insufficient",
+        "test_any_cycle_is_rejected_without_selecting_a_convenient_other_path",
+        "test_cross_component_duplicate_identity_rejected",
+        "test_unchecked_model_copy_cannot_bypass_self_edge_validation",
+        "test_explicit_resource_bound_does_not_silently_drop_excess_edges",
+        "test_saved_path_tampering_cannot_reuse_original_digest"
+      ]
+    },
+    {
+      "path": "tests/test_source_acceptance.py",
+      "description": "Source-to-policy integration; existing decoder tests cover low-level details.",
+      "test_functions": [
+        "test_nws_index_and_raw_container_cannot_pass_source_checks",
+        "test_ipaws_unknown_profile_context_cannot_be_promoted",
+        "test_gtfs_missing_static_proof_remains_blocked",
+        "test_gtfs_receipt_proof_and_policy_can_pass_without_membership_or_assignment",
+        "test_gtfs_versionless_header_not_resolved_by_source_assessment",
+        "test_wzdx_official_schema_and_bound_policy_feed_acceptance",
+        "test_wzdx_schema_error_cannot_be_hidden_by_decoder_success",
+        "test_failed_capture_never_gets_record_acceptance"
+      ]
+    },
+    {
+      "path": "tests/test_source_manifest.py",
+      "description": "Source closure and leakage groups are distinct from semantic chain verification.",
+      "test_functions": [
+        "test_three_message_path_has_present_declared_ancestry",
+        "test_resolved_pair_can_have_missing_ancestor",
+        "test_missing_second_direct_reference_is_visible",
+        "test_review_group_is_conservative_and_order_independent"
+      ]
+    },
+    {
+      "path": "tests/test_source_schema.py",
+      "description": "Pinned offline source schemas cannot fetch hints or conceal invalid structures.",
+      "test_functions": [
+        "test_header_only_cancel_and_lax_signature_syntax_are_not_authentication",
+        "test_xsd_rejects_invalid_enums_nested_content_and_unknown_extensions",
+        "test_dtd_stops_before_schema_parser",
+        "test_remote_schema_hint_is_ignored",
+        "test_manifest_and_asset_tamper_detected_even_after_cache_use",
+        "test_versioned_wzdx_schema_validates_original_exposed_fixture",
+        "test_wzdx_wrong_version_not_validated_with_4_0_schema",
+        "test_unbundled_reference_has_no_network_fallback"
+      ]
+    },
+    {
+      "path": "tests/test_sources.py",
+      "description": "Cross-source normalization and failure boundaries, without live network access.",
+      "test_functions": [
+        "test_fema_preserves_archive_and_raw_envelope",
+        "test_road_scope_and_lanes_are_preserved",
+        "test_transit_keeps_disjoint_windows_and_entity_scope",
+        "test_invalid_protobuf_becomes_displayable_failure",
+        "test_differential_feed_is_not_misread_as_complete",
+        "test_all_sources_handle_http_failure",
+        "test_invalid_url_does_not_make_request",
+        "test_cap_preserves_all_areas_and_rejects_overflow",
+        "test_http_response_limit_is_enforced",
+        "test_raw_write_failure_is_wrapped"
+      ]
+    },
+    {
+      "path": "tests/test_state.py",
+      "description": "Tests for deterministic revision, preservation, and the Ollama boundary.",
+      "test_functions": [
+        "test_replace_only_zone_a_and_does_not_mutate_input",
+        "test_unknown_target_raises_without_partial_state",
+        "test_unsupported_evidence_span_raises",
+        "test_non_apply_decision_returns_equivalent_copy",
+        "test_add_retract_and_confirm_are_scoped",
+        "test_duplicate_target_and_new_id_are_rejected",
+        "test_inactive_target_is_rejected",
+        "test_fallback_is_restricted_to_seeded_sentence",
+        "test_executor_revalidates_bypassed_pydantic_fields",
+        "test_ollama_request_is_constrained_and_response_is_validated",
+        "test_ollama_failures_are_wrapped",
+        "test_successful_apply_is_persisted",
+        "test_non_mutation_decision_is_not_persisted"
+      ]
+    },
+    {
+      "path": "tests/test_static_acceptance.py",
+      "description": "Pinned static context acceptance with mock acquisitions and temporary feeds.",
+      "test_functions": [
+        "test_matching_version_has_bound_scope_without_assignment",
+        "test_versionless_or_mismatched_feed_remains_blocked",
+        "test_wrong_realtime_family_blocked",
+        "test_pre_acquisition_window_rejected",
+        "test_capture_outside_pinned_window_blocked",
+        "test_static_identity_mismatch_rejected",
+        "test_tampered_zip_rejected",
+        "test_tampered_acquisition_result_rejected",
+        "test_rehashed_but_false_metadata_still_rejected",
+        "test_pin_failure_is_logged_before_loading",
+        "test_naive_overlong_and_non_utc_windows_rejected",
+        "test_static_date_boundary_not_inferred_as_utc_validity",
+        "test_static_symlink_cannot_substitute_for_original_object",
+        "test_capture_failure_still_blocks_matching_header",
+        "test_approved_receipt_time_cannot_be_rewritten_to_fit"
+      ]
+    },
+    {
+      "path": "tests/test_static_context.py",
+      "description": "Offline tests of the separately approved, finite static context boundary.",
+      "test_functions": [
+        "test_context_success_is_not_historical_binding",
+        "test_duplicate_attempt_and_pin_drift_never_dispatch",
+        "test_window_gates_before_store_or_request",
+        "test_failures_keep_body_and_receipt",
+        "test_response_bound_keeps_partial",
+        "test_transport_failure_dispatch_count_is_retained",
+        "test_hard_elapsed_deadline_retains_failure",
+        "test_csv_duplicate_fields_and_metadata_log_on_failure",
+        "test_credentialled_client_rejected",
+        "test_static_context_checks_encoding_before_acceptance"
+      ]
+    },
+    {
+      "path": "tests/test_wzdx_policy.py",
+      "description": "WZDx version, provenance, independent clocks and conservative continuity.",
+      "test_functions": [
+        "test_fields_and_distinct_clocks_retained",
+        "test_unknown_versions_not_converted",
+        "test_retained_field_failures",
+        "test_missing_event_clock_does_not_use_feed_clock",
+        "test_unknown_capture_and_publisher_block_order",
+        "test_feed_clock_cannot_repair_tied_event_clock",
+        "test_repeat_confirmation_and_stale_are_not_new_pairs",
+        "test_tie_conflict_retroactively_blocks_prior_edge",
+        "test_absence_and_reappearance_disclose_gap",
+        "test_direction_drift_and_changed_ids_do_not_supply_lineage",
+        "test_duplicate_ids_and_unchecked_hash_change_fail",
+        "test_non_json_constants_and_duplicate_keys_fail",
+        "test_malformed_feature_does_not_erase_next_valid_feature"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+src/saferev/research_worker.py:256: error: Argument 5 to "_call" has incompatible type "dict[str, dict[str, Any]]"; expected "dict[str, object]"  [arg-type]
+src/saferev/research_worker.py:256: note: "dict" is invariant -- see https://mypy.readthedocs.io/en/stable/common_issues.html#variance
+src/saferev/research_worker.py:256: note: Consider using "Mapping" instead, which is covariant in the value type
+src/saferev/research_worker.py:288: error: Argument 5 to "_call" has incompatible type "dict[str, dict[str, Any]]"; expected "dict[str, object]"  [arg-type]
+src/saferev/research_worker.py:288: note: "dict" is invariant -- see https://mypy.readthedocs.io/en/stable/common_issues.html#variance
+src/saferev/research_worker.py:288: note: Consider using "Mapping" instead, which is covariant in the value type
+Found 2 errors in 1 file (checked 70 source files)

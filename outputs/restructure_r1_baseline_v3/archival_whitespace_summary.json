@@ -1,0 +1,13 @@
+{
+  "maintained_check": "PASS",
+  "raw_check_exit": 2,
+  "historical_artifact_paths": [
+    "outputs/compact_native_v2/focused_initial.txt",
+    "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-56b0c631623dcd103f39fffdf69f04eb50037a3a89720d435d06cabbdf75b25e.xml",
+    "outputs/compact_native_v2/full_pytest_initial.txt",
+    "outputs/design_v2/Creative_Component_Design_Draft_V2.md",
+    "outputs/project_summary_20261016/FILE_INVENTORY.tsv",
+    "outputs/restructure_r1_baseline_v3/staged_whitespace.txt"
+  ],
+  "treatment": "preserve exact original evidence bytes; do not rewrite raw logs/XML/inventory merely for whitespace"
+}

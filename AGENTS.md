@@ -34,6 +34,11 @@ Use `docs/project/ARCHITECTURE.md` for entry points/commands and
 `docs/project/DECISIONS.md` for settled choices. Preserve source data, previous
 annotation runs and uncommitted changes. Current user instructions take precedence.
 
+Layout profile: feature-oriented ownership in the existing PyPA src package.
+Presentation lives under `src/saferev/ui/`; pinned research modules retain their paths.
+Use `docs/maintenance/BOUNDARY_BASELINE_R1.md` and `MODULE_OWNERSHIP.tsv` for the
+mapped ownership and deliberate layout exceptions; verify dependencies before moves.
+
 Use the globally installed `$project-context-continuity` skill for milestone updates
 and recovery. This project's shared context remains in the paths above; do not create
 new root copies or per-chat records. Checkpoint after meaningful verification or

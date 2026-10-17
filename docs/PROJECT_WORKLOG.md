@@ -4991,6 +4991,122 @@ then improve the provider-native compact output/host-binding interface and real-
 safe-view/target prerequisites. Do not resume micro-increments or repeat unchanged
 collection/model failures. Step2/full research release remain incomplete.
 
+### October 16, 2026 — Requested project-wide summary and file inventory
+
+Goal: summarize accumulated files, features, implementation, bugs and unfinished work
+using current source plus AgentsView history. Documentation-only task; no continuation
+of collection, inference or application implementation. Used AgentsView lexical fallback
+because hybrid semantic search is unavailable (vector not configured), read bounded
+passages from SEQ3/current continuation sessions, and checked Codebase Memory generation
+and path coverage. Graph omits newer modules; direct source/AST inventory supplies those.
+
+Added outputs/project_summary_20261016/SUMMARY.md, FILE_INVENTORY.tsv,
+INVENTORY_METADATA.json, SOURCE_AND_TEST_INDEX.json, git_status.txt and
+SUMMARY_VERIFICATION.json. The report distinguishes committed integrated delivery at
+b8d9675 and its retained pushed/remote-verified receipt from uncommitted compact native,
+frozen reproduction and campaign-choice/proposed-campaign work. It retains newer compact
+proposal/review failures, unchanged catalogs and mixed saved verification logs rather
+than repeating the older state as current. No new remote-head check was made.
+
+Verification: 2,396 inventory entries, all 72 current package modules and 63 test/support
+files accounted for; 135 absolute local links resolve; current package source parses
+with AST. Inventory uses path/type/size metadata, without opening reserved source content;
+excludes Git/venv/cache/recognized secrets and directory symlink traversal. Saved 875-test
+integrated results and newer 904-test compact log are historical, not rerun results;
+latest retained compact Ruff log has one error. No new application tests required for
+this documentation-only deliverable. Raw data, code, failed attempts and frozen inputs
+were untouched by this task. Full individual evidence semantics and every archived turn
+were not audited. Output is a dated descriptive artifact, not a second live tracker.
+
+Next immediate step: ongoing authorized implementation should reconcile compact runtime
+failures and verification, real-data safe-view/target mapping and remaining benchmark
+gates in the canonical records. This summary request does not itself dispatch that work.
+
+### October 16, 2026 — Independent design draft Version 2 with planned compute
+
+User requested an independent Version 2 PDF based on the seven-page September13
+Draft1 and actual progress, then clarified that GPU/server access will be requested,
+with cloud access if necessary. The design now assumes a planned server/GPU target;
+allocation, hardware, access and deployment remain pending. Client is the first
+resource contact, Dr.Mitra the fallback. This authorizes the design draft, not sending
+requests, buying cloud, deployment, account changes or source/model execution.
+
+Created output/pdf/Creative_Component_Design_Draft_V2.pdf (11pages). Editable content,
+ReportLab builder, structured content and hash/verification receipt are in
+outputs/design_v2/. Covers FR1-FR6 status/acceptance, source-policy/admission boundaries,
+vector architecture diagram, scoped contracts/actual SQLite tables, Python interfaces,
+atomic guarded execution/recovery, server/GPU/cloud plan and qualification gates,
+five-method evaluation, known fixes/failures, delivery criteria and evidence references.
+Distinguishes current local implementation from proposed server placement; PostgreSQL
+is a conditional future migration, NOVA is not assumed granted, and model/runtime
+choice requires measured development qualification before reserved evaluation.
+
+Verification: all11pages rendered with Poppler and visually inspected; final diagram
+and code example re-inspected after correcting an arrow/label crossing and embedding
+monospace font. Text/topic/page-number checks pass; PDF word geometry reports zero
+out-of-margin words. First build overflowed to14pages; spacing adjusted to11 without
+losing sections. Initial renderer emitted Fontconfig/cache warnings; temporary explicit
+font configuration resolved rendering. Original Draft1 SHA-256 remains unchanged.
+875-test integrated and newer904-test/mixed-Ruff records are explicitly historical;
+no application tests rerun for document authoring and no code/data/frozen evidence
+modified. PDF/build source retained inside the repository; no external provisioning
+or transfer performed. This is a standalone design artifact, not a replacement tracker.
+
+Next immediate step: user/client review of Version2 and resource-access assumptions;
+agree exact compute allocation/access and bounded pilot before any server deployment
+or cloud use. Existing independent software/research gates remain unfinished.
+
+### October 16, 2026 — Compact professional revision of design Version 2
+
+User requested a professional, compact and clear V2 with unnecessary content removed.
+Revised the same final PDF from11to5pages: purpose/FR1-FR6, one architecture diagram
+and core data contracts, guarded processing/interfaces, server/GPU/optional-cloud plan,
+and evaluation/status/delivery. Removed the extended version-comparison table, detailed
+physical tables and symbol inventory, code example, defect chronology, repeated caveats
+and long reference list. Essential distinctions between current and planned work,
+protected data, model uncertainty, original study targets and pending resources remain.
+
+Files: output/pdf/Creative_Component_Design_Draft_V2.pdf and outputs/design_v2/
+(builder, content, editable Markdown, verification receipt); canonical STATE page count
+updated. Original Version1 remains unchanged, verified against its retained SHA256.
+All5final pages rendered/visually inspected; exact page numbers and PDF text/margin
+checks pass with zero out-of-margin words. Documentation-only; no application tests,
+source/data changes, provisioning or deployment. Next: user/client review of the concise
+V2 and resource-access assumptions before proceeding to the next design/deployment step.
+
+### October 16, 2026 — Design V2 annotated section removed
+
+Applied the user's page5 annotation: removed the entire Design basis section,
+including source-path references and repository/resource-direction paragraph. Same
+five-page PDF and editable/builder sources updated; requirements, architecture,
+infrastructure plan, evaluation and delivery gates retained. Re-rendered/visually
+checked page5; text checks confirm marked material absent and all5page numbers
+correct. OriginalV1 hash still matches. Evidence: outputs/design_v2/BUILD_RECEIPT.json.
+Documentation-only; next action remains user review of the revised design.
+
+### October 16, 2026 — Project-start recovery; series mode confirmed
+
+Goal: recover the existing project and identify the next bounded task. The user
+explicitly selected series work for this chat. Owner: current project-start workflow;
+workspace: existing i-a checkout, branch main, verified HEAD
+b8d967588a24315092cc685a40201286a0d8f2e0. Updated docs/project/STATE.md with this
+startup checkpoint and corrected its stale checkout HEAD; this worklog is still the
+single live tracker. No other workflow's ownership or automation was changed.
+
+Read canonical requirements, state, architecture, decisions, historical prompt and
+recent worklog; freshly inspected Git status/log/diff summaries and retained receipts.
+Preserved all existing staged/unstaged/untracked work (no staged changes observed).
+The saved GitHub receipt supersedes the old uncheckpointed claim, but remote HEAD
+was not freshly checked. Compact native code is already present; retained logs show
+different historical test counts at different stages, so none is a fresh verification
+of the current tree. Retained model review timeouts leave end-to-end success unverified.
+No application tests, model calls, source collection, registry writes, commit or push
+performed for startup. Recovery alone does not establish ownership of existing edits.
+
+Next immediate step: establish ownership and reconcile current compact-native changes
+with their retained verification/failure evidence before a bounded implementation or
+checkpoint. Research coverage, protected-data and original acceptance gates remain open.
+
 ### October 16, 2026 — R1 first bounded presentation move
 
 Goal: organize an active UI boundary without changing research behavior. Current
@@ -5063,3 +5179,49 @@ R1 remains in progress for remaining dependency groups/pinned-path decisions. Ne
 assess frozen source/workflow/model boundaries before further moves, then source-chain
 assessment in R2. Private Git checkpoint persistence follows existing policy; receipt
 is retained in this output group after remote verification.
+
+### October 17, 2026 — R1 organized, reproducible baseline closed
+
+Goal: finish source/model/workflow boundary decisions and verify a baseline that
+can be recovered from Git rather than only the dirty checkout. Inspected existing
+compact native/worker/model/store diffs, frozen reproduction/tests and draft campaign
+code as retained development work. Adopted their current source/configuration/tests
+and retained attempts/failures for checkpoint persistence, without declaring real
+extraction, model semantics or campaign authorization complete. Prior ownership is
+now understood by bounded component and recorded; no runtime code was changed in
+this audit. Retained authored documents, summary and draft campaign artifacts remain
+dated outputs, not a competing tracker or permission to execute their builders.
+
+Mapped all75package modules and64test/support files with current hashes/static imports
+and direct test associations. No static core-to-UI import found; graph coverage
+metadata matches all75paths at05:02:41Z, with no unpaged remainder. Evidence is best
+effort structural coverage, not runtime completeness. Found implementation_pin sibling
+requirements, file-relative model lock, schema assets, self-hashed methods and sixteen
+frozen pilot source files. Physical UI grouping plus documented retained core paths
+is the selected profile; do not bulk-move those dependencies. Added MODULE_OWNERSHIP.tsv,
+BOUNDARY_BASELINE_R1.md, root layout pointer and architecture/navigation/decision updates.
+
+Fresh verification used git staged tree bc8e7fb087a7d19045b8b739155350c1b94254e0 exported
+to an owned temporary folder; PYTHONPATH and import probe confirmed candidate source
+rather than editable-checkout imports. Full907tests passed/31.08s; whole Ruff passes
+with existing exact archived-driver E501 exception; strict Mypy75files passes; worker
+CLI help/resources pass. Source/test/resource/runtime-config bytes match the tested
+export; final record-only updates do not invalidate those code checks. Existing venv
+reused, not an isolated wheel/new-machine install. No model or source network calls,
+reserved semantic access, campaign dispatch or environment changes. Exact registry
+snapshot regenerated before checkpoint; tests use temporary registry state.
+
+Initial staged diff check exposed CRLF/empty trailing TSV fields in the new owner map;
+fixed generated map only. Raw archived logs/XML/dated inventory retain historical
+whitespace; report those separately rather than rewriting evidence. Candidate export
+was large because retained data/registry archives are part of the approved private
+repository; no source semantics were opened merely to transfer them. Campaign-choice
+code remains unqualified and has no dedicated regression suite; do not treat broad
+checks as a campaign safety certificate. Model review timeouts remain unresolved.
+
+R1 acceptance: coherent ownership/layout decisions, compatible local UI/CLI, preserved
+pins/assets/environment and reproducible baseline checks are verified. R2 is the next
+authorized feature: source chains, explicit gaps and prior/next scoped change assessment
+on authored inputs, followed by admitted real development examples. Original research
+coverage/reference/runtime gates stay unchanged. Evidence/remote receipt live in
+outputs/restructure_r1_baseline_v3/.

@@ -1,0 +1,10 @@
+{
+  "inventory_rows": 2396,
+  "package_files": 72,
+  "test_support_files": 63,
+  "local_links_checked": 135,
+  "source_ast_parses": "PASS",
+  "application_tests": "NOT_RERUN_DOCUMENTATION_ONLY",
+  "source_or_reserved_data_changes": "NONE_BY_THIS_SUMMARY_TASK",
+  "scope": "Counts, paths and source index validated; no new semantic audit, inference, network collection, remote verification or full code review."
+}

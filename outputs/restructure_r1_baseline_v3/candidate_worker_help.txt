@@ -1,0 +1,19 @@
+usage: python -m saferev.research_worker [-h] --database DATABASE
+                                         [--config CONFIG] [--fixture-gateway]
+                                         [--max-jobs MAX_JOBS]
+                                         [--max-seconds MAX_SECONDS]
+                                         [--until-idle] [--resume]
+
+Bounded, restartable foreground research worker; no installed service or feed
+loop.
+
+options:
+  -h, --help            show this help message and exit
+  --database DATABASE
+  --config CONFIG
+  --fixture-gateway     Explicit authored-only deterministic walkthrough; no
+                        model calls
+  --max-jobs MAX_JOBS
+  --max-seconds MAX_SECONDS
+  --until-idle          Drain only up to explicit max-jobs/max-seconds bounds
+  --resume              Clear an explicit stop request

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+    <identifier>urn:oid:2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.001.1</identifier>
+    <sender>w-nws.webmaster@noaa.gov</sender>
+    <sent>2026-09-21T20:35:00-05:00</sent>
+    <status>Actual</status>
+    <msgType>Update</msgType>
+    <source>211803 v2.3.0</source>
+    <scope>Public</scope>
+    <code>IPAWSv1.0</code>
+    <references>w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.49a193e8aec85d794f732c61d1f5a20309954cf9.001.1,2026-09-21T00:53:00-05:00</references>
+    <info>
+        <language>en-US</language>
+        <category>Met</category>
+        <event>Flood Warning</event>
+        <responseType>Avoid</responseType>
+        <urgency>Immediate</urgency>
+        <severity>Severe</severity>
+        <certainty>Observed</certainty>
+        <eventCode>
+            <valueName>SAME</valueName>
+            <value>FLS</value>
+        </eventCode>
+        <eventCode>
+            <valueName>NationalWeatherService</valueName>
+            <value>FLW</value>
+        </eventCode>
+        <effective>2026-09-21T20:35:00-05:00</effective>
+        <onset>2026-09-21T20:35:00-05:00</onset>
+        <expires>2026-09-22T16:00:00-05:00</expires>
+        <senderName>NWS Quad Cities IA IL</senderName>
+        <headline>Flood Warning issued September 21 at 8:35PM CDT until September 22 at 4:00PM CDT by NWS Quad Cities IA IL</headline>
+        <description>...The Flood Warning is extended for the following rivers in Iowa...
+
+Wapsipinicon River near De Witt 4S affecting Clinton and Scott
+Counties.
+
+...The Flood Warning continues for the following rivers in Iowa...
+
+North Skunk River near Sigourney affecting Keokuk County.
+
+* WHAT...Minor flooding is occurring and minor flooding is forecast.
+
+* WHERE...North Skunk River near Sigourney.
+
+* WHEN...Until Tuesday afternoon.
+
+* IMPACTS...At 16.0 feet, Water affects agricultural land, some
+county roads, and farm houses.
+
+* ADDITIONAL DETAILS...
+- At 7:30 PM CDT Monday the stage was 17.0 feet.
+- Forecast...The river is expected to fall below flood stage
+tomorrow morning and continue falling to 7.0 feet Monday,
+September 28.
+- Flood stage is 16.0 feet.
+</description>
+        <instruction>
+
+Turn around, don't drown when encountering flooded roads. Most flood
+deaths occur in vehicles.
+
+Motorists should not attempt to drive around barricades or drive cars
+through flooded areas.
+
+Caution is urged when walking near riverbanks.
+
+The next statement will be issued by Tuesday afternoon.</instruction>
+        <web>http://www.weather.gov</web>
+        <parameter>
+            <valueName>AWIPSidentifier</valueName>
+            <value>FLSDVN</value>
+        </parameter>
+        <parameter>
+            <valueName>WMOidentifier</valueName>
+            <value>WGUS83 KDVN 220135</value>
+        </parameter>
+        <parameter>
+            <valueName>NWSheadline</valueName>
+            <value>FLOOD WARNING NOW IN EFFECT UNTIL TUESDAY AFTERNOON</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>EAS</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>NWEM</value>
+        </parameter>
+        <parameter>
+            <valueName>EAS-ORG</valueName>
+            <value>WXR</value>
+        </parameter>
+        <parameter>
+            <valueName>VTEC</valueName>
+            <value>/O.EXT.KDVN.FL.W.0072.000000T0000Z-260922T2100Z/</value>
+        </parameter>
+        <parameter>
+            <valueName>eventEndingTime</valueName>
+            <value>2026-09-22T16:00:00-05:00</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>CMAS</value>
+        </parameter>
+        <parameter>
+            <valueName>expiredReferences</valueName>
+            <value>w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.54ef3bd7154f5cf18ac081cc84a6111abfbb5b7f.001.1,2026-09-20T20:25:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.7b44638947fa64eff3cccefd4588d528ffabffca.001.1,2026-09-20T09:44:00-05:00</value>
+        </parameter>
+        <area>
+            <areaDesc>Keokuk, IA</areaDesc>
+            <polygon>41.24,-92.06 41.29,-92.4 41.34,-92.4 41.31,-92.13 41.26,-92.01 41.24,-92.06</polygon>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>019107</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>IAC107</value>
+            </geocode>
+        </area>
+    </info>
+</alert>

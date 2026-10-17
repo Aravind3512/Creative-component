@@ -8,6 +8,8 @@ import pytest
 
 from saferev import pilot_protocol as pilot
 
+pytestmark = pytest.mark.usefixtures("frozen_pilot_workspace")
+
 
 def replace_read(monkeypatch, path, content):
     original = Path.read_bytes
@@ -47,7 +49,7 @@ def test_preflight_rebuilds_identical_source_only_task_without_writes(monkeypatc
 
     prefix = pilot.PROMPT.read_text() + "\n"
     assert task.startswith(prefix)
-    payload = json.loads(task[len(prefix):])
+    payload = json.loads(task[len(prefix) :])
     assert set(payload) == {"packet_sha256", "source_packet", "proposal_schema"}
     assert payload["source_packet"] == source_packet
     assert payload["proposal_schema"] == json.loads(pilot.SCHEMA.read_bytes())

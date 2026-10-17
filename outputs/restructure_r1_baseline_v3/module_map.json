@@ -1,0 +1,1597 @@
+{
+  "scope": "all current package Python files; AST static imports, not dynamic/runtime completeness",
+  "modules": [
+    {
+      "path": "src/saferev/__init__.py",
+      "module": "saferev.__init__",
+      "owner": "package",
+      "sha256": "babb3bede13808b5ad99d599a9530d0c9dbf7c0850151536fa430a989d793871",
+      "imports": [],
+      "direct_test_files": [],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/agent_annotation_audit.py",
+      "module": "saferev.agent_annotation_audit",
+      "owner": "historical_research",
+      "sha256": "b05e1882761f8d282207716630cfc5651f502160de319b42c1bb843dfb6c9364",
+      "imports": [
+        "saferev.schemas"
+      ],
+      "direct_test_files": [
+        "tests/test_agent_annotation_audit.py",
+        "tests/test_agent_annotation_v2.py",
+        "tests/test_agent_annotation_v2_audit.py",
+        "tests/test_agent_annotation_v2_update_audit.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/agent_annotation_v2.py",
+      "module": "saferev.agent_annotation_v2",
+      "owner": "historical_research",
+      "sha256": "03bc1d30efb6390be0dbe327106cced52852ccfa8be593babe896b0ce23d9326",
+      "imports": [
+        "saferev.agent_annotation_audit",
+        "saferev.schemas"
+      ],
+      "direct_test_files": [
+        "tests/test_agent_annotation_v2.py",
+        "tests/test_agent_annotation_v2_audit.py",
+        "tests/test_agent_annotation_v2_update_audit.py",
+        "tests/test_decision_replay.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/agent_annotation_v2_audit.py",
+      "module": "saferev.agent_annotation_v2_audit",
+      "owner": "historical_research",
+      "sha256": "a6f5ed4f97a6293b81d042d6e6de6880b43d369fe6bbb977e5a1d52933a17092",
+      "imports": [
+        "saferev.agent_annotation_audit",
+        "saferev.agent_annotation_v2",
+        "saferev.schemas"
+      ],
+      "direct_test_files": [
+        "tests/test_agent_annotation_v2_audit.py",
+        "tests/test_agent_annotation_v2_update_audit.py",
+        "tests/test_decision_replay.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/agent_annotation_v2_update_audit.py",
+      "module": "saferev.agent_annotation_v2_update_audit",
+      "owner": "historical_research",
+      "sha256": "46da900cc3e9cc53825483552b6910233bd7e7b56b8894826610262c7df522b1",
+      "imports": [
+        "saferev.agent_annotation_audit",
+        "saferev.agent_annotation_v2",
+        "saferev.agent_annotation_v2_audit",
+        "saferev.schemas"
+      ],
+      "direct_test_files": [
+        "tests/test_agent_annotation_v2_update_audit.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/annotations.py",
+      "module": "saferev.annotations",
+      "owner": "contracts_and_change",
+      "sha256": "b616d04f5b07482ff502b4d36fc4149f947b5cc13921cc2b62f5be88f372eb83",
+      "imports": [
+        "saferev.chains",
+        "saferev.schemas"
+      ],
+      "direct_test_files": [
+        "tests/test_annotations.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/authored_geography.py",
+      "module": "saferev.authored_geography",
+      "owner": "input_transform",
+      "sha256": "506d03a63a9250a84a82caf129c18dbefaee72fa320766e6a05153be124bb874",
+      "imports": [
+        "saferev.authored_json",
+        "saferev.authored_structure",
+        "saferev.claim_contract",
+        "saferev.scoped_packet"
+      ],
+      "direct_test_files": [
+        "tests/test_authored_geography.py"
+      ],
+      "self_relative_or_pin_lines": [
+        74
+      ],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/authored_json.py",
+      "module": "saferev.authored_json",
+      "owner": "input_transform",
+      "sha256": "807433adde33d6badad370ee8ece79ad86b49fb5428c808a3e1f98478f33aff0",
+      "imports": [
+        "saferev.claim_contract",
+        "saferev.scoped_packet"
+      ],
+      "direct_test_files": [
+        "tests/test_authored_geography.py",
+        "tests/test_authored_json.py",
+        "tests/test_authored_structure.py"
+      ],
+      "self_relative_or_pin_lines": [
+        133
+      ],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/authored_metadata.py",
+      "module": "saferev.authored_metadata",
+      "owner": "input_transform",
+      "sha256": "1e34ea9513f59e373580b19303179d689c873b6d209cab44283206933e0b0cac",
+      "imports": [
+        "saferev.scoped_packet"
+      ],
+      "direct_test_files": [
+        "tests/test_authored_metadata.py"
+      ],
+      "self_relative_or_pin_lines": [
+        31
+      ],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/authored_preserve_all.py",
+      "module": "saferev.authored_preserve_all",
+      "owner": "input_transform",
+      "sha256": "20eccd4f821b9c183f763e6a986a73b29c4ea33cd2b859983860bc83dea10642",
+      "imports": [
+        "saferev.scoped_packet"
+      ],
+      "direct_test_files": [
+        "tests/test_authored_preserve_all.py"
+      ],
+      "self_relative_or_pin_lines": [
+        33
+      ],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/authored_structure.py",
+      "module": "saferev.authored_structure",
+      "owner": "input_transform",
+      "sha256": "714bbac14fa23960564931b435b92bb493cab385844c362121e08f1bc0963cae",
+      "imports": [
+        "saferev.authored_json",
+        "saferev.scoped_packet"
+      ],
+      "direct_test_files": [
+        "tests/test_authored_geography.py",
+        "tests/test_authored_structure.py"
+      ],
+      "self_relative_or_pin_lines": [
+        75
+      ],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/benchmark.py",
+      "module": "saferev.benchmark",
+      "owner": "contracts_and_change",
+      "sha256": "471844deeb8f774367560369aeeed31a674649d4287257de422ef24ad6165977",
+      "imports": [
+        "saferev.schemas",
+        "saferev.state"
+      ],
+      "direct_test_files": [
+        "tests/test_benchmark.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/bounded_http.py",
+      "module": "saferev.bounded_http",
+      "owner": "http_transport",
+      "sha256": "c582bbb9b76010f8eecacf884467b2078b764d6494600fe40ebdb1a8d9195cfb",
+      "imports": [],
+      "direct_test_files": [
+        "tests/test_bounded_http.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/campaign_choice.py",
+      "module": "saferev.campaign_choice",
+      "owner": "collection_and_context",
+      "sha256": "b5cb3e0dc01aed46dbe5452a47d38d3415949681f5519b657c723eb0795c9520",
+      "imports": [
+        "saferev.capture_guard",
+        "saferev.capture_worker",
+        "saferev.fresh_intake",
+        "saferev.nws_body",
+        "saferev.static_acceptance"
+      ],
+      "direct_test_files": [],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/cap.py",
+      "module": "saferev.cap",
+      "owner": "source_ingestion_and_policy",
+      "sha256": "528e09a0f7e6ad7c47b6152f6bea72c50f7833d29738124f8c5a19db577550d1",
+      "imports": [
+        "saferev.http",
+        "saferev.schemas"
+      ],
+      "direct_test_files": [
+        "tests/test_analysis.py",
+        "tests/test_app.py",
+        "tests/test_cap.py",
+        "tests/test_sources.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/cap_carrier.py",
+      "module": "saferev.cap_carrier",
+      "owner": "source_ingestion_and_policy",
+      "sha256": "e84883ae6cf8622d367602953f11a416fa2017aa9a45814cbecb18196240ca88",
+      "imports": [
+        "saferev.cap_policy",
+        "saferev.capture_binding"
+      ],
+      "direct_test_files": [
+        "tests/test_cap_carrier.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/cap_policy.py",
+      "module": "saferev.cap_policy",
+      "owner": "source_ingestion_and_policy",
+      "sha256": "81c94e81992c9da03fed02cbcab9a7a4509ddf9c3375bbd34fd4efd0ed65f982",
+      "imports": [],
+      "direct_test_files": [
+        "tests/test_cap_policy.py",
+        "tests/test_cap_validation.py",
+        "tests/test_ipaws_context.py",
+        "tests/test_policy_inventory.py",
+        "tests/test_source_schema.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/cap_validation.py",
+      "module": "saferev.cap_validation",
+      "owner": "source_ingestion_and_policy",
+      "sha256": "9977b7d9e49ea0812ba6091322757ba2e4551c297d66340819bc547293286ca9",
+      "imports": [
+        "saferev.cap_policy"
+      ],
+      "direct_test_files": [
+        "tests/test_cap_validation.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/capture_binding.py",
+      "module": "saferev.capture_binding",
+      "owner": "collection_and_context",
+      "sha256": "19f0a200d81c2a50b4160758ad9ffb1a709b921809b86eedad5652e2fc4321ee",
+      "imports": [
+        "saferev.capture_worker"
+      ],
+      "direct_test_files": [
+        "tests/test_capture_binding.py",
+        "tests/test_capture_guard.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/capture_guard.py",
+      "module": "saferev.capture_guard",
+      "owner": "collection_and_context",
+      "sha256": "8c8fbc9d69e09cc43ce2ad6b258ac6c459766c406ab7f1541b6697436f4191c2",
+      "imports": [
+        "saferev.bounded_http",
+        "saferev.cap_policy",
+        "saferev.capture_worker",
+        "saferev.fresh_intake",
+        "saferev.static_acceptance"
+      ],
+      "direct_test_files": [
+        "tests/test_capture_guard.py"
+      ],
+      "self_relative_or_pin_lines": [
+        266,
+        268
+      ],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/capture_worker.py",
+      "module": "saferev.capture_worker",
+      "owner": "collection_and_context",
+      "sha256": "ab07c0ec7afac9336d91e3514aaa36d41f7f9be902e149c783f0e2a9817befbd",
+      "imports": [],
+      "direct_test_files": [
+        "tests/test_cap_carrier.py",
+        "tests/test_capture_binding.py",
+        "tests/test_capture_guard.py",
+        "tests/test_capture_worker.py",
+        "tests/test_fresh_intake.py",
+        "tests/test_membership.py",
+        "tests/test_static_acceptance.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/chains.py",
+      "module": "saferev.chains",
+      "owner": "contracts_and_change",
+      "sha256": "3e2737898194b2795671fa33effe49537aca2b3547ae780815b09fbdc6f88f68",
+      "imports": [
+        "saferev.schemas",
+        "saferev.storage"
+      ],
+      "direct_test_files": [
+        "tests/test_annotations.py",
+        "tests/test_cap.py",
+        "tests/test_chains.py",
+        "tests/test_research_ui.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/checkpoint_registry.py",
+      "module": "saferev.checkpoint_registry",
+      "owner": "registry_and_membership",
+      "sha256": "b1f6f0c3b3759cba357168a01020e7e2467daedca96b17ffeebcc7ef2b328754",
+      "imports": [
+        "saferev.group_registry",
+        "saferev.registry_snapshot"
+      ],
+      "direct_test_files": [
+        "tests/test_checkpoint_registry.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/claim_contract.py",
+      "module": "saferev.claim_contract",
+      "owner": "contracts_and_change",
+      "sha256": "009eae996f495ef5e8c8560539381a0035f8ddbebcec3a592917970a417f3c73",
+      "imports": [
+        "saferev.schemas"
+      ],
+      "direct_test_files": [
+        "tests/test_authored_metadata.py",
+        "tests/test_claim_contract.py",
+        "tests/test_research_pipeline.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/corpus_audit.py",
+      "module": "saferev.corpus_audit",
+      "owner": "historical_research",
+      "sha256": "68f4b8c51d17dc558e9e85d74e45bdcaf7a0cf0ae7ed04dcf8e856aaec13e7fa",
+      "imports": [
+        "saferev.cap",
+        "saferev.chains",
+        "saferev.schemas"
+      ],
+      "direct_test_files": [
+        "tests/test_corpus_audit.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/decision_replay.py",
+      "module": "saferev.decision_replay",
+      "owner": "historical_research",
+      "sha256": "d2a0dbcf2c85bbc9f9c07a6a4dc5ad4bf64376c29012622fa334410a2720ba5a",
+      "imports": [
+        "saferev.agent_annotation_audit",
+        "saferev.agent_annotation_v2_audit",
+        "saferev.agent_annotation_v2_update_audit",
+        "saferev.corpus_audit",
+        "saferev.eval_split",
+        "saferev.schemas",
+        "saferev.source_manifest"
+      ],
+      "direct_test_files": [
+        "tests/test_decision_replay.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/development_packet.py",
+      "module": "saferev.development_packet",
+      "owner": "historical_research",
+      "sha256": "eeae93f752bb954a347e3e1c5f35f43676c8248623972862d2b623184e8b77ea",
+      "imports": [
+        "saferev.agent_annotation_audit",
+        "saferev.agent_annotation_v2_update_audit",
+        "saferev.corpus_audit",
+        "saferev.eval_split",
+        "saferev.source_manifest"
+      ],
+      "direct_test_files": [
+        "tests/test_development_packet.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/eval_split.py",
+      "module": "saferev.eval_split",
+      "owner": "historical_research",
+      "sha256": "ed09c608aedf268fa12ee668e1be13719a60c85385dc316742a44000ef03f455",
+      "imports": [],
+      "direct_test_files": [
+        "tests/test_eval_split.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/fresh_intake.py",
+      "module": "saferev.fresh_intake",
+      "owner": "collection_and_context",
+      "sha256": "6117c81d356b2a2aeb2a02118432e48796cbbb546ebf45737e29e37490d0b40c",
+      "imports": [
+        "saferev.cap_carrier",
+        "saferev.cap_policy",
+        "saferev.capture_binding",
+        "saferev.capture_worker",
+        "saferev.group_registry",
+        "saferev.gtfs_policy",
+        "saferev.mechanical_groups",
+        "saferev.wzdx_policy"
+      ],
+      "direct_test_files": [
+        "tests/test_fresh_intake.py",
+        "tests/test_nws_attachment.py",
+        "tests/test_static_acceptance.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/frozen_reproduction.py",
+      "module": "saferev.frozen_reproduction",
+      "owner": "historical_research",
+      "sha256": "6c3b919e034cd5f9a40f7ce56381ba978de4059fc910cf86196ae45d5224fc07",
+      "imports": [
+        "saferev.pilot_protocol"
+      ],
+      "direct_test_files": [
+        "tests/conftest.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/group_registry.py",
+      "module": "saferev.group_registry",
+      "owner": "registry_and_membership",
+      "sha256": "1fc5e0c4a158459daed76736c3779da241e88bc9a8e55e27ea655c5d40f57390",
+      "imports": [
+        "saferev.cap_policy",
+        "saferev.capture_worker",
+        "saferev.registry_snapshot"
+      ],
+      "direct_test_files": [
+        "tests/test_checkpoint_registry.py",
+        "tests/test_fresh_intake.py",
+        "tests/test_group_registry.py",
+        "tests/test_mechanical_groups.py",
+        "tests/test_membership.py",
+        "tests/test_metadata_index.py",
+        "tests/test_nws_attachment.py",
+        "tests/test_nws_body_binding.py",
+        "tests/test_nws_cohort.py",
+        "tests/test_nws_cohort_audit.py",
+        "tests/test_registry_snapshot.py",
+        "tests/test_research_pipeline.py",
+        "tests/test_sealed_membership.py",
+        "tests/test_static_acceptance.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/gtfs_policy.py",
+      "module": "saferev.gtfs_policy",
+      "owner": "source_ingestion_and_policy",
+      "sha256": "87c5d98f44ef2b42182f72badef66a9296cabe738245120bdc39a67370d6950c",
+      "imports": [
+        "saferev.cap_policy"
+      ],
+      "direct_test_files": [
+        "tests/test_gtfs_policy.py",
+        "tests/test_policy_inventory.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/http.py",
+      "module": "saferev.http",
+      "owner": "http_transport",
+      "sha256": "b4473b7bc51ea135fe4a96233c0a4f883d481d957e4f4fb5a086dbbc9fd786a0",
+      "imports": [],
+      "direct_test_files": [
+        "tests/test_sources.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/ipaws_context.py",
+      "module": "saferev.ipaws_context",
+      "owner": "source_ingestion_and_policy",
+      "sha256": "3e0543aa0982df47fb3e099e5cbe3cadd2774d7f79565da64c6137e6def5a400",
+      "imports": [
+        "saferev.cap_policy",
+        "saferev.cap_validation",
+        "saferev.source_schema"
+      ],
+      "direct_test_files": [
+        "tests/test_ipaws_context.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/mechanical_groups.py",
+      "module": "saferev.mechanical_groups",
+      "owner": "registry_and_membership",
+      "sha256": "8bb2545f98076c9beb699fd99d4e0e5ad589522cd5aa607cee3d550e2212eab6",
+      "imports": [
+        "saferev.cap_carrier",
+        "saferev.cap_policy",
+        "saferev.group_registry",
+        "saferev.gtfs_policy",
+        "saferev.wzdx_policy"
+      ],
+      "direct_test_files": [
+        "tests/test_fresh_intake.py",
+        "tests/test_mechanical_groups.py",
+        "tests/test_membership.py",
+        "tests/test_metadata_index.py",
+        "tests/test_nws_cohort.py",
+        "tests/test_research_pipeline.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/membership.py",
+      "module": "saferev.membership",
+      "owner": "registry_and_membership",
+      "sha256": "35a4201c2eea8a2fc683cfa3f3d87902c17ea58c467f072255faec820eaa4a09",
+      "imports": [
+        "saferev.cap_policy",
+        "saferev.capture_worker",
+        "saferev.group_registry",
+        "saferev.mechanical_groups",
+        "saferev.metadata_index",
+        "saferev.sealed_membership",
+        "saferev.source_acceptance",
+        "saferev.static_acceptance"
+      ],
+      "direct_test_files": [
+        "tests/test_membership.py",
+        "tests/test_sealed_membership.py"
+      ],
+      "self_relative_or_pin_lines": [
+        227
+      ],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/metadata_index.py",
+      "module": "saferev.metadata_index",
+      "owner": "registry_and_membership",
+      "sha256": "85fb55389043a0a601fb49c97e89bdd2352c8293bb4a7a5bee6029281080cbbe",
+      "imports": [
+        "saferev.group_registry",
+        "saferev.mechanical_groups"
+      ],
+      "direct_test_files": [
+        "tests/test_fresh_intake.py",
+        "tests/test_membership.py",
+        "tests/test_metadata_index.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/nws_attachment.py",
+      "module": "saferev.nws_attachment",
+      "owner": "collection_and_context",
+      "sha256": "25ad17b5bd0ca57bbfd8542e25b1e297987a7c3555beda29eded5a4b57df55b0",
+      "imports": [
+        "saferev.cap_policy",
+        "saferev.cap_validation",
+        "saferev.capture_worker",
+        "saferev.group_registry",
+        "saferev.mechanical_groups",
+        "saferev.metadata_index",
+        "saferev.nws_body",
+        "saferev.nws_body_binding",
+        "saferev.source_schema",
+        "saferev.static_acceptance"
+      ],
+      "direct_test_files": [
+        "tests/test_nws_attachment.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/nws_body.py",
+      "module": "saferev.nws_body",
+      "owner": "collection_and_context",
+      "sha256": "a68d3c3be87fd410b1581d2be79c431095d4e2529b0428fcf66febed91fa6158",
+      "imports": [
+        "saferev.cap_carrier",
+        "saferev.cap_policy",
+        "saferev.capture_binding",
+        "saferev.capture_worker",
+        "saferev.group_registry",
+        "saferev.membership",
+        "saferev.static_acceptance"
+      ],
+      "direct_test_files": [
+        "tests/test_nws_attachment.py",
+        "tests/test_nws_body.py",
+        "tests/test_nws_body_binding.py"
+      ],
+      "self_relative_or_pin_lines": [
+        251,
+        298
+      ],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/nws_body_binding.py",
+      "module": "saferev.nws_body_binding",
+      "owner": "collection_and_context",
+      "sha256": "7e805aa159913b281a33abf0f196fecfd5a39a93fd797fca45ae6b5b24407423",
+      "imports": [
+        "saferev.cap_carrier",
+        "saferev.cap_policy",
+        "saferev.capture_binding",
+        "saferev.group_registry",
+        "saferev.nws_body"
+      ],
+      "direct_test_files": [
+        "tests/test_nws_body_binding.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/nws_cohort.py",
+      "module": "saferev.nws_cohort",
+      "owner": "collection_and_context",
+      "sha256": "accf7cf79e0c5ef686c8463894d7e462fb402e45a098aa7ee9c41f1b3c3559bc",
+      "imports": [
+        "saferev.cap_policy",
+        "saferev.group_registry",
+        "saferev.mechanical_groups",
+        "saferev.metadata_index",
+        "saferev.nws_attachment",
+        "saferev.nws_body",
+        "saferev.static_acceptance"
+      ],
+      "direct_test_files": [
+        "tests/test_nws_cohort.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/nws_cohort_audit.py",
+      "module": "saferev.nws_cohort_audit",
+      "owner": "collection_and_context",
+      "sha256": "d1f3d46a280dd279288e10e5d973992f8da33607dddc7ff84487343cb1ab65bf",
+      "imports": [
+        "saferev.group_registry",
+        "saferev.mechanical_groups",
+        "saferev.metadata_index",
+        "saferev.nws_attachment",
+        "saferev.nws_cohort"
+      ],
+      "direct_test_files": [
+        "tests/test_nws_cohort_audit.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/ollama_client.py",
+      "module": "saferev.ollama_client",
+      "owner": "model_integration",
+      "sha256": "4a4b3db2a7f66851a7b81c1a9564041ea8cbfb3899ad3f87ef42a0b43e79fc6b",
+      "imports": [
+        "saferev.bounded_http",
+        "saferev.schemas"
+      ],
+      "direct_test_files": [
+        "tests/test_analysis.py",
+        "tests/test_state.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/pilot_protocol.py",
+      "module": "saferev.pilot_protocol",
+      "owner": "historical_research",
+      "sha256": "bbb18d7edaa7b2b8ff2a30de19fee38efce32598a1130d272f5f31a0dabac456",
+      "imports": [
+        "saferev.development_packet",
+        "saferev.proposal_dry_run"
+      ],
+      "direct_test_files": [
+        "tests/test_pilot_protocol.py"
+      ],
+      "self_relative_or_pin_lines": [
+        29
+      ],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/pipeline_ui.py",
+      "module": "saferev.pipeline_ui",
+      "owner": "presentation",
+      "sha256": "063e36b0a7e34bab6a6e6abcfc643db7a465fd05bab79aee13422247300f29cb",
+      "imports": [
+        "saferev.ui.pipeline"
+      ],
+      "direct_test_files": [
+        "tests/test_ui_layout.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "already_grouped_or_compatibility"
+    },
+    {
+      "path": "src/saferev/policy_inventory.py",
+      "module": "saferev.policy_inventory",
+      "owner": "source_ingestion_and_policy",
+      "sha256": "ddb538c1de46315efdc35cc329dcb323808b0e1a4b4955028eba08e68fe15306",
+      "imports": [
+        "saferev.cap_policy",
+        "saferev.cap_validation",
+        "saferev.gtfs_policy",
+        "saferev.ipaws_context",
+        "saferev.source_schema",
+        "saferev.wzdx_policy"
+      ],
+      "direct_test_files": [
+        "tests/test_policy_inventory.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/proposal_adapter.py",
+      "module": "saferev.proposal_adapter",
+      "owner": "contracts_and_change",
+      "sha256": "2a5b38407c64969303e2da259cfcaede74ec7e3922ea4da2b301130cad8f607a",
+      "imports": [
+        "saferev.schemas",
+        "saferev.state"
+      ],
+      "direct_test_files": [
+        "tests/test_proposal_adapter.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/proposal_dry_run.py",
+      "module": "saferev.proposal_dry_run",
+      "owner": "historical_research",
+      "sha256": "5bcbb7a8c66ecd64df71f9ff2c83beecef85f41e738a66fd67de1715bdd20a8a",
+      "imports": [
+        "saferev.agent_annotation_v2",
+        "saferev.development_packet",
+        "saferev.schemas"
+      ],
+      "direct_test_files": [
+        "tests/test_proposal_dry_run.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/recovery_audit.py",
+      "module": "saferev.recovery_audit",
+      "owner": "historical_research",
+      "sha256": "a03ea4696ec2f2b88e228353e3f1b331789595192f909b9d93f89ff885759744",
+      "imports": [],
+      "direct_test_files": [
+        "tests/test_recovery_audit.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/registry_snapshot.py",
+      "module": "saferev.registry_snapshot",
+      "owner": "registry_and_membership",
+      "sha256": "c6f6904ae735036cbe7a9cf934b61d3f46bc8201cc9dc65fb59da7bde66c908f",
+      "imports": [
+        "saferev.cap_policy",
+        "saferev.capture_worker"
+      ],
+      "direct_test_files": [
+        "tests/test_registry_snapshot.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/research_admission.py",
+      "module": "saferev.research_admission",
+      "owner": "research_workflow",
+      "sha256": "af36d998aa6e045c9952ad7d0c16c1f3879a9f93c4821e20b5aeb62ab4e07f47",
+      "imports": [
+        "saferev.claim_contract",
+        "saferev.group_registry",
+        "saferev.metadata_index",
+        "saferev.registry_snapshot",
+        "saferev.research_contract"
+      ],
+      "direct_test_files": [
+        "tests/test_research_pipeline.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/research_contract.py",
+      "module": "saferev.research_contract",
+      "owner": "research_workflow",
+      "sha256": "197093d7d40c69934eaae395ee4a59fe043cc7b9bfd8adef23896d02ac48a6cd",
+      "imports": [
+        "saferev.claim_contract"
+      ],
+      "direct_test_files": [
+        "tests/test_research_native.py",
+        "tests/test_research_pipeline.py"
+      ],
+      "self_relative_or_pin_lines": [
+        29,
+        41
+      ],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/research_demo.py",
+      "module": "saferev.research_demo",
+      "owner": "research_workflow",
+      "sha256": "dd4d1b113f7ee846993238209d8cf6d819ff1f105f347cc35cd30c906cc3b341",
+      "imports": [
+        "saferev.claim_contract",
+        "saferev.research_contract",
+        "saferev.research_model",
+        "saferev.research_store",
+        "saferev.research_worker"
+      ],
+      "direct_test_files": [
+        "tests/test_research_native.py",
+        "tests/test_research_pipeline.py"
+      ],
+      "self_relative_or_pin_lines": [
+        136,
+        152
+      ],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/research_model.py",
+      "module": "saferev.research_model",
+      "owner": "model_integration",
+      "sha256": "a5273831bdee69d4baba557d1b5dc02c7a33447577228d127c897b7def5c619d",
+      "imports": [
+        "saferev.bounded_http",
+        "saferev.claim_contract",
+        "saferev.research_contract",
+        "saferev.research_native"
+      ],
+      "direct_test_files": [
+        "tests/test_research_pipeline.py"
+      ],
+      "self_relative_or_pin_lines": [
+        77,
+        178
+      ],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/research_native.py",
+      "module": "saferev.research_native",
+      "owner": "model_integration",
+      "sha256": "41405a4e104031d1c8b673d9ae695a7a7d3108b5813dc84d379a7297eb145b6d",
+      "imports": [
+        "saferev.claim_contract",
+        "saferev.research_contract"
+      ],
+      "direct_test_files": [
+        "tests/test_research_native.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/research_store.py",
+      "module": "saferev.research_store",
+      "owner": "research_workflow",
+      "sha256": "2c0e6f8c5934a94d4289ab0d0ba3527296e28b3d2b5eb2bcb04d4d20f5d3067f",
+      "imports": [
+        "saferev.claim_contract",
+        "saferev.research_admission",
+        "saferev.research_contract"
+      ],
+      "direct_test_files": [
+        "tests/test_pipeline_ui.py",
+        "tests/test_research_native.py",
+        "tests/test_research_pipeline.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/research_ui.py",
+      "module": "saferev.research_ui",
+      "owner": "presentation",
+      "sha256": "cdf1760efe844163e95c366d2eeb17305b58d940bc0a681d992c7de789022765",
+      "imports": [
+        "saferev.ui.research"
+      ],
+      "direct_test_files": [
+        "tests/test_research_ui.py",
+        "tests/test_ui_layout.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "already_grouped_or_compatibility"
+    },
+    {
+      "path": "src/saferev/research_worker.py",
+      "module": "saferev.research_worker",
+      "owner": "research_workflow",
+      "sha256": "259e6820af78c80df100e4d84748ce09e8f235b7d21a1ff3b57b00c3f4780ef4",
+      "imports": [
+        "saferev.claim_contract",
+        "saferev.research_admission",
+        "saferev.research_contract",
+        "saferev.research_demo",
+        "saferev.research_model",
+        "saferev.research_native",
+        "saferev.research_store"
+      ],
+      "direct_test_files": [
+        "tests/test_research_native.py",
+        "tests/test_research_pipeline.py"
+      ],
+      "self_relative_or_pin_lines": [
+        92,
+        170
+      ],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/schemas.py",
+      "module": "saferev.schemas",
+      "owner": "contracts_and_change",
+      "sha256": "d1a8099cb6ff30a014b7ba912f1960f15be4228e109501b6b38c36f71fae2cde",
+      "imports": [],
+      "direct_test_files": [
+        "tests/test_analysis.py",
+        "tests/test_annotations.py",
+        "tests/test_app.py",
+        "tests/test_benchmark.py",
+        "tests/test_chains.py",
+        "tests/test_claim_contract.py",
+        "tests/test_proposal_adapter.py",
+        "tests/test_source_manifest.py",
+        "tests/test_state.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/scoped_packet.py",
+      "module": "saferev.scoped_packet",
+      "owner": "input_transform",
+      "sha256": "91e3636beda3087f5940b39a133be8b67ebe80019e64088c9b9ae85c8469cf2d",
+      "imports": [
+        "saferev.claim_contract"
+      ],
+      "direct_test_files": [
+        "tests/test_authored_geography.py",
+        "tests/test_authored_json.py",
+        "tests/test_authored_metadata.py",
+        "tests/test_authored_preserve_all.py",
+        "tests/test_scoped_packet.py"
+      ],
+      "self_relative_or_pin_lines": [
+        130
+      ],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/sealed_membership.py",
+      "module": "saferev.sealed_membership",
+      "owner": "registry_and_membership",
+      "sha256": "d42fd943d9e2f045d820358897de2d4444c547e16927495f8def332e2e8ac655",
+      "imports": [
+        "saferev.cap_policy",
+        "saferev.capture_guard",
+        "saferev.capture_worker",
+        "saferev.static_acceptance"
+      ],
+      "direct_test_files": [
+        "tests/test_sealed_membership.py"
+      ],
+      "self_relative_or_pin_lines": [
+        101,
+        115
+      ],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/sequence_paths.py",
+      "module": "saferev.sequence_paths",
+      "owner": "contracts_and_change",
+      "sha256": "b10b2835744e7ad00f025e6e0f5ef9e41bc3cfe9958f0e411acb4469504658f0",
+      "imports": [],
+      "direct_test_files": [
+        "tests/test_sequence_paths.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/source_acceptance.py",
+      "module": "saferev.source_acceptance",
+      "owner": "source_ingestion_and_policy",
+      "sha256": "8cd1418a0cef67a5620ec3f0be9406c21c68962c7b61bb2839cee4857916fef7",
+      "imports": [
+        "saferev.cap_carrier",
+        "saferev.cap_policy",
+        "saferev.cap_validation",
+        "saferev.capture_binding",
+        "saferev.capture_worker",
+        "saferev.fresh_intake",
+        "saferev.group_registry",
+        "saferev.gtfs_policy",
+        "saferev.ipaws_context",
+        "saferev.source_schema",
+        "saferev.static_acceptance",
+        "saferev.wzdx_policy"
+      ],
+      "direct_test_files": [
+        "tests/test_source_acceptance.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/source_manifest.py",
+      "module": "saferev.source_manifest",
+      "owner": "historical_research",
+      "sha256": "b9a37f697fcf1f0a3fabd1aa2d47867aeff3a09d77fd0f53a2d24c1be5355458",
+      "imports": [
+        "saferev.chains",
+        "saferev.corpus_audit",
+        "saferev.schemas"
+      ],
+      "direct_test_files": [
+        "tests/test_source_manifest.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/source_schema.py",
+      "module": "saferev.source_schema",
+      "owner": "source_ingestion_and_policy",
+      "sha256": "d00c184685049033a34c5f13cc93b5397b4ac267aa43c326e9ac7bd51f7194f5",
+      "imports": [
+        "saferev.cap_policy",
+        "saferev.wzdx_policy"
+      ],
+      "direct_test_files": [
+        "tests/test_source_schema.py"
+      ],
+      "self_relative_or_pin_lines": [
+        23
+      ],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/sources.py",
+      "module": "saferev.sources",
+      "owner": "source_ingestion_and_policy",
+      "sha256": "5aea00fb23898d8782509b3b05cb2d39a8a699095353995ec27017b006a7c94b",
+      "imports": [
+        "saferev.bounded_http",
+        "saferev.cap",
+        "saferev.schemas",
+        "saferev.transit"
+      ],
+      "direct_test_files": [
+        "tests/test_app.py",
+        "tests/test_sources.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/state.py",
+      "module": "saferev.state",
+      "owner": "contracts_and_change",
+      "sha256": "1007a94f75604843501f5c39d3efbd7155daf429d69da278b7a13b7ee87078f3",
+      "imports": [
+        "saferev.schemas"
+      ],
+      "direct_test_files": [
+        "tests/test_claim_contract.py",
+        "tests/test_state.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/static_acceptance.py",
+      "module": "saferev.static_acceptance",
+      "owner": "collection_and_context",
+      "sha256": "fe34328d468cc48850396c81b8a38c03d553a08e700682cde2a1c5abc1f56bb6",
+      "imports": [
+        "saferev.cap_policy",
+        "saferev.capture_binding",
+        "saferev.capture_worker",
+        "saferev.group_registry",
+        "saferev.gtfs_policy",
+        "saferev.static_context"
+      ],
+      "direct_test_files": [
+        "tests/test_nws_attachment.py",
+        "tests/test_nws_body.py",
+        "tests/test_sealed_membership.py",
+        "tests/test_source_acceptance.py",
+        "tests/test_static_acceptance.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/static_context.py",
+      "module": "saferev.static_context",
+      "owner": "collection_and_context",
+      "sha256": "3c3d1ef5589a520b3e0ccbc31a99762e184fbce3764ebbf7c02815d640f062e5",
+      "imports": [
+        "saferev.bounded_http",
+        "saferev.capture_worker"
+      ],
+      "direct_test_files": [
+        "tests/test_static_acceptance.py",
+        "tests/test_static_context.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/storage.py",
+      "module": "saferev.storage",
+      "owner": "persistence",
+      "sha256": "bafe9c85b7dc7ac28871c7a2cbf2d61ce268ccca2a7c067d185b51ffbd496839",
+      "imports": [
+        "saferev.schemas"
+      ],
+      "direct_test_files": [
+        "tests/test_analysis.py",
+        "tests/test_app.py",
+        "tests/test_chains.py",
+        "tests/test_state.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/transit.py",
+      "module": "saferev.transit",
+      "owner": "source_ingestion_and_policy",
+      "sha256": "ac7178f6559d13022a3d6bb543e09f73562f4bc9d31d313d0c7b4b70e30b33f1",
+      "imports": [
+        "saferev.schemas"
+      ],
+      "direct_test_files": [
+        "tests/test_sources.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    },
+    {
+      "path": "src/saferev/ui/__init__.py",
+      "module": "saferev.ui.__init__",
+      "owner": "presentation",
+      "sha256": "efd6a9a921f9920bb760e178e6e74efadcfe7ee7b88fbc8f5b4419d11463c0f4",
+      "imports": [],
+      "direct_test_files": [],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "already_grouped_or_compatibility"
+    },
+    {
+      "path": "src/saferev/ui/pipeline.py",
+      "module": "saferev.ui.pipeline",
+      "owner": "presentation",
+      "sha256": "e6b87602988cd05fe59e3874df44fd54d961e43b99ca80bbb4715e5f90331c7f",
+      "imports": [
+        "saferev.claim_contract",
+        "saferev.research_contract",
+        "saferev.research_demo",
+        "saferev.research_model",
+        "saferev.research_store"
+      ],
+      "direct_test_files": [],
+      "self_relative_or_pin_lines": [
+        19
+      ],
+      "move_decision": "already_grouped_or_compatibility"
+    },
+    {
+      "path": "src/saferev/ui/research.py",
+      "module": "saferev.ui.research",
+      "owner": "presentation",
+      "sha256": "6182f658380cdaf55dd70c086d12d5087aae90d0046613d514d004469cce646c",
+      "imports": [
+        "saferev.annotations",
+        "saferev.benchmark",
+        "saferev.chains",
+        "saferev.schemas"
+      ],
+      "direct_test_files": [],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "already_grouped_or_compatibility"
+    },
+    {
+      "path": "src/saferev/wzdx_policy.py",
+      "module": "saferev.wzdx_policy",
+      "owner": "source_ingestion_and_policy",
+      "sha256": "bcddd58807a3f185560c0e40411d4d4f8819f24d7a8671aea72d7b28d66eb7cf",
+      "imports": [
+        "saferev.cap_carrier",
+        "saferev.cap_policy"
+      ],
+      "direct_test_files": [
+        "tests/test_membership.py",
+        "tests/test_policy_inventory.py",
+        "tests/test_source_schema.py",
+        "tests/test_wzdx_policy.py"
+      ],
+      "self_relative_or_pin_lines": [],
+      "move_decision": "retain_existing_path; feature grouping documented; future moves need pin/caller review"
+    }
+  ],
+  "ui_dependency_violations": [],
+  "test_file_imports": {
+    "tests/conftest.py": [
+      "saferev.frozen_reproduction"
+    ],
+    "tests/test_agent_annotation_audit.py": [
+      "saferev.agent_annotation_audit"
+    ],
+    "tests/test_agent_annotation_v2.py": [
+      "saferev.agent_annotation_audit",
+      "saferev.agent_annotation_v2"
+    ],
+    "tests/test_agent_annotation_v2_audit.py": [
+      "saferev.agent_annotation_audit",
+      "saferev.agent_annotation_v2",
+      "saferev.agent_annotation_v2_audit"
+    ],
+    "tests/test_agent_annotation_v2_update_audit.py": [
+      "saferev.agent_annotation_audit",
+      "saferev.agent_annotation_v2",
+      "saferev.agent_annotation_v2_audit",
+      "saferev.agent_annotation_v2_update_audit"
+    ],
+    "tests/test_analysis.py": [
+      "saferev.cap",
+      "saferev.ollama_client",
+      "saferev.schemas",
+      "saferev.storage"
+    ],
+    "tests/test_annotations.py": [
+      "saferev.annotations",
+      "saferev.chains",
+      "saferev.schemas"
+    ],
+    "tests/test_app.py": [
+      "saferev.cap",
+      "saferev.schemas",
+      "saferev.sources",
+      "saferev.storage"
+    ],
+    "tests/test_authored_geography.py": [
+      "saferev.authored_geography",
+      "saferev.authored_json",
+      "saferev.authored_structure",
+      "saferev.scoped_packet"
+    ],
+    "tests/test_authored_json.py": [
+      "saferev.authored_json",
+      "saferev.scoped_packet"
+    ],
+    "tests/test_authored_metadata.py": [
+      "saferev.authored_metadata",
+      "saferev.claim_contract",
+      "saferev.scoped_packet"
+    ],
+    "tests/test_authored_preserve_all.py": [
+      "saferev.authored_preserve_all",
+      "saferev.scoped_packet"
+    ],
+    "tests/test_authored_structure.py": [
+      "saferev.authored_json",
+      "saferev.authored_structure"
+    ],
+    "tests/test_benchmark.py": [
+      "saferev.benchmark",
+      "saferev.schemas"
+    ],
+    "tests/test_bounded_http.py": [
+      "saferev.bounded_http"
+    ],
+    "tests/test_cap.py": [
+      "saferev.cap",
+      "saferev.chains"
+    ],
+    "tests/test_cap_carrier.py": [
+      "saferev.cap_carrier",
+      "saferev.capture_worker"
+    ],
+    "tests/test_cap_policy.py": [
+      "saferev.cap_policy"
+    ],
+    "tests/test_cap_validation.py": [
+      "saferev.cap_policy",
+      "saferev.cap_validation"
+    ],
+    "tests/test_capture_binding.py": [
+      "saferev.capture_binding",
+      "saferev.capture_worker"
+    ],
+    "tests/test_capture_guard.py": [
+      "saferev.capture_binding",
+      "saferev.capture_guard",
+      "saferev.capture_worker"
+    ],
+    "tests/test_capture_worker.py": [
+      "saferev.capture_worker"
+    ],
+    "tests/test_chains.py": [
+      "saferev.chains",
+      "saferev.schemas",
+      "saferev.storage"
+    ],
+    "tests/test_checkpoint_registry.py": [
+      "saferev.checkpoint_registry",
+      "saferev.group_registry"
+    ],
+    "tests/test_claim_contract.py": [
+      "saferev.claim_contract",
+      "saferev.schemas",
+      "saferev.state"
+    ],
+    "tests/test_corpus_audit.py": [
+      "saferev.corpus_audit"
+    ],
+    "tests/test_decision_replay.py": [
+      "saferev.agent_annotation_v2",
+      "saferev.agent_annotation_v2_audit",
+      "saferev.decision_replay"
+    ],
+    "tests/test_development_packet.py": [
+      "saferev.development_packet"
+    ],
+    "tests/test_eval_split.py": [
+      "saferev.eval_split"
+    ],
+    "tests/test_fresh_intake.py": [
+      "saferev.capture_worker",
+      "saferev.fresh_intake",
+      "saferev.group_registry",
+      "saferev.mechanical_groups",
+      "saferev.metadata_index"
+    ],
+    "tests/test_group_registry.py": [
+      "saferev.group_registry"
+    ],
+    "tests/test_gtfs_policy.py": [
+      "saferev.gtfs_policy"
+    ],
+    "tests/test_ipaws_context.py": [
+      "saferev.cap_policy",
+      "saferev.ipaws_context"
+    ],
+    "tests/test_mechanical_groups.py": [
+      "saferev.group_registry",
+      "saferev.mechanical_groups"
+    ],
+    "tests/test_membership.py": [
+      "saferev.capture_worker",
+      "saferev.group_registry",
+      "saferev.mechanical_groups",
+      "saferev.membership",
+      "saferev.metadata_index",
+      "saferev.wzdx_policy"
+    ],
+    "tests/test_metadata_index.py": [
+      "saferev.group_registry",
+      "saferev.mechanical_groups",
+      "saferev.metadata_index"
+    ],
+    "tests/test_nws_attachment.py": [
+      "saferev.fresh_intake",
+      "saferev.group_registry",
+      "saferev.nws_attachment",
+      "saferev.nws_body",
+      "saferev.static_acceptance"
+    ],
+    "tests/test_nws_body.py": [
+      "saferev.nws_body",
+      "saferev.static_acceptance"
+    ],
+    "tests/test_nws_body_binding.py": [
+      "saferev.group_registry",
+      "saferev.nws_body",
+      "saferev.nws_body_binding"
+    ],
+    "tests/test_nws_cohort.py": [
+      "saferev.group_registry",
+      "saferev.mechanical_groups",
+      "saferev.nws_cohort"
+    ],
+    "tests/test_nws_cohort_audit.py": [
+      "saferev.group_registry",
+      "saferev.nws_cohort_audit"
+    ],
+    "tests/test_pilot_protocol.py": [
+      "saferev.pilot_protocol"
+    ],
+    "tests/test_pipeline_ui.py": [
+      "saferev.research_store"
+    ],
+    "tests/test_policy_inventory.py": [
+      "saferev.cap_policy",
+      "saferev.gtfs_policy",
+      "saferev.policy_inventory",
+      "saferev.wzdx_policy"
+    ],
+    "tests/test_proposal_adapter.py": [
+      "saferev.proposal_adapter",
+      "saferev.schemas"
+    ],
+    "tests/test_proposal_dry_run.py": [
+      "saferev.proposal_dry_run"
+    ],
+    "tests/test_recovery_audit.py": [
+      "saferev.recovery_audit"
+    ],
+    "tests/test_registry_snapshot.py": [
+      "saferev.group_registry",
+      "saferev.registry_snapshot"
+    ],
+    "tests/test_research_native.py": [
+      "saferev.research_contract",
+      "saferev.research_demo",
+      "saferev.research_native",
+      "saferev.research_store",
+      "saferev.research_worker"
+    ],
+    "tests/test_research_pipeline.py": [
+      "saferev.claim_contract",
+      "saferev.group_registry",
+      "saferev.mechanical_groups",
+      "saferev.research_admission",
+      "saferev.research_contract",
+      "saferev.research_demo",
+      "saferev.research_model",
+      "saferev.research_store",
+      "saferev.research_worker"
+    ],
+    "tests/test_research_ui.py": [
+      "saferev.chains",
+      "saferev.research_ui"
+    ],
+    "tests/test_restore_research_data.py": [],
+    "tests/test_scoped_packet.py": [
+      "saferev.scoped_packet"
+    ],
+    "tests/test_sealed_membership.py": [
+      "saferev.group_registry",
+      "saferev.membership",
+      "saferev.sealed_membership",
+      "saferev.static_acceptance"
+    ],
+    "tests/test_sequence_paths.py": [
+      "saferev.sequence_paths"
+    ],
+    "tests/test_source_acceptance.py": [
+      "saferev.source_acceptance",
+      "saferev.static_acceptance"
+    ],
+    "tests/test_source_manifest.py": [
+      "saferev.schemas",
+      "saferev.source_manifest"
+    ],
+    "tests/test_source_schema.py": [
+      "saferev.cap_policy",
+      "saferev.source_schema",
+      "saferev.wzdx_policy"
+    ],
+    "tests/test_sources.py": [
+      "saferev.cap",
+      "saferev.http",
+      "saferev.sources",
+      "saferev.transit"
+    ],
+    "tests/test_state.py": [
+      "saferev.ollama_client",
+      "saferev.schemas",
+      "saferev.state",
+      "saferev.storage"
+    ],
+    "tests/test_static_acceptance.py": [
+      "saferev.capture_worker",
+      "saferev.fresh_intake",
+      "saferev.group_registry",
+      "saferev.static_acceptance",
+      "saferev.static_context"
+    ],
+    "tests/test_static_context.py": [
+      "saferev.static_context"
+    ],
+    "tests/test_ui_layout.py": [
+      "saferev.pipeline_ui",
+      "saferev.research_ui",
+      "saferev.ui"
+    ],
+    "tests/test_wzdx_policy.py": [
+      "saferev.wzdx_policy"
+    ]
+  }
+}

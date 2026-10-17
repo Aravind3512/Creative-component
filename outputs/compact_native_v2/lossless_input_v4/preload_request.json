@@ -1,0 +1,1 @@
+{"model": "qwen3:4b", "stream": false, "keep_alive": "5m", "options": {"num_ctx": 8192}}

@@ -24,11 +24,27 @@ from saferev.research_contract import (
     validate_extraction,
 )
 from saferev.research_model import LocalOllama, ModelConfig, ModelGateway
+from saferev.research_native import (
+    NativeAssessment,
+    NativeReview,
+    bind_assessment,
+    bind_review,
+    declared_extraction,
+)
 from saferev.research_store import Job, ResearchStore, Status
 
 
 class InferenceFailure(RuntimeError):
     """Terminal attempt failure, distinct from a successfully parsed gate rejection."""
+
+
+def _bind_native_assessment(
+    native: NativeAssessment, packet: ResearchPacket, extraction: ExtractedCatalog
+) -> ClaimAssessment:
+    try:
+        return bind_assessment(native, packet, extraction)
+    except ValueError as error:
+        raise InferenceFailure(f"Native output mapping failed: {error}") from error
 
 
 @contextmanager
@@ -180,14 +196,29 @@ def process_job(store: ResearchStore, job: Job, gateway: ModelGateway, deadline:
             )
             return
         original = packet.model_dump(mode="json")
-        extraction = validate_extraction(
-            ExtractedCatalog.model_validate(
-                _call(
-                    store, job, gateway, "extract", {"packet": original}, ExtractedCatalog, deadline
-                )
-            ),
-            packet,
+        compact = gateway.configuration().get("interface") == "compact-native-v2"
+        extraction = (
+            validate_extraction(declared_extraction(packet), packet)
+            if compact
+            else validate_extraction(
+                ExtractedCatalog.model_validate(
+                    _call(
+                        store,
+                        job,
+                        gateway,
+                        "extract",
+                        {"packet": original},
+                        ExtractedCatalog,
+                        deadline,
+                    )
+                ),
+                packet,
+            )
         )
+        if compact:
+            store.save_artifact(job.job_id, "extract", extraction.model_dump(mode="json"))
+            if not extraction.complete:
+                raise InferenceFailure("METHOD_NOT_IMPLEMENTED: " + extraction.reason)
         if job.method == "replace-all-offline":
             if not extraction.complete:
                 raise ValueError("Aggressive comparison requires complete current extraction")
@@ -214,36 +245,77 @@ def process_job(store: ResearchStore, job: Job, gateway: ModelGateway, deadline:
             store.finish(job, "OFFLINE_COMPARISON", result)
             return
         stage = "direct" if job.method == "direct" else "propose"
-        assessment = ClaimAssessment.model_validate(
-            _call(
-                store,
-                job,
-                gateway,
-                stage,
-                {"packet": original, "current_extraction": extraction.model_dump(mode="json")},
-                ClaimAssessment,
-                deadline,
+        proposal_input: dict[str, object] = {
+            "packet": original,
+            "current_extraction": extraction.model_dump(mode="json"),
+        }
+        assessment = (
+            _bind_native_assessment(
+                NativeAssessment.model_validate(
+                    _call(
+                        store,
+                        job,
+                        gateway,
+                        "compact-" + stage,
+                        proposal_input,
+                        NativeAssessment,
+                        deadline,
+                    )
+                ),
+                packet,
+                extraction,
+            )
+            if compact
+            else ClaimAssessment.model_validate(
+                _call(
+                    store,
+                    job,
+                    gateway,
+                    stage,
+                    {"packet": original, "current_extraction": extraction.model_dump(mode="json")},
+                    ClaimAssessment,
+                    deadline,
+                )
             )
         )
+        if compact:
+            store.save_artifact(job.job_id, stage, assessment.model_dump(mode="json"))
         if assessment.context != packet.context:
             raise ValueError("Proposal changed source context")
         # Reviewer gets sources/prior state and the proposal, never extraction reasoning,
         # saved labels or proposer chat history. Same-model correlation remains explicit.
-        review = SemanticReview.model_validate(
-            _call(
-                store,
-                job,
-                gateway,
-                "review",
-                {
-                    "packet": original,
-                    "assessment": assessment.model_dump(mode="json"),
-                    "assessment_sha256": digest(assessment.model_dump(mode="json")),
-                },
-                SemanticReview,
-                deadline,
+        review_input: dict[str, object] = {
+            "packet": original,
+            "assessment": assessment.model_dump(mode="json"),
+        }
+        review = (
+            bind_review(
+                NativeReview.model_validate(
+                    _call(
+                        store, job, gateway, "compact-review", review_input, NativeReview, deadline
+                    )
+                ),
+                assessment,
+            )
+            if compact
+            else SemanticReview.model_validate(
+                _call(
+                    store,
+                    job,
+                    gateway,
+                    "review",
+                    {
+                        "packet": original,
+                        "assessment": assessment.model_dump(mode="json"),
+                        "assessment_sha256": digest(assessment.model_dump(mode="json")),
+                    },
+                    SemanticReview,
+                    deadline,
+                )
             )
         )
+        if compact:
+            store.save_artifact(job.job_id, "review", review.model_dump(mode="json"))
         outcome: dict[str, object] = {
             "decision": assessment.decision,
             "assessment": assessment.model_dump(mode="json"),
