@@ -256,3 +256,12 @@ Research quotas/freezes/isolation remain; execution permission stays outside mod
 output. No downloads, hosted charges, deployment, GitLab or Week 6 report changes.
 Software usability and research readiness are separate gates; overall project closure
 ends the existing automation. This supersedes earlier stage and quota-stop policies.
+
+## October 17 — Preserve executed driver; lint active draft authoring
+
+Retain the executed lossless_input_v4 driver bytes with one exact-file Ruff E501
+exception rather than rewriting an already-run experiment. Other rules remain active.
+Format the two active draft authoring builders with exact originals retained; preserve
+nonimport AST and generated artifacts. No directory-wide lint exclusions or weakened
+application tests. Presentation gets a UI owner with explicit old-path compatibility;
+core/frozen modules remain unmoved pending dependency and source-pin mapping.

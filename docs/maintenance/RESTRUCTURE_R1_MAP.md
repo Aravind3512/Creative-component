@@ -65,6 +65,34 @@ layout test. Preserve concurrent changes; never reset or clean the checkout.
 
 ## Remaining organization sequence
 
+### Second bounded move: offline research presentation
+
+Map established October 17 before mutation: `src/saferev/research_ui.py` implementation
+to `src/saferev/ui/research.py`, preserving implementation bytes exactly. The old module
+explicitly exports its four constants, render_research and every locally defined helper,
+including _parse_uploaded_messages used by existing tests. app.py keeps its import.
+The source contains no file-relative runtime paths, subprocess or model calls.
+Graph render_research trace has nine direct callees; coverage metadata matches source.
+Direct app/test source supplies callers outside the src-only graph. Domain modules
+annotations, benchmark, chains and schemas stay in place; they must not import UI.
+Existing research AppTest covers empty input, explicit references, bounded typed upload,
+replay, preservation and annotation invalidation. Verify compatibility identity for all
+exports, byte-identical moved implementation and full UI/full-suite behavior.
+
+Lint treatment: retain exact originals of the three affected output scripts in
+outputs/restructure_r1_ui_v2/original_scripts/ before touching draft authoring code.
+Format only the campaign draft builder and document builder; preserve their AST except
+removing the unused TA_LEFT import. Do not run either builder or overwrite generated
+campaign/PDF evidence. The already-executed lossless_input_v4/run_case.py remains
+byte-identical with one exact-file E501 archival exception. All other lint rules still
+apply to that file and every rule continues to apply to maintained source/test code.
+Record the historical diagnostic separately rather than claiming its bytes were fixed.
+
+Rollback the second UI move by restoring research_ui.py from the byte-identical moved
+implementation and removing ui/research.py. Restore only the two formatted draft
+builders from retained originals and remove the exact archival lint exception if
+reverting that policy; preserve later concurrent edits and all generated evidence.
+
 R1 is not complete after one move. Next inspect the existing research workspace's
 public/private callers and pinned dependencies before proposing its exact move.
 Then assess active source ingestion, revision assessment, workflow and model boundaries

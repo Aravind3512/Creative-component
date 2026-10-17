@@ -1,0 +1,13 @@
+{
+  "existing_files_changed": [
+    "pyproject.toml",
+    "src/saferev/research_ui.py",
+    "tests/test_ui_layout.py"
+  ],
+  "research_implementation_byte_identical": true,
+  "draft_builder_nonimport_ast_identical": true,
+  "executed_experiment_byte_identical": true,
+  "installed_import_outside_checkout": true,
+  "builder_execution": "NOT_RUN; generated campaign/PDF artifacts untouched",
+  "retained_style_exception": "exact experiment driver E501 only"
+}

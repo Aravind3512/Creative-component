@@ -1,0 +1,12 @@
+E501 Line too long (103 > 100)
+   --> outputs/collection_campaign_v9_proposed/build.py:158:101
+    |
+156 |             "max_transport_bytes": 256000000,
+157 |             "max_decoded_bytes": 256000000,
+158 |             "approval_covers": "one use of each root plus at most ONE body slot of eight; no renewals",
+    |                                                                                                     ^^^
+159 |             "source_endpoints": [{f.family: f.endpoint} for f in base.feeds],
+160 |             "extra_cap_endpoints": [u.url for u in body.selected],
+    |
+
+Found 1 error.

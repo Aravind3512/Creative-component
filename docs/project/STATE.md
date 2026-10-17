@@ -163,3 +163,24 @@ The latest exact registry snapshot was regenerated without semantic inspection b
 checkpointing. Next: reconcile output-script lint ownership/frozen-byte constraints,
 then map the research workspace UI before the next bounded move. Source-chain design
 and assessment remain the next feature release after R1; research gates stay open.
+
+## October 17 — R1 presentation milestone verified
+
+Series workflow reached a bounded organization milestone: both Pipeline and offline
+research presentation now live under src/saferev/ui, with legacy imports preserved.
+research_ui.py implementation moved byte-for-byte to ui/research.py. Existing UI,
+worker invocation, source/model code, environment, data paths and frozen evidence
+are retained. Forward requirements remain the guide; R1 overall is still in progress.
+
+Fresh current-workspace results:907tests passed/31.71s; focused UI10passed/5.97s;
+strict Mypy75files passes; whole Ruff passes after draft authoring formatting and one
+exact-file E501 exception for the unchanged executed lossless_input_v4 driver. Original
+and formatted draft-builder bytes are retained; no builder or experiment was rerun.
+Evidence: outputs/restructure_r1_ui_v2/. Tests include older uncommitted work; no clean
+committed-tree pass, semantic accuracy or model-runtime success is asserted.
+
+Owned code checkpoint excludes prior compact/campaign/design bundles. The two locally
+formatted draft builders remain with those unstaged bundles; their exact before/after
+bytes are saved as .py.txt evidence in the checkpoint. Next: map frozen/pinned boundaries
+and decide the smallest remaining R1 groups; preserve source-hash bindings rather than
+bulk-moving. R2 then prioritizes source revision chains and previous/next assessment.

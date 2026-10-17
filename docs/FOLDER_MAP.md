@@ -134,3 +134,11 @@ Integrated delivery guide: [local workflow](INTEGRATED_WORKFLOW.md).
 Historical handoff archive: [October 16 base state](maintenance/STATE_HISTORY_2026-10-16.md)
 (byte-preserved dated history, not a live tracker). Current implementation/evidence:
 `outputs/integrated_delivery_v1/`; additive terminal-batch intake: `outputs/collection_v7_intake_v2/`.
+
+## Active presentation boundary — October 17, 2026
+
+Implementations: src/saferev/ui/pipeline.py and src/saferev/ui/research.py. Existing
+pipeline_ui.py/research_ui.py imports and app.py launch remain compatible. The forward
+requirements are docs/project/FORWARD_REQUIREMENTS_AND_DELIVERY_PLAN_2026-10-16.md;
+exact moves/rollback are docs/maintenance/RESTRUCTURE_R1_MAP.md. Fresh milestone evidence:
+outputs/restructure_r1_ui_v2/. Keep the worklog as the only execution tracker.

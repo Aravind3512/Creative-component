@@ -3,7 +3,8 @@
 from pathlib import Path
 
 from saferev import pipeline_ui
-from saferev.ui import pipeline
+from saferev import research_ui as legacy_research
+from saferev.ui import pipeline, research
 
 
 def test_pipeline_compatibility_and_checkout_root(monkeypatch):
@@ -21,3 +22,8 @@ def test_pipeline_respects_explicit_research_directory(tmp_path, monkeypatch):
     monkeypatch.setenv("SAFEREV_RESEARCH_DIR", str(tmp_path))
     assert pipeline_ui.research_directory() == tmp_path
     assert not list(tmp_path.iterdir())
+
+
+def test_offline_research_compatibility_exports():
+    for name in legacy_research.__all__:
+        assert getattr(legacy_research, name) is getattr(research, name)

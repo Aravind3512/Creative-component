@@ -1,0 +1,15 @@
+{
+  "milestone": "R1 presentation boundary and green current-workspace verification",
+  "status": "VERIFIED_MILESTONE_R1_REMAINS_IN_PROGRESS",
+  "full_pytest": "907 passed in 31.71s",
+  "focused_ui": "10 passed in 5.97s",
+  "mypy": "75 source files pass",
+  "ruff": "whole repository passes with one exact historical driver E501 exception",
+  "preservation": "moved research implementation byte-identical; executed driver unchanged; draft nonimport AST unchanged; only unused TA_LEFT import removed",
+  "review": "self-review, no independent reviewer",
+  "runtime_model_calls": 0,
+  "live_source_calls": 0,
+  "dirty_workspace_limit": "full suite includes retained pre-existing uncommitted implementation; no clean committed-tree pass claimed",
+  "draft_script_retention": "original and formatted draft script bytes saved in this checkpoint as .py.txt; working draft bundles remain unstaged with their original ownership",
+  "next": "Map pinned source/workflow/model boundaries and finish R1 organization decisions before R2 chain design; no bulk frozen-source moves"
+}

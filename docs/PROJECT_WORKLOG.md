@@ -5025,3 +5025,41 @@ R1 remains partial: a clean whole-repository lint gate and later bounded organiz
 are unfinished. Next immediate step: reconcile lint ownership and artifact freezes,
 then map the research workspace presentation move; do not bulk-move frozen modules.
 GitHub receipt/persistence status is recorded in outputs/restructure_r1_v1/.
+
+### October 17, 2026 — R1 presentation boundary and verification milestone
+
+Goal: complete the presentation grouping and remove the active lint blocker without
+changing research processing. Owned src/saferev/research_ui.py compatibility boundary,
+new ui/research.py, test_ui_layout.py addition, narrow lint policy, move map and record
+sections. Used existing code/review/Python practices and graph generation04:55:47Z:
+render_research has9direct callees; cited source coverage metadata matched; app/test
+callers verified directly outside src graph. Recorded exact move and rollback first.
+
+The moved implementation is byte-identical. All locally defined helpers/constants
+remain explicit legacy exports, including the private upload parser used by tests.
+No domain, data/config path, environment, model or executor behavior changed. Updated
+architecture/navigation and the map without creating another tracker.
+
+Baseline127lint findings belonged to three output scripts. Kept the executed driver
+byte-identical with an exact-path E501 exception, retaining every other rule. Saved
+original draft campaign/design builders before formatting: nonimport AST unchanged,
+imports unchanged except unused TA_LEFT removed. No builder, source capture or model
+attempt was executed, and no generated campaign/PDF output was regenerated. Original
+and formatted bytes are retained under outputs/restructure_r1_ui_v2/original_scripts/;
+actual working draft bundles stay unstaged until their separate ownership/checkpoint.
+This is explicit archival treatment, not a claim that historical bytes were corrected.
+
+Fresh full suite907passed/31.71s; focused research/Pipeline/layout UI10passed/5.97s;
+whole Ruff passes under the documented one-file exception; strict Mypy75files passes;
+installed legacy/new imports from /tmp and preservation checks pass; diff checks pass.
+Initial formatter left long string literals; split into adjacent literals and verified
+AST/string equality instead of changing text or excluding the authoring scripts.
+Current suite includes retained uncommitted code: no clean committed-tree, independent
+review, wheel installation, semantic accuracy or cross-platform claim is made.
+Latest exact registry snapshot regenerated before checkpoint; no registry event write.
+
+Milestone reached: coherent presentation package and passing current-workspace checks.
+R1 remains in progress for remaining dependency groups/pinned-path decisions. Next:
+assess frozen source/workflow/model boundaries before further moves, then source-chain
+assessment in R2. Private Git checkpoint persistence follows existing policy; receipt
+is retained in this output group after remote verification.

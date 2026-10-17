@@ -591,3 +591,19 @@ is intentionally unchanged pending per-group dependency checks. Tests live in th
 existing tests directory; test_ui_layout.py checks compatibility/root/override behavior,
 while existing Pipeline AppTest exercises queue, bounded worker and applied history.
 Verification evidence and known whole-Ruff baseline failures: outputs/restructure_r1_v1/.
+
+## R1 offline research presentation — October 17, 2026
+
+Both presentation implementations are now under src/saferev/ui/: pipeline.py and
+research.py. Old pipeline_ui.py/research_ui.py modules provide explicit compatibility
+exports; app.py remains the composition/launch entry. Offline research implementation
+moved byte-for-byte, with its helpers/constants preserved at the legacy import path.
+Domain modules annotations, benchmark, chains and schemas remain at pinned/established
+paths and do not depend on UI. Environment/data paths and commands are unchanged.
+
+Whole-repository Ruff retains one exact-path E501 archival exception for the executed
+outputs/compact_native_v2/lossless_input_v4/run_case.py; every other rule remains active.
+Draft campaign/design builder formatting preserves executable AST except removal of
+unused TA_LEFT import; original/formatted bytes are retained in outputs/restructure_r1_ui_v2/.
+No builder execution or generated-output change occurred. This is an incremental
+presentation milestone; other feature groups await their own dependency/path mapping.

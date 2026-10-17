@@ -1,0 +1,666 @@
+E501 Line too long (103 > 100)
+   --> outputs/collection_campaign_v9_proposed/build.py:158:101
+    |
+156 |             "max_transport_bytes": 256000000,
+157 |             "max_decoded_bytes": 256000000,
+158 |             "approval_covers": "one use of each root plus at most ONE body slot of eight; no renewals",
+    |                                                                                                     ^^^
+159 |             "source_endpoints": [{f.family: f.endpoint} for f in base.feeds],
+160 |             "extra_cap_endpoints": [u.url for u in body.selected],
+    |
+
+E501 Line too long (178 > 100)
+   --> outputs/design_v2/build_design.py:118:101
+    |
+116 | …
+117 | …
+118 | …b><br/>Aravind Adari and Sai Ujwal | Team SC CC 1<br/>Client: Mobina Kashaniyan | Iowa State University",
+    |                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+119 | …
+120 | …
+    |
+
+E501 Line too long (285 > 100)
+   --> outputs/design_v2/build_design.py:123:101
+    |
+121 | …
+122 | …
+123 | …lic-safety message, preserves unaffected claims and history, and defers ambiguous cases. The system records what sources assert and makes every proposed revision traceable to its evidence.",
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+124 | …
+125 | …
+    |
+
+E501 Line too long (247 > 100)
+   --> outputs/design_v2/build_design.py:127:101
+    |
+125 | …
+126 | …
+127 | …nsit alerts and WZDx road events. Production emergency dispatch, multilingual processing and cross-source conflict resolution are outside this design.",
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+128 | …
+129 | …
+    |
+
+E501 Line too long (125 > 100)
+   --> outputs/design_v2/build_design.py:136:101
+    |
+134 |         [
+135 |             "FR1",
+136 |             "Ingest or replay all four source families; retain original payloads, source metadata, timestamps and failures.",
+    |                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^
+137 |         ],
+138 |         [
+    |
+
+E501 Line too long (137 > 100)
+   --> outputs/design_v2/build_design.py:140:101
+    |
+138 | …
+139 | …
+140 | …ely; expose missing predecessors, ambiguous identities and conflicting chronology.",
+    |                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+141 | …
+142 | …
+    |
+
+E501 Line too long (122 > 100)
+   --> outputs/design_v2/build_design.py:144:101
+    |
+142 |         [
+143 |             "FR3",
+144 |             "Extract scoped claims and propose evidence-supported additions, replacements, retractions or confirmations.",
+    |                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^
+145 |         ],
+146 |         [
+    |
+
+E501 Line too long (140 > 100)
+   --> outputs/design_v2/build_design.py:148:101
+    |
+146 | …
+147 | …
+148 | …e and exact prior state; apply a permitted batch atomically or preserve prior state.",
+    |                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+149 | …
+150 | …
+    |
+
+E501 Line too long (126 > 100)
+   --> outputs/design_v2/build_design.py:152:101
+    |
+150 |         [
+151 |             "FR5",
+152 |             "Display sources, proposals, reviews, current state, history and failure reasons through the research dashboard.",
+    |                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+153 |         ],
+154 |         [
+    |
+
+E501 Line too long (121 > 100)
+   --> outputs/design_v2/build_design.py:156:101
+    |
+154 |         [
+155 |             "FR6",
+156 |             "Compare five revision methods on a frozen benchmark, reporting semantic outcomes and operational failures.",
+    |                                                                                                     ^^^^^^^^^^^^^^^^^^^^^
+157 |         ],
+158 |     ],
+    |
+
+E501 Line too long (184 > 100)
+   --> outputs/design_v2/build_design.py:165:101
+    |
+163 | …
+164 | …
+165 | …affected scope, validity and source citations. A quotation proves text presence, not semantic correctness.",
+    |                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+166 | …cation code owns execution. Unknown context is explicit, and cancellation alone does not imply an all-clear.",
+167 | … model attempts and failures. Reserve evaluation groups before semantic inspection.",
+    |
+
+E501 Line too long (186 > 100)
+   --> outputs/design_v2/build_design.py:166:101
+    |
+164 | …
+165 | …ffected scope, validity and source citations. A quotation proves text presence, not semantic correctness.",
+166 | …ation code owns execution. Unknown context is explicit, and cancellation alone does not imply an all-clear.",
+    |                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+167 | …model attempts and failures. Reserve evaluation groups before semantic inspection.",
+168 | …
+    |
+
+E501 Line too long (161 > 100)
+   --> outputs/design_v2/build_design.py:167:101
+    |
+165 | …geography, affected scope, validity and source citations. A quotation proves text presence, not semantic correctness.",
+166 | …dated application code owns execution. Unknown context is explicit, and cancellation alone does not imply an all-clear.",
+167 | …ations, raw model attempts and failures. Reserve evaluation groups before semantic inspection.",
+    |                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+168 | …
+169 | …
+    |
+
+E501 Line too long (243 > 100)
+   --> outputs/design_v2/build_design.py:172:101
+    |
+170 | …
+171 | …
+172 | … and qualify a private research server with GPU-backed inference. Cloud access is optional. Resource allocation and server deployment are pending.",
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+173 | …
+    |
+
+E501 Line too long (180 > 100)
+   --> outputs/design_v2/build_design.py:183:101
+    |
+181 | …
+182 | …
+183 | …cation, worker and storage already exist locally; remote access and GPU execution require qualification.",
+    |                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+184 | …
+185 | …
+    |
+
+E501 Line too long (137 > 100)
+   --> outputs/design_v2/build_design.py:191:101
+    |
+189 | …
+190 | …
+191 | …icy checks; conservative grouping, exposure tracking and protected-data admission.",
+    |                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+192 | …
+193 | …
+    |
+
+E501 Line too long (135 > 100)
+   --> outputs/design_v2/build_design.py:195:101
+    |
+193 | …
+194 | …
+195 | …a persistent queue and bounded worker coordinate extraction, proposal and review.",
+    |                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+196 | …
+197 | …
+    |
+
+E501 Line too long (131 > 100)
+   --> outputs/design_v2/build_design.py:199:101
+    |
+197 |         [
+198 |             "Model gateway",
+199 |             "Schema-constrained open-weight inference, explicit resource limits and retention of raw responses before validation.",
+    |                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+200 |         ],
+201 |         [
+    |
+
+E501 Line too long (134 > 100)
+   --> outputs/design_v2/build_design.py:203:101
+    |
+201 |         [
+202 |             "Guarded state engine",
+203 |             "Check source bindings, scope, external execution permission and expected prior state before producing an atomic update.",
+    |                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+204 |         ],
+205 |         [
+    |
+
+E501 Line too long (135 > 100)
+   --> outputs/design_v2/build_design.py:207:101
+    |
+205 | …
+206 | …
+207 | …ogs and before/after history; separate immutable raw files and exposure registry.",
+    |                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+208 | …
+209 | …
+    |
+
+E501 Line too long (500 > 100)
+   --> outputs/design_v2/build_design.py:215:101
+    |
+213 | …
+214 | …
+215 | …aim:</b> stable ID, entity, predicate, value, geo…alog, packet hash and expected-state hash.",
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^…^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+216 | …
+217 | …
+    |
+
+E501 Line too long (301 > 100)
+   --> outputs/design_v2/build_design.py:219:101
+    |
+217 | …
+218 | …
+219 | …e system recorded it. Keep SQLite on verified local server storage. Consider PostgreSQL only if shared or multi-host access creates a demonstrated need; a migration is not required for the next milestone.",
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+220 | …
+    |
+
+E501 Line too long (187 > 100)
+   --> outputs/design_v2/build_design.py:227:101
+    |
+225 | …
+226 | …
+227 | … access and predecessor context. Shared envelopes containing protected records are blocked before delivery.",
+    |                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+228 | … supported operations. Record the exact request, model configuration and raw response before parsing.",
+229 | …nd prior claims. Bind the verdict to the exact proposal; a separate call is still fallible model review.",
+    |
+
+E501 Line too long (181 > 100)
+   --> outputs/design_v2/build_design.py:228:101
+    |
+226 | …
+227 | …ent access and predecessor context. Shared envelopes containing protected records are blocked before delivery.",
+228 | …mal supported operations. Record the exact request, model configuration and raw response before parsing.",
+    |                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+229 | …s and prior claims. Bind the verdict to the exact proposal; a separate call is still fallible model review.",
+230 | … required context, correct citations, known scope/time and an exact expected-state match.",
+    |
+
+E501 Line too long (184 > 100)
+   --> outputs/design_v2/build_design.py:229:101
+    |
+227 | …nt access and predecessor context. Shared envelopes containing protected records are blocked before delivery.",
+228 | …al supported operations. Record the exact request, model configuration and raw response before parsing.",
+229 | … and prior claims. Bind the verdict to the exact proposal; a separate call is still fallible model review.",
+    |                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+230 | …required context, correct citations, known scope/time and an exact expected-state match.",
+231 | …history and terminal job outcome. Reject stale or invalid batches without partial mutation.",
+    |
+
+E501 Line too long (166 > 100)
+   --> outputs/design_v2/build_design.py:230:101
+    |
+228 | …the minimal supported operations. Record the exact request, model configuration and raw response before parsing.",
+229 | …ce fields and prior claims. Bind the verdict to the exact proposal; a separate call is still fallible model review.",
+230 | …complete required context, correct citations, known scope/time and an exact expected-state match.",
+    |                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+231 | …re/after history and terminal job outcome. Reject stale or invalid batches without partial mutation.",
+232 | …
+    |
+
+E501 Line too long (169 > 100)
+   --> outputs/design_v2/build_design.py:231:101
+    |
+229 | … fields and prior claims. Bind the verdict to the exact proposal; a separate call is still fallible model review.",
+230 | …mplete required context, correct citations, known scope/time and an exact expected-state match.",
+231 | …/after history and terminal job outcome. Reject stale or invalid batches without partial mutation.",
+    |                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+232 | …
+233 | …
+    |
+
+E501 Line too long (374 > 100)
+   --> outputs/design_v2/build_design.py:237:101
+    |
+235 | …
+236 | …
+237 | …PLY</b>, supported named <b>PRESERVE</b>, uncerta…b>, not a supported preservation judgment.",
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^…^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+238 | …
+239 | …
+    |
+
+E501 Line too long (132 > 100)
+   --> outputs/design_v2/build_design.py:245:101
+    |
+243 |         [
+244 |             "Admission -> queue",
+245 |             "A typed ResearchPacket plus external ResearchPermit. Validate packet/prior-state bindings and return a stable job ID.",
+    |                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+246 |         ],
+247 |         [
+    |
+
+E501 Line too long (137 > 100)
+   --> outputs/design_v2/build_design.py:249:101
+    |
+247 | …
+248 | …
+249 | …hema, timeout and raw-response sink; return a validated value or retained failure.",
+    |                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+250 | …
+251 | …
+    |
+
+E501 Line too long (129 > 100)
+   --> outputs/design_v2/build_design.py:253:101
+    |
+251 |         [
+252 |             "Proposal -> guard -> store",
+253 |             "Assessment and source-bound review; produce a copied after-state and commit only if the saved state still matches.",
+    |                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+254 |         ],
+255 |         [
+    |
+
+E501 Line too long (123 > 100)
+   --> outputs/design_v2/build_design.py:257:101
+    |
+255 |         [
+256 |             "Dashboard -> history/control",
+257 |             "Read sources, jobs, attempts, state and transitions; queue work, refresh results and request a bounded stop.",
+    |                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^
+258 |         ],
+259 |     ],
+    |
+
+E501 Line too long (358 > 100)
+   --> outputs/design_v2/build_design.py:265:101
+    |
+263 | …
+264 | …
+265 | …distinct outcomes. Preserve prior state and retain the failure evidence. Duplicate admission does not repeat application; failed stages are not silently resampled. Worker recovery records interruptions, and stop controls prevent the next job from being claimed.",
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+266 | …
+267 | …
+    |
+
+E501 Line too long (294 > 100)
+   --> outputs/design_v2/build_design.py:269:101
+    |
+267 | …
+268 | …
+269 | …ames supplied targets while the host binds full provenance; it remains experimental. General real-source extraction and target mapping are unfinished. No public REST API is required for this draft.",
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+270 | …
+    |
+
+E501 Line too long (367 > 100)
+   --> outputs/design_v2/build_design.py:279:101
+    |
+277 | …
+278 | …
+279 | …, approach Dr. Mitra. Prefer a private research host with the application, worker, durable storage and GPU inference runtime. If a scheduled GPU cluster is provided, adapt bounded jobs to that environment. Use cloud resources only when a specific workload requires them.",
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+280 | …
+281 | …
+    |
+
+E501 Line too long (146 > 100)
+   --> outputs/design_v2/build_design.py:287:101
+    |
+285 | …
+286 | …
+287 | …s. Confirm operating system, account/access method, session policy and durable storage.",
+    |                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+288 | …
+289 | …
+    |
+
+E501 Line too long (145 > 100)
+   --> outputs/design_v2/build_design.py:291:101
+    |
+289 | …
+290 | …
+291 | …ty. Confirm GPU/VRAM, runtime compatibility, allocation hours and permitted model use.",
+    |                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+292 | …
+293 | …
+    |
+
+E501 Line too long (136 > 100)
+   --> outputs/design_v2/build_design.py:295:101
+    |
+293 | …
+294 | …
+295 | …snapshots, model attempts and run artifacts. Set quotas and verify backup/restore.",
+    |                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+296 | …
+297 | …
+    |
+
+E501 Line too long (146 > 100)
+   --> outputs/design_v2/build_design.py:299:101
+    |
+297 | …
+298 | …
+299 | …er, data location, access rules, spending limit and shutdown responsibility before use.",
+    |                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+300 | …
+301 | …
+    |
+
+E501 Line too long (189 > 100)
+   --> outputs/design_v2/build_design.py:308:101
+    |
+306 | …
+307 | …
+308 | …endency versions, model/quantization and exact configuration. Verify private access and storage permissions.",
+    |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+309 | …pment data; measure cold/warm completion, per-stage latency, peak memory where observable and failures.",
+310 | …baseline. Evaluate any approved alternative using development evidence; freeze the chosen model and limits before reserved evaluatio…
+    |
+
+E501 Line too long (184 > 100)
+   --> outputs/design_v2/build_design.py:309:101
+    |
+307 | …
+308 | …dependency versions, model/quantization and exact configuration. Verify private access and storage permissions.",
+309 | …elopment data; measure cold/warm completion, per-stage latency, peak memory where observable and failures.",
+    |                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+310 | …nt baseline. Evaluate any approved alternative using development evidence; freeze the chosen model and limits before reserved evalua…
+311 | …cit job/time/input/output limits, no hidden retries or fallback. Increase concurrency only after measurement.",
+    |
+
+E501 Line too long (215 > 100)
+   --> outputs/design_v2/build_design.py:310:101
+    |
+308 | …ons, model/quantization and exact configuration. Verify private access and storage permissions.",
+309 | …easure cold/warm completion, per-stage latency, peak memory where observable and failures.",
+310 | …luate any approved alternative using development evidence; freeze the chosen model and limits before reserved evaluation.",
+    |          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+311 | …ut/output limits, no hidden retries or fallback. Increase concurrency only after measurement.",
+312 | …
+    |
+
+E501 Line too long (187 > 100)
+   --> outputs/design_v2/build_design.py:311:101
+    |
+309 | …opment data; measure cold/warm completion, per-stage latency, peak memory where observable and failures.",
+310 | … baseline. Evaluate any approved alternative using development evidence; freeze the chosen model and limits before reserved evaluati…
+311 | …t job/time/input/output limits, no hidden retries or fallback. Increase concurrency only after measurement.",
+    |                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+312 | …
+313 | …
+    |
+
+E501 Line too long (349 > 100)
+   --> outputs/design_v2/build_design.py:317:101
+    |
+315 | …
+316 | …
+317 | …blic interfaces; if inference runs on another host, define authenticated internal communication first. Transfer only approved data, keep development and sealed evaluation material separate, and verify source hashes and registry snapshots after restore.",
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+318 | …
+319 | …
+    |
+
+E501 Line too long (346 > 100)
+   --> outputs/design_v2/build_design.py:321:101
+    |
+319 | …
+320 | …
+321 | …ity pilot. Additional compute can address runtime limits; it does not resolve missing source context, incorrect interpretations or benchmark leakage. This draft specifies the target environment without claiming that access or deployment is complete.",
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+322 | …
+    |
+
+E501 Line too long (102 > 100)
+   --> outputs/design_v2/build_design.py:338:101
+    |
+336 |         [
+337 |             "Metadata-only",
+338 |             "Compare predeclared typed fields; defer changes requiring unmapped language or context.",
+    |                                                                                                     ^^
+339 |         ],
+340 |         [
+    |
+
+E501 Line too long (106 > 100)
+   --> outputs/design_v2/build_design.py:350:101
+    |
+348 |         [
+349 |             "Replace-all, offline",
+350 |             "Replace the current catalog aggressively in an isolated comparison to expose over-revision.",
+    |                                                                                                     ^^^^^^
+351 |         ],
+352 |     ],
+    |
+
+E501 Line too long (372 > 100)
+   --> outputs/design_v2/build_design.py:358:101
+    |
+356 | …
+357 | …
+358 | …served groups and 3 sequences of at least 3 versi…ements and disclose unresolved exclusions.",
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^…^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+359 | …
+360 | …
+    |
+
+E501 Line too long (394 > 100)
+   --> outputs/design_v2/build_design.py:362:101
+    |
+360 | …
+361 | …
+362 | …im preservation, unsupported changes, required-ch…nces do not establish human-gold accuracy.",
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^…^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+363 | …
+364 | …
+    |
+
+E501 Line too long (538 > 100)
+   --> outputs/design_v2/build_design.py:367:101
+    |
+365 | …
+366 | …
+367 | …mplemented. An authored walkthrough exercises 20 …ferences and evaluation remain incomplete.",
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^…^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+368 | …
+369 | …
+    |
+
+E501 Line too long (107 > 100)
+   --> outputs/design_v2/build_design.py:373:101
+    |
+371 |     p,
+372 |     [
+373 |         "Obtain resource access and qualify the server/GPU runtime with a reproducible development pilot.",
+    |                                                                                                     ^^^^^^^
+374 |         "Complete a source-bound real development workflow and verify rejection/recovery behavior.",
+375 |         "Verify current eligible coverage, freeze the study and produce independent source-only reference passes.",
+    |
+
+E501 Line too long (115 > 100)
+   --> outputs/design_v2/build_design.py:375:101
+    |
+373 |         "Obtain resource access and qualify the server/GPU runtime with a reproducible development pilot.",
+374 |         "Complete a source-bound real development workflow and verify rejection/recovery behavior.",
+375 |         "Verify current eligible coverage, freeze the study and produce independent source-only reference passes.",
+    |                                                                                                     ^^^^^^^^^^^^^^^
+376 |         "Run the declared comparisons and deliver the prototype, results, failure analysis and reproducible handoff.",
+377 |     ],
+    |
+
+E501 Line too long (118 > 100)
+   --> outputs/design_v2/build_design.py:376:101
+    |
+374 |         "Complete a source-bound real development workflow and verify rejection/recovery behavior.",
+375 |         "Verify current eligible coverage, freeze the study and produce independent source-only reference passes.",
+376 |         "Run the declared comparisons and deliver the prototype, results, failure analysis and reproducible handoff.",
+    |                                                                                                     ^^^^^^^^^^^^^^^^^^
+377 |     ],
+378 | )
+    |
+
+E501 Line too long (101 > 100)
+   --> outputs/design_v2/build_design.py:533:101
+    |
+531 |     topMargin=56,
+532 |     bottomMargin=54,
+533 |     title="Can Language Models Understand What an Update Actually Changes? - Design Draft Version 2",
+    |                                                                                                     ^
+534 |     author="Aravind Adari and Sai Ujwal",
+535 |     subject="Independent requirements, architecture, interfaces, GPU/server plan and evaluation design",
+    |
+
+E501 Line too long (104 > 100)
+   --> outputs/design_v2/build_design.py:535:101
+    |
+533 |     title="Can Language Models Understand What an Update Actually Changes? - Design Draft Version 2",
+534 |     author="Aravind Adari and Sai Ujwal",
+535 |     subject="Independent requirements, architecture, interfaces, GPU/server plan and evaluation design",
+    |                                                                                                     ^^^^
+536 | )
+537 | doc.build(story, onFirstPage=furniture, onLaterPages=furniture)
+    |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> src/saferev/research_ui.py:3:1
+   |
+ 1 |   """Compatibility exports for the offline research presentation module."""
+ 2 |
+ 3 | / from saferev.ui.research import (
+ 4 | |     DECISIONS,
+ 5 | |     MAX_RESEARCH_MESSAGES,
+ 6 | |     MAX_UPLOAD_BYTES,
+ 7 | |     RELATIONS,
+ 8 | |     _display_text,
+ 9 | |     _parse_uploaded_messages,
+10 | |     _render_reference_inspector,
+11 | |     _annotation_state_key,
+12 | |     _invalidate_annotation,
+13 | |     _render_annotation,
+14 | |     _case_options,
+15 | |     _render_replay,
+16 | |     _render_scorecard,
+17 | |     render_research,
+18 | | )
+   | |_^
+19 |
+20 |   __all__ = [
+   |
+help: Organize imports
+   |
+7  |     RELATIONS,
+8  +     _annotation_state_key,
+9  +     _case_options,
+10 |     _display_text,
+11 +     _invalidate_annotation,
+12 |     _parse_uploaded_messages,
+13 +     _render_annotation,
+14 |     _render_reference_inspector,
+   -     _annotation_state_key,
+   -     _invalidate_annotation,
+   -     _render_annotation,
+   -     _case_options,
+15 |     _render_replay,
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+ --> tests/test_ui_layout.py:3:1
+  |
+1 |   """UI relocation preserves public imports and file-relative runtime paths."""
+2 |
+3 | / from pathlib import Path
+4 | |
+5 | | from saferev import pipeline_ui
+6 | | from saferev import research_ui as legacy_research
+7 | | from saferev.ui import pipeline
+8 | | from saferev.ui import research
+  | |_______________________________^
+help: Organize imports
+  |
+6 | from saferev import research_ui as legacy_research
+  - from saferev.ui import pipeline
+  - from saferev.ui import research
+7 + from saferev.ui import pipeline, research
+8 |
+  |
+
+Found 57 errors.
+[*] 2 fixable with the `--fix` option.
