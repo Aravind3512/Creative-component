@@ -573,3 +573,21 @@ uses a separately pinned terminal-batch seal; v1 retains its end-window check.
 CheckpointRegistry snapshots membership/access writes outside inherited locks.
 Model pipeline verification is authored/deterministic so far; the actual qwen3:4b
 pilot timed out during cold loading, with its failure preserved.
+
+## R1 presentation package — October 16, 2026
+
+Profile: existing PyPA src layout, evolving active code by feature inside one package.
+Pipeline presentation now lives in `src/saferev/ui/pipeline.py`; `pipeline_ui.py` remains
+an explicit compatibility export for ROOT, launch_worker, render_pipeline and
+research_directory. `app.py` and existing CLI invocations remain valid. This UI package
+imports existing contracts, research workflow/store and model boundary; those modules
+must not import UI. No new background service or inference mode is introduced.
+
+The extra package level changes ROOT resolution to parents[3], retaining checkout-root
+worker cwd and data/research_pipeline defaults; SAFEREV_RESEARCH_DIR still overrides it.
+No environment/model/frozen sibling module was moved. Exact impact, invariants, remaining
+sequence and rollback: docs/maintenance/RESTRUCTURE_R1_MAP.md. Remaining source layout
+is intentionally unchanged pending per-group dependency checks. Tests live in the
+existing tests directory; test_ui_layout.py checks compatibility/root/override behavior,
+while existing Pipeline AppTest exercises queue, bounded worker and applied history.
+Verification evidence and known whole-Ruff baseline failures: outputs/restructure_r1_v1/.

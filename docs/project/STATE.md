@@ -141,3 +141,25 @@ settled choices: `docs/project/DECISIONS.md`; single tracker/history:
 `docs/PROJECT_WORKLOG.md`; requirements: `docs/PROJECT_REQUIREMENTS.md`.
 The prior 1,432-line state is preserved byte-for-byte from the base commit in
 `docs/maintenance/STATE_HISTORY_2026-10-16.md`; read only relevant historical sections.
+
+## R1 checkpoint — October 16: first UI group
+
+Current series workflow follows docs/project/FORWARD_REQUIREMENTS_AND_DELIVERY_PLAN_2026-10-16.md.
+Moved only Pipeline presentation into src/saferev/ui/pipeline.py; the former module
+re-exports its supported imports. Existing app launch, worker CLI, data/config paths
+and environment remain unchanged. Exact impact/rollback map: docs/maintenance/RESTRUCTURE_R1_MAP.md.
+No compact-model, guarded execution, source, frozen-input or prior test code changed.
+
+Fresh dirty-workspace checks: baseline904tests/51.26s; post-move906tests/56.49s;
+focused UI4tests/9.74s; strict Mypy74source files passes; changed-file Ruff passes.
+Whole Ruff retains exactly127pre-existing output-script findings (byte-identical
+baseline/final report), so R1 overall is not green or complete. Static package discovery
+configuration and installed imports outside checkout pass; setuptools itself is absent,
+so no direct discovery/build/wheel claim is made. Evidence: outputs/restructure_r1_v1/.
+
+Owned checkpoint excludes pre-existing compact/campaign/design implementation changes;
+full-suite results describe the dirty workspace, not an isolated committed-tree run.
+The latest exact registry snapshot was regenerated without semantic inspection before
+checkpointing. Next: reconcile output-script lint ownership/frozen-byte constraints,
+then map the research workspace UI before the next bounded move. Source-chain design
+and assessment remain the next feature release after R1; research gates stay open.

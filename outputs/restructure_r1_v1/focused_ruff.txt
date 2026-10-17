@@ -1,0 +1,45 @@
+I001 [*] Import block is un-sorted or un-formatted
+ --> src/saferev/pipeline_ui.py:3:1
+  |
+1 |   """Compatibility imports for Pipeline presentation; implementation lives in ui."""
+2 |
+3 | / from saferev.ui.pipeline import (
+4 | |     ROOT as ROOT,
+5 | |     launch_worker as launch_worker,
+6 | |     render_pipeline as render_pipeline,
+7 | |     research_directory as research_directory,
+8 | | )
+  | |_^
+help: Organize imports
+   |
+4  |     ROOT as ROOT,
+5  + )
+6  + from saferev.ui.pipeline import (
+7  |     launch_worker as launch_worker,
+8  + )
+9  + from saferev.ui.pipeline import (
+10 |     render_pipeline as render_pipeline,
+11 + )
+12 + from saferev.ui.pipeline import (
+13 |     research_directory as research_directory,
+   |
+
+SIM300 [*] Yoda condition detected
+  --> tests/test_ui_layout.py:14:12
+   |
+12 |     assert pipeline_ui.launch_worker is pipeline.launch_worker
+13 |     assert pipeline_ui.research_directory is pipeline.research_directory
+14 |     assert pipeline_ui.ROOT == Path(__file__).resolve().parents[1]
+   |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+15 |     assert pipeline.research_directory() == pipeline_ui.ROOT / "data" / "research_pipeline"
+16 |     assert (pipeline_ui.ROOT / "app.py").is_file()
+   |
+   |
+13 |     assert pipeline_ui.research_directory is pipeline.research_directory
+   -     assert pipeline_ui.ROOT == Path(__file__).resolve().parents[1]
+14 +     assert Path(__file__).resolve().parents[1] == pipeline_ui.ROOT
+15 |     assert pipeline.research_directory() == pipeline_ui.ROOT / "data" / "research_pipeline"
+   |
+
+Found 2 errors.
+[*] 2 fixable with the `--fix` option.

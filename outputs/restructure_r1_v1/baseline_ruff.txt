@@ -1,0 +1,1427 @@
+E501 Line too long (103 > 100)
+   --> outputs/collection_campaign_v9_proposed/build.py:158:101
+    |
+156 |             "max_transport_bytes": 256000000,
+157 |             "max_decoded_bytes": 256000000,
+158 |             "approval_covers": "one use of each root plus at most ONE body slot of eight; no renewals",
+    |                                                                                                     ^^^
+159 |             "source_endpoints": [{f.family: f.endpoint} for f in base.feeds],
+160 |             "extra_cap_endpoints": [u.url for u in body.selected],
+    |
+
+E501 Line too long (101 > 100)
+  --> outputs/compact_native_v2/lossless_input_v4/run_case.py:31:101
+   |
+29 |             {
+30 |                 "purpose": "NEW_LOSSLESS_INPUT_ENCODING_DEVELOPMENT_VERSION",
+31 |                 "change": "Repeated source identities interned by index; exact expansion is checked "
+   |                                                                                                     ^
+32 |                 "against the complete original JSON. No field, citation, scope or time "
+33 |                 "is dropped. Earlier raw attempts and executed code remain.",
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> outputs/design_v2/build_design.py:2:1
+   |
+ 1 |   """Build the independent, evidence-scoped Version 2 design draft."""
+ 2 | / from pathlib import Path
+ 3 | | from xml.sax.saxutils import escape
+ 4 | | import hashlib
+ 5 | | import json
+ 6 | | from reportlab.lib import colors
+ 7 | | from reportlab.lib.styles import ParagraphStyle
+ 8 | | from reportlab.lib.enums import TA_LEFT
+ 9 | | from reportlab.lib.pagesizes import letter
+10 | | from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, PageBreak, Flowable
+11 | | from reportlab.pdfbase import pdfmetrics
+12 | | from reportlab.pdfbase.ttfonts import TTFont
+   | |____________________________________________^
+13 |
+14 |   ROOT = Path(__file__).resolve().parents[2]
+   |
+help: Organize imports
+   |
+1  | """Build the independent, evidence-scoped Version 2 design draft."""
+   - from pathlib import Path
+   - from xml.sax.saxutils import escape
+2  | import hashlib
+3  | import json
+4  + from pathlib import Path
+5  + from xml.sax.saxutils import escape
+6  +
+7  | from reportlab.lib import colors
+   - from reportlab.lib.styles import ParagraphStyle
+8  | from reportlab.lib.enums import TA_LEFT
+9  | from reportlab.lib.pagesizes import letter
+   - from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, PageBreak, Flowable
+10 + from reportlab.lib.styles import ParagraphStyle
+11 | from reportlab.pdfbase import pdfmetrics
+12 | from reportlab.pdfbase.ttfonts import TTFont
+13 + from reportlab.platypus import (
+14 +     Flowable,
+15 +     PageBreak,
+16 +     Paragraph,
+17 +     SimpleDocTemplate,
+18 +     Spacer,
+19 +     Table,
+20 +     TableStyle,
+21 + )
+22 |
+   |
+
+F401 [*] `reportlab.lib.enums.TA_LEFT` imported but unused
+  --> outputs/design_v2/build_design.py:8:33
+   |
+ 6 | from reportlab.lib import colors
+ 7 | from reportlab.lib.styles import ParagraphStyle
+ 8 | from reportlab.lib.enums import TA_LEFT
+   |                                 ^^^^^^^
+ 9 | from reportlab.lib.pagesizes import letter
+10 | from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, PageBreak, Flowable
+   |
+help: Remove unused import: `reportlab.lib.enums.TA_LEFT`
+  |
+7 | from reportlab.lib.styles import ParagraphStyle
+  - from reportlab.lib.enums import TA_LEFT
+8 | from reportlab.lib.pagesizes import letter
+  |
+
+E501 Line too long (107 > 100)
+  --> outputs/design_v2/build_design.py:10:101
+   |
+ 8 | from reportlab.lib.enums import TA_LEFT
+ 9 | from reportlab.lib.pagesizes import letter
+10 | from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, PageBreak, Flowable
+   |                                                                                                     ^^^^^^^
+11 | from reportlab.pdfbase import pdfmetrics
+12 | from reportlab.pdfbase.ttfonts import TTFont
+   |
+
+E501 Line too long (148 > 100)
+  --> outputs/design_v2/build_design.py:18:101
+   |
+16 | …
+17 | …
+18 | …,'Arial Bold.ttf'),('Arial-Italic','Arial Italic.ttf'),('CourierMono','Courier New.ttf')]:
+   |                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+19 | …)))
+20 | …d='Arial-Bold', italic='Arial-Italic', boldItalic='Arial-Bold')
+   |
+
+E501 Line too long (121 > 100)
+  --> outputs/design_v2/build_design.py:20:101
+   |
+18 | for name, filename in [('Arial','Arial.ttf'),('Arial-Bold','Arial Bold.ttf'),('Arial-Italic','Arial Italic.ttf'),('CourierMono','Couri…
+19 |     pdfmetrics.registerFont(TTFont(name, str(FONT/filename)))
+20 | pdfmetrics.registerFontFamily('Arial', normal='Arial', bold='Arial-Bold', italic='Arial-Italic', boldItalic='Arial-Bold')
+   |                                                                                                     ^^^^^^^^^^^^^^^^^^^^^
+21 | NAVY = colors.HexColor('#163348'); TEAL = colors.HexColor('#087E8B')
+22 | INK = colors.HexColor('#263746'); LIGHT = colors.HexColor('#EDF4F6'); GREY = colors.HexColor('#5B6C78')
+   |
+
+E702 Multiple statements on one line (semicolon)
+  --> outputs/design_v2/build_design.py:21:34
+   |
+19 |     pdfmetrics.registerFont(TTFont(name, str(FONT/filename)))
+20 | pdfmetrics.registerFontFamily('Arial', normal='Arial', bold='Arial-Bold', italic='Arial-Italic', boldItalic='Arial-Bold')
+21 | NAVY = colors.HexColor('#163348'); TEAL = colors.HexColor('#087E8B')
+   |                                  ^
+22 | INK = colors.HexColor('#263746'); LIGHT = colors.HexColor('#EDF4F6'); GREY = colors.HexColor('#5B6C78')
+23 | STYLES = {
+   |
+
+E702 Multiple statements on one line (semicolon)
+  --> outputs/design_v2/build_design.py:22:33
+   |
+20 | pdfmetrics.registerFontFamily('Arial', normal='Arial', bold='Arial-Bold', italic='Arial-Italic', boldItalic='Arial-Bold')
+21 | NAVY = colors.HexColor('#163348'); TEAL = colors.HexColor('#087E8B')
+22 | INK = colors.HexColor('#263746'); LIGHT = colors.HexColor('#EDF4F6'); GREY = colors.HexColor('#5B6C78')
+   |                                 ^
+23 | STYLES = {
+24 |  'title': ParagraphStyle('title', fontName='Arial-Bold', fontSize=22, leading=26, textColor=NAVY, spaceAfter=13),
+   |
+
+E702 Multiple statements on one line (semicolon)
+  --> outputs/design_v2/build_design.py:22:69
+   |
+20 | pdfmetrics.registerFontFamily('Arial', normal='Arial', bold='Arial-Bold', italic='Arial-Italic', boldItalic='Arial-Bold')
+21 | NAVY = colors.HexColor('#163348'); TEAL = colors.HexColor('#087E8B')
+22 | INK = colors.HexColor('#263746'); LIGHT = colors.HexColor('#EDF4F6'); GREY = colors.HexColor('#5B6C78')
+   |                                                                     ^
+23 | STYLES = {
+24 |  'title': ParagraphStyle('title', fontName='Arial-Bold', fontSize=22, leading=26, textColor=NAVY, spaceAfter=13),
+   |
+
+E501 Line too long (103 > 100)
+  --> outputs/design_v2/build_design.py:22:101
+   |
+20 | pdfmetrics.registerFontFamily('Arial', normal='Arial', bold='Arial-Bold', italic='Arial-Italic', boldItalic='Arial-Bold')
+21 | NAVY = colors.HexColor('#163348'); TEAL = colors.HexColor('#087E8B')
+22 | INK = colors.HexColor('#263746'); LIGHT = colors.HexColor('#EDF4F6'); GREY = colors.HexColor('#5B6C78')
+   |                                                                                                     ^^^
+23 | STYLES = {
+24 |  'title': ParagraphStyle('title', fontName='Arial-Bold', fontSize=22, leading=26, textColor=NAVY, spaceAfter=13),
+   |
+
+E501 Line too long (113 > 100)
+  --> outputs/design_v2/build_design.py:24:101
+   |
+22 | INK = colors.HexColor('#263746'); LIGHT = colors.HexColor('#EDF4F6'); GREY = colors.HexColor('#5B6C78')
+23 | STYLES = {
+24 |  'title': ParagraphStyle('title', fontName='Arial-Bold', fontSize=22, leading=26, textColor=NAVY, spaceAfter=13),
+   |                                                                                                     ^^^^^^^^^^^^^
+25 |  'h1': ParagraphStyle('h1', fontName='Arial-Bold', fontSize=17, leading=21, textColor=NAVY, spaceAfter=12),
+26 |  'h2': ParagraphStyle('h2', fontName='Arial-Bold', fontSize=11, leading=15, textColor=TEAL, spaceBefore=10, spaceAfter=5, keepWithNext…
+   |
+
+E501 Line too long (107 > 100)
+  --> outputs/design_v2/build_design.py:25:101
+   |
+23 | STYLES = {
+24 |  'title': ParagraphStyle('title', fontName='Arial-Bold', fontSize=22, leading=26, textColor=NAVY, spaceAfter=13),
+25 |  'h1': ParagraphStyle('h1', fontName='Arial-Bold', fontSize=17, leading=21, textColor=NAVY, spaceAfter=12),
+   |                                                                                                     ^^^^^^^
+26 |  'h2': ParagraphStyle('h2', fontName='Arial-Bold', fontSize=11, leading=15, textColor=TEAL, spaceBefore=10, spaceAfter=5, keepWithNext…
+27 |  'p': ParagraphStyle('p',fontName='Arial',fontSize=9.5,leading=13.2,textColor=INK,spaceAfter=7),
+   |
+
+E501 Line too long (141 > 100)
+  --> outputs/design_v2/build_design.py:26:101
+   |
+24 | …', fontSize=22, leading=26, textColor=NAVY, spaceAfter=13),
+25 | …tSize=17, leading=21, textColor=NAVY, spaceAfter=12),
+26 | …tSize=11, leading=15, textColor=TEAL, spaceBefore=10, spaceAfter=5, keepWithNext=True),
+   |                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+27 | …,leading=13.2,textColor=INK,spaceAfter=7),
+28 | …Size=8.5,leading=11.5,textColor=GREY,spaceAfter=6),
+   |
+
+E501 Line too long (105 > 100)
+  --> outputs/design_v2/build_design.py:28:101
+   |
+26 |  'h2': ParagraphStyle('h2', fontName='Arial-Bold', fontSize=11, leading=15, textColor=TEAL, spaceBefore=10, spaceAfter=5, keepWithNext…
+27 |  'p': ParagraphStyle('p',fontName='Arial',fontSize=9.5,leading=13.2,textColor=INK,spaceAfter=7),
+28 |  'small': ParagraphStyle('small',fontName='Arial',fontSize=8.5,leading=11.5,textColor=GREY,spaceAfter=6),
+   |                                                                                                     ^^^^^
+29 |  'cell': ParagraphStyle('cell',fontName='Arial',fontSize=8.7,leading=11.5,textColor=INK),
+30 |  'head': ParagraphStyle('head',fontName='Arial-Bold',fontSize=8.7,leading=11.5,textColor=colors.white),
+   |
+
+E501 Line too long (103 > 100)
+  --> outputs/design_v2/build_design.py:30:101
+   |
+28 |  'small': ParagraphStyle('small',fontName='Arial',fontSize=8.5,leading=11.5,textColor=GREY,spaceAfter=6),
+29 |  'cell': ParagraphStyle('cell',fontName='Arial',fontSize=8.7,leading=11.5,textColor=INK),
+30 |  'head': ParagraphStyle('head',fontName='Arial-Bold',fontSize=8.7,leading=11.5,textColor=colors.white),
+   |                                                                                                     ^^^
+31 |  'bullet': ParagraphStyle('bullet',fontName='Arial',fontSize=9.5,leading=13.2,textColor=INK,leftIndent=11,firstLineIndent=-9,spaceAfte…
+32 |  'code': ParagraphStyle('code',fontName='CourierMono',fontSize=8.1,leading=11,textColor=INK,spaceAfter=8),
+   |
+
+E501 Line too long (139 > 100)
+  --> outputs/design_v2/build_design.py:31:101
+   |
+29 | …ize=8.7,leading=11.5,textColor=INK),
+30 | …fontSize=8.7,leading=11.5,textColor=colors.white),
+31 | …ontSize=9.5,leading=13.2,textColor=INK,leftIndent=11,firstLineIndent=-9,spaceAfter=6),
+   |                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+32 | …,fontSize=8.1,leading=11,textColor=INK,spaceAfter=8),
+33 | …
+   |
+
+E501 Line too long (106 > 100)
+  --> outputs/design_v2/build_design.py:32:101
+   |
+30 |  'head': ParagraphStyle('head',fontName='Arial-Bold',fontSize=8.7,leading=11.5,textColor=colors.white),
+31 |  'bullet': ParagraphStyle('bullet',fontName='Arial',fontSize=9.5,leading=13.2,textColor=INK,leftIndent=11,firstLineIndent=-9,spaceAfte…
+32 |  'code': ParagraphStyle('code',fontName='CourierMono',fontSize=8.1,leading=11,textColor=INK,spaceAfter=8),
+   |                                                                                                     ^^^^^^
+33 | }
+34 | pages=[]
+   |
+
+E702 Multiple statements on one line (semicolon)
+  --> outputs/design_v2/build_design.py:36:34
+   |
+34 | pages=[]
+35 | def page(title,subtitle=None):
+36 |     p={'title':title,'blocks':[]};pages.append(p)
+   |                                  ^
+37 |     if subtitle:p['blocks'].append(('small',subtitle))
+38 |     return p
+   |
+
+E701 Multiple statements on one line (colon)
+  --> outputs/design_v2/build_design.py:37:16
+   |
+35 | def page(title,subtitle=None):
+36 |     p={'title':title,'blocks':[]};pages.append(p)
+37 |     if subtitle:p['blocks'].append(('small',subtitle))
+   |                ^
+38 |     return p
+   |
+
+E701 Multiple statements on one line (colon)
+  --> outputs/design_v2/build_design.py:44:19
+   |
+42 | def h(p,t):add(p,'h2',t)
+43 | def bullets(p,items):
+44 |     for t in items:add(p,'bullet',t)
+   |                   ^
+45 | def table(p,headers,rows,widths):add(p,'table',{'headers':headers,'rows':rows,'widths':widths})
+   |
+
+E501 Line too long (181 > 100)
+  --> outputs/design_v2/build_design.py:48:101
+   |
+47 | …ft')
+48 | …</b><br/>Aravind Adari and Sai Ujwal | Team SC CC 1<br/>Client: Mobina Kashaniyan | Iowa State University')
+   |                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+49 | …
+50 | …change in an updated public-safety message, preserves unaffected claims and history, and defers ambiguous cases. The system records w…
+   |
+
+E501 Line too long (288 > 100)
+  --> outputs/design_v2/build_design.py:50:101
+   |
+48 | …i and Sai Ujwal | Team SC CC 1<br/>Client: Mobina Kashaniyan | Iowa State University')
+49 | …
+50 | …public-safety message, preserves unaffected claims and history, and defers ambiguous cases. The system records what sources assert and makes every proposed revision traceable to its evidence.')
+   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+51 | …transit alerts and WZDx road events. Production emergency dispatch, multilingual processing and cross-source conflict resolution are outside this design.')
+52 | …
+   |
+
+E501 Line too long (250 > 100)
+  --> outputs/design_v2/build_design.py:51:101
+   |
+49 | …
+50 | …public-safety message, preserves unaffected claims and history, and defers ambiguous cases. The system records what sources assert and makes every proposed revi…
+51 | …transit alerts and WZDx road events. Production emergency dispatch, multilingual processing and cross-source conflict resolution are outside this design.')
+   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+52 | …
+53 | …
+   |
+
+E501 Line too long (122 > 100)
+  --> outputs/design_v2/build_design.py:54:101
+   |
+52 | h(p,'Functional requirements')
+53 | table(p,['ID','Requirement'],[
+54 |  ['FR1','Ingest or replay all four source families; retain original payloads, source metadata, timestamps and failures.'],
+   |                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^
+55 |  ['FR2','Link source-specific updates conservatively; expose missing predecessors, ambiguous identities and conflicting chronology.'],
+56 |  ['FR3','Extract scoped claims and propose evidence-supported additions, replacements, retractions or confirmations.'],
+   |
+
+E501 Line too long (134 > 100)
+  --> outputs/design_v2/build_design.py:55:101
+   |
+53 | …
+54 | … retain original payloads, source metadata, timestamps and failures.'],
+55 | …y; expose missing predecessors, ambiguous identities and conflicting chronology.'],
+   |                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+56 | …-supported additions, replacements, retractions or confirmations.'],
+57 | … and exact prior state; apply a permitted batch atomically or preserve prior state.'],
+   |
+
+E501 Line too long (119 > 100)
+  --> outputs/design_v2/build_design.py:56:101
+   |
+54 |  ['FR1','Ingest or replay all four source families; retain original payloads, source metadata, timestamps and failures.'],
+55 |  ['FR2','Link source-specific updates conservatively; expose missing predecessors, ambiguous identities and conflicting chronology.'],
+56 |  ['FR3','Extract scoped claims and propose evidence-supported additions, replacements, retractions or confirmations.'],
+   |                                                                                                     ^^^^^^^^^^^^^^^^^^^
+57 |  ['FR4','Validate proposals against source evidence and exact prior state; apply a permitted batch atomically or preserve prior state.…
+58 |  ['FR5','Display sources, proposals, reviews, current state, history and failure reasons through the research dashboard.'],
+   |
+
+E501 Line too long (137 > 100)
+  --> outputs/design_v2/build_design.py:57:101
+   |
+55 | …; expose missing predecessors, ambiguous identities and conflicting chronology.'],
+56 | …supported additions, replacements, retractions or confirmations.'],
+57 | …and exact prior state; apply a permitted batch atomically or preserve prior state.'],
+   |                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+58 | …t state, history and failure reasons through the research dashboard.'],
+59 | …enchmark, reporting semantic outcomes and operational failures.'],
+   |
+
+E501 Line too long (123 > 100)
+  --> outputs/design_v2/build_design.py:58:101
+   |
+56 |  ['FR3','Extract scoped claims and propose evidence-supported additions, replacements, retractions or confirmations.'],
+57 |  ['FR4','Validate proposals against source evidence and exact prior state; apply a permitted batch atomically or preserve prior state.…
+58 |  ['FR5','Display sources, proposals, reviews, current state, history and failure reasons through the research dashboard.'],
+   |                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^
+59 |  ['FR6','Compare five revision methods on a frozen benchmark, reporting semantic outcomes and operational failures.'],
+60 | ], [40,482])
+   |
+
+E501 Line too long (118 > 100)
+  --> outputs/design_v2/build_design.py:59:101
+   |
+57 |  ['FR4','Validate proposals against source evidence and exact prior state; apply a permitted batch atomically or preserve prior state.…
+58 |  ['FR5','Display sources, proposals, reviews, current state, history and failure reasons through the research dashboard.'],
+59 |  ['FR6','Compare five revision methods on a frozen benchmark, reporting semantic outcomes and operational failures.'],
+   |                                                                                                     ^^^^^^^^^^^^^^^^^^
+60 | ], [40,482])
+61 | h(p,'Design principles')
+   |
+
+E501 Line too long (177 > 100)
+  --> outputs/design_v2/build_design.py:63:101
+   |
+61 | …
+62 | …
+63 | …ected scope, validity and source citations. A quotation proves text presence, not semantic correctness.',
+   |                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+64 | …ion code owns execution. Unknown context is explicit, and cancellation alone does not imply an all-clear.',
+65 | …del attempts and failures. Reserve evaluation groups before semantic inspection.',
+   |
+
+E501 Line too long (179 > 100)
+  --> outputs/design_v2/build_design.py:64:101
+   |
+62 | …
+63 | …cted scope, validity and source citations. A quotation proves text presence, not semantic correctness.',
+64 | …on code owns execution. Unknown context is explicit, and cancellation alone does not imply an all-clear.',
+   |                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+65 | …el attempts and failures. Reserve evaluation groups before semantic inspection.',
+66 | …
+   |
+
+E501 Line too long (154 > 100)
+  --> outputs/design_v2/build_design.py:65:101
+   |
+63 | …graphy, affected scope, validity and source citations. A quotation proves text presence, not semantic correctness.',
+64 | …ed application code owns execution. Unknown context is explicit, and cancellation alone does not imply an all-clear.',
+65 | …ons, raw model attempts and failures. Reserve evaluation groups before semantic inspection.',
+   |                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+66 | …
+67 | …thon, Streamlit and SQLite prototype, and qualify a private research server with GPU-backed inference. Cloud access is optional. Reso…
+   |
+
+E501 Line too long (246 > 100)
+  --> outputs/design_v2/build_design.py:67:101
+   |
+65 | …es. Reserve evaluation groups before semantic inspection.',
+66 | …
+67 | …pe, and qualify a private research server with GPU-backed inference. Cloud access is optional. Resource allocation and server deployment are pending.')
+   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+68 | …
+69 | …cit trust boundaries')
+   |
+
+E501 Line too long (117 > 100)
+  --> outputs/design_v2/build_design.py:69:101
+   |
+67 | para(p,'<b>Version 2 direction:</b> retain the implemented Python, Streamlit and SQLite prototype, and qualify a private research serv…
+68 |
+69 | p=page('2. Architecture and data','A modular Python application with a bounded worker and explicit trust boundaries')
+   |                                                                                                     ^^^^^^^^^^^^^^^^^
+70 | add(p,'diagram',None)
+71 | add(p,'small','The dashed boundary shows the planned server/GPU placement. The application, worker and storage already exist locally; …
+   |
+
+E501 Line too long (190 > 100)
+  --> outputs/design_v2/build_design.py:71:101
+   |
+69 | …worker and explicit trust boundaries')
+70 | …
+71 | …application, worker and storage already exist locally; remote access and GPU execution require qualification.')
+   |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+72 | …
+73 | …cks; conservative grouping, exposure tracking and protected-data admission.'],
+   |
+
+E501 Line too long (157 > 100)
+  --> outputs/design_v2/build_design.py:73:101
+   |
+71 | …U placement. The application, worker and storage already exist locally; remote access and GPU execution require qualification.')
+72 | …
+73 | …source-policy checks; conservative grouping, exposure tracking and protected-data admission.'],
+   |                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+74 | …s; a persistent queue and bounded worker coordinate extraction, proposal and review.'],
+75 | …xplicit resource limits and retention of raw responses before validation.'],
+   |
+
+E501 Line too long (149 > 100)
+  --> outputs/design_v2/build_design.py:74:101
+   |
+72 | …
+73 | …and source-policy checks; conservative grouping, exposure tracking and protected-data admission.'],
+74 | …trols; a persistent queue and bounded worker coordinate extraction, proposal and review.'],
+   |                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+75 | …e, explicit resource limits and retention of raw responses before validation.'],
+76 | …ternal execution permission and expected prior state before producing an atomic update.'],
+   |
+
+E501 Line too long (138 > 100)
+  --> outputs/design_v2/build_design.py:75:101
+   |
+73 | …ding and source-policy checks; conservative grouping, exposure tracking and protected-data admission.'],
+74 | …b controls; a persistent queue and bounded worker coordinate extraction, proposal and review.'],
+75 | …erence, explicit resource limits and retention of raw responses before validation.'],
+   |                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+76 | …e, external execution permission and expected prior state before producing an atomic update.'],
+77 | …talogs and before/after history; separate immutable raw files and exposure registry.'],
+   |
+
+E501 Line too long (148 > 100)
+  --> outputs/design_v2/build_design.py:76:101
+   |
+74 | …trols; a persistent queue and bounded worker coordinate extraction, proposal and review.'],
+75 | …e, explicit resource limits and retention of raw responses before validation.'],
+76 | …ternal execution permission and expected prior state before producing an atomic update.'],
+   |                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+77 | …s and before/after history; separate immutable raw files and exposure registry.'],
+78 | …
+   |
+
+E501 Line too long (140 > 100)
+  --> outputs/design_v2/build_design.py:77:101
+   |
+75 | …rence, explicit resource limits and retention of raw responses before validation.'],
+76 | …, external execution permission and expected prior state before producing an atomic update.'],
+77 | …alogs and before/after history; separate immutable raw files and exposure registry.'],
+   |                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+78 | …
+79 | …
+   |
+
+E501 Line too long (503 > 100)
+  --> outputs/design_v2/build_design.py:80:101
+   |
+78 | …
+79 | …
+80 | … claim:</b> stable ID, entity, predicate, value, g…talog, packet hash and expected-state hash.')
+   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^…^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+81 | … the system recorded it. Keep SQLite on verified local server storage. Consider PostgreSQL only if shared or multi-host access creates a demonstrated need; a migration is not required for the next milestone.')
+   |
+
+E501 Line too long (304 > 100)
+  --> outputs/design_v2/build_design.py:81:101
+   |
+79 | …
+80 | … claim:</b> stable ID, entity, predicate, value, geography, affected scope, validity periods and citations. <b>Research packet:</b> current/predecessor evidence, prior claims and completeness status. <b>Assessment:…
+81 | … the system recorded it. Keep SQLite on verified local server storage. Consider PostgreSQL only if shared or multi-host access creates a demonstrated need; a migration is not required for the next milestone.')
+   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+82 | …
+83 | …
+   |
+
+E501 Line too long (180 > 100)
+  --> outputs/design_v2/build_design.py:86:101
+   |
+84 | …
+85 | …
+86 | …cess and predecessor context. Shared envelopes containing protected records are blocked before delivery.',
+   |                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+87 | …pported operations. Record the exact request, model configuration and raw response before parsing.',
+88 | …prior claims. Bind the verdict to the exact proposal; a separate call is still fallible model review.',
+   |
+
+E501 Line too long (174 > 100)
+  --> outputs/design_v2/build_design.py:87:101
+   |
+85 | …
+86 | … access and predecessor context. Shared envelopes containing protected records are blocked before delivery.',
+87 | … supported operations. Record the exact request, model configuration and raw response before parsing.',
+   |                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+88 | …nd prior claims. Bind the verdict to the exact proposal; a separate call is still fallible model review.',
+89 | …quired context, correct citations, known scope/time and an exact expected-state match.',
+   |
+
+E501 Line too long (177 > 100)
+  --> outputs/design_v2/build_design.py:88:101
+   |
+86 | …access and predecessor context. Shared envelopes containing protected records are blocked before delivery.',
+87 | …supported operations. Record the exact request, model configuration and raw response before parsing.',
+88 | …d prior claims. Bind the verdict to the exact proposal; a separate call is still fallible model review.',
+   |                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+89 | …uired context, correct citations, known scope/time and an exact expected-state match.',
+90 | …tory and terminal job outcome. Reject stale or invalid batches without partial mutation.',
+   |
+
+E501 Line too long (159 > 100)
+  --> outputs/design_v2/build_design.py:89:101
+   |
+87 | … minimal supported operations. Record the exact request, model configuration and raw response before parsing.',
+88 | …fields and prior claims. Bind the verdict to the exact proposal; a separate call is still fallible model review.',
+89 | …plete required context, correct citations, known scope/time and an exact expected-state match.',
+   |                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+90 | …after history and terminal job outcome. Reject stale or invalid batches without partial mutation.',
+91 | …
+   |
+
+E501 Line too long (162 > 100)
+  --> outputs/design_v2/build_design.py:90:101
+   |
+88 | …elds and prior claims. Bind the verdict to the exact proposal; a separate call is still fallible model review.',
+89 | …ete required context, correct citations, known scope/time and an exact expected-state match.',
+90 | …ter history and terminal job outcome. Reject stale or invalid batches without partial mutation.',
+   |                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+91 | …
+92 | …
+   |
+
+E501 Line too long (377 > 100)
+  --> outputs/design_v2/build_design.py:93:101
+   |
+91 | …
+92 | …
+93 | …>APPLY</b>, supported named <b>PRESERVE</b>, uncer…/b>, not a supported preservation judgment.')
+   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^…^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+94 | …
+95 | …ior-state bindings and return a stable job ID.'],
+   |
+
+E501 Line too long (144 > 100)
+  --> outputs/design_v2/build_design.py:95:101
+   |
+93 | …IRM</b>. Claim decisions distinguish <b>APPLY</b>, supported named <b>PRESERVE</b>, uncertainty-driven <b>DEFER</b> and <b>NOT_ASSESS…
+94 | …
+95 | …rnal ResearchPermit. Validate packet/prior-state bindings and return a stable job ID.'],
+   |                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+96 | …, response schema, timeout and raw-response sink; return a validated value or retained failure.'],
+97 | …und review; produce a copied after-state and commit only if the saved state still matches.'],
+   |
+
+E501 Line too long (154 > 100)
+  --> outputs/design_v2/build_design.py:96:101
+   |
+94 | …
+95 | …ResearchPermit. Validate packet/prior-state bindings and return a stable job ID.'],
+96 | …ponse schema, timeout and raw-response sink; return a validated value or retained failure.'],
+   |                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+97 | …eview; produce a copied after-state and commit only if the saved state still matches.'],
+98 | …s, state and transitions; queue work, refresh results and request a bounded stop.'],
+   |
+
+E501 Line too long (149 > 100)
+  --> outputs/design_v2/build_design.py:97:101
+   |
+95 | …al ResearchPermit. Validate packet/prior-state bindings and return a stable job ID.'],
+96 | …response schema, timeout and raw-response sink; return a validated value or retained failure.'],
+97 | …d review; produce a copied after-state and commit only if the saved state still matches.'],
+   |                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+98 | …mpts, state and transitions; queue work, refresh results and request a bounded stop.'],
+99 | …
+   |
+
+E501 Line too long (145 > 100)
+   --> outputs/design_v2/build_design.py:98:101
+    |
+ 96 | … response schema, timeout and raw-response sink; return a validated value or retained failure.'],
+ 97 | …nd review; produce a copied after-state and commit only if the saved state still matches.'],
+ 98 | …empts, state and transitions; queue work, refresh results and request a bounded stop.'],
+    |                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ 99 | …
+100 | …
+    |
+
+E501 Line too long (361 > 100)
+   --> outputs/design_v2/build_design.py:101:101
+    |
+ 99 | …
+100 | …
+101 | …in distinct outcomes. Preserve prior state and retain the failure evidence. Duplicate admission does not repeat application; failed stages are not silently resampled. Worker recovery records interruptions, and stop controls prevent the next job from being claimed.')
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+102 | …e names supplied targets while the host binds full provenance; it remains experimental. General real-source extraction and target mapping are unfinished. No public REST API is required for this draft.')
+    |
+
+E501 Line too long (297 > 100)
+   --> outputs/design_v2/build_design.py:102:101
+    |
+100 | …
+101 | …in distinct outcomes. Preserve prior state and retain the failure evidence. Duplicate admission does not repeat application; failed stages are not silently resampled. Worker recovery records interruptions, a…
+102 | …e names supplied targets while the host binds full provenance; it remains experimental. General real-source extraction and target mapping are unfinished. No public REST API is required for this draft.')
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+103 | …
+104 | …d resources')
+    |
+
+E501 Line too long (108 > 100)
+   --> outputs/design_v2/build_design.py:104:101
+    |
+102 | para(p,'Interfaces are currently internal typed Python calls. The compact model-output interface names supplied targets while the hos…
+103 |
+104 | p=page('4. Infrastructure and operation','Planned research server and GPU access; optional cloud resources')
+    |                                                                                                     ^^^^^^^^
+105 | h(p,'Resource plan')
+106 | para(p,'Request server and GPU access from the client first. If suitable resources are unavailable, approach Dr. Mitra. Prefer a priv…
+    |
+
+E501 Line too long (370 > 100)
+   --> outputs/design_v2/build_design.py:106:101
+    |
+104 | …d resources')
+105 | …
+106 | …ble, approach Dr. Mitra. Prefer a private researc…ly when a specific workload requires them.')
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^…^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+107 | …
+108 | …ccount/access method, session policy and durable storage.'],
+    |
+
+E501 Line too long (155 > 100)
+   --> outputs/design_v2/build_design.py:108:101
+    |
+106 | …f suitable resources are unavailable, approach Dr. Mitra. Prefer a private research host with the application, worker, durable stora…
+107 | …
+108 | …ions. Confirm operating system, account/access method, session policy and durable storage.'],
+    |                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+109 | …y. Confirm GPU/VRAM, runtime compatibility, allocation hours and permitted model use.'],
+110 | … snapshots, model attempts and run artifacts. Set quotas and verify backup/restore.'],
+    |
+
+E501 Line too long (150 > 100)
+   --> outputs/design_v2/build_design.py:109:101
+    |
+107 | …
+108 | …rations. Confirm operating system, account/access method, session policy and durable storage.'],
+109 | …city. Confirm GPU/VRAM, runtime compatibility, allocation hours and permitted model use.'],
+    |                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+110 | …try snapshots, model attempts and run artifacts. Set quotas and verify backup/restore.'],
+111 | …rovider, data location, access rules, spending limit and shutdown responsibility before use.'],
+    |
+
+E501 Line too long (148 > 100)
+   --> outputs/design_v2/build_design.py:110:101
+    |
+108 | …trations. Confirm operating system, account/access method, session policy and durable storage.'],
+109 | …acity. Confirm GPU/VRAM, runtime compatibility, allocation hours and permitted model use.'],
+110 | …stry snapshots, model attempts and run artifacts. Set quotas and verify backup/restore.'],
+    |                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+111 | …provider, data location, access rules, spending limit and shutdown responsibility before use.'],
+112 | …
+    |
+
+E501 Line too long (154 > 100)
+   --> outputs/design_v2/build_design.py:111:101
+    |
+109 | …ty. Confirm GPU/VRAM, runtime compatibility, allocation hours and permitted model use.'],
+110 | …y snapshots, model attempts and run artifacts. Set quotas and verify backup/restore.'],
+111 | …vider, data location, access rules, spending limit and shutdown responsibility before use.'],
+    |                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+112 | …
+113 | …
+    |
+
+E501 Line too long (182 > 100)
+   --> outputs/design_v2/build_design.py:115:101
+    |
+113 | …
+114 | …
+115 | …ency versions, model/quantization and exact configuration. Verify private access and storage permissions.',
+    |                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+116 | …nt data; measure cold/warm completion, per-stage latency, peak memory where observable and failures.',
+117 | …eline. Evaluate any approved alternative using development evidence; freeze the chosen model and limits before reserved evaluation.',
+    |
+
+E501 Line too long (177 > 100)
+   --> outputs/design_v2/build_design.py:116:101
+    |
+114 | …
+115 | …ndency versions, model/quantization and exact configuration. Verify private access and storage permissions.',
+116 | …ment data; measure cold/warm completion, per-stage latency, peak memory where observable and failures.',
+    |                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+117 | …aseline. Evaluate any approved alternative using development evidence; freeze the chosen model and limits before reserved evaluation…
+118 | …job/time/input/output limits, no hidden retries or fallback. Increase concurrency only after measurement.',
+    |
+
+E501 Line too long (208 > 100)
+   --> outputs/design_v2/build_design.py:117:101
+    |
+115 | …, model/quantization and exact configuration. Verify private access and storage permissions.',
+116 | …ure cold/warm completion, per-stage latency, peak memory where observable and failures.',
+117 | …te any approved alternative using development evidence; freeze the chosen model and limits before reserved evaluation.',
+    |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+118 | …output limits, no hidden retries or fallback. Increase concurrency only after measurement.',
+119 | …
+    |
+
+E501 Line too long (180 > 100)
+   --> outputs/design_v2/build_design.py:118:101
+    |
+116 | …ent data; measure cold/warm completion, per-stage latency, peak memory where observable and failures.',
+117 | …seline. Evaluate any approved alternative using development evidence; freeze the chosen model and limits before reserved evaluation.…
+118 | …ob/time/input/output limits, no hidden retries or fallback. Increase concurrency only after measurement.',
+    |                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+119 | …
+120 | …
+    |
+
+E501 Line too long (352 > 100)
+   --> outputs/design_v2/build_design.py:121:101
+    |
+119 | …
+120 | …
+121 | … public interfaces; if inference runs on another host, define authenticated internal communication first. Transfer only approved data, keep development and sealed evaluation material separate, and verify source hashes and registry snapshots after restore.')
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+122 | …pacity pilot. Additional compute can address runtime limits; it does not resolve missing source context, incorrect interpretations or benchmark leakage. This draft specifies the target environment without claiming that access or deployment is complete.')
+    |
+
+E501 Line too long (349 > 100)
+   --> outputs/design_v2/build_design.py:122:101
+    |
+120 | …
+121 | … public interfaces; if inference runs on another host, define authenticated internal communication first. Transfer only approved data, keep development and sealed evaluation material separate, and verify source hashes and registry snapshots after restore.')
+122 | …pacity pilot. Additional compute can address runtime limits; it does not resolve missing source context, incorrect interpretations or benchmark leakage. This draft specifies the target environment without claiming that access or deployment is complete.')
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+123 | …
+124 | … separately')
+    |
+
+E501 Line too long (108 > 100)
+   --> outputs/design_v2/build_design.py:124:101
+    |
+122 | para(p,'Latency, throughput and memory targets will be set after hardware allocation and the capacity pilot. Additional compute can a…
+123 |
+124 | p=page('5. Evaluation and delivery','Software functionality and research readiness are assessed separately')
+    |                                                                                                     ^^^^^^^^
+125 | table(p,['Method','Comparison purpose'],[
+126 |  ['Preserve-all','Leave prior state unchanged to measure preservation and missed required revisions.'],
+    |
+
+E501 Line too long (103 > 100)
+   --> outputs/design_v2/build_design.py:126:101
+    |
+124 | p=page('5. Evaluation and delivery','Software functionality and research readiness are assessed separately')
+125 | table(p,['Method','Comparison purpose'],[
+126 |  ['Preserve-all','Leave prior state unchanged to measure preservation and missed required revisions.'],
+    |                                                                                                     ^^^
+127 |  ['Metadata-only','Compare predeclared typed fields; defer changes requiring unmapped language or context.'],
+128 |  ['Direct prompting','Request a scoped revision in one fixed task and apply the common validation boundary.'],
+    |
+
+E501 Line too long (109 > 100)
+   --> outputs/design_v2/build_design.py:127:101
+    |
+125 | table(p,['Method','Comparison purpose'],[
+126 |  ['Preserve-all','Leave prior state unchanged to measure preservation and missed required revisions.'],
+127 |  ['Metadata-only','Compare predeclared typed fields; defer changes requiring unmapped language or context.'],
+    |                                                                                                     ^^^^^^^^^
+128 |  ['Direct prompting','Request a scoped revision in one fixed task and apply the common validation boundary.'],
+129 |  ['Structured guarded revision','Use staged extraction, proposal and separate review before guarded replay.'],
+    |
+
+E501 Line too long (110 > 100)
+   --> outputs/design_v2/build_design.py:128:101
+    |
+126 |  ['Preserve-all','Leave prior state unchanged to measure preservation and missed required revisions.'],
+127 |  ['Metadata-only','Compare predeclared typed fields; defer changes requiring unmapped language or context.'],
+128 |  ['Direct prompting','Request a scoped revision in one fixed task and apply the common validation boundary.'],
+    |                                                                                                     ^^^^^^^^^^
+129 |  ['Structured guarded revision','Use staged extraction, proposal and separate review before guarded replay.'],
+130 |  ['Replace-all, offline','Replace the current catalog aggressively in an isolated comparison to expose over-revision.'],
+    |
+
+E501 Line too long (110 > 100)
+   --> outputs/design_v2/build_design.py:129:101
+    |
+127 |  ['Metadata-only','Compare predeclared typed fields; defer changes requiring unmapped language or context.'],
+128 |  ['Direct prompting','Request a scoped revision in one fixed task and apply the common validation boundary.'],
+129 |  ['Structured guarded revision','Use staged extraction, proposal and separate review before guarded replay.'],
+    |                                                                                                     ^^^^^^^^^^
+130 |  ['Replace-all, offline','Replace the current catalog aggressively in an isolated comparison to expose over-revision.'],
+131 | ], [145,377])
+    |
+
+E501 Line too long (120 > 100)
+   --> outputs/design_v2/build_design.py:130:101
+    |
+128 |  ['Direct prompting','Request a scoped revision in one fixed task and apply the common validation boundary.'],
+129 |  ['Structured guarded revision','Use staged extraction, proposal and separate review before guarded replay.'],
+130 |  ['Replace-all, offline','Replace the current catalog aggressively in an isolated comparison to expose over-revision.'],
+    |                                                                                                     ^^^^^^^^^^^^^^^^^^^^
+131 | ], [145,377])
+132 | h(p,'Benchmark and measures')
+    |
+
+E501 Line too long (375 > 100)
+   --> outputs/design_v2/build_design.py:133:101
+    |
+131 | …
+132 | …
+133 | … reserved groups and 3 sequences of at least 3 ve…ements and disclose unresolved exclusions.')
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^…^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+134 | …claim preservation, unsupported changes, required-change misses, latency and failure rates. Report local update tasks separately from sequential replay. Disclose denominators and undefined metrics; timeouts are failures, not semantic deferrals. Silver references do not establish human…
+135 | …
+    |
+
+E501 Line too long (397 > 100)
+   --> outputs/design_v2/build_design.py:134:101
+    |
+132 | …
+133 | … reserved groups and 3 sequences of at least 3 versions</b>. Keep correlated/mirrored records in conservative groups. Freeze inputs, methods and runtime before producing two isolated source-only silver-reference passes; preserve disagreements and disclose unresolved exclusions.')
+134 | …claim preservation, unsupported changes, required…nces do not establish human-gold accuracy.')
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^…^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+135 | …
+136 | …e implemented. An authored walkthrough exercises 20 source/method combinations, including eight guarded updates. The integrated checkpoint records 875 passing tests plus Ruff and strict Mypy checks; these are software results, not semantic accuracy. Real model attempts have encountered rejected output and …
+    |
+
+E501 Line too long (541 > 100)
+   --> outputs/design_v2/build_design.py:136:101
+    |
+134 | …claim preservation, unsupported changes, required-change misses, latency and failure rates. Report local update tasks separately from sequential replay. Disclose denominators and undefined metrics; timeouts are failures, not semantic deferrals. Silver references do not establish human-gold accuracy.')
+135 | …
+136 | …e implemented. An authored walkthrough exercises …ferences and evaluation remain incomplete.')
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^…^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+137 | …
+138 | …
+    |
+
+E501 Line too long (108 > 100)
+   --> outputs/design_v2/build_design.py:141:101
+    |
+139 |  'Obtain resource access and qualify the server/GPU runtime with a reproducible development pilot.',
+140 |  'Complete a source-bound real development workflow and verify rejection/recovery behavior.',
+141 |  'Verify current eligible coverage, freeze the study and produce independent source-only reference passes.',
+    |                                                                                                     ^^^^^^^^
+142 |  'Run the declared comparisons and deliver the prototype, results, failure analysis and reproducible handoff.',
+143 | ])
+    |
+
+E501 Line too long (111 > 100)
+   --> outputs/design_v2/build_design.py:142:101
+    |
+140 |  'Complete a source-bound real development workflow and verify rejection/recovery behavior.',
+141 |  'Verify current eligible coverage, freeze the study and produce independent source-only reference passes.',
+142 |  'Run the declared comparisons and deliver the prototype, results, failure analysis and reproducible handoff.',
+    |                                                                                                     ^^^^^^^^^^^
+143 | ])
+144 | class Diagram(Flowable):
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:145:42
+    |
+143 | ])
+144 | class Diagram(Flowable):
+145 |     def __init__(self):super().__init__();self.width=522;self.height=240
+    |                                          ^
+146 |     def draw(self):
+147 |         c=self.canv
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:145:57
+    |
+143 | ])
+144 | class Diagram(Flowable):
+145 |     def __init__(self):super().__init__();self.width=522;self.height=240
+    |                                                         ^
+146 |     def draw(self):
+147 |         c=self.canv
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:149:33
+    |
+147 |         c=self.canv
+148 |         def box(x,y,w,h,title,sub,fill=LIGHT):
+149 |             c.setFillColor(fill);c.setStrokeColor(colors.HexColor('#B7C9D3'));c.roundRect(x,y,w,h,5,fill=1,stroke=1)
+    |                                 ^
+150 |             c.setFillColor(NAVY);c.setFont('Arial-Bold',9);c.drawString(x+9,y+h-16,title)
+151 |             c.setFont('Arial',8);c.setFillColor(INK)
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:149:78
+    |
+147 |         c=self.canv
+148 |         def box(x,y,w,h,title,sub,fill=LIGHT):
+149 |             c.setFillColor(fill);c.setStrokeColor(colors.HexColor('#B7C9D3'));c.roundRect(x,y,w,h,5,fill=1,stroke=1)
+    |                                                                              ^
+150 |             c.setFillColor(NAVY);c.setFont('Arial-Bold',9);c.drawString(x+9,y+h-16,title)
+151 |             c.setFont('Arial',8);c.setFillColor(INK)
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:150:33
+    |
+148 |         def box(x,y,w,h,title,sub,fill=LIGHT):
+149 |             c.setFillColor(fill);c.setStrokeColor(colors.HexColor('#B7C9D3'));c.roundRect(x,y,w,h,5,fill=1,stroke=1)
+150 |             c.setFillColor(NAVY);c.setFont('Arial-Bold',9);c.drawString(x+9,y+h-16,title)
+    |                                 ^
+151 |             c.setFont('Arial',8);c.setFillColor(INK)
+152 |             for j,line in enumerate(sub):c.drawString(x+9,y+h-30-j*11,line)
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:150:59
+    |
+148 |         def box(x,y,w,h,title,sub,fill=LIGHT):
+149 |             c.setFillColor(fill);c.setStrokeColor(colors.HexColor('#B7C9D3'));c.roundRect(x,y,w,h,5,fill=1,stroke=1)
+150 |             c.setFillColor(NAVY);c.setFont('Arial-Bold',9);c.drawString(x+9,y+h-16,title)
+    |                                                           ^
+151 |             c.setFont('Arial',8);c.setFillColor(INK)
+152 |             for j,line in enumerate(sub):c.drawString(x+9,y+h-30-j*11,line)
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:151:33
+    |
+149 |             c.setFillColor(fill);c.setStrokeColor(colors.HexColor('#B7C9D3'));c.roundRect(x,y,w,h,5,fill=1,stroke=1)
+150 |             c.setFillColor(NAVY);c.setFont('Arial-Bold',9);c.drawString(x+9,y+h-16,title)
+151 |             c.setFont('Arial',8);c.setFillColor(INK)
+    |                                 ^
+152 |             for j,line in enumerate(sub):c.drawString(x+9,y+h-30-j*11,line)
+153 |         def arrow(x1,y1,x2,y2):
+    |
+
+E701 Multiple statements on one line (colon)
+   --> outputs/design_v2/build_design.py:152:41
+    |
+150 |             c.setFillColor(NAVY);c.setFont('Arial-Bold',9);c.drawString(x+9,y+h-16,title)
+151 |             c.setFont('Arial',8);c.setFillColor(INK)
+152 |             for j,line in enumerate(sub):c.drawString(x+9,y+h-30-j*11,line)
+    |                                         ^
+153 |         def arrow(x1,y1,x2,y2):
+154 |             c.setStrokeColor(TEAL);c.setLineWidth(1.2);c.line(x1,y1,x2,y2)
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:154:35
+    |
+152 |             for j,line in enumerate(sub):c.drawString(x+9,y+h-30-j*11,line)
+153 |         def arrow(x1,y1,x2,y2):
+154 |             c.setStrokeColor(TEAL);c.setLineWidth(1.2);c.line(x1,y1,x2,y2)
+    |                                   ^
+155 |             import math
+156 |             a=math.atan2(y2-y1,x2-x1);z=5
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:154:55
+    |
+152 |             for j,line in enumerate(sub):c.drawString(x+9,y+h-30-j*11,line)
+153 |         def arrow(x1,y1,x2,y2):
+154 |             c.setStrokeColor(TEAL);c.setLineWidth(1.2);c.line(x1,y1,x2,y2)
+    |                                                       ^
+155 |             import math
+156 |             a=math.atan2(y2-y1,x2-x1);z=5
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:156:38
+    |
+154 | …         c.setStrokeColor(TEAL);c.setLineWidth(1.2);c.line(x1,y1,x2,y2)
+155 | …         import math
+156 | …         a=math.atan2(y2-y1,x2-x1);z=5
+    |                                    ^
+157 | …         path=c.beginPath();path.moveTo(x2,y2);path.lineTo(x2-z*math.cos(a-.5),y2-z*math.sin(a-.5));path.lineTo(x2-z*math.cos(a+.5),…
+158 | …     box(0,182,154,55,'Sources / retained files',['NWS, IPAWS, GTFS-RT, WZDx','Finite approved collection'])
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:157:31
+    |
+155 | …         import math
+156 | …         a=math.atan2(y2-y1,x2-x1);z=5
+157 | …         path=c.beginPath();path.moveTo(x2,y2);path.lineTo(x2-z*math.cos(a-.5),y2-z*math.sin(a-.5));path.lineTo(x2-z*math.cos(a+.5),…
+    |                             ^
+158 | …     box(0,182,154,55,'Sources / retained files',['NWS, IPAWS, GTFS-RT, WZDx','Finite approved collection'])
+159 | …     box(184,182,338,55,'Researcher browser',['Private server access planned; local UI implemented'])
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:157:50
+    |
+155 | …         import math
+156 | …         a=math.atan2(y2-y1,x2-x1);z=5
+157 | …         path=c.beginPath();path.moveTo(x2,y2);path.lineTo(x2-z*math.cos(a-.5),y2-z*math.sin(a-.5));path.lineTo(x2-z*math.cos(a+.5),…
+    |                                                ^
+158 | …     box(0,182,154,55,'Sources / retained files',['NWS, IPAWS, GTFS-RT, WZDx','Finite approved collection'])
+159 | …     box(184,182,338,55,'Researcher browser',['Private server access planned; local UI implemented'])
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:157:103
+    |
+155 | …         import math
+156 | …         a=math.atan2(y2-y1,x2-x1);z=5
+157 | …         path=c.beginPath();path.moveTo(x2,y2);path.lineTo(x2-z*math.cos(a-.5),y2-z*math.sin(a-.5));path.lineTo(x2-z*math.cos(a+.5),…
+    |                                                                                                     ^
+158 | …     box(0,182,154,55,'Sources / retained files',['NWS, IPAWS, GTFS-RT, WZDx','Finite approved collection'])
+159 | …     box(184,182,338,55,'Researcher browser',['Private server access planned; local UI implemented'])
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:157:156
+    |
+155 | …
+156 | …
+157 | …h.sin(a-.5));path.lineTo(x2-z*math.cos(a+.5),y2-z*math.sin(a+.5));path.close();c.setFillColor(TEAL);c.drawPath(path,fill=1,stroke=0)
+    |                                                                   ^
+158 | …pproved collection'])
+159 | …implemented'])
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:157:169
+    |
+155 | …
+156 | …
+157 | …path.lineTo(x2-z*math.cos(a+.5),y2-z*math.sin(a+.5));path.close();c.setFillColor(TEAL);c.drawPath(path,fill=1,stroke=0)
+    |                                                                   ^
+158 | …ction'])
+159 | …)
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:157:190
+    |
+155 | …
+156 | …
+157 | ….cos(a+.5),y2-z*math.sin(a+.5));path.close();c.setFillColor(TEAL);c.drawPath(path,fill=1,stroke=0)
+    |                                                                   ^
+158 | …
+159 | …
+    |
+
+E501 Line too long (111 > 100)
+   --> outputs/design_v2/build_design.py:158:101
+    |
+156 | …         a=math.atan2(y2-y1,x2-x1);z=5
+157 | …         path=c.beginPath();path.moveTo(x2,y2);path.lineTo(x2-z*math.cos(a-.5),y2-z*math.sin(a-.5));path.lineTo(x2-z*math.cos(a+.5),…
+158 | …     box(0,182,154,55,'Sources / retained files',['NWS, IPAWS, GTFS-RT, WZDx','Finite approved collection'])
+    |                                                                                                   ^^^^^^^^^^^
+159 | …     box(184,182,338,55,'Researcher browser',['Private server access planned; local UI implemented'])
+160 | …     c.setDash(4,3);c.setStrokeColor(TEAL);c.roundRect(0,0,522,163,7,stroke=1,fill=0);c.setDash()
+    |
+
+E501 Line too long (104 > 100)
+   --> outputs/design_v2/build_design.py:159:101
+    |
+157 | …         path=c.beginPath();path.moveTo(x2,y2);path.lineTo(x2-z*math.cos(a-.5),y2-z*math.sin(a-.5));path.lineTo(x2-z*math.cos(a+.5),…
+158 | …     box(0,182,154,55,'Sources / retained files',['NWS, IPAWS, GTFS-RT, WZDx','Finite approved collection'])
+159 | …     box(184,182,338,55,'Researcher browser',['Private server access planned; local UI implemented'])
+    |                                                                                                   ^^^^
+160 | …     c.setDash(4,3);c.setStrokeColor(TEAL);c.roundRect(0,0,522,163,7,stroke=1,fill=0);c.setDash()
+161 | …     c.setFillColor(TEAL);c.setFont('Arial-Bold',8);c.drawString(363,149,'PLANNED SERVER + GPU')
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:160:23
+    |
+158 |         box(0,182,154,55,'Sources / retained files',['NWS, IPAWS, GTFS-RT, WZDx','Finite approved collection'])
+159 |         box(184,182,338,55,'Researcher browser',['Private server access planned; local UI implemented'])
+160 |         c.setDash(4,3);c.setStrokeColor(TEAL);c.roundRect(0,0,522,163,7,stroke=1,fill=0);c.setDash()
+    |                       ^
+161 |         c.setFillColor(TEAL);c.setFont('Arial-Bold',8);c.drawString(363,149,'PLANNED SERVER + GPU')
+162 |         box(10,77,147,59,'Evidence and admission',['Bounded decode / policy','Registry / protected splits'])
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:160:46
+    |
+158 |         box(0,182,154,55,'Sources / retained files',['NWS, IPAWS, GTFS-RT, WZDx','Finite approved collection'])
+159 |         box(184,182,338,55,'Researcher browser',['Private server access planned; local UI implemented'])
+160 |         c.setDash(4,3);c.setStrokeColor(TEAL);c.roundRect(0,0,522,163,7,stroke=1,fill=0);c.setDash()
+    |                                              ^
+161 |         c.setFillColor(TEAL);c.setFont('Arial-Bold',8);c.drawString(363,149,'PLANNED SERVER + GPU')
+162 |         box(10,77,147,59,'Evidence and admission',['Bounded decode / policy','Registry / protected splits'])
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:160:89
+    |
+158 |         box(0,182,154,55,'Sources / retained files',['NWS, IPAWS, GTFS-RT, WZDx','Finite approved collection'])
+159 |         box(184,182,338,55,'Researcher browser',['Private server access planned; local UI implemented'])
+160 |         c.setDash(4,3);c.setStrokeColor(TEAL);c.roundRect(0,0,522,163,7,stroke=1,fill=0);c.setDash()
+    |                                                                                         ^
+161 |         c.setFillColor(TEAL);c.setFont('Arial-Bold',8);c.drawString(363,149,'PLANNED SERVER + GPU')
+162 |         box(10,77,147,59,'Evidence and admission',['Bounded decode / policy','Registry / protected splits'])
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:161:29
+    |
+159 |         box(184,182,338,55,'Researcher browser',['Private server access planned; local UI implemented'])
+160 |         c.setDash(4,3);c.setStrokeColor(TEAL);c.roundRect(0,0,522,163,7,stroke=1,fill=0);c.setDash()
+161 |         c.setFillColor(TEAL);c.setFont('Arial-Bold',8);c.drawString(363,149,'PLANNED SERVER + GPU')
+    |                             ^
+162 |         box(10,77,147,59,'Evidence and admission',['Bounded decode / policy','Registry / protected splits'])
+163 |         box(184,77,152,59,'Application + worker',['Streamlit / durable queue','Extraction / proposal / review'])
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:161:55
+    |
+159 |         box(184,182,338,55,'Researcher browser',['Private server access planned; local UI implemented'])
+160 |         c.setDash(4,3);c.setStrokeColor(TEAL);c.roundRect(0,0,522,163,7,stroke=1,fill=0);c.setDash()
+161 |         c.setFillColor(TEAL);c.setFont('Arial-Bold',8);c.drawString(363,149,'PLANNED SERVER + GPU')
+    |                                                       ^
+162 |         box(10,77,147,59,'Evidence and admission',['Bounded decode / policy','Registry / protected splits'])
+163 |         box(184,77,152,59,'Application + worker',['Streamlit / durable queue','Extraction / proposal / review'])
+    |
+
+E501 Line too long (108 > 100)
+   --> outputs/design_v2/build_design.py:162:101
+    |
+160 |         c.setDash(4,3);c.setStrokeColor(TEAL);c.roundRect(0,0,522,163,7,stroke=1,fill=0);c.setDash()
+161 |         c.setFillColor(TEAL);c.setFont('Arial-Bold',8);c.drawString(363,149,'PLANNED SERVER + GPU')
+162 |         box(10,77,147,59,'Evidence and admission',['Bounded decode / policy','Registry / protected splits'])
+    |                                                                                                     ^^^^^^^^
+163 |         box(184,77,152,59,'Application + worker',['Streamlit / durable queue','Extraction / proposal / review'])
+164 |         box(363,77,149,59,'GPU model runtime',['Open-weight inference','Local gateway / limits'])
+    |
+
+E501 Line too long (112 > 100)
+   --> outputs/design_v2/build_design.py:163:101
+    |
+161 |         c.setFillColor(TEAL);c.setFont('Arial-Bold',8);c.drawString(363,149,'PLANNED SERVER + GPU')
+162 |         box(10,77,147,59,'Evidence and admission',['Bounded decode / policy','Registry / protected splits'])
+163 |         box(184,77,152,59,'Application + worker',['Streamlit / durable queue','Extraction / proposal / review'])
+    |                                                                                                     ^^^^^^^^^^^^
+164 |         box(363,77,149,59,'GPU model runtime',['Open-weight inference','Local gateway / limits'])
+165 |         box(184,10,152,46,'Guarded state engine',['Permit + exact prior state'])
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:167:29
+    |
+165 |         box(184,10,152,46,'Guarded state engine',['Permit + exact prior state'])
+166 |         box(363,10,149,46,'Persistence',['SQLite + raw evidence'])
+167 |         arrow(77,182,77,136);arrow(353,182,260,136);arrow(157,106,184,106);arrow(336,106,363,106)
+    |                             ^
+168 |         arrow(260,77,260,56);arrow(336,33,363,33)
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:167:52
+    |
+165 |         box(184,10,152,46,'Guarded state engine',['Permit + exact prior state'])
+166 |         box(363,10,149,46,'Persistence',['SQLite + raw evidence'])
+167 |         arrow(77,182,77,136);arrow(353,182,260,136);arrow(157,106,184,106);arrow(336,106,363,106)
+    |                                                    ^
+168 |         arrow(260,77,260,56);arrow(336,33,363,33)
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:167:75
+    |
+165 |         box(184,10,152,46,'Guarded state engine',['Permit + exact prior state'])
+166 |         box(363,10,149,46,'Persistence',['SQLite + raw evidence'])
+167 |         arrow(77,182,77,136);arrow(353,182,260,136);arrow(157,106,184,106);arrow(336,106,363,106)
+    |                                                                           ^
+168 |         arrow(260,77,260,56);arrow(336,33,363,33)
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:168:29
+    |
+166 |         box(363,10,149,46,'Persistence',['SQLite + raw evidence'])
+167 |         arrow(77,182,77,136);arrow(353,182,260,136);arrow(157,106,184,106);arrow(336,106,363,106)
+168 |         arrow(260,77,260,56);arrow(336,33,363,33)
+    |                             ^
+169 |
+170 | story=[]
+    |
+
+E701 Multiple statements on one line (colon)
+   --> outputs/design_v2/build_design.py:172:9
+    |
+170 | story=[]
+171 | for i,p in enumerate(pages):
+172 |     if i:story.append(PageBreak())
+    |         ^
+173 |     story.append(Paragraph(escape(p['title']).replace('\n','<br/>'),STYLES['title' if i==0 else 'h1']))
+174 |     for kind,v in p['blocks']:
+    |
+
+E501 Line too long (103 > 100)
+   --> outputs/design_v2/build_design.py:173:101
+    |
+171 | for i,p in enumerate(pages):
+172 |     if i:story.append(PageBreak())
+173 |     story.append(Paragraph(escape(p['title']).replace('\n','<br/>'),STYLES['title' if i==0 else 'h1']))
+    |                                                                                                     ^^^
+174 |     for kind,v in p['blocks']:
+175 |         if kind=='table':
+    |
+
+E701 Multiple statements on one line (colon)
+   --> outputs/design_v2/build_design.py:181:29
+    |
+179 | …         t.setStyle(TableStyle([('BACKGROUND',(0,0),(-1,0),NAVY),('ROWBACKGROUNDS',(0,1),(-1,-1),[LIGHT,colors.white]),('VALIGN',(0,…
+180 | …         story.extend([t,Spacer(1,8)])
+181 | …     elif kind=='diagram':story.extend([Diagram(),Spacer(1,7)])
+    |                           ^
+182 | …     else:story.append(Paragraph(('- '+v) if kind=='bullet' else v,STYLES[kind]))
+    |
+
+E701 Multiple statements on one line (colon)
+   --> outputs/design_v2/build_design.py:182:13
+    |
+180 |             story.extend([t,Spacer(1,8)])
+181 |         elif kind=='diagram':story.extend([Diagram(),Spacer(1,7)])
+182 |         else:story.append(Paragraph(('- '+v) if kind=='bullet' else v,STYLES[kind]))
+    |             ^
+183 |
+184 | def furniture(c,doc):
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:185:18
+    |
+184 | def furniture(c,doc):
+185 |     c.saveState();w,h=letter
+    |                  ^
+186 |     c.setStrokeColor(colors.HexColor('#D3E0E6'));c.setLineWidth(.6);c.line(45,h-39,w-45,h-39)
+187 |     c.setFont('Arial',8);c.setFillColor(GREY);c.drawString(45,h-30,'CREATIVE COMPONENT  /  DESIGN DRAFT V2')
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:186:49
+    |
+184 | def furniture(c,doc):
+185 |     c.saveState();w,h=letter
+186 |     c.setStrokeColor(colors.HexColor('#D3E0E6'));c.setLineWidth(.6);c.line(45,h-39,w-45,h-39)
+    |                                                 ^
+187 |     c.setFont('Arial',8);c.setFillColor(GREY);c.drawString(45,h-30,'CREATIVE COMPONENT  /  DESIGN DRAFT V2')
+188 |     c.drawRightString(w-45,h-30,'OCTOBER 16, 2026')
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:186:68
+    |
+184 | def furniture(c,doc):
+185 |     c.saveState();w,h=letter
+186 |     c.setStrokeColor(colors.HexColor('#D3E0E6'));c.setLineWidth(.6);c.line(45,h-39,w-45,h-39)
+    |                                                                    ^
+187 |     c.setFont('Arial',8);c.setFillColor(GREY);c.drawString(45,h-30,'CREATIVE COMPONENT  /  DESIGN DRAFT V2')
+188 |     c.drawRightString(w-45,h-30,'OCTOBER 16, 2026')
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:187:25
+    |
+185 |     c.saveState();w,h=letter
+186 |     c.setStrokeColor(colors.HexColor('#D3E0E6'));c.setLineWidth(.6);c.line(45,h-39,w-45,h-39)
+187 |     c.setFont('Arial',8);c.setFillColor(GREY);c.drawString(45,h-30,'CREATIVE COMPONENT  /  DESIGN DRAFT V2')
+    |                         ^
+188 |     c.drawRightString(w-45,h-30,'OCTOBER 16, 2026')
+189 |     c.line(45,40,w-45,40);c.setFont('Arial',8);c.drawString(45,27,'SC CC 1  |  Requirements and Design - Version 2')
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:187:46
+    |
+185 |     c.saveState();w,h=letter
+186 |     c.setStrokeColor(colors.HexColor('#D3E0E6'));c.setLineWidth(.6);c.line(45,h-39,w-45,h-39)
+187 |     c.setFont('Arial',8);c.setFillColor(GREY);c.drawString(45,h-30,'CREATIVE COMPONENT  /  DESIGN DRAFT V2')
+    |                                              ^
+188 |     c.drawRightString(w-45,h-30,'OCTOBER 16, 2026')
+189 |     c.line(45,40,w-45,40);c.setFont('Arial',8);c.drawString(45,27,'SC CC 1  |  Requirements and Design - Version 2')
+    |
+
+E501 Line too long (108 > 100)
+   --> outputs/design_v2/build_design.py:187:101
+    |
+185 |     c.saveState();w,h=letter
+186 |     c.setStrokeColor(colors.HexColor('#D3E0E6'));c.setLineWidth(.6);c.line(45,h-39,w-45,h-39)
+187 |     c.setFont('Arial',8);c.setFillColor(GREY);c.drawString(45,h-30,'CREATIVE COMPONENT  /  DESIGN DRAFT V2')
+    |                                                                                                     ^^^^^^^^
+188 |     c.drawRightString(w-45,h-30,'OCTOBER 16, 2026')
+189 |     c.line(45,40,w-45,40);c.setFont('Arial',8);c.drawString(45,27,'SC CC 1  |  Requirements and Design - Version 2')
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:189:26
+    |
+187 |     c.setFont('Arial',8);c.setFillColor(GREY);c.drawString(45,h-30,'CREATIVE COMPONENT  /  DESIGN DRAFT V2')
+188 |     c.drawRightString(w-45,h-30,'OCTOBER 16, 2026')
+189 |     c.line(45,40,w-45,40);c.setFont('Arial',8);c.drawString(45,27,'SC CC 1  |  Requirements and Design - Version 2')
+    |                          ^
+190 |     c.drawRightString(w-45,27,f'{doc.page} / {len(pages)}');c.restoreState()
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:189:47
+    |
+187 |     c.setFont('Arial',8);c.setFillColor(GREY);c.drawString(45,h-30,'CREATIVE COMPONENT  /  DESIGN DRAFT V2')
+188 |     c.drawRightString(w-45,h-30,'OCTOBER 16, 2026')
+189 |     c.line(45,40,w-45,40);c.setFont('Arial',8);c.drawString(45,27,'SC CC 1  |  Requirements and Design - Version 2')
+    |                                               ^
+190 |     c.drawRightString(w-45,27,f'{doc.page} / {len(pages)}');c.restoreState()
+    |
+
+E501 Line too long (116 > 100)
+   --> outputs/design_v2/build_design.py:189:101
+    |
+187 |     c.setFont('Arial',8);c.setFillColor(GREY);c.drawString(45,h-30,'CREATIVE COMPONENT  /  DESIGN DRAFT V2')
+188 |     c.drawRightString(w-45,h-30,'OCTOBER 16, 2026')
+189 |     c.line(45,40,w-45,40);c.setFont('Arial',8);c.drawString(45,27,'SC CC 1  |  Requirements and Design - Version 2')
+    |                                                                                                     ^^^^^^^^^^^^^^^^
+190 |     c.drawRightString(w-45,27,f'{doc.page} / {len(pages)}');c.restoreState()
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> outputs/design_v2/build_design.py:190:60
+    |
+188 |     c.drawRightString(w-45,h-30,'OCTOBER 16, 2026')
+189 |     c.line(45,40,w-45,40);c.setFont('Arial',8);c.drawString(45,27,'SC CC 1  |  Requirements and Design - Version 2')
+190 |     c.drawRightString(w-45,27,f'{doc.page} / {len(pages)}');c.restoreState()
+    |                                                            ^
+191 |
+192 | OUT.parent.mkdir(parents=True,exist_ok=True)
+    |
+
+E501 Line too long (339 > 100)
+   --> outputs/design_v2/build_design.py:193:101
+    |
+192 | …
+193 | …Margin=54,title='Can Language Models Understand What an Update Actually Changes? - Design Draft Version 2',author='Aravind Adari and Sai Ujwal',subject='Independent requirements, architecture, interfaces, GPU/server plan and evaluation design')
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+194 | …
+195 | …
+    |
+
+E501 Line too long (122 > 100)
+   --> outputs/design_v2/build_design.py:201:101
+    |
+199 |     for k,v in p['blocks']:
+200 |         if k=='table':
+201 |             md += [' | '.join(v['headers']), ' | '.join(['---']*len(v['headers']))]+[' | '.join(row) for row in v['rows']]
+    |                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^
+202 |         elif k=='diagram':md.append('[Vector architecture diagram is authored in build_design.py.]')
+203 |         else:md.append(('- ' if k=='bullet' else '')+v+'\n')
+    |
+
+E701 Multiple statements on one line (colon)
+   --> outputs/design_v2/build_design.py:202:26
+    |
+200 |         if k=='table':
+201 |             md += [' | '.join(v['headers']), ' | '.join(['---']*len(v['headers']))]+[' | '.join(row) for row in v['rows']]
+202 |         elif k=='diagram':md.append('[Vector architecture diagram is authored in build_design.py.]')
+    |                          ^
+203 |         else:md.append(('- ' if k=='bullet' else '')+v+'\n')
+204 | (SRC/'Creative_Component_Design_Draft_V2.md').write_text('\n'.join(md)+'\n')
+    |
+
+E701 Multiple statements on one line (colon)
+   --> outputs/design_v2/build_design.py:203:13
+    |
+201 |             md += [' | '.join(v['headers']), ' | '.join(['---']*len(v['headers']))]+[' | '.join(row) for row in v['rows']]
+202 |         elif k=='diagram':md.append('[Vector architecture diagram is authored in build_design.py.]')
+203 |         else:md.append(('- ' if k=='bullet' else '')+v+'\n')
+    |             ^
+204 | (SRC/'Creative_Component_Design_Draft_V2.md').write_text('\n'.join(md)+'\n')
+205 | original=Path('/Users/aravindadari/Downloads/Creative_Component_Draft.pdf')
+    |
+
+E501 Line too long (501 > 100)
+   --> outputs/design_v2/build_design.py:206:101
+    |
+204 | …
+205 | …
+206 | …hashlib.sha256(OUT.read_bytes()).hexdigest(),'ori…s':'PLANNED_ACCESS_PENDING'},indent=2)+'\n')
+    |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^…^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+207 | …
+    |
+
+Found 127 errors.
+[*] 2 fixable with the `--fix` option.

@@ -4990,3 +4990,38 @@ Next immediate step: verify exact latest snapshot, save coherent GitHub checkpoi
 then improve the provider-native compact output/host-binding interface and real-data
 safe-view/target prerequisites. Do not resume micro-increments or repeat unchanged
 collection/model failures. Step2/full research release remain incomplete.
+
+### October 16, 2026 — R1 first bounded presentation move
+
+Goal: organize an active UI boundary without changing research behavior. Current
+series workflow owns src/saferev/pipeline_ui.py, new src/saferev/ui/{__init__,pipeline}.py,
+tests/test_ui_layout.py, docs/maintenance/RESTRUCTURE_R1_MAP.md, architecture/checkpoint
+sections and outputs/restructure_r1_v1/. The forward-plan document is included in this
+checkpoint. Existing compact-native/campaign/frozen-reproduction/design work is retained
+and excluded from this code change; no ownership of it is inferred from Git dirtiness.
+
+Refreshed Codebase Memory on src (fast, no persisted artifact); checked coverage and
+18 direct callees, then app/test callers from source because the graph excludes those
+paths. Recorded exact move/compatibility/rollback before mutation. The old Pipeline
+module re-exports its functions; the moved ROOT uses parents[3] to preserve repository
+cwd, config and database paths. Worker module command and UI behavior are unchanged.
+137 pre-existing source/test/entry/config hashes checked: only old pipeline_ui changed;
+moved AST equals original except the required ROOT expression. No research execution
+pin, source adapter, model code, environment or original evidence bytes changed.
+
+Fresh results: baseline full904passed/51.26s; post-move full906passed/56.49s;
+focused AppTest/layout4passed/9.74s, including bounded authored subprocess and history;
+Mypy74files passes; changed-file Ruff passes; whole-repository Ruff fails with exactly
+127pre-existing findings in output scripts, with byte-identical baseline/final reports.
+Initial own lint findings fixed (compatibility exports and assertion ordering).
+An attempted setuptools discovery smoke failed because setuptools is absent; recorded
+failure and used static package-discovery configuration plus actual installed imports
+from /tmp instead. No dependencies installed; wheel installation not tested.
+Diff checks pass. Runtime model semantics and remote/clean-checkout behavior are not
+proven by these dirty-workspace tests. Snapshot command retained the current exact
+189,441,245-byte registry as35307d7a without semantic source inspection.
+
+R1 remains partial: a clean whole-repository lint gate and later bounded organization
+are unfinished. Next immediate step: reconcile lint ownership and artifact freezes,
+then map the research workspace presentation move; do not bulk-move frozen modules.
+GitHub receipt/persistence status is recorded in outputs/restructure_r1_v1/.

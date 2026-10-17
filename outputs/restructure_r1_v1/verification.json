@@ -1,0 +1,14 @@
+{
+  "status": "BOUNDED_MOVE_VERIFIED_R1_PARTIAL",
+  "reviewer": "current agent self-review; not independent review",
+  "baseline_pytest": "904 passed in 51.26s",
+  "final_pytest": "906 passed in 56.49s",
+  "focused_ui": "4 passed in 9.74s",
+  "mypy": "74 source files pass",
+  "changed_file_ruff": "PASS",
+  "whole_ruff": "FAIL: 127 pre-existing findings, unchanged report",
+  "semantic_accuracy": "NOT_EVALUATED",
+  "clean_checkpoint_tree_tests": "NOT_RUN: tests used retained dirty workspace",
+  "wheel_install": "NOT_RUN",
+  "next": "Resolve lint ownership/frozen evidence constraints, map next UI group"
+}

@@ -1,0 +1,9 @@
+{
+  "package_discovery_configuration_covers_src": true,
+  "ui_package_initializer_exists": true,
+  "installed_import_from_tmp": true,
+  "root": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a",
+  "wheel_install_tested": false,
+  "setuptools_discovery_execution": "NOT_RUN: setuptools is absent from current venv; no installation performed",
+  "initial_smoke_failure": "ModuleNotFoundError: No module named setuptools; replaced with static discovery configuration and actual installed-import check"
+}

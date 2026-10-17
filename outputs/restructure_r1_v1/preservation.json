@@ -1,0 +1,10 @@
+{
+  "preexisting_source_and_test_files_checked": 137,
+  "changed_existing_files": [
+    "src/saferev/pipeline_ui.py"
+  ],
+  "other_existing_source_and_tests_unchanged": true,
+  "moved_ast_equivalent_except_required_root_expression": true,
+  "whole_ruff_identical_to_baseline": true,
+  "whole_ruff_baseline_errors": 127
+}
