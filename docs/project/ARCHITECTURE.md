@@ -647,3 +647,19 @@ or execution interface changed; explicit NOT_EVALUATED/zero-credit/false-authori
 flags remain. Design: docs/REVISION_CHAIN_DESIGN.md. Focused cases include all four
 families, cycles/branches/merges, missing and unknown ancestry, conflicting version
 bytes, namespace mismatch, cancellation and unchecked-copy validation. No UI yet.
+
+## R2 authored scoped comparison UI — October 17, 2026
+
+revision/comparison.py owns read-only compare_authored_claims(packet, extraction);
+revision/demo.py owns the new authored two-claim scenarios and explicit synthetic
+chain root. ui/change_inspection.py presents them through the existing Revision
+research workspace's Scoped changes tab. The UI calls revision behavior; the core
+imports no Streamlit/database/network. No worker/model/execution integration changed.
+
+Matching uses unique entity/predicate/geography/affected-scope keys and diagnoses
+namespace/ID conflicts. It compares supplied value/active/validity fields, defers
+uncertainty, never retracts missing claims and marks unmatched ones as candidates
+only. All outputs retain inputs/citations and explicit NOT_EVALUATED/false execution/
+zero-credit flags. Real material is refused; source-policy adapters/real admission
+remain pending. Original research implementation pins/schema paths remain unchanged.
+Sixteen authored examples and actual checks: outputs/scoped_change_view_v1/.

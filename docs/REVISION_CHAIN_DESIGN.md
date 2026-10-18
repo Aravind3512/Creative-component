@@ -29,10 +29,44 @@ No model, network, file, database or execution operation occurs in the inspector
 Header cancellation remains source lifecycle metadata; it cannot imply reopening or
 all-clear. Existing claims, frozen parsers, implementation pins and prior attempts stay intact.
 
-Next R2 increment: policy-bound source adapters and a scoped previous/current claim
-assessment view that distinguishes changed, preserved and deferred claims. Start with
-authored source-only examples, then admitted real development material after the
-safe-view/target prerequisites pass. Retain all benchmark/reference/runtime gates.
+## Authored scoped comparison and visible view
 
-Verification evidence: `outputs/revision_chain_inspection_v1/`; execution status stays
-in the canonical worklog/state. The first increment has no UI integration yet.
+The next additive boundary, revision/comparison.py, compares a revalidated authored
+ResearchPacket and supplied current ExtractedCatalog. Unique exact entity, predicate,
+geography and affected-scope keys establish mechanical correspondence. Changed value,
+active status and validity periods are reported independently. Provenance version
+and citations are retained, not treated as content changes by themselves.
+
+PRESERVED means the supplied scoped fields are unchanged; it is not an independent
+semantic preservation judgment. Ambiguous keys, conflicting prior IDs, cross-provider
+targets, missing current matches, incomplete inventories/extraction, unresolved scope
+or time and ancestry gaps defer. Missing current claims never imply retraction.
+Cancellation is deferred for claim comparison rather than interpreted as all-clear.
+An unmatched unique supplied claim is NEW_CANDIDATE, never an authorized ADD.
+
+This interface rejects real development material; exact quote validation is a structural
+boundary and does not entail support for the claimed scope/value. No output grants
+semantic accuracy, execution or real coverage credit. Complete inputs and reasons
+remain available for inspection, including unmatched/ambiguous candidates.
+
+revision/demo.py builds sixteen new, explicitly authored examples (four families by
+four situations). It adds a signage assertion to fresh in-memory fixture objects and
+binds their new field bytes/checksums; no historical source or failed attempt is
+repaired or overwritten. Both prior and current signage remain POSTED while access
+changes CLOSED to OPEN. Other cases show an unchanged update, unknown geography or
+unverified older context. The synthetic root is declared as part of these examples,
+never inferred for real sources.
+
+The existing Revision research workspace now has a Scoped changes tab with prior and
+current values, outcomes/reasons, chain diagnostics, full scoped evidence and a JSON
+download. It reads only authored examples; fetched/uploaded/real data is not delivered
+to this comparison view. No job/catalog/model action occurs there.
+
+Real-source policy adapters, field derivation and semantic entailment remain the next
+R2 gates. Use authored CAP/GTFS/WZDx payloads to establish adapter behavior first, then
+admitted real development material after safe-view/target prerequisites pass. Existing
+benchmark/reference/runtime gates remain unchanged.
+
+Verification evidence: `outputs/revision_chain_inspection_v1/` for the first boundary;
+`outputs/scoped_change_view_v1/` for comparison/UI. Execution status stays in the
+canonical worklog/state. The original inspection increment remains unchanged.

@@ -13,18 +13,24 @@ heartbeat: continue-saferev-goal-first-delivery, current chat. Old automation wa
 reported absent by the app; it was replaced, not duplicated. The exact saved prompt
 is docs/STEP2_WORK_PROMPT.md. This supersedes older hourly/other-chat references.
 
-R2 started with saferev.revision.chains: read-only supplied-context candidates,
-missing/older/ambiguous context, namespace, branch/merge and cycle diagnostics.
-No chronology/semantics/eligibility is inferred; no model or execution integration
-yet. Full contexts and gaps stay retained. Design: docs/REVISION_CHAIN_DESIGN.md.
-Fresh full 920 tests passed in 27.70s, focused 13 in 0.10s; whole Ruff and strict
-Mypy (77 files) pass. No UI changed, source/model call or reserved semantic access.
-Evidence: outputs/revision_chain_inspection_v1/. R1 remains complete; R2 is partial.
+R2 includes read-only supplied-context chain inspection plus an authored scoped
+previous/current comparison and visible Scoped changes tab in Revision research.
+The view demonstrates changed access with preserved signage, unchanged updates and
+context/scope deferrals across four authored source-family examples. Matching is
+mechanical; no chronology, semantics or real eligibility is established. Real material
+is rejected by the new comparison API. No model/execution integration was added.
+Design: docs/REVISION_CHAIN_DESIGN.md. Evidence: outputs/scoped_change_view_v1/ and
+the unchanged original outputs/revision_chain_inspection_v1/.
 
-Next: policy-bound source adapters and scoped prior/current claim correspondence,
-then visible changed/preserved/deferred outcomes. Real inputs still require admission
-and safe-view/target prerequisites. Existing failures and unapproved campaigns stay
-retained. Continue across useful verified increments under the saved restrictions.
+Fresh full 947 tests passed in 41.57s, focused comparison/UI 35 in 12.08s; whole Ruff
+and strict Mypy (80 files) pass. Sixteen new authored reports are retained. Existing
+non-UI package/schema bytes and failed attempts remain unchanged. No source/model
+calls, catalog writes or reserved semantic access. R1 complete; R2 remains partial.
+
+Next: source-policy-bound adapters using authored CAP/GTFS/WZDx payloads, then real
+safe-view/field derivation and target admission before real comparison. The authored
+view is not an LLM evaluation or proof of source semantic support. Original failures,
+campaign approval and benchmark/reference/runtime gates remain intact.
 
 ## Latest release checkpoint — October 17: R1 baseline complete
 

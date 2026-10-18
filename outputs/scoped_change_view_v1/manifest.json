@@ -1,0 +1,20 @@
+{
+  "base_commit": "bd169fdde54d99935997af326e9bd9da1f32e67b",
+  "material": "NEW_AUTHORED_SOURCE_ONLY_EXAMPLES",
+  "cases": 16,
+  "model_calls": 0,
+  "live_source_calls": 0,
+  "catalog_writes": 0,
+  "semantic_status": "NOT_EVALUATED",
+  "real_coverage_credit": 0,
+  "sha256": {
+    "src/saferev/revision/comparison.py": "371a624c84245173492635f6e933fd4ebb53c11771a1aa0a16a4cea579091cec",
+    "src/saferev/revision/demo.py": "3a723c07137012760952fedc961decc5d61474856d875fbb0f985699f5056a9f",
+    "src/saferev/ui/change_inspection.py": "bdbd73af723515edba149bc0a6a3ec32e46a89b1f28521221172241f25ddf13e",
+    "src/saferev/ui/research.py": "9c6e6cbd28275bfeed852ce4aa2851dc981a81b30c5c2320a43c47c828674eb9",
+    "tests/test_claim_comparison.py": "acd27a770473540362ac6dd37da25e133447c1ab0837cdb2069d4a8acfad111f",
+    "tests/test_change_inspection_ui.py": "4bd1f328565bb25fd2cc1bd28e09953a54ee272f8ebc253149602c242c5c253d"
+  },
+  "review": "current agent self-review; no independent semantic reference",
+  "limits": "real-source adapters/admission and scoped semantic entailment remain incomplete"
+}

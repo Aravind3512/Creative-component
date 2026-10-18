@@ -5269,3 +5269,48 @@ followed by a visible changed/preserved/deferred view. Real development source
 delivery still needs safe-view/target admission. Keep retained model failures and
 unapproved V8/V9 campaigns untouched. Save exact registry snapshot before checkpoint
 and verify private GitHub persistence under the existing policy.
+
+### October 17, 2026 — R2 authored scoped-change inspection view
+
+Goal: make prior/current changes, unaffected claims and deferral reasons inspectable
+while real-source adapter prerequisites remain open. Added revision/comparison.py,
+revision/demo.py and ui/change_inspection.py; connected a Scoped changes tab through
+the existing ui/research.py composition. Added test_claim_comparison.py and
+test_change_inspection_ui.py. No pinned parser, extraction, worker/execution, model
+configuration or schema bytes changed. Updated design, architecture, ownership and
+canonical state/navigation in the same shared records.
+
+The pure authored-only comparison revalidates packets/extractions and source quotes,
+requires unique exact scoped targets, compares value/active/validity and retains full
+evidence. Missing matches never mean retraction. Context gaps, partial inventories,
+unknown scope/time, ambiguous correspondence, cross-namespace matching, conflicting
+prior IDs and cancellation defer. An unmatched claim is only a NEW_CANDIDATE.
+PRESERVED means identical supplied scoped fields, not semantic entailment. Real
+material is rejected before comparison; execution/semantic/coverage flags stay false/
+NOT_EVALUATED/zero. New authored field bytes are hashed/rebound in fresh fixture
+objects, without changing saved sources or repairing previous model failures.
+
+Sixteen retained source-only examples cover four families and four situations; the
+changed case shows CLOSED→OPEN access with POSTED signage preserved. UI exposes
+values, outcomes/reasons, chain diagnostics, scoped claims/citations and download.
+The synthetic root is explicit authored scenario metadata, never a real-source
+ancestry inference. Source-policy adapters are intentionally still pending; this
+usable increment advances inspection independently of their real-data blockers.
+
+Actual verification: focused comparison/research/layout UI35passed/12.08s; full947
+passed/41.57s; whole Ruff and strict Mypy80files pass; maintained diff check passes.
+Initial focused24passed before adding ID/namespace/time/new-candidate regressions.
+Retained initial Ruff nested-if and Mypy optional UI-value diagnostics; resolved with
+explicit conditions/narrowing and reran checks. Self-review identified ID collision
+and cross-provider matching risks; implemented conservative deferrals and regressions.
+Checked all previously tracked non-UI package/schema bytes against HEAD unchanged.
+No hosted/local model calls, network captures, catalog writes, reserved semantic
+access or frontend restyling. UI AppTest proves visible changed/preserved rows,
+context deferral, family switching and unchanged update behavior; it is not model
+accuracy evidence. Full evidence: outputs/scoped_change_view_v1/.
+
+Next immediate step: source-policy-bound authored CAP/GTFS/WZDx payload adapters,
+followed by real safe-view/field derivation/target admission. Do not apply this authored
+view to real data or claim R2/reference/benchmark completion. Existing five-hour
+continuation remains active and unmodified; preserve exact registry snapshot before
+private GitHub checkpoint and verify remote history/SHA.

@@ -22,6 +22,7 @@ from saferev.chains import (
     message_fingerprint,
 )
 from saferev.schemas import NormalizedMessage, RevisionProposal
+from saferev.ui.change_inspection import render_change_inspection
 
 MAX_UPLOAD_BYTES = 2_000_000
 MAX_RESEARCH_MESSAGES = 500
@@ -396,7 +397,13 @@ def render_research(messages: Sequence[NormalizedMessage]) -> None:
         if not active_messages:
             st.info("Fetch alerts in the Alert workspace to inspect explicit references.")
     tabs = st.tabs(
-        ["Reference inspector", "Annotation draft", "Offline replay", "Baseline scorecard"]
+        [
+            "Reference inspector",
+            "Annotation draft",
+            "Offline replay",
+            "Baseline scorecard",
+            "Scoped changes",
+        ]
     )
     with tabs[0]:
         if active_messages:
@@ -412,3 +419,5 @@ def render_research(messages: Sequence[NormalizedMessage]) -> None:
         _render_replay(cases)
     with tabs[3]:
         _render_scorecard(cases)
+    with tabs[4]:
+        render_change_inspection()

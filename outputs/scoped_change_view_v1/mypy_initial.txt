@@ -1,0 +1,2 @@
+src/saferev/ui/change_inspection.py:22: error: Item "None" of "ScopedClaim | None" has no attribute "predicate"  [union-attr]
+Found 1 error in 1 file (checked 80 source files)

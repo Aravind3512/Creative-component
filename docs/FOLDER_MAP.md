@@ -162,3 +162,8 @@ are next. The canonical worklog/state remain authoritative for execution status.
 outputs/revision_chain_inspection_v1/ hold the first read-only supplied-context
 inspection increment. Canonical [continuation prompt](STEP2_WORK_PROMPT.md) now
 matches the active five-hour heartbeat in this chat; old hourly history is superseded.
+
+R2 authored scoped-change view: Revision research → Scoped changes. Core comparison
+and new examples live in src/saferev/revision/{comparison,demo}.py; presentation in
+src/saferev/ui/change_inspection.py. Evidence: outputs/scoped_change_view_v1/;
+design: docs/REVISION_CHAIN_DESIGN.md. Real-source adapters/admission remain pending.
