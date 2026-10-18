@@ -1,10 +1,30 @@
 # Current state and next-session handoff
 
 Project: **Can Language Models Understand What an Update Actually Changes?**
-Package: `saferev` / SafeRev. Updated October 16, 2026 (America/Chicago).
+Package: `saferev` / SafeRev. Updated October 17, 2026 (America/Chicago).
 Existing checkout/main: `/Users/aravindadari/Documents/Codex/2026-09-20/i-a`.
 Verified checkout HEAD at October 16 startup: `b8d967588a24315092cc685a40201286a0d8f2e0`.
 The worklog is the single live tracker; this file is the compact recovery summary.
+
+## Active continuation and R2 — October 17
+
+The user requested every-five-hour continuation and immediate start. ACTIVE thread
+heartbeat: continue-saferev-goal-first-delivery, current chat. Old automation was
+reported absent by the app; it was replaced, not duplicated. The exact saved prompt
+is docs/STEP2_WORK_PROMPT.md. This supersedes older hourly/other-chat references.
+
+R2 started with saferev.revision.chains: read-only supplied-context candidates,
+missing/older/ambiguous context, namespace, branch/merge and cycle diagnostics.
+No chronology/semantics/eligibility is inferred; no model or execution integration
+yet. Full contexts and gaps stay retained. Design: docs/REVISION_CHAIN_DESIGN.md.
+Fresh full 920 tests passed in 27.70s, focused 13 in 0.10s; whole Ruff and strict
+Mypy (77 files) pass. No UI changed, source/model call or reserved semantic access.
+Evidence: outputs/revision_chain_inspection_v1/. R1 remains complete; R2 is partial.
+
+Next: policy-bound source adapters and scoped prior/current claim correspondence,
+then visible changed/preserved/deferred outcomes. Real inputs still require admission
+and safe-view/target prerequisites. Existing failures and unapproved campaigns stay
+retained. Continue across useful verified increments under the saved restrictions.
 
 ## Latest release checkpoint — October 17: R1 baseline complete
 
@@ -68,9 +88,12 @@ use GitLab, change accounts/credentials, or edit the submitted Week 6 report.
 No installed permanent service/new chat/tracker is authorized. Use series mode and
 preserve concurrent work. Keep raw attempts, failures, source bytes and history.
 
-Existing automation `continue-saferev-usage-reserves`, now named **Continue SafeRev —
-integrated delivery**, is ACTIVE hourly in this chat
-`01a13e74-3db2-74b1-bcbf-6bac4ba9c01f`. Exact prompt: `docs/STEP2_WORK_PROMPT.md`.
+Current automation `continue-saferev-goal-first-delivery`, named **Continue SafeRev —
+goal-first delivery**, is ACTIVE every five hours in this chat
+`01a1480f-fcef-77b2-997c-6f4c95b54cf1`, per the October 17 user request.
+The app reported the former `continue-saferev-usage-reserves` absent when asked to
+update it; a new thread heartbeat was therefore created. No additional standalone
+task/service was created. Exact prompt: `docs/STEP2_WORK_PROMPT.md`.
 It ends only at independently verified overall project closure/reproducible handoff.
 Report meaningful results/action only; keep unchanged/non-actionable wakes quiet.
 The prompt's model guidance is not a verified scheduler-level override.

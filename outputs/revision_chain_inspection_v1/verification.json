@@ -1,0 +1,15 @@
+{
+  "status": "FIRST_R2_READ_ONLY_INSPECTION_VERIFIED",
+  "full_pytest": "920 passed in 27.70s",
+  "focused": "13 passed in 0.10s",
+  "ruff": "PASS",
+  "mypy": "PASS, 77 source files",
+  "ui_changed": false,
+  "initial_type_check": "16 name-reuse inference errors retained; resolved by descriptive logical/vertex identity names",
+  "semantics": "NOT_EVALUATED",
+  "quota_credit": 0,
+  "model_calls": 0,
+  "live_captures": 0,
+  "reserved_material_opened": false,
+  "next": "policy-bound source adapters, prior/current scoped claim correspondence, then UI; R2 remains incomplete"
+}

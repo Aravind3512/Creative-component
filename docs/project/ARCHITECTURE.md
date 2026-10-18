@@ -630,3 +630,20 @@ no wheel-install claim. Exact tree and byte-equivalence receipt are in
 outputs/restructure_r1_baseline_v3/. Source-free future chain assessment must preserve
 structural versus semantic distinctions; existing storage/fingerprint and fixture-CLI
 couplings are documented rather than erased by directory changes.
+
+## R2 supplied-context inspection — October 17, 2026
+
+New feature owner: saferev.revision. The pure inspect_chain(ChainInput) boundary in
+revision/chains.py revalidates SourceContext input and returns retained contexts,
+SUPPLIED_CANDIDATE links, diagnostic issues and a cycle flag. It imports only standard
+library, Pydantic and the existing claim contract; no UI, network, database or file
+access. Input bounds are500contexts/10,000declared predecessor entries; invalid and
+duplicate full context assertions fail rather than being merged.
+
+The candidate label describes supplied context metadata, not universal source-wire
+predecessor declarations. Chronology, source-specific policy acceptance, source-byte
+binding, scoped change semantics and real coverage remain downstream gates. No model
+or execution interface changed; explicit NOT_EVALUATED/zero-credit/false-authorization
+flags remain. Design: docs/REVISION_CHAIN_DESIGN.md. Focused cases include all four
+families, cycles/branches/merges, missing and unknown ancestry, conflicting version
+bytes, namespace mismatch, cancellation and unchecked-copy validation. No UI yet.

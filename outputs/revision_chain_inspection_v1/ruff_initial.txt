@@ -1,0 +1,12 @@
+E741 Ambiguous variable name: `l`
+  --> tests/test_revision_chains.py:39:59
+   |
+37 |     request = ChainInput(contexts=[context(c, b), context(a), context(b, a)])
+38 |     result = inspect_chain(request)
+39 |     assert [(l.parent.version_id, l.child.version_id) for l in result.links] == [
+   |                                                           ^
+40 |         ("3", "1"), ("9", "3")
+41 |     ]
+   |
+
+Found 1 error.

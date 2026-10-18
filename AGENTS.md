@@ -8,7 +8,8 @@ research catalog. Build usable end-to-end increments; a research coverage blocke
 does not block unrelated software work. Reserved data stays sealed until the frozen
 method/input/reference prerequisites pass. Model output never grants execution.
 Remove account-usage polling and percentage stops; do not buy/reset credits or incur
-hosted inference charges. Existing continuation is hourly in this chat/check-out.
+hosted inference charges. The October 17 user request changes the continuation to
+every five hours in the current chat/check-out; see docs/STEP2_WORK_PROMPT.md.
 Finite hashed collection campaigns need one explicit approval for exact endpoints,
 windows and aggregate bounds, not repeated approval of each in-budget capture.
 Do not deploy, use GitLab, change credentials/accounts, download models automatically,
@@ -47,7 +48,8 @@ Use `$project-handoff-resume` when starting a fresh chat from these saved record
 verify the handoff against the workspace before planning the next authorized task.
 
 Step 1 is complete; its live tracker remains in `docs/PROJECT_WORKLOG.md`.
-The user authorized hourly integrated delivery continuation in this existing chat.
+The user authorized integrated delivery continuation in this existing chat, updated
+to every five hours by the October 17 scheduling request.
 Use docs/STEP2_WORK_PROMPT.md and the single live worklog; complete useful verified
 increments and continue across authorized dependencies. Step 2 coverage and reference
 prerequisites remain gates for benchmark release, not for unrelated Steps 3–4 work.

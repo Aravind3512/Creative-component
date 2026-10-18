@@ -74,3 +74,5 @@ src/saferev/ui/__init__.py	presentation	already_grouped_or_compatibility	-
 src/saferev/ui/pipeline.py	presentation	already_grouped_or_compatibility	-
 src/saferev/ui/research.py	presentation	already_grouped_or_compatibility	-
 src/saferev/wzdx_policy.py	source_ingestion_and_policy	retain_existing_path; feature grouping documented; future moves need pin/caller review	tests/test_membership.py,tests/test_policy_inventory.py,tests/test_source_schema.py,tests/test_wzdx_policy.py
+src/saferev/revision/__init__.py	revision_assessment	new_feature_owned_module; existing frozen modules unchanged	tests/test_revision_chains.py
+src/saferev/revision/chains.py	revision_assessment	new_feature_owned_module; existing frozen modules unchanged	tests/test_revision_chains.py

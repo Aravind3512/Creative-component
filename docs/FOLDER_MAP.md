@@ -155,3 +155,10 @@ Ownership: [module map](maintenance/MODULE_OWNERSHIP.tsv); retained core constra
 verification: outputs/restructure_r1_baseline_v3/. R1 is complete with the documented
 pinned-path exceptions; R2 source revision chains and prior/next change assessment
 are next. The canonical worklog/state remain authoritative for execution status.
+
+## R2 chain inspection and five-hour continuation — October 17
+
+[Chain design](REVISION_CHAIN_DESIGN.md), src/saferev/revision/chains.py and
+outputs/revision_chain_inspection_v1/ hold the first read-only supplied-context
+inspection increment. Canonical [continuation prompt](STEP2_WORK_PROMPT.md) now
+matches the active five-hour heartbeat in this chat; old hourly history is superseded.

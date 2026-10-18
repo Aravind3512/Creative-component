@@ -12,7 +12,7 @@ Current migration status: private GitHub checkpoint persistence is authorized an
 verified; follow docs/maintenance/GITHUB_SYNC.md. Step1 remains complete.
 
 Current authority (October 16): integrated Steps 3–4 development and isolated guarded
-research replay alongside Step 2; hourly continuation, no account usage polling or
+research replay alongside Step 2; five-hour continuation from October 17, no account usage polling or
 percentage stops. Original benchmark targets and protected splits remain unchanged.
 The next software milestone is a persistent end-to-end research pipeline.
 
@@ -5230,3 +5230,42 @@ R1 persistence receipt: c9f68177b4617f819b2e30132c936fdb42a7df52 was pushed and
 remote-SHA/tree verified; working tree was clean after release commit. The owned
 temporary export was removed after byte-equivalence proof, leaving original data and
 environment intact. Receipt: outputs/restructure_r1_baseline_v3/github_checkpoint.json.
+
+### October 17, 2026 — Five-hour continuation activated; R2 inspection started
+
+User requested a five-hour scheduled task and immediate start. The old automation
+continue-saferev-usage-reserves could not be updated: the app explicitly reported it
+absent. Created ACTIVE thread heartbeat continue-saferev-goal-first-delivery in the
+current chat, every five hours, rather than adding a duplicate hourly runner or a
+standalone task. Saved exact prompt in docs/STEP2_WORK_PROMPT.md and updated active
+authority references. Original prompt/history remain in Git. It resumes goal-first
+series work, R2 onward, with major-release feedback and original research gates;
+quiet on unchanged/non-actionable state, no deployment/service/model downloads.
+Five hours is recurrence, not a guaranteed continuous runtime.
+
+Immediate useful increment: new saferev.revision/chains.py and package initializer,
+with tests/test_revision_chains.py and docs/REVISION_CHAIN_DESIGN.md. Revalidated
+supplied SourceContext metadata retains direct/older gaps, absent predecessor context,
+conflicting version bytes, namespace mismatches, branches, merges and cycles without
+pruning links or inferring chronology. SUPPLIED_CANDIDATE is a context assertion, not
+a universal protocol-declared relationship or authenticated chain. Explicit semantic
+NOT_EVALUATED, zero coverage credit and false execution authority remain. Header
+cancellation retains lifecycle metadata without all-clear inference. Existing frozen
+source/pin/model/executor bytes were untouched; no UI integration or adapter claim.
+
+Actual checks: 13 focused tests passed in 0.10s; full 920 passed in 27.70s; whole Ruff
+passes; strict Mypy passes for 77 files; diff checks pass. Initial focused 12 cases
+passed, then cancellation/older-gap case was added. Initial lint variable ambiguity
+fixed; 16 Mypy errors from reusing source/key names with different types were retained
+and resolved with explicit logical-key and vertex-ID names. Reran affected/full checks
+after code edits. Graph/source inspection covered reused contract/reference/sequence
+boundaries before implementation. Updated architecture, folder map and module ownership.
+Evidence and automation receipt: outputs/revision_chain_inspection_v1/.
+
+R2 remains in progress. No source network/model calls, reserved semantic access,
+registry event writes, frontend redesign or deployment. Next immediate increment:
+source-policy-bound chain adapters and scoped previous/current claim correspondence,
+followed by a visible changed/preserved/deferred view. Real development source
+delivery still needs safe-view/target admission. Keep retained model failures and
+unapproved V8/V9 campaigns untouched. Save exact registry snapshot before checkpoint
+and verify private GitHub persistence under the existing policy.
