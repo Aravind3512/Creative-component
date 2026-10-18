@@ -79,3 +79,6 @@ src/saferev/revision/chains.py	revision_assessment	new_feature_owned_module; exi
 src/saferev/revision/comparison.py	revision_assessment	new_feature_owned_module; authored_only	tests/test_claim_comparison.py
 src/saferev/revision/demo.py	revision_assessment	new_feature_owned_module; authored_only	tests/test_claim_comparison.py
 src/saferev/ui/change_inspection.py	presentation	new_feature_owned_module	tests/test_change_inspection_ui.py
+src/saferev/model_runtime/__init__.py	model_integration	additive_feature_boundary	tests/test_model_budget.py
+src/saferev/model_runtime/budget.py	model_integration	additive_feature_boundary	tests/test_model_budget.py
+src/saferev/model_runtime/qualification.py	model_integration	additive_feature_boundary	tests/test_model_budget.py

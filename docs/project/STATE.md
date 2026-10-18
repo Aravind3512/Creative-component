@@ -15,25 +15,41 @@ Fixed start **2026-10-18T05:30:32Z**; deadline **2026-10-25T05:30:32Z**
 The existing ACTIVE five-hour heartbeat and current-chat destination are verified;
 saved prompt exactly matches automation. Receipt: outputs/week_one_setup_v1/.
 
-Setup documents are saved; runtime qualification has not dispatched any calls.
-Week-one counts: qualification 0/8, study 0/96, total 0/104. Historical failed
-attempts are preserved and are not these new qualification cases. Four new cases
-and their configuration still need freezing. Latest 947-test result is historical;
-no code changed or suite rerun for this documentation recovery.
+Setup is committed/pushed as b51cb31ca06ce5706e9fee3aa6af2080ece9ba17;
+remote SHA/tree verified in outputs/week_one_setup_v1/github_plan_checkpoint.json.
+Additive model_runtime budget/verification boundary now passes ten focused checks,
+full 957 tests (27.37s), whole Ruff and strict Mypy (83 files). No original
+worker/gateway/contract bytes changed. These are software checks, not model results.
 
-Time accounting: the interrupted interval 05:30:32–08:08:29Z is 9,477 seconds
-of elapsed time, with active versus unavailable time unknown. Conservatively
-reserve all 9,477 seconds against the 24-hour budget until better evidence exists;
-this is an upper bound, not measured active work. Current observed session starts
-08:09:04Z. Reforecast now (the conservative reserve exceeds two hours); keep the
-20-hour feature cutoff. Full delivery remains conditional on runtime/admission.
+Frozen four new authored runtime cases and initial configuration:
+outputs/week_one_qualification_v1/manifest.json (+ SHA256 sidecar); same directory
+research.sqlite holds existing ResearchStore jobs and durable week budget tables.
+Never create a replacement database to resume. Qualification 0/8, study 0/96,
+total 0/104 dispatched/reserved so far. Real admission and study remain unfinished.
+Only bounded single-predicate authored cases are used for runtime qualification;
+these are not the twelve-case study or source-policy adapters.
 
-Next: implement/test persistent week-one dispatch limits and unresolved-inference
-blocking before four-case runtime qualification. Existing worker retains attempts,
-but lacks the cumulative cap and releases its client lock after timeout without
-proof of server completion. Preserve frozen paths; use an additive model boundary.
-Software: prior authored view usable, W1–W7 incomplete. Model: unqualified.
-Study: not started. Original benchmark gates: still open.
+Ollama was offline. A temporary foreground server owned by this session was started;
+installed qwen3:4b digest matches the frozen configuration. No preload/generation
+was sent. Historical log shows earlier timed-out work cancelled and slots idle.
+Stop the owned temporary server after this qualification window; no permanent service.
+
+Time accounting: interrupted 05:30:32–08:08:29Z elapsed interval was 9,477 seconds;
+active versus unavailable time is unknown. Later clock readings jumped to16:09 and
+21:18 without a reliable active-time breakdown. These gaps must NOT be presented
+as measured working hours. The earlier conservative reserve is an uncertainty bound,
+not actual consumption. The 24-hour budget/20-hour feature cutoff still refer to
+active work. Record bounded command/model durations when observable and mark total
+active time unknown; calendar deadline stays fixed. Reforecast: runtime/admission
+remain critical and full delivery is conditional, with elapsed availability gaps
+reducing calendar slack. Do not silently promise 24 hours have been provided.
+
+Next: run the first frozen case through the guarded gateway after saving this
+checkpoint; inspect both stage artifacts and server completion before the next case.
+Stop dispatch on unresolved completion. Preserve failures and remaining cases; never
+resample. Continue source-policy adapter work independently if runtime blocks.
+Software: authored view and dispatch guard usable, W1–W7 incomplete. Model:
+unqualified, study: not started, original research gates: open.
 
 ## Active continuation and R2 — October 17
 

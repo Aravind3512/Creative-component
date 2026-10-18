@@ -663,3 +663,22 @@ only. All outputs retain inputs/citations and explicit NOT_EVALUATED/false execu
 zero-credit flags. Real material is refused; source-policy adapters/real admission
 remain pending. Original research implementation pins/schema paths remain unchanged.
 Sixteen authored examples and actual checks: outputs/scoped_change_view_v1/.
+
+## Week-one runtime controls — October 18
+
+`model_runtime/budget.py` wraps the existing gateway; its SQLite tables live in the
+same research database as jobs and raw attempt chunks. Freeze case/configuration
+manifests once. Reservations are transactional and unique by phase/case/method/stage;
+qualification allows eight and study96,104 total. A crash or response without literal
+`done: true` keeps dispatch blocked across restarts. Failed calls with a complete
+server envelope still consume their reservation. No automatic reset/reconciliation
+or retry is provided. This controls the week-one runner, not unrelated legacy CLIs.
+
+The verification transform supplies original packet and candidate operations,
+scoped snapshots, lifecycle targets and citations while withholding annotation
+reason/support statements. The complete original annotation remains in the store.
+Existing contracts/gateway/worker and historical pins retain their paths and bytes.
+`model_runtime/qualification.py` builds four NEW authored single-predicate cases,
+with recomputed source hashes and citations. These qualify runtime only, not source
+protocol semantics, real admission, unaffected-claim performance or original quotas.
+The study's admission/qualification gates still precede any study dispatch.

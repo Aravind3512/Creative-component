@@ -1,0 +1,263 @@
+"""Durable week-one reservations; uncertain server completion blocks further calls.
+
+Tables live alongside existing research jobs/raw attempts. This boundary does not
+change historical gateways, worker contracts, permits or retained experiments.
+"""
+
+import hashlib
+import sqlite3
+import time
+from collections.abc import Iterator
+from contextlib import contextmanager
+from datetime import UTC, datetime
+from pathlib import Path
+from typing import Literal
+from uuid import uuid4
+
+from saferev.claim_contract import ClaimAssessment
+from saferev.research_contract import canonical, digest
+from saferev.research_model import ModelGateway, RawSink, parse_json
+
+Phase = Literal["qualification", "study"]
+LIMITS = {"qualification": 8, "study": 96}
+
+
+def _now() -> str:
+    return datetime.now(UTC).isoformat()
+
+
+def verification_payload(payload: dict[str, object]) -> dict[str, object]:
+    """Keep original evidence and candidate facts, withhold annotation explanations."""
+    assessment = ClaimAssessment.model_validate(payload["assessment"])
+    return {
+        "packet": payload["packet"],
+        "assessment": {
+            "decision": assessment.decision,
+            "lifecycle": {
+                "action": assessment.lifecycle.action,
+                "referenced_sources": [
+                    ref.model_dump(mode="json") for ref in assessment.lifecycle.referenced_sources
+                ],
+            },
+            "operations": [
+                {
+                    "operation": op.operation,
+                    "expected_claim": op.expected_claim.model_dump(mode="json")
+                    if op.expected_claim
+                    else None,
+                    "proposed_claim": op.proposed_claim.model_dump(mode="json")
+                    if op.proposed_claim
+                    else None,
+                    "citations": [c.model_dump(mode="json") for c in op.support.citations],
+                }
+                for op in assessment.operations
+            ],
+            "no_change_evidence": [
+                {
+                    "expected_claim": item.expected_claim.model_dump(mode="json"),
+                    "citations": [c.model_dump(mode="json") for c in item.support.citations],
+                }
+                for item in assessment.no_change_evidence
+            ],
+        },
+    }
+
+
+class AttemptBudget:
+    """One fixed database per study; construction never initializes missing budgets."""
+
+    def __init__(self, database: Path) -> None:
+        if database.is_symlink() or not database.is_file():
+            raise ValueError("Existing research database required; no silent budget reset")
+        self.database = database
+
+    @contextmanager
+    def _db(self) -> Iterator[sqlite3.Connection]:
+        db = sqlite3.connect(f"{self.database.resolve().as_uri()}?mode=rw", uri=True, timeout=5)
+        db.row_factory = sqlite3.Row
+        try:
+            with db:
+                yield db
+        finally:
+            db.close()
+
+    def initialize(self, contract: dict[str, object]) -> None:
+        """Explicit first setup; repeat only with byte-identical accepted contract."""
+        with self._db() as db:
+            db.execute("BEGIN IMMEDIATE")
+            db.execute(
+                "CREATE TABLE IF NOT EXISTS week_budget (id INTEGER PRIMARY KEY, "
+                "contract TEXT NOT NULL)"
+            )
+            db.execute(
+                "CREATE TABLE IF NOT EXISTS week_phase (phase TEXT PRIMARY KEY, "
+                "manifest TEXT NOT NULL)"
+            )
+            db.execute(
+                "CREATE TABLE IF NOT EXISTS week_attempt (id TEXT PRIMARY KEY, "
+                "phase TEXT NOT NULL, case_sha TEXT NOT NULL, method TEXT NOT NULL, "
+                "stage TEXT NOT NULL, request TEXT NOT NULL, started_at TEXT NOT NULL, "
+                "server_complete INTEGER NOT NULL DEFAULT 0, finished_at TEXT, "
+                "result TEXT, UNIQUE(phase,case_sha,method,stage))"
+            )
+            encoded = canonical({"limits": LIMITS, "total": 104, "contract": contract}).decode()
+            old = db.execute("SELECT contract FROM week_budget WHERE id=1").fetchone()
+            if old is not None and old[0] != encoded:
+                raise ValueError("Existing week-one budget contract differs")
+            db.execute("INSERT OR IGNORE INTO week_budget VALUES (1,?)", (encoded,))
+
+    def register_phase(
+        self, phase: Phase, cases: list[str], configuration: dict[str, object]
+    ) -> None:
+        if phase not in LIMITS or not 1 <= len(cases) <= (4 if phase == "qualification" else 16):
+            raise ValueError("Invalid bounded phase/case count")
+        if len(set(cases)) != len(cases) or any(
+            len(c) != 64 or any(ch not in "0123456789abcdef" for ch in c) for c in cases
+        ):
+            raise ValueError("Unique SHA256 case identities required")
+        manifest = canonical({"cases": cases, "configuration": configuration}).decode()
+        with self._db() as db:
+            db.execute("BEGIN IMMEDIATE")
+            old = db.execute("SELECT manifest FROM week_phase WHERE phase=?", (phase,)).fetchone()
+            if old is not None and old[0] != manifest:
+                raise ValueError("Frozen phase manifest differs; no reset/substitution")
+            db.execute("INSERT OR IGNORE INTO week_phase VALUES (?,?)", (phase, manifest))
+
+    def reserve(
+        self,
+        phase: Phase,
+        case_sha: str,
+        method: str,
+        stage: str,
+        request: dict[str, object],
+        configuration: dict[str, object],
+    ) -> str:
+        if phase not in LIMITS or method not in {"reference", "direct", "structured"}:
+            raise ValueError("Unrecognized phase/method")
+        if phase == "qualification" and method != "structured":
+            raise ValueError("Qualification has one fixed method per case")
+        expected_stage = "compact-direct" if method == "direct" else "compact-propose"
+        if stage not in {expected_stage, "compact-review"}:
+            raise ValueError("Only annotation and separate verification are budgeted")
+        with self._db() as db:
+            db.execute("BEGIN IMMEDIATE")
+            row = db.execute("SELECT manifest FROM week_phase WHERE phase=?", (phase,)).fetchone()
+            manifest = None if row is None else parse_json(row[0])
+            if not isinstance(manifest, dict) or case_sha not in manifest["cases"]:
+                raise ValueError("Case not in frozen phase manifest")
+            if manifest["configuration"] != configuration:
+                raise ValueError("Configuration differs from frozen phase")
+            if db.execute("SELECT 1 FROM week_attempt WHERE server_complete=0").fetchone():
+                raise RuntimeError("Unresolved inference; server completion is not established")
+            counts = dict(db.execute("SELECT phase,count(*) FROM week_attempt GROUP BY phase"))
+            if counts.get(phase, 0) >= LIMITS[phase] or sum(counts.values()) >= 104:
+                raise RuntimeError("Cumulative model attempt limit exhausted")
+            attempt_id = str(uuid4())
+            try:
+                db.execute(
+                    "INSERT INTO week_attempt "
+                    "(id,phase,case_sha,method,stage,request,started_at) "
+                    "VALUES (?,?,?,?,?,?,?)",
+                    (
+                        attempt_id,
+                        phase,
+                        case_sha,
+                        method,
+                        stage,
+                        canonical(request).decode(),
+                        _now(),
+                    ),
+                )
+            except sqlite3.IntegrityError as error:
+                raise ValueError("Prior reservation exists; no resampling") from error
+        return attempt_id
+
+    def finish(self, attempt_id: str, raw: bytes, elapsed: float, error: str | None) -> None:
+        complete = False
+        metrics: dict[str, object] = {}
+        try:
+            envelope = parse_json(raw.decode())
+            if isinstance(envelope, dict):
+                complete = envelope.get("done") is True
+                metrics = {
+                    k: envelope[k]
+                    for k in (
+                        "prompt_eval_count",
+                        "eval_count",
+                        "total_duration",
+                        "load_duration",
+                        "prompt_eval_duration",
+                        "eval_duration",
+                        "done_reason",
+                    )
+                    if k in envelope
+                }
+        except (ValueError, UnicodeError):
+            pass  # Malformed/truncated raw is retained, never completion evidence.
+        result = {
+            "error": error,
+            "elapsed_seconds": elapsed,
+            "raw_bytes": len(raw),
+            "raw_sha256": hashlib.sha256(raw).hexdigest(),
+            "metrics": metrics,
+        }
+        with self._db() as db:
+            changed = db.execute(
+                "UPDATE week_attempt SET server_complete=?,finished_at=?,result=? "
+                "WHERE id=? AND finished_at IS NULL",
+                (int(complete), _now(), canonical(result).decode(), attempt_id),
+            ).rowcount
+            if changed != 1:
+                raise ValueError("Attempt already finished or missing")
+
+    def attempts(self) -> list[dict[str, object]]:
+        with self._db() as db:
+            return [dict(row) for row in db.execute("SELECT * FROM week_attempt ORDER BY rowid")]
+
+
+class BudgetedGateway:
+    """Wrap current local gateway; reserve before call and retain uncertainty on crash."""
+
+    def __init__(
+        self, gateway: ModelGateway, budget: AttemptBudget, phase: Phase, method: str = "structured"
+    ) -> None:
+        self.gateway, self.budget, self.phase, self.method = gateway, budget, phase, method
+
+    def configuration(self) -> dict[str, object]:
+        return {
+            **self.gateway.configuration(),
+            "week_budget_version": "week-one-v1",
+            "verification_input": "candidate-facts-without-annotation-reasoning-v1",
+            "budget_gateway_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
+        }
+
+    def generate(
+        self,
+        stage: str,
+        payload: dict[str, object],
+        schema: dict[str, object],
+        *,
+        timeout: float,
+        raw_sink: RawSink,
+    ) -> object:
+        presented = verification_payload(payload) if stage == "compact-review" else payload
+        case_sha = digest(payload["packet"])
+        request: dict[str, object] = {"stage": stage, "input": presented, "schema": schema}
+        attempt = self.budget.reserve(
+            self.phase, case_sha, self.method, stage, request, self.configuration()
+        )
+        chunks: list[bytes] = []
+
+        def retain(chunk: bytes) -> None:
+            raw_sink(chunk)  # Existing ResearchStore persists bytes before any parsing.
+            chunks.append(chunk)
+
+        started = time.monotonic()
+        error = None
+        try:
+            return self.gateway.generate(stage, presented, schema, timeout=timeout, raw_sink=retain)
+        except BaseException as exc:
+            error = f"{type(exc).__name__}: {exc}"
+            raise
+        finally:
+            self.budget.finish(attempt, b"".join(chunks), time.monotonic() - started, error)

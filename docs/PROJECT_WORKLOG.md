@@ -5342,3 +5342,43 @@ server-completion proof after timeout. Next immediate step is an additive persis
 guard with interruption/cap tests, then freeze four new qualification cases. Model
 and real admission remain unqualified; no original research gate is closed. This
 save is documentation-only; historical947tests are not a fresh pass.
+
+### October 18, 2026 — Persistent runtime guard and frozen qualification inputs
+
+Added feature-owned `src/saferev/model_runtime/` with budget and qualification modules,
+plus ten focused tests. The gateway reserves unique phase/case/method/stage calls
+transactionally in the existing research SQLite database before dispatch. Caps8/96
+and total104 survive re-instantiation; failures/interruption remain counted. Any
+missing complete server envelope blocks further dispatch. No automatic unblock or
+reset is provided. Verification keeps original sources and candidate facts/citations
+but withholds annotation reason/support statements. Original reasoning/raw outputs
+remain retained. Existing worker, gateway, contracts and frozen evidence are unchanged.
+
+Self-review addressed two consequential gaps: persistent cumulative calls after
+restart and reasoning leakage to verification. Added concurrency, full104-limit,
+raw-prefix/interruption recovery and same-job nonrepeat checks. Initial Ruff line
+length and Mypy inferred-dictionary issues were fixed; initial diagnostics retained.
+Actual final checks:10focused/0.39s,957full/27.37s, whole Ruff and strict Mypy83files
+pass. Earlier955test run is retained too. No UI change; full suite includes existing
+UI coverage. Updated architecture/ownership, no physical migration or new tracker.
+
+Plan checkpoint b51cb31 was pushed and remote SHA/tree matched. Runtime setup evidence
+is outputs/week_one_setup_v1/. Frozen qualification manifest contains four NEW
+single-predicate authored cases, exact sources/hashes, model/configuration and external
+local permits. Database/output paths remain outputs/week_one_qualification_v1/.
+A thin one-case runner uses existing jobs, raw chunks, stage validation and guarded
+local replay. These inputs do not qualify real source semantics or quota coverage.
+Qualification0/8, study0/96 so far; no generation/preload dispatched.
+
+Read-only localhost access required sandbox escalation; the permitted request found
+Ollama offline (connection refused), not an automatic approval rejection. Started
+only an owned temporary foreground server, then verified the existing qwen3:4b digest.
+Historical log confirms earlier failed request cancellation/idle. No download/service
+installation. Next: save checkpoint, run frozen case1, inspect complete response and
+artifacts before proceeding. Stop owned server afterward and retain all outcomes.
+
+Clock jumps to16:09 and21:18 cannot be classified as active work from available
+measurements. Earlier9,477-second reserve and later gaps are uncertainty bounds,
+not measured active hours; do not charge availability downtime as development.
+Reforecast preserves the fixed deadline and all acceptance gates; runtime/admission
+still determine feasibility. Record actual bounded operation durations separately.
