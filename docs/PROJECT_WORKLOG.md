@@ -5314,3 +5314,31 @@ followed by real safe-view/field derivation/target admission. Do not apply this 
 view to real data or claim R2/reference/benchmark completion. Existing five-hour
 continuation remains active and unmodified; preserve exact registry snapshot before
 private GitHub checkpoint and verify remote history/SHA.
+
+### October 18, 2026 — Week-one contract and automation recovery
+
+Accepted the user's local-release plus bounded-study contract. Added
+`docs/project/WEEK_ONE_PRD_2026-10-18.md` with W1–W7, five evidenced draft
+weaknesses/revisions, 24-hour budget, 104-call cap and complete/partial gates.
+Updated the existing exact prompt, AGENTS authority and navigation. Original
+requirements, frozen evidence and submitted report remain untouched. No human
+annotation dependency; new reports use LLM annotation and separate LLM verification.
+
+Existing automation was updated by ID, preserving ACTIVE five-hour cadence and
+current-chat destination; no new automation was created. Persisted TOML prompt
+matches the fenced repository prompt byte-for-byte (receipt in
+outputs/week_one_setup_v1/automation_receipt.json). Fixed start 05:30:32Z October18;
+deadline 05:30:32Z October25. No call dispatched: qualification0/8, study0/96.
+
+Recovery found only the owned PRD/prompt edits; shared status was not yet saved.
+Interrupted elapsed interval to the 08:08:29Z wake is 9,477 seconds; active time is
+unknown. Reserve that upper bound conservatively rather than inventing a measured
+active duration. New observed session begins08:09:04Z. The two-hour reforecast is
+therefore due: retain all acceptance conditions, protect final verification time,
+and qualify runtime early. Do not claim seven-day feasibility has been established.
+
+Source inspection found no cumulative attempt cap in existing worker/store and no
+server-completion proof after timeout. Next immediate step is an additive persistent
+guard with interruption/cap tests, then freeze four new qualification cases. Model
+and real admission remain unqualified; no original research gate is closed. This
+save is documentation-only; historical947tests are not a fresh pass.

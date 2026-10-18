@@ -9,13 +9,14 @@ files bound into research evidence keep their original paths and names.
 | Document | Purpose |
 | --- | --- |
 | [Requirements](PROJECT_REQUIREMENTS.md) / [final Word export](PROJECT_REQUIREMENTS.docx) | Canonical specification and verified Step 1 export; preserved unchanged |
+| [Week-one PRD](project/WEEK_ONE_PRD_2026-10-18.md) | Accepted local release/study scope, critique, resource bounds and completion gates |
 | [Worklog](PROJECT_WORKLOG.md) | Single live tracker, historical evidence and next immediate task |
 | [Current state](project/STATE.md) | Compact recovery and handoff snapshot |
 | [Architecture](project/ARCHITECTURE.md) | Actual modules, environment and verification commands |
 | [Decisions](project/DECISIONS.md) | Settled choices, limitations and superseding decisions |
 | [Session record](project/SESSION_LOG.md) | Historical transfer checkpoint |
 | [Step 1 scheduled prompt](PROJECT_WORK_PROMPT.md) | Preserved instructions for the completed, deleted automation |
-| [Step 2 scheduled prompt](STEP2_WORK_PROMPT.md) | Exact active five-hour continuation prompt; one numbered gate per run |
+| [Step 2 scheduled prompt](STEP2_WORK_PROMPT.md) | Exact active five-hour continuation prompt; resumable complete increments under the week-one budget |
 
 Step 1's eight gates are verified. SEQ3 is in Step2.5: bounded captures and conservative
 imports are retained, but source eligibility/coverage and reference gates remain open. Follow

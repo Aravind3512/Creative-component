@@ -6,6 +6,35 @@ Existing checkout/main: `/Users/aravindadari/Documents/Codex/2026-09-20/i-a`.
 Verified checkout HEAD at October 16 startup: `b8d967588a24315092cc685a40201286a0d8f2e0`.
 The worklog is the single live tracker; this file is the compact recovery summary.
 
+## Week-one implementation — October 18 (current)
+
+Series in the existing main checkout. Accepted contract:
+WEEK_ONE_PRD_2026-10-18.md; exact continuation: ../STEP2_WORK_PROMPT.md.
+Fixed start **2026-10-18T05:30:32Z**; deadline **2026-10-25T05:30:32Z**
+(October 25, 00:30:32 America/Chicago). Do not reset on recovery.
+The existing ACTIVE five-hour heartbeat and current-chat destination are verified;
+saved prompt exactly matches automation. Receipt: outputs/week_one_setup_v1/.
+
+Setup documents are saved; runtime qualification has not dispatched any calls.
+Week-one counts: qualification 0/8, study 0/96, total 0/104. Historical failed
+attempts are preserved and are not these new qualification cases. Four new cases
+and their configuration still need freezing. Latest 947-test result is historical;
+no code changed or suite rerun for this documentation recovery.
+
+Time accounting: the interrupted interval 05:30:32–08:08:29Z is 9,477 seconds
+of elapsed time, with active versus unavailable time unknown. Conservatively
+reserve all 9,477 seconds against the 24-hour budget until better evidence exists;
+this is an upper bound, not measured active work. Current observed session starts
+08:09:04Z. Reforecast now (the conservative reserve exceeds two hours); keep the
+20-hour feature cutoff. Full delivery remains conditional on runtime/admission.
+
+Next: implement/test persistent week-one dispatch limits and unresolved-inference
+blocking before four-case runtime qualification. Existing worker retains attempts,
+but lacks the cumulative cap and releases its client lock after timeout without
+proof of server completion. Preserve frozen paths; use an additive model boundary.
+Software: prior authored view usable, W1–W7 incomplete. Model: unqualified.
+Study: not started. Original benchmark gates: still open.
+
 ## Active continuation and R2 — October 17
 
 The user requested every-five-hour continuation and immediate start. ACTIVE thread

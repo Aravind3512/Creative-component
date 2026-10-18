@@ -1,6 +1,13 @@
 # Project instructions
 
-## Active delivery authority — October 16, 2026
+## Active delivery authority — October 18, 2026
+
+Accepted week-one scope: docs/project/WEEK_ONE_PRD_2026-10-18.md. Deliver a local
+release plus bounded study; original research gates remain open. Use LLM annotation
+and separate LLM verification in new maintained documentation; no human annotation
+dependency. Preserve frozen history. Recover fixed start/deadline, time and attempt
+budgets from canonical state/worklog before dispatch. The current five-hour prompt
+is docs/STEP2_WORK_PROMPT.md; do not reset or duplicate the automation.
 
 The user approved integrated Steps 3–4 development alongside the unfinished Step 2
 benchmark, bounded local Ollama calls, and guarded execution into an isolated local

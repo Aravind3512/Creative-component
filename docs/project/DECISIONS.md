@@ -296,3 +296,14 @@ the development checkpoint with failures and unfinished status intact. Qualify t
 source baseline using an isolated staged-tree export and existing environment; do not
 call this a fresh wheel install, semantic validation or campaign approval. R1 closure
 unblocks R2 chain/change design, not reserved access or benchmark release.
+
+## October 18, 2026 — Accepted week-one scope
+
+The user selected a usable local release plus bounded study in seven days with a
+24-active-hour planning budget. W1–W7 and full/partial gates are in the week-one PRD;
+original full-project research targets remain open. Use LLM annotation and separate
+LLM verification in new documents; neither model agreement nor tests prove semantic
+accuracy. No human annotation dependency was introduced. Preserve historical terms
+and frozen protocols. Existing five-hour heartbeat continues in this chat, with
+manual resumes for random availability. Fixed timestamps and consumed budgets live
+in shared state/worklog and cannot reset across wakes.
