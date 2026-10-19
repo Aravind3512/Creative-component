@@ -315,3 +315,11 @@ User explicitly approved the linked WEEK_ONE_RUNTIME_RECOVERY_PROPOSAL_2026-10-1
 Preserve original contracts and five consumed attempts; append a revision. Both new
 cases must complete two stages; stop on failure. Study12 authored+up to3 real; no
 other acceptance waiver. This supersedes old8/96 instructions, not original evidence.
+
+## October 19 — Approved180second timeout experiment
+
+User approved WEEK_ONE_TIMEOUT_DECISION_2026-10-19.md after the90second recovery
+stopped. Explicit same-packet experiment repeat, at most4calls,10/94/104cumulative
+caps retaining six old reservations. New experiment identity permits only this
+repeat, no automatic retries.365second job bound, stop on first failure. Study
+phase3→5hours, contingency3.5→1.5,24total unchanged. Prior failures/gates retained.

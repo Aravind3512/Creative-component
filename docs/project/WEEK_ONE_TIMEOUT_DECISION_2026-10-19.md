@@ -1,6 +1,6 @@
 # Runtime decision after the approved recovery stopped
 
-Status: **proposal only; no dispatch authority**. The accepted recovery stopped after
+Status: **APPROVED** by the user: “Approve bounded 180-second experiment”. The accepted recovery stopped after
 its first case timed out. Case2 was not dispatched. Six qualification reservations
 are consumed, study0; all failures and raw evidence remain. Execution status stays
 in the canonical worklog/state.
@@ -14,7 +14,7 @@ claim that a longer deadline will succeed. No tests/type checks overlapped infer
 The failed output is unavailable; partial log progress is not a semantic answer or
 complete token accounting. Existing M1/8GiB runtime remains unqualified.
 
-## Concrete local option requiring approval
+## Approved local experiment
 
 - Reuse the two exact approved recovery packets without editing source bytes or
   selecting by semantic performance. The first is an **explicit repeat under a
@@ -50,6 +50,6 @@ be confirmed. No request sending, provisioning, hosted charges, credentials chan
 or model installation is authorized. A supplied machine still needs a separate
 pinned runtime qualification; more hardware is not proof of correctness.
 
-Until a decision, continue authored software and safe development admission. The
-existing failed recovery is terminal and must never resume automatically. This is
-a targeted runtime decision, not another project tracker or revised completion claim.
+Continue authored software and safe development admission alongside preparation. The
+existing failed recovery is terminal and must never resume automatically. This authorizes the bounded new experiment after tested guard/configuration pinning,
+not another project tracker or revised completion claim.

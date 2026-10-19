@@ -64,15 +64,28 @@ Ruff and strict Mypy87files pass. All12resources load from the installed editabl
 package outside the checkout. Wheel build unavailable (setuptools absent); no
 installation attempted. Evidence:outputs/protocol_inspection_ui_v1/.
 
-Next software: versioned WZDx safe development view with parent/feature/context/
-transform bindings and protected-sibling denial tests, before real correspondence.
-Do not retry the unchanged v1 aggregate denial. Runtime remains terminal FAILED_STOPPED;
-no further calls authorized by the prior amendment. Concrete next decision prepared
-in WEEK_ONE_TIMEOUT_DECISION_2026-10-19.md (PROPOSAL ONLY): explicit same-packet new
-180second experiment,4callsmaximum,10/94/104caps and study-time reforecast, or a
-resource request draft. Approval required before changing experiment/budget.
-Software partial; study not started; original research gates open. Full release
-remains the target, not an achieved result.
+Latest checkpoint f120117d491241c89e847921f64175bdb7e0a998 pushed; remote tree
+56582225b70c588b94232be99bee590aa9e85849 matched. The user subsequently APPROVED
+WEEK_ONE_TIMEOUT_DECISION_2026-10-19.md: explicit same-packet180second experiment,
+4callsmaximum,10qualification/94study/104total preserving six old reservations.
+365second job bound, stop on first failed case. Study budget3→5active hours using
+2hours contingency;1.5hours contingency remains,24total unchanged.
+
+New AttemptBudget.approve_timeout appends immutable experiment identity. It permits
+only the explicitly authorized same-packet repeat; existing uniqueness remains
+within each experiment and old records are untouched. Tests confirm immutable old
+attempts, rejected config/case substitution and no repeat within experiment.
+Actual checks13focused/2.22s,993full/36.35s, whole Ruff and strict Mypy87files pass.
+PRD/prompt/automation updated, exact saved prompt verified; cadence/destination and
+notification preference preserved. No180second calls dispatched yet.
+
+Next: checkpoint tested timeout guard, back up SAME research.sqlite, append approved
+manifest, then run fixed cases serially without concurrent checks. Case2 only after
+case1 completes valid two stages within limits. Original90second recovery remains
+terminal failed. Independent software next: versioned WZDx safe development view
+with parent/feature/context/transform bindings and protected-sibling denial tests;
+do not retry unchanged v1 aggregate denial. Software partial; study not started;
+original research gates open. Full release remains the target, not achieved.
 
 ## Active continuation and R2 — October 17
 

@@ -1,0 +1,10 @@
+{
+  "verified_at": "2026-10-19T14:30:33.211527+00:00",
+  "id": "continue-saferev-goal-first-delivery",
+  "rrule": "FREQ=HOURLY;INTERVAL=5",
+  "status": "ACTIVE",
+  "target_thread_id": "01a1480f-fcef-77b2-997c-6f4c95b54cf1",
+  "notification_policy": null,
+  "prompt_sha256": "be9f1c1bed16111b7387fd711d06feb21079353b31518499e57b8079576a6334",
+  "exact_saved_prompt_match": true
+}

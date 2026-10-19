@@ -6,6 +6,17 @@ Package remains SafeRev/saferev. This is an additive delivery contract; the
 and frozen research evidence remain intact. Execution status is only in the
 [worklog](../PROJECT_WORKLOG.md) and its [state summary](STATE.md).
 
+## Approved timeout amendment — October 19, 2026 (current)
+
+The user approved [the180second experiment](WEEK_ONE_TIMEOUT_DECISION_2026-10-19.md).
+It supersedes prior caps with **10qualification/94study/104total**, retains all six
+old reservations, and explicitly repeats the same two recovery packets under a
+new180second timeout/365second job bound. Context4096/output256 remain. At most
+four calls; stop on first failed case. This repeat is not independent case coverage.
+Study remains12authored+up to3real (at most90calls). Reforecast study3→5active hours,
+using2hours contingency; contingency3.5→1.5hours, total24unchanged. Both cases must
+complete valid stages within limits; every other acceptance condition remains.
+
 ## Approved runtime amendment — October 18, 2026
 
 The user's explicit approval of [the bounded recovery proposal](WEEK_ONE_RUNTIME_RECOVERY_PROPOSAL_2026-10-18.md)

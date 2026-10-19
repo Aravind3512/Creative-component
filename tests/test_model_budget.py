@@ -301,3 +301,47 @@ def test_recovery_cannot_extend_wrong_baseline_or_clear_unresolved_call(tmp_path
     with pytest.raises(RuntimeError, match="Unresolved"):
         reserve(budget, new[0])
     assert len(budget.attempts()) == 5
+
+
+def test_timeout_amendment_allows_only_explicit_experiment_repeat(tmp_path):
+    budget, _, cases = recovery_setup(tmp_path)
+    old_config = {"timeout_seconds": 90, "model": "fixed"}
+    new_config = {"timeout_seconds": 180, "model": "fixed"}
+    budget.approve_recovery(cases, old_config, "a" * 64)
+    first = budget.reserve(
+        "qualification", cases[0], "structured", "compact-propose", {}, old_config
+    )
+    budget.finish(first, b'{"done":true}', 90, "previous experiment failure")
+    before = budget.attempts()
+    with pytest.raises(ValueError, match="exact recovery"):
+        budget.approve_timeout(list(reversed(cases)), new_config, "b" * 64)
+    with pytest.raises(ValueError, match="Only approved"):
+        budget.approve_timeout(cases, {**new_config, "model": "changed"}, "b" * 64)
+    budget.approve_timeout(cases, new_config, "b" * 64)
+    assert budget.attempts() == before
+    recovered = AttemptBudget(budget.database)
+    recovered.approve_timeout(cases, new_config, "b" * 64)
+    second = recovered.reserve(
+        "qualification", cases[0], "structured", "compact-propose", {}, new_config
+    )
+    done(recovered, second)
+    assert second != first
+    assert recovered.attempts()[-1]["case_sha"] != cases[0]
+    with pytest.raises(ValueError, match="no resampling"):
+        recovered.reserve(
+            "qualification", cases[0], "structured", "compact-propose", {}, new_config
+        )
+    for case, stage in [
+        (cases[0], "compact-review"),
+        (cases[1], "compact-propose"),
+        (cases[1], "compact-review"),
+    ]:
+        done(
+            recovered, recovered.reserve("qualification", case, "structured", stage, {}, new_config)
+        )
+    assert len(recovered.attempts()) == 10
+    with pytest.raises(RuntimeError, match="limit exhausted"):
+        recovered.reserve("qualification", cases[0], "structured", "compact-review", {}, new_config)
+    with pytest.raises(ValueError, match="differs"):
+        recovered.approve_timeout(cases, new_config, "c" * 64)
+    assert recovered.attempts()[:6] == before

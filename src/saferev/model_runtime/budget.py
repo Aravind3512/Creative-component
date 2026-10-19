@@ -107,13 +107,15 @@ class AttemptBudget:
             db.execute("INSERT OR IGNORE INTO week_budget VALUES (1,?)", (encoded,))
 
     @staticmethod
-    def _recovery(db: sqlite3.Connection) -> dict[str, object] | None:
+    def _recovery(
+        db: sqlite3.Connection, table: Literal["week_recovery", "week_timeout"] = "week_recovery"
+    ) -> dict[str, object] | None:
         exists = db.execute(
-            "SELECT 1 FROM sqlite_master WHERE type='table' AND name='week_recovery'"
+            "SELECT 1 FROM sqlite_master WHERE type='table' AND name=?", (table,)
         ).fetchone()
         if not exists:
             return None
-        row = db.execute("SELECT manifest FROM week_recovery WHERE id=1").fetchone()
+        row = db.execute(f"SELECT manifest FROM {table} WHERE id=1").fetchone()
         if row is None:
             return None
         value = parse_json(row[0])
@@ -176,6 +178,64 @@ class AttemptBudget:
             )
             db.execute("INSERT INTO week_recovery VALUES (1,?,?)", (encoded, _now()))
 
+    def approve_timeout(
+        self, cases: list[str], configuration: dict[str, object], approval_sha256: str
+    ) -> None:
+        """Append the explicit same-packet 180-second experiment after six attempts.
+
+        Retain the prior failed experiment. A distinct experiment identity permits
+        only this authorized repeat; the uniqueness constraint still rejects repeats
+        within the new experiment. No model response can authorize this operation.
+        """
+        if len(approval_sha256) != 64 or any(
+            ch not in "0123456789abcdef" for ch in approval_sha256
+        ):
+            raise ValueError("Approval SHA256 required")
+        if configuration.get("timeout_seconds") != 180:
+            raise ValueError("Approved timeout experiment requires180seconds")
+        manifest = {
+            "version": "week-one-approved-timeout-v1",
+            "cases": cases,
+            "configuration": configuration,
+            "approval_sha256": approval_sha256,
+            "limits": {"qualification": 10, "study": 94},
+            "total": 104,
+        }
+        with self._db() as db:
+            db.execute("BEGIN IMMEDIATE")
+            previous = self._recovery(db, "week_timeout")
+            if previous is not None:
+                if previous != manifest:
+                    raise ValueError("Frozen timeout amendment differs")
+                return
+            recovery = self._recovery(db)
+            if recovery is None or recovery["cases"] != cases:
+                raise ValueError("Timeout experiment must reuse exact recovery case order")
+            old_configuration = recovery["configuration"]
+            if not isinstance(old_configuration, dict) or {
+                k: v
+                for k, v in configuration.items()
+                if k not in {"timeout_seconds", "budget_gateway_sha256"}
+            } != {
+                k: v
+                for k, v in old_configuration.items()
+                if k not in {"timeout_seconds", "budget_gateway_sha256"}
+            }:
+                raise ValueError("Only approved timeout and budget guard may change")
+            counts = dict(db.execute("SELECT phase,count(*) FROM week_attempt GROUP BY phase"))
+            if (
+                counts != {"qualification": 6}
+                or db.execute("SELECT 1 FROM week_phase WHERE phase='study'").fetchone()
+            ):
+                raise ValueError("Timeout amendment requires six prior attempts and no study")
+            db.execute(
+                "CREATE TABLE week_timeout (id INTEGER PRIMARY KEY CHECK(id=1), "
+                "manifest TEXT NOT NULL, approved_at TEXT NOT NULL)"
+            )
+            db.execute(
+                "INSERT INTO week_timeout VALUES (1,?,?)", (canonical(manifest).decode(), _now())
+            )
+
     def register_phase(
         self, phase: Phase, cases: list[str], configuration: dict[str, object]
     ) -> None:
@@ -214,7 +274,8 @@ class AttemptBudget:
         with self._db() as db:
             db.execute("BEGIN IMMEDIATE")
             row = db.execute("SELECT manifest FROM week_phase WHERE phase=?", (phase,)).fetchone()
-            recovery = self._recovery(db)
+            timeout_experiment = self._recovery(db, "week_timeout")
+            recovery = timeout_experiment or self._recovery(db)
             manifest = (
                 recovery
                 if recovery is not None and phase == "qualification"
@@ -230,8 +291,18 @@ class AttemptBudget:
                 raise RuntimeError("Unresolved inference; server completion is not established")
             counts = dict(db.execute("SELECT phase,count(*) FROM week_attempt GROUP BY phase"))
             limits = LIMITS if recovery is None else {"qualification": 9, "study": 95}
+            if timeout_experiment is not None:
+                limits = {"qualification": 10, "study": 94}
             if counts.get(phase, 0) >= limits[phase] or sum(counts.values()) >= 104:
                 raise RuntimeError("Cumulative model attempt limit exhausted")
+            if timeout_experiment is not None and phase == "qualification":
+                experiment_sha = digest(timeout_experiment)
+                request = {
+                    "experiment_sha256": experiment_sha,
+                    "packet_sha256": case_sha,
+                    "request": request,
+                }
+                case_sha = digest({"experiment": experiment_sha, "packet": case_sha})
             attempt_id = str(uuid4())
             try:
                 db.execute(

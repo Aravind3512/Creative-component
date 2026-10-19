@@ -5542,3 +5542,28 @@ protected-sibling/context/hash rejection tests, before eligible retained real-da
 admission. Do not repeat the unchanged v1 denial or failed model requests. Deadline
 remainsOctober25T05:30:32Z. Total active time unknown; current bounded checks/call
 times retained; no Codex token estimate or availability-gap charge.
+
+### October19 — Approved180second experiment guard verified
+
+User explicitly approved “Approve bounded 180-second experiment” against the
+concrete WEEK_ONE_TIMEOUT_DECISION_2026-10-19.md. Recorded approval in PRD/decision,
+updated existing automation exact prompt preserving cadence/destination/preference.
+No new automation or budget reset. The approved repeat uses same frozen packets,
+context4096/output256, timeout180/job365; at most4calls, stop on first failure.
+Cumulative10/94/104 includes all six old reservations. Study12authored+up to3real
+remains; study estimate3→5hours, contingency3.5→1.5,24total unchanged.
+
+Implemented additive week_timeout manifest and experiment-specific case identity
+inside existing AttemptBudget. Original case key/rows remain unchanged. Explicit
+repeat is scoped to new authorized experiment; subsequent duplicate rejected. Guard
+requires exact old case order, only timeout/budget-code hash changes, six prior
+reservations/no study. Old model/worker implementation unchanged. Added deterministic
+checks for old-row preservation, config/case rejection, idempotent amendment, no
+in-experiment resampling and cumulative10limit. Actual13focused/2.22s, full993/36.35s,
+Ruff and strict Mypy87files passed. No UI changes in this guard increment.
+
+Resume at16:18UTC after an availability gap: checks completed, no new model calls.
+No inference that calendar gap equals active work. Previous UI checkpointf120117
+remote SHA/tree56582225b70c588b94232be99bee590aa9e85849 verified. Next: checkpoint
+this tested guard, snapshot original DB, pin approved manifest and run serial cases
+without concurrent tests/typechecks. Preserve all raw/failure/timing evidence.
