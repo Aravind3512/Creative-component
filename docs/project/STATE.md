@@ -13,9 +13,10 @@ continuation: ../STEP2_WORK_PROMPT.md. Fixed start2026-10-18T05:30:32Z; deadline
 2026-10-25T05:30:32Z (October25,00:30:32America/Chicago). Existing five-hour
 heartbeat stays ACTIVE in this chat. Never reset timestamps, counters or studies.
 
-Latest verified evidence checkpoint **c0002550f950e1b5bf9895f8cc344f14bbc5f608**;
-remote tree **4c4ade6ffd6dca283ad4f89ff665e091f69b17cd** matched. Checkout clean
-at verification. Detailed history/results remain in the canonical worklog.
+Latest verified checkpoint **577471f57058c18d1734d3dede86bdf943a091ad**;
+remote SHA matched, tree **3c8041eef4d0e598a6d10ec8d8ee08f77c4e8aef**.
+It includes the verified real domain inspection and offline response-contract
+adapter/proposal. Detailed history/results remain in the canonical worklog.
 
 Software: authored CAP/GTFS/WZDx policy adapters and12-case protocol UI are verified.
 Scoped authored comparison remains separate from semantic accuracy. W3 now includes
@@ -96,8 +97,8 @@ Evidence: outputs/native_response_contract_v1/. Seven actual attempts,0study unc
 Concrete new protocol for user decision:
 WEEK_ONE_RESPONSE_CONTRACT_PROPOSAL_2026-10-19.md. PROPOSED, not authorized: same2fixed
 packets, at most4calls,11qualification/93study/104total preserving7old reservations,
-same4096/256/180 limits, stop on first failure. Requires explicit approval and tested
-additive ledger amendment/final config pin before any dispatch. Do not use current
+same4096/256/180 limits, stop on first failure. Decision requested through the existing chat; approval is pending. Requires tested
+additive ledger amendment after approval/final config pin before any dispatch. Do not use current
 unused capacity or resume failed protocols.
 
 Independent next software action: versioned domain-bound packet/worker integration,

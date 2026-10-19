@@ -5813,3 +5813,16 @@ and strict Mypy (93 files) pass. Earlier checks remain retained. A focused-comma
 filename typo failed before collection; corrected command and its results retained.
 No model calls or ledger changes occurred. Preparing the proposal for explicit
 user decision; no acceptance gate changed.
+
+Checkpoint 577471f57058c18d1734d3dede86bdf943a091ad pushed to authorized private
+origin/main; remote SHA matched, tree 3c8041eef4d0e598a6d10ec8d8ee08f77c4e8aef.
+Explicit bounded protocol decision requested in chat; no answer/approval inferred.
+Continuation now reuses completed domain evidence and treats both failed protocols
+as terminal, preserving 10/94 approved ceilings and seven consumed reservations.
+Proposed 11/93 is not dispatch authority. Prose-only continuity save uses the
+unchanged passing code checks; no rerun required. Next independent work is domain
+packet/worker integration; study/runtime gate remains blocked pending a new decision.
+
+Existing heartbeat update succeeded; exact saved prompt, ACTIVE status, five-hour
+cadence and current-chat destination verified against app configuration. Notification
+preference remains absent/unchanged. No duplicate automation or inference created.
