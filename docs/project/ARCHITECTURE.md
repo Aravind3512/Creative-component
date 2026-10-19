@@ -746,3 +746,13 @@ unknown; candidates earn no quota. Existing authored comparison remains unchange
 UI Development fields is lazy/on demand. Verified session results fingerprint saved
 inputs, ledger, receipt DBs, source files and schema; changes invalidate display.
 Errors do not echo untrusted source text. Default app load performs no real delivery.
+
+## Offline short native response adapter — October19
+
+BudgetedGateway -> BoundedResponseGateway -> existing provider. Narrow only the
+response schema, preserve all decision/verdict options, keep source payload unchanged.
+Raw retention remains provider/store responsibility before parsing; adapter rejects
+contract violations after parse and performs no repair/retry. Response-contract/code
+hash is explicit configuration. Core parser/worker bytes and admitted custody pins
+remain unchanged. Actual model qualification and new attempt allocation are pending
+explicit approval; mock transport/worker tests are software evidence only.

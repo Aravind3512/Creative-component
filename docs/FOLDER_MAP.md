@@ -179,3 +179,6 @@ design: docs/REVISION_CHAIN_DESIGN.md. Real-source adapters/admission remain pen
 - Audited WZDx derivation evidence: ../outputs/wzdx_view_admission_v1/; AUTHORED_ONLY is synthetic.
 
 - Four-predicate mapping, authored examples and UI checks: ../outputs/wzdx_domain_v1/.
+
+- Offline bounded-response adapter/evidence: ../outputs/native_response_contract_v1/.
+- Proposed new runtime protocol: project/WEEK_ONE_RESPONSE_CONTRACT_PROPOSAL_2026-10-19.md.

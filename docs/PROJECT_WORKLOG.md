@@ -5778,3 +5778,38 @@ Use an additive adapter preserving existing parser/worker bytes and all failed
 experiments. A new live protocol/budget change still requires explicit approval.
 Packet/worker integration can continue independently; no silent runtime resampling.
 No code tests repeated for this data/prose save.
+
+### October19 — Offline response-contract preparation
+
+Implemented additive BoundedResponseGateway with80character reason/limitations and
+input-supplied ID enums, bounded claims/references. Every native decision/verdict
+remains available; no answer labels, source edits, repair, trimming, retry or hidden
+calls. Provider receives narrowed schema; independent validation rejects oversize
+output while existing gateway retains raw bytes first. New explicit contract/code
+configuration preserves shared parser/native/worker bytes and admitted custody pins.
+This avoids invalidating real views to change a runtime output contract.
+
+Six offline tests cover exact schema constraints/immutability, raw oversize retention,
+one mocked dispatch/no retry, old-worker annotation/verification integration and
+empty target/uncertainty availability. Actual22 focused / 1.78s, 1039 full / 28.68s; whole
+Ruff and strict Mypy93files pass. Initial schema-object typing failure fixed via
+typed native-schema copy; failed log retained. No live decoder/semantic success
+claimed. Actual ledger remains7qualification/0study; no new budget applied.
+
+Prepared concrete WEEK_ONE_RESPONSE_CONTRACT_PROPOSAL_2026-10-19.md plus exact two
+fixed source packets/narrowed schemas/config reference: at most4calls, proposed
+11/93/104, same4096/256/180, stop on first failure. Explicit repeat under a new response
+contract, not independent coverage. Requires user approval and tested additive ledger
+amendment/final configuration freeze before dispatch. No new experiment authorized
+by preparation. Nominal waiting<=12minutes is not server-time or success guarantee.
+Next: obtain this bounded decision; independently continue versioned domain packet/
+worker integration. Prior active total remains unknown; deadline/budgets/gates intact.
+
+Final review found the initial operation cap excluded a disjoint removal plus
+addition. It now permits the sum of supplied inventories (at most eight operations);
+a regression test preserves that valid output shape without granting semantic
+support. Six new offline tests; final 22 focused / 1.78s, 1039 full / 28.68s, Ruff
+and strict Mypy (93 files) pass. Earlier checks remain retained. A focused-command
+filename typo failed before collection; corrected command and its results retained.
+No model calls or ledger changes occurred. Preparing the proposal for explicit
+user decision; no acceptance gate changed.

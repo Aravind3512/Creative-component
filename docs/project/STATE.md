@@ -85,13 +85,26 @@ Scoped claims/quotes/policy/limitations retained in outputs/wzdx_domain_real_v1/
 Code158b5e16620e9c568ef9fefaff33547eb5452231 pushed; remote tree
 087b14e7f59508041a57b222a7ac463398c10592 matched. No pair quota/accuracy credit.
 
-Next: prepare an OFFLINE bounded native response contract to address the observed
-256token truncation without altering preserved shared parser/worker bytes or
-invalidating admitted views. No further inference is authorized; a concrete new
-protocol needs explicit approval. Continue versioned domain-bound packet/worker
-integration independently. UNKNOWN applicability remains a replay blocker.
-Software partial; model gate failed; study not started; original research open.
-Full week-one release remains the target, not achieved.
+Offline response contract is implemented/tested in model_runtime/response_contract.py.
+Reason/limitations80characters, supplied IDs only,4claim/reference bound; all native
+decisions/verdicts remain. Provider sees bounded schema; oversized returned output
+is rejected after raw retention, never repaired. Existing parser/native/worker files
+and admitted custody pins unchanged.22 focused / 1.78s, 1039 full / 28.68s, Ruff and strict
+Mypy93files pass. Mock/deterministic evidence only; no live decoder qualification.
+Evidence: outputs/native_response_contract_v1/. Seven actual attempts,0study unchanged.
+
+Concrete new protocol for user decision:
+WEEK_ONE_RESPONSE_CONTRACT_PROPOSAL_2026-10-19.md. PROPOSED, not authorized: same2fixed
+packets, at most4calls,11qualification/93study/104total preserving7old reservations,
+same4096/256/180 limits, stop on first failure. Requires explicit approval and tested
+additive ledger amendment/final config pin before any dispatch. Do not use current
+unused capacity or resume failed protocols.
+
+Independent next software action: versioned domain-bound packet/worker integration,
+retaining applicability/ancestry deferrals and protected-sibling/citation guards.
+Never project scoped claims through the legacy unscoped executor. Software partial;
+model gate failed; study not started; original research open. Full release remains
+the target, not achieved.
 
 ## Active continuation and R2 — October 17
 

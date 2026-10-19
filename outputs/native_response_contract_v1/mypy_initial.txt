@@ -1,0 +1,2 @@
+src/saferev/model_runtime/response_contract.py:48: error: Value of type "object" is not indexable  [index]
+Found 1 error in 1 file (checked 93 source files)
