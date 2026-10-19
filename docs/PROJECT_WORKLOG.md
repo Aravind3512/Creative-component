@@ -5753,3 +5753,28 @@ Next: checkpoint then one real saved-view UI inspection with retained outcomes a
 timing. Reuse admitted inputs, do not rederive or repeat consumed captures. Then
 versioned packet/worker integration with guarded scoped replay; applicability and
 model qualification still block execution/study. Seven attempts/zero study remain.
+
+### October19 — Real scoped comparison verified through UI
+
+Code158b5e16620e9c568ef9fefaff33547eb5452231 pushed; remote tree
+087b14e7f59508041a57b222a7ac463398c10592 matched. One actual Streamlit inspection
+verified saved admissions/current membership and exact original capture receipt
+metadata, with original bind_capture disabled. No parent rederivation/raw reopen,
+collection/model call or registry write. Code unchanged after1033passing checks.
+
+Existing WZDx policy on explicitly selected derivations reports CHANGED_OBSERVATION
+ordered by pinned capture finish times. Scoped candidates:2changed estimated
+schedule fields,1preserved vehicle-impact field,1deferred absent status. Source
+geometry/roads/direction/identity align; older/intermediate ancestry and applicability
+remain unknown. No observed reopening, execution, pair-quota or semantic accuracy
+claim. Full quotes, source/parent hashes and selected policy report retained at
+outputs/wzdx_domain_real_v1/. First inspection69.329seconds; cached rerun0.249s
+with same provenance. This is a local measurement, not a throughput guarantee.
+
+Next critical-path preparation: shorter schema-bound native responses, offline
+only. Do not edit shared research_model parser for this experiment: its file hash
+is part of projection custody, so unrelated edits would invalidate admitted views.
+Use an additive adapter preserving existing parser/worker bytes and all failed
+experiments. A new live protocol/budget change still requires explicit approval.
+Packet/worker integration can continue independently; no silent runtime resampling.
+No code tests repeated for this data/prose save.

@@ -36,9 +36,9 @@ never stage active events.jsonl. Fresh checkouts restore current marker before u
 
 A view is not an eligible pair. Selected event/origin/geometry/direction/road names
 match; vehicle impact/estimated accuracy equal, dates differ, event_status absent.
-This is mechanical field inspection only. View numbering is selection order; prior/
-next chain is not established. Corrected initial ordering labels; original draft
-retained. Missing status must defer; schedules do not imply observed reopening.
+This is mechanical field inspection only. View numbering was selection order. The new receipt-bound comparison establishes
+an observation-order candidate, while complete ancestry remains unknown. Original
+selection-label draft is retained. Missing status must defer; schedules do not imply observed reopening.
 W3 packet/claim/ancestry/target integration remains incomplete.
 
 Latest code checks:85focused/6.12s,1017full/28.71s, whole Ruff and strict Mypy90files
@@ -77,10 +77,19 @@ Mypy92files pass. Eight saved authored development reports (not frozen study cas
 outputs/wzdx_domain_v1/. Historical failed lint/type logs retained, fixed before final
 checks. Initial SourceField type issue resolved by explicit typed fields.
 
-Next: checkpoint this tested increment, then one actual UI inspection of the two
-saved admitted views; retain comparison/order/citations/timing without rederivation.
-Then versioned domain-bound packet/worker integration. Do not project scoped claims
-through the legacy unscoped executor; UNKNOWN applicability remains a replay blocker.
+Actual real UI comparison verified: CHANGED_OBSERVATION candidate,2changed estimated
+schedule fields,1preserved vehicle-impact field,1deferred absent status. First load
+69.329seconds; cached unchanged-provenance rerender0.249seconds. Original parent
+rebind disabled; no raw reopening, collection/model calls or registry writes.
+Scoped claims/quotes/policy/limitations retained in outputs/wzdx_domain_real_v1/.
+Code158b5e16620e9c568ef9fefaff33547eb5452231 pushed; remote tree
+087b14e7f59508041a57b222a7ac463398c10592 matched. No pair quota/accuracy credit.
+
+Next: prepare an OFFLINE bounded native response contract to address the observed
+256token truncation without altering preserved shared parser/worker bytes or
+invalidating admitted views. No further inference is authorized; a concrete new
+protocol needs explicit approval. Continue versioned domain-bound packet/worker
+integration independently. UNKNOWN applicability remains a replay blocker.
 Software partial; model gate failed; study not started; original research open.
 Full week-one release remains the target, not achieved.
 

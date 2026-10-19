@@ -1,0 +1,44 @@
+{
+  "status": "VERIFIED_READ_ONLY_UI",
+  "started_at": "2026-10-19T20:49:29.234345+00:00",
+  "ended_at": "2026-10-19T20:50:38.810210+00:00",
+  "first_inspection_seconds": 69.32896070800052,
+  "cached_rerun_seconds": 0.24853829100175062,
+  "policy_relationship": "CHANGED_OBSERVATION",
+  "rows": [
+    {
+      "predicate": "vehicle_impact",
+      "status": "PRESERVED_CANDIDATE",
+      "prior": "all-lanes-open",
+      "current": "all-lanes-open"
+    },
+    {
+      "predicate": "event_status",
+      "status": "DEFERRED",
+      "prior": null,
+      "current": null
+    },
+    {
+      "predicate": "scheduled_start",
+      "status": "CHANGED_CANDIDATE",
+      "prior": "{\"accuracy\":\"estimated\",\"instant\":\"2026-10-19T13:00:00+00:00\"}",
+      "current": "{\"accuracy\":\"estimated\",\"instant\":\"2026-10-14T13:00:00+00:00\"}"
+    },
+    {
+      "predicate": "scheduled_end",
+      "status": "CHANGED_CANDIDATE",
+      "prior": "{\"accuracy\":\"estimated\",\"instant\":\"2026-10-22T23:00:00+00:00\"}",
+      "current": "{\"accuracy\":\"estimated\",\"instant\":\"2026-10-16T23:00:00+00:00\"}"
+    }
+  ],
+  "model_calls": 0,
+  "original_parent_reopens": 0,
+  "execution_authorized": false,
+  "real_pair_quota_credit": 0,
+  "older_context_status": "UNKNOWN",
+  "assertion_applicability": "UNKNOWN",
+  "source_view_order": [
+    "93bc9fb06b975be4254399bae07b257169946930c84ec40411f3296c5c4519c3",
+    "e836fdf5577df1e451bad812ccf98be1b22dd486e4fe2e3b7137b7c35cb21a8d"
+  ]
+}

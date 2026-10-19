@@ -1,0 +1,28 @@
+from pathlib import Path
+from datetime import datetime,UTC
+import json,time,hashlib
+from streamlit.testing.v1 import AppTest
+from saferev.source_views import admission
+out=Path('outputs/wzdx_domain_real_v1');assert not out.exists();out.mkdir()
+started=datetime.now(UTC);mono=time.monotonic();status={'status':'STARTED','started_at':started.isoformat(),'max_ui_inspections':1,'timeout_seconds':240,'model_calls':0,'original_parent_reopens':0}
+(out/'status.json').write_text(json.dumps(status,indent=2)+'\n')
+def forbidden(*a,**k):raise AssertionError('Original capture rebind is forbidden in saved-view comparison')
+admission.bind_capture=forbidden
+try:
+ app=AppTest.from_file(str(Path('app.py').resolve()),default_timeout=240).run()
+ assert not app.exception
+ app.button(key='load_development_fields').click().run(timeout=240)
+ if app.exception:raise RuntimeError('Streamlit inspection raised an exception')
+ if app.error:raise RuntimeError('Streamlit admission/inspection gate did not complete')
+ result=app.session_state['domain_verified_result'];comparison=result.model_dump(mode='json')
+ (out/'comparison.json').write_text(json.dumps(comparison,indent=2)+'\n')
+ rows=[{'predicate':r.predicate,'status':r.status,'prior':r.prior.value if r.prior else None,'current':r.current.value if r.current else None} for r in result.rows]
+ first_elapsed=time.monotonic()-mono
+ cached_start=time.monotonic();app.run(timeout=60);assert not app.exception
+ assert app.session_state['domain_verified_result']==result
+ summary={'status':'VERIFIED_READ_ONLY_UI','started_at':started.isoformat(),'ended_at':datetime.now(UTC).isoformat(),'first_inspection_seconds':first_elapsed,'cached_rerun_seconds':time.monotonic()-cached_start,'policy_relationship':result.ordering,'rows':rows,'model_calls':0,'original_parent_reopens':0,'execution_authorized':False,'real_pair_quota_credit':0,'older_context_status':'UNKNOWN','assertion_applicability':'UNKNOWN','source_view_order':[o.source_view_sha256 for o in result.observations]}
+ (out/'summary.json').write_text(json.dumps(summary,indent=2)+'\n');status=summary;print(json.dumps(summary),flush=True)
+except BaseException as error:
+ status={'status':'FAILED_OR_INTERRUPTED','error_type':type(error).__name__,'reason':str(error),'started_at':started.isoformat(),'ended_at':datetime.now(UTC).isoformat(),'elapsed_seconds':time.monotonic()-mono,'model_calls':0,'original_parent_reopens':0}
+ print(json.dumps(status),flush=True);raise
+finally:(out/'status.json').write_text(json.dumps(status,indent=2)+'\n')
