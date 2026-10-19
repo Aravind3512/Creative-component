@@ -1,155 +1,72 @@
 # Current state and next-session handoff
 
 Project: **Can Language Models Understand What an Update Actually Changes?**
-Package: `saferev` / SafeRev. Updated October 17, 2026 (America/Chicago).
+Package: `saferev` / SafeRev. Updated October 19, 2026 (America/Chicago).
 Existing checkout/main: `/Users/aravindadari/Documents/Codex/2026-09-20/i-a`.
 Verified checkout HEAD at October 16 startup: `b8d967588a24315092cc685a40201286a0d8f2e0`.
 The worklog is the single live tracker; this file is the compact recovery summary.
 
-## Week-one implementation — October 18 (current)
+## Week-one delivery — October19 (current)
 
-Series in the existing main checkout. Accepted contract:
-WEEK_ONE_PRD_2026-10-18.md; exact continuation: ../STEP2_WORK_PROMPT.md.
-Fixed start **2026-10-18T05:30:32Z**; deadline **2026-10-25T05:30:32Z**
-(October 25, 00:30:32 America/Chicago). Do not reset on recovery.
-The existing ACTIVE five-hour heartbeat and current-chat destination are verified;
-saved prompt exactly matches automation. Receipt: outputs/week_one_setup_v1/.
+Series in existing main checkout. Contract: WEEK_ONE_PRD_2026-10-18.md; exact
+continuation: ../STEP2_WORK_PROMPT.md. Fixed start2026-10-18T05:30:32Z; deadline
+2026-10-25T05:30:32Z (October25,00:30:32America/Chicago). Existing five-hour
+heartbeat stays ACTIVE in this chat. Never reset timestamps, counters or studies.
 
-Verified prior checkpoint25d751e84047690b3c2947c03dd7a3b04f191a83 (remote SHA/tree
-matched). Current October19 increment completes authored CAP/GTFS/WZDx API adapters;
-protocol UI integration is now verified; real admission remains unfinished. Six GTFS/WZDx saved
-input/report pairs round-trip. Snapshot/CAP focused24passed/0.26s and full981/29.98s.
+Latest verified evidence checkpoint **c0002550f950e1b5bf9895f8cc344f14bbc5f608**;
+remote tree **4c4ade6ffd6dca283ad4f89ff665e091f69b17cd** matched. Checkout clean
+at verification. Detailed history/results remain in the canonical worklog.
 
-User explicitly approved the bounded recovery proposal:9qualification/95study/104
-total; two NEW fixed cases, four calls maximum, context4096/output256. Both must
-complete valid LLM annotation and separate LLM verification within job limits; stop
-on either failure. Study12authored+up to3real. All W1–W7 gates remain unchanged.
-PRD additive amendment, saved prompt and existing five-hour automation match exactly;
-receipt in outputs/week_one_runtime_recovery_v1/. No new automation or budget reset.
+Software: authored CAP/GTFS/WZDx policy adapters and12-case protocol UI are verified.
+Scoped authored comparison remains separate from semantic accuracy. W3 now includes
+pure one-feature projection plus audited development-only derivation/delivery.
+ViewProof binds full index/registry, selected feature/original locator, capture,
+config/exact receipt, projector and admission code. Versioned PROJECTION events
+retain authorization/delivery/failure and selected-only exposure. Legacy aggregate
+record_access source is unchanged. Old source snapshots remain for frozen replay;
+old code cannot read new event kinds. ResearchPacket/worker/replay remain unchanged.
 
-New append-only budget amendment and compact-lowmem-v3 implementation are tested:
-15focused runtime tests/1.73s, full986/35.47s, Ruff and strict Mypy85files pass.
-Old interfaces retain >=8192 context; original executed pin files archived byte-for-
-byte before changes. Old frozen packets, manifests and failures remain intact.
+**Two retained real development feature views are admitted and reverified.** They
+reuse previously fixed record IDs; sizes1557/1552bytes, elapsed324.466seconds including
+full scans/snapshots/verification. No new collection/model calls. Evidence:
+outputs/wzdx_real_views_v1/. Original189441245byte registry prefix unchanged; suffix
+only STRUCTURAL ACCESS and selected-only PROJECTION events. No protected sibling
+delivery or version/link/assignment/context mutation. Retain all registry archives;
+never stage active events.jsonl. Fresh checkouts restore current marker before use.
 
-Model baseline remains FAILED qualification: original cases1,2,4 annotation timeout,
-case3 valid annotation/verification disagreement (REJECTED). Five reservations, zero
-study attempts, all original catalogs unchanged. Source-index0 rejection was an
-observable representation error, not general semantic accuracy. Fresh process proof
-2026-10-19T14:15:07Z establishes no Ollama server/runner, no11434listener or prior
-log holder. Case4 remains marked unresolved until an explicit receipt is appended;
-its failure/count must remain unchanged. No recovery calls yet.
+A view is not an eligible pair. Selected event/origin/geometry/direction/road names
+match; vehicle impact/estimated accuracy equal, dates differ, event_status absent.
+This is mechanical field inspection only. View numbering is selection order; prior/
+next chain is not established. Corrected initial ordering labels; original draft
+retained. Missing status must defer; schedules do not imply observed reopening.
+W3 packet/claim/ancestry/target integration remains incomplete.
 
-Time: total active work remains UNKNOWN across availability gaps; do not infer it
-from wall time. Known earlier gateway durations414.286seconds and complete-response
-usage4318input/303outputtokens are partial observations only. Latest checks above
-are measured command durations; overlapping work is not additive.24active-hour
-budget/20hour feature cutoff and fixed deadline remain; runtime/admission determine
-full-delivery feasibility. Reforecast remains conditional; no acceptance waiver.
+Latest code checks:85focused/6.12s,1017full/28.71s, whole Ruff and strict Mypy90files
+pass. New admission tests cover reserved/identity/locator/index/code rejection before
+body open, receipt binding, interruption, tamper, later membership changes and legacy
+denial. Saved synthetic round-trip is AUTHORED_ONLY and earns no real quota.
 
-Recovery update: tested implementation checkpointa18f75e1332eeb91c43c4e6362557221894406e3
-pushed; remote SHA/tree074a3cbab7967c713483731f0ae3bb2082326978 matched. Original
-DB backed up; approved amendment and fresh prior-completion receipt appended.
-Recovery case1 FAILED annotation with ReadTimeout,90.240UTCseconds/90.267monotonic
-case seconds,0responsebytes. Owned server cancellation/release/idle receipt retained;
-temporary foreground server stopped after idle. Case2 NOT DISPATCHED per approved
-stop rule. Six qualification reservations of9,0study of95,6/104total; no retries,
-no catalog changes. Recovery protocol is FAILED_STOPPED; no further model calls
-under this amendment. Study remains blocked. Evidence:outputs/week_one_runtime_recovery_v1/.
+Model: both approved recovery protocols are **FAILED_STOPPED**. Seven cumulative
+qualification reservations, zero study; approved ceilings10qualification/94study/
+104total. Original cases1,2,4 timed out; case3 returned a valid two-stage disagreement
+(REJECTED).90second recovery case1 timed out.180second repeat case1 returned an
+unfinished256-token output, correctly rejected; case2 was never dispatched. Raw
+outputs/failures retained, backend complete/owned server stopped. No automatic
+resampling, larger cap or further experiment. A new protocol needs explicit user
+authorization; do not recreate completed manifests. Study expansion remains blocked.
 
-UI milestone: Source protocol chains tab recomputes12packaged authored CAP/GTFS/
-WZDx inputs, showing version/capture links, context diagnostics and policy fields.
-Seven focused tests including Streamlit smoke passed2.37s; full992passed31.65s;
-Ruff and strict Mypy87files pass. All12resources load from the installed editable
-package outside the checkout. Wheel build unavailable (setuptools absent); no
-installation attempted. Evidence:outputs/protocol_inspection_ui_v1/.
+Planning:24active hours,20hour feature cutoff; study5hours/contingency1.5 after approved
+amendment. Historical active total UNKNOWN across availability gaps. Do not treat
+calendar gaps or overlapping durations as measured work.324.466second admission cost
+is material; reuse saved views and measure verification cost before study freeze.
+Original50pairs/10development/10reserved/3sequences per source remain open.
 
-Latest checkpoint f120117d491241c89e847921f64175bdb7e0a998 pushed; remote tree
-56582225b70c588b94232be99bee590aa9e85849 matched. The user subsequently APPROVED
-WEEK_ONE_TIMEOUT_DECISION_2026-10-19.md: explicit same-packet180second experiment,
-4callsmaximum,10qualification/94study/104total preserving six old reservations.
-365second job bound, stop on first failed case. Study budget3→5active hours using
-2hours contingency;1.5hours contingency remains,24total unchanged.
-
-New AttemptBudget.approve_timeout appends immutable experiment identity. It permits
-only the explicitly authorized same-packet repeat; existing uniqueness remains
-within each experiment and old records are untouched. Tests confirm immutable old
-attempts, rejected config/case substitution and no repeat within experiment.
-Actual checks13focused/2.22s,993full/36.35s, whole Ruff and strict Mypy87files pass.
-PRD/prompt/automation updated, exact saved prompt verified; cadence/destination and
-notification preference preserved. No180second calls dispatched yet.
-
-Timeout experiment update: checkpointd68b465bc64030b166e80a16714342e8f56f7918
-pushed; remote treeb0324502e1b2f2ea67955e44a1b2add5305fa16e verified. Approved
-manifest appended after prior DB snapshot. Case1 FAILED at output limit256tokens,
-not180second timeout: complete envelope done:true/done_reason:length, unfinished
-model JSON. Raw1640bytes retained/exported,1924input/256output tokens observable.
-Case90.386UTC/90.394monotonic seconds. No verification/application. Case2 NOT
-DISPATCHED per stop rule. Seven reservations of10qualification,0study of94,7/104total.
-Backend complete; owned temporary server stopped after idle. Original six attempts,
-contract/phase/recovery records and all catalogs unchanged. Evidence:
-outputs/week_one_timeout_v1/. Runtime qualification remains FAILED_STOPPED.
-
-Latest code/evidence checkpoint207497b5336c35cba0942daaca1df2416187e4d3 pushed;
-remote SHA/tree da72235876bcf74a88dca48906765ebdf82d75ef matched, checkout clean.
-Receipt in outputs/wzdx_feature_view_v1/checkpoint_receipt.json.
-
-W3 prerequisite increment: source_views/wzdx.py now projects one selected feature
-and bounded publisher/origin context, binding parent/feature/identity/context/code/
-output hashes. It revalidates unchecked copies and recomputes output on verify.
-All authored selected geometry, direction, dates/accuracy and unknown feature fields
-preserved; sibling records/other origins/header extras excluded. NOT_ADMITTED status;
-no file/network/registry/model/UI delivery. Existing real aggregate denial unchanged.
-Authored input/output/receipt round-trip exactly in outputs/wzdx_feature_view_v1/.
-Actual13focused/0.13s,1006full/29.81s, whole Ruff and strict Mypy89files pass.
-No real capture was opened or quota claimed. W3 real admission remains incomplete.
-
-Audited derivation boundary implemented/tested in source_views/admission.py.
-ViewProof pins registry/index, selected registered feature/original locator, capture
-configuration/receipt, projector and admission code. PROJECTION events distinguish
-AUTHORIZED/DELIVERED/FAILED. Only selected record is marked exposed; reserved siblings
-stay sealed. Legacy aggregate semantic denial is unchanged; ResearchPacket v1 and
-replay are unchanged. Derived AdmittedView verifies against current membership and
-exact ledger/output bindings. Failures/interruption retain exception type; no raw
-sibling fields enter audit. Old source snapshot retained for historical reproduction.
-
-Actual85focused/6.12s,1017full/28.71s; whole Ruff and strict Mypy90files pass.
-Retained synthetic capture/index/registry/proof/view round-trip in
-outputs/wzdx_view_admission_v1/AUTHORED_ONLY; no real quota credit. All11new tests
-cover reserved/identity/locator/index/code denials before body open, failed/interrupt
-receipts, output tamper, later membership change and unchanged legacy denial.
-
-Real retained-data milestone: both previously selected WZDx development features
-now admitted/reverified through the NEW audited projector boundary. Derived views
-1557/1552bytes; elapsed324.466seconds for two including full integrity scans, exact
-snapshots and independent view verification. No new source collection or model calls.
-Evidence: outputs/wzdx_real_views_v1/. Original189441245byte registry prefix is
-unchanged. New suffix contains only STRUCTURAL ACCESS and selected-only PROJECTION
-events; no version/link/assignment/context changes or protected sibling delivery.
-Code checkpoint1da73c03c4aea00363fd164e4d0c3722bff50fb1 pushed; remote tree
-54a1e3792e02cb1448619d2d1a82213914c19543 matched.
-
-W3 is partial: safely admitted feature views exist; domain-bound ResearchPacket/
-ancestry/target integration is unfinished. The views share event/origin/geometry/
-direction/road names, have equal vehicle impact and estimated date accuracy; dates
-differ and event_status is absent. This is selected-field inspection, not claims,
-semantic accuracy or pair eligibility. View numbering is selection order only; no
-prior/next chain has been established. Initial preflight mislabeled selection order
-prior/next; corrected labels with original draft retained and explicit limitation.
-
-Next immediate action: source-clock/policy-bound ordering and domain mapping for
-vehicle_impact/event_status/scheduled start/end; missing status and unsupported
-correspondence must defer. Keep geometry/direction/date accuracy/citations bound.
-Avoid rederivation/reindexing of consumed inputs; reuse saved admitted views and
-verify current membership when delivered. Full registry scans are materially slow;
-measure reuse cost before freezing study runtime. Do not inflate eligible quotas.
-
-Model gate remains failed after7/104attempts; case2 never dispatched. Further local
-qualification needs a new approved protocol. The180second experiment demonstrates
-output-cap failure, so a longer timeout or more hardware alone does not resolve it.
-Do not automatically expand output cap, repair JSON or resample. Software partial,
-study not started, original research gates open. Fixed deadline unchanged; prior
-active time unknown. Measured checks/call durations retained separately.
+Next immediate action: source-clock/policy ordering of saved admitted views, then
+four-predicate scoped mapping (vehicle_impact,event_status,scheduled start/end) with
+identity/geometry/direction/date accuracy/citations and explicit deferrals. Avoid
+rederivation/reindexing of consumed inputs. Then packet/worker/UI integration.
+Software partial; model gate failed; study not started; original research open.
+Full week-one release remains the target, not an achieved result.
 
 ## Active continuation and R2 — October 17
 

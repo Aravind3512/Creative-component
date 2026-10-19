@@ -5705,3 +5705,14 @@ deferrals. Then packet/worker/UI integration. Runtime remains FAILED_STOPPED wit
 Time remains planned24active hours with unknown historical consumption; bounded
 324.466second operation retained without double counting overlapping work. Deadline
 fixedOctober25T05:30:32Z; software/model/study/original research states stay separate.
+
+Persistence: c0002550f950e1b5bf9895f8cc344f14bbc5f608 pushed; remote tree
+4c4ade6ffd6dca283ad4f89ff665e091f69b17cd matched, checkout clean. Retained all9new
+registry gzip archives/sidecars and exact marker; oversized active ledger unstaged.
+Compacted the maintained current-state section to remove superseded recovery-status
+ambiguity; historical details remain in this worklog and older state sections.
+Updated the existing ACTIVE five-hour automation exact prompt to record terminal
+failed experiments and reuse admitted views, preserving destination/notification
+preferences. No reset/new automation. Receipt verified against app TOML.
+Next source-policy ordering/scoped mapping remains explicit. No tests repeated for
+this prose/evidence save;1017code-suite evidence remains current.
