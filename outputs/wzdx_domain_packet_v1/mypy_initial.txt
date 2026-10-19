@@ -1,0 +1,11 @@
+src/saferev/source_views/packet.py:66: error: Argument 1 to "compact_sources" has incompatible type "dict[str, dict[str, Any]]"; expected "dict[str, object]"  [arg-type]
+src/saferev/source_views/packet.py:66: note: "dict" is invariant -- see https://mypy.readthedocs.io/en/stable/common_issues.html#variance
+src/saferev/source_views/packet.py:66: note: Consider using "Mapping" instead, which is covariant in the value type
+src/saferev/source_views/packet.py:68: error: Incompatible return value type (got "dict[str, dict[str, Any]]", expected "dict[str, object]")  [return-value]
+src/saferev/source_views/packet.py:68: note: "dict" is invariant -- see https://mypy.readthedocs.io/en/stable/common_issues.html#variance
+src/saferev/source_views/packet.py:68: note: Consider using "Mapping" instead, which is covariant in the value type
+src/saferev/source_views/packet.py:68: note: Perhaps you need a type annotation for "payload"? Suggestion: "dict[str, object]"
+src/saferev/source_views/packet.py:113: error: Argument 1 to "compact_sources" has incompatible type "dict[str, dict[str, Any]]"; expected "dict[str, object]"  [arg-type]
+src/saferev/source_views/packet.py:113: note: "dict" is invariant -- see https://mypy.readthedocs.io/en/stable/common_issues.html#variance
+src/saferev/source_views/packet.py:113: note: Consider using "Mapping" instead, which is covariant in the value type
+Found 3 errors in 1 file (checked 94 source files)

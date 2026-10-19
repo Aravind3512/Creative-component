@@ -754,8 +754,9 @@ response schema, preserve all decision/verdict options, keep source payload unch
 Raw retention remains provider/store responsibility before parsing; adapter rejects
 contract violations after parse and performs no repair/retry. Response-contract/code
 hash is explicit configuration. Core parser/worker bytes and admitted custody pins
-remain unchanged. Actual model qualification and new attempt allocation are pending
-explicit approval; mock transport/worker tests are software evidence only.
+remain unchanged. The explicitly approved four-call experiment stopped after one valid-JSON annotation
+proposed REPLACE for unchanged content. No verification/case 2 or study dispatch
+followed; mock transport/worker tests remain software evidence only.
 
 Approved short-response qualification appends week_response_contract to the existing
 attempt ledger; original budget/recovery/timeout contracts and attempt rows remain.
@@ -764,3 +765,19 @@ the four fixed case/stage slots, cumulative 11/93/104 and stop after failed call
 The frozen runner additionally checks validated first-case artifacts before case 2.
 This is a bounded operator protocol, not a new worker service or study qualification
 claim; original parser/native/worker and real-view custody bytes remain unchanged.
+
+## Versioned WZDx packet preparation — October 19
+
+source_views/packet.py composes verified saved feature admissions and pure domain
+mapping into a source-only draft plus versioned custody-bound envelope. No original
+parent reopen, model call or store enqueue. Payload excludes mechanical outcome
+labels/references; unknown ancestry/applicability and missing fields remain explicit.
+Changed scope/geometry correspondence blocks preparation. Oversized drafts retain
+evidence; annotation_payload rejects beyond 20,000 compact characters without trimming.
+Character fit is separate from unmeasured token/context fit and review-payload fit.
+
+PreparedDomainPacket is PREPARED_NOT_WORKER_ADMITTED. Its inner historical transport
+contains no legacy admission proof/receipt and cannot pass existing store admission.
+New domain worker admission remains an explicit next boundary. No pair eligibility,
+inference/execution authority or quota follows from preparation. verify_prepared_packet
+recomputes custody and payload instead of trusting a self-supplied digest.

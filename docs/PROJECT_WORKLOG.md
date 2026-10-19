@@ -5891,3 +5891,51 @@ preparation/checks and 82.89 seconds case time; calendar gaps are not active hou
 Next immediate authorized action: versioned domain packet/worker integration while
 model/study dispatch stays blocked. No new runtime proposal or resource request
 is inferred from this failure. Full week-one release is not achieved.
+
+### October 19 — Versioned development packet preparation
+
+Terminal model evidence checkpoint 2d61062a9b45ae3983d8fa5622586fcf421d6430 pushed
+and remote SHA matched. Continued independent software, no further inference.
+New source_views/packet.py composes saved selected-view admissions into a versioned
+draft/envelope binding custody, original/derived hashes, scoped inventories and
+mapping/producer code. Model payload carries source facts only, no mechanical
+change/preservation labels or reference answers. Source-clock order is OTHER with
+UNKNOWN ancestry, never a declared direct chain. Applicability stays UNKNOWN.
+
+Review found two concrete issues: full four-field authored payload exceeds the
+20,000-character cap (20,130), so retain oversized evidence and refuse dispatch
+preparation without truncation; changed geometry/scope correspondence needed an
+explicit block, now tested. Initial version/real preparation retained, then final
+verification repeated because source changed. No synthetic or repeated quota credit.
+
+Prepared is NOT_WORKER_ADMITTED, pair eligibility NOT_ESTABLISHED. Inner historical
+transport has no legacy proof/receipt and its store denial is tested. Scope completeness
+is not silently promoted to whole-message completeness. Character count does not
+establish context-token or review-payload fit. No execution or inference authority.
+Current real pair prepared with existing current admission/receipt checks: three prior
+and three current claims, missing event_status deferred, 18,319 compact annotation
+characters, final 62.1478seconds. Parent bind function was forbidden; zero parent
+reopens, registry writes, model calls or enqueues. Prior intermediate 58.7801second
+version retained with original implementation. No consumed inputs were rederived.
+
+Six new tests cover citations/unknowns, oversize, order, scope, tampering, byte round
+trip, custody rechecks/revocation and legacy rejection. Actual final focused31/0.90s,
+full1049/33.47s, whole Ruff and strict Mypy94files pass. Initial test expected ValueError
+but correctly received PermissionError from existing admission; corrected expectation,
+not guard. Initial dict-invariance typing errors fixed with explicit payload type.
+Graph coverage missing for newer paths; direct source checks used. No UI change.
+
+Next immediate step: domain-aware worker admission plus deterministic two-stage
+workflow consuming the verified prepared envelope, retaining old denial and replay
+deferrals. Runtime/study remain blocked; eight reservations, zero study unchanged.
+Original research targets, fixed deadline, 24-hour plan/20-hour cutoff unchanged;
+historical active total remains unknown.
+
+Existing five-hour heartbeat updated and exact prompt/destination/status verified;
+no cadence or notification change. It now resumes domain-aware worker admission,
+reuses saved packet artifacts and prohibits the stopped experiment. Registry exact
+snapshot is unchanged; no registry writes or further model reservations this unit.
+
+Staged maintained diff check passes excluding only the exact retained raw
+outputs/wzdx_domain_packet_v1/focused_initial.txt traceback (three original
+trailing-space diagnostics). Failed evidence bytes were preserved, not cleaned.

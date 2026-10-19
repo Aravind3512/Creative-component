@@ -13,10 +13,11 @@ continuation: ../STEP2_WORK_PROMPT.md. Fixed start2026-10-18T05:30:32Z; deadline
 2026-10-25T05:30:32Z (October25,00:30:32America/Chicago). Existing five-hour
 heartbeat stays ACTIVE in this chat. Never reset timestamps, counters or studies.
 
-Latest verified checkpoint **577471f57058c18d1734d3dede86bdf943a091ad**;
-remote SHA matched, tree **3c8041eef4d0e598a6d10ec8d8ee08f77c4e8aef**.
-It includes the verified real domain inspection and offline response-contract
-adapter/proposal. Detailed history/results remain in the canonical worklog.
+Latest verified checkpoint before this packet increment:
+**2d61062a9b45ae3983d8fa5622586fcf421d6430**, remote SHA matched;
+tree **5291be157b98d127abd8871d015c81f32ed256fb**. It retains the stopped
+short-response experiment and unchanged-content rejection. Detailed results remain
+in the canonical worklog.
 
 Software: authored CAP/GTFS/WZDx policy adapters and12-case protocol UI are verified.
 Scoped authored comparison remains separate from semantic accuracy. W3 now includes
@@ -40,7 +41,8 @@ match; vehicle impact/estimated accuracy equal, dates differ, event_status absen
 This is mechanical field inspection only. View numbering was selection order. The new receipt-bound comparison establishes
 an observation-order candidate, while complete ancestry remains unknown. Original
 selection-label draft is retained. Missing status must defer; schedules do not imply observed reopening.
-W3 packet/claim/ancestry/target integration remains incomplete.
+W3 now has versioned packet preparation; worker admission, ancestry/target integration
+and pair eligibility remain incomplete.
 
 Latest code checks:85focused/6.12s,1017full/28.71s, whole Ruff and strict Mypy90files
 pass. New admission tests cover reserved/identity/locator/index/code rejection before
@@ -106,11 +108,23 @@ Offline replay reproduces the identical-content rejection with no new inference.
 One controlled failure does not establish independent semantic accuracy. No scope,
 deadline, budget reset or W1–W7 waiver follows from this negative result.
 
-Independent next software action: versioned domain-bound packet/worker integration,
-retaining applicability/ancestry deferrals and protected-sibling/citation guards.
-Never project scoped claims through the legacy unscoped executor. Software partial;
-model gate failed; study not started; original research open. Full release remains
-the target, not achieved.
+Latest software increment: source_views/packet.py prepares a versioned custody-bound
+WZDx draft/envelope with unknown ancestry/applicability and missing status preserved.
+Explicitly rejects uncertain scope correspondence. Payload contains source/claim facts,
+not comparison labels. Oversized evidence is retained; dispatch preparation refuses
+beyond 20,000 compact characters. Actual real pair: 18,319 characters, three prior/
+current claims, absent event_status deferred; 62.1478s custody/receipt verification,
+no raw parent reopen, inference, registry write or worker enqueue. Character fit is
+not token/context fit (unmeasured). Prepared is NOT_WORKER_ADMITTED, no pair/quota
+eligibility or execution authority. Existing store still denies the inner transport.
+Six new tests; focused 31 / 0.90s, full 1049 / 33.47s, Ruff and strict Mypy (94 files)
+pass. Evidence outputs/wzdx_domain_packet_v1; initial failures/source kept.
+
+Independent next software action: domain-aware worker admission and deterministic
+two-stage workflow consuming the verified envelope, retaining legacy denial and
+unknown ancestry/applicability replay guards. No more live calls under the stopped
+protocol. Software partial; model qualification failed; study not started; original
+research open. Full release remains the target, not achieved.
 
 ## Active continuation and R2 — October 17
 
