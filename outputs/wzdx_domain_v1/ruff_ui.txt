@@ -1,0 +1,23 @@
+E501 Line too long (103 > 100)
+  --> tests/test_domain_inspection_ui.py:22:101
+   |
+20 |     monkeypatch.setattr(ui, "load_saved_comparison", load)
+21 |     app = AppTest.from_string(
+22 |         "from saferev.ui.domain_inspection import render_domain_inspection\nrender_domain_inspection()"
+   |                                                                                                     ^^^
+23 |     ).run()
+24 |     assert not app.exception and not calls and not app.dataframe
+   |
+
+E501 Line too long (103 > 100)
+  --> tests/test_domain_inspection_ui.py:46:101
+   |
+44 |     monkeypatch.setattr(ui, "load_saved_comparison", fail)
+45 |     app = AppTest.from_string(
+46 |         "from saferev.ui.domain_inspection import render_domain_inspection\nrender_domain_inspection()"
+   |                                                                                                     ^^^
+47 |     ).run()
+48 |     app.button(key="load_development_fields").click().run()
+   |
+
+Found 2 errors.

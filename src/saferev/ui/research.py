@@ -23,6 +23,7 @@ from saferev.chains import (
 )
 from saferev.schemas import NormalizedMessage, RevisionProposal
 from saferev.ui.change_inspection import render_change_inspection
+from saferev.ui.domain_inspection import render_domain_inspection
 from saferev.ui.protocol_inspection import render_protocol_inspection
 
 MAX_UPLOAD_BYTES = 2_000_000
@@ -404,6 +405,7 @@ def render_research(messages: Sequence[NormalizedMessage]) -> None:
             "Offline replay",
             "Baseline scorecard",
             "Source protocol chains",
+            "Development fields",
             "Scoped changes",
         ]
     )
@@ -424,4 +426,6 @@ def render_research(messages: Sequence[NormalizedMessage]) -> None:
     with tabs[4]:
         render_protocol_inspection()
     with tabs[5]:
+        render_domain_inspection()
+    with tabs[6]:
         render_change_inspection()

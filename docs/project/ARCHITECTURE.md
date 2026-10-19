@@ -733,3 +733,16 @@ GroupRegistry adds versioned PROJECTION events and conservative selected-only ex
 record_access and legacy aggregate denial are unchanged. Terminal events must bind
 an earlier unused authorization. Historical registry/source snapshots remain the
 reproduction boundary for old frozen code that does not recognize the new event kind.
+
+## WZDx four-predicate mapping — October19
+
+Saved AdmittedView -> current admission verification -> pinned capture receipt
+metadata -> DomainInput -> existing WZDx policy + exact scoped field mapping ->
+DomainComparison. No parent raw reopen, rederivation, model or replay. Claim sources
+use derived-byte SHA; original parent SHA retained separately. Assertion applicability
+is UNKNOWN; dates/accuracy are fact values. Policy sees selected derivations bound
+through audited custody, not new full-feed captures. Ancestry/intermediate coverage
+unknown; candidates earn no quota. Existing authored comparison remains unchanged.
+UI Development fields is lazy/on demand. Verified session results fingerprint saved
+inputs, ledger, receipt DBs, source files and schema; changes invalidate display.
+Errors do not echo untrusted source text. Default app load performs no real delivery.

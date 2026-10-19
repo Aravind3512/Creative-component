@@ -177,3 +177,5 @@ design: docs/REVISION_CHAIN_DESIGN.md. Real-source adapters/admission remain pen
 - Authored WZDx one-feature projection evidence: ../outputs/wzdx_feature_view_v1/ (NOT_ADMITTED).
 
 - Audited WZDx derivation evidence: ../outputs/wzdx_view_admission_v1/; AUTHORED_ONLY is synthetic.
+
+- Four-predicate mapping, authored examples and UI checks: ../outputs/wzdx_domain_v1/.

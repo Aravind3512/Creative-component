@@ -61,12 +61,28 @@ calendar gaps or overlapping durations as measured work.324.466second admission 
 is material; reuse saved views and measure verification cost before study freeze.
 Original50pairs/10development/10reserved/3sequences per source remain open.
 
-Next immediate action: source-clock/policy ordering of saved admitted views, then
-four-predicate scoped mapping (vehicle_impact,event_status,scheduled start/end) with
-identity/geometry/direction/date accuracy/citations and explicit deferrals. Avoid
-rederivation/reindexing of consumed inputs. Then packet/worker/UI integration.
+Latest implemented increment: source_views/domain.py maps4predicates to scoped
+claims with exact quotes, declared geometry/roads/direction, schedule accuracy and
+UNKNOWN assertion applicability. Missing/unknown values defer. Capture finish order
+comes from exact pinned receipts; existing WZDx policy assesses clocks/content.
+Selected derivations are NOT new full-feed captures; ancestry/intermediate versions
+remain UNKNOWN. Candidate change/preservation is not semantic correctness or quota.
+ResearchPacket/replay and authored comparison APIs remain unchanged.
+
+UI Development fields is on demand; verifies admitted views/receipts without parent
+reopen, fingerprints provenance/source/schema for session reuse, invalidates stale
+results and withholds untrusted error text. No automatic real-data load or model calls.
+Actual23focused/4.38s including Streamlit;1033full/30.06s; whole Ruff and strict
+Mypy92files pass. Eight saved authored development reports (not frozen study cases):
+outputs/wzdx_domain_v1/. Historical failed lint/type logs retained, fixed before final
+checks. Initial SourceField type issue resolved by explicit typed fields.
+
+Next: checkpoint this tested increment, then one actual UI inspection of the two
+saved admitted views; retain comparison/order/citations/timing without rederivation.
+Then versioned domain-bound packet/worker integration. Do not project scoped claims
+through the legacy unscoped executor; UNKNOWN applicability remains a replay blocker.
 Software partial; model gate failed; study not started; original research open.
-Full week-one release remains the target, not an achieved result.
+Full week-one release remains the target, not achieved.
 
 ## Active continuation and R2 — October 17
 

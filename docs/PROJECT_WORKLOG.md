@@ -5716,3 +5716,40 @@ failed experiments and reuse admitted views, preserving destination/notification
 preferences. No reset/new automation. Receipt verified against app TOML.
 Next source-policy ordering/scoped mapping remains explicit. No tests repeated for
 this prose/evidence save;1017code-suite evidence remains current.
+
+### October19 — Scoped four-field mapping and inspection UI verified
+
+New source_views/domain.py maps declared vehicle impact/status and scheduled start/
+end to ScopedClaim with exact quotations, geometry token, declared roads/direction,
+accuracy and explicit UNKNOWN applicability. Dates are values, not guessed validity.
+Missing/unsupported/unknown status/impact defer; cancellation never implies reopening
+or inactive claims. Source identities bind derived bytes, retaining original parent
+SHA separately. Full selected evidence remains in the normalized document.
+
+Capture observation order derives from pinned original receipt finish metadata;
+existing WZDx policy assesses source-clock/content candidates. Selected derivation
+policy context is custody-bound through admission, not a new full-feed capture.
+Scope/namespace changes, missing/tied capture order, clock conflict/regression and
+missing fields defer; older/intermediate coverage unknown. No quota/semantic verdict.
+Authored comparison API stays authored-only; packet/replay remain unchanged.
+
+Added lazy UI Development fields: explicit click verifies current admission/receipts,
+no parent reopen. Session cache fingerprints registry, inputs, receipt DB, sources
+and schema; changes invalidate before redisplay. Error type only prevents source
+text echo. Existing tabs/commands remain. Eight authored development reports saved,
+not frozen study fixtures. Ownership/architecture/map updated.
+
+Review addressed5concrete risks: schedule-as-validity inference (UNKNOWN), source
+order from filenames (pinned capture metadata+policy), malformed/unknown scope
+(explicit deferral), stale UI reuse (byte fingerprints), untrusted error echo (type
+only). Tests cover quoted bindings, accuracy, equivalent UTC, missing status, scope/
+namespace drift, tied/regressed/missing clocks, cancellation, tamper, receipt changes
+and lazy UI/invalidation. Actual23focused/4.38s including Streamlit; full1033/30.06s;
+Ruff and strict Mypy92files pass. Initial typed SourceField and test lint issues
+fixed; failed logs retained, *_complete logs are current. No code changes after final
+checks. No new real reads/model calls in this increment's tests.
+
+Next: checkpoint then one real saved-view UI inspection with retained outcomes and
+timing. Reuse admitted inputs, do not rederive or repeat consumed captures. Then
+versioned packet/worker integration with guarded scoped replay; applicability and
+model qualification still block execution/study. Seven attempts/zero study remain.
