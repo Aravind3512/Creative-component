@@ -1,0 +1,48 @@
+from pathlib import Path
+from datetime import datetime,UTC
+import sqlite3,json,hashlib,time
+from saferev.group_registry import GroupRegistry,Access
+from saferev.metadata_index import load_registered_index
+from saferev.registry_snapshot import create_registry_snapshot
+from saferev.mechanical_groups import token
+from saferev.research_contract import digest
+from saferev.source_views.wzdx import WzdxViewBinding,transformation_sha256
+from saferev.source_views.admission import ViewProof,admit_wzdx_view,verify_admitted_view,admission_sha256
+out=Path('outputs/wzdx_real_views_v1');assert not out.exists();out.mkdir()
+registry=GroupRegistry(Path('data/collection_registry_v1/events.jsonl'))
+index=Path('outputs/membership_runs/seq3-intake-v7-sealed-v2/metadata_index.jsonl');indexsha='afab41148f6d57f003d4d96feba1ebacad00962a0052911f76cb207fdd4b4bef'
+ids=json.loads(Path('outputs/integrated_delivery_v1/development_admission.json').read_text())['proof']['record_ids']
+plan={'version':'bounded-retained-feature-admission-v1','record_ids':ids,'selection':'Reuse the two record IDs fixed before prior pipeline development; no semantic/performance selection','index_path':str(index),'index_sha256':indexsha,'max_selected_views':2,'max_model_calls':0,'no_new_collection':True,'admission_sha256':admission_sha256(),'transformation_sha256':transformation_sha256(),'started_at':datetime.now(UTC).isoformat()}
+(out/'plan.json').write_text(json.dumps(plan,indent=2)+'\n')
+start=time.monotonic()
+try:
+ nodes=load_registered_index(index,expected_sha256=indexsha,registry=registry,actor='research-view-projector-v1',session='bounded-two-retained-views-v1')
+finally:create_registry_snapshot(registry.path)
+byid={n.version.record_id:n.version for n in nodes}
+results=[]
+for number,rid in enumerate(ids,1):
+ try:
+  r=byid[rid];rawbase,_,fragment=r.raw_path.partition('#');store=Path(rawbase).resolve().parent.parent
+  hashes={str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in [store/'captures.sqlite',store/'config.json']}
+  try:
+   registry.record_access(Access(record_ids=[rid],material_paths_hashes=hashes,kind='STRUCTURAL',purpose='Bind retained capture receipt metadata for selected-feature derivation; no source body delivery',allowed_split='STRUCTURAL_ONLY',decision='ALLOWED'),actor='research-view-projector-v1',role='receipt-metadata',session='bounded-two-retained-views-v1')
+  finally:create_registry_snapshot(registry.path)
+  configsha=hashes[str(store/'config.json')]
+  with sqlite3.connect((store/'captures.sqlite').as_uri()+'?mode=ro',uri=True) as db:
+   db.row_factory=sqlite3.Row
+   rows=[dict(row) for row in db.execute('SELECT * FROM attempts WHERE family=? AND stream=? AND sha256=?',('WZDX',r.fields.stream,r.fields.raw_sha256))]
+  candidates=[row for row in rows if token('fresh-capture-record',configsha,row['id'],fragment)==rid]
+  if len(candidates)!=1:raise ValueError('Unique original capture-derived record receipt not established')
+  row=candidates[0];identity=r.fields.source_identity
+  if identity is None or len(identity)!=4:raise ValueError('Bound four-part WZDx source identity missing')
+  binding=WzdxViewBinding(parent_sha256=r.fields.raw_sha256,feature_index=int(fragment.rsplit('/',1)[1]),feature_sha256=identity[-1],event_id=identity[2],data_source_id=identity[1],publisher=r.fields.publisher,source_organization=identity[0])
+  proof=ViewProof(registry_path=str(registry.path),registry_sha256=hashlib.sha256(registry.path.read_bytes()).hexdigest(),index_path=str(index),index_sha256=indexsha,record_id=rid,capture_store=str(store),capture_id=row['id'],config_sha256=configsha,capture_receipt_sha256=digest(row),binding=binding,transformation_sha256=plan['transformation_sha256'],admission_sha256=plan['admission_sha256'])
+  (out/f'view_{number}_proof.json').write_text(proof.model_dump_json(indent=2)+'\n')
+  admitted=admit_wzdx_view(proof);verified=verify_admitted_view(admitted)
+  (out/f'view_{number}_admitted.json').write_text(admitted.model_dump_json(indent=2)+'\n')
+  results.append({'record_id':rid,'status':'ADMITTED_FEATURE_VIEW','derived_bytes':len(verified.data),'derived_sha256':verified.derived_sha256,'authorization_event_id':admitted.authorization_event_id,'delivery_event_id':admitted.delivery_event_id})
+ except Exception as error:
+  results.append({'record_id':rid,'status':'FAILED_NO_DELIVERY','error_type':type(error).__name__,'reason':str(error)})
+ (out/'results.json').write_text(json.dumps(results,indent=2)+'\n');print(json.dumps(results[-1]),flush=True)
+summary={'results':results,'elapsed_seconds':time.monotonic()-start,'ended_at':datetime.now(UTC).isoformat(),'model_calls':0,'new_collection':False,'eligible_research_pair':'NOT_ESTABLISHED','semantic_accuracy':'NOT_ESTABLISHED'}
+(out/'summary.json').write_text(json.dumps(summary,indent=2)+'\n');print(json.dumps({'elapsed_seconds':summary['elapsed_seconds'],'successful_views':sum(r['status']=='ADMITTED_FEATURE_VIEW' for r in results)}),flush=True)

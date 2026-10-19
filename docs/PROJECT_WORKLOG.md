@@ -5665,3 +5665,43 @@ changes the derivation boundary; do not retry old v1 aggregate delivery. Retain
 failures, no pair/quota/semantic correctness inference from a safe feature view.
 Then bounded four-predicate mapping and prior/current correspondence. Runtime remains
 failed/stopped at7attempts; no study/call-budget reset. Active prior total unknown.
+
+### October19 — Two retained development feature views admitted
+
+Tested code checkpoint1da73c03c4aea00363fd164e4d0c3722bff50fb1 pushed; remote tree
+54a1e3792e02cb1448619d2d1a82213914c19543 matched. Fixed additive plan reuses exactly
+the two record IDs selected before prior pipeline development. Pinned current full
+index afab4114...4bef, exact original capture-derived receipt IDs/config/row hashes,
+parent/feature/context and tested code. No new collection or model calls.
+
+New audited API authorized bounded internal derivation and returned two selected
+feature views1557/1552bytes; both were reverified against current membership/audits.
+Full operation measured324.466seconds including full index/registry scans, snapshots
+and verification. This is a material performance cost for the study/reuse forecast;
+retain views, do not repeat consumed derivations or unnecessarily reindex.
+
+Original189441245byte registry prefix exactly matches prior35307d7a...ed6e3hash.
+New suffix consists only of STRUCTURAL ACCESS and selected-only PROJECTION events.
+No source/version/link/assignment/context mutation and no protected sibling delivery.
+Selected views only were semantically inspected after admission. Full proofs/views/
+audit suffix/preservation/hash manifest/driver text/output retained at
+outputs/wzdx_real_views_v1/. Every registry write was exactly snapshotted; retain
+all new content-addressed archives/sidecars, never stage active events.jsonl.
+
+Grounded scope check: same selected event/origin/geometry/direction/road names; equal
+vehicle impact and estimated accuracy, different schedule strings, event_status
+absent. This is raw field comparison only, no independent accuracy or eligible-pair
+claim. Review caught selection-order labels being mistaken for prior/next: renamed
+to view_1/view_2, retained initial draft, marked chronology unestablished. Do not
+infer status/reopening from estimates. W3 feature delivery progresses but packet/
+claim/target integration remains incomplete. No original quota or reference gate met
+by this operation. Required code checks reused1017passed; no code changed during data
+operation and no unchanged tests repeated for evidence/prose saves.
+
+Next immediate action: source-clock/policy ordering of admitted views, four-predicate
+claim mapping with geometry/time/citation bindings and explicit missing-field/scope
+deferrals. Then packet/worker/UI integration. Runtime remains FAILED_STOPPED with
+7cumulative attempts,0study; neither failed experiment may resume automatically.
+Time remains planned24active hours with unknown historical consumption; bounded
+324.466second operation retained without double counting overlapping work. Deadline
+fixedOctober25T05:30:32Z; software/model/study/original research states stay separate.

@@ -1,0 +1,47 @@
+{
+  "status": "PRE_MAPPING_FIELD_CHECK_NOT_SEMANTIC_ASSESSMENT",
+  "same_event": true,
+  "same_origin": true,
+  "geometry_equal": true,
+  "direction_equal": true,
+  "road_names_equal": true,
+  "domain": {
+    "vehicle_impact": {
+      "prior": "all-lanes-open",
+      "next": "all-lanes-open",
+      "status": "RAW_EQUAL"
+    },
+    "event_status": {
+      "prior": null,
+      "next": null,
+      "status": "ABSENT_DEFER"
+    },
+    "start_date": {
+      "prior": "2026-10-19T13:00:00Z",
+      "next": "2026-10-14T13:00:00Z",
+      "status": "RAW_DIFFERENT"
+    },
+    "end_date": {
+      "prior": "2026-10-22T23:00:00Z",
+      "next": "2026-10-16T23:00:00Z",
+      "status": "RAW_DIFFERENT"
+    },
+    "start_date_accuracy": {
+      "prior": "estimated",
+      "next": "estimated",
+      "status": "RAW_EQUAL"
+    },
+    "end_date_accuracy": {
+      "prior": "estimated",
+      "next": "estimated",
+      "status": "RAW_EQUAL"
+    }
+  },
+  "execution_authorized": false,
+  "eligible_research_pair": "NOT_ESTABLISHED",
+  "notes": [
+    "Missing event_status must defer, never infer from schedule",
+    "Estimated schedule endpoints do not establish observed reopening",
+    "Comparison uses only admitted selected-feature views; no protected sibling inspection"
+  ]
+}

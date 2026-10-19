@@ -119,11 +119,30 @@ outputs/wzdx_view_admission_v1/AUTHORED_ONLY; no real quota credit. All11new tes
 cover reserved/identity/locator/index/code denials before body open, failed/interrupt
 receipts, output tamper, later membership change and unchanged legacy denial.
 
-Next: checkpoint tested boundary, then deterministic bounded development admission
-using the two previously selected retained WZDx record IDs (new API; never retry the
-unchanged v1 denial). Bind original capture receipts and current complete index.
-Retain derived-only outputs and explicit failures. Then four-predicate scoped mapping
-and correspondence; a derived feature view alone is not an eligible research pair.
+Real retained-data milestone: both previously selected WZDx development features
+now admitted/reverified through the NEW audited projector boundary. Derived views
+1557/1552bytes; elapsed324.466seconds for two including full integrity scans, exact
+snapshots and independent view verification. No new source collection or model calls.
+Evidence: outputs/wzdx_real_views_v1/. Original189441245byte registry prefix is
+unchanged. New suffix contains only STRUCTURAL ACCESS and selected-only PROJECTION
+events; no version/link/assignment/context changes or protected sibling delivery.
+Code checkpoint1da73c03c4aea00363fd164e4d0c3722bff50fb1 pushed; remote tree
+54a1e3792e02cb1448619d2d1a82213914c19543 matched.
+
+W3 is partial: safely admitted feature views exist; domain-bound ResearchPacket/
+ancestry/target integration is unfinished. The views share event/origin/geometry/
+direction/road names, have equal vehicle impact and estimated date accuracy; dates
+differ and event_status is absent. This is selected-field inspection, not claims,
+semantic accuracy or pair eligibility. View numbering is selection order only; no
+prior/next chain has been established. Initial preflight mislabeled selection order
+prior/next; corrected labels with original draft retained and explicit limitation.
+
+Next immediate action: source-clock/policy-bound ordering and domain mapping for
+vehicle_impact/event_status/scheduled start/end; missing status and unsupported
+correspondence must defer. Keep geometry/direction/date accuracy/citations bound.
+Avoid rederivation/reindexing of consumed inputs; reuse saved admitted views and
+verify current membership when delivered. Full registry scans are materially slow;
+measure reuse cost before freezing study runtime. Do not inflate eligible quotas.
 
 Model gate remains failed after7/104attempts; case2 never dispatched. Further local
 qualification needs a new approved protocol. The180second experiment demonstrates
