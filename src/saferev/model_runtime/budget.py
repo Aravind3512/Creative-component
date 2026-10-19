@@ -108,7 +108,8 @@ class AttemptBudget:
 
     @staticmethod
     def _recovery(
-        db: sqlite3.Connection, table: Literal["week_recovery", "week_timeout"] = "week_recovery"
+        db: sqlite3.Connection,
+        table: Literal["week_recovery", "week_timeout", "week_response_contract"] = "week_recovery",
     ) -> dict[str, object] | None:
         exists = db.execute(
             "SELECT 1 FROM sqlite_master WHERE type='table' AND name=?", (table,)
@@ -236,6 +237,73 @@ class AttemptBudget:
                 "INSERT INTO week_timeout VALUES (1,?,?)", (canonical(manifest).decode(), _now())
             )
 
+    def approve_response_contract(
+        self, cases: list[str], configuration: dict[str, object], approval_sha256: str
+    ) -> None:
+        """Append the approved four-call schema experiment after seven reservations.
+
+        Only the response wrapper and budget guard may differ from the stopped
+        timeout experiment. This operator action requires external user approval.
+        """
+        from saferev.model_runtime import response_contract
+
+        added = {
+            "response_contract": "native-short-explanations-v1",
+            "response_contract_sha256": hashlib.sha256(
+                Path(response_contract.__file__).read_bytes()
+            ).hexdigest(),
+            "reason_character_cap": 80,
+            "claim_count_cap": 4,
+            "identifier_character_cap": 160,
+        }
+        if len(approval_sha256) != 64 or any(
+            ch not in "0123456789abcdef" for ch in approval_sha256
+        ):
+            raise ValueError("Approval SHA256 required")
+        if any(configuration.get(k) != v for k, v in added.items()):
+            raise ValueError("Approved short-response contract configuration required")
+        manifest = {
+            "version": "week-one-approved-response-contract-v1",
+            "cases": cases,
+            "configuration": configuration,
+            "approval_sha256": approval_sha256,
+            "limits": {"qualification": 11, "study": 93},
+            "total": 104,
+        }
+        with self._db() as db:
+            db.execute("BEGIN IMMEDIATE")
+            previous = self._recovery(db, "week_response_contract")
+            if previous is not None:
+                if previous != manifest:
+                    raise ValueError("Frozen response-contract amendment differs")
+                return
+            old = self._recovery(db, "week_timeout")
+            if old is None or old["cases"] != cases:
+                raise ValueError("Response experiment must reuse exact timeout case order")
+            old_configuration = old["configuration"]
+            if not isinstance(old_configuration, dict) or {
+                k: v for k, v in configuration.items() if k not in {*added, "budget_gateway_sha256"}
+            } != {k: v for k, v in old_configuration.items() if k != "budget_gateway_sha256"}:
+                raise ValueError("Only approved response contract and budget guard may change")
+            counts = dict(db.execute("SELECT phase,count(*) FROM week_attempt GROUP BY phase"))
+            if (
+                counts != {"qualification": 7}
+                or db.execute("SELECT 1 FROM week_phase WHERE phase='study'").fetchone()
+            ):
+                raise ValueError("Response amendment requires seven prior attempts and no study")
+            if db.execute(
+                "SELECT 1 FROM week_attempt WHERE server_complete=0 OR finished_at IS NULL"
+            ).fetchone():
+                raise RuntimeError("Unresolved inference; amendment cannot clear it")
+            db.execute(
+                "CREATE TABLE week_response_contract (id INTEGER PRIMARY KEY CHECK(id=1), "
+                "manifest TEXT NOT NULL, approved_at TEXT NOT NULL)"
+            )
+            db.execute(
+                "INSERT INTO week_response_contract VALUES (1,?,?)",
+                (canonical(manifest).decode(), _now()),
+            )
+
     def register_phase(
         self, phase: Phase, cases: list[str], configuration: dict[str, object]
     ) -> None:
@@ -275,7 +343,8 @@ class AttemptBudget:
             db.execute("BEGIN IMMEDIATE")
             row = db.execute("SELECT manifest FROM week_phase WHERE phase=?", (phase,)).fetchone()
             timeout_experiment = self._recovery(db, "week_timeout")
-            recovery = timeout_experiment or self._recovery(db)
+            response_experiment = self._recovery(db, "week_response_contract")
+            recovery = response_experiment or timeout_experiment or self._recovery(db)
             manifest = (
                 recovery
                 if recovery is not None and phase == "qualification"
@@ -293,10 +362,35 @@ class AttemptBudget:
             limits = LIMITS if recovery is None else {"qualification": 9, "study": 95}
             if timeout_experiment is not None:
                 limits = {"qualification": 10, "study": 94}
+            if response_experiment is not None:
+                limits = {"qualification": 11, "study": 93}
             if counts.get(phase, 0) >= limits[phase] or sum(counts.values()) >= 104:
                 raise RuntimeError("Cumulative model attempt limit exhausted")
-            if timeout_experiment is not None and phase == "qualification":
-                experiment_sha = digest(timeout_experiment)
+            if response_experiment is not None and phase == "qualification":
+                # Four fixed slots, in order. A failed call stops this experiment.
+                experiment_sha = digest(response_experiment)
+                prior = [
+                    r
+                    for r in db.execute("SELECT * FROM week_attempt ORDER BY rowid")
+                    if isinstance(value := parse_json(r["request"]), dict)
+                    and value.get("experiment_sha256") == experiment_sha
+                ]
+                if any(
+                    not isinstance(result := parse_json(r["result"]), dict)
+                    or result.get("error") is not None
+                    for r in prior
+                ):
+                    raise RuntimeError("Response experiment stopped after failed call")
+                fixed_cases = response_experiment["cases"]
+                if not isinstance(fixed_cases, list):
+                    raise ValueError("Invalid response experiment cases")
+                slots = [(c, s) for c in fixed_cases for s in ("compact-propose", "compact-review")]
+                if len(prior) >= len(slots) or (case_sha, stage) != slots[len(prior)]:
+                    raise ValueError(
+                        "Response experiment requires fixed case/stage order; no resampling"
+                    )
+            if (response_experiment or timeout_experiment) is not None and phase == "qualification":
+                experiment_sha = digest(response_experiment or timeout_experiment)
                 request = {
                     "experiment_sha256": experiment_sha,
                     "packet_sha256": case_sha,

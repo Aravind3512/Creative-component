@@ -94,12 +94,17 @@ and admitted custody pins unchanged.22 focused / 1.78s, 1039 full / 28.68s, Ruff
 Mypy93files pass. Mock/deterministic evidence only; no live decoder qualification.
 Evidence: outputs/native_response_contract_v1/. Seven actual attempts,0study unchanged.
 
-Concrete new protocol for user decision:
-WEEK_ONE_RESPONSE_CONTRACT_PROPOSAL_2026-10-19.md. PROPOSED, not authorized: same2fixed
-packets, at most4calls,11qualification/93study/104total preserving7old reservations,
-same4096/256/180 limits, stop on first failure. Decision requested through the existing chat; approval is pending. Requires tested
-additive ledger amendment after approval/final config pin before any dispatch. Do not use current
-unused capacity or resume failed protocols.
+User APPROVED the four-call schema experiment by direct reply October 19:
+WEEK_ONE_RESPONSE_CONTRACT_PROPOSAL_2026-10-19.md. Same two fixed packets,
+80-character explanations, unchanged 4096/256/180 runtime, cumulative caps
+11 qualification / 93 study / 104 total preserving all seven previous reservations.
+No further retries/extensions after a failed case. Additive immutable ledger
+amendment implemented; four deterministic control tests pass. Full 1043 tests /
+30.59s, Ruff and strict Mypy (93 files) pass. Exact runner/configuration and original
+SQLite backup frozen in outputs/week_one_response_contract_v1. Seven consumed,
+zero study; no new model dispatch yet. Next: checkpoint, apply the amendment once,
+then run fixed cases serially, stopping at the first failure. Temporary local server
+has exact installed digest and idle backend; no permanent service or download.
 
 Independent next software action: versioned domain-bound packet/worker integration,
 retaining applicability/ancestry deferrals and protected-sibling/citation guards.

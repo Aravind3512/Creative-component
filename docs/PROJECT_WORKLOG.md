@@ -5826,3 +5826,35 @@ packet/worker integration; study/runtime gate remains blocked pending a new deci
 Existing heartbeat update succeeded; exact saved prompt, ACTIVE status, five-hour
 cadence and current-chat destination verified against app configuration. Notification
 preference remains absent/unchanged. No duplicate automation or inference created.
+
+### October 19 — Approved short-response experiment preparation
+
+Direct user reply: “Approve four-call schema experiment.” The exact prior proposal
+is preserved; approval artifact binds its bytes. This authorizes at most four new
+calls, same packets/order, 80-character response explanations and cumulative 11/93/104
+limits. Prior seven reservations and both failed protocols remain intact. No deadline,
+active-hour estimate, study gate or acceptance waiver changed. Historical active
+total remains unknown.
+
+Added immutable week_response_contract amendment in model_runtime/budget.py; only
+approved wrapper fields/budget hash may differ from frozen timeout configuration.
+Requires seven prior completed reservations, no study; repeated identical approval
+is idempotent. New experiment identity prevents silent historical repeat; fixed
+case/stage order and first call failure block further slots. Existing runner also
+requires a genuinely validated first-case job before second case. Four deterministic
+control tests verify original tables/rows, order, duplicate/substitution rejection,
+failure stop, configuration and unresolved-backend rejection. No new ledger write
+or model call occurred during preparation.
+
+Focused 23 tests / 3.10s; full 1043 / 30.59s, Ruff no-cache, strict Mypy (93 files),
+diff checks pass. Initial line-length diagnostics fixed; shared parser/native/worker
+bytes unchanged. Codebase Memory coverage is missing for these newer modules;
+direct source checks of budget/gateway/store/worker used. A read-only initial SQLite
+query used the wrong historical job-table name; corrected to research_job, no write.
+
+Freeze/evidence: outputs/week_one_response_contract_v1 contains actual approval,
+original SQLite backup/table inventory, same packets, exact config/runner hashes,
+checks and installed model inventory. Temporary owned foreground server, pinned
+qwen3:4b digest, empty loaded-model list; no warmup/download/inference yet. Next
+immediate step: checkpoint before immutable amendment and first case dispatch,
+then stop on first failed case or complete both valid stages for both fixed cases.

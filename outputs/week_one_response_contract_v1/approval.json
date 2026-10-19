@@ -1,0 +1,13 @@
+{
+  "recorded_at": "2026-10-19T21:09:56.349177+00:00",
+  "authority": "DIRECT_USER_REPLY_IN_EXISTING_CHAT",
+  "answer": "Approve four-call schema experiment",
+  "proposal_sha256": "131b72c2de632d64635d049f865cd8f8c4c6f2b4966ecc91e7302ba745ed097b",
+  "limits": {
+    "qualification": 11,
+    "study": 93,
+    "total": 104
+  },
+  "maximum_new_calls": 4,
+  "stop_on_first_failed_case": true
+}

@@ -756,3 +756,11 @@ contract violations after parse and performs no repair/retry. Response-contract/
 hash is explicit configuration. Core parser/worker bytes and admitted custody pins
 remain unchanged. Actual model qualification and new attempt allocation are pending
 explicit approval; mock transport/worker tests are software evidence only.
+
+Approved short-response qualification appends week_response_contract to the existing
+attempt ledger; original budget/recovery/timeout contracts and attempt rows remain.
+Only the response-contract wrapper and guard hash may change. Reservations enforce
+the four fixed case/stage slots, cumulative 11/93/104 and stop after failed calls.
+The frozen runner additionally checks validated first-case artifacts before case 2.
+This is a bounded operator protocol, not a new worker service or study qualification
+claim; original parser/native/worker and real-view custody bytes remain unchanged.
