@@ -720,3 +720,16 @@ retains omitted context; this policy does not assert complete source meaning.
 Pin projector/parser/canonical implementation bytes and derived bytes. Verification
 recomputes exact projection after revalidating unchecked model copies. No new real
 access authority: the existing aggregate-denial behavior remains unchanged.
+
+## Audited selected-feature admission — October19
+
+source_views/admission: pinned complete index+registry -> current development
+component/readiness -> PROJECTION/AUTHORIZED -> receipt metadata check -> locked
+capture binding -> pure projector -> PROJECTION/DELIVERED or FAILED -> derived-only
+AdmittedView. Pins include exact capture receipt and admission implementation.
+Verification checks current component and exact audit/view hashes without reopening
+parent. ResearchPacket v1 remains unchanged; this API cannot grant replay.
+GroupRegistry adds versioned PROJECTION events and conservative selected-only exposure;
+record_access and legacy aggregate denial are unchanged. Terminal events must bind
+an earlier unused authorization. Historical registry/source snapshots remain the
+reproduction boundary for old frozen code that does not recognize the new event kind.

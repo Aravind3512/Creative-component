@@ -1,0 +1,49 @@
+{
+  "version": "admitted-feature-view-v1",
+  "proof": {
+    "version": "development-feature-proof-v1",
+    "registry_path": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/wzdx_view_admission_v1/AUTHORED_ONLY/registry/events.jsonl",
+    "registry_sha256": "b7bdd5273c4a3ffd7855b66a6eca7d7f15f70f30e135dee5356039b50ba840c9",
+    "index_path": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/wzdx_view_admission_v1/AUTHORED_ONLY/index.jsonl",
+    "index_sha256": "7f29fd3e32d560724ed9bacf27aea0383cfbccd1c94bfaa0e4d7f52f9d5fad2c",
+    "record_id": "record-0",
+    "capture_store": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/wzdx_view_admission_v1/AUTHORED_ONLY/capture",
+    "capture_id": "5ddf17ef413d4c71b81a38e927b06bfe",
+    "config_sha256": "f0ff9f4a195ce2d7db555abd5632e5ea87f5ebf2bc03495bd07da5dd972ec607",
+    "capture_receipt_sha256": "ac2c4e7b9bbbfac0ea1dfae5ef7d5e53d14b8b6135472ef032d7911a858f558c",
+    "binding": {
+      "parent_sha256": "729ad0060151ed63cf0c7d01eceabc2a1064a5283a67ae8cc552f1b09834c020",
+      "feature_index": 0,
+      "feature_sha256": "1da94081f22e47091fbfc32c656407496b99d2c6af09541915385eb356bd39f7",
+      "event_id": "event-2",
+      "data_source_id": "source",
+      "publisher": "fixture publisher",
+      "source_organization": "fixture organization"
+    },
+    "transformation_sha256": "45ebd205c941e484374cc99294095f56e244fbcfc05b3b49cea5ead9cca74703",
+    "admission_sha256": "1af49c52cac4df245ac4dc157e1022d54d1381801491575bc23a7a891628d181"
+  },
+  "view": {
+    "version": "wzdx-feature-view-v1",
+    "binding": {
+      "parent_sha256": "729ad0060151ed63cf0c7d01eceabc2a1064a5283a67ae8cc552f1b09834c020",
+      "feature_index": 0,
+      "feature_sha256": "1da94081f22e47091fbfc32c656407496b99d2c6af09541915385eb356bd39f7",
+      "event_id": "event-2",
+      "data_source_id": "source",
+      "publisher": "fixture publisher",
+      "source_organization": "fixture organization"
+    },
+    "context_policy": "publisher-version-clock-selected-origin-v1",
+    "transformation_sha256": "45ebd205c941e484374cc99294095f56e244fbcfc05b3b49cea5ead9cca74703",
+    "derived_sha256": "d6ae42fe5f435bedd68c1306df2870c146e4e9c02da4b18efee0f12fe9d4a747",
+    "data": "{\"features\":[{\"geometry\":{\"coordinates\":[[0,0],[1,1]],\"type\":\"MultiPoint\"},\"id\":\"event-2\",\"properties\":{\"beginning_accuracy\":\"estimated\",\"core_details\":{\"data_source_id\":\"source\",\"description\":\"fixture\",\"direction\":\"eastbound\",\"event_type\":\"work-zone\",\"relationship\":{\"parents\":[\"related-not-predecessor\"]},\"road_names\":[\"road\"],\"update_date\":\"2026-10-13T00:00:00Z\"},\"end_date\":\"2026-10-15T00:00:00Z\",\"end_date_accuracy\":\"estimated\",\"ending_accuracy\":\"estimated\",\"lanes\":[{\"order\":1,\"status\":\"closed\",\"type\":\"general\"}],\"location_method\":\"unknown\",\"start_date\":\"2026-10-14T00:00:00Z\",\"start_date_accuracy\":\"estimated\",\"vehicle_impact\":\"some-lanes-closed\"},\"type\":\"Feature\"}],\"road_event_feed_info\":{\"data_sources\":[{\"data_source_id\":\"source\",\"organization_name\":\"fixture organization\"}],\"publisher\":\"fixture publisher\",\"update_date\":\"2026-10-13T03:00:00Z\",\"version\":\"4.0\"},\"type\":\"FeatureCollection\"}",
+    "disclosed_features": 1,
+    "admission_status": "NOT_ADMITTED",
+    "execution_authorized": false
+  },
+  "authorization_event_id": "cfbddeb6-9298-4076-901f-e609dc9c30b9",
+  "delivery_event_id": "29697c02-216a-43d2-9e55-aa7f43cc2591",
+  "admission_status": "REGISTERED_DEVELOPMENT_FEATURE",
+  "execution_authorized": false
+}

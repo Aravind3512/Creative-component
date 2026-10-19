@@ -104,13 +104,26 @@ Authored input/output/receipt round-trip exactly in outputs/wzdx_feature_view_v1
 Actual13focused/0.13s,1006full/29.81s, whole Ruff and strict Mypy89files pass.
 No real capture was opened or quota claimed. W3 real admission remains incomplete.
 
-Next immediate software action: design/implement the distinct audited trusted-
-projector admission path. Screen selected development membership and parent receipt/
-index/hash/original locator/context readiness before projection; log exact derivation
-and deliver only validated derived bytes. Preserve old v1 aggregate-denial behavior.
-Test protected sibling attempts, tamper, stale membership/receipts and missing context
-before opening retained real material. Do not relabel semantic delivery STRUCTURAL.
-Then implement four-predicate scoped mapping and correspondence.
+Audited derivation boundary implemented/tested in source_views/admission.py.
+ViewProof pins registry/index, selected registered feature/original locator, capture
+configuration/receipt, projector and admission code. PROJECTION events distinguish
+AUTHORIZED/DELIVERED/FAILED. Only selected record is marked exposed; reserved siblings
+stay sealed. Legacy aggregate semantic denial is unchanged; ResearchPacket v1 and
+replay are unchanged. Derived AdmittedView verifies against current membership and
+exact ledger/output bindings. Failures/interruption retain exception type; no raw
+sibling fields enter audit. Old source snapshot retained for historical reproduction.
+
+Actual85focused/6.12s,1017full/28.71s; whole Ruff and strict Mypy90files pass.
+Retained synthetic capture/index/registry/proof/view round-trip in
+outputs/wzdx_view_admission_v1/AUTHORED_ONLY; no real quota credit. All11new tests
+cover reserved/identity/locator/index/code denials before body open, failed/interrupt
+receipts, output tamper, later membership change and unchanged legacy denial.
+
+Next: checkpoint tested boundary, then deterministic bounded development admission
+using the two previously selected retained WZDx record IDs (new API; never retry the
+unchanged v1 denial). Bind original capture receipts and current complete index.
+Retain derived-only outputs and explicit failures. Then four-predicate scoped mapping
+and correspondence; a derived feature view alone is not an eligible research pair.
 
 Model gate remains failed after7/104attempts; case2 never dispatched. Further local
 qualification needs a new approved protocol. The180second experiment demonstrates

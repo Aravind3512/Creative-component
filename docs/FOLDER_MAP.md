@@ -175,3 +175,5 @@ design: docs/REVISION_CHAIN_DESIGN.md. Real-source adapters/admission remain pen
 
 - Approved180second runtime experiment and evidence: project/WEEK_ONE_TIMEOUT_DECISION_2026-10-19.md; ../outputs/week_one_timeout_v1/.
 - Authored WZDx one-feature projection evidence: ../outputs/wzdx_feature_view_v1/ (NOT_ADMITTED).
+
+- Audited WZDx derivation evidence: ../outputs/wzdx_view_admission_v1/; AUTHORED_ONLY is synthetic.

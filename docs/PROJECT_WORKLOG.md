@@ -5632,3 +5632,36 @@ checkout clean. Receipt retained. Shared next action is trusted-projector admiss
 no model dispatch under either failed recovery protocol. Observed resume interval
 16:18:08–16:26:53UTC spans525seconds; it is bounded elapsed-window evidence, not
 a reconstruction of all active project time. No tests repeated for this prose save.
+
+### October19 — Audited WZDx feature-derivation boundary verified
+
+New source_views/admission.py and tests/test_view_admission.py implement versioned
+ViewProof -> AdmittedView. Screens full registered index/current component/readiness,
+original feature locator/identity and projector/admission implementation pins. Logs
+PROJECTION authorization before internal parent read. Verifies exact capture/config/
+receipt metadata before bind_capture opens body; derives only selected feature.
+Returns only hashed/audited selected view. Verification rechecks current membership
+and exact audit/output bindings without delivering parent. No execution authority.
+
+GroupRegistry additive PROJECTION schema/read path retains selected-only exposure
+(including interrupted authorization), terminal reference uniqueness and failure
+types. Existing record_access semantic denial remains unchanged byte-for-byte.
+Pre-change source retained; historical frozen code must use its historical registry
+snapshot because new event kinds are deliberately not understood by old readers.
+No frozen protocol or source evidence rewritten. All active registry writes by this
+new boundary snapshot exact bytes immediately before another own write.
+
+Review resolved two consequential risks: missing receipt pin (added external exact
+row hash before body open), and unchecked terminal linkage (requires matching unused
+authorization). Admission implementation is separately pinned; malicious model-copy
+view changes and later membership conflict deny delivery.11new tests plus legacy
+guards:85focused/6.12s;1017full/28.71s; Ruff and strict Mypy90files pass. Saved
+authored synthetic capture/registry/index/proof/audit/view round-trip, protected
+sibling unchanged/reserved. No real parent was opened or model called in this unit.
+
+Next: checkpoint; use new boundary once on the two previously selected real
+development records, after receipt/current index/provenance checks. This materially
+changes the derivation boundary; do not retry old v1 aggregate delivery. Retain
+failures, no pair/quota/semantic correctness inference from a safe feature view.
+Then bounded four-predicate mapping and prior/current correspondence. Runtime remains
+failed/stopped at7attempts; no study/call-budget reset. Active prior total unknown.

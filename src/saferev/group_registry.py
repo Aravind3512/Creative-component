@@ -163,13 +163,37 @@ class Access(Model):
     decision: Literal["ALLOWED", "DENIED"]
 
 
+class ProjectionEvent(Model):
+    version: Literal["selected-feature-projection-v1"] = "selected-feature-projection-v1"
+    record_id: Text
+    phase: Literal["AUTHORIZED", "DELIVERED", "FAILED"]
+    proof_sha256: Digest
+    record_sha256: Digest
+    membership_sha256: Digest
+    parent_sha256: Digest
+    transformation_sha256: Digest
+    authorization_event_id: Text | None = None
+    view_sha256: Digest | None = None
+    failure_type: Text | None = None
+
+    @model_validator(mode="after")
+    def stage_binding(self) -> "ProjectionEvent":
+        if (self.phase == "AUTHORIZED") != (self.authorization_event_id is None):
+            raise ValueError("Projection terminal event requires authorization reference")
+        if (self.phase == "DELIVERED") != (self.view_sha256 is not None):
+            raise ValueError("Only delivered projection binds an output view")
+        if (self.phase == "FAILED") != (self.failure_type is not None):
+            raise ValueError("Only failed projection records a failure type")
+        return self
+
+
 class Event(Model):
     event_id: str
     when: AwareDatetime
     actor: Text
     role: Text
     session: Text
-    kind: Literal["VERSION", "LINK", "ASSIGNMENT", "ACCESS", "CONTEXT"]
+    kind: Literal["VERSION", "LINK", "ASSIGNMENT", "ACCESS", "CONTEXT", "PROJECTION"]
     data: dict[str, object]
 
 
@@ -273,6 +297,8 @@ class GroupRegistry:
         link_states: dict[tuple[str, str, str, str], LinkEvidence] = {}
         assignments: list[Assignment] = []
         semantic: set[str] = set()
+        projection_authorizations: dict[str, ProjectionEvent] = {}
+        projection_terminals: set[str] = set()
         for event in self.events():
             if event.kind == "VERSION":
                 version = VersionRecord.model_validate_json(json.dumps(event.data))
@@ -306,6 +332,26 @@ class GroupRegistry:
                     raise ValueError("Context references unknown record")
                 assigned = any(record_id in a.initial_record_ids for a in assignments)
                 versions[record_id] = _resolve(versions[record_id], resolution, assigned)
+            elif event.kind == "PROJECTION":
+                projection = ProjectionEvent.model_validate_json(json.dumps(event.data))
+                if projection.record_id not in versions:
+                    raise ValueError("Projection references unknown source record")
+                if projection.phase == "AUTHORIZED":
+                    projection_authorizations[event.event_id] = projection
+                else:
+                    auth_id = projection.authorization_event_id or ""
+                    auth = projection_authorizations.get(auth_id)
+                    excluded = {"phase", "authorization_event_id", "view_sha256", "failure_type"}
+                    if (
+                        auth is None
+                        or auth_id in projection_terminals
+                        or auth.model_dump(exclude=excluded)
+                        != projection.model_dump(exclude=excluded)
+                    ):
+                        raise ValueError("Projection terminal has no matching unused authorization")
+                    projection_terminals.add(auth_id)
+                # Conservative exposure of the selected record only, even if interrupted.
+                semantic.add(projection.record_id)
             else:
                 access = Access.model_validate_json(json.dumps(event.data))
                 if access.decision == "ALLOWED" and access.kind != "STRUCTURAL":
