@@ -1,0 +1,41 @@
+{
+  "status": "FAILED_STOPPED",
+  "scheduled_cases": 2,
+  "completed_cases": 0,
+  "case_1": "FAILED_UNCHANGED_CONTENT_REPLACEMENT",
+  "case_2": "NOT_DISPATCHED_PROTOCOL_STOP",
+  "verification": "NOT_DISPATCHED_ANNOTATION_MAPPING_FAILED",
+  "new_calls_consumed": 1,
+  "qualification_attempts_consumed": 8,
+  "study_attempts": 0,
+  "qualification_cap": 11,
+  "study_cap": 93,
+  "total_cap": 104,
+  "schema_valid_complete_response": true,
+  "valid_scoped_assessment": false,
+  "native_decision": "APPLY",
+  "native_operation": "REPLACE",
+  "structural_content_equal": true,
+  "catalogs_unchanged": true,
+  "utc_case_seconds": 82.894134,
+  "monotonic_case_seconds": 82.97575174999656,
+  "gateway": {
+    "elapsed_seconds": 82.32833712499996,
+    "error": null,
+    "metrics": {
+      "done_reason": "stop",
+      "eval_count": 96,
+      "eval_duration": 28910170000,
+      "load_duration": 9460067459,
+      "prompt_eval_count": 1924,
+      "prompt_eval_duration": 40856604000,
+      "total_duration": 79992402292
+    },
+    "raw_bytes": 718,
+    "raw_sha256": "5908b86851117ff9e5fd02f6b79a1630f1b5345aff48b98bca80c6998e77f8ef"
+  },
+  "backend_completion": "done:true, all slots idle, owned server stopped",
+  "new_model_calls_during_offline_reproduction": 0,
+  "study_expansion_allowed": false,
+  "independent_semantic_accuracy": "NOT_ESTABLISHED"
+}

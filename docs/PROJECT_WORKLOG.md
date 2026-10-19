@@ -5858,3 +5858,36 @@ checks and installed model inventory. Temporary owned foreground server, pinned
 qwen3:4b digest, empty loaded-model list; no warmup/download/inference yet. Next
 immediate step: checkpoint before immutable amendment and first case dispatch,
 then stop on first failed case or complete both valid stages for both fixed cases.
+
+### October 19 — Short-response experiment failed and stopped
+
+Pre-experiment checkpoint 119ad3d0bc54296c2784aaf57bca57dcd983b7fd pushed; remote
+SHA matched, tree ede9aec38cce60035b424df7d5978d0bc09cb0be. Applied the approved
+immutable 11/93 amendment and created two isolated LOCAL_RESEARCH catalogs.
+Exactly one new annotation call dispatched, no warm-up/retry. Complete valid native
+JSON returned after 82.3283 gateway seconds; case 82.8941 UTC / 82.9758 monotonic
+seconds (exact values retained in summary). Observed prompt 1924 / generated 96
+tokens, done:true / stop. The schema solved the earlier output-limit symptom on
+this call; it did not establish a valid scoped assessment or two-stage qualification.
+
+Model proposed APPLY/REPLACE although structural claim content was identical.
+Unchanged host mapping rejected “REPLACE requires changed content.” Raw bytes were
+retained before parsing. Verification and case 2 NOT DISPATCHED under the approved
+first-failure stop; protocol FAILED_STOPPED. No silent PRESERVE/CONFIRM repair.
+Eight cumulative qualification reservations, zero study; caps 11/93/104 remain.
+Unused slots do not authorize another protocol or retries. No research accuracy
+estimate follows from this controlled case; the negative observation is preserved.
+
+Backend done:true plus idle-slot log established completion. Loaded model metadata
+context4096 / memory3175339786 bytes, not measured process peak. Temporary owned
+server PID15019 stopped, no remaining Ollama processes. summarize.py reproduces
+rejection without inference and checks every old table/row plus unchanged new
+catalogs; original budget, phase, recovery, timeout and attempts remain intact.
+No registry write or raw source reopening. No further code tests required for this
+result/prose save; passing 1043 suite, Ruff and strict Mypy are unchanged.
+
+Active cumulative historical time remains UNKNOWN. This window includes bounded
+preparation/checks and 82.89 seconds case time; calendar gaps are not active hours.
+Next immediate authorized action: versioned domain packet/worker integration while
+model/study dispatch stays blocked. No new runtime proposal or resource request
+is inferred from this failure. Full week-one release is not achieved.

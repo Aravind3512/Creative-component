@@ -47,14 +47,16 @@ pass. New admission tests cover reserved/identity/locator/index/code rejection b
 body open, receipt binding, interruption, tamper, later membership changes and legacy
 denial. Saved synthetic round-trip is AUTHORED_ONLY and earns no real quota.
 
-Model: both approved recovery protocols are **FAILED_STOPPED**. Seven cumulative
-qualification reservations, zero study; approved ceilings10qualification/94study/
-104total. Original cases1,2,4 timed out; case3 returned a valid two-stage disagreement
-(REJECTED).90second recovery case1 timed out.180second repeat case1 returned an
-unfinished256-token output, correctly rejected; case2 was never dispatched. Raw
-outputs/failures retained, backend complete/owned server stopped. No automatic
-resampling, larger cap or further experiment. A new protocol needs explicit user
-authorization; do not recreate completed manifests. Study expansion remains blocked.
+Model: original and both earlier recovery protocols remain terminal. The latest
+user-approved short-response experiment is also **FAILED_STOPPED**. Eight cumulative
+qualification reservations, zero study; current approved ceilings 11 qualification /
+93 study / 104 total. One new call produced complete 96-token JSON in 82.33 gateway
+seconds (82.89 per case), but proposed REPLACE for unchanged structural content.
+The host rejected the scoped mapping before verification. No verification or case 2
+was dispatched; no repair/retry. Raw response and terminal accounting retained in
+outputs/week_one_response_contract_v1. Backend done:true/idle and temporary server
+shutdown confirmed. No further experiment is authorized by unused capacity. Study
+expansion is blocked; valid schema output alone does not qualify operation.
 
 Planning:24active hours,20hour feature cutoff; study5hours/contingency1.5 after approved
 amendment. Historical active total UNKNOWN across availability gaps. Do not treat
@@ -94,17 +96,15 @@ and admitted custody pins unchanged.22 focused / 1.78s, 1039 full / 28.68s, Ruff
 Mypy93files pass. Mock/deterministic evidence only; no live decoder qualification.
 Evidence: outputs/native_response_contract_v1/. Seven actual attempts,0study unchanged.
 
-User APPROVED the four-call schema experiment by direct reply October 19:
-WEEK_ONE_RESPONSE_CONTRACT_PROPOSAL_2026-10-19.md. Same two fixed packets,
-80-character explanations, unchanged 4096/256/180 runtime, cumulative caps
-11 qualification / 93 study / 104 total preserving all seven previous reservations.
-No further retries/extensions after a failed case. Additive immutable ledger
-amendment implemented; four deterministic control tests pass. Full 1043 tests /
-30.59s, Ruff and strict Mypy (93 files) pass. Exact runner/configuration and original
-SQLite backup frozen in outputs/week_one_response_contract_v1. Seven consumed,
-zero study; no new model dispatch yet. Next: checkpoint, apply the amendment once,
-then run fixed cases serially, stopping at the first failure. Temporary local server
-has exact installed digest and idle backend; no permanent service or download.
+Approved short-response ledger amendment is applied immutably. All prior tables/
+rows, seven earlier reservations and both new isolated catalogs remain unchanged;
+one new reservation is retained. Frozen runner/config and original SQLite backup
+are at outputs/week_one_response_contract_v1, checkpoint 119ad3d0bc54296c2784aaf57bca57dcd983b7fd
+(remote matched; tree ede9aec38cce60035b424df7d5978d0bc09cb0be). Four deterministic
+control tests and full 1043 / 30.59s, Ruff, strict Mypy (93 files) passed before calls.
+Offline replay reproduces the identical-content rejection with no new inference.
+One controlled failure does not establish independent semantic accuracy. No scope,
+deadline, budget reset or W1–W7 waiver follows from this negative result.
 
 Independent next software action: versioned domain-bound packet/worker integration,
 retaining applicability/ancestry deferrals and protected-sibling/citation guards.
