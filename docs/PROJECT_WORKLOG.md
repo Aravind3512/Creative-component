@@ -5625,3 +5625,10 @@ inputs. Then conservative four-predicate mapping/correspondence. Runtime experim
 remains failed/stopped at7attempts; no automatic output cap change or resampling.
 Full release needs these outstanding gates; passing software checks are separate
 from model/semantic evidence. Total prior active time remains unknown across gaps.
+
+Persistence: code/evidence checkpoint207497b5336c35cba0942daaca1df2416187e4d3
+pushed; remote SHA/tree da72235876bcf74a88dca48906765ebdf82d75ef matched and
+checkout clean. Receipt retained. Shared next action is trusted-projector admission;
+no model dispatch under either failed recovery protocol. Observed resume interval
+16:18:08–16:26:53UTC spans525seconds; it is bounded elapsed-window evidence, not
+a reconstruction of all active project time. No tests repeated for this prose save.
