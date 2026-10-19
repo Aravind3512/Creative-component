@@ -1,0 +1,19 @@
+{
+  "version": "wzdx-feature-view-v1",
+  "binding": {
+    "parent_sha256": "da3de04d74bb29dde18830955a71a1b820943255186a233f00135b418315ab39",
+    "feature_index": 0,
+    "feature_sha256": "5b0523c7f1567b7a9b0a89bfa116b14414e80473b26c81502b8d17e48e26f147",
+    "event_id": "event",
+    "data_source_id": "source",
+    "publisher": "fixture publisher",
+    "source_organization": "fixture organization"
+  },
+  "context_policy": "publisher-version-clock-selected-origin-v1",
+  "transformation_sha256": "45ebd205c941e484374cc99294095f56e244fbcfc05b3b49cea5ead9cca74703",
+  "derived_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52",
+  "data": "{\"features\":[{\"geometry\":{\"coordinates\":[[0,0],[1,1]],\"type\":\"MultiPoint\"},\"id\":\"event\",\"properties\":{\"beginning_accuracy\":\"estimated\",\"core_details\":{\"data_source_id\":\"source\",\"description\":\"fixture\",\"direction\":\"eastbound\",\"event_type\":\"work-zone\",\"relationship\":{\"parents\":[\"related-not-predecessor\"]},\"road_names\":[\"road\"],\"update_date\":\"2026-10-13T00:00:00Z\"},\"end_date\":\"2026-10-15T00:00:00Z\",\"end_date_accuracy\":\"estimated\",\"ending_accuracy\":\"estimated\",\"lanes\":[{\"order\":1,\"status\":\"closed\",\"type\":\"general\"}],\"location_method\":\"unknown\",\"start_date\":\"2026-10-14T00:00:00Z\",\"start_date_accuracy\":\"estimated\",\"vehicle_impact\":\"some-lanes-closed\"},\"type\":\"Feature\"}],\"road_event_feed_info\":{\"data_sources\":[{\"data_source_id\":\"source\",\"organization_name\":\"fixture organization\"}],\"publisher\":\"fixture publisher\",\"update_date\":\"2026-10-13T03:00:00Z\",\"version\":\"4.0\"},\"type\":\"FeatureCollection\"}",
+  "disclosed_features": 1,
+  "admission_status": "NOT_ADMITTED",
+  "execution_authorized": false
+}

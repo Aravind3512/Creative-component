@@ -708,3 +708,15 @@ adapters -> chain inspection. Twelve allowlisted input resources under
 revision/examples are byte-identical copies of retained authored evidence, with
 hash manifest and package-data declaration. No arbitrary file input, networking,
 model or database access. Existing scoped change comparison remains separate.
+
+## WZDx selected-feature projection — October19
+
+source_views/wzdx.py is a pure bounded transformation, separate from registry
+admission, model and UI. Parent bytes+WzdxViewBinding -> WzdxFeatureView with
+NOT_ADMITTED status. Bind parent hash, original feature index/hash/event ID, origin
+and publisher; selected feature remains complete. Derived context includes only
+publisher/version/feed clock and selected origin ID/organization. Original parent
+retains omitted context; this policy does not assert complete source meaning.
+Pin projector/parser/canonical implementation bytes and derived bytes. Verification
+recomputes exact projection after revalidating unchecked model copies. No new real
+access authority: the existing aggregate-denial behavior remains unchanged.

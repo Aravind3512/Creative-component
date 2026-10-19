@@ -79,13 +79,41 @@ Actual checks13focused/2.22s,993full/36.35s, whole Ruff and strict Mypy87files p
 PRD/prompt/automation updated, exact saved prompt verified; cadence/destination and
 notification preference preserved. No180second calls dispatched yet.
 
-Next: checkpoint tested timeout guard, back up SAME research.sqlite, append approved
-manifest, then run fixed cases serially without concurrent checks. Case2 only after
-case1 completes valid two stages within limits. Original90second recovery remains
-terminal failed. Independent software next: versioned WZDx safe development view
-with parent/feature/context/transform bindings and protected-sibling denial tests;
-do not retry unchanged v1 aggregate denial. Software partial; study not started;
-original research gates open. Full release remains the target, not achieved.
+Timeout experiment update: checkpointd68b465bc64030b166e80a16714342e8f56f7918
+pushed; remote treeb0324502e1b2f2ea67955e44a1b2add5305fa16e verified. Approved
+manifest appended after prior DB snapshot. Case1 FAILED at output limit256tokens,
+not180second timeout: complete envelope done:true/done_reason:length, unfinished
+model JSON. Raw1640bytes retained/exported,1924input/256output tokens observable.
+Case90.386UTC/90.394monotonic seconds. No verification/application. Case2 NOT
+DISPATCHED per stop rule. Seven reservations of10qualification,0study of94,7/104total.
+Backend complete; owned temporary server stopped after idle. Original six attempts,
+contract/phase/recovery records and all catalogs unchanged. Evidence:
+outputs/week_one_timeout_v1/. Runtime qualification remains FAILED_STOPPED.
+
+W3 prerequisite increment: source_views/wzdx.py now projects one selected feature
+and bounded publisher/origin context, binding parent/feature/identity/context/code/
+output hashes. It revalidates unchecked copies and recomputes output on verify.
+All authored selected geometry, direction, dates/accuracy and unknown feature fields
+preserved; sibling records/other origins/header extras excluded. NOT_ADMITTED status;
+no file/network/registry/model/UI delivery. Existing real aggregate denial unchanged.
+Authored input/output/receipt round-trip exactly in outputs/wzdx_feature_view_v1/.
+Actual13focused/0.13s,1006full/29.81s, whole Ruff and strict Mypy89files pass.
+No real capture was opened or quota claimed. W3 real admission remains incomplete.
+
+Next immediate software action: design/implement the distinct audited trusted-
+projector admission path. Screen selected development membership and parent receipt/
+index/hash/original locator/context readiness before projection; log exact derivation
+and deliver only validated derived bytes. Preserve old v1 aggregate-denial behavior.
+Test protected sibling attempts, tamper, stale membership/receipts and missing context
+before opening retained real material. Do not relabel semantic delivery STRUCTURAL.
+Then implement four-predicate scoped mapping and correspondence.
+
+Model gate remains failed after7/104attempts; case2 never dispatched. Further local
+qualification needs a new approved protocol. The180second experiment demonstrates
+output-cap failure, so a longer timeout or more hardware alone does not resolve it.
+Do not automatically expand output cap, repair JSON or resample. Software partial,
+study not started, original research gates open. Fixed deadline unchanged; prior
+active time unknown. Measured checks/call durations retained separately.
 
 ## Active continuation and R2 — October 17
 

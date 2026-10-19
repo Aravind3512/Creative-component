@@ -1,0 +1,500 @@
+{
+  "version": "approved-timeout-experiment-v1",
+  "frozen_at": "2026-10-19T16:19:24.801405+00:00",
+  "approval_sha256": "316033d972000b1ec546d6c3370a165139c533ed36549cb85e2c6916f35fa38a",
+  "original_database_backup_sha256": "4eba0a0ad4c9a81783a478079bac208950e8df27b99c89fac30f9e869295f7b9",
+  "runner_sha256": "b8faad5b2ef5fdc557080a76c3518f8f3854b1f8ae11f021c1a6ff204291971c",
+  "model_config": {
+    "provider": "ollama-local",
+    "model": "qwen3:4b",
+    "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "temperature": 0,
+    "num_ctx": 4096,
+    "num_predict": 256,
+    "timeout_seconds": 180,
+    "max_input_characters": 20000,
+    "retries": 0,
+    "interface": "compact-lowmem-v3"
+  },
+  "gateway_configuration": {
+    "provider": "ollama-local",
+    "model": "qwen3:4b",
+    "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "temperature": 0,
+    "num_ctx": 4096,
+    "num_predict": 256,
+    "timeout_seconds": 180,
+    "max_input_characters": 20000,
+    "retries": 0,
+    "interface": "compact-lowmem-v3",
+    "input_encoding": "source-identity-table-v1",
+    "gateway_sha256": "c04d1d7867b63bbc363f3677437753ab8b546f2276f40e99ff6cf5f6dca3c083",
+    "week_budget_version": "week-one-v1",
+    "verification_input": "candidate-facts-without-annotation-reasoning-v1",
+    "budget_gateway_sha256": "93b94b09af81bdbf3383f07219af2405b19a87e3b6155f10a3549b1e1b07f43d"
+  },
+  "cases": [
+    {
+      "case_id": "recovery-1",
+      "packet": {
+        "version": "research-packet-v1",
+        "material_kind": "AUTHORED_FIXTURE",
+        "context": {
+          "relation": "UPDATE",
+          "current_source": {
+            "family": "NWS",
+            "provider_id": "AUTHORED-RECOVERY-PROPOSAL",
+            "message_id": "authored-recovery-1",
+            "version_id": "2",
+            "raw_sha256": "105613674f262f16b92b9642e4aa529aaca2c3b19c874d93625e5c9a27e3aef6"
+          },
+          "header_only": false,
+          "declared_predecessors": [
+            {
+              "family": "NWS",
+              "provider_id": "AUTHORED-RECOVERY-PROPOSAL",
+              "message_id": "authored-recovery-1",
+              "version_id": "1",
+              "raw_sha256": "105613674f262f16b92b9642e4aa529aaca2c3b19c874d93625e5c9a27e3aef6",
+              "identity_reason": null
+            }
+          ],
+          "available_direct_predecessors": [
+            {
+              "family": "NWS",
+              "provider_id": "AUTHORED-RECOVERY-PROPOSAL",
+              "message_id": "authored-recovery-1",
+              "version_id": "1",
+              "raw_sha256": "105613674f262f16b92b9642e4aa529aaca2c3b19c874d93625e5c9a27e3aef6"
+            }
+          ],
+          "missing_direct_predecessors": [],
+          "missing_older_predecessors": [],
+          "older_context_status": "COMPLETE",
+          "context_reason": null
+        },
+        "documents": [
+          {
+            "source": {
+              "family": "NWS",
+              "provider_id": "AUTHORED-RECOVERY-PROPOSAL",
+              "message_id": "authored-recovery-1",
+              "version_id": "1",
+              "raw_sha256": "105613674f262f16b92b9642e4aa529aaca2c3b19c874d93625e5c9a27e3aef6"
+            },
+            "fields": [
+              {
+                "field_path": "entity",
+                "field_index": 0,
+                "text": "AUTHORED-RECOVERY-1-ZONE-C"
+              },
+              {
+                "field_path": "predicate",
+                "field_index": 0,
+                "text": "response_instruction"
+              },
+              {
+                "field_path": "value",
+                "field_index": 0,
+                "text": "MONITOR"
+              },
+              {
+                "field_path": "geography",
+                "field_index": 0,
+                "text": "{\"description\":null,\"identifiers\":[{\"identifier\":\"C\",\"kind\":\"geography\",\"namespace\":\"authored-zone\"}],\"reason\":null,\"status\":\"KNOWN\"}"
+              },
+              {
+                "field_path": "affected_scope",
+                "field_index": 0,
+                "text": "{\"identifiers\":[],\"reason\":\"Authored fixture explicitly applies to the whole zone\",\"status\":\"NOT_APPLICABLE\"}"
+              },
+              {
+                "field_path": "id",
+                "field_index": 0,
+                "text": "authored-recovery-1"
+              },
+              {
+                "field_path": "start_date",
+                "field_index": 0,
+                "text": "2026-10-18T00:00:00Z"
+              },
+              {
+                "field_path": "end_date",
+                "field_index": 0,
+                "text": "2026-10-19T00:00:00Z"
+              }
+            ]
+          },
+          {
+            "source": {
+              "family": "NWS",
+              "provider_id": "AUTHORED-RECOVERY-PROPOSAL",
+              "message_id": "authored-recovery-1",
+              "version_id": "2",
+              "raw_sha256": "105613674f262f16b92b9642e4aa529aaca2c3b19c874d93625e5c9a27e3aef6"
+            },
+            "fields": [
+              {
+                "field_path": "entity",
+                "field_index": 0,
+                "text": "AUTHORED-RECOVERY-1-ZONE-C"
+              },
+              {
+                "field_path": "predicate",
+                "field_index": 0,
+                "text": "response_instruction"
+              },
+              {
+                "field_path": "value",
+                "field_index": 0,
+                "text": "MONITOR"
+              },
+              {
+                "field_path": "geography",
+                "field_index": 0,
+                "text": "{\"description\":null,\"identifiers\":[{\"identifier\":\"C\",\"kind\":\"geography\",\"namespace\":\"authored-zone\"}],\"reason\":null,\"status\":\"KNOWN\"}"
+              },
+              {
+                "field_path": "affected_scope",
+                "field_index": 0,
+                "text": "{\"identifiers\":[],\"reason\":\"Authored fixture explicitly applies to the whole zone\",\"status\":\"NOT_APPLICABLE\"}"
+              },
+              {
+                "field_path": "id",
+                "field_index": 0,
+                "text": "authored-recovery-1"
+              },
+              {
+                "field_path": "start_date",
+                "field_index": 0,
+                "text": "2026-10-18T00:00:00Z"
+              },
+              {
+                "field_path": "end_date",
+                "field_index": 0,
+                "text": "2026-10-19T00:00:00Z"
+              }
+            ]
+          }
+        ],
+        "prior_claims": [
+          {
+            "contract_version": "scoped-claim-v1",
+            "claim_id": "authored-recovery-1",
+            "entity": "AUTHORED-RECOVERY-1-ZONE-C",
+            "predicate": "response_instruction",
+            "value": "MONITOR",
+            "active": true,
+            "geography": {
+              "status": "KNOWN",
+              "identifiers": [
+                {
+                  "namespace": "authored-zone",
+                  "identifier": "C",
+                  "kind": "geography"
+                }
+              ],
+              "description": null,
+              "reason": null
+            },
+            "affected_scope": {
+              "status": "NOT_APPLICABLE",
+              "identifiers": [],
+              "reason": "Authored fixture explicitly applies to the whole zone"
+            },
+            "validity_periods": [
+              {
+                "start": {
+                  "status": "KNOWN",
+                  "instant": "2026-10-18T00:00:00Z",
+                  "reason": null
+                },
+                "end": {
+                  "status": "KNOWN",
+                  "instant": "2026-10-19T00:00:00Z",
+                  "reason": null
+                }
+              }
+            ],
+            "source": {
+              "family": "NWS",
+              "provider_id": "AUTHORED-RECOVERY-PROPOSAL",
+              "message_id": "authored-recovery-1",
+              "version_id": "1",
+              "raw_sha256": "105613674f262f16b92b9642e4aa529aaca2c3b19c874d93625e5c9a27e3aef6"
+            },
+            "citations": [
+              {
+                "source": {
+                  "family": "NWS",
+                  "provider_id": "AUTHORED-RECOVERY-PROPOSAL",
+                  "message_id": "authored-recovery-1",
+                  "version_id": "1",
+                  "raw_sha256": "105613674f262f16b92b9642e4aa529aaca2c3b19c874d93625e5c9a27e3aef6"
+                },
+                "field_path": "value",
+                "field_index": 0,
+                "start": 0,
+                "end": 7,
+                "quote": "MONITOR"
+              }
+            ]
+          }
+        ],
+        "prior_inventory_complete": true,
+        "inventory_reason": null,
+        "admission_receipt": null,
+        "development_proof": null
+      },
+      "packet_sha256": "acd66b5005429b1f705fa4c8f56f4bac3fc8490621ba90566f3edfb0d5e2d389",
+      "permit": {
+        "purpose": "LOCAL_RESEARCH",
+        "catalog_id": "timeout180-recovery-1",
+        "packet_sha256": "acd66b5005429b1f705fa4c8f56f4bac3fc8490621ba90566f3edfb0d5e2d389",
+        "expected_state_sha256": "ea25158c834d513129f4e063fa6ea230a166f2e2fbf146c2194c9973e13a1771",
+        "method": "structured",
+        "implementation_sha256": "1c107a6b2eb23cd8417b606bef061f046fc7fa746349ae43cc561058c2097b71",
+        "model_config_sha256": "39f6ac63e434415e4694c10a628ee8db19099aaa6042282e70d6d88894ef7b7b",
+        "allow_apply": true,
+        "issued_by": "LOCAL_USER_WORKFLOW"
+      }
+    },
+    {
+      "case_id": "recovery-2",
+      "packet": {
+        "version": "research-packet-v1",
+        "material_kind": "AUTHORED_FIXTURE",
+        "context": {
+          "relation": "UPDATE",
+          "current_source": {
+            "family": "IPAWS",
+            "provider_id": "AUTHORED-RECOVERY-PROPOSAL",
+            "message_id": "authored-recovery-2",
+            "version_id": "2",
+            "raw_sha256": "7add26620e3f5548f4bb77bf3631a136013853be1c5a691ea2e03f72332e8fe9"
+          },
+          "header_only": false,
+          "declared_predecessors": [
+            {
+              "family": "IPAWS",
+              "provider_id": "AUTHORED-RECOVERY-PROPOSAL",
+              "message_id": "authored-recovery-2",
+              "version_id": "1",
+              "raw_sha256": "11b5dca4e40180032b74e282cd0018b61961849be81c22c08c2ae034a05e5f0a",
+              "identity_reason": null
+            }
+          ],
+          "available_direct_predecessors": [
+            {
+              "family": "IPAWS",
+              "provider_id": "AUTHORED-RECOVERY-PROPOSAL",
+              "message_id": "authored-recovery-2",
+              "version_id": "1",
+              "raw_sha256": "11b5dca4e40180032b74e282cd0018b61961849be81c22c08c2ae034a05e5f0a"
+            }
+          ],
+          "missing_direct_predecessors": [],
+          "missing_older_predecessors": [],
+          "older_context_status": "COMPLETE",
+          "context_reason": null
+        },
+        "documents": [
+          {
+            "source": {
+              "family": "IPAWS",
+              "provider_id": "AUTHORED-RECOVERY-PROPOSAL",
+              "message_id": "authored-recovery-2",
+              "version_id": "1",
+              "raw_sha256": "11b5dca4e40180032b74e282cd0018b61961849be81c22c08c2ae034a05e5f0a"
+            },
+            "fields": [
+              {
+                "field_path": "entity",
+                "field_index": 0,
+                "text": "AUTHORED-RECOVERY-2-ZONE-C"
+              },
+              {
+                "field_path": "predicate",
+                "field_index": 0,
+                "text": "response_instruction"
+              },
+              {
+                "field_path": "value",
+                "field_index": 0,
+                "text": "PREPARE"
+              },
+              {
+                "field_path": "geography",
+                "field_index": 0,
+                "text": "{\"description\":null,\"identifiers\":[{\"identifier\":\"C\",\"kind\":\"geography\",\"namespace\":\"authored-zone\"}],\"reason\":null,\"status\":\"KNOWN\"}"
+              },
+              {
+                "field_path": "affected_scope",
+                "field_index": 0,
+                "text": "{\"identifiers\":[],\"reason\":\"Authored fixture explicitly applies to the whole zone\",\"status\":\"NOT_APPLICABLE\"}"
+              },
+              {
+                "field_path": "id",
+                "field_index": 0,
+                "text": "authored-recovery-2"
+              },
+              {
+                "field_path": "start_date",
+                "field_index": 0,
+                "text": "2026-10-18T00:00:00Z"
+              },
+              {
+                "field_path": "end_date",
+                "field_index": 0,
+                "text": "2026-10-19T00:00:00Z"
+              }
+            ]
+          },
+          {
+            "source": {
+              "family": "IPAWS",
+              "provider_id": "AUTHORED-RECOVERY-PROPOSAL",
+              "message_id": "authored-recovery-2",
+              "version_id": "2",
+              "raw_sha256": "7add26620e3f5548f4bb77bf3631a136013853be1c5a691ea2e03f72332e8fe9"
+            },
+            "fields": [
+              {
+                "field_path": "entity",
+                "field_index": 0,
+                "text": "AUTHORED-RECOVERY-2-ZONE-C"
+              },
+              {
+                "field_path": "predicate",
+                "field_index": 0,
+                "text": "response_instruction"
+              },
+              {
+                "field_path": "value",
+                "field_index": 0,
+                "text": "EVACUATE"
+              },
+              {
+                "field_path": "geography",
+                "field_index": 0,
+                "text": "{\"description\":null,\"identifiers\":[{\"identifier\":\"C\",\"kind\":\"geography\",\"namespace\":\"authored-zone\"}],\"reason\":null,\"status\":\"KNOWN\"}"
+              },
+              {
+                "field_path": "affected_scope",
+                "field_index": 0,
+                "text": "{\"identifiers\":[],\"reason\":\"Authored fixture explicitly applies to the whole zone\",\"status\":\"NOT_APPLICABLE\"}"
+              },
+              {
+                "field_path": "id",
+                "field_index": 0,
+                "text": "authored-recovery-2"
+              },
+              {
+                "field_path": "start_date",
+                "field_index": 0,
+                "text": "2026-10-18T00:00:00Z"
+              },
+              {
+                "field_path": "end_date",
+                "field_index": 0,
+                "text": "2026-10-19T00:00:00Z"
+              }
+            ]
+          }
+        ],
+        "prior_claims": [
+          {
+            "contract_version": "scoped-claim-v1",
+            "claim_id": "authored-recovery-2",
+            "entity": "AUTHORED-RECOVERY-2-ZONE-C",
+            "predicate": "response_instruction",
+            "value": "PREPARE",
+            "active": true,
+            "geography": {
+              "status": "KNOWN",
+              "identifiers": [
+                {
+                  "namespace": "authored-zone",
+                  "identifier": "C",
+                  "kind": "geography"
+                }
+              ],
+              "description": null,
+              "reason": null
+            },
+            "affected_scope": {
+              "status": "NOT_APPLICABLE",
+              "identifiers": [],
+              "reason": "Authored fixture explicitly applies to the whole zone"
+            },
+            "validity_periods": [
+              {
+                "start": {
+                  "status": "KNOWN",
+                  "instant": "2026-10-18T00:00:00Z",
+                  "reason": null
+                },
+                "end": {
+                  "status": "KNOWN",
+                  "instant": "2026-10-19T00:00:00Z",
+                  "reason": null
+                }
+              }
+            ],
+            "source": {
+              "family": "IPAWS",
+              "provider_id": "AUTHORED-RECOVERY-PROPOSAL",
+              "message_id": "authored-recovery-2",
+              "version_id": "1",
+              "raw_sha256": "11b5dca4e40180032b74e282cd0018b61961849be81c22c08c2ae034a05e5f0a"
+            },
+            "citations": [
+              {
+                "source": {
+                  "family": "IPAWS",
+                  "provider_id": "AUTHORED-RECOVERY-PROPOSAL",
+                  "message_id": "authored-recovery-2",
+                  "version_id": "1",
+                  "raw_sha256": "11b5dca4e40180032b74e282cd0018b61961849be81c22c08c2ae034a05e5f0a"
+                },
+                "field_path": "value",
+                "field_index": 0,
+                "start": 0,
+                "end": 7,
+                "quote": "PREPARE"
+              }
+            ]
+          }
+        ],
+        "prior_inventory_complete": true,
+        "inventory_reason": null,
+        "admission_receipt": null,
+        "development_proof": null
+      },
+      "packet_sha256": "6bd63369db5e1e3ae6301eb91c8645985f62e2a446da0cb24ca32ec3b464db61",
+      "permit": {
+        "purpose": "LOCAL_RESEARCH",
+        "catalog_id": "timeout180-recovery-2",
+        "packet_sha256": "6bd63369db5e1e3ae6301eb91c8645985f62e2a446da0cb24ca32ec3b464db61",
+        "expected_state_sha256": "495a20cfc64d1c5c4a7bf14f454932339a31d1a1221a81f9b675972afc1fd1b8",
+        "method": "structured",
+        "implementation_sha256": "1c107a6b2eb23cd8417b606bef061f046fc7fa746349ae43cc561058c2097b71",
+        "model_config_sha256": "39f6ac63e434415e4694c10a628ee8db19099aaa6042282e70d6d88894ef7b7b",
+        "allow_apply": true,
+        "issued_by": "LOCAL_USER_WORKFLOW"
+      }
+    }
+  ],
+  "fixed_case_order": [
+    "recovery-1",
+    "recovery-2"
+  ],
+  "max_new_calls": 4,
+  "qualification_cap": 10,
+  "study_cap": 94,
+  "total_cap": 104,
+  "per_job_seconds": 365,
+  "stop_on_first_failed_case": true,
+  "explicit_same_packet_repeat": true,
+  "independent_case_credit": 0
+}

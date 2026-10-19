@@ -5567,3 +5567,61 @@ No inference that calendar gap equals active work. Previous UI checkpointf120117
 remote SHA/tree56582225b70c588b94232be99bee590aa9e85849 verified. Next: checkpoint
 this tested guard, snapshot original DB, pin approved manifest and run serial cases
 without concurrent tests/typechecks. Preserve all raw/failure/timing evidence.
+
+### October19 —180second experiment exposed output-limit failure
+
+Checkpointd68b465bc64030b166e80a16714342e8f56f7918 pushed/remote tree
+b0324502e1b2f2ea67955e44a1b2add5305fa16e verified. Backed up same DB, appended
+approved timeout experiment and exact manifest/sidecar. Digest unchanged; temporary
+foreground localhost server. Executed first fixed packet once, no concurrent tests.
+
+Unlike prior timeout, response arrived90.351gateway seconds under180second limit.
+Envelope done:true but done_reason:length,256generated tokens, incomplete model JSON.
+Gateway correctly rejected without repair; raw1640bytes retained before parsing,
+exact export/hash preserved.1924input tokens observable. Case90.386UTC/90.394mono
+seconds; no availability gap within measured case. Source truncation flag0 in owned
+log does not mean generated output is complete. No verification/application.
+Case2 not dispatched under approved stop rule. Backend done and idle; owned server
+stopped. Seven cumulative attempts,0study. Original six rows/contracts/manifests and
+all catalogs preserved by exact comparison. Summary/manifest/raw/metrics/log/DB:
+outputs/week_one_timeout_v1/. This remains failed qualification, not a semantic score.
+
+Next: authored WZDx feature-view projector and tamper/protected-sibling tests. No
+new model protocol/cap change automatically authorized; retain failed experiments.
+Full release still requires runtime and real admission; negative operational evidence
+cannot substitute for those gates. Total earlier active time remains unknown.
+
+### October19 — Bound one-feature WZDx projection verified on authored inputs
+
+Added source_views/wzdx.py and its feature-owned package,13focused tests and retained
+authored mixed-envelope input/binding/view/derived bytes/hash manifest. Pure API takes
+authorized parent bytes; it does not read files or grant registry/model/UI access.
+Bind parent SHA, original feature index and existing ASCII-canonical feature hash,
+event/source/publisher/organization identity, projector/parser/encoding hashes and
+derived SHA. Revalidate unchecked copies and recompute exact output on verification.
+
+Selected feature stays complete, including geometry, direction, date accuracy and
+unknown fields. Header context is explicitly limited to publisher/version/clock and
+selected origin ID/organization. Excludes other features/origins and unneeded header
+extras. Omitted context remains in parent; no assertion that every meaningful field
+is represented. NOT_ADMITTED status prevents mistaking derivation for access proof.
+No real aggregate opened, no model call, no quota credit, no original parser/denial
+changed. The old v1 shared-protected-envelope denial must continue to fail closed.
+
+Review/tests reject swapped parent/feature/index/event/origin/publisher, duplicate
+selected origins, duplicate JSON keys, missing clock, unknown version, unchecked
+output/code/hash/permission tampering. Authored protected sentinels stay out of view;
+legacy WZDx policy accepts the selected fixture context. Exact saved projection
+recomputes from its retained authored parent. Actual13focused/0.13s,1006full/29.81s;
+whole Ruff and strict Mypy89files pass. No UI change; full suite includes UI smoke.
+No code edits after these checks. Registry snapshot/diff/checkpoint follow without
+rerunning unchanged tests.
+
+Next immediate action: distinct trusted-projector admission with selected development
+membership and parent capture/index/locator/context proof, logged derivation and
+derived-only semantic delivery. Test stale/tampered/protected-sibling cases first;
+do not relabel semantic access STRUCTURAL or repeat original denial on unchanged
+inputs. Then conservative four-predicate mapping/correspondence. Runtime experiment
+remains failed/stopped at7attempts; no automatic output cap change or resampling.
+Full release needs these outstanding gates; passing software checks are separate
+from model/semantic evidence. Total prior active time remains unknown across gaps.

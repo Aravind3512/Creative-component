@@ -172,3 +172,6 @@ design: docs/REVISION_CHAIN_DESIGN.md. Real-source adapters/admission remain pen
 - Week-one approved runtime amendment: project/WEEK_ONE_RUNTIME_RECOVERY_PROPOSAL_2026-10-18.md.
 - Authored snapshot adapter evidence: ../outputs/authored_snapshot_chains_v1/.
 - Revised runtime checks and retained prior implementation: ../outputs/week_one_runtime_recovery_v1/.
+
+- Approved180second runtime experiment and evidence: project/WEEK_ONE_TIMEOUT_DECISION_2026-10-19.md; ../outputs/week_one_timeout_v1/.
+- Authored WZDx one-feature projection evidence: ../outputs/wzdx_feature_view_v1/ (NOT_ADMITTED).
