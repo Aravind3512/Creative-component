@@ -1,0 +1,670 @@
+{
+  "version": "authored-cap-chain-v1",
+  "material_kind": "AUTHORED_FIXTURE",
+  "policy": {
+    "decoded": [
+      {
+        "context": {
+          "family": "NWS",
+          "carrier": "authored protocol fixture",
+          "stream_id": "AUTHORED-CAP",
+          "raw_path": "authored.xml",
+          "raw_sha256": "da4ef315839f0f568dd1e71f234c4be89951efb0d16a2e445e644dc72382d245",
+          "capture_id": null,
+          "retrieved_at": null,
+          "endpoint": null,
+          "response_status": null,
+          "truncated": null,
+          "stream_bound_to_capture": false
+        },
+        "observed_sha256": "da4ef315839f0f568dd1e71f234c4be89951efb0d16a2e445e644dc72382d245",
+        "record": {
+          "context": {
+            "family": "NWS",
+            "carrier": "authored protocol fixture",
+            "stream_id": "AUTHORED-CAP",
+            "raw_path": "authored.xml",
+            "raw_sha256": "da4ef315839f0f568dd1e71f234c4be89951efb0d16a2e445e644dc72382d245",
+            "capture_id": null,
+            "retrieved_at": null,
+            "endpoint": null,
+            "response_status": null,
+            "truncated": null,
+            "stream_bound_to_capture": false
+          },
+          "version_key": "[\"NWS\",\"AUTHORED-CAP\",\"da4ef315839f0f568dd1e71f234c4be89951efb0d16a2e445e644dc72382d245\"]",
+          "identifier": "a",
+          "sender": "issuer",
+          "sent": {
+            "lexical": "2026-10-18T01:00:00-00:00",
+            "utc": "2026-10-18T01:00:00Z",
+            "origin": "EXPLICIT",
+            "cap_time_conformant": true
+          },
+          "status": "Actual",
+          "message_type": "Alert",
+          "scope": "Public",
+          "reference_tokens": [],
+          "profile_codes": [],
+          "infos": [
+            {
+              "path": "alert/info[1]",
+              "language_lexical": null,
+              "language": "en-US",
+              "language_defaulted": true,
+              "effective": {
+                "lexical": null,
+                "utc": "2026-10-18T01:00:00Z",
+                "origin": "SPEC_DEFAULT_SENT",
+                "cap_time_conformant": true
+              },
+              "onset": {
+                "lexical": null,
+                "utc": null,
+                "origin": "UNKNOWN",
+                "cap_time_conformant": false
+              },
+              "expires": {
+                "lexical": null,
+                "utc": null,
+                "origin": "UNKNOWN",
+                "cap_time_conformant": false
+              },
+              "area_paths": [],
+              "response_types": []
+            }
+          ],
+          "nodes": [
+            {
+              "path": "alert",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}alert",
+              "attributes": {},
+              "text": null,
+              "tail": null
+            },
+            {
+              "path": "alert/identifier[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}identifier",
+              "attributes": {},
+              "text": "a",
+              "tail": null
+            },
+            {
+              "path": "alert/sender[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}sender",
+              "attributes": {},
+              "text": "issuer",
+              "tail": null
+            },
+            {
+              "path": "alert/sent[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}sent",
+              "attributes": {},
+              "text": "2026-10-18T01:00:00-00:00",
+              "tail": null
+            },
+            {
+              "path": "alert/status[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}status",
+              "attributes": {},
+              "text": "Actual",
+              "tail": null
+            },
+            {
+              "path": "alert/msgType[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}msgType",
+              "attributes": {},
+              "text": "Alert",
+              "tail": null
+            },
+            {
+              "path": "alert/scope[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}scope",
+              "attributes": {},
+              "text": "Public",
+              "tail": null
+            },
+            {
+              "path": "alert/references[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}references",
+              "attributes": {},
+              "text": null,
+              "tail": null
+            },
+            {
+              "path": "alert/info[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}info",
+              "attributes": {},
+              "text": null,
+              "tail": null
+            },
+            {
+              "path": "alert/info[1]/event[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}event",
+              "attributes": {},
+              "text": "fixture",
+              "tail": null
+            }
+          ],
+          "diagnostics": [
+            "MISSING_CAPTURE_ID",
+            "MISSING_RETRIEVED_AT",
+            "MISSING_ENDPOINT",
+            "MISSING_RESPONSE_STATUS",
+            "STREAM_BINDING_UNVERIFIED",
+            "CAPTURE_TRUNCATION_UNKNOWN"
+          ],
+          "semantic_status": "NOT_ASSESSED",
+          "authenticity": "NOT_AUTHENTICATED",
+          "execution_enabled": false
+        },
+        "retained_nodes_on_failure": [],
+        "failures": []
+      },
+      {
+        "context": {
+          "family": "NWS",
+          "carrier": "authored protocol fixture",
+          "stream_id": "AUTHORED-CAP",
+          "raw_path": "authored.xml",
+          "raw_sha256": "6a7cd5e535ac01a4d6fc00b3f6083392e9188a168e0ebfb15ff1710a3b69e16b",
+          "capture_id": null,
+          "retrieved_at": null,
+          "endpoint": null,
+          "response_status": null,
+          "truncated": null,
+          "stream_bound_to_capture": false
+        },
+        "observed_sha256": "6a7cd5e535ac01a4d6fc00b3f6083392e9188a168e0ebfb15ff1710a3b69e16b",
+        "record": {
+          "context": {
+            "family": "NWS",
+            "carrier": "authored protocol fixture",
+            "stream_id": "AUTHORED-CAP",
+            "raw_path": "authored.xml",
+            "raw_sha256": "6a7cd5e535ac01a4d6fc00b3f6083392e9188a168e0ebfb15ff1710a3b69e16b",
+            "capture_id": null,
+            "retrieved_at": null,
+            "endpoint": null,
+            "response_status": null,
+            "truncated": null,
+            "stream_bound_to_capture": false
+          },
+          "version_key": "[\"NWS\",\"AUTHORED-CAP\",\"6a7cd5e535ac01a4d6fc00b3f6083392e9188a168e0ebfb15ff1710a3b69e16b\"]",
+          "identifier": "b",
+          "sender": "issuer",
+          "sent": {
+            "lexical": "2026-10-18T02:00:00-00:00",
+            "utc": "2026-10-18T02:00:00Z",
+            "origin": "EXPLICIT",
+            "cap_time_conformant": true
+          },
+          "status": "Actual",
+          "message_type": "Update",
+          "scope": "Public",
+          "reference_tokens": [
+            "issuer,a,2026-10-18T01:00:00-00:00"
+          ],
+          "profile_codes": [],
+          "infos": [
+            {
+              "path": "alert/info[1]",
+              "language_lexical": null,
+              "language": "en-US",
+              "language_defaulted": true,
+              "effective": {
+                "lexical": null,
+                "utc": "2026-10-18T02:00:00Z",
+                "origin": "SPEC_DEFAULT_SENT",
+                "cap_time_conformant": true
+              },
+              "onset": {
+                "lexical": null,
+                "utc": null,
+                "origin": "UNKNOWN",
+                "cap_time_conformant": false
+              },
+              "expires": {
+                "lexical": null,
+                "utc": null,
+                "origin": "UNKNOWN",
+                "cap_time_conformant": false
+              },
+              "area_paths": [],
+              "response_types": []
+            }
+          ],
+          "nodes": [
+            {
+              "path": "alert",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}alert",
+              "attributes": {},
+              "text": null,
+              "tail": null
+            },
+            {
+              "path": "alert/identifier[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}identifier",
+              "attributes": {},
+              "text": "b",
+              "tail": null
+            },
+            {
+              "path": "alert/sender[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}sender",
+              "attributes": {},
+              "text": "issuer",
+              "tail": null
+            },
+            {
+              "path": "alert/sent[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}sent",
+              "attributes": {},
+              "text": "2026-10-18T02:00:00-00:00",
+              "tail": null
+            },
+            {
+              "path": "alert/status[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}status",
+              "attributes": {},
+              "text": "Actual",
+              "tail": null
+            },
+            {
+              "path": "alert/msgType[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}msgType",
+              "attributes": {},
+              "text": "Update",
+              "tail": null
+            },
+            {
+              "path": "alert/scope[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}scope",
+              "attributes": {},
+              "text": "Public",
+              "tail": null
+            },
+            {
+              "path": "alert/references[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}references",
+              "attributes": {},
+              "text": "issuer,a,2026-10-18T01:00:00-00:00",
+              "tail": null
+            },
+            {
+              "path": "alert/info[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}info",
+              "attributes": {},
+              "text": null,
+              "tail": null
+            },
+            {
+              "path": "alert/info[1]/event[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}event",
+              "attributes": {},
+              "text": "fixture",
+              "tail": null
+            }
+          ],
+          "diagnostics": [
+            "MISSING_CAPTURE_ID",
+            "MISSING_RETRIEVED_AT",
+            "MISSING_ENDPOINT",
+            "MISSING_RESPONSE_STATUS",
+            "STREAM_BINDING_UNVERIFIED",
+            "CAPTURE_TRUNCATION_UNKNOWN"
+          ],
+          "semantic_status": "NOT_ASSESSED",
+          "authenticity": "NOT_AUTHENTICATED",
+          "execution_enabled": false
+        },
+        "retained_nodes_on_failure": [],
+        "failures": []
+      },
+      {
+        "context": {
+          "family": "NWS",
+          "carrier": "authored protocol fixture",
+          "stream_id": "AUTHORED-CAP",
+          "raw_path": "authored.xml",
+          "raw_sha256": "852ab9622371f1bba7693558ebec565a07732dababf552f15b4d78b70f8b4b1a",
+          "capture_id": null,
+          "retrieved_at": null,
+          "endpoint": null,
+          "response_status": null,
+          "truncated": null,
+          "stream_bound_to_capture": false
+        },
+        "observed_sha256": "852ab9622371f1bba7693558ebec565a07732dababf552f15b4d78b70f8b4b1a",
+        "record": {
+          "context": {
+            "family": "NWS",
+            "carrier": "authored protocol fixture",
+            "stream_id": "AUTHORED-CAP",
+            "raw_path": "authored.xml",
+            "raw_sha256": "852ab9622371f1bba7693558ebec565a07732dababf552f15b4d78b70f8b4b1a",
+            "capture_id": null,
+            "retrieved_at": null,
+            "endpoint": null,
+            "response_status": null,
+            "truncated": null,
+            "stream_bound_to_capture": false
+          },
+          "version_key": "[\"NWS\",\"AUTHORED-CAP\",\"852ab9622371f1bba7693558ebec565a07732dababf552f15b4d78b70f8b4b1a\"]",
+          "identifier": "c",
+          "sender": "issuer",
+          "sent": {
+            "lexical": "2026-10-18T03:00:00-00:00",
+            "utc": "2026-10-18T03:00:00Z",
+            "origin": "EXPLICIT",
+            "cap_time_conformant": true
+          },
+          "status": "Actual",
+          "message_type": "Cancel",
+          "scope": "Public",
+          "reference_tokens": [
+            "issuer,b,2026-10-18T02:00:00-00:00"
+          ],
+          "profile_codes": [],
+          "infos": [],
+          "nodes": [
+            {
+              "path": "alert",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}alert",
+              "attributes": {},
+              "text": null,
+              "tail": null
+            },
+            {
+              "path": "alert/identifier[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}identifier",
+              "attributes": {},
+              "text": "c",
+              "tail": null
+            },
+            {
+              "path": "alert/sender[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}sender",
+              "attributes": {},
+              "text": "issuer",
+              "tail": null
+            },
+            {
+              "path": "alert/sent[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}sent",
+              "attributes": {},
+              "text": "2026-10-18T03:00:00-00:00",
+              "tail": null
+            },
+            {
+              "path": "alert/status[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}status",
+              "attributes": {},
+              "text": "Actual",
+              "tail": null
+            },
+            {
+              "path": "alert/msgType[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}msgType",
+              "attributes": {},
+              "text": "Cancel",
+              "tail": null
+            },
+            {
+              "path": "alert/scope[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}scope",
+              "attributes": {},
+              "text": "Public",
+              "tail": null
+            },
+            {
+              "path": "alert/references[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}references",
+              "attributes": {},
+              "text": "issuer,b,2026-10-18T02:00:00-00:00",
+              "tail": null
+            }
+          ],
+          "diagnostics": [
+            "MISSING_CAPTURE_ID",
+            "MISSING_RETRIEVED_AT",
+            "MISSING_ENDPOINT",
+            "MISSING_RESPONSE_STATUS",
+            "STREAM_BINDING_UNVERIFIED",
+            "CAPTURE_TRUNCATION_UNKNOWN"
+          ],
+          "semantic_status": "NOT_ASSESSED",
+          "authenticity": "NOT_AUTHENTICATED",
+          "execution_enabled": false
+        },
+        "retained_nodes_on_failure": [],
+        "failures": []
+      }
+    ],
+    "candidates": [
+      {
+        "child_version": "[\"NWS\",\"AUTHORED-CAP\",\"6a7cd5e535ac01a4d6fc00b3f6083392e9188a168e0ebfb15ff1710a3b69e16b\"]",
+        "reference": "issuer,a,2026-10-18T01:00:00-00:00",
+        "parent_version": "[\"NWS\",\"AUTHORED-CAP\",\"da4ef315839f0f568dd1e71f234c4be89951efb0d16a2e445e644dc72382d245\"]",
+        "disposition": "RESOLVED_CANDIDATE",
+        "source_order_eligible": true,
+        "capture_metadata_complete": false,
+        "benchmark_eligibility": "NOT_ASSESSED",
+        "semantic_status": "NOT_ASSESSED",
+        "lifecycle_only": false,
+        "issues": [
+          "CAPTURE_TRUNCATION_UNKNOWN",
+          "MISSING_CAPTURE_ID",
+          "MISSING_ENDPOINT",
+          "MISSING_RESPONSE_STATUS",
+          "MISSING_RETRIEVED_AT",
+          "STREAM_BINDING_UNVERIFIED"
+        ]
+      },
+      {
+        "child_version": "[\"NWS\",\"AUTHORED-CAP\",\"852ab9622371f1bba7693558ebec565a07732dababf552f15b4d78b70f8b4b1a\"]",
+        "reference": "issuer,b,2026-10-18T02:00:00-00:00",
+        "parent_version": "[\"NWS\",\"AUTHORED-CAP\",\"6a7cd5e535ac01a4d6fc00b3f6083392e9188a168e0ebfb15ff1710a3b69e16b\"]",
+        "disposition": "RESOLVED_CANDIDATE",
+        "source_order_eligible": true,
+        "capture_metadata_complete": false,
+        "benchmark_eligibility": "NOT_ASSESSED",
+        "semantic_status": "NOT_ASSESSED",
+        "lifecycle_only": true,
+        "issues": [
+          "CAPTURE_TRUNCATION_UNKNOWN",
+          "MISSING_CAPTURE_ID",
+          "MISSING_ENDPOINT",
+          "MISSING_RESPONSE_STATUS",
+          "MISSING_RETRIEVED_AT",
+          "STREAM_BINDING_UNVERIFIED"
+        ]
+      }
+    ],
+    "ancestry": [
+      {
+        "version_key": "[\"NWS\",\"AUTHORED-CAP\",\"6a7cd5e535ac01a4d6fc00b3f6083392e9188a168e0ebfb15ff1710a3b69e16b\"]",
+        "direct_context_gap": false,
+        "older_context_gap": false
+      },
+      {
+        "version_key": "[\"NWS\",\"AUTHORED-CAP\",\"852ab9622371f1bba7693558ebec565a07732dababf552f15b4d78b70f8b4b1a\"]",
+        "direct_context_gap": false,
+        "older_context_gap": false
+      },
+      {
+        "version_key": "[\"NWS\",\"AUTHORED-CAP\",\"da4ef315839f0f568dd1e71f234c4be89951efb0d16a2e445e644dc72382d245\"]",
+        "direct_context_gap": false,
+        "older_context_gap": false
+      }
+    ],
+    "duplicate_capture_count": 0,
+    "execution_enabled": false
+  },
+  "chain": {
+    "version": "source-chain-inspection-v1",
+    "contexts": [
+      {
+        "relation": "NEW_ALERT",
+        "current_source": {
+          "family": "NWS",
+          "provider_id": "[\"AUTHORED-CAP\",\"issuer\"]",
+          "message_id": "a",
+          "version_id": "2026-10-18T01:00:00+00:00",
+          "raw_sha256": "da4ef315839f0f568dd1e71f234c4be89951efb0d16a2e445e644dc72382d245"
+        },
+        "header_only": false,
+        "declared_predecessors": [],
+        "available_direct_predecessors": [],
+        "missing_direct_predecessors": [],
+        "missing_older_predecessors": [],
+        "older_context_status": "UNKNOWN",
+        "context_reason": "Policy candidates do not establish complete older context; inspect retained CAP ancestry diagnostics"
+      },
+      {
+        "relation": "UPDATE",
+        "current_source": {
+          "family": "NWS",
+          "provider_id": "[\"AUTHORED-CAP\",\"issuer\"]",
+          "message_id": "b",
+          "version_id": "2026-10-18T02:00:00+00:00",
+          "raw_sha256": "6a7cd5e535ac01a4d6fc00b3f6083392e9188a168e0ebfb15ff1710a3b69e16b"
+        },
+        "header_only": false,
+        "declared_predecessors": [
+          {
+            "family": "NWS",
+            "provider_id": "[\"AUTHORED-CAP\",\"issuer\"]",
+            "message_id": "a",
+            "version_id": "2026-10-18T01:00:00+00:00",
+            "raw_sha256": "da4ef315839f0f568dd1e71f234c4be89951efb0d16a2e445e644dc72382d245",
+            "identity_reason": null
+          }
+        ],
+        "available_direct_predecessors": [
+          {
+            "family": "NWS",
+            "provider_id": "[\"AUTHORED-CAP\",\"issuer\"]",
+            "message_id": "a",
+            "version_id": "2026-10-18T01:00:00+00:00",
+            "raw_sha256": "da4ef315839f0f568dd1e71f234c4be89951efb0d16a2e445e644dc72382d245"
+          }
+        ],
+        "missing_direct_predecessors": [],
+        "missing_older_predecessors": [],
+        "older_context_status": "UNKNOWN",
+        "context_reason": "Policy candidates do not establish complete older context; inspect retained CAP ancestry diagnostics"
+      },
+      {
+        "relation": "CANCEL",
+        "current_source": {
+          "family": "NWS",
+          "provider_id": "[\"AUTHORED-CAP\",\"issuer\"]",
+          "message_id": "c",
+          "version_id": "2026-10-18T03:00:00+00:00",
+          "raw_sha256": "852ab9622371f1bba7693558ebec565a07732dababf552f15b4d78b70f8b4b1a"
+        },
+        "header_only": true,
+        "declared_predecessors": [
+          {
+            "family": "NWS",
+            "provider_id": "[\"AUTHORED-CAP\",\"issuer\"]",
+            "message_id": "b",
+            "version_id": "2026-10-18T02:00:00+00:00",
+            "raw_sha256": "6a7cd5e535ac01a4d6fc00b3f6083392e9188a168e0ebfb15ff1710a3b69e16b",
+            "identity_reason": null
+          }
+        ],
+        "available_direct_predecessors": [
+          {
+            "family": "NWS",
+            "provider_id": "[\"AUTHORED-CAP\",\"issuer\"]",
+            "message_id": "b",
+            "version_id": "2026-10-18T02:00:00+00:00",
+            "raw_sha256": "6a7cd5e535ac01a4d6fc00b3f6083392e9188a168e0ebfb15ff1710a3b69e16b"
+          }
+        ],
+        "missing_direct_predecessors": [],
+        "missing_older_predecessors": [],
+        "older_context_status": "UNKNOWN",
+        "context_reason": "Policy candidates do not establish complete older context; inspect retained CAP ancestry diagnostics"
+      }
+    ],
+    "links": [
+      {
+        "parent": {
+          "family": "NWS",
+          "provider_id": "[\"AUTHORED-CAP\",\"issuer\"]",
+          "message_id": "a",
+          "version_id": "2026-10-18T01:00:00+00:00",
+          "raw_sha256": "da4ef315839f0f568dd1e71f234c4be89951efb0d16a2e445e644dc72382d245"
+        },
+        "child": {
+          "family": "NWS",
+          "provider_id": "[\"AUTHORED-CAP\",\"issuer\"]",
+          "message_id": "b",
+          "version_id": "2026-10-18T02:00:00+00:00",
+          "raw_sha256": "6a7cd5e535ac01a4d6fc00b3f6083392e9188a168e0ebfb15ff1710a3b69e16b"
+        },
+        "status": "SUPPLIED_CANDIDATE"
+      },
+      {
+        "parent": {
+          "family": "NWS",
+          "provider_id": "[\"AUTHORED-CAP\",\"issuer\"]",
+          "message_id": "b",
+          "version_id": "2026-10-18T02:00:00+00:00",
+          "raw_sha256": "6a7cd5e535ac01a4d6fc00b3f6083392e9188a168e0ebfb15ff1710a3b69e16b"
+        },
+        "child": {
+          "family": "NWS",
+          "provider_id": "[\"AUTHORED-CAP\",\"issuer\"]",
+          "message_id": "c",
+          "version_id": "2026-10-18T03:00:00+00:00",
+          "raw_sha256": "852ab9622371f1bba7693558ebec565a07732dababf552f15b4d78b70f8b4b1a"
+        },
+        "status": "SUPPLIED_CANDIDATE"
+      }
+    ],
+    "issues": [
+      {
+        "source": {
+          "family": "NWS",
+          "provider_id": "[\"AUTHORED-CAP\",\"issuer\"]",
+          "message_id": "a",
+          "version_id": "2026-10-18T01:00:00+00:00",
+          "raw_sha256": "da4ef315839f0f568dd1e71f234c4be89951efb0d16a2e445e644dc72382d245"
+        },
+        "code": "OLDER_CONTEXT_UNKNOWN"
+      },
+      {
+        "source": {
+          "family": "NWS",
+          "provider_id": "[\"AUTHORED-CAP\",\"issuer\"]",
+          "message_id": "b",
+          "version_id": "2026-10-18T02:00:00+00:00",
+          "raw_sha256": "6a7cd5e535ac01a4d6fc00b3f6083392e9188a168e0ebfb15ff1710a3b69e16b"
+        },
+        "code": "OLDER_CONTEXT_UNKNOWN"
+      },
+      {
+        "source": {
+          "family": "NWS",
+          "provider_id": "[\"AUTHORED-CAP\",\"issuer\"]",
+          "message_id": "c",
+          "version_id": "2026-10-18T03:00:00+00:00",
+          "raw_sha256": "852ab9622371f1bba7693558ebec565a07732dababf552f15b4d78b70f8b4b1a"
+        },
+        "code": "OLDER_CONTEXT_UNKNOWN"
+      }
+    ],
+    "has_cycle": false,
+    "semantic_status": "NOT_EVALUATED",
+    "real_sequence_quota_credit": 0,
+    "execution_authorized": false
+  },
+  "unadapted_versions": {},
+  "semantic_status": "NOT_EVALUATED",
+  "real_sequence_quota_credit": 0,
+  "execution_authorized": false
+}

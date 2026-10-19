@@ -15,24 +15,37 @@ Fixed start **2026-10-18T05:30:32Z**; deadline **2026-10-25T05:30:32Z**
 The existing ACTIVE five-hour heartbeat and current-chat destination are verified;
 saved prompt exactly matches automation. Receipt: outputs/week_one_setup_v1/.
 
-Setup is committed/pushed as b51cb31ca06ce5706e9fee3aa6af2080ece9ba17;
-remote SHA/tree verified in outputs/week_one_setup_v1/github_plan_checkpoint.json.
-Additive model_runtime budget/verification boundary now passes ten focused checks,
-full 957 tests (27.37s), whole Ruff and strict Mypy (83 files). No original
-worker/gateway/contract bytes changed. These are software checks, not model results.
+Setup and the runtime guard are committed/pushed through
+**d4ca49a4ede3ff0fe3cfb0e34dc3363ec6b95b33** (remote SHA/tree verified).
+New CAP adapter and qualification outcomes are the current checkpoint work.
+Fresh checks: eight CAP adapter tests passed/0.22s; full **965 passed/30.25s**;
+whole Ruff and strict Mypy (84 files) pass. Existing worker/gateway/contract bytes
+and all four isolated catalog states match the frozen baseline.
 
-Frozen four new authored runtime cases and initial configuration:
-outputs/week_one_qualification_v1/manifest.json (+ SHA256 sidecar); same directory
-research.sqlite holds existing ResearchStore jobs and durable week budget tables.
-Never create a replacement database to resume. Qualification 0/8, study 0/96,
-total 0/104 dispatched/reserved so far. Real admission and study remain unfinished.
-Only bounded single-predicate authored cases are used for runtime qualification;
-these are not the twelve-case study or source-policy adapters.
+Runtime qualification is finished with a **failed expansion gate**. All four frozen
+cases are terminal: cases1,2,4 FAILED during annotation with ReadTimeout; case3
+completed both stages and was REJECTED by verification. Five reservations consumed
+(qualification5/8, study0/96, total5/104). No retries or budget reset. Only1/4 cases
+returned both valid stage artifacts, below required2. UTC elapsed for that pair also
+exceeds declared job bounds across availability gaps; monotonic timings alone do
+not establish calendar wall-time qualification. Do not expand the study.
 
-Ollama was offline. A temporary foreground server owned by this session was started;
-installed qwen3:4b digest matches the frozen configuration. No preload/generation
-was sent. Historical log shows earlier timed-out work cancelled and slots idle.
-Stop the owned temporary server after this qualification window; no permanent service.
+Evidence: outputs/week_one_qualification_v1/summary.json, README.md, raw responses/
+artifacts in research.sqlite, four immutable result exports and manifest/sidecar.
+Case3 verification's assertion that source index0 was absent is contradicted by its
+retained two-item encoded source table (indices0/1). This specific representation
+error does not establish general semantic accuracy. All catalogs remain unchanged.
+Cases1/2 have external operator cancellation/idle receipts; case4 server completion
+remains unresolved in the ledger. Later lsof found no listener or open task-log
+holder; the owned temporary exec session is absent. Do not reuse older idle evidence,
+restart/resample, install a service or kill unrelated processes. No study dispatched.
+
+W1 progresses through an authored CAP API adapter for NWS/IPAWS. It reuses existing
+policy inspection, retains full policy reports and routes representable contexts to
+the chain inspector. Missing/conflicting/malformed/self references and cancellation
+remain explicit; older context is UNKNOWN. Six saved input/report pairs round-trip
+exactly. GTFS/WZDx adapters, UI protocol cases and real admission remain unfinished.
+Evidence: outputs/authored_cap_chain_v1/; design: ../REVISION_CHAIN_DESIGN.md.
 
 Time accounting: interrupted 05:30:32–08:08:29Z elapsed interval was 9,477 seconds;
 active versus unavailable time is unknown. Later clock readings jumped to16:09 and
@@ -44,12 +57,19 @@ active time unknown; calendar deadline stays fixed. Reforecast: runtime/admissio
 remain critical and full delivery is conditional, with elapsed availability gaps
 reducing calendar slack. Do not silently promise 24 hours have been provided.
 
-Next: run the first frozen case through the guarded gateway after saving this
-checkpoint; inspect both stage artifacts and server completion before the next case.
-Stop dispatch on unresolved completion. Preserve failures and remaining cases; never
-resample. Continue source-policy adapter work independently if runtime blocks.
-Software: authored view and dispatch guard usable, W1–W7 incomplete. Model:
-unqualified, study: not started, original research gates: open.
+Observed recovery window 2026-10-19T00:31:15Z–00:36:07Z spans292seconds;
+this is elapsed window evidence, not a reconstruction of all prior active work.
+Five gateway attempts total414.286monotonic seconds; failed-call token totals unknown.
+Complete responses expose4,318prompt and303generated tokens; these are partial usage,
+not total experiment or Codex tokens. Do not add overlapping window/call durations.
+
+Next: authored GTFS and WZDx source-policy adapters, followed by inspectable protocol
+cases and WZDx safe-view admission. Runtime qualification remains blocked. The user explicitly reaffirmed the FULL week-one release target. Continue software
+and prepare a concrete bounded runtime recovery proposal; do not interpret the
+full-release target as a waiver of qualification, silent resampling or budget reset.
+Software: usable authored view, dispatch guard and CAP adapter; W1–W7 incomplete.
+Model: one two-stage operational result, runtime gate failed. Study: not started.
+Original research completion: open. Fixed week-one deadline and heartbeat unchanged.
 
 ## Active continuation and R2 — October 17
 

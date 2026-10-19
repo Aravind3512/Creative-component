@@ -1,0 +1,21 @@
+{
+  "version": "operator-observed-completion-v1",
+  "attempt_id": "fd5ea8d5-3d5b-4366-a17f-a8e5c6f8b92d",
+  "observed_at": "2026-10-18T23:37:34.657746+00:00",
+  "basis": "Owned server cancelled latest request and released slot; final log line reports all slots idle",
+  "log_prefix_bytes": 41163,
+  "log_prefix_sha256": "f2f890ad77b5adbfaefc5ba85705cc1e0b88fb5555ea6e31bb49ac39829254fd",
+  "last_lines": [
+    "slot   operator(): id  0 | task 0 | cached n_tokens = 512, memory_seq_rm [512, end)",
+    "slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   1024, progress = 0.54, t =  10.20 s / 100.40 tokens per second",
+    "slot   operator(): id  0 | task 0 | cached n_tokens = 1024, memory_seq_rm [1024, end)",
+    "slot print_timing: id  0 | task 0 | prompt processing, n_tokens =   1536, progress = 0.81, t =  20.68 s / 74.28 tokens per second",
+    "slot   operator(): id  0 | task 0 | cached n_tokens = 1536, memory_seq_rm [1536, end)",
+    "slot init_sampler: id  0 | task 0 | init sampler, took 13.97 ms, tokens: text = 1899, total = 1899",
+    "srv          stop: cancel task, id_task = 0",
+    "[GIN] 2026/10/18 - 17:26:30 | 500 |         1m30s |       127.0.0.1 | POST     \"/api/chat\"",
+    "slot      release: id  0 | task 0 | stop processing: n_tokens = 1980, truncated = 0",
+    "srv  update_slots: all slots are idle"
+  ],
+  "retry_authorized": false
+}

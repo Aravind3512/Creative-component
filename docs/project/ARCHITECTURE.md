@@ -682,3 +682,10 @@ Existing contracts/gateway/worker and historical pins retain their paths and byt
 with recomputed source hashes and citations. These qualify runtime only, not source
 protocol semantics, real admission, unaffected-claim performance or original quotas.
 The study's admission/qualification gates still precede any study dispatch.
+
+
+Authored CAP wire inspection now enters through revision/cap_adapter.py, reusing
+unchanged cap_policy.inspect_cap and revision.chains.inspect_chain. It returns the
+full policy report alongside representable contexts and explicit unadapted versions.
+No real admission or UI input route is enabled. See REVISION_CHAIN_DESIGN.md and
+outputs/authored_cap_chain_v1/ for retained source-only examples and limitations.

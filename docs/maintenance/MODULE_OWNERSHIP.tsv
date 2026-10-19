@@ -82,3 +82,4 @@ src/saferev/ui/change_inspection.py	presentation	new_feature_owned_module	tests/
 src/saferev/model_runtime/__init__.py	model_integration	additive_feature_boundary	tests/test_model_budget.py
 src/saferev/model_runtime/budget.py	model_integration	additive_feature_boundary	tests/test_model_budget.py
 src/saferev/model_runtime/qualification.py	model_integration	additive_feature_boundary	tests/test_model_budget.py
+src/saferev/revision/cap_adapter.py	change_assessment	additive_feature_boundary	tests/test_cap_chain_adapter.py

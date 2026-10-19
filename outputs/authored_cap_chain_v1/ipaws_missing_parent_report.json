@@ -1,0 +1,263 @@
+{
+  "version": "authored-cap-chain-v1",
+  "material_kind": "AUTHORED_FIXTURE",
+  "policy": {
+    "decoded": [
+      {
+        "context": {
+          "family": "IPAWS",
+          "carrier": "authored protocol fixture",
+          "stream_id": "AUTHORED-CAP",
+          "raw_path": "authored.xml",
+          "raw_sha256": "6a7cd5e535ac01a4d6fc00b3f6083392e9188a168e0ebfb15ff1710a3b69e16b",
+          "capture_id": null,
+          "retrieved_at": null,
+          "endpoint": null,
+          "response_status": null,
+          "truncated": null,
+          "stream_bound_to_capture": false
+        },
+        "observed_sha256": "6a7cd5e535ac01a4d6fc00b3f6083392e9188a168e0ebfb15ff1710a3b69e16b",
+        "record": {
+          "context": {
+            "family": "IPAWS",
+            "carrier": "authored protocol fixture",
+            "stream_id": "AUTHORED-CAP",
+            "raw_path": "authored.xml",
+            "raw_sha256": "6a7cd5e535ac01a4d6fc00b3f6083392e9188a168e0ebfb15ff1710a3b69e16b",
+            "capture_id": null,
+            "retrieved_at": null,
+            "endpoint": null,
+            "response_status": null,
+            "truncated": null,
+            "stream_bound_to_capture": false
+          },
+          "version_key": "[\"IPAWS\",\"AUTHORED-CAP\",\"6a7cd5e535ac01a4d6fc00b3f6083392e9188a168e0ebfb15ff1710a3b69e16b\"]",
+          "identifier": "b",
+          "sender": "issuer",
+          "sent": {
+            "lexical": "2026-10-18T02:00:00-00:00",
+            "utc": "2026-10-18T02:00:00Z",
+            "origin": "EXPLICIT",
+            "cap_time_conformant": true
+          },
+          "status": "Actual",
+          "message_type": "Update",
+          "scope": "Public",
+          "reference_tokens": [
+            "issuer,a,2026-10-18T01:00:00-00:00"
+          ],
+          "profile_codes": [],
+          "infos": [
+            {
+              "path": "alert/info[1]",
+              "language_lexical": null,
+              "language": "en-US",
+              "language_defaulted": true,
+              "effective": {
+                "lexical": null,
+                "utc": "2026-10-18T02:00:00Z",
+                "origin": "SPEC_DEFAULT_SENT",
+                "cap_time_conformant": true
+              },
+              "onset": {
+                "lexical": null,
+                "utc": null,
+                "origin": "UNKNOWN",
+                "cap_time_conformant": false
+              },
+              "expires": {
+                "lexical": null,
+                "utc": null,
+                "origin": "UNKNOWN",
+                "cap_time_conformant": false
+              },
+              "area_paths": [],
+              "response_types": []
+            }
+          ],
+          "nodes": [
+            {
+              "path": "alert",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}alert",
+              "attributes": {},
+              "text": null,
+              "tail": null
+            },
+            {
+              "path": "alert/identifier[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}identifier",
+              "attributes": {},
+              "text": "b",
+              "tail": null
+            },
+            {
+              "path": "alert/sender[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}sender",
+              "attributes": {},
+              "text": "issuer",
+              "tail": null
+            },
+            {
+              "path": "alert/sent[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}sent",
+              "attributes": {},
+              "text": "2026-10-18T02:00:00-00:00",
+              "tail": null
+            },
+            {
+              "path": "alert/status[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}status",
+              "attributes": {},
+              "text": "Actual",
+              "tail": null
+            },
+            {
+              "path": "alert/msgType[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}msgType",
+              "attributes": {},
+              "text": "Update",
+              "tail": null
+            },
+            {
+              "path": "alert/scope[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}scope",
+              "attributes": {},
+              "text": "Public",
+              "tail": null
+            },
+            {
+              "path": "alert/references[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}references",
+              "attributes": {},
+              "text": "issuer,a,2026-10-18T01:00:00-00:00",
+              "tail": null
+            },
+            {
+              "path": "alert/info[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}info",
+              "attributes": {},
+              "text": null,
+              "tail": null
+            },
+            {
+              "path": "alert/info[1]/event[1]",
+              "tag": "{urn:oasis:names:tc:emergency:cap:1.2}event",
+              "attributes": {},
+              "text": "fixture",
+              "tail": null
+            }
+          ],
+          "diagnostics": [
+            "MISSING_CAPTURE_ID",
+            "MISSING_RETRIEVED_AT",
+            "MISSING_ENDPOINT",
+            "MISSING_RESPONSE_STATUS",
+            "STREAM_BINDING_UNVERIFIED",
+            "CAPTURE_TRUNCATION_UNKNOWN",
+            "IPAWS_PROFILE_VALIDATION_NOT_IMPLEMENTED"
+          ],
+          "semantic_status": "NOT_ASSESSED",
+          "authenticity": "NOT_AUTHENTICATED",
+          "execution_enabled": false
+        },
+        "retained_nodes_on_failure": [],
+        "failures": []
+      }
+    ],
+    "candidates": [
+      {
+        "child_version": "[\"IPAWS\",\"AUTHORED-CAP\",\"6a7cd5e535ac01a4d6fc00b3f6083392e9188a168e0ebfb15ff1710a3b69e16b\"]",
+        "reference": "issuer,a,2026-10-18T01:00:00-00:00",
+        "parent_version": null,
+        "disposition": "MISSING_PARENT",
+        "source_order_eligible": false,
+        "capture_metadata_complete": false,
+        "benchmark_eligibility": "NOT_ASSESSED",
+        "semantic_status": "NOT_ASSESSED",
+        "lifecycle_only": false,
+        "issues": []
+      }
+    ],
+    "ancestry": [
+      {
+        "version_key": "[\"IPAWS\",\"AUTHORED-CAP\",\"6a7cd5e535ac01a4d6fc00b3f6083392e9188a168e0ebfb15ff1710a3b69e16b\"]",
+        "direct_context_gap": true,
+        "older_context_gap": false
+      }
+    ],
+    "duplicate_capture_count": 0,
+    "execution_enabled": false
+  },
+  "chain": {
+    "version": "source-chain-inspection-v1",
+    "contexts": [
+      {
+        "relation": "UPDATE",
+        "current_source": {
+          "family": "IPAWS",
+          "provider_id": "[\"AUTHORED-CAP\",\"issuer\"]",
+          "message_id": "b",
+          "version_id": "2026-10-18T02:00:00+00:00",
+          "raw_sha256": "6a7cd5e535ac01a4d6fc00b3f6083392e9188a168e0ebfb15ff1710a3b69e16b"
+        },
+        "header_only": false,
+        "declared_predecessors": [
+          {
+            "family": "IPAWS",
+            "provider_id": "[\"AUTHORED-CAP\",\"issuer\"]",
+            "message_id": "a",
+            "version_id": "2026-10-18T01:00:00+00:00",
+            "raw_sha256": null,
+            "identity_reason": "Declared CAP parent bytes absent from authored inputs"
+          }
+        ],
+        "available_direct_predecessors": [],
+        "missing_direct_predecessors": [
+          {
+            "family": "IPAWS",
+            "provider_id": "[\"AUTHORED-CAP\",\"issuer\"]",
+            "message_id": "a",
+            "version_id": "2026-10-18T01:00:00+00:00",
+            "raw_sha256": null,
+            "identity_reason": "Declared CAP parent bytes absent from authored inputs"
+          }
+        ],
+        "missing_older_predecessors": [],
+        "older_context_status": "UNKNOWN",
+        "context_reason": "Policy candidates do not establish complete older context; inspect retained CAP ancestry diagnostics"
+      }
+    ],
+    "links": [],
+    "issues": [
+      {
+        "source": {
+          "family": "IPAWS",
+          "provider_id": "[\"AUTHORED-CAP\",\"issuer\"]",
+          "message_id": "b",
+          "version_id": "2026-10-18T02:00:00+00:00",
+          "raw_sha256": "6a7cd5e535ac01a4d6fc00b3f6083392e9188a168e0ebfb15ff1710a3b69e16b"
+        },
+        "code": "MISSING_DIRECT_CONTEXT"
+      },
+      {
+        "source": {
+          "family": "IPAWS",
+          "provider_id": "[\"AUTHORED-CAP\",\"issuer\"]",
+          "message_id": "b",
+          "version_id": "2026-10-18T02:00:00+00:00",
+          "raw_sha256": "6a7cd5e535ac01a4d6fc00b3f6083392e9188a168e0ebfb15ff1710a3b69e16b"
+        },
+        "code": "OLDER_CONTEXT_UNKNOWN"
+      }
+    ],
+    "has_cycle": false,
+    "semantic_status": "NOT_EVALUATED",
+    "real_sequence_quota_credit": 0,
+    "execution_authorized": false
+  },
+  "unadapted_versions": {},
+  "semantic_status": "NOT_EVALUATED",
+  "real_sequence_quota_credit": 0,
+  "execution_authorized": false
+}

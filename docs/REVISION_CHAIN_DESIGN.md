@@ -70,3 +70,27 @@ benchmark/reference/runtime gates remain unchanged.
 Verification evidence: `outputs/revision_chain_inspection_v1/` for the first boundary;
 `outputs/scoped_change_view_v1/` for comparison/UI. Execution status stays in the
 canonical worklog/state. The original inspection increment remains unchanged.
+
+## Authored CAP policy adapter — October 18
+
+`revision/cap_adapter.py` revalidates supplied CapSource bytes and invokes the existing
+inspect_cap policy before producing SourceContext/ChainInspection. Entry point:
+inspect_authored_cap(sources), explicitly restricted to AUTHORED- stream identifiers.
+The label is fixture intent, not evidence authentication or real-data admission.
+No files/network/registry/model operations occur. All decoded source nodes, duplicate
+capture counts, policy candidates, failures and ancestry diagnostics remain in the
+returned policy report. The wrapper creates no source completeness guarantee.
+
+Resolved declarations supply available parents; absent parent bytes remain missing
+references with unknown checksums. Conflicting/malformed/self/nonpreceding declarations
+remain explicit unadapted versions rather than guessed links. UTC instants normalize
+consistently while original lexical time is retained. Header-only cancellation keeps
+its lifecycle flag; no reopening is inferred. Older context stays UNKNOWN even for
+resolved links. Existing stream/issuer namespaces and conflicting version bytes survive.
+
+Saved six authored NWS/IPAWS reports cover update/cancellation, missing parent and
+ambiguous parent cases, with exact input JSON and hashes at outputs/authored_cap_chain_v1/.
+This is an API-to-inspector increment; GTFS/WZDx policy adapters and UI protocol-case
+selection remain pending. Real admission, claim extraction and semantic assessment
+remain separate requirements. The eight focused checks and full-suite results are
+software evidence, not benchmark or semantic accuracy evidence.

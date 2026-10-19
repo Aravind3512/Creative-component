@@ -5382,3 +5382,69 @@ measurements. Earlier9,477-second reserve and later gaps are uncertainty bounds,
 not measured active hours; do not charge availability downtime as development.
 Reforecast preserves the fixed deadline and all acceptance gates; runtime/admission
 still determine feasibility. Record actual bounded operation durations separately.
+
+### October 18, 2026 — Frozen runtime results and authored CAP adapter milestone
+
+Runtime guard checkpoint d4ca49a4ede3ff0fe3cfb0e34dc3363ec6b95b33 was pushed;
+remote commit and tree6afc3594705c3f115c6104d12def48ab9ccc9ac6 matched. Executed the
+four frozen authored qualification cases once each. Cases1/2 timed out during
+annotation, with raw body absent and retained request/failure. Before a different
+case, inspected owned server cancellation/release/idle logs and saved external
+operator completion receipts in files and SQLite; counters/failures never reset.
+Case3 returned valid annotation APPLY and separate verification UNSUPPORTED; worker
+REJECTED and retained both artifacts/raw bodies. Case4 timed out during annotation;
+completion is unresolved because no fresh matching server log survived. Later lsof
+found no listener/open task log and the original exec session was absent. No unrelated
+process was killed, service installed or model downloaded. Do not infer idle from
+case3's older log or dispatch another request while unresolved.
+
+Counts:5qualification reservations out of8,0study out of96,5/104 total. Four terminal
+cases accounted; no resampling.1/4 returned both validated model stages, below the
+required2; freeze/gate fails and study does not expand. Verification claimed source
+index0 was absent, but its saved lossless input is a two-item list indexed0/1.
+Retained the checkable representation disagreement without repairing model output.
+All four catalogs and original implementation pin remain unchanged. Detailed evidence,
+case exports, completion receipts and summary are outputs/week_one_qualification_v1/.
+
+Timing limits: five gateway monotonic durations sum414.286seconds. UTC intervals differ
+substantially across random availability/suspend gaps; case3's pair spans about26
+calendar minutes despite roughly142monotonic seconds. Ollama duration components also
+conflict with totals. No timely/calendar-safe runtime qualification, throughput or
+warm-start claim follows. Some software checks overlapped inference, another resource
+confound. Partial observable usage is4,318input/303generated tokens for two complete
+responses; failed generation and Codex totals unknown. Never invent zero consumption
+or count availability gaps as active development. Observed recovery window00:31:15–
+00:36:07Z on October19 (October18 local) spans292seconds; total active time remains
+unknown and must not be reconstructed by adding overlapping operations. Deadline fixed.
+
+Independent W1 increment: added revision/cap_adapter.py and eight tests. Authored CAP
+raw inputs pass existing cap_policy inspection before mapping to SourceContext and
+chain inspection. Retained policy output preserves all decoded nodes, failures,
+ancestry and candidate dispositions; ambiguous/malformed/self/nonpreceding declarations
+stay explicit unadapted versions. Missing checksums are unknown, never fabricated.
+No source semantic correctness, complete ancestry, quota or execution authority.
+Six NWS/IPAWS input/report examples round-trip from saved JSON. UI/GTFS/WZDx paths
+remain pending; no real source or reserved material was delivered.
+
+Challenges: first fixtures used +00:00, rejected by the existing pinned CAP policy.
+Changed only the new authored fixture spelling to -00:00 and added rejection regression;
+preserved policy bytes. Initial Literal-only Mypy inference fixed with list[str].
+Self-review also normalized missing-reference offsets and retained specific rejection
+reasons. Actual final checks:8focused/0.22s,965full/30.25s, whole Ruff and strict Mypy84
+files pass. No UI changes; existing UI tests are included in full pytest. Evidence:
+outputs/authored_cap_chain_v1/. Updated ownership, architecture, design and shared state.
+
+Next immediate step: authored GTFS/WZDx policy adapters, then protocol-case UI and
+WZDx safe development admission. Asked user whether to continue toward partial delivery
+or prepare a revised bounded qualification protocol; unanswered preference does not
+permit more cases, retries or a budget reset. Software work can continue independently.
+Keep model operation, study and original research gates separate. Save registry snapshot
+and verified GitHub checkpoint; no original target or acceptance gate was lowered.
+
+Checkpoint diff check identified trailing spaces only in exact raw Ollama server output;
+those bytes are preserved. Maintained files are checked with that single raw-log path
+excluded; diagnostics retained as JSON. No tests rerun for this prose/evidence save.
+User answered the runtime preference: continue toward the FULL week-one release.
+That keeps full acceptance as the target; it does not waive qualification, authorize
+silent resampling, or reset/extend the frozen budgets. Continue independent software
+and prepare a concrete bounded runtime recovery proposal before changing experiments.

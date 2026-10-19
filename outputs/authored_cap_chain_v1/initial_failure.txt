@@ -1,0 +1,2 @@
+Initial focused adapter check: 4 failed, 1 passed. New CAP test timestamps used +00:00, which existing pinned CAP policy marks nonconformant. Adapter correctly retained NONCONFORMANT_IDENTITY and emitted no contexts. Correct authored inputs to the existing policy required -00:00 spelling; preserve policy bytes.
+Initial Mypy also inferred a Literal-only reasons list from source dispositions; adapter-specific diagnostics required explicit list[str]. Corrected without ignores or changing policy contracts.
