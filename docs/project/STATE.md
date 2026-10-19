@@ -15,61 +15,44 @@ Fixed start **2026-10-18T05:30:32Z**; deadline **2026-10-25T05:30:32Z**
 The existing ACTIVE five-hour heartbeat and current-chat destination are verified;
 saved prompt exactly matches automation. Receipt: outputs/week_one_setup_v1/.
 
-Setup and the runtime guard are committed/pushed through
-**d4ca49a4ede3ff0fe3cfb0e34dc3363ec6b95b33** (remote SHA/tree verified).
-New CAP adapter and qualification outcomes are the current checkpoint work.
-Fresh checks: eight CAP adapter tests passed/0.22s; full **965 passed/30.25s**;
-whole Ruff and strict Mypy (84 files) pass. Existing worker/gateway/contract bytes
-and all four isolated catalog states match the frozen baseline.
+Verified prior checkpoint25d751e84047690b3c2947c03dd7a3b04f191a83 (remote SHA/tree
+matched). Current October19 increment completes authored CAP/GTFS/WZDx API adapters;
+protocol UI integration and real admission remain unfinished. Six GTFS/WZDx saved
+input/report pairs round-trip. Snapshot/CAP focused24passed/0.26s and full981/29.98s.
 
-Runtime qualification is finished with a **failed expansion gate**. All four frozen
-cases are terminal: cases1,2,4 FAILED during annotation with ReadTimeout; case3
-completed both stages and was REJECTED by verification. Five reservations consumed
-(qualification5/8, study0/96, total5/104). No retries or budget reset. Only1/4 cases
-returned both valid stage artifacts, below required2. UTC elapsed for that pair also
-exceeds declared job bounds across availability gaps; monotonic timings alone do
-not establish calendar wall-time qualification. Do not expand the study.
+User explicitly approved the bounded recovery proposal:9qualification/95study/104
+total; two NEW fixed cases, four calls maximum, context4096/output256. Both must
+complete valid LLM annotation and separate LLM verification within job limits; stop
+on either failure. Study12authored+up to3real. All W1–W7 gates remain unchanged.
+PRD additive amendment, saved prompt and existing five-hour automation match exactly;
+receipt in outputs/week_one_runtime_recovery_v1/. No new automation or budget reset.
 
-Evidence: outputs/week_one_qualification_v1/summary.json, README.md, raw responses/
-artifacts in research.sqlite, four immutable result exports and manifest/sidecar.
-Case3 verification's assertion that source index0 was absent is contradicted by its
-retained two-item encoded source table (indices0/1). This specific representation
-error does not establish general semantic accuracy. All catalogs remain unchanged.
-Cases1/2 have external operator cancellation/idle receipts; case4 server completion
-remains unresolved in the ledger. Later lsof found no listener or open task-log
-holder; the owned temporary exec session is absent. Do not reuse older idle evidence,
-restart/resample, install a service or kill unrelated processes. No study dispatched.
+New append-only budget amendment and compact-lowmem-v3 implementation are tested:
+15focused runtime tests/1.73s, full986/35.47s, Ruff and strict Mypy85files pass.
+Old interfaces retain >=8192 context; original executed pin files archived byte-for-
+byte before changes. Old frozen packets, manifests and failures remain intact.
 
-W1 progresses through an authored CAP API adapter for NWS/IPAWS. It reuses existing
-policy inspection, retains full policy reports and routes representable contexts to
-the chain inspector. Missing/conflicting/malformed/self references and cancellation
-remain explicit; older context is UNKNOWN. Six saved input/report pairs round-trip
-exactly. GTFS/WZDx adapters, UI protocol cases and real admission remain unfinished.
-Evidence: outputs/authored_cap_chain_v1/; design: ../REVISION_CHAIN_DESIGN.md.
+Model baseline remains FAILED qualification: original cases1,2,4 annotation timeout,
+case3 valid annotation/verification disagreement (REJECTED). Five reservations, zero
+study attempts, all original catalogs unchanged. Source-index0 rejection was an
+observable representation error, not general semantic accuracy. Fresh process proof
+2026-10-19T14:15:07Z establishes no Ollama server/runner, no11434listener or prior
+log holder. Case4 remains marked unresolved until an explicit receipt is appended;
+its failure/count must remain unchanged. No recovery calls yet.
 
-Time accounting: interrupted 05:30:32–08:08:29Z elapsed interval was 9,477 seconds;
-active versus unavailable time is unknown. Later clock readings jumped to16:09 and
-21:18 without a reliable active-time breakdown. These gaps must NOT be presented
-as measured working hours. The earlier conservative reserve is an uncertainty bound,
-not actual consumption. The 24-hour budget/20-hour feature cutoff still refer to
-active work. Record bounded command/model durations when observable and mark total
-active time unknown; calendar deadline stays fixed. Reforecast: runtime/admission
-remain critical and full delivery is conditional, with elapsed availability gaps
-reducing calendar slack. Do not silently promise 24 hours have been provided.
+Time: total active work remains UNKNOWN across availability gaps; do not infer it
+from wall time. Known earlier gateway durations414.286seconds and complete-response
+usage4318input/303outputtokens are partial observations only. Latest checks above
+are measured command durations; overlapping work is not additive.24active-hour
+budget/20hour feature cutoff and fixed deadline remain; runtime/admission determine
+full-delivery feasibility. Reforecast remains conditional; no acceptance waiver.
 
-Observed recovery window 2026-10-19T00:31:15Z–00:36:07Z spans292seconds;
-this is elapsed window evidence, not a reconstruction of all prior active work.
-Five gateway attempts total414.286monotonic seconds; failed-call token totals unknown.
-Complete responses expose4,318prompt and303generated tokens; these are partial usage,
-not total experiment or Codex tokens. Do not add overlapping window/call durations.
-
-Next: authored GTFS and WZDx source-policy adapters, followed by inspectable protocol
-cases and WZDx safe-view admission. Runtime qualification remains blocked. The user explicitly reaffirmed the FULL week-one release target. Continue software
-and prepare a concrete bounded runtime recovery proposal; do not interpret the
-full-release target as a waiver of qualification, silent resampling or budget reset.
-Software: usable authored view, dispatch guard and CAP adapter; W1–W7 incomplete.
-Model: one two-stage operational result, runtime gate failed. Study: not started.
-Original research completion: open. Fixed week-one deadline and heartbeat unchanged.
+Next: checkpoint this tested code, append fresh completion receipt and approved
+budget/configuration manifest to the SAME research.sqlite, then execute at most
+two new fixed recovery cases serially with no concurrent software checks. Stop
+on either failure; never resample old cases. If qualified, continue authored protocol
+UI and WZDx safe development admission before freezing the study. Software partial;
+model gate failed pending approved recovery; study not started; original gates open.
 
 ## Active continuation and R2 — October 17
 

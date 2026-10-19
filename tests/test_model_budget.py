@@ -240,3 +240,64 @@ def test_interrupted_worker_retains_prefix_and_budget_after_recovery(tmp_path):
     assert budget.attempts()[0]["server_complete"] == 0
     assert run_worker(store, gateway, max_seconds=10) == []
     assert len(budget.attempts()) == 1
+
+
+def recovery_setup(tmp_path):
+    budget, cases = setup(tmp_path)
+    for case, stage in [(c, s) for c in cases for s in ("compact-propose", "compact-review")][:5]:
+        done(budget, reserve(budget, case, stage))
+    new = [digest({"approved_new": i}) for i in range(2)]
+    return budget, cases, new
+
+
+def test_approved_recovery_preserves_old_records_and_counts(tmp_path):
+    budget, old, new = recovery_setup(tmp_path)
+    with budget._db() as db:
+        before = [tuple(r) for r in db.execute("SELECT * FROM week_budget")]
+        phase = [tuple(r) for r in db.execute("SELECT * FROM week_phase")]
+    attempts = budget.attempts()
+    budget.approve_recovery(new, {"revised": True}, "a" * 64)
+    recovered = AttemptBudget(budget.database)
+    recovered.approve_recovery(new, {"revised": True}, "a" * 64)
+    assert recovered.attempts() == attempts
+    with recovered._db() as db:
+        assert before == [tuple(r) for r in db.execute("SELECT * FROM week_budget")]
+        assert phase == [tuple(r) for r in db.execute("SELECT * FROM week_phase")]
+    with pytest.raises(ValueError, match="not in frozen"):
+        reserve(recovered, old[-1])
+    with pytest.raises(ValueError, match="Configuration"):
+        reserve(recovered, new[0])
+    for case in new:
+        for stage in ("compact-propose", "compact-review"):
+            done(
+                recovered,
+                recovered.reserve(
+                    "qualification", case, "structured", stage, {}, {"revised": True}
+                ),
+            )
+    assert len(recovered.attempts()) == 9
+    with pytest.raises(RuntimeError, match="limit exhausted"):
+        recovered.reserve(
+            "qualification", new[0], "structured", "compact-propose", {}, {"revised": True}
+        )
+    with pytest.raises(ValueError, match="differs"):
+        recovered.approve_recovery(new, {"revised": False}, "a" * 64)
+    with pytest.raises(ValueError, match="fifteen"):
+        recovered.register_phase("study", [digest({"study": i}) for i in range(16)], {})
+
+
+def test_recovery_cannot_extend_wrong_baseline_or_clear_unresolved_call(tmp_path):
+    budget, cases = setup(tmp_path)
+    new = [digest({"new": i}) for i in range(2)]
+    with pytest.raises(ValueError, match="five prior"):
+        budget.approve_recovery(new, {}, "a" * 64)
+    with pytest.raises(ValueError, match="must be new"):
+        budget.approve_recovery(cases[:2], {}, "a" * 64)
+    for case, stage in [(c, s) for c in cases for s in ("compact-propose", "compact-review")][:4]:
+        done(budget, reserve(budget, case, stage))
+    pending = reserve(budget, cases[2])
+    budget.finish(pending, b"", 90, "Timeout")
+    budget.approve_recovery(new, {}, "a" * 64)
+    with pytest.raises(RuntimeError, match="Unresolved"):
+        reserve(budget, new[0])
+    assert len(budget.attempts()) == 5

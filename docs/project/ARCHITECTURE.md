@@ -689,3 +689,16 @@ unchanged cap_policy.inspect_cap and revision.chains.inspect_chain. It returns t
 full policy report alongside representable contexts and explicit unadapted versions.
 No real admission or UI input route is enabled. See REVISION_CHAIN_DESIGN.md and
 outputs/authored_cap_chain_v1/ for retained source-only examples and limitations.
+
+## October 19 additive runtime and policy boundaries
+
+Authored GTFS/WZDx policies -> revision/snapshot_adapters -> revision/chains; no
+network, model or catalog mutation. Snapshot reports retain original policy detail.
+ModelConfig compact-lowmem-v3 permits only4096/256; old interfaces still require
+>=8192 context. The existing worker selects compact extraction for either compact
+interface. New prompt explicitly explains zero-based source indices. Historical
+executed implementation bytes retained in outputs/week_one_runtime_recovery_v1/
+original_implementation plus Git25d751e; new permits require the new implementation
+pin. AttemptBudget.approve_recovery appends one immutable two-case amendment after
+exactly five old reservations, preserving old contract/manifests/counts. Unresolved
+server work still blocks dispatch. No model result establishes execution authority.

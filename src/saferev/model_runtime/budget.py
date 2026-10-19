@@ -106,6 +106,76 @@ class AttemptBudget:
                 raise ValueError("Existing week-one budget contract differs")
             db.execute("INSERT OR IGNORE INTO week_budget VALUES (1,?)", (encoded,))
 
+    @staticmethod
+    def _recovery(db: sqlite3.Connection) -> dict[str, object] | None:
+        exists = db.execute(
+            "SELECT 1 FROM sqlite_master WHERE type='table' AND name='week_recovery'"
+        ).fetchone()
+        if not exists:
+            return None
+        row = db.execute("SELECT manifest FROM week_recovery WHERE id=1").fetchone()
+        if row is None:
+            return None
+        value = parse_json(row[0])
+        if not isinstance(value, dict):
+            raise ValueError("Invalid recovery manifest")
+        return value
+
+    def approve_recovery(
+        self, cases: list[str], configuration: dict[str, object], approval_sha256: str
+    ) -> None:
+        """Append the explicitly approved 9/95 amendment; never reset original records.
+
+        This is an operator action, not authority inferred from a model response.
+        The approval hash binds the maintained decision artifact; callers must have
+        external authorization. Repeating the identical amendment is idempotent.
+        """
+        if (
+            len(cases) != 2
+            or len(set(cases)) != 2
+            or any(
+                len(c) != 64 or any(ch not in "0123456789abcdef" for ch in c)
+                for c in [*cases, approval_sha256]
+            )
+        ):
+            raise ValueError("Recovery requires two unique case hashes and approval hash")
+        manifest = {
+            "version": "week-one-approved-recovery-v1",
+            "cases": cases,
+            "configuration": configuration,
+            "approval_sha256": approval_sha256,
+            "limits": {"qualification": 9, "study": 95},
+            "total": 104,
+        }
+        encoded = canonical(manifest).decode()
+        with self._db() as db:
+            db.execute("BEGIN IMMEDIATE")
+            previous = self._recovery(db)
+            if previous is not None:
+                if previous != manifest:
+                    raise ValueError("Frozen recovery amendment differs")
+                return
+            original = db.execute("SELECT contract FROM week_budget WHERE id=1").fetchone()
+            phase = db.execute(
+                "SELECT manifest FROM week_phase WHERE phase='qualification'"
+            ).fetchone()
+            if original is None or phase is None:
+                raise ValueError("Original budget and qualification manifest required")
+            prior = parse_json(phase[0])
+            if not isinstance(prior, dict) or not set(cases).isdisjoint(prior["cases"]):
+                raise ValueError("Recovery cases must be new; no resampling")
+            counts = dict(db.execute("SELECT phase,count(*) FROM week_attempt GROUP BY phase"))
+            if (
+                counts != {"qualification": 5}
+                or db.execute("SELECT 1 FROM week_phase WHERE phase='study'").fetchone()
+            ):
+                raise ValueError("Recovery amendment requires five prior attempts and no study")
+            db.execute(
+                "CREATE TABLE week_recovery (id INTEGER PRIMARY KEY CHECK(id=1), "
+                "manifest TEXT NOT NULL, approved_at TEXT NOT NULL)"
+            )
+            db.execute("INSERT INTO week_recovery VALUES (1,?,?)", (encoded, _now()))
+
     def register_phase(
         self, phase: Phase, cases: list[str], configuration: dict[str, object]
     ) -> None:
@@ -118,6 +188,8 @@ class AttemptBudget:
         manifest = canonical({"cases": cases, "configuration": configuration}).decode()
         with self._db() as db:
             db.execute("BEGIN IMMEDIATE")
+            if phase == "study" and self._recovery(db) is not None and len(cases) > 15:
+                raise ValueError("Approved recovery study is limited to fifteen cases")
             old = db.execute("SELECT manifest FROM week_phase WHERE phase=?", (phase,)).fetchone()
             if old is not None and old[0] != manifest:
                 raise ValueError("Frozen phase manifest differs; no reset/substitution")
@@ -142,7 +214,14 @@ class AttemptBudget:
         with self._db() as db:
             db.execute("BEGIN IMMEDIATE")
             row = db.execute("SELECT manifest FROM week_phase WHERE phase=?", (phase,)).fetchone()
-            manifest = None if row is None else parse_json(row[0])
+            recovery = self._recovery(db)
+            manifest = (
+                recovery
+                if recovery is not None and phase == "qualification"
+                else None
+                if row is None
+                else parse_json(row[0])
+            )
             if not isinstance(manifest, dict) or case_sha not in manifest["cases"]:
                 raise ValueError("Case not in frozen phase manifest")
             if manifest["configuration"] != configuration:
@@ -150,7 +229,8 @@ class AttemptBudget:
             if db.execute("SELECT 1 FROM week_attempt WHERE server_complete=0").fetchone():
                 raise RuntimeError("Unresolved inference; server completion is not established")
             counts = dict(db.execute("SELECT phase,count(*) FROM week_attempt GROUP BY phase"))
-            if counts.get(phase, 0) >= LIMITS[phase] or sum(counts.values()) >= 104:
+            limits = LIMITS if recovery is None else {"qualification": 9, "study": 95}
+            if counts.get(phase, 0) >= limits[phase] or sum(counts.values()) >= 104:
                 raise RuntimeError("Cumulative model attempt limit exhausted")
             attempt_id = str(uuid4())
             try:

@@ -1,0 +1,9 @@
+{
+  "src/saferev/research_model.py": "a5273831bdee69d4baba557d1b5dc02c7a33447577228d127c897b7def5c619d",
+  "src/saferev/research_worker.py": "259e6820af78c80df100e4d84748ce09e8f235b7d21a1ff3b57b00c3f4780ef4",
+  "src/saferev/research_contract.py": "197093d7d40c69934eaae395ee4a59fe043cc7b9bfd8adef23896d02ac48a6cd",
+  "src/saferev/research_native.py": "41405a4e104031d1c8b673d9ae695a7a7d3108b5813dc84d379a7297eb145b6d",
+  "src/saferev/research_store.py": "2c0e6f8c5934a94d4289ab0d0ba3527296e28b3d2b5eb2bcb04d4d20f5d3067f",
+  "src/saferev/research_admission.py": "af36d998aa6e045c9952ad7d0c16c1f3879a9f93c4821e20b5aeb62ab4e07f47",
+  "src/saferev/claim_contract.py": "009eae996f495ef5e8c8560539381a0035f8ddbebcec3a592917970a417f3c73"
+}

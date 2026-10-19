@@ -168,3 +168,7 @@ R2 authored scoped-change view: Revision research → Scoped changes. Core compa
 and new examples live in src/saferev/revision/{comparison,demo}.py; presentation in
 src/saferev/ui/change_inspection.py. Evidence: outputs/scoped_change_view_v1/;
 design: docs/REVISION_CHAIN_DESIGN.md. Real-source adapters/admission remain pending.
+
+- Week-one approved runtime amendment: project/WEEK_ONE_RUNTIME_RECOVERY_PROPOSAL_2026-10-18.md.
+- Authored snapshot adapter evidence: ../outputs/authored_snapshot_chains_v1/.
+- Revised runtime checks and retained prior implementation: ../outputs/week_one_runtime_recovery_v1/.

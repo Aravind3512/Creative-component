@@ -307,3 +307,11 @@ accuracy. No human annotation dependency was introduced. Preserve historical ter
 and frozen protocols. Existing five-hour heartbeat continues in this chat, with
 manual resumes for random availability. Fixed timestamps and consumed budgets live
 in shared state/worklog and cannot reset across wakes.
+
+## October 18, 2026 — Approved bounded runtime recovery
+
+User explicitly approved the linked WEEK_ONE_RUNTIME_RECOVERY_PROPOSAL_2026-10-18.md:
+9 qualification /95 study /104 total, two new fixed cases, context4096/output256.
+Preserve original contracts and five consumed attempts; append a revision. Both new
+cases must complete two stages; stop on failure. Study12 authored+up to3 real; no
+other acceptance waiver. This supersedes old8/96 instructions, not original evidence.

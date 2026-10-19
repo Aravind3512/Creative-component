@@ -94,3 +94,14 @@ This is an API-to-inspector increment; GTFS/WZDx policy adapters and UI protocol
 selection remain pending. Real admission, claim extraction and semantic assessment
 remain separate requirements. The eight focused checks and full-suite results are
 software evidence, not benchmark or semantic accuracy evidence.
+
+## Authored snapshot-policy adapters — October 19
+
+revision/snapshot_adapters.py projects eligible GTFS/WZDx policy observations into
+read-only SourceContext chains. Policy namespaces, entity IDs, timestamps and whole
+capture hashes bind each endpoint. Full policy reports retain repeats, conflicts,
+missing context, disappearance and scope drift; any candidate issue withholds an
+edge. Older ancestry stays UNKNOWN. No eligibility, semantic or quota claim follows
+from the AUTHORED stream label. APIs require authored inputs; real safe admission is
+a separate boundary. Input count/aggregate bytes are bounded before projection.
+Six saved input/report pairs round-trip: outputs/authored_snapshot_chains_v1/.

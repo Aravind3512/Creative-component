@@ -196,7 +196,10 @@ def process_job(store: ResearchStore, job: Job, gateway: ModelGateway, deadline:
             )
             return
         original = packet.model_dump(mode="json")
-        compact = gateway.configuration().get("interface") == "compact-native-v2"
+        compact = gateway.configuration().get("interface") in {
+            "compact-native-v2",
+            "compact-lowmem-v3",
+        }
         extraction = (
             validate_extraction(declared_extraction(packet), packet)
             if compact

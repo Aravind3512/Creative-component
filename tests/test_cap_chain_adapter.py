@@ -103,3 +103,8 @@ def test_missing_reference_offset_is_normalized_consistently():
     assert result.chain.contexts[0].missing_direct_predecessors[0].version_id == (
         "2026-10-18T06:00:00+00:00"
     )
+
+
+def test_cap_batch_bound_precedes_projection():
+    with pytest.raises(ValueError, match="input bound"):
+        inspect_authored_cap([source("a", 1)] * 501)

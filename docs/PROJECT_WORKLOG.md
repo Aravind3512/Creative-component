@@ -5448,3 +5448,41 @@ User answered the runtime preference: continue toward the FULL week-one release.
 That keeps full acceptance as the target; it does not waive qualification, authorize
 silent resampling, or reset/extend the frozen budgets. Continue independent software
 and prepare a concrete bounded runtime recovery proposal before changing experiments.
+
+### October 19, 2026 — Authored snapshot adapters and approved recovery implementation
+
+Recovered prior verified25d751e checkpoint and unfinished adapter checks. GTFS/WZDx
+adapters preserve policy namespaces, capture identities and complete policy reports;
+only eligible issue-free observations become read-only chain edges. Missing context,
+clock conflict, repeats, disappearance, publisher boundaries and scope drift remain
+explicit. Added early count/byte limits also to CAP. Six authored input/report pairs
+round-trip from saved bytes; no real access/quota/model result. Checks24focused/0.26s,
+981full/29.98s, Ruff and strict Mypy85files passed. Updated ownership/design/map.
+
+Recorded the user's explicit “Approve this bounded recovery proposal”:9/95/104,
+new two-case4096/256 runtime, up to3real study pairs. PRD amended additively; saved
+prompt and existing ACTIVE five-hour automation verified identical, destination and
+notification preference preserved. No repeat approval needed. Proposal input bytes
+retain their original proposal label; the accepted decision supplies authorization.
+
+Implemented AttemptBudget.approve_recovery: append immutable revision only at five
+old reservations/no study, retain original contract/manifests, reject reuse/config
+substitution, enforce revised cumulative caps and unresolved-inference block. Legacy
+behavior unchanged without amendment. ModelConfig new compact-lowmem-v3 restricts
+4096/256; legacy interfaces still >=8192. New prompt explains zero-based source
+indices; existing two-stage worker supports new interface. Archived exact previously
+executed pin files before edits. Tests prove preserved records, no reset, unresolved
+block, fixed new configuration, raw output-limit retention and two-stage integration.
+Latest checks15focused/1.73s;986full/35.47s; whole Ruff and strict Mypy85files pass.
+No UI change. Graph coverage lacked matching paths; direct source checks covered
+model/worker/budget/adapters. No source-policy or frozen packet bytes altered.
+
+Review identified original budget overwrite risk and legacy config weakening risk:
+resolved with additive amendment and interface-specific validation. Fresh14:15:07Z
+process/socket/log-holder observation proves prior backend exit; retained receipt.
+No recovery calls dispatched yet; five original attempts remain counted. Total
+active time cannot be reconstructed across random availability gaps; fixed deadline
+and active-hour contract retained. Reported command times are actual, not total.
+Next: checkpoint; snapshot original DB, append completion proof and recovery manifest,
+then serial new-case qualification with no checks concurrent. Stop on failure.
+Full release still conditional on runtime and real admission; study remains unstarted.

@@ -45,6 +45,8 @@ def _identity(record: CapRecord) -> SourceIdentity:
 
 def inspect_authored_cap(sources: Sequence[CapSource]) -> AuthoredCapChain:
     """Read supplied authored bytes only; no capture/admission/reference quota authority."""
+    if len(sources) > 500 or sum(len(s.data) for s in sources) > 50_000_000:
+        raise ValueError("Authored CAP input bound exceeded")
     checked = [CapSource.model_validate(s.model_dump()) for s in sources]
     if any(not s.context.stream_id.startswith("AUTHORED-") for s in checked):
         raise ValueError("This adapter requires explicit AUTHORED- source streams")

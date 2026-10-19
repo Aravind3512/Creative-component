@@ -1,0 +1,241 @@
+{
+  "version": "authored-snapshot-chain-v1",
+  "material_kind": "AUTHORED_FIXTURE",
+  "policy": {
+    "snapshots": [
+      {
+        "context": {
+          "publisher": "fixture",
+          "stream_id": "AUTHORED-GTFS",
+          "endpoint": "https://example.org/feed",
+          "raw_path": "fixture.pb",
+          "raw_sha256": "3431205b7f661ec33a463daeefca05de9f9347a689fcf032a2dc70840d1cce39",
+          "capture_id": "fixture",
+          "retrieved_at": "1970-01-01T00:01:40Z",
+          "receipt_bound": true,
+          "truncated": false,
+          "response_status": 200,
+          "static": {
+            "dataset_id": "fixture",
+            "feed_version": "fixture-v1",
+            "zip_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+            "context_receipt_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+            "realtime_endpoint": "https://example.org/feed",
+            "valid_from": "1970-01-01T00:00:00Z",
+            "valid_until": "1970-01-01T00:16:40Z",
+            "proof": "REALTIME_VERSION_MATCH"
+          }
+        },
+        "observed_sha256": "3431205b7f661ec33a463daeefca05de9f9347a689fcf032a2dc70840d1cce39",
+        "source_timestamp": "1970-01-01T00:00:10Z",
+        "retained_header": {
+          "gtfs_realtime_version": "2.0",
+          "timestamp": "10",
+          "feed_version": "fixture-v1"
+        },
+        "entities": [
+          {
+            "path": "entity[0]",
+            "entity_id": "a",
+            "retained_fields": {
+              "id": "a",
+              "alert": {
+                "informed_entity": [
+                  {
+                    "agency_id": "agency",
+                    "route_id": "route",
+                    "stop_id": "stop"
+                  }
+                ],
+                "header_text": {
+                  "translation": [
+                    {
+                      "text": "fixture",
+                      "language": "en"
+                    }
+                  ]
+                },
+                "description_text": {
+                  "translation": [
+                    {
+                      "text": "fixture description",
+                      "language": "en"
+                    }
+                  ]
+                }
+              }
+            },
+            "content_sha256": "85d3bf9d28d92d8535c45330d4fffb8cb2ab7fa14570a84d7aae5c0df6cd2dae",
+            "alert": {
+              "informed_entity": [
+                {
+                  "agency_id": "agency",
+                  "route_id": "route",
+                  "stop_id": "stop"
+                }
+              ],
+              "header_text": {
+                "translation": [
+                  {
+                    "text": "fixture",
+                    "language": "en"
+                  }
+                ]
+              },
+              "description_text": {
+                "translation": [
+                  {
+                    "text": "fixture description",
+                    "language": "en"
+                  }
+                ]
+              }
+            },
+            "issues": [],
+            "ignored_display_period_issues": [],
+            "period_basis": "WHILE_PRESENT",
+            "selector_semantics": "OR_OF_COMPLETE_CONJUNCTIONS",
+            "service_restored": "NOT_ASSESSED"
+          }
+        ],
+        "issues": [],
+        "context_gaps": [],
+        "complete_bound_feed": true,
+        "known_period_fields": [
+          "active_period",
+          "communication_period",
+          "impact_period"
+        ]
+      },
+      {
+        "context": {
+          "publisher": "fixture",
+          "stream_id": "AUTHORED-GTFS",
+          "endpoint": "https://example.org/feed",
+          "raw_path": "fixture.pb",
+          "raw_sha256": "f7c5e3eabdd79ad73dd144ffb63e8345713f6309db7edb21547bb18332658794",
+          "capture_id": "fixture",
+          "retrieved_at": "1970-01-01T00:01:40Z",
+          "receipt_bound": true,
+          "truncated": false,
+          "response_status": 200,
+          "static": {
+            "dataset_id": "fixture",
+            "feed_version": "fixture-v1",
+            "zip_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+            "context_receipt_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+            "realtime_endpoint": "https://example.org/feed",
+            "valid_from": "1970-01-01T00:00:00Z",
+            "valid_until": "1970-01-01T00:16:40Z",
+            "proof": "REALTIME_VERSION_MATCH"
+          }
+        },
+        "observed_sha256": "f7c5e3eabdd79ad73dd144ffb63e8345713f6309db7edb21547bb18332658794",
+        "source_timestamp": "1970-01-01T00:00:20Z",
+        "retained_header": {
+          "gtfs_realtime_version": "2.0",
+          "timestamp": "20",
+          "feed_version": "fixture-v1"
+        },
+        "entities": [
+          {
+            "path": "entity[0]",
+            "entity_id": "a",
+            "retained_fields": {
+              "id": "a",
+              "alert": {
+                "informed_entity": [
+                  {
+                    "agency_id": "agency",
+                    "route_id": "route",
+                    "stop_id": "stop"
+                  }
+                ],
+                "header_text": {
+                  "translation": [
+                    {
+                      "text": "fixture",
+                      "language": "en"
+                    }
+                  ]
+                },
+                "description_text": {
+                  "translation": [
+                    {
+                      "text": "fixture description",
+                      "language": "en"
+                    }
+                  ]
+                }
+              }
+            },
+            "content_sha256": "85d3bf9d28d92d8535c45330d4fffb8cb2ab7fa14570a84d7aae5c0df6cd2dae",
+            "alert": {
+              "informed_entity": [
+                {
+                  "agency_id": "agency",
+                  "route_id": "route",
+                  "stop_id": "stop"
+                }
+              ],
+              "header_text": {
+                "translation": [
+                  {
+                    "text": "fixture",
+                    "language": "en"
+                  }
+                ]
+              },
+              "description_text": {
+                "translation": [
+                  {
+                    "text": "fixture description",
+                    "language": "en"
+                  }
+                ]
+              }
+            },
+            "issues": [],
+            "ignored_display_period_issues": [],
+            "period_basis": "WHILE_PRESENT",
+            "selector_semantics": "OR_OF_COMPLETE_CONJUNCTIONS",
+            "service_restored": "NOT_ASSESSED"
+          }
+        ],
+        "issues": [],
+        "context_gaps": [],
+        "complete_bound_feed": true,
+        "known_period_fields": [
+          "active_period",
+          "communication_period",
+          "impact_period"
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "namespace": "[\"fixture\",\"AUTHORED-GTFS\",\"https://example.org/feed\",[\"fixture\",\"fixture-v1\",\"0000000000000000000000000000000000000000000000000000000000000000\"]]",
+        "entity_id": "a",
+        "parent_snapshot": "3431205b7f661ec33a463daeefca05de9f9347a689fcf032a2dc70840d1cce39",
+        "child_snapshot": "f7c5e3eabdd79ad73dd144ffb63e8345713f6309db7edb21547bb18332658794",
+        "parent_content": "85d3bf9d28d92d8535c45330d4fffb8cb2ab7fa14570a84d7aae5c0df6cd2dae",
+        "child_content": "85d3bf9d28d92d8535c45330d4fffb8cb2ab7fa14570a84d7aae5c0df6cd2dae",
+        "kind": "REPEAT",
+        "source_order_eligible": false,
+        "issues": [],
+        "semantic_status": "NOT_ASSESSED",
+        "removal_reason": "UNKNOWN",
+        "authenticated_lineage": false
+      }
+    ],
+    "benchmark_eligibility": "NOT_ASSESSED"
+  },
+  "chain": null,
+  "namespaces": {},
+  "withheld": [
+    "candidate[0]:REPEAT"
+  ],
+  "semantic_status": "NOT_EVALUATED",
+  "real_sequence_quota_credit": 0,
+  "execution_authorized": false
+}

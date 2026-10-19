@@ -1,0 +1,13 @@
+{
+  "version": "operator-process-exit-proof-v1",
+  "observed_at": "2026-10-19T14:15:07.421993+00:00",
+  "ollama_processes": [],
+  "listener_returncode": 1,
+  "listener_stdout": "",
+  "listener_stderr": "",
+  "log_holder_returncode": 1,
+  "log_holder_stdout": "",
+  "log_holder_stderr": "",
+  "basis": "No Ollama server or runner process, no listener11434 and no holder of prior owned log; prior backend execution has ended. Failure/count remain unchanged.",
+  "retry_authorized": false
+}

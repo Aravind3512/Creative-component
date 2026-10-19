@@ -1,0 +1,14 @@
+{
+  "gtfs-change-input.json": "54156dcac7ed19496d34c6cd311bef232a33a4285c68fdd1016ea959d75bf290",
+  "gtfs-change-report.json": "e60b290a7476a4668b7b1f859fccefb68cae27521659c701fe3db4d94a9ee0ea",
+  "gtfs-repeat-input.json": "b978585d2fc8e82c1c7e22725961bae95c54099b010bfde5615039ad2f621306",
+  "gtfs-repeat-report.json": "c7db8486b1aad18ced5d32d45dd95c9121404ba1eb09f05e777fbbd222794572",
+  "gtfs-missing-context-input.json": "4a2a5763e69a3e787ed0822f29758838bc494e53d838f3e2e9a2dcd75f8e7550",
+  "gtfs-missing-context-report.json": "ab0432508e54ad3c756a561a88c3fe9bdd7b8e2890fbdfcdc67965f8f2a7be29",
+  "wzdx-change-input.json": "db398d110add382f38412452ceb90c00eceec6d40ee3433e2f1259bb872523b1",
+  "wzdx-change-report.json": "2b981bd242072c15249e279fa22515f7e644ee67ce0d26bb053a958ec93eb91e",
+  "wzdx-clock-only-input.json": "48be03ff294f8b005272e8070e3feffb2d09e840b5e88e87f6974202284d324a",
+  "wzdx-clock-only-report.json": "a79fd7caf0165a217894671609969b6b8bcf3d1d744f00a738ebc30444bbc692",
+  "wzdx-missing-context-input.json": "9edbc45aa7d9bc558f00c835ccb0f7ce855d0295df4d540a8ed2d5d3b05fd5d1",
+  "wzdx-missing-context-report.json": "a85162f35675b22d3b5414a495aef0ba88f95f9fadaebb2ed358ee70b09af67b"
+}

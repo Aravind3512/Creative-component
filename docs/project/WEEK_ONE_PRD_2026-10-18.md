@@ -6,6 +6,22 @@ Package remains SafeRev/saferev. This is an additive delivery contract; the
 and frozen research evidence remain intact. Execution status is only in the
 [worklog](../PROJECT_WORKLOG.md) and its [state summary](STATE.md).
 
+## Approved runtime amendment — October 18, 2026
+
+The user's explicit approval of [the bounded recovery proposal](WEEK_ONE_RUNTIME_RECOVERY_PROPOSAL_2026-10-18.md)
+supersedes the original numeric limits below. Retain those original requirements as
+history: cumulative qualification **9**, study **95**, total **104**. All five prior
+reservations remain counted. Two additional fixed cases permit at most four calls,
+using separately pinned qwen3:4b context4096/generation256, timeout90 and no retries.
+Both new cases must complete valid LLM annotation and separate LLM verification
+within declared limits. Stop this recovery protocol if either case fails. Fresh
+server-completion evidence must resolve the prior timeout before dispatch. Do not
+run software checks concurrently with the recovery inference batch.
+
+The study now contains 12 authored cases plus at most3 eligible real pairs (15cases,
+at most90planned calls); >=1 real pair and every other W1–W7 acceptance gate remain.
+No budget, timestamp, historical failure or original research target is reset.
+
 ## 1. Completion contract and feasibility
 
 Deliver a usable local release plus a bounded research study within seven calendar
