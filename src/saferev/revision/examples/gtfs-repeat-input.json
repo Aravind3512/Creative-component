@@ -1,0 +1,52 @@
+[
+  {
+    "data_base64": "ChMKAzIuMBgKIgpmaXh0dXJlLXYxEkoKAWEqRSoVCgZhZ2VuY3kSBXJvdXRlKgRzdG9wUg8KDQoHZml4dHVyZRICZW5aGwoZChNmaXh0dXJlIGRlc2NyaXB0aW9uEgJlbg==",
+    "context": {
+      "publisher": "fixture",
+      "stream_id": "AUTHORED-GTFS",
+      "endpoint": "https://example.org/feed",
+      "raw_path": "fixture.pb",
+      "raw_sha256": "3431205b7f661ec33a463daeefca05de9f9347a689fcf032a2dc70840d1cce39",
+      "capture_id": "fixture",
+      "retrieved_at": "1970-01-01T00:01:40Z",
+      "receipt_bound": true,
+      "truncated": false,
+      "response_status": 200,
+      "static": {
+        "dataset_id": "fixture",
+        "feed_version": "fixture-v1",
+        "zip_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "context_receipt_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+        "realtime_endpoint": "https://example.org/feed",
+        "valid_from": "1970-01-01T00:00:00Z",
+        "valid_until": "1970-01-01T00:16:40Z",
+        "proof": "REALTIME_VERSION_MATCH"
+      }
+    }
+  },
+  {
+    "data_base64": "ChMKAzIuMBgUIgpmaXh0dXJlLXYxEkoKAWEqRSoVCgZhZ2VuY3kSBXJvdXRlKgRzdG9wUg8KDQoHZml4dHVyZRICZW5aGwoZChNmaXh0dXJlIGRlc2NyaXB0aW9uEgJlbg==",
+    "context": {
+      "publisher": "fixture",
+      "stream_id": "AUTHORED-GTFS",
+      "endpoint": "https://example.org/feed",
+      "raw_path": "fixture.pb",
+      "raw_sha256": "f7c5e3eabdd79ad73dd144ffb63e8345713f6309db7edb21547bb18332658794",
+      "capture_id": "fixture",
+      "retrieved_at": "1970-01-01T00:01:40Z",
+      "receipt_bound": true,
+      "truncated": false,
+      "response_status": 200,
+      "static": {
+        "dataset_id": "fixture",
+        "feed_version": "fixture-v1",
+        "zip_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "context_receipt_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+        "realtime_endpoint": "https://example.org/feed",
+        "valid_from": "1970-01-01T00:00:00Z",
+        "valid_until": "1970-01-01T00:16:40Z",
+        "proof": "REALTIME_VERSION_MATCH"
+      }
+    }
+  }
+]

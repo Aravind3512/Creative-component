@@ -5486,3 +5486,59 @@ and active-hour contract retained. Reported command times are actual, not total.
 Next: checkpoint; snapshot original DB, append completion proof and recovery manifest,
 then serial new-case qualification with no checks concurrent. Stop on failure.
 Full release still conditional on runtime and real admission; study remains unstarted.
+
+### October 19 — Approved runtime recovery failure retained
+
+Checkpointa18f75e1332eeb91c43c4e6362557221894406e3 pushed; remote tree
+074a3cbab7967c713483731f0ae3bb2082326978 matched. Initial automatic Git review rejected
+the main push as unauthorized; presenting the user-supplied explicit checkpoint
+authorization and fetched compatible history resolved review. No force/alternate
+remote used. Archived original DB, appended fresh process-exit completion receipt
+and immutable approved recovery budget/configuration/case manifest. Five old counts
+retained. Verified installed qwen3:4b digest; temporary foreground localhost server.
+
+Ran fixed recovery case1 once with no tests/typechecks concurrent. Annotation
+ReadTimeout90.136s gateway,90.240UTC/90.267monotonic case duration, zero receivedraw.
+Server logged prompt1924tokens/context4096 and cancellation/release/idle; no truncation
+reported. No completed output or reliable failed-call token total. Saved raw server
+log, failed attempt, result, manifest and completion receipt. Interrupted owned
+foreground server after idle. Case2 not dispatched because the approved protocol
+stops on either failure. Six total reservations,0study; catalogs unchanged.
+
+This is a failed runtime qualification, not a negative semantic score or full release.
+No resampling/budget reset; remaining capacity is not authority for a new protocol.
+Next: independent protocol UI and WZDx admission. Another runtime recovery needs an
+explicit new bounded decision. Total active time remains unknown; measured call/check
+durations are retained separately and do not count availability gaps.
+
+### October 19 — Source protocol inspection UI milestone
+
+Added revision/protocol_examples.py, packaged12authored source input resources with
+hash manifest, ui/protocol_inspection.py and the Source protocol chains tab in the
+existing research workspace. Source policies recompute read-only reports: declared
+CAP links, snapshot candidate links, missing/conflicting context, full retained
+fields and download. It does not merge structural links with semantic claim support.
+Added package-data configuration; preserved prior evidence, legacy policies and
+existing scoped comparison. Tests cover all families/cases, exact source-byte copies,
+tamper rejection and Streamlit family/context interactions. Ownership/architecture
+updated. No real source/model/catalog interaction from UI.
+
+Actual checks7focused/2.37s (AppTest included),992full/31.65s, whole Ruff, strict
+Mypy87files pass. All12cases load through installed editable package from/private/tmp.
+Wheel build attempt failed: setuptools is not installed; retained precise limitation,
+no dependency install. Resource declaration and installed package verified; wheel
+portability not claimed. No code changed after passing checks.
+
+Review: repo-relative resource assumptions avoided with importlib.resources; wrong
+case/path rejected by allowlist, corrupted source input fails its pinned checksum.
+Original five attempt payloads/results, contract/manifests and all old/new catalogs
+verified unchanged except appended completion proof and new recovery records.
+Recovery is terminal at6/104attempts,0study. Proposed a concrete longer-timeout local
+experiment or resource alternative in WEEK_ONE_TIMEOUT_DECISION_2026-10-19.md; no
+new dispatch authority. Budget changes need user approval per the accepted stop rule.
+
+Next immediate software action: versioned WZDx safe-view boundary with fixture
+protected-sibling/context/hash rejection tests, before eligible retained real-data
+admission. Do not repeat the unchanged v1 denial or failed model requests. Deadline
+remainsOctober25T05:30:32Z. Total active time unknown; current bounded checks/call
+times retained; no Codex token estimate or availability-gap charge.

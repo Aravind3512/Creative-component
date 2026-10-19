@@ -84,3 +84,5 @@ src/saferev/model_runtime/budget.py	model_integration	additive_feature_boundary	
 src/saferev/model_runtime/qualification.py	model_integration	additive_feature_boundary	tests/test_model_budget.py
 src/saferev/revision/cap_adapter.py	change_assessment	additive_feature_boundary	tests/test_cap_chain_adapter.py
 src/saferev/revision/snapshot_adapters.py	change_assessment	additive_authored_policy_boundary	tests/test_snapshot_chain_adapters.py
+src/saferev/revision/protocol_examples.py	change_assessment	packaged_authored_policy_examples	tests/test_protocol_inspection.py
+src/saferev/ui/protocol_inspection.py	presentation	read_only_authored_policy_inspector	tests/test_protocol_inspection.py

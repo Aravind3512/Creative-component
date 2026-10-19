@@ -1,0 +1,21 @@
+{
+  "status": "FAILED_STOPPED",
+  "completed_recovery_cases": 0,
+  "scheduled_cases": 2,
+  "case_1": "FAILED_ANNOTATION_READ_TIMEOUT",
+  "case_2": "NOT_DISPATCHED_PROTOCOL_STOP",
+  "qualification_attempts_consumed": 6,
+  "qualification_cap": 9,
+  "study_attempts": 0,
+  "study_cap": 95,
+  "total_cap": 104,
+  "new_calls_consumed": 1,
+  "utc_case_seconds": 90.239909,
+  "monotonic_case_seconds": 90.2672251670001,
+  "raw_response_bytes": 0,
+  "usage": "unknown for failed call",
+  "prior_backend_resolved": true,
+  "new_backend_completion": "operator cancellation/idle receipt retained",
+  "study_expansion_allowed": false,
+  "semantic_accuracy": "not established"
+}

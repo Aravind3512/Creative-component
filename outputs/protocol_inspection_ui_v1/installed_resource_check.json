@@ -1,0 +1,79 @@
+{
+  "cwd": "/private/tmp",
+  "installed_editable_package": true,
+  "cases": [
+    {
+      "family": "NWS",
+      "case": "Declared update and cancellation",
+      "version": "authored-cap-chain-v1",
+      "execution_authorized": false
+    },
+    {
+      "family": "NWS",
+      "case": "Missing declared parent",
+      "version": "authored-cap-chain-v1",
+      "execution_authorized": false
+    },
+    {
+      "family": "NWS",
+      "case": "Conflicting parent versions",
+      "version": "authored-cap-chain-v1",
+      "execution_authorized": false
+    },
+    {
+      "family": "IPAWS",
+      "case": "Declared update and cancellation",
+      "version": "authored-cap-chain-v1",
+      "execution_authorized": false
+    },
+    {
+      "family": "IPAWS",
+      "case": "Missing declared parent",
+      "version": "authored-cap-chain-v1",
+      "execution_authorized": false
+    },
+    {
+      "family": "IPAWS",
+      "case": "Conflicting parent versions",
+      "version": "authored-cap-chain-v1",
+      "execution_authorized": false
+    },
+    {
+      "family": "GTFS_RT",
+      "case": "Changed observation",
+      "version": "authored-snapshot-chain-v1",
+      "execution_authorized": false
+    },
+    {
+      "family": "GTFS_RT",
+      "case": "Repeated observation",
+      "version": "authored-snapshot-chain-v1",
+      "execution_authorized": false
+    },
+    {
+      "family": "GTFS_RT",
+      "case": "Missing static context",
+      "version": "authored-snapshot-chain-v1",
+      "execution_authorized": false
+    },
+    {
+      "family": "WZDX",
+      "case": "Changed observation",
+      "version": "authored-snapshot-chain-v1",
+      "execution_authorized": false
+    },
+    {
+      "family": "WZDX",
+      "case": "Clock-only change",
+      "version": "authored-snapshot-chain-v1",
+      "execution_authorized": false
+    },
+    {
+      "family": "WZDX",
+      "case": "Missing publisher context",
+      "version": "authored-snapshot-chain-v1",
+      "execution_authorized": false
+    }
+  ],
+  "wheel_build": "NOT_VERIFIED: existing environment lacks setuptools; no installation attempted"
+}

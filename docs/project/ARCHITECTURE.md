@@ -702,3 +702,9 @@ original_implementation plus Git25d751e; new permits require the new implementat
 pin. AttemptBudget.approve_recovery appends one immutable two-case amendment after
 exactly five old reservations, preserving old contract/manifests/counts. Unresolved
 server work still blocks dispatch. No model result establishes execution authority.
+
+Protocol UI: ui/protocol_inspection -> revision/protocol_examples -> source-policy
+adapters -> chain inspection. Twelve allowlisted input resources under
+revision/examples are byte-identical copies of retained authored evidence, with
+hash manifest and package-data declaration. No arbitrary file input, networking,
+model or database access. Existing scoped change comparison remains separate.

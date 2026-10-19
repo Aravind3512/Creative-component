@@ -1,0 +1,1 @@
+Build attempt: import setuptools.build_meta failed with ModuleNotFoundError: No module named setuptools. No dependency installation attempted. Installed editable package resource check passed from /private/tmp; wheel portability remains unverified.

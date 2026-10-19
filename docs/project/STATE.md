@@ -17,7 +17,7 @@ saved prompt exactly matches automation. Receipt: outputs/week_one_setup_v1/.
 
 Verified prior checkpoint25d751e84047690b3c2947c03dd7a3b04f191a83 (remote SHA/tree
 matched). Current October19 increment completes authored CAP/GTFS/WZDx API adapters;
-protocol UI integration and real admission remain unfinished. Six GTFS/WZDx saved
+protocol UI integration is now verified; real admission remains unfinished. Six GTFS/WZDx saved
 input/report pairs round-trip. Snapshot/CAP focused24passed/0.26s and full981/29.98s.
 
 User explicitly approved the bounded recovery proposal:9qualification/95study/104
@@ -47,12 +47,32 @@ are measured command durations; overlapping work is not additive.24active-hour
 budget/20hour feature cutoff and fixed deadline remain; runtime/admission determine
 full-delivery feasibility. Reforecast remains conditional; no acceptance waiver.
 
-Next: checkpoint this tested code, append fresh completion receipt and approved
-budget/configuration manifest to the SAME research.sqlite, then execute at most
-two new fixed recovery cases serially with no concurrent software checks. Stop
-on either failure; never resample old cases. If qualified, continue authored protocol
-UI and WZDx safe development admission before freezing the study. Software partial;
-model gate failed pending approved recovery; study not started; original gates open.
+Recovery update: tested implementation checkpointa18f75e1332eeb91c43c4e6362557221894406e3
+pushed; remote SHA/tree074a3cbab7967c713483731f0ae3bb2082326978 matched. Original
+DB backed up; approved amendment and fresh prior-completion receipt appended.
+Recovery case1 FAILED annotation with ReadTimeout,90.240UTCseconds/90.267monotonic
+case seconds,0responsebytes. Owned server cancellation/release/idle receipt retained;
+temporary foreground server stopped after idle. Case2 NOT DISPATCHED per approved
+stop rule. Six qualification reservations of9,0study of95,6/104total; no retries,
+no catalog changes. Recovery protocol is FAILED_STOPPED; no further model calls
+under this amendment. Study remains blocked. Evidence:outputs/week_one_runtime_recovery_v1/.
+
+UI milestone: Source protocol chains tab recomputes12packaged authored CAP/GTFS/
+WZDx inputs, showing version/capture links, context diagnostics and policy fields.
+Seven focused tests including Streamlit smoke passed2.37s; full992passed31.65s;
+Ruff and strict Mypy87files pass. All12resources load from the installed editable
+package outside the checkout. Wheel build unavailable (setuptools absent); no
+installation attempted. Evidence:outputs/protocol_inspection_ui_v1/.
+
+Next software: versioned WZDx safe development view with parent/feature/context/
+transform bindings and protected-sibling denial tests, before real correspondence.
+Do not retry the unchanged v1 aggregate denial. Runtime remains terminal FAILED_STOPPED;
+no further calls authorized by the prior amendment. Concrete next decision prepared
+in WEEK_ONE_TIMEOUT_DECISION_2026-10-19.md (PROPOSAL ONLY): explicit same-packet new
+180second experiment,4callsmaximum,10/94/104caps and study-time reforecast, or a
+resource request draft. Approval required before changing experiment/budget.
+Software partial; study not started; original research gates open. Full release
+remains the target, not an achieved result.
 
 ## Active continuation and R2 — October 17
 
