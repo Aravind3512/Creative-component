@@ -56,8 +56,13 @@ plus output must fit before dispatch; no truncation. Approved prospective limits
 16qualification/88study/104total; actual remains12qualification/0study, unresolved0.
 Append immutable allocation amendment; preserve old protocol rows/manifests. No study
 dispatch, application, installation or collection is approved. Historical active
-total UNKNOWN; no deadline/24hour budget extension. Next: save P1 results, implement
-and verify Q2 gateway/probe/preflight, checkpoint before any inference.
+total UNKNOWN; no deadline/24hour budget extension. Q2 software now implemented: context_input.py/context_probe.py plus bounded operator
+drivers.34focused/3.23s,1123full/34.91s,Ruff/Mypy101files pass; no Q2 calls or amendment
+yet. Exact raw framing/schema/codec/full-token proof; source cap20000,8192/512/180s;
+keep_alive0 unloads between inference and tokenizer; legacy interfaces unchanged.
+Initial annotation sizing before case365 timer, dynamic verification sizing inside.
+Next checkpoint before one real admission renewal, freeze manifest/backup/amendment,
+then checkpoint before any inference. Actual12qualification/0study remain.
 
 ## Week-one evidence baseline before O1 (historical limits below)
 

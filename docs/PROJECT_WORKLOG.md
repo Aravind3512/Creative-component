@@ -6413,3 +6413,36 @@ all12old rows. No study/application/collection/installation authority. Pin full
 request and count exact framing plus512output before dispatch; fail closed if not
 established. Estimate60–90active minutes is not a deadline/24hour extension; historical
 active total UNKNOWN. Next save P1, implement/check Q2, checkpoint before calls.
+
+
+### October20 — Q2 additive exact-context probe implemented and checked
+
+P1 measurement/approval checkpoint3ddd7b720ab272b12e3beea68585e492963183ae verified
+remotely, tree7deabfab15417dce3fce11482e4e3d1e996a71fd. Implemented context_input.py
+explicit nonthinking raw Qwen prompt with full schema in counted system text plus
+format grammar, avoiding hidden templating. Full native token proof and512output
+allowance must fit8192 before reservation; observed prompt token count must match.
+Source payload cap20000 retained, raw-before-parse, cap/deadline/malformed failures
+stop. keep_alive0 unloads after each call to avoid concurrent resident model copies
+during tokenization. Old research_model/native/worker/producer/guard files untouched.
+
+context_probe.py appends Q2-only amendment/case/raw tables, externally pinned manifest,
+current real admission/source/hash bindings and assessment-only permits. Four fixed
+case/stage slots, caps16/88/104, interrupted or failed state cannot resample. Separate
+verification gets facts/native candidate, not annotation reason or host rejection;
+rejected host binding stays nonexecutable regardless of verdict. Cached terminal
+resume repeats no stage. Native tokenizer driver uses existing pinned assets only;
+tokenization is not inference. Approval/preparation/runner are separately pin-bound.
+
+Review corrected strict typing/line lengths and the bounded HTTP json_body parameter;
+a mocked tokenizer-wire/cleanup regression covers it. Initial preflight now precedes
+the365second case timer as specified; dynamic verification sizing stays within it.
+34focused/3.23s;1123full/34.91s; whole Ruff and strict Mypy101files pass. Mock tests are
+software evidence only; no Q2 calls/amendment/admission renewal yet. Actual12qual/0study
+remain. No UI change; no redundant Streamlit smoke for unchanged presentation.
+
+Next: checkpoint before one actual current real-pair admission renewal (240second
+bound, no parent/HTTP/registry write), frozen backup/manifest and immutable Q2
+amendment. Then save checkpoint before actual calls. No study/application authority.
+Historical cumulative active hours UNKNOWN; fixed deadline/24hour plan/20hour cutoff
+unchanged. Q2 user-approved estimate60–90minutes is not a resource/time guarantee.

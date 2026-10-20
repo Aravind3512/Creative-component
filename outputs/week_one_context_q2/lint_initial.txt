@@ -1,0 +1,63 @@
+F401 [*] `saferev.model_runtime.response_contract.bounded_native_schema` imported but unused
+  --> src/saferev/model_runtime/context_probe.py:21:53
+   |
+19 | from saferev.model_runtime.context_input import TokenProof, frame_request, verify_context
+20 | from saferev.model_runtime.operational_probe import _now, _object
+21 | from saferev.model_runtime.response_contract import bounded_native_schema
+   |                                                     ^^^^^^^^^^^^^^^^^^^^^
+22 | from saferev.research_contract import (
+23 |     ExtractedCatalog,
+   |
+help: Remove unused import: `saferev.model_runtime.response_contract.bounded_native_schema`
+   |
+20 | from saferev.model_runtime.operational_probe import _now, _object
+   - from saferev.model_runtime.response_contract import bounded_native_schema
+21 | from saferev.research_contract import (
+   |
+
+E501 Line too long (107 > 100)
+   --> src/saferev/model_runtime/context_probe.py:164:101
+    |
+162 |             ):
+163 |                 raise ValueError("Q2 control must be exact exposed O1case1")
+164 |             if db.execute("SELECT count(*) FROM week_probe_case WHERE status='PASSED'").fetchone()[0] != 2:
+    |                                                                                                     ^^^^^^^
+165 |                 raise ValueError("Completed O1 required before Q2")
+166 |             for statement in (
+    |
+
+E501 Line too long (114 > 100)
+   --> src/saferev/model_runtime/context_probe.py:228:101
+    |
+226 |                 raise RuntimeError("Earlier Q2 attempt failed")
+227 |             counts = dict(db.execute("SELECT phase,count(*) FROM week_attempt GROUP BY phase"))
+228 |             if counts.get("qualification", 0) >= 16 or counts.get("study", 0) > 88 or sum(counts.values()) >= 104:
+    |                                                                                                     ^^^^^^^^^^^^^^
+229 |                 raise RuntimeError("Cumulative Q2 allocation exhausted")
+230 |             attempt = str(uuid4())
+    |
+
+E501 Line too long (110 > 100)
+   --> src/saferev/model_runtime/context_probe.py:242:101
+    |
+240 |         with self._db() as db:
+241 |             db.execute("BEGIN IMMEDIATE")
+242 |             row = db.execute("SELECT request,finished_at FROM week_attempt WHERE id=?", (attempt,)).fetchone()
+    |                                                                                                     ^^^^^^^^^^
+243 |             if row is None or row["finished_at"] is not None or _object(row["request"]).get(
+244 |                 "experiment_sha256"
+    |
+
+E501 Line too long (106 > 100)
+   --> src/saferev/model_runtime/context_probe.py:248:101
+    |
+246 |                 raise ValueError("Only pending owned Q2 attempts can retain raw")
+247 |             size, seq = db.execute(
+248 |                 "SELECT coalesce(sum(length(bytes)),0),count(*) FROM week_context_raw WHERE attempt_id=?",
+    |                                                                                                     ^^^^^^
+249 |                 (attempt,),
+250 |             ).fetchone()
+    |
+
+Found 5 errors.
+[*] 1 fixable with the `--fix` option.

@@ -869,3 +869,32 @@ contract plus decoding instructions. Full chat/schema/output token fit remains a
 separate qualification gate. Evidence outputs/study_input_p1/revision_2; initial
 preparation remains retained. Runtime substitution and study dispatch need a separate
 concrete approved protocol, not merely compact characters below20000.
+
+## Approved Q2 assessment-only context qualification — October20
+
+model_runtime.context_input builds an explicit Qwen3 nonthinking system/user/assistant
+frame, with P1 lossless JSON and the full bounded schema in the counted system text.
+It uses Ollama /api/generate raw:true rather than relying on hidden server templating;
+format grammar is also supplied. Exact installed GGUF/tokenizer proof binds full
+prompt SHA/token-array SHA and requires tokens+512≤8192 before reservation/dispatch.
+Raw response is retained before parsing; observed prompt token count must match the
+preflight, and incomplete/capped/malformed results fail. Context8192/output512/temp0/
+timeout≤180/keep_alive0 are pinned; unloading avoids holding two resident model copies
+while the separate token-only tool operates. No automatic retry/download/substitution.
+
+context_probe appends independent Q2 amendment/case/raw tables alongside existing
+week_attempt rows. It requires12resolved old reservations, completed O1, exact real-first
+prepared/certificate/extraction binding, current structural pins and external nonapply
+LOCAL_RESEARCH permits. New caps16/88/104, four fixed slots, failure/interruption stop,
+immutable amendment and external manifest SHA prevent reset/resampling. Initial exact
+annotation preflight is before the365second case timer; candidate-dependent verification
+preflight is within it. Terminal cached delivery repeats no model stage. Native facts
+may reach separate verification after host rejection, with reasoning/rejection withheld;
+no verification verdict can grant execution. Legacy worker/application remains unchanged.
+
+outputs/week_one_context_q2/{prepare.py,run_case.py,native_tokenizer.py} are bounded
+operator drivers. Preparation renews current real admission once with no protected parent
+read, HTTP or registry append, then freezes exact case/configuration/approval pins and
+backs up old ledger bytes before amendment. Tokenizer uses existing local binary/GGUF,
+warmup/generation disabled, closes its temporary owned loopback process, and retains
+exact counts. This software is not actual Q2 qualification until the approved calls pass.

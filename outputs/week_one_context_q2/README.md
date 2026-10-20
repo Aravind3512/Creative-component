@@ -1,0 +1,35 @@
+# Approved Q2: bounded exact-context qualification
+
+Authority: docs/project/WEEK_ONE_CONTEXT_QUALIFICATION_PROPOSAL_2026-10-20.md and direct
+“Approve bounded Q2 experiment (recommended)” reply. Real certified pair first, then
+exposed O1case1 unchanged control. At most4new annotation/verification calls; stop first
+operational failure. Cumulative ceilings16qualification/88study/104total; all12old
+reservations remain. No study dispatch, source collection, installation or application.
+
+Additive context_input/context_probe modules leave legacy parser/model/worker/producer
+and execution paths unchanged. Exact nonthinking Qwen frame and full schema are counted
+before dispatch; P1 source evidence exactly decodes.8192context/512output/180seconds,
+temperature0/retries0, source payload≤20000characters, case≤365seconds. Initial annotation
+preflight is before that case timer; dynamic verification preflight is inside it.
+keep_alive0 unloads after each generation to avoid concurrent resident inference and
+tokenizer copies. Every actual model response must match the full preflight token count.
+
+Primary contracts supporting the explicit framing choice:
+[Ollama raw generation](https://docs.ollama.com/api/generate) skips server templating;
+[Qwen3 tokenizer template](https://huggingface.co/Qwen/Qwen3-4B/blob/main/tokenizer_config.json)
+defines the nonthinking assistant suffix for a system/user conversation. The installed
+GGUF/tokenizer and all local implementation bytes are pinned; these links do not
+substitute for actual measurements. Schema is both in counted system text and format
+constraint. This is a newly pinned development interface, not a historical result repair.
+
+Software evidence:34focused/3.23s;1123full/34.91s; Ruff no-cache, strict Mypy101files pass.
+Mock token counts/outputs are explicitly simulation-only. Tests cover host rejection
+with separate verification, malformed/wrong-ID/capped outputs, timeout uncertainty,
+raw retention, duplicate/cached delivery, interruption, fixed order, stale structural
+pins, nonapply permits, exact framing/proof bounds and native tokenizer wire/cleanup.
+Initial lint/type failures retained; none establish actual model qualification.
+
+Next: checkpoint, renew the actual real-pair admission once under its240second bound,
+freeze manifest/backup and append approved amendment, checkpoint again, then dispatch
+case1 only. Never run case2 after a failed case1. Backend completion is required before
+any subsequent stage. Do not repeat a consumed preparation or stopped experiment.
