@@ -13,10 +13,11 @@ continuation: ../STEP2_WORK_PROMPT.md. Fixed start2026-10-18T05:30:32Z; deadline
 2026-10-25T05:30:32Z (October25,00:30:32America/Chicago). Existing five-hour
 heartbeat stays ACTIVE in this chat. Never reset timestamps, counters or studies.
 
-Latest verified checkpoint before this UI increment:
-**eb0c4ee180fc5466ea2b186a196a8b5106132795**, remote SHA matched;
-tree **edab4b97faaeb4992a43f7c792b25af7ef96641f**. It contains bound domain assessment
-admission/worker, actual selected-view software evidence and preserved original store bytes. Detailed results remain in the
+Latest verified implementation/evidence checkpoint:
+**5dc31fbc14610bb65302fdc0c9c5bb9f8bc8e3f0**, private remote SHA matched;
+tree **4a78e0dc1c57c813d5b98ce46c1e36c9e114ad58**. It contains read-only domain
+history UI, actual app evidence, reproduction guide, acceptance audit and prior
+bound assessment workflow. Subsequent record-only checkpoints reuse these checks. Detailed results remain in the
 canonical worklog.
 
 Software: authored CAP/GTFS/WZDx policy adapters and12-case protocol UI are verified.
@@ -165,8 +166,8 @@ do not misreport that history as zero valid judgments or as successful qualifica
 More hardware alone does not resolve the later wrong replacement; no measured GPU
 resource request or new inference protocol is justified by this review.
 
-Next immediate step: verify the coherent private GitHub checkpoint, then inspect
-for new actionable failures/authorized decisions or concrete reproduction/handoff
+Next immediate step: inspect for new actionable failures/authorized decisions or
+concrete reproduction/handoff
 defects. Reuse saved results when unchanged; no repeated scans or model proposals.
 At the deadline publish the complete/partial report at the first available window.
 Eight qualification reservations/zero study confirmed read-only; all backend flags
