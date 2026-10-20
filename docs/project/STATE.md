@@ -37,15 +37,27 @@ accuracy or live-worker/execute authority. New proof leaves packet-v1/old counts
 Code checkpointf5d3d77ff90170697be05dc3d2415b5e2505d08f verified remotely;
 1089full/36.89s,29focused/4.42s,Ruff/Mypy98files pass. No redundant tests for data save.
 
-Approved P1 offline codec implemented, full checks1112/36.38s,23focused/0.50s,
-Ruff/Mypy99files pass. Final revision_2 exact-roundtrips6saved requests with canonical
-serialization-independent indices. Real annotation18319→13552characters, verification
-28842→14603; instruction overhead511characters separate. No inference/install/source
-exposure/allocation change; old evidence retained including determinism defect/fix.
-Next: bounded offline token counts using tokenizer endpoint in the existing installed
-llama-server and exact installed GGUF (generation0/no warmup); stop temporary owned
-loopback process. This does not qualify a new model runtime or change authority.
-Counters12qualification/0study; historical active total UNKNOWN, deadline/budgets unchanged.
+P1 complete: exact-roundtrips6saved requests; serialization-independent indices.
+Real annotation18319→13552characters and verification28842→14603, below20000.
+Existing installed native tokenizer measured5009/5491payload tokens respectively,
+so4096cannot fit even payloads. Decoder instructions98tokens/511characters are extra.
+Token-only measurement18.27seconds,7tokenize requests/10health, generation0/no warmup,
+no inference/install/allocation/registry write; temporary server exited0/port closed.
+Evidence outputs/study_input_p1/{revision_2/summary.json,token_counts.json}.
+Checks23focused/0.50s,1112full/36.38s,Ruff/Mypy99files pass. P1 code checkpoint
+0d221e7974242e653fb5558f1651faf457005f33 remotely verified, tree
+ff8a9f1e6dbf0a5463efb468b89595af4f143d49. No tests repeated for measurement save.
+
+Direct user APPROVED Q2: WEEK_ONE_CONTEXT_QUALIFICATION_PROPOSAL_2026-10-20.md,
+“Approve bounded Q2 experiment (recommended)”. Implement/pin additive assessment-only
+probe: real pair first, then exposed O1case1 unchanged control; context8192/output512/
+timeout180, case365, max4new calls, stop first operational failure. Full framed input
+plus output must fit before dispatch; no truncation. Approved prospective limits
+16qualification/88study/104total; actual remains12qualification/0study, unresolved0.
+Append immutable allocation amendment; preserve old protocol rows/manifests. No study
+dispatch, application, installation or collection is approved. Historical active
+total UNKNOWN; no deadline/24hour budget extension. Next: save P1 results, implement
+and verify Q2 gateway/probe/preflight, checkpoint before any inference.
 
 ## Week-one evidence baseline before O1 (historical limits below)
 

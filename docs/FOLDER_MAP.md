@@ -196,3 +196,6 @@ design: docs/REVISION_CHAIN_DESIGN.md. Real-source adapters/admission remain pen
 - Bounded development pair certificate and source-only checks: ../outputs/wzdx_pair_certificate_v1/.
 
 - Pending measured study-input decision P1: project/WEEK_ONE_STUDY_INPUT_DECISION_2026-10-20.md.
+
+- [Approved context experiment Q2](project/WEEK_ONE_CONTEXT_QUALIFICATION_PROPOSAL_2026-10-20.md)
+- [Offline lossless study input evidence](../outputs/study_input_p1/README.md)

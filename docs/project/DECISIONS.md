@@ -354,3 +354,14 @@ A measured larger verification payload exceeds current character limits. The use
 P1 offline lossless preparation only; further inference needs a concrete decision. No truncation, silent limit change, extra inference, installation
 or budget reset is authorized by preparation; current execution status is canonical
 worklog/state. No original research criterion or failed protocol was erased.
+
+
+## October20 — P1 exact input sizing and approved Q2
+
+Lossless JSON tables solve the20000character overflow, but measured real payloads
+5009/5491tokens cannot fit4096. No inference was used to establish this. User approved
+WEEK_ONE_CONTEXT_QUALIFICATION_PROPOSAL_2026-10-20.md: bounded new8192/512/180s
+assessment-only experiment, real pair first then exposed unchanged control; max4calls,
+prospective16qualification/88study/104total, stop first operational failure. Requires
+exact full-input preflight/pinning and preserves all old failures and execution guards.
+This is neither new runtime qualification by assertion nor study-dispatch permission.

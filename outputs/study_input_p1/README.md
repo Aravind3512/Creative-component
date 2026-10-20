@@ -35,3 +35,14 @@ count_tokens.py uses only the existing exact installed binary/GGUF, loopback hea
 and tokenize requests, generation0/warmup disabled; it always stops its owned process.
 It cannot call completion/embedding endpoints or download anything. Any failure is
 retained without retry. Token counts do not constitute annotation or qualification.
+
+## Actual existing-tool token counts
+
+Token-only measurement completed18.2728seconds: real annotation5009tokens, verification
+shape5491tokens, decoding instructions98extra. Therefore4096cannot fit even the
+payloads. Ten health checks/seven tokenizations; warmup disabled,0generated tokens/
+inference attempts; owned server exit0 and port closed. Exact token arrays and
+token_counts.json retained. This is not positive8192fit or model qualification.
+
+Final report/status supersedes preparation-time UNMEASURED fields in immutable
+revision_2/summary.json. No current tests repeated for this data-only save.

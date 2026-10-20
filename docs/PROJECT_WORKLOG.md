@@ -6389,3 +6389,27 @@ Historical active total UNKNOWN; budgets/deadline unchanged. Preserve12qualifica
 P1 maintained diff check excludes only exact raw installed_llama_server_help.txt
 (five whitespace-only CLI help lines). Preserve original help bytes; no code/doc
 exclusions. All other staged paths pass diff --check. Registry snapshot unchanged.
+
+
+### October20 — P1 token measurement completed; Q2 explicitly approved
+
+P1 code checkpoint0d221e7974242e653fb5558f1651faf457005f33 remotely matched, tree
+ff8a9f1e6dbf0a5463efb468b89595af4f143d49. Bounded existing-asset tokenizer check
+completed18.2728seconds,10health+7tokenize requests; owned process stopped/exit0 and
+port18081closed. No inference/generation, installation/download, source collection,
+registry write or attempt reallocation. Real compact annotation5009tokens and authored
+verification shape5491tokens, decoding instructions98extra. Both payloads alone
+exceed4096; no need to guess template overhead or consume inference to establish this
+negative fit. Full positive fit for a larger context is not inferred. Frozen P1
+configuration/requests/decoded bytes and raw token arrays retained. Counters12qual/
+0study, unresolved0 (read-only ledger check). No tests repeated for unchanged code.
+
+Prepared concrete Q2 proposal and raised decision promptly. Direct user approved
+“Approve bounded Q2 experiment (recommended)”. New protocol may implement an additive
+assessment-only gateway/probe under8192context/512output/180s/case365, real certified
+pair first then exposed O1case1 unchanged control, at most4calls, stop first operational
+failure. Approved prospective allocation16qualification/88study/104total, preserving
+all12old rows. No study/application/collection/installation authority. Pin full
+request and count exact framing plus512output before dispatch; fail closed if not
+established. Estimate60–90active minutes is not a deadline/24hour extension; historical
+active total UNKNOWN. Next save P1, implement/check Q2, checkpoint before calls.
