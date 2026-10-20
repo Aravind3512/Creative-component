@@ -5982,3 +5982,38 @@ wall window is not substituted for unmeasured cumulative active time.
 Pre-demonstration maintained diff check passed, excluding only retained raw pytest
 tracebacks focused_initial.txt and diagnosis.txt under outputs/wzdx_domain_workflow_v1;
 original failure whitespace preserved. No source/document diff exception.
+
+### October 19 — Real selected-view assessment software walkthrough
+
+Verified pre-operation checkpoint 29bc461f14090c79517602f5806199759680879d at private
+origin/main. Used the existing prepared real selected-view envelope, not consumed
+parent inputs or a new capture. New assessment-only admission/current custody check
+took59.2006s; bounded domain worker including its separate dispatch custody check
+took59.2960s. Both simulated native stages VALIDATED; DEFER/UNCERTAIN retained,
+terminal DEFERRED and identical catalog before/after. Raw simulation bytes saved
+before parsing, separate verification input omits annotation reasoning.
+
+Separate-process CLI terminal resume returns the same result and repeats no stages;
+exact attempts remain unchanged. Parent bind and HTTP client access were forbidden
+in the driver. No parent reopen, registry write, collection or actual model call.
+Actual qualification ledger remains eight reservations and zero study. New SQLite
+software attempts are not LLM judgments, silver references, independent accuracy or
+new real pair quota. Pair eligibility remains NOT_ESTABLISHED; model/study gates
+still blocked. All earlier failed protocols and attempts remain terminal.
+
+Evidence: outputs/wzdx_domain_workflow_v1/research.sqlite, external permit, full bound
+admission artifact, result/history, exact two simulated raw outputs and CLI receipt.
+Passing1059 suite/Ruff/strictMypy unchanged; no rerun for this data/prose-only save.
+Current phase delivers software readiness only. Historical cumulative active time
+remains unknown; actual trust-boundary durations are now retained, not assumed
+availability or deadline promises. 24-hour plan/20-hour cutoff/deadline unchanged.
+
+Next immediate step: read-only UI inspection of this bound simulated domain history
+with both stages/failures and identical before/after state, followed by recovery/
+reproduction handoff. Do not dispatch another model experiment or repeat existing
+custody scans merely for status. Full week-one release is not complete.
+
+Existing heartbeat exact prompt/ACTIVE status/five-hour cadence/current-chat target
+verified; notification preference unchanged. It now resumes read-only domain-history
+UI work, keeping all model protocols terminal. Registry snapshots before/after match
+exactly; feature custody pins and eight actual qualification reservations unchanged.

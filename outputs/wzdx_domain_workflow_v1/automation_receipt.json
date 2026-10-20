@@ -1,0 +1,7 @@
+{
+  "exact_prompt_sha256": "cb6713c080cb6f986e418a4555fb6401c24f4e050575b55f9ab5e8f9d5e7e0f3",
+  "status": "ACTIVE",
+  "rrule": "FREQ=HOURLY;INTERVAL=5",
+  "target_thread_id": "01a1480f-fcef-77b2-997c-6f4c95b54cf1",
+  "notification_preference": "UNCHANGED"
+}

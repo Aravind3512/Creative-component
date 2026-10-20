@@ -13,11 +13,11 @@ continuation: ../STEP2_WORK_PROMPT.md. Fixed start2026-10-18T05:30:32Z; deadline
 2026-10-25T05:30:32Z (October25,00:30:32America/Chicago). Existing five-hour
 heartbeat stays ACTIVE in this chat. Never reset timestamps, counters or studies.
 
-Latest verified checkpoint before this packet increment:
-**2d61062a9b45ae3983d8fa5622586fcf421d6430**, remote SHA matched;
-tree **5291be157b98d127abd8871d015c81f32ed256fb**. It retains the stopped
-short-response experiment and unchanged-content rejection. Detailed results remain
-in the canonical worklog.
+Latest verified implementation checkpoint before the real workflow evidence save:
+**29bc461f14090c79517602f5806199759680879d**, remote SHA matched;
+tree **6ec7951184b68cca956a874536f034fd642c4ab6**. It contains bound domain assessment
+admission/worker and preserved original store bytes. Detailed results remain in the
+canonical worklog.
 
 Software: authored CAP/GTFS/WZDx policy adapters and12-case protocol UI are verified.
 Scoped authored comparison remains separate from semantic accuracy. W3 now includes
@@ -120,22 +120,32 @@ eligibility or execution authority. Existing store still denies the inner transp
 Six new tests; focused 31 / 0.90s, full 1049 / 33.47s, Ruff and strict Mypy (94 files)
 pass. Evidence outputs/wzdx_domain_packet_v1; initial failures/source kept.
 
-Domain assessment admission/worker implemented and software-verified, real walkthrough
-not run yet. External DomainPermit binds full prepared envelope, code and gateway;
-new job/artifact commit atomically in existing store, legacy jobs/denials preserved.
-Ordinary worker skips domain jobs. Entry is deterministic-only, allow_apply=False;
-unknown direct context rejects attempted APPLY before verification. Valid simulated
-DEFER runs both stages, strips annotation reasoning, preserves raw outputs/history.
-Restart uses validated stages; partial calls remain interrupted, never resampled.
-Focused 64 / 6.65s, full 1059 / 32.84s, Ruff and strict Mypy (95 files) pass.
-Original store bytes retained; its implementation pin changes, old queued permits
-fail closed. Saved feature/packet producer pins are unchanged. No actual model calls.
+Domain assessment admission/worker is implemented and verified against the saved
+real selected-view packet with explicitly simulated stages. External DomainPermit
+binds full prepared envelope, code and gateway; job/admission commit atomically.
+Legacy packet denial/job identities remain; ordinary worker skips domain jobs.
+Entry is deterministic-only, allow_apply=False; unknown direct context rejects an
+APPLY attempt before verification. Valid simulated DEFER runs both stages, withholds
+annotation reasoning, retains raw outputs and identical before/after history.
+Saved-stage restart avoids repeat calls; partial interrupted calls cannot resample.
 
-Next: checkpoint before the new actual selected-view assessment admission test,
-then run deterministic source workflow and verify its history/CLI and UI inspection.
-Do not reopen original parents, replay failed protocols or rerun unchanged scanners
-for status. Software partial; model qualification failed; study not started; original
-research open. Full release remains the target, not achieved.
+Actual new admission check 59.2006s; separate bounded worker/current custody check
+59.2960s; two stages VALIDATED, outcome DEFERRED, no catalog change. Separate CLI
+terminal resume repeats no stages. Parent capture and HTTP forbidden by the driver.
+Eight actual qualification reservations, zero study unchanged; simulated attempts
+are not actual LLM annotation/verification, research accuracy or quota evidence.
+Pair eligibility remains NOT_ESTABLISHED. Evidence outputs/wzdx_domain_workflow_v1.
+Focused64/6.65s, full1059/32.84s, Ruff and strict Mypy95files pass. Exact original
+store source retained; changed core pin makes old queued permits fail closed.
+Shared parser/native/worker/packet producer and real feature custody pins unchanged.
+Code checkpoint 29bc461f14090c79517602f5806199759680879d pushed and remote matched.
+
+Next immediate software step: read-only UI inspection of the bound domain history,
+explicit simulation labels, both stages/failures and unchanged before/after state;
+then bounded recovery/reproduction handoff. Keep current source-admission checks
+without repeating unchanged scans for status. No inference is authorized under any
+stopped protocol. Software partial; model qualification failed; study not started;
+original research open. Full release remains the target, not achieved.
 
 ## Active continuation and R2 — October 17
 

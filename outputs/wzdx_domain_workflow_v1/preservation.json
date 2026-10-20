@@ -1,0 +1,10 @@
+{
+  "registry_exact_snapshot_unchanged": true,
+  "feature_custody_pins_unchanged": true,
+  "qualification_reservations": 8,
+  "study_attempts": 0,
+  "actual_model_calls": 0,
+  "catalog_before_after_identical": true,
+  "pair_eligibility": "NOT_ESTABLISHED",
+  "simulation": true
+}
