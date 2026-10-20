@@ -6446,3 +6446,27 @@ bound, no parent/HTTP/registry write), frozen backup/manifest and immutable Q2
 amendment. Then save checkpoint before actual calls. No study/application authority.
 Historical cumulative active hours UNKNOWN; fixed deadline/24hour plan/20hour cutoff
 unchanged. Q2 user-approved estimate60–90minutes is not a resource/time guarantee.
+
+
+### October20 — Q2 current admission and immutable preparation completed
+
+Code checkpointa09776b81741237b5aedf37283c1569858c93159 verified remotely, tree
+336d8a8cfb7e8b41463e470a1fd8dcf950b86f3d. One actual current real-pair admission
+renewal completed90.8266seconds within240seconds; same exact certificate as saved.
+Driver forbade parent raw/bind_capture, HTTP and registry append. This renewal is for
+actual Q2 admission, not a status rescan or independent quota. No changed sources or
+protected siblings delivered. Frozen current certificate/admission result saved.
+
+Prepared external manifest/approval/source and driver pins, real-first then exposed
+unchanged control, nonapply LOCAL_RESEARCH permits and full old SQLite backup. Plan
+SHAe10c6e596d3be70b6b45e5bb6121831b1e912b8412926872bf14159df0bd71d9. Immutable
+week_context_q2 amendment appended; approved caps16qualification/88study/104total.
+Actual reservations remain12qualification/0study, no inference or unresolved server.
+All original tables/rows and failed protocols retained; no registry write.
+
+Next checkpoint these prepared artifacts, start an owned temporary Ollama server
+with actual installed digest/config verified, then run Q2case1 only. Exact full
+annotation token preflight precedes reservation. Stop first operational failure;
+case2 only after valid case1 completion. No study dispatch/application/installation.
+No tests repeated for this unchanged-code data/prose save. Fixed deadline/active
+budgets intact; historical active total UNKNOWN.

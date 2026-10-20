@@ -61,8 +61,15 @@ drivers.34focused/3.23s,1123full/34.91s,Ruff/Mypy101files pass; no Q2 calls or a
 yet. Exact raw framing/schema/codec/full-token proof; source cap20000,8192/512/180s;
 keep_alive0 unloads between inference and tokenizer; legacy interfaces unchanged.
 Initial annotation sizing before case365 timer, dynamic verification sizing inside.
-Next checkpoint before one real admission renewal, freeze manifest/backup/amendment,
-then checkpoint before any inference. Actual12qualification/0study remain.
+Actual Q2 admission renewal PASSED90.8266seconds, same certificate, no parent read/
+HTTP/registry write. Frozen manifest/approval/backup and immutable16/88/104amendment
+exist in outputs/week_one_context_q2. Plan SHA
+e10c6e596d3be70b6b45e5bb6121831b1e912b8412926872bf14159df0bd71d9.
+Code checkpointa09776b81741237b5aedf37283c1569858c93159 verified remotely; tree
+336d8a8cfb7e8b41463e470a1fd8dcf950b86f3d. No Q2 inference yet; actual12qualification/
+0study, unresolved0. Next save prepared artifacts, own/verify temporary Ollama server,
+then dispatch case1 real input under exact preflight. Never repeat preparation or
+dispatch case2 after a failed case1. No study/application authority.
 
 ## Week-one evidence baseline before O1 (historical limits below)
 

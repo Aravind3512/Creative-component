@@ -33,3 +33,12 @@ Next: checkpoint, renew the actual real-pair admission once under its240second b
 freeze manifest/backup and append approved amendment, checkpoint again, then dispatch
 case1 only. Never run case2 after a failed case1. Backend completion is required before
 any subsequent stage. Do not repeat a consumed preparation or stopped experiment.
+
+## Actual preparation
+
+One current admission renewal PASSED90.8266seconds with exactly the retained
+certificate, no original parent read/HTTP/registry append. Frozen manifest/approval/
+backup saved and immutable16qualification/88study/104total amendment appended. Plan
+SHAe10c6e596d3be70b6b45e5bb6121831b1e912b8412926872bf14159df0bd71d9.
+Actual12qualification/0study remain before Q2 calls. No qualification claim from this
+preparation. Do not rerun prepare.py or alter its frozen source/driver/input pins.
