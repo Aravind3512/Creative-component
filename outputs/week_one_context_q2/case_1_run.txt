@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/week_one_context_q2/run_case.py", line 44, in <module>
+    main()
+    ~~~~^^
+  File "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/week_one_context_q2/run_case.py", line 23, in main
+    manifest = ContextManifest.model_validate(saved["plan"])
+  File "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/.venv/lib/python3.14/site-packages/pydantic/main.py", line 732, in model_validate
+    return cls.__pydantic_validator__.validate_python(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        obj,
+        ^^^^
+    ...<5 lines>...
+        by_name=by_name,
+        ^^^^^^^^^^^^^^^^
+    )
+    ^
+pydantic_core._pydantic_core.ValidationError: 2 validation errors for ContextManifest
+prepared.admissions.0.view.data
+  Input should be a valid bytes [type=bytes_type, input_value='{"features":[{"geometry"...e":"FeatureCollection"}', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/bytes_type
+prepared.admissions.1.view.data
+  Input should be a valid bytes [type=bytes_type, input_value='{"features":[{"geometry"...e":"FeatureCollection"}', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/bytes_type

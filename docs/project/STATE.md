@@ -68,8 +68,14 @@ e10c6e596d3be70b6b45e5bb6121831b1e912b8412926872bf14159df0bd71d9.
 Code checkpointa09776b81741237b5aedf37283c1569858c93159 verified remotely; tree
 336d8a8cfb7e8b41463e470a1fd8dcf950b86f3d. No Q2 inference yet; actual12qualification/
 0study, unresolved0. Next save prepared artifacts, own/verify temporary Ollama server,
-then dispatch case1 real input under exact preflight. Never repeat preparation or
-dispatch case2 after a failed case1. No study/application authority.
+then dispatch case1 real input under exact preflight. Operator run_case.py failed
+strict Python-mode manifest loading BEFORE case open/reservation/inference (proof
+12old attempts/0Q2cases/unresolved0). Original frozen files remain unchanged; separate
+launch_json.py/launcher_adapter.json loads identical bytes in JSON mode and pins its
+SHA/original manifest SHA.35focused/4.03s,1124full/35.58s,Ruff/Mypy101pass. Owned first
+server stopped/port closed; next starts OLLAMA_NO_CLOUD=1. Use launch_json.py --case1;
+never rerun the defective frozen launcher/preparation or dispatch case2 after failed
+case1. No model attempt resampled; actual12qual/0study, approved caps16/88/104.
 
 ## Week-one evidence baseline before O1 (historical limits below)
 

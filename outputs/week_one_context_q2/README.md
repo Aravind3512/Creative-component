@@ -42,3 +42,15 @@ backup saved and immutable16qualification/88study/104total amendment appended. P
 SHAe10c6e596d3be70b6b45e5bb6121831b1e912b8412926872bf14159df0bd71d9.
 Actual12qualification/0study remain before Q2 calls. No qualification claim from this
 preparation. Do not rerun prepare.py or alter its frozen source/driver/input pins.
+
+## Operator launch adapter
+
+Frozen run_case.py hit a strict Python-mode manifest load error before ANY case,
+reservation or inference (launcher_failure_proof.json:12old attempts/0Q2cases). Raw
+traceback retained in case_1_run.txt; no stopped case was retried. Original runner
+and all frozen source/config/manifest bytes remain unchanged. Use launch_json.py,
+with launcher_adapter.json binding its exact SHA and original manifest SHA. It
+loads identical plan bytes in JSON mode, matching the ledger's existing loader.
+35focused/4.03s,1124full/35.58s,Ruff/Mypy101pass; actual adapter round-trip regression.
+The first owned server is stopped; subsequent server sets OLLAMA_NO_CLOUD=1.
+This is a launch fix only, not an experiment amendment or extra inference authority.

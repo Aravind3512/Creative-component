@@ -6470,3 +6470,30 @@ annotation token preflight precedes reservation. Stop first operational failure;
 case2 only after valid case1 completion. No study dispatch/application/installation.
 No tests repeated for this unchanged-code data/prose save. Fixed deadline/active
 budgets intact; historical active total UNKNOWN.
+
+
+### October20 — Q2 operator launcher defect fixed before any experiment case
+
+Prepared checkpoint0d4bc1a91fe4bf417d219d5c7e940f2596e66d7a verified remotely, tree
+56a067a0635558d44583b907c1d6e1083ac1a392. Temporary server installed digest verified.
+Frozen run_case.py failed in external manifest Python-mode validation: strict embedded
+source bytes are represented as JSON strings. This occurred BEFORE case open, token
+preflight, reservation or inference:12old attempts,0Q2case rows, unresolved0. Exact
+traceback/proof retained; no model retry or stopped-case resampling occurred. Owned
+server stopped/exit0/port closed before software checks. Its default background cloud
+metadata hydration attempts are in the raw log; no model inference was dispatched.
+Next owned server explicitly sets OLLAMA_NO_CLOUD=1 to suppress that metadata activity.
+
+Added separate launch_json.py and launcher_adapter.json pin to parse the identical
+external plan in JSON mode (as the existing ledger loader already does). Frozen
+runner/manifest/approval/certificate/configuration/probe/native-tokenizer bytes remain
+unchanged; canonical plan and data equal after correct decoding. Sidecar binds adapter
+SHA and original manifest SHA. This is a routine launch fix, not new input/runtime/
+criteria/allocation authority or experiment reset. Added actual adapter round-trip
+regression covering strict source bytes.35focused/4.03s,1124full/35.58s,Ruff and strict
+Mypy101files pass. Only test signature wrapping after the full run; no logic change.
+
+Next checkpoint adapter and raw startup failure, then use launch_json.py --case1 with
+cloud-disabled owned temporary server for the already approved Q2 experiment. Stop
+first actual case failure; case2 only if case1 passes. No study/application authority,
+original quotas/budgets/deadline unchanged; actual12qualification/0study.

@@ -270,3 +270,18 @@ def test_installed_counter_wire_contract_and_cleanup_without_starting_a_real_pro
     assert first.tokens == 3 and counter("EXACT_PROMPT") == first and len(calls) == 2
     report = json.loads(next((tmp_path / "counter").rglob("report.json")).read_bytes())
     assert report["owned_process_stopped"] and report["model_calls"] == 0
+
+
+def test_saved_external_manifest_uses_json_mode_for_strict_embedded_source_bytes(
+    setup, monkeypatch
+):
+    import runpy
+
+    _, manifest, _ = setup
+    monkeypatch.syspath_prepend("outputs/week_one_context_q2")
+    adapter = runpy.run_path("outputs/week_one_context_q2/launch_json.py")
+    serialized = canonical(manifest.model_dump(mode="json"))
+    recovered = adapter["load_plan"](json.loads(serialized))
+    assert recovered == manifest
+    assert canonical(recovered.model_dump(mode="json")) == serialized
+    assert isinstance(recovered.prepared.admissions[0].view.data, bytes)

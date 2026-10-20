@@ -1,0 +1,66 @@
+{
+  "installed_inventory": {
+    "models": [
+      {
+        "name": "qwen3:4b",
+        "model": "qwen3:4b",
+        "modified_at": "2026-09-20T19:32:37.877728919-05:00",
+        "size": 2497293931,
+        "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "4.0B",
+          "quantization_level": "Q4_K_M",
+          "context_length": 262144,
+          "embedding_length": 2560
+        },
+        "capabilities": [
+          "completion",
+          "tools",
+          "thinking"
+        ]
+      }
+    ]
+  },
+  "requested_development_configuration": {
+    "version": "week-one-q2-raw-p1-8192-512",
+    "provider": "ollama-local",
+    "model": "qwen3:4b",
+    "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "gguf_sha256": "3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f",
+    "num_ctx": 8192,
+    "num_predict": 512,
+    "timeout_seconds": 180,
+    "temperature": 0,
+    "retries": 0,
+    "max_input_characters": 20000,
+    "raw": true,
+    "think": false,
+    "keep_alive": 0,
+    "framing": "qwen3-single-system-user-nonthinking-v1",
+    "schema_handling": "full-schema-in-system-and-format-grammar",
+    "gateway_sha256": "d15dc6f54d6d621ab33afcfca7c4fae2e8b0d41033716086254d5620af0ea07e",
+    "response_contract_sha256": "df97ad1b7c128bdb1149aec2ccfd899102cdc599b5d73d00ec53c3da01d9350f",
+    "codec": {
+      "version": "lossless-study-object-tables-p1",
+      "implementation_sha256": "2d2dcf8abd201f8301086ea61db51caa3f6355b68cf389978284f7f59f03b595",
+      "source_table_sha256": "41405a4e104031d1c8b673d9ae695a7a7d3108b5813dc84d379a7297eb145b6d",
+      "canonical_contract_sha256": "197093d7d40c69934eaae395ee4a59fe043cc7b9bfd8adef23896d02ac48a6cd",
+      "instructions": "Decode references before assessing evidence. Each one-key {$study_KIND:INDEX} object denotes tables[KIND][INDEX], recursively; KIND is claim, scope, time or citation. Each {$source:INDEX} denotes sources[INDEX]. Indices are zero-based integers. Strings, including source fields and quotations containing reference-like text, are opaque. The decoded payload contains every original field; tables do not add evidence. original_sha256 binds canonical decoded payload bytes. References grant no execution authority.",
+      "max_depth": 64,
+      "max_nodes": 100000,
+      "max_bytes": 1000000,
+      "max_table_entries": 1024,
+      "fallback_encoding": "source-identity-table-v1",
+      "model_dispatch_authorized": false,
+      "token_fit": "UNMEASURED"
+    },
+    "tokenizer_sha256": "c8bbfac5e73a6f04f0dd2d91dde8f9934c0f1526b862f6129703be8d158a25db"
+  },
+  "inference_calls": 0
+}

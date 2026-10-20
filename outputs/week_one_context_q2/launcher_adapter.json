@@ -1,0 +1,11 @@
+{
+  "version": "q2-json-mode-launch-adapter-v1",
+  "reason": "Routine operator JSON-mode load fix before any case/reservation; preserve all frozen files",
+  "original_manifest_sha256": "749a6945da5c78c478e13fae650f844213c191f052f6484d6293a868e2480e09",
+  "adapter_sha256": "05c987da4791039e41db3d308dbd0b6cf7a433a03d8794bc0aaf18106e2d3a44",
+  "unchanged_plan_sha256": "e10c6e596d3be70b6b45e5bb6121831b1e912b8412926872bf14159df0bd71d9",
+  "old_attempts": 12,
+  "q2_cases_before_fix": 0,
+  "changed_input_runtime_criteria_or_allocation": false,
+  "model_calls_before_fix": 0
+}
