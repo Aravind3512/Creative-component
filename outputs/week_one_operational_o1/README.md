@@ -27,3 +27,13 @@ or actual ledger amendment occurs during preparation. run_case.py refuses existi
 results, wrong pins and case2 after failure. Canonical worklog/state retain actual
 experiment status; consult them before any dispatch. Passing software tests alone
 never authorize calls. No study dispatch or new collection is authorized by O1.
+
+
+Actual O1: PASSED_OPERATIONAL_ONLY, both cases completed within114.34/105.28seconds.
+Four new calls;12qualification/0study cumulative. Observed9180prompt/299generated
+tokens,219.49gateway seconds. Case1 native unchanged-content REPLACE was rejected
+by the host despite SUPPORTED verification. Case2 changed-value proposal bound
+assessment-only, verifier SUPPORTED. No execution, independent semantic accuracy,
+blind-case or original quota claim follows. All old table rows preserved; raw outputs
+and metrics retained. Backend done/idle and owned server shutdown verified.
+O1 is complete; do not rerun its drivers or dispatch study without its concrete gates.

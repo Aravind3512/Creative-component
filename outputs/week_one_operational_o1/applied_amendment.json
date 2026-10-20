@@ -1,0 +1,11 @@
+{
+  "status": "APPROVED_O1_AMENDMENT_APPLIED",
+  "plan_sha256": "d6eeebad3ba95fa47a4e34398dc5669f3e929f7728789b1310145385380f5c81",
+  "cumulative_caps": {
+    "qualification": 12,
+    "study": 92,
+    "total": 104
+  },
+  "prior_attempts_preserved": 8,
+  "new_model_calls": 0
+}

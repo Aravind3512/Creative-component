@@ -1,0 +1,33 @@
+{
+  "simulation": false,
+  "execution_authorized": false,
+  "packet_sha256": "acd66b5005429b1f705fa4c8f56f4bac3fc8490621ba90566f3edfb0d5e2d389",
+  "before_sha256": "ea25158c834d513129f4e063fa6ea230a166f2e2fbf146c2194c9973e13a1771",
+  "after_sha256": "ea25158c834d513129f4e063fa6ea230a166f2e2fbf146c2194c9973e13a1771",
+  "annotation": {
+    "decision": "APPLY",
+    "operations": [
+      {
+        "operation": "REPLACE",
+        "target_id": "authored-recovery-1",
+        "candidate_id": "authored-recovery-1"
+      }
+    ],
+    "preserve_ids": [],
+    "lifecycle": "NONE",
+    "reference_indices": [],
+    "reason": "The current extraction shows a valid claim with active status and no conflicting"
+  },
+  "host_binding": "REJECTED_NONEXECUTABLE",
+  "host_rejection": "1 validation error for ClaimAssessment\noperations.0\n  Value error, REPLACE requires changed content; use CONFIRM for new support [type=value_error, input_value={'operation': 'REPLACE', ...atus': 'NOT_EVALUATED'}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error",
+  "verification": {
+    "verdict": "SUPPORTED",
+    "reason": "The candidate's claim matches the source's specified fields and validity periods",
+    "limitations": "Exact field values and timestamps must be verified against source data"
+  },
+  "operational_pass": true,
+  "started_at": "2026-10-20T17:12:08.641253+00:00",
+  "ended_at": "2026-10-20T17:14:02.979639+00:00",
+  "utc_seconds": 114.338394,
+  "monotonic_seconds": 114.34116675000405
+}

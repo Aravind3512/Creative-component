@@ -13,22 +13,28 @@ continue useful independent authorized work. Do not repeat unanswered questions 
 experiments. Preserve same checkout/chat, five-hour automation, fixed deadline and
 consumed counters. Existing quiet-idle clauses below are historical and superseded.
 
-Approved model decision O1: WEEK_ONE_OPERATIONAL_QUALIFICATION_PROPOSAL_2026-10-20.md.
-New assessment-only operational probe for the same2exposed authored packets,
-4new calls maximum,4096/256/180seconds, proposed12qualification/92study/104total.
-Separates complete model judgments from host-rejected semantics; no execution guard
-changes. Direct reply approved the exact bounded O1 implementation/experiment.
-Authorized limits12/92/104;8qualification/0study consumed before O1, backend
-flags resolved. Historical active total UNKNOWN; no deadline/time extension assumed.
-O1 software verified:28focused/2.03s,1077full/32.68s, Ruff/strictMypy97files pass.
-Execution manifest/approval and original database backup frozen; no O1 amendment
-or live calls yet. Exact saved continuation now follows ask-and-continue.
-Next: checkpoint verified O1 implementation, apply approved amendment, run at
-most4calls with stop rules. Independently implement versioned pair certificate per
-WZDX_PAIR_ELIGIBILITY_GAP_2026-10-20.md. Six matched metadata observations have2feature
-contents and both views pass WZDx syntax; no pair eligibility granted. Missing older
-ancestry alone is not a frozen-protocol pair exclusion. Graph coverage lacked
-freshness; source fallback used. No new source exposure or collection authorized.
+Approved O1 completed: PASSED_OPERATIONAL_ONLY,2cases/4new calls, both within
+365second case limits (114.34s/105.28s). Cumulative12qualification/0study; caps12/92/
+104. All old rows preserved, backend resolved and temporary server stopped. Case1
+wrongly REPLACE'd identical content; verification said SUPPORTED, host retained
+REJECTED_NONEXECUTABLE. Case2 change proposal bound ASSESSMENT_ONLY, verification
+SUPPORTED. No application, independent accuracy or blind-case credit. O1 is terminal;
+no more qualification capacity or unrequested study dispatch. Evidence
+outputs/week_one_operational_o1/summary.json and exact raw outputs/ledger.
+
+Checks1077full/32.68s,28focused/2.03s, Ruff/strictMypy97files pass. Verified pre-run
+private checkpoint d20da7e96f32710a626a9bd0b25091c389bbfba4, tree
+370a5d0e353c8331873094e4d3525e15f6053d53. Historical active total UNKNOWN; deadline and
+24hour plan/20hour feature cutoff unchanged. Local run observed9180prompt/299generated
+tokens,219.49gateway seconds; hardware8GiB, observed55GiBfree disk. No extra resources.
+
+Next authorized work: versioned selected-view pair certificate per
+WZDX_PAIR_ELIGIBILITY_GAP_2026-10-20.md; then concrete frozen study proposal/decision.
+Six same-event metadata observations have2feature contents; both views VALID_SYNTAX.
+Missing older ancestry alone is not a frozen-protocol exclusion. No eligibility or
+quota granted yet; current original-policy adjacency/group/custody binding is missing
+software. No protected parent reopening, reserved exposure or new collection.
+Raise consequential evidence/scope decisions promptly, then continue useful work.
 
 ## Week-one evidence baseline before O1 (historical limits below)
 

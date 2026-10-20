@@ -6227,3 +6227,54 @@ Fetched remote history compatible0/0. Maintained staged diff check passes exclud
 only outputs/week_one_operational_o1/focused_initial.txt, whose original traceback
 trailing whitespace is retained. No source/document exception. Checkpoint precedes
 actual approved ledger amendment/model experiment.
+
+
+### October20 — O1 actual operational qualification completed
+
+Pre-run checkpoint d20da7e96f32710a626a9bd0b25091c389bbfba4 pushed and remote matched;
+tree370a5d0e353c8331873094e4d3525e15f6053d53. Applied externally approved immutable O1
+amendment after backup/8old resolved reservations. Actual installed model manifest
+matched359d7dd4...94fae7; Ollama0.35.0,8GiBphysical RAM,55GiBfree observed disk.
+Temporary owned foreground loopback server only; no installs/downloads/cloud.
+
+Both fixed exposed authored packets completed valid annotation and separate
+verification in114.3384s/105.2772s. Four new calls used observed9180prompt and299generated
+tokens,219.4875gateway seconds; all raw outputs retained before parse and exact
+responses exported. Cumulative12qualification/0study, authorized12/92/104. No code
+checks overlapped inference. All old table prefixes, jobs, attempts, permits,
+completion receipts and catalogs match the pre-amendment database backup exactly.
+Only O1 records/raw and four week_attempt rows were added; no catalog application.
+
+Case1 again proposed APPLY/REPLACE for identical MONITOR content. Separate verification
+said SUPPORTED based on field matching. Original host binding rejected that proposal;
+record remains REJECTED_NONEXECUTABLE regardless of verifier support. This illustrates
+the research concern: matching source fields does not establish a supported change.
+Case2 PREPARE→EVACUATE proposal bound as assessment-only and verifier said SUPPORTED.
+These two exposed cases do not establish semantic accuracy or independent references.
+O1 PASSED_OPERATIONAL_ONLY under its explicitly approved criterion, not a retroactive
+pass of older failed protocols. No original failure or exclusion was changed.
+
+All four raw responses done:true; owned log slots idle and no listener11434 after
+foreground shutdown. Backend flags unresolved0; no work left running. O1 is terminal;
+no more qualification slots, replays or unused experimental capacity. Study still0
+and not dispatched/authorized by O1 alone. 92study slots remain; the planned90calls
+still fit numerically, but actual remaining active time is UNKNOWN. No deadline or
+24hour plan increase; another protocol/time decision is needed if measured planning
+cannot fit. Passing1077suite/Ruff/Mypy reused for data/prose save, no redundant tests.
+
+Exact results: outputs/week_one_operational_o1/{summary.json,case_1_result.json,
+case_2_result.json,*_raw.json,old_table_preservation.json,backend_after.json}, original
+ledger outputs/week_one_qualification_v1/research.sqlite. One readout initially used
+system Python and lacked saferev; reran it with the required .venv interpreter.
+No model call or experiment was repeated by this correction.
+
+Next: save this coherent result checkpoint before new pair-gate implementation.
+Then implement/audit bounded original-policy adjacency/current-group certificate
+using already admitted development views, retaining legacy denial. Prepare a concrete
+study freeze/decision afterward; do not silently dispatch remaining study budget.
+
+O1 result maintained staged diff check passes excluding only the exact raw
+outputs/week_one_operational_o1/installed_inventory.txt and temporary_server.log;
+original CLI/server trailing whitespace is preserved. No source/document exception.
+Registry exact snapshot matches before/after; no registry writes or oversized active
+file staged. No tests repeated for this result/prose-only checkpoint.

@@ -1,0 +1,72 @@
+{
+  "research_catalog": {
+    "old_rows": 10,
+    "prefix_sha256": "1a0be201f1d0a4fa51205cc626cc80e76a725510371a3d6716cf25aa23f85a3f",
+    "unchanged": true
+  },
+  "research_job": {
+    "old_rows": 7,
+    "prefix_sha256": "1d3508937b3de6d18c80e81da21e55e923297611968266930f86fc1398426810",
+    "unchanged": true
+  },
+  "research_attempt": {
+    "old_rows": 8,
+    "prefix_sha256": "816c2ab5a202254f0e841ceb79324730dde030927d5708cde5bb9fbb1fa92819",
+    "unchanged": true
+  },
+  "research_chunk": {
+    "old_rows": 4,
+    "prefix_sha256": "ec05509766a2a68aa31ecf286594a3c98e6ba282610e90d5325ffa2d17530016",
+    "unchanged": true
+  },
+  "research_artifact": {
+    "old_rows": 12,
+    "prefix_sha256": "370e4e6792199de5af6d4facebf346c3325316a6a5264e1c5d1ca62e7de2fc2e",
+    "unchanged": true
+  },
+  "research_transition": {
+    "old_rows": 7,
+    "prefix_sha256": "d54ce22188fe33bb77137b85863e3f44cab939eb276b122673253ee0f8a82377",
+    "unchanged": true
+  },
+  "research_control": {
+    "old_rows": 1,
+    "prefix_sha256": "465d674ce6bae7911e62c34c8ec4790981ae2eb73f9db75b8f8fe54a2d2c25a1",
+    "unchanged": true
+  },
+  "week_budget": {
+    "old_rows": 1,
+    "prefix_sha256": "0724df69c1f65139216d68602e89e4cf40c37a22f6409e12e0b980080bc428d1",
+    "unchanged": true
+  },
+  "week_phase": {
+    "old_rows": 1,
+    "prefix_sha256": "d37400aec7d9af5348dd8715e39b482b808318fbcb8297cb61a37e201fc8fdcc",
+    "unchanged": true
+  },
+  "week_attempt": {
+    "old_rows": 8,
+    "prefix_sha256": "2e34998be56c835e0cec15a5bcf4921d278b991e0b6816a2bd08f0b160c7dde1",
+    "unchanged": true
+  },
+  "week_completion_receipt": {
+    "old_rows": 4,
+    "prefix_sha256": "706acf36cff0534dca66cda267b536d8555446366fa47c6ded667479a93c7c24",
+    "unchanged": true
+  },
+  "week_recovery": {
+    "old_rows": 1,
+    "prefix_sha256": "60692fe85bd541e7ff599998a6cd767bcb4a321f82aa3e68963fb1381463f2de",
+    "unchanged": true
+  },
+  "week_timeout": {
+    "old_rows": 1,
+    "prefix_sha256": "ce422e41464ee67b235206981b4ac0d643f44a3961da641b3f70272a0bdf0ffa",
+    "unchanged": true
+  },
+  "week_response_contract": {
+    "old_rows": 1,
+    "prefix_sha256": "4c6d6233af7c3527b5bbbf642d2d16137fd43163ace5709b63a25b3079c984dc",
+    "unchanged": true
+  }
+}

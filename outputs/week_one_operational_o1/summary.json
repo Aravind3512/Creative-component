@@ -1,0 +1,35 @@
+{
+  "version": "operational-o1-result-v1",
+  "status": "PASSED_OPERATIONAL_ONLY",
+  "completed_cases": 2,
+  "new_calls": 4,
+  "qualification_reservations": 12,
+  "study_reservations": 0,
+  "qualification_cap": 12,
+  "study_cap": 92,
+  "total_cap": 104,
+  "observed_prompt_tokens": 9180,
+  "observed_generated_tokens": 299,
+  "gateway_elapsed_seconds": 219.48753966600634,
+  "per_call_seconds": [
+    65.45119274999888,
+    48.83437395800138,
+    49.16658545800601,
+    56.03538750000007
+  ],
+  "case_seconds": [
+    114.338394,
+    105.277236
+  ],
+  "case1_host_binding": "REJECTED_NONEXECUTABLE",
+  "case1_verification": "SUPPORTED",
+  "case2_host_binding": "ACCEPTED_ASSESSMENT_ONLY",
+  "case2_verification": "SUPPORTED",
+  "execution_authorized": false,
+  "applied": false,
+  "study_dispatch_authorized": false,
+  "semantic_accuracy": "NOT_MEASURED",
+  "same_exposed_authored_cases": true,
+  "original_protocols_remain_terminal": true,
+  "unresolved_backend_reservations": 0
+}
