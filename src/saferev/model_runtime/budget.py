@@ -341,6 +341,10 @@ class AttemptBudget:
             raise ValueError("Only annotation and separate verification are budgeted")
         with self._db() as db:
             db.execute("BEGIN IMMEDIATE")
+            if db.execute(
+                "SELECT 1 FROM sqlite_master WHERE type='table' AND name='week_operational'"
+            ).fetchone():
+                raise RuntimeError("O1 amendment requires its assessment-only reservation guard")
             row = db.execute("SELECT manifest FROM week_phase WHERE phase=?", (phase,)).fetchone()
             timeout_experiment = self._recovery(db, "week_timeout")
             response_experiment = self._recovery(db, "week_response_contract")

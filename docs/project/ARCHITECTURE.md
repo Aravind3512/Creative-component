@@ -827,3 +827,17 @@ indicators and unchanged before/after facts. History reads afresh on rerender;
 source provenance changes invalidate the enclosing display. No execution controls
 or actual LLM authority are added. Existing workflow/producer/custody pins stay at
 their established paths. Reproduction: ../maintenance/LOCAL_INSPECTION_REPRODUCTION.md.
+
+
+## O1 nonexecutable operational probe — October20
+
+model_runtime.operational_probe adds an externally pinned immutable manifest, fixed
+four-slot cumulative12/92/104 ledger amendment and assessment-only case/raw records
+alongside week_attempt. No new research_job/catalog or apply permit is created.
+The old worker/host binder/replay stay unchanged. Existing budget.reserve fails
+closed after the O1 table exists; its original exact source is retained. O1 compares
+configuration/source pins, owns the shared worker lock, retains raw before parsing,
+rejects unknown IDs/schema, and cannot resample interrupted/failed slots. Separate
+verification sees source facts and the untrusted native candidate without annotation
+reason or host rejection text. Host binding rejection stays nonexecutable even when
+verification says SUPPORTED. Operational success is separate from semantic accuracy.

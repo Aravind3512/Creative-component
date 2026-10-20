@@ -1,0 +1,175 @@
+{
+  "status": "DIAGNOSTIC_NOT_PAIR_ADMISSION",
+  "index_path": "outputs/membership_runs/seq3-intake-v7-sealed-v2/metadata_index.jsonl",
+  "index_sha256": "afab41148f6d57f003d4d96feba1ebacad00962a0052911f76cb207fdd4b4bef",
+  "selected_record_ids": [
+    "fresh-capture-record:98a821eacbcfa003d8815d95c70c2d5e5ee3cd4cea9e4173d13237dac742ec60",
+    "fresh-capture-record:a09d7f43fdc1e7ffd5eda89213abb05c8ecfcf090895dd16b7afb6bbce9e54f5"
+  ],
+  "metadata_observations": 6,
+  "distinct_feature_hashes": 2,
+  "same_scope_key": true,
+  "observations": [
+    {
+      "record_id": "fresh-capture-record:57075f67493d9056706bfd60a3ea27f7549998e5c24a5f4293181f44e1c774dd",
+      "fields": {
+        "family": "WZDX",
+        "publisher": "Iowa DOT",
+        "stream": "wzdx-configured-stream-v1",
+        "source_spec": "4.0",
+        "static_feed_version": "NOT_APPLICABLE",
+        "source_identity": [
+          "Iowa DOT",
+          "IowaDOT-WZDx",
+          "OpenTMS-Event24619017995",
+          "d294a8b8433ef4458462a8995d36b8ee4e8556e3ffe5e4fb73875f5998d7300b"
+        ],
+        "raw_sha256": "af20702f5467970ca71878425a12480d9a807c3922683942554ad6fc00843a00"
+      },
+      "raw_path": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/collection_v2/seq3-intake-20261014T223936Z/raw/af20702f5467970ca71878425a12480d9a807c3922683942554ad6fc00843a00#/features/39",
+      "origin": "REAL_PUBLIC_CAPTURE",
+      "source_policy_ready": true,
+      "unresolved_membership": false,
+      "possible_keys": [],
+      "scope_key": "WZDX_EXACT_SPATIAL_SCOPE:45322e458328cc0dec2d40bc9a2028f7c771ab8e69b98b8f646b5b9dbb8f0e14",
+      "native_version_keys": [
+        "WZDX_EVENT_CLOCK:88a21d558cbee2a74602038196dedaeb629cbfab8967597585d88d1a581cad33"
+      ]
+    },
+    {
+      "record_id": "fresh-capture-record:988907d5879b1ecf736dd62dc6c6df8b60e9f6f2e1cdbda81022950625c3c498",
+      "fields": {
+        "family": "WZDX",
+        "publisher": "Iowa DOT",
+        "stream": "wzdx-configured-stream-v1",
+        "source_spec": "4.0",
+        "static_feed_version": "NOT_APPLICABLE",
+        "source_identity": [
+          "Iowa DOT",
+          "IowaDOT-WZDx",
+          "OpenTMS-Event24619017995",
+          "b42ae9534f4d1ba466e5e299c395675dbb5edfba74f4d66d7610a87d8c8f01c4"
+        ],
+        "raw_sha256": "e88859170408abc548ab7f5d67236152c0020a37010da65afa92713051f48903"
+      },
+      "raw_path": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/collection_v2/seq3-intake-proposed-20261016T065500Z/raw/e88859170408abc548ab7f5d67236152c0020a37010da65afa92713051f48903#/features/99",
+      "origin": "REAL_PUBLIC_CAPTURE",
+      "source_policy_ready": true,
+      "unresolved_membership": false,
+      "possible_keys": [],
+      "scope_key": "WZDX_EXACT_SPATIAL_SCOPE:45322e458328cc0dec2d40bc9a2028f7c771ab8e69b98b8f646b5b9dbb8f0e14",
+      "native_version_keys": [
+        "WZDX_EVENT_CLOCK:ab97d8a50592e5072a44bc6129906a9462b9781d99d06b0c022fd42ddd16ac70"
+      ]
+    },
+    {
+      "record_id": "fresh-capture-record:98a821eacbcfa003d8815d95c70c2d5e5ee3cd4cea9e4173d13237dac742ec60",
+      "fields": {
+        "family": "WZDX",
+        "publisher": "Iowa DOT",
+        "stream": "wzdx-configured-stream-v1",
+        "source_spec": "4.0",
+        "static_feed_version": "NOT_APPLICABLE",
+        "source_identity": [
+          "Iowa DOT",
+          "IowaDOT-WZDx",
+          "OpenTMS-Event24619017995",
+          "d294a8b8433ef4458462a8995d36b8ee4e8556e3ffe5e4fb73875f5998d7300b"
+        ],
+        "raw_sha256": "2d99105949d12b3a1c08324b4cd4381dc87b51ecf8cabfd9cc4e71f10fe21cce"
+      },
+      "raw_path": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/collection_v1/seq3-intake-20261014T051154Z/raw/2d99105949d12b3a1c08324b4cd4381dc87b51ecf8cabfd9cc4e71f10fe21cce#/features/37",
+      "origin": "REAL_PUBLIC_CAPTURE",
+      "source_policy_ready": true,
+      "unresolved_membership": false,
+      "possible_keys": [],
+      "scope_key": "WZDX_EXACT_SPATIAL_SCOPE:45322e458328cc0dec2d40bc9a2028f7c771ab8e69b98b8f646b5b9dbb8f0e14",
+      "native_version_keys": [
+        "WZDX_EVENT_CLOCK:88a21d558cbee2a74602038196dedaeb629cbfab8967597585d88d1a581cad33"
+      ]
+    },
+    {
+      "record_id": "fresh-capture-record:a09d7f43fdc1e7ffd5eda89213abb05c8ecfcf090895dd16b7afb6bbce9e54f5",
+      "fields": {
+        "family": "WZDX",
+        "publisher": "Iowa DOT",
+        "stream": "wzdx-configured-stream-v1",
+        "source_spec": "4.0",
+        "static_feed_version": "NOT_APPLICABLE",
+        "source_identity": [
+          "Iowa DOT",
+          "IowaDOT-WZDx",
+          "OpenTMS-Event24619017995",
+          "b42ae9534f4d1ba466e5e299c395675dbb5edfba74f4d66d7610a87d8c8f01c4"
+        ],
+        "raw_sha256": "cad807faee40b4711b5eacf0994a9459a04abc7ada02ac35eaab8f0acfc6dcb7"
+      },
+      "raw_path": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/collection_v2/seq3-intake-proposed-20261015T123000Z/raw/cad807faee40b4711b5eacf0994a9459a04abc7ada02ac35eaab8f0acfc6dcb7#/features/114",
+      "origin": "REAL_PUBLIC_CAPTURE",
+      "source_policy_ready": true,
+      "unresolved_membership": false,
+      "possible_keys": [],
+      "scope_key": "WZDX_EXACT_SPATIAL_SCOPE:45322e458328cc0dec2d40bc9a2028f7c771ab8e69b98b8f646b5b9dbb8f0e14",
+      "native_version_keys": [
+        "WZDX_EVENT_CLOCK:ab97d8a50592e5072a44bc6129906a9462b9781d99d06b0c022fd42ddd16ac70"
+      ]
+    },
+    {
+      "record_id": "fresh-capture-record:ef894f0a95cea5b9e4e9e2ffb7ae09f77afc480ab19734eccbdfc03272a44ef8",
+      "fields": {
+        "family": "WZDX",
+        "publisher": "Iowa DOT",
+        "stream": "wzdx-configured-stream-v1",
+        "source_spec": "4.0",
+        "static_feed_version": "NOT_APPLICABLE",
+        "source_identity": [
+          "Iowa DOT",
+          "IowaDOT-WZDx",
+          "OpenTMS-Event24619017995",
+          "b42ae9534f4d1ba466e5e299c395675dbb5edfba74f4d66d7610a87d8c8f01c4"
+        ],
+        "raw_sha256": "8f4f2e8e9fb0543de69cbbb272a2e6d6a87b3eb99bb9af3c064719a6549fd2e6"
+      },
+      "raw_path": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/collection_v2/seq3-intake-proposed-20261015T173000Z/raw/8f4f2e8e9fb0543de69cbbb272a2e6d6a87b3eb99bb9af3c064719a6549fd2e6#/features/99",
+      "origin": "REAL_PUBLIC_CAPTURE",
+      "source_policy_ready": true,
+      "unresolved_membership": false,
+      "possible_keys": [],
+      "scope_key": "WZDX_EXACT_SPATIAL_SCOPE:45322e458328cc0dec2d40bc9a2028f7c771ab8e69b98b8f646b5b9dbb8f0e14",
+      "native_version_keys": [
+        "WZDX_EVENT_CLOCK:ab97d8a50592e5072a44bc6129906a9462b9781d99d06b0c022fd42ddd16ac70"
+      ]
+    },
+    {
+      "record_id": "fresh-capture-record:fef7c939fffb1dab5270cf6949e0d3108421578af494b509c18345327510408f",
+      "fields": {
+        "family": "WZDX",
+        "publisher": "Iowa DOT",
+        "stream": "wzdx-configured-stream-v1",
+        "source_spec": "4.0",
+        "static_feed_version": "NOT_APPLICABLE",
+        "source_identity": [
+          "Iowa DOT",
+          "IowaDOT-WZDx",
+          "OpenTMS-Event24619017995",
+          "b42ae9534f4d1ba466e5e299c395675dbb5edfba74f4d66d7610a87d8c8f01c4"
+        ],
+        "raw_sha256": "1b8942b65466cd058bdeefa68ee4eeba8c92629f6238d60f3587843338f5cf64"
+      },
+      "raw_path": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/collection_v2/seq3-intake-proposed-20261016T152000Z/raw/1b8942b65466cd058bdeefa68ee4eeba8c92629f6238d60f3587843338f5cf64#/features/101",
+      "origin": "REAL_PUBLIC_CAPTURE",
+      "source_policy_ready": true,
+      "unresolved_membership": false,
+      "possible_keys": [],
+      "scope_key": "WZDX_EXACT_SPATIAL_SCOPE:45322e458328cc0dec2d40bc9a2028f7c771ab8e69b98b8f646b5b9dbb8f0e14",
+      "native_version_keys": [
+        "WZDX_EVENT_CLOCK:ab97d8a50592e5072a44bc6129906a9462b9781d99d06b0c022fd42ddd16ac70"
+      ]
+    }
+  ],
+  "model_calls": 0,
+  "original_parent_reopens": 0,
+  "pair_eligibility": "NOT_ESTABLISHED",
+  "benchmark_quota_credit": 0,
+  "current_custody_renewal": false
+}

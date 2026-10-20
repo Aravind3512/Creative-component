@@ -1,0 +1,490 @@
+[
+  {
+    "view": 1,
+    "result": {
+      "family": "WZDX",
+      "raw_sha256": "93bc9fb06b975be4254399bae07b257169946930c84ec40411f3296c5c4519c3",
+      "status": "VALID_SYNTAX",
+      "complete_error_inventory": true,
+      "issues": [],
+      "cap": null,
+      "wzdx": {
+        "context": {
+          "publisher": "Iowa DOT",
+          "stream_id": "wzdx-configured-stream-v1",
+          "endpoint": "https://iowa-atms.cloud-q-free.com/api/rest/dataprism/wzdx/wzdxfeed",
+          "raw_path": "derived-view:93bc9fb06b975be4254399bae07b257169946930c84ec40411f3296c5c4519c3",
+          "raw_sha256": "93bc9fb06b975be4254399bae07b257169946930c84ec40411f3296c5c4519c3",
+          "capture_id": "b2dcf1a021f84027b35668bd45c06206",
+          "retrieved_at": "2026-10-14T05:12:08.528304Z",
+          "receipt_bound": true,
+          "truncated": false,
+          "response_status": 200
+        },
+        "observed_sha256": "93bc9fb06b975be4254399bae07b257169946930c84ec40411f3296c5c4519c3",
+        "raw_envelope": {
+          "features": [
+            {
+              "geometry": {
+                "coordinates": [
+                  [
+                    -92.695809,
+                    41.288789
+                  ],
+                  [
+                    -92.695809,
+                    41.288789
+                  ]
+                ],
+                "type": "MultiPoint"
+              },
+              "id": "OpenTMS-Event24619017995",
+              "properties": {
+                "beginning_accuracy": "estimated",
+                "beginning_cross_street": "92E-178.1",
+                "beginning_milepost": 178.1,
+                "core_details": {
+                  "data_source_id": "IowaDOT-WZDx",
+                  "description": "Between County Road T25 and IA 163 (near Beacon). Road construction. Temporary traffic lights. Height limit in effect. Height limit 15'0\". Starting October 19, 2026 at 8:00AM CDT until October 22, 2026 at about 6:00PM CDT. Full schedule below: \u2022 October 19, 8:00AM - October 22, 6:00PM Comment: Chariton RCE (800-881-5778) - Mahaska County",
+                  "direction": "eastbound",
+                  "event_type": "work-zone",
+                  "road_names": [
+                    "IA-92"
+                  ],
+                  "update_date": "2026-10-13T22:16:32Z"
+                },
+                "end_date": "2026-10-22T23:00:00Z",
+                "end_date_accuracy": "estimated",
+                "ending_accuracy": "estimated",
+                "ending_cross_street": "92E-178.1",
+                "ending_milepost": 178.1,
+                "lanes": [
+                  {
+                    "order": 1,
+                    "status": "open",
+                    "type": "shoulder"
+                  },
+                  {
+                    "order": 2,
+                    "status": "open",
+                    "type": "general"
+                  },
+                  {
+                    "order": 3,
+                    "status": "open",
+                    "type": "shoulder"
+                  }
+                ],
+                "location_method": "unknown",
+                "restrictions": [
+                  {
+                    "type": "reduced-height",
+                    "unit": "centimeters",
+                    "value": 457.0
+                  }
+                ],
+                "start_date": "2026-10-19T13:00:00Z",
+                "start_date_accuracy": "estimated",
+                "types_of_work": [
+                  {
+                    "type_name": "surface-work"
+                  }
+                ],
+                "vehicle_impact": "all-lanes-open"
+              },
+              "type": "Feature"
+            }
+          ],
+          "road_event_feed_info": {
+            "data_sources": [
+              {
+                "data_source_id": "IowaDOT-WZDx",
+                "organization_name": "Iowa DOT"
+              }
+            ],
+            "publisher": "Iowa DOT",
+            "update_date": "2026-10-14T05:11:36Z",
+            "version": "4.0"
+          },
+          "type": "FeatureCollection"
+        },
+        "declared_version": "4.0",
+        "feed_generated": "2026-10-14T05:11:36Z",
+        "features": [
+          {
+            "path": "/features/0",
+            "event_id": "OpenTMS-Event24619017995",
+            "data_source_id": "IowaDOT-WZDx",
+            "source_organization": "Iowa DOT",
+            "raw_feature": {
+              "geometry": {
+                "coordinates": [
+                  [
+                    -92.695809,
+                    41.288789
+                  ],
+                  [
+                    -92.695809,
+                    41.288789
+                  ]
+                ],
+                "type": "MultiPoint"
+              },
+              "id": "OpenTMS-Event24619017995",
+              "properties": {
+                "beginning_accuracy": "estimated",
+                "beginning_cross_street": "92E-178.1",
+                "beginning_milepost": 178.1,
+                "core_details": {
+                  "data_source_id": "IowaDOT-WZDx",
+                  "description": "Between County Road T25 and IA 163 (near Beacon). Road construction. Temporary traffic lights. Height limit in effect. Height limit 15'0\". Starting October 19, 2026 at 8:00AM CDT until October 22, 2026 at about 6:00PM CDT. Full schedule below: \u2022 October 19, 8:00AM - October 22, 6:00PM Comment: Chariton RCE (800-881-5778) - Mahaska County",
+                  "direction": "eastbound",
+                  "event_type": "work-zone",
+                  "road_names": [
+                    "IA-92"
+                  ],
+                  "update_date": "2026-10-13T22:16:32Z"
+                },
+                "end_date": "2026-10-22T23:00:00Z",
+                "end_date_accuracy": "estimated",
+                "ending_accuracy": "estimated",
+                "ending_cross_street": "92E-178.1",
+                "ending_milepost": 178.1,
+                "lanes": [
+                  {
+                    "order": 1,
+                    "status": "open",
+                    "type": "shoulder"
+                  },
+                  {
+                    "order": 2,
+                    "status": "open",
+                    "type": "general"
+                  },
+                  {
+                    "order": 3,
+                    "status": "open",
+                    "type": "shoulder"
+                  }
+                ],
+                "location_method": "unknown",
+                "restrictions": [
+                  {
+                    "type": "reduced-height",
+                    "unit": "centimeters",
+                    "value": 457.0
+                  }
+                ],
+                "start_date": "2026-10-19T13:00:00Z",
+                "start_date_accuracy": "estimated",
+                "types_of_work": [
+                  {
+                    "type_name": "surface-work"
+                  }
+                ],
+                "vehicle_impact": "all-lanes-open"
+              },
+              "type": "Feature"
+            },
+            "content_sha256": "d294a8b8433ef4458462a8995d36b8ee4e8556e3ffe5e4fb73875f5998d7300b",
+            "semantic_content_sha256": "a697852c07d28456d6e07cdeb470eac7de50b43f06383a85ce6a2ef315f26d1e",
+            "event_update": "2026-10-13T22:16:32Z",
+            "event_creation": null,
+            "event_start": "2026-10-19T13:00:00Z",
+            "event_end": "2026-10-22T23:00:00Z",
+            "source_update": null,
+            "issues": [],
+            "scope": {
+              "road_names": [
+                "IA-92"
+              ],
+              "direction": "eastbound",
+              "geometry": {
+                "coordinates": [
+                  [
+                    -92.695809,
+                    41.288789
+                  ],
+                  [
+                    -92.695809,
+                    41.288789
+                  ]
+                ],
+                "type": "MultiPoint"
+              },
+              "lanes": [
+                {
+                  "order": 1,
+                  "status": "open",
+                  "type": "shoulder"
+                },
+                {
+                  "order": 2,
+                  "status": "open",
+                  "type": "general"
+                },
+                {
+                  "order": 3,
+                  "status": "open",
+                  "type": "shoulder"
+                }
+              ],
+              "vehicle_impact": "all-lanes-open"
+            },
+            "lane_coverage": "NOT_INDEPENDENTLY_VERIFIED",
+            "lifecycle": "NOT_ASSESSED"
+          }
+        ],
+        "issues": [],
+        "context_gaps": []
+      },
+      "authentication": "NOT_AUTHENTICATED",
+      "benchmark_eligibility": "NOT_ASSESSED",
+      "schema_manifest_sha256": "41b21561b34ddefeff28e38429cda20db84824bfcd54badf07386de928548746"
+    }
+  },
+  {
+    "view": 2,
+    "result": {
+      "family": "WZDX",
+      "raw_sha256": "e836fdf5577df1e451bad812ccf98be1b22dd486e4fe2e3b7137b7c35cb21a8d",
+      "status": "VALID_SYNTAX",
+      "complete_error_inventory": true,
+      "issues": [],
+      "cap": null,
+      "wzdx": {
+        "context": {
+          "publisher": "Iowa DOT",
+          "stream_id": "wzdx-configured-stream-v1",
+          "endpoint": "https://iowa-atms.cloud-q-free.com/api/rest/dataprism/wzdx/wzdxfeed",
+          "raw_path": "derived-view:e836fdf5577df1e451bad812ccf98be1b22dd486e4fe2e3b7137b7c35cb21a8d",
+          "raw_sha256": "e836fdf5577df1e451bad812ccf98be1b22dd486e4fe2e3b7137b7c35cb21a8d",
+          "capture_id": "085875f9f34b4a2487cd12a3f9eb814a",
+          "retrieved_at": "2026-10-15T12:43:54.473014Z",
+          "receipt_bound": true,
+          "truncated": false,
+          "response_status": 200
+        },
+        "observed_sha256": "e836fdf5577df1e451bad812ccf98be1b22dd486e4fe2e3b7137b7c35cb21a8d",
+        "raw_envelope": {
+          "features": [
+            {
+              "geometry": {
+                "coordinates": [
+                  [
+                    -92.695809,
+                    41.288789
+                  ],
+                  [
+                    -92.695809,
+                    41.288789
+                  ]
+                ],
+                "type": "MultiPoint"
+              },
+              "id": "OpenTMS-Event24619017995",
+              "properties": {
+                "beginning_accuracy": "estimated",
+                "beginning_cross_street": "92E-178.1",
+                "beginning_milepost": 178.1,
+                "core_details": {
+                  "data_source_id": "IowaDOT-WZDx",
+                  "description": "Between County Road T25 and IA 163 (near Beacon). Road construction work is in progress. Look out for temporary traffic lights. There is a height limit in effect. Height limit 15'0\". Until Friday, at about 6:00PM CDT. Full schedule below: \u2022 October 14, 8:00AM - October 16, 6:00PM Comment: Chariton RCE (800-881-5778) - Mahaska County",
+                  "direction": "eastbound",
+                  "event_type": "work-zone",
+                  "road_names": [
+                    "IA-92"
+                  ],
+                  "update_date": "2026-10-14T23:22:59Z"
+                },
+                "end_date": "2026-10-16T23:00:00Z",
+                "end_date_accuracy": "estimated",
+                "ending_accuracy": "estimated",
+                "ending_cross_street": "92E-178.1",
+                "ending_milepost": 178.1,
+                "lanes": [
+                  {
+                    "order": 1,
+                    "status": "open",
+                    "type": "shoulder"
+                  },
+                  {
+                    "order": 2,
+                    "status": "open",
+                    "type": "general"
+                  },
+                  {
+                    "order": 3,
+                    "status": "open",
+                    "type": "shoulder"
+                  }
+                ],
+                "location_method": "unknown",
+                "restrictions": [
+                  {
+                    "type": "reduced-height",
+                    "unit": "centimeters",
+                    "value": 457.0
+                  }
+                ],
+                "start_date": "2026-10-14T13:00:00Z",
+                "start_date_accuracy": "estimated",
+                "types_of_work": [
+                  {
+                    "type_name": "surface-work"
+                  }
+                ],
+                "vehicle_impact": "all-lanes-open"
+              },
+              "type": "Feature"
+            }
+          ],
+          "road_event_feed_info": {
+            "data_sources": [
+              {
+                "data_source_id": "IowaDOT-WZDx",
+                "organization_name": "Iowa DOT"
+              }
+            ],
+            "publisher": "Iowa DOT",
+            "update_date": "2026-10-15T12:43:22Z",
+            "version": "4.0"
+          },
+          "type": "FeatureCollection"
+        },
+        "declared_version": "4.0",
+        "feed_generated": "2026-10-15T12:43:22Z",
+        "features": [
+          {
+            "path": "/features/0",
+            "event_id": "OpenTMS-Event24619017995",
+            "data_source_id": "IowaDOT-WZDx",
+            "source_organization": "Iowa DOT",
+            "raw_feature": {
+              "geometry": {
+                "coordinates": [
+                  [
+                    -92.695809,
+                    41.288789
+                  ],
+                  [
+                    -92.695809,
+                    41.288789
+                  ]
+                ],
+                "type": "MultiPoint"
+              },
+              "id": "OpenTMS-Event24619017995",
+              "properties": {
+                "beginning_accuracy": "estimated",
+                "beginning_cross_street": "92E-178.1",
+                "beginning_milepost": 178.1,
+                "core_details": {
+                  "data_source_id": "IowaDOT-WZDx",
+                  "description": "Between County Road T25 and IA 163 (near Beacon). Road construction work is in progress. Look out for temporary traffic lights. There is a height limit in effect. Height limit 15'0\". Until Friday, at about 6:00PM CDT. Full schedule below: \u2022 October 14, 8:00AM - October 16, 6:00PM Comment: Chariton RCE (800-881-5778) - Mahaska County",
+                  "direction": "eastbound",
+                  "event_type": "work-zone",
+                  "road_names": [
+                    "IA-92"
+                  ],
+                  "update_date": "2026-10-14T23:22:59Z"
+                },
+                "end_date": "2026-10-16T23:00:00Z",
+                "end_date_accuracy": "estimated",
+                "ending_accuracy": "estimated",
+                "ending_cross_street": "92E-178.1",
+                "ending_milepost": 178.1,
+                "lanes": [
+                  {
+                    "order": 1,
+                    "status": "open",
+                    "type": "shoulder"
+                  },
+                  {
+                    "order": 2,
+                    "status": "open",
+                    "type": "general"
+                  },
+                  {
+                    "order": 3,
+                    "status": "open",
+                    "type": "shoulder"
+                  }
+                ],
+                "location_method": "unknown",
+                "restrictions": [
+                  {
+                    "type": "reduced-height",
+                    "unit": "centimeters",
+                    "value": 457.0
+                  }
+                ],
+                "start_date": "2026-10-14T13:00:00Z",
+                "start_date_accuracy": "estimated",
+                "types_of_work": [
+                  {
+                    "type_name": "surface-work"
+                  }
+                ],
+                "vehicle_impact": "all-lanes-open"
+              },
+              "type": "Feature"
+            },
+            "content_sha256": "b42ae9534f4d1ba466e5e299c395675dbb5edfba74f4d66d7610a87d8c8f01c4",
+            "semantic_content_sha256": "4d225757614e280bfbd9d91d408b15b8a341d2467000a2dd095fe224031abb63",
+            "event_update": "2026-10-14T23:22:59Z",
+            "event_creation": null,
+            "event_start": "2026-10-14T13:00:00Z",
+            "event_end": "2026-10-16T23:00:00Z",
+            "source_update": null,
+            "issues": [],
+            "scope": {
+              "road_names": [
+                "IA-92"
+              ],
+              "direction": "eastbound",
+              "geometry": {
+                "coordinates": [
+                  [
+                    -92.695809,
+                    41.288789
+                  ],
+                  [
+                    -92.695809,
+                    41.288789
+                  ]
+                ],
+                "type": "MultiPoint"
+              },
+              "lanes": [
+                {
+                  "order": 1,
+                  "status": "open",
+                  "type": "shoulder"
+                },
+                {
+                  "order": 2,
+                  "status": "open",
+                  "type": "general"
+                },
+                {
+                  "order": 3,
+                  "status": "open",
+                  "type": "shoulder"
+                }
+              ],
+              "vehicle_impact": "all-lanes-open"
+            },
+            "lane_coverage": "NOT_INDEPENDENTLY_VERIFIED",
+            "lifecycle": "NOT_ASSESSED"
+          }
+        ],
+        "issues": [],
+        "context_gaps": []
+      },
+      "authentication": "NOT_AUTHENTICATED",
+      "benchmark_eligibility": "NOT_ASSESSED",
+      "schema_manifest_sha256": "41b21561b34ddefeff28e38429cda20db84824bfcd54badf07386de928548746"
+    }
+  }
+]

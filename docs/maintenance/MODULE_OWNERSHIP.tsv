@@ -95,3 +95,4 @@ src/saferev/model_runtime/response_contract.py	model_integration	additive_native
 src/saferev/source_views/packet.py	research_workflow	versioned_domain_preparation_without_worker_admission	tests/test_domain_packet.py
 src/saferev/source_views/workflow.py	research_workflow	bound_assessment_admission_and_deterministic_worker	tests/test_domain_workflow.py
 src/saferev/ui/domain_history.py	presentation	read_only_bound_simulation_history	tests/test_domain_history_ui.py
+src/saferev/model_runtime/operational_probe.py	model_integration	approved_nonexecutable_operational_probe	tests/test_operational_probe.py

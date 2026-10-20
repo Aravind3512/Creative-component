@@ -189,3 +189,6 @@ design: docs/REVISION_CHAIN_DESIGN.md. Real-source adapters/admission remain pen
 
 - Read-only domain history evidence: ../outputs/wzdx_domain_history_ui_v1/.
 - Local inspection and recovery commands: maintenance/LOCAL_INSPECTION_REPRODUCTION.md.
+
+- Approved O1 assessment-only probe: project/WEEK_ONE_OPERATIONAL_QUALIFICATION_PROPOSAL_2026-10-20.md; evidence ../outputs/week_one_operational_o1/.
+- Selected-view eligibility gap analysis: project/WZDX_PAIR_ELIGIBILITY_GAP_2026-10-20.md; diagnostics ../outputs/wzdx_pair_gap_v1/.

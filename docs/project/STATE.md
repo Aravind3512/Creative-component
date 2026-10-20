@@ -6,7 +6,31 @@ Existing checkout/main: `/Users/aravindadari/Documents/Codex/2026-09-20/i-a`.
 Verified checkout HEAD at October 16 startup: `b8d967588a24315092cc685a40201286a0d8f2e0`.
 The worklog is the single live tracker; this file is the compact recovery summary.
 
-## Week-one delivery — October19 (current)
+## Active decision policy — October20 (supersedes quiet-idle instructions)
+
+Direct user request: raise concrete consequential blocker decisions promptly, then
+continue useful independent authorized work. Do not repeat unanswered questions or
+experiments. Preserve same checkout/chat, five-hour automation, fixed deadline and
+consumed counters. Existing quiet-idle clauses below are historical and superseded.
+
+Approved model decision O1: WEEK_ONE_OPERATIONAL_QUALIFICATION_PROPOSAL_2026-10-20.md.
+New assessment-only operational probe for the same2exposed authored packets,
+4new calls maximum,4096/256/180seconds, proposed12qualification/92study/104total.
+Separates complete model judgments from host-rejected semantics; no execution guard
+changes. Direct reply approved the exact bounded O1 implementation/experiment.
+Authorized limits12/92/104;8qualification/0study consumed before O1, backend
+flags resolved. Historical active total UNKNOWN; no deadline/time extension assumed.
+O1 software verified:28focused/2.03s,1077full/32.68s, Ruff/strictMypy97files pass.
+Execution manifest/approval and original database backup frozen; no O1 amendment
+or live calls yet. Exact saved continuation now follows ask-and-continue.
+Next: checkpoint verified O1 implementation, apply approved amendment, run at
+most4calls with stop rules. Independently implement versioned pair certificate per
+WZDX_PAIR_ELIGIBILITY_GAP_2026-10-20.md. Six matched metadata observations have2feature
+contents and both views pass WZDx syntax; no pair eligibility granted. Missing older
+ancestry alone is not a frozen-protocol pair exclusion. Graph coverage lacked
+freshness; source fallback used. No new source exposure or collection authorized.
+
+## Week-one evidence baseline before O1 (historical limits below)
 
 Series in existing main checkout. Contract: WEEK_ONE_PRD_2026-10-18.md; exact
 continuation: ../STEP2_WORK_PROMPT.md. Fixed start2026-10-18T05:30:32Z; deadline

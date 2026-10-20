@@ -6134,3 +6134,96 @@ passed with no exclusions; active oversized registry excluded, exact snapshot
 unchanged. Follow-up shared-record-only save reuses1068passing checks and introduces
 no code/runtime/evidence changes. Next action is conditional recovery/handoff review
 on genuinely new actionable state, otherwise quiet until the deadline report window.
+
+
+### October20 — Ask-and-continue policy; pending operational qualification decision O1
+
+The user's pasted request supersedes quiet idling on consequential blockers. Work
+remains series in the same clean checkout at57324575abaf830b2fdcd878d446599a5242626b.
+Recover accepted PRD/start/deadline and preserve8qualification/0study reservations,
+current11/93/104limits; historical active hours UNKNOWN. No inference repeated.
+
+Inspected retained summaries/native output and current host/runner: timeouts are
+transport/runtime failures;180second response hit256token incomplete output; latest
+short response was complete96token schema-valid JSON proposing REPLACE for unchanged
+content. ClaimOperation correctly rejected that operation; worker aborted before
+verification and the qualification runner treated the incomplete pair as failure.
+Original case3 had two validated judgments (verifier UNSUPPORTED) but timing failed.
+This distinguishes host rejection from transport/schema failure and exposes a
+qualification criterion coupling operational completion to host semantic acceptance.
+Graph generationOct18 lacked path freshness; direct source checks used.
+
+Prepared docs/project/WEEK_ONE_OPERATIONAL_QUALIFICATION_PROPOSAL_2026-10-20.md,
+versionO1. Pending approval: assessment-only probe lets separate verification judge
+schema-valid rejected native candidates; execution guards/old workers unchanged.
+Same two exposed authored packets, fixed hashes/order; qwen3:4b same digest,
+4096context/256output/180secondcall/365secondcase/20000characters/0retries,
+80character reasons. At most4new calls; proposed cumulative12qualification/92study/
+104total,8old reservations retained.12authored+up to3real study cases need90calls,
+leaving2slots, not retry authority. Stop on first operational failure; semantic/host
+rejection remains a nonexecutable negative finding. Proposal alone grants no calls,
+budget writes, frozen gate changes, real exposure or study dispatch.
+
+Ask the concrete model decision now; while it is pending, inspect admitted-view
+eligibility conditions without opening protected parents or scanning sealed siblings.
+Update the existing saved prompt/automation to ask-and-continue, preserve cadence,
+destination/preferences; routine checks stay quiet only after decisions are raised.
+
+
+O1 approved by the direct user reply “Approve O1 assessment-only experiment
+(recommended)”. Implementation underway in model_runtime/operational_probe.py;
+old budget source preserved exactly in outputs/week_one_operational_o1/
+original_implementation/budget.py. New immutable O1 manifest, external manifest
+pin, fixed slots, durable raw-before-parse ledger and nonexecutable case outcomes.
+Existing budget reserve rejects legacy dispatch once O1 is installed. No real
+budget amendment or inference has happened yet; tests use isolated synthetic ledgers.
+A helper defaulted to application-enabled permits; tests caught it and now construct
+assessment-only permits explicitly, retaining the guard. Initial lint/type/test
+logs preserved. Review also replaced executescript inside the new transaction with
+individual DDL statements, retaining atomicity; raw writes require pending owned
+O1 attempts. Full verification precedes checkpoint and the approved live experiment.
+
+Independent eligibility finding: frozen evaluation_protocol_v1/protocol.md section2
+allows missing older ancestry for bounded local pairs. It requires adjacent eligible
+changed observations, not authenticated complete history. Six metadata-index records
+for the selected development event contain only2distinct feature hashes and the same
+scope key; repeated observations do not necessarily break adjacency. Both admitted
+selected views pass the unchanged official WZDx schema (VALID_SYNTAX). These are
+new diagnostic checks, not pair eligibility or current-custody renewal. No protected
+parent, reserved sibling or new source opened. Evidence outputs/wzdx_pair_gap_v1.
+The missing boundary is a versioned pair-policy/adjacency/full-index/current-group
+certificate tied to selected-view custody, plus live-domain assessment admission;
+current packet v1 deliberately hardcodes NOT_ESTABLISHED. Existing evidence may
+satisfy bounded pair criteria after this implementation/audit; do not falsely demand
+complete ancestry or silently grant eligibility. Next independent implementation
+is that bounded original-policy gate; no new collection is currently demonstrated
+necessary. Scope/collection remedies become a decision only if the concrete gate
+fails with an evidence gap. Date accuracy and missing event_status remain explicit
+semantic deferrals, not invented data or automatic pair disqualifiers.
+
+
+O1 pre-dispatch checks completed: focused28/2.03s, full1077/32.68s, Ruff no-cache and
+strict Mypy97files pass. Nine deterministic tests cover rejected semantics reaching
+verification without execution, raw retention, reason isolation, interrupted/invalid/
+timed-out stage stop, terminal no-resampling, frozen config/manifest tampering,
+unresolved backend, shared worker lock and legacy-dispatch denial. Tests are software
+evidence only, not real model qualification. No UI change; full suite includes its
+existing smoke tests. Current observed disk55GiB free; historical active total UNKNOWN.
+O1 preparation/execution drivers are finite, hash-pinned and refuse overwrite/replay;
+freeze requires a database backup and8old resolved reservations. All old code/data/
+protocols remain. Next checkpoint before actual O1 amendment/model calls.
+
+Added exact real-pair gap design note. Two derived views VALID_SYNTAX, six pinned
+same-event metadata rows/two contents/same scope. No fresh group/custody certificate,
+no eligibility promotion; original DATA-01 permits missing older ancestry strata.
+Current gap is software proof of original-policy adjacency/current grouping and
+assessment-only domain admission. New evidence collection is not yet demonstrated
+necessary. Continue that implementation independently of the model outcome.
+
+Pre-inference manifest/approval/database backup now frozen in outputs/week_one_operational_o1.
+No O1 ledger write or model call yet. Existing automation updated and exact prompt,
+ACTIVE five-hour cadence/current chat/unchanged notification preference verified.
+Fetched remote history compatible0/0. Maintained staged diff check passes excluding
+only outputs/week_one_operational_o1/focused_initial.txt, whose original traceback
+trailing whitespace is retained. No source/document exception. Checkpoint precedes
+actual approved ledger amendment/model experiment.

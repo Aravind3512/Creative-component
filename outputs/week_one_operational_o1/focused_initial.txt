@@ -1,0 +1,682 @@
+EEEEEE...................                                                [100%]
+==================================== ERRORS ====================================
+_ ERROR at setup of test_wrong_semantics_still_verified_but_never_executable_and_no_repeats _
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-46/test_wrong_semantics_still_ver0')
+
+    @pytest.fixture
+    def scenario(tmp_path):
+        old = json.loads(Path("outputs/week_one_response_contract_v1/manifest.json").read_bytes())
+        packets = [ResearchPacket.model_validate(c["packet"]) for c in old["cases"]]
+        config = BoundedResponseGateway(
+            LocalOllama(ModelConfig.model_validate(old["model_config"]))
+        ).configuration()
+        gateway = SimulatedGateway(config)
+        frozen = probe_configuration(gateway)
+        permits = [
+            make_permit(p, f"LOCAL_RESEARCH-o1-test-{i}", "structured", frozen)
+            for i, p in enumerate(packets)
+        ]
+        manifest = ProbeManifest(
+            configuration=frozen, packets=packets, permits=permits, approval_sha256="a" * 64
+        )
+        database = tmp_path / "research.sqlite"
+        with sqlite3.connect(database) as db:
+            # Minimal old budget tables and eight completed synthetic reservations.
+            db.executescript("""
+                CREATE TABLE week_attempt (id TEXT PRIMARY KEY, phase TEXT, case_sha TEXT,
+                    method TEXT, stage TEXT, request TEXT, started_at TEXT,
+                    server_complete INTEGER DEFAULT 0, finished_at TEXT, result TEXT,
+                    UNIQUE(phase,case_sha,method,stage));
+                CREATE TABLE week_phase (phase TEXT PRIMARY KEY,manifest TEXT);
+                CREATE TABLE week_response_contract (id INTEGER PRIMARY KEY,manifest TEXT);
+            """)
+            prior = {
+                "cases": [digest(p.model_dump(mode="json")) for p in packets],
+                "configuration": old["gateway_configuration"],
+            }
+            db.execute("INSERT INTO week_response_contract VALUES (1,?)", (canonical(prior).decode(),))
+            for i in range(8):
+                db.execute(
+                    "INSERT INTO week_attempt VALUES (?,?,?,?,?,?,?,?,?,?)",
+                    (
+                        str(i),
+                        "qualification",
+                        str(i),
+                        "structured",
+                        "compact-propose",
+                        "{}",
+                        "old",
+                        1,
+                        "old",
+                        "{}",
+                    ),
+                )
+        ledger = OperationalLedger(database)
+>       ledger.approve(manifest)
+
+tests/test_operational_probe.py:118: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <saferev.model_runtime.operational_probe.OperationalLedger object at 0x10dd0c1a0>
+manifest = ProbeManifest(version='week-one-operational-qualification-o1', configuration={'provider': 'ollama-local', 'model': 'qw...aaaaaaa', max_calls=4, qualification_cap=12, study_cap=92, total_cap=104, case_seconds=365, execution_authorized=False)
+
+    def approve(self, manifest: ProbeManifest) -> None:
+        manifest = ProbeManifest.model_validate(manifest.model_dump())
+        with self._db() as db:
+            db.execute("BEGIN IMMEDIATE")
+            exists = db.execute(
+                "SELECT 1 FROM sqlite_master WHERE type='table' AND name='week_operational'"
+            ).fetchone()
+            if exists:
+                row = db.execute("SELECT manifest FROM week_operational WHERE id=1").fetchone()
+                if row is None or ProbeManifest.model_validate_json(row[0]) != manifest:
+                    raise ValueError("Frozen O1 amendment differs")
+                return
+            old = db.execute("SELECT manifest FROM week_response_contract WHERE id=1").fetchone()
+            if old is None or _object(old[0])["cases"] != [
+                digest(p.model_dump(mode="json")) for p in manifest.packets
+            ]:
+                raise ValueError("O1 must reuse the two exact approved exposed packets in order")
+            counts = dict(db.execute("SELECT phase,count(*) FROM week_attempt GROUP BY phase"))
+            if (
+                counts != {"qualification": 8}
+                or db.execute("SELECT 1 FROM week_phase WHERE phase='study'").fetchone()
+            ):
+                raise ValueError("O1 requires eight old reservations and no study freeze")
+            if db.execute(
+                "SELECT 1 FROM week_attempt WHERE server_complete=0 OR finished_at IS NULL"
+            ).fetchone():
+                raise RuntimeError("Unresolved backend cannot be cleared by O1")
+            old_config = _object(old[0])["configuration"]
+            if not isinstance(old_config, dict):
+                raise ValueError("Missing old configuration")
+            omitted = {"week_budget_version", "verification_input", "budget_gateway_sha256"}
+            added = {"operational_probe", "operational_probe_sha256"}
+            if {k: v for k, v in manifest.configuration.items() if k not in omitted | added} != {
+                k: v for k, v in old_config.items() if k not in omitted
+            }:
+                raise ValueError("Only the approved probe/verification and ledger may change")
+            for packet, permit in zip(manifest.packets, manifest.permits, strict=True):
+                if (
+                    packet.material_kind != "AUTHORED_FIXTURE"
+                    or not permit.catalog_id.startswith("LOCAL_RESEARCH-")
+                    or permit.allow_apply
+                    or permit.packet_sha256 != digest(packet.model_dump(mode="json"))
+                    or permit.expected_state_sha256 != catalog_hash(packet.prior_claims)
+                    or permit.model_config_sha256 != digest(manifest.configuration)
+                    or permit.implementation_sha256 != implementation_pin()
+                    or permit.method != "structured"
+                ):
+>                   raise ValueError("O1 requires bound external assessment-only authored permits")
+E                   ValueError: O1 requires bound external assessment-only authored permits
+
+src/saferev/model_runtime/operational_probe.py:157: ValueError
+_ ERROR at setup of test_failed_call_stops_remaining_stages_and_cases_without_resampling[unknown] _
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-46/test_failed_call_stops_remaini0')
+
+    @pytest.fixture
+    def scenario(tmp_path):
+        old = json.loads(Path("outputs/week_one_response_contract_v1/manifest.json").read_bytes())
+        packets = [ResearchPacket.model_validate(c["packet"]) for c in old["cases"]]
+        config = BoundedResponseGateway(
+            LocalOllama(ModelConfig.model_validate(old["model_config"]))
+        ).configuration()
+        gateway = SimulatedGateway(config)
+        frozen = probe_configuration(gateway)
+        permits = [
+            make_permit(p, f"LOCAL_RESEARCH-o1-test-{i}", "structured", frozen)
+            for i, p in enumerate(packets)
+        ]
+        manifest = ProbeManifest(
+            configuration=frozen, packets=packets, permits=permits, approval_sha256="a" * 64
+        )
+        database = tmp_path / "research.sqlite"
+        with sqlite3.connect(database) as db:
+            # Minimal old budget tables and eight completed synthetic reservations.
+            db.executescript("""
+                CREATE TABLE week_attempt (id TEXT PRIMARY KEY, phase TEXT, case_sha TEXT,
+                    method TEXT, stage TEXT, request TEXT, started_at TEXT,
+                    server_complete INTEGER DEFAULT 0, finished_at TEXT, result TEXT,
+                    UNIQUE(phase,case_sha,method,stage));
+                CREATE TABLE week_phase (phase TEXT PRIMARY KEY,manifest TEXT);
+                CREATE TABLE week_response_contract (id INTEGER PRIMARY KEY,manifest TEXT);
+            """)
+            prior = {
+                "cases": [digest(p.model_dump(mode="json")) for p in packets],
+                "configuration": old["gateway_configuration"],
+            }
+            db.execute("INSERT INTO week_response_contract VALUES (1,?)", (canonical(prior).decode(),))
+            for i in range(8):
+                db.execute(
+                    "INSERT INTO week_attempt VALUES (?,?,?,?,?,?,?,?,?,?)",
+                    (
+                        str(i),
+                        "qualification",
+                        str(i),
+                        "structured",
+                        "compact-propose",
+                        "{}",
+                        "old",
+                        1,
+                        "old",
+                        "{}",
+                    ),
+                )
+        ledger = OperationalLedger(database)
+>       ledger.approve(manifest)
+
+tests/test_operational_probe.py:118: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <saferev.model_runtime.operational_probe.OperationalLedger object at 0x10dc7c7d0>
+manifest = ProbeManifest(version='week-one-operational-qualification-o1', configuration={'provider': 'ollama-local', 'model': 'qw...aaaaaaa', max_calls=4, qualification_cap=12, study_cap=92, total_cap=104, case_seconds=365, execution_authorized=False)
+
+    def approve(self, manifest: ProbeManifest) -> None:
+        manifest = ProbeManifest.model_validate(manifest.model_dump())
+        with self._db() as db:
+            db.execute("BEGIN IMMEDIATE")
+            exists = db.execute(
+                "SELECT 1 FROM sqlite_master WHERE type='table' AND name='week_operational'"
+            ).fetchone()
+            if exists:
+                row = db.execute("SELECT manifest FROM week_operational WHERE id=1").fetchone()
+                if row is None or ProbeManifest.model_validate_json(row[0]) != manifest:
+                    raise ValueError("Frozen O1 amendment differs")
+                return
+            old = db.execute("SELECT manifest FROM week_response_contract WHERE id=1").fetchone()
+            if old is None or _object(old[0])["cases"] != [
+                digest(p.model_dump(mode="json")) for p in manifest.packets
+            ]:
+                raise ValueError("O1 must reuse the two exact approved exposed packets in order")
+            counts = dict(db.execute("SELECT phase,count(*) FROM week_attempt GROUP BY phase"))
+            if (
+                counts != {"qualification": 8}
+                or db.execute("SELECT 1 FROM week_phase WHERE phase='study'").fetchone()
+            ):
+                raise ValueError("O1 requires eight old reservations and no study freeze")
+            if db.execute(
+                "SELECT 1 FROM week_attempt WHERE server_complete=0 OR finished_at IS NULL"
+            ).fetchone():
+                raise RuntimeError("Unresolved backend cannot be cleared by O1")
+            old_config = _object(old[0])["configuration"]
+            if not isinstance(old_config, dict):
+                raise ValueError("Missing old configuration")
+            omitted = {"week_budget_version", "verification_input", "budget_gateway_sha256"}
+            added = {"operational_probe", "operational_probe_sha256"}
+            if {k: v for k, v in manifest.configuration.items() if k not in omitted | added} != {
+                k: v for k, v in old_config.items() if k not in omitted
+            }:
+                raise ValueError("Only the approved probe/verification and ledger may change")
+            for packet, permit in zip(manifest.packets, manifest.permits, strict=True):
+                if (
+                    packet.material_kind != "AUTHORED_FIXTURE"
+                    or not permit.catalog_id.startswith("LOCAL_RESEARCH-")
+                    or permit.allow_apply
+                    or permit.packet_sha256 != digest(packet.model_dump(mode="json"))
+                    or permit.expected_state_sha256 != catalog_hash(packet.prior_claims)
+                    or permit.model_config_sha256 != digest(manifest.configuration)
+                    or permit.implementation_sha256 != implementation_pin()
+                    or permit.method != "structured"
+                ):
+>                   raise ValueError("O1 requires bound external assessment-only authored permits")
+E                   ValueError: O1 requires bound external assessment-only authored permits
+
+src/saferev/model_runtime/operational_probe.py:157: ValueError
+_ ERROR at setup of test_failed_call_stops_remaining_stages_and_cases_without_resampling[transport] _
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-46/test_failed_call_stops_remaini1')
+
+    @pytest.fixture
+    def scenario(tmp_path):
+        old = json.loads(Path("outputs/week_one_response_contract_v1/manifest.json").read_bytes())
+        packets = [ResearchPacket.model_validate(c["packet"]) for c in old["cases"]]
+        config = BoundedResponseGateway(
+            LocalOllama(ModelConfig.model_validate(old["model_config"]))
+        ).configuration()
+        gateway = SimulatedGateway(config)
+        frozen = probe_configuration(gateway)
+        permits = [
+            make_permit(p, f"LOCAL_RESEARCH-o1-test-{i}", "structured", frozen)
+            for i, p in enumerate(packets)
+        ]
+        manifest = ProbeManifest(
+            configuration=frozen, packets=packets, permits=permits, approval_sha256="a" * 64
+        )
+        database = tmp_path / "research.sqlite"
+        with sqlite3.connect(database) as db:
+            # Minimal old budget tables and eight completed synthetic reservations.
+            db.executescript("""
+                CREATE TABLE week_attempt (id TEXT PRIMARY KEY, phase TEXT, case_sha TEXT,
+                    method TEXT, stage TEXT, request TEXT, started_at TEXT,
+                    server_complete INTEGER DEFAULT 0, finished_at TEXT, result TEXT,
+                    UNIQUE(phase,case_sha,method,stage));
+                CREATE TABLE week_phase (phase TEXT PRIMARY KEY,manifest TEXT);
+                CREATE TABLE week_response_contract (id INTEGER PRIMARY KEY,manifest TEXT);
+            """)
+            prior = {
+                "cases": [digest(p.model_dump(mode="json")) for p in packets],
+                "configuration": old["gateway_configuration"],
+            }
+            db.execute("INSERT INTO week_response_contract VALUES (1,?)", (canonical(prior).decode(),))
+            for i in range(8):
+                db.execute(
+                    "INSERT INTO week_attempt VALUES (?,?,?,?,?,?,?,?,?,?)",
+                    (
+                        str(i),
+                        "qualification",
+                        str(i),
+                        "structured",
+                        "compact-propose",
+                        "{}",
+                        "old",
+                        1,
+                        "old",
+                        "{}",
+                    ),
+                )
+        ledger = OperationalLedger(database)
+>       ledger.approve(manifest)
+
+tests/test_operational_probe.py:118: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <saferev.model_runtime.operational_probe.OperationalLedger object at 0x10dc7d6d0>
+manifest = ProbeManifest(version='week-one-operational-qualification-o1', configuration={'provider': 'ollama-local', 'model': 'qw...aaaaaaa', max_calls=4, qualification_cap=12, study_cap=92, total_cap=104, case_seconds=365, execution_authorized=False)
+
+    def approve(self, manifest: ProbeManifest) -> None:
+        manifest = ProbeManifest.model_validate(manifest.model_dump())
+        with self._db() as db:
+            db.execute("BEGIN IMMEDIATE")
+            exists = db.execute(
+                "SELECT 1 FROM sqlite_master WHERE type='table' AND name='week_operational'"
+            ).fetchone()
+            if exists:
+                row = db.execute("SELECT manifest FROM week_operational WHERE id=1").fetchone()
+                if row is None or ProbeManifest.model_validate_json(row[0]) != manifest:
+                    raise ValueError("Frozen O1 amendment differs")
+                return
+            old = db.execute("SELECT manifest FROM week_response_contract WHERE id=1").fetchone()
+            if old is None or _object(old[0])["cases"] != [
+                digest(p.model_dump(mode="json")) for p in manifest.packets
+            ]:
+                raise ValueError("O1 must reuse the two exact approved exposed packets in order")
+            counts = dict(db.execute("SELECT phase,count(*) FROM week_attempt GROUP BY phase"))
+            if (
+                counts != {"qualification": 8}
+                or db.execute("SELECT 1 FROM week_phase WHERE phase='study'").fetchone()
+            ):
+                raise ValueError("O1 requires eight old reservations and no study freeze")
+            if db.execute(
+                "SELECT 1 FROM week_attempt WHERE server_complete=0 OR finished_at IS NULL"
+            ).fetchone():
+                raise RuntimeError("Unresolved backend cannot be cleared by O1")
+            old_config = _object(old[0])["configuration"]
+            if not isinstance(old_config, dict):
+                raise ValueError("Missing old configuration")
+            omitted = {"week_budget_version", "verification_input", "budget_gateway_sha256"}
+            added = {"operational_probe", "operational_probe_sha256"}
+            if {k: v for k, v in manifest.configuration.items() if k not in omitted | added} != {
+                k: v for k, v in old_config.items() if k not in omitted
+            }:
+                raise ValueError("Only the approved probe/verification and ledger may change")
+            for packet, permit in zip(manifest.packets, manifest.permits, strict=True):
+                if (
+                    packet.material_kind != "AUTHORED_FIXTURE"
+                    or not permit.catalog_id.startswith("LOCAL_RESEARCH-")
+                    or permit.allow_apply
+                    or permit.packet_sha256 != digest(packet.model_dump(mode="json"))
+                    or permit.expected_state_sha256 != catalog_hash(packet.prior_claims)
+                    or permit.model_config_sha256 != digest(manifest.configuration)
+                    or permit.implementation_sha256 != implementation_pin()
+                    or permit.method != "structured"
+                ):
+>                   raise ValueError("O1 requires bound external assessment-only authored permits")
+E                   ValueError: O1 requires bound external assessment-only authored permits
+
+src/saferev/model_runtime/operational_probe.py:157: ValueError
+_ ERROR at setup of test_failed_call_stops_remaining_stages_and_cases_without_resampling[interrupt] _
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-46/test_failed_call_stops_remaini2')
+
+    @pytest.fixture
+    def scenario(tmp_path):
+        old = json.loads(Path("outputs/week_one_response_contract_v1/manifest.json").read_bytes())
+        packets = [ResearchPacket.model_validate(c["packet"]) for c in old["cases"]]
+        config = BoundedResponseGateway(
+            LocalOllama(ModelConfig.model_validate(old["model_config"]))
+        ).configuration()
+        gateway = SimulatedGateway(config)
+        frozen = probe_configuration(gateway)
+        permits = [
+            make_permit(p, f"LOCAL_RESEARCH-o1-test-{i}", "structured", frozen)
+            for i, p in enumerate(packets)
+        ]
+        manifest = ProbeManifest(
+            configuration=frozen, packets=packets, permits=permits, approval_sha256="a" * 64
+        )
+        database = tmp_path / "research.sqlite"
+        with sqlite3.connect(database) as db:
+            # Minimal old budget tables and eight completed synthetic reservations.
+            db.executescript("""
+                CREATE TABLE week_attempt (id TEXT PRIMARY KEY, phase TEXT, case_sha TEXT,
+                    method TEXT, stage TEXT, request TEXT, started_at TEXT,
+                    server_complete INTEGER DEFAULT 0, finished_at TEXT, result TEXT,
+                    UNIQUE(phase,case_sha,method,stage));
+                CREATE TABLE week_phase (phase TEXT PRIMARY KEY,manifest TEXT);
+                CREATE TABLE week_response_contract (id INTEGER PRIMARY KEY,manifest TEXT);
+            """)
+            prior = {
+                "cases": [digest(p.model_dump(mode="json")) for p in packets],
+                "configuration": old["gateway_configuration"],
+            }
+            db.execute("INSERT INTO week_response_contract VALUES (1,?)", (canonical(prior).decode(),))
+            for i in range(8):
+                db.execute(
+                    "INSERT INTO week_attempt VALUES (?,?,?,?,?,?,?,?,?,?)",
+                    (
+                        str(i),
+                        "qualification",
+                        str(i),
+                        "structured",
+                        "compact-propose",
+                        "{}",
+                        "old",
+                        1,
+                        "old",
+                        "{}",
+                    ),
+                )
+        ledger = OperationalLedger(database)
+>       ledger.approve(manifest)
+
+tests/test_operational_probe.py:118: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <saferev.model_runtime.operational_probe.OperationalLedger object at 0x10dbfb230>
+manifest = ProbeManifest(version='week-one-operational-qualification-o1', configuration={'provider': 'ollama-local', 'model': 'qw...aaaaaaa', max_calls=4, qualification_cap=12, study_cap=92, total_cap=104, case_seconds=365, execution_authorized=False)
+
+    def approve(self, manifest: ProbeManifest) -> None:
+        manifest = ProbeManifest.model_validate(manifest.model_dump())
+        with self._db() as db:
+            db.execute("BEGIN IMMEDIATE")
+            exists = db.execute(
+                "SELECT 1 FROM sqlite_master WHERE type='table' AND name='week_operational'"
+            ).fetchone()
+            if exists:
+                row = db.execute("SELECT manifest FROM week_operational WHERE id=1").fetchone()
+                if row is None or ProbeManifest.model_validate_json(row[0]) != manifest:
+                    raise ValueError("Frozen O1 amendment differs")
+                return
+            old = db.execute("SELECT manifest FROM week_response_contract WHERE id=1").fetchone()
+            if old is None or _object(old[0])["cases"] != [
+                digest(p.model_dump(mode="json")) for p in manifest.packets
+            ]:
+                raise ValueError("O1 must reuse the two exact approved exposed packets in order")
+            counts = dict(db.execute("SELECT phase,count(*) FROM week_attempt GROUP BY phase"))
+            if (
+                counts != {"qualification": 8}
+                or db.execute("SELECT 1 FROM week_phase WHERE phase='study'").fetchone()
+            ):
+                raise ValueError("O1 requires eight old reservations and no study freeze")
+            if db.execute(
+                "SELECT 1 FROM week_attempt WHERE server_complete=0 OR finished_at IS NULL"
+            ).fetchone():
+                raise RuntimeError("Unresolved backend cannot be cleared by O1")
+            old_config = _object(old[0])["configuration"]
+            if not isinstance(old_config, dict):
+                raise ValueError("Missing old configuration")
+            omitted = {"week_budget_version", "verification_input", "budget_gateway_sha256"}
+            added = {"operational_probe", "operational_probe_sha256"}
+            if {k: v for k, v in manifest.configuration.items() if k not in omitted | added} != {
+                k: v for k, v in old_config.items() if k not in omitted
+            }:
+                raise ValueError("Only the approved probe/verification and ledger may change")
+            for packet, permit in zip(manifest.packets, manifest.permits, strict=True):
+                if (
+                    packet.material_kind != "AUTHORED_FIXTURE"
+                    or not permit.catalog_id.startswith("LOCAL_RESEARCH-")
+                    or permit.allow_apply
+                    or permit.packet_sha256 != digest(packet.model_dump(mode="json"))
+                    or permit.expected_state_sha256 != catalog_hash(packet.prior_claims)
+                    or permit.model_config_sha256 != digest(manifest.configuration)
+                    or permit.implementation_sha256 != implementation_pin()
+                    or permit.method != "structured"
+                ):
+>                   raise ValueError("O1 requires bound external assessment-only authored permits")
+E                   ValueError: O1 requires bound external assessment-only authored permits
+
+src/saferev/model_runtime/operational_probe.py:157: ValueError
+_____ ERROR at setup of test_no_reason_leak_and_unchanged_candidate_facts ______
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-46/test_no_reason_leak_and_unchan0')
+
+    @pytest.fixture
+    def scenario(tmp_path):
+        old = json.loads(Path("outputs/week_one_response_contract_v1/manifest.json").read_bytes())
+        packets = [ResearchPacket.model_validate(c["packet"]) for c in old["cases"]]
+        config = BoundedResponseGateway(
+            LocalOllama(ModelConfig.model_validate(old["model_config"]))
+        ).configuration()
+        gateway = SimulatedGateway(config)
+        frozen = probe_configuration(gateway)
+        permits = [
+            make_permit(p, f"LOCAL_RESEARCH-o1-test-{i}", "structured", frozen)
+            for i, p in enumerate(packets)
+        ]
+        manifest = ProbeManifest(
+            configuration=frozen, packets=packets, permits=permits, approval_sha256="a" * 64
+        )
+        database = tmp_path / "research.sqlite"
+        with sqlite3.connect(database) as db:
+            # Minimal old budget tables and eight completed synthetic reservations.
+            db.executescript("""
+                CREATE TABLE week_attempt (id TEXT PRIMARY KEY, phase TEXT, case_sha TEXT,
+                    method TEXT, stage TEXT, request TEXT, started_at TEXT,
+                    server_complete INTEGER DEFAULT 0, finished_at TEXT, result TEXT,
+                    UNIQUE(phase,case_sha,method,stage));
+                CREATE TABLE week_phase (phase TEXT PRIMARY KEY,manifest TEXT);
+                CREATE TABLE week_response_contract (id INTEGER PRIMARY KEY,manifest TEXT);
+            """)
+            prior = {
+                "cases": [digest(p.model_dump(mode="json")) for p in packets],
+                "configuration": old["gateway_configuration"],
+            }
+            db.execute("INSERT INTO week_response_contract VALUES (1,?)", (canonical(prior).decode(),))
+            for i in range(8):
+                db.execute(
+                    "INSERT INTO week_attempt VALUES (?,?,?,?,?,?,?,?,?,?)",
+                    (
+                        str(i),
+                        "qualification",
+                        str(i),
+                        "structured",
+                        "compact-propose",
+                        "{}",
+                        "old",
+                        1,
+                        "old",
+                        "{}",
+                    ),
+                )
+        ledger = OperationalLedger(database)
+>       ledger.approve(manifest)
+
+tests/test_operational_probe.py:118: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <saferev.model_runtime.operational_probe.OperationalLedger object at 0x10dbfb950>
+manifest = ProbeManifest(version='week-one-operational-qualification-o1', configuration={'provider': 'ollama-local', 'model': 'qw...aaaaaaa', max_calls=4, qualification_cap=12, study_cap=92, total_cap=104, case_seconds=365, execution_authorized=False)
+
+    def approve(self, manifest: ProbeManifest) -> None:
+        manifest = ProbeManifest.model_validate(manifest.model_dump())
+        with self._db() as db:
+            db.execute("BEGIN IMMEDIATE")
+            exists = db.execute(
+                "SELECT 1 FROM sqlite_master WHERE type='table' AND name='week_operational'"
+            ).fetchone()
+            if exists:
+                row = db.execute("SELECT manifest FROM week_operational WHERE id=1").fetchone()
+                if row is None or ProbeManifest.model_validate_json(row[0]) != manifest:
+                    raise ValueError("Frozen O1 amendment differs")
+                return
+            old = db.execute("SELECT manifest FROM week_response_contract WHERE id=1").fetchone()
+            if old is None or _object(old[0])["cases"] != [
+                digest(p.model_dump(mode="json")) for p in manifest.packets
+            ]:
+                raise ValueError("O1 must reuse the two exact approved exposed packets in order")
+            counts = dict(db.execute("SELECT phase,count(*) FROM week_attempt GROUP BY phase"))
+            if (
+                counts != {"qualification": 8}
+                or db.execute("SELECT 1 FROM week_phase WHERE phase='study'").fetchone()
+            ):
+                raise ValueError("O1 requires eight old reservations and no study freeze")
+            if db.execute(
+                "SELECT 1 FROM week_attempt WHERE server_complete=0 OR finished_at IS NULL"
+            ).fetchone():
+                raise RuntimeError("Unresolved backend cannot be cleared by O1")
+            old_config = _object(old[0])["configuration"]
+            if not isinstance(old_config, dict):
+                raise ValueError("Missing old configuration")
+            omitted = {"week_budget_version", "verification_input", "budget_gateway_sha256"}
+            added = {"operational_probe", "operational_probe_sha256"}
+            if {k: v for k, v in manifest.configuration.items() if k not in omitted | added} != {
+                k: v for k, v in old_config.items() if k not in omitted
+            }:
+                raise ValueError("Only the approved probe/verification and ledger may change")
+            for packet, permit in zip(manifest.packets, manifest.permits, strict=True):
+                if (
+                    packet.material_kind != "AUTHORED_FIXTURE"
+                    or not permit.catalog_id.startswith("LOCAL_RESEARCH-")
+                    or permit.allow_apply
+                    or permit.packet_sha256 != digest(packet.model_dump(mode="json"))
+                    or permit.expected_state_sha256 != catalog_hash(packet.prior_claims)
+                    or permit.model_config_sha256 != digest(manifest.configuration)
+                    or permit.implementation_sha256 != implementation_pin()
+                    or permit.method != "structured"
+                ):
+>                   raise ValueError("O1 requires bound external assessment-only authored permits")
+E                   ValueError: O1 requires bound external assessment-only authored permits
+
+src/saferev/model_runtime/operational_probe.py:157: ValueError
+_ ERROR at setup of test_changed_configuration_frozen_manifest_and_order_are_denied _
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-46/test_changed_configuration_fro0')
+
+    @pytest.fixture
+    def scenario(tmp_path):
+        old = json.loads(Path("outputs/week_one_response_contract_v1/manifest.json").read_bytes())
+        packets = [ResearchPacket.model_validate(c["packet"]) for c in old["cases"]]
+        config = BoundedResponseGateway(
+            LocalOllama(ModelConfig.model_validate(old["model_config"]))
+        ).configuration()
+        gateway = SimulatedGateway(config)
+        frozen = probe_configuration(gateway)
+        permits = [
+            make_permit(p, f"LOCAL_RESEARCH-o1-test-{i}", "structured", frozen)
+            for i, p in enumerate(packets)
+        ]
+        manifest = ProbeManifest(
+            configuration=frozen, packets=packets, permits=permits, approval_sha256="a" * 64
+        )
+        database = tmp_path / "research.sqlite"
+        with sqlite3.connect(database) as db:
+            # Minimal old budget tables and eight completed synthetic reservations.
+            db.executescript("""
+                CREATE TABLE week_attempt (id TEXT PRIMARY KEY, phase TEXT, case_sha TEXT,
+                    method TEXT, stage TEXT, request TEXT, started_at TEXT,
+                    server_complete INTEGER DEFAULT 0, finished_at TEXT, result TEXT,
+                    UNIQUE(phase,case_sha,method,stage));
+                CREATE TABLE week_phase (phase TEXT PRIMARY KEY,manifest TEXT);
+                CREATE TABLE week_response_contract (id INTEGER PRIMARY KEY,manifest TEXT);
+            """)
+            prior = {
+                "cases": [digest(p.model_dump(mode="json")) for p in packets],
+                "configuration": old["gateway_configuration"],
+            }
+            db.execute("INSERT INTO week_response_contract VALUES (1,?)", (canonical(prior).decode(),))
+            for i in range(8):
+                db.execute(
+                    "INSERT INTO week_attempt VALUES (?,?,?,?,?,?,?,?,?,?)",
+                    (
+                        str(i),
+                        "qualification",
+                        str(i),
+                        "structured",
+                        "compact-propose",
+                        "{}",
+                        "old",
+                        1,
+                        "old",
+                        "{}",
+                    ),
+                )
+        ledger = OperationalLedger(database)
+>       ledger.approve(manifest)
+
+tests/test_operational_probe.py:118: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <saferev.model_runtime.operational_probe.OperationalLedger object at 0x10de0d5b0>
+manifest = ProbeManifest(version='week-one-operational-qualification-o1', configuration={'provider': 'ollama-local', 'model': 'qw...aaaaaaa', max_calls=4, qualification_cap=12, study_cap=92, total_cap=104, case_seconds=365, execution_authorized=False)
+
+    def approve(self, manifest: ProbeManifest) -> None:
+        manifest = ProbeManifest.model_validate(manifest.model_dump())
+        with self._db() as db:
+            db.execute("BEGIN IMMEDIATE")
+            exists = db.execute(
+                "SELECT 1 FROM sqlite_master WHERE type='table' AND name='week_operational'"
+            ).fetchone()
+            if exists:
+                row = db.execute("SELECT manifest FROM week_operational WHERE id=1").fetchone()
+                if row is None or ProbeManifest.model_validate_json(row[0]) != manifest:
+                    raise ValueError("Frozen O1 amendment differs")
+                return
+            old = db.execute("SELECT manifest FROM week_response_contract WHERE id=1").fetchone()
+            if old is None or _object(old[0])["cases"] != [
+                digest(p.model_dump(mode="json")) for p in manifest.packets
+            ]:
+                raise ValueError("O1 must reuse the two exact approved exposed packets in order")
+            counts = dict(db.execute("SELECT phase,count(*) FROM week_attempt GROUP BY phase"))
+            if (
+                counts != {"qualification": 8}
+                or db.execute("SELECT 1 FROM week_phase WHERE phase='study'").fetchone()
+            ):
+                raise ValueError("O1 requires eight old reservations and no study freeze")
+            if db.execute(
+                "SELECT 1 FROM week_attempt WHERE server_complete=0 OR finished_at IS NULL"
+            ).fetchone():
+                raise RuntimeError("Unresolved backend cannot be cleared by O1")
+            old_config = _object(old[0])["configuration"]
+            if not isinstance(old_config, dict):
+                raise ValueError("Missing old configuration")
+            omitted = {"week_budget_version", "verification_input", "budget_gateway_sha256"}
+            added = {"operational_probe", "operational_probe_sha256"}
+            if {k: v for k, v in manifest.configuration.items() if k not in omitted | added} != {
+                k: v for k, v in old_config.items() if k not in omitted
+            }:
+                raise ValueError("Only the approved probe/verification and ledger may change")
+            for packet, permit in zip(manifest.packets, manifest.permits, strict=True):
+                if (
+                    packet.material_kind != "AUTHORED_FIXTURE"
+                    or not permit.catalog_id.startswith("LOCAL_RESEARCH-")
+                    or permit.allow_apply
+                    or permit.packet_sha256 != digest(packet.model_dump(mode="json"))
+                    or permit.expected_state_sha256 != catalog_hash(packet.prior_claims)
+                    or permit.model_config_sha256 != digest(manifest.configuration)
+                    or permit.implementation_sha256 != implementation_pin()
+                    or permit.method != "structured"
+                ):
+>                   raise ValueError("O1 requires bound external assessment-only authored permits")
+E                   ValueError: O1 requires bound external assessment-only authored permits
+
+src/saferev/model_runtime/operational_probe.py:157: ValueError
+=========================== short test summary info ============================
+ERROR tests/test_operational_probe.py::test_wrong_semantics_still_verified_but_never_executable_and_no_repeats
+ERROR tests/test_operational_probe.py::test_failed_call_stops_remaining_stages_and_cases_without_resampling[unknown]
+ERROR tests/test_operational_probe.py::test_failed_call_stops_remaining_stages_and_cases_without_resampling[transport]
+ERROR tests/test_operational_probe.py::test_failed_call_stops_remaining_stages_and_cases_without_resampling[interrupt]
+ERROR tests/test_operational_probe.py::test_no_reason_leak_and_unchanged_candidate_facts
+ERROR tests/test_operational_probe.py::test_changed_configuration_frozen_manifest_and_order_are_denied
+19 passed, 6 errors in 2.06s
