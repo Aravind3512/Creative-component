@@ -841,3 +841,17 @@ rejects unknown IDs/schema, and cannot resample interrupted/failed slots. Separa
 verification sees source facts and the untrusted native candidate without annotation
 reason or host rejection text. Host binding rejection stays nonexecutable even when
 verification says SUPPORTED. Operational success is separate from semantic accuracy.
+
+
+## Bounded development-pair source certificate — October20
+
+source_views.pair verifies the existing prepared view envelope and current custody,
+then exact index/current registry/group, closed-cohort receipt/config pins, complete
+matched-entity observed ordering, repeat collapse and original source policy/schema.
+It uses only admitted selected bytes and structural metadata/SQLite receipts; no
+protected parent body, reserved semantic material or registry write. An externally
+inspectable certificate binds every witness, original protocol and dependency hashes.
+Eligibility is limited to a bounded development assessment pair; ancestry UNKNOWN,
+no authenticated lineage, model/execute authority false and global quota credit0.
+Existing packet/worker/replay interfaces are unchanged. A certificate must be renewed
+against current inputs before any later admission profile uses it.

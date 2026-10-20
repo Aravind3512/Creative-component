@@ -6278,3 +6278,42 @@ outputs/week_one_operational_o1/installed_inventory.txt and temporary_server.log
 original CLI/server trailing whitespace is preserved. No source/document exception.
 Registry exact snapshot matches before/after; no registry writes or oversized active
 file staged. No tests repeated for this result/prose-only checkpoint.
+
+
+### October20 — Versioned bounded development-pair certificate implementation
+
+O1 result checkpoint8c827d88b7a69cbc62e47e121da3031eac058ae4 pushed and remote verified;
+all12qualification attempts resolved, no study or model work running. Continued the
+authorized independent eligibility task instead of idling. Added source_views/pair.py:
+current view custody and prepared-envelope validation; exact complete current index
+join to registered versions; same source entity/scope; one development component;
+closed-cohort configuration/database pins from membership ACCESS events; exact native
+record-to-receipt binding; full matched observed stream collapsing repeated contents;
+clock-tie/intermediate/recurrence rejection; unchanged original WZDx schema/policy.
+No original parent is opened, no registry event appended, no quota or model authority.
+
+Certificate binds prepared envelope, current registry/index/group, all receipt witnesses,
+policy report, exact original frozen protocol and relevant implementation dependency
+hashes. Older ancestry remains UNKNOWN; authenticated lineage/semantic accuracy are
+not inferred. Model/execution authority false and original benchmark quota credit0.
+This is a bounded development assessment pair, not a new full-feed capture or complete
+history. Existing packet v1 and legacy worker/execution behavior remain unchanged.
+
+Review tightened custody-to-certificate registry race detection, current DB byte pins,
+relative/absolute pin path normalization and exact membership-role provenance. Initial
+fixtures used impossible receipt times and omitted required static-feed metadata;
+existing policy/schema correctly rejected them. Corrected fixtures, not the guards.
+Initial failed logs retained. Twelve deterministic boundary tests cover repeats,
+clock ties, intervening contents, recurrence, development-only grouping, changed index/
+scope/custody, subset-index refusal, receipt tampering/no-parent access and registry
+races. Synthetic custody callbacks are explicit; not actual pair-admission evidence.
+
+Actual final checks: focused29/4.42s; full1089/36.89s; Ruff no-cache and strict Mypy98files
+pass. Evidence outputs/wzdx_pair_certificate_v1. No UI change; current source/worker/
+producer pins preserved. Next: checkpoint before one real selected-view pair-certificate
+trust-boundary assessment. Do not repeat source scans for status or assume eligibility
+from the implementation/tests. No additional model calls authorized or dispatched.
+
+Pre-assessment maintained staged diff check passes, excluding only the exact retained
+raw outputs/wzdx_pair_certificate_v1/focused_initial.txt traceback. Original failure
+bytes preserved; no source/document exception. Registry snapshot remains unchanged.

@@ -1,0 +1,3 @@
+src/saferev/source_views/pair.py:75: error: Need type annotation for "distinct" (hint: "distinct: list[<type>] = ...")  [var-annotated]
+src/saferev/source_views/pair.py:135: error: Argument "parent_sha256" to "ObservedVersion" has incompatible type "str | None"; expected "str"  [arg-type]
+Found 2 errors in 1 file (checked 98 source files)

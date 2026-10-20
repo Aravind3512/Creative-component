@@ -28,7 +28,10 @@ private checkpoint d20da7e96f32710a626a9bd0b25091c389bbfba4, tree
 24hour plan/20hour feature cutoff unchanged. Local run observed9180prompt/299generated
 tokens,219.49gateway seconds; hardware8GiB, observed55GiBfree disk. No extra resources.
 
-Next authorized work: versioned selected-view pair certificate per
+Pair-certificate implementation is verified: source_views/pair.py,12new deterministic
+boundary tests;29focused/4.42s,1089full/36.89s, Ruff/Mypy98files pass. Actual selected-view
+certificate is still PENDING. No eligibility assumed from tests.
+Next authorized work: checkpoint, then one real source-bound certificate assessment per
 WZDX_PAIR_ELIGIBILITY_GAP_2026-10-20.md; then concrete frozen study proposal/decision.
 Six same-event metadata observations have2feature contents; both views VALID_SYNTAX.
 Missing older ancestry alone is not a frozen-protocol exclusion. No eligibility or

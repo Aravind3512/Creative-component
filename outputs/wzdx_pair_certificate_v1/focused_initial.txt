@@ -1,0 +1,194 @@
+....F....F.................                                              [100%]
+=================================== FAILURES ===================================
+________ test_bound_source_policy_pair_is_assessment_only_and_no_quota _________
+
+scenario = (PreparedDomainPacket(version='wzdx-prepared-development-packet-v1', admissions=[AdmittedView(version='admitted-featur...ers/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-51/test_bound_source_policy_pair_0/index.jsonl'))
+
+    def test_bound_source_policy_pair_is_assessment_only_and_no_quota(scenario):
+        prepared, _, _, _ = scenario
+>       proof = certify_development_pair(prepared)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_development_pair.py:148: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+prepared = PreparedDomainPacket(version='wzdx-prepared-development-packet-v1', admissions=[AdmittedView(version='admitted-feature...d950026d6b977533d', status='PREPARED_NOT_WORKER_ADMITTED', model_dispatch_authorized=False, execution_authorized=False)
+
+    def certify_development_pair(prepared: PreparedDomainPacket) -> DevelopmentPairCertificate:
+        prepared = PreparedDomainPacket.model_validate_json(prepared.model_dump_json())
+        verify_prepared_packet(prepared)  # Current custody/receipts; original parents stay closed.
+        first, second = prepared.admissions
+        if (first.proof.index_path, first.proof.index_sha256, first.proof.registry_path) != (
+            second.proof.index_path,
+            second.proof.index_sha256,
+            second.proof.registry_path,
+        ):
+            raise ValueError("Both endpoints require one complete current registry/index")
+        registry = GroupRegistry(Path(first.proof.registry_path))
+        with _process_lock(registry.lock):
+            registry_sha = hashlib.sha256(_read(registry.path, 256_000_000)).hexdigest()
+            index_bytes = _read(Path(first.proof.index_path), 128_000_000)
+            if hashlib.sha256(
+                index_bytes
+            ).hexdigest() != first.proof.index_sha256 or not index_bytes.endswith(b"\n"):
+                raise ValueError("Externally pinned metadata index changed")
+            if len(index_bytes.splitlines()) > 100_000:
+                raise ValueError("Metadata index node bound exceeded")
+            nodes = [MetadataNode.model_validate_json(line) for line in index_bytes.splitlines()]
+            versions, _, _, _ = registry._state()
+            indexed = {n.version.record_id: n.version for n in nodes}
+            if len(indexed) != len(nodes) or indexed != versions:
+                raise ValueError("Index does not exactly cover current registered versions")
+            binding = first.proof.binding
+            matched = [
+                n
+                for n in nodes
+                if n.version.fields.family == "WZDX"
+                and n.version.fields.publisher == binding.publisher
+                and n.version.fields.stream == versions[first.proof.record_id].fields.stream
+                and n.version.fields.source_spec == "4.0"
+                and (n.version.fields.source_identity or ())[:3]
+                == (binding.source_organization, binding.data_source_id, binding.event_id)
+            ]
+            ids = {n.version.record_id for n in matched}
+            if not {a.proof.record_id for a in prepared.admissions}.issubset(ids):
+                raise ValueError("Selected endpoints missing from source-scoped observed stream")
+            groups = [g for g in registry.components() if ids.intersection(g.record_ids)]
+            if (
+                len(groups) != 1
+                or groups[0].status != "development"
+                or not ids.issubset(groups[0].record_ids)
+            ):
+                raise PermissionError("Pair is not in one current eligible development component")
+            if (
+                any(
+                    n.unknown_scope
+                    or n.possible_keys
+                    or n.version.unresolved_membership
+                    or not n.version.source_policy_ready
+                    or n.version.origin != "REAL_PUBLIC_CAPTURE"
+                    for n in matched
+                )
+                or len({n.scope_key for n in matched}) != 1
+            ):
+                raise ValueError("Unknown/conflicting source scope or membership")
+            pins: dict[str, set[str]] = {}
+            for event in registry.events():
+                if event.kind == "ACCESS":
+                    access = Access.model_validate(event.data)
+                    if access.decision == "ALLOWED" and access.kind == "STRUCTURAL":
+                        for path, sha in access.material_paths_hashes.items():
+                            pins.setdefault(path, set()).add(sha)
+            observations = sorted([_receipt(n, pins) for n in matched], key=lambda o: o.finished)
+            selected = [a.view.binding.feature_sha256 for a in prepared.admissions]
+            distinct = adjacent_versions(observations, selected)
+            by_id = {o.record_id: o for o in observations}
+            endpoint_rows = [by_id[a.proof.record_id] for a in prepared.admissions]
+            if len({(o.endpoint, o.stream) for o in observations}) != 1:
+                raise ValueError("Observed source endpoint/stream changes")
+            for a, o in zip(prepared.admissions, endpoint_rows, strict=True):
+                if (
+                    o.receipt_sha256 != a.proof.capture_receipt_sha256
+                    or o.capture_id != a.proof.capture_id
+                ):
+                    raise ValueError("Selected receipt differs from view custody")
+            sources = [
+                WzdxSource(
+                    data=a.view.data,
+                    context=WzdxContext(
+                        publisher=a.view.binding.publisher,
+                        stream_id=o.stream,
+                        endpoint=o.endpoint,
+                        raw_path="derived-view:" + a.view.derived_sha256,
+                        raw_sha256=a.view.derived_sha256,
+                        capture_id=o.capture_id,
+                        retrieved_at=o.finished,
+                        receipt_bound=True,
+                        truncated=False,
+                        response_status=200,
+                    ),
+                )
+                for a, o in zip(prepared.admissions, endpoint_rows, strict=True)
+            ]
+            policy = build_policy_inventory(wzdx_sources=sources)
+            if (
+                len(policy.pairs) != 1
+                or not policy.pairs[0].policy_eligible_local_pair
+                or policy.pairs[0].relationship != "CHANGED_OBSERVATION"
+            ):
+>               raise ValueError("Original source policy/schema does not qualify this local pair")
+E               ValueError: Original source policy/schema does not qualify this local pair
+
+src/saferev/source_views/pair.py:247: ValueError
+_______ test_receipt_pin_and_native_record_identity_without_parent_body ________
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-51/test_receipt_pin_and_native_re0')
+
+    def test_receipt_pin_and_native_record_identity_without_parent_body(tmp_path):
+        store = tmp_path / "capture"
+        store.mkdir()
+        config = store / "config.json"
+        config.write_text("{}")
+        config_sha = hashlib.sha256(config.read_bytes()).hexdigest()
+        sha = "a" * 64
+        raw_path = str(store / "raw" / sha)  # Intentionally nonexistent: no parent body may be opened.
+        row = dict(
+            id="capture",
+            stream="WZDX",
+            family="WZDX",
+            endpoint="https://example.org/offline",
+            params="{}",
+            started="2026-10-14T00:00:00Z",
+            finished="2026-10-14T00:01:00Z",
+            status="CAPTURED",
+            http_status=200,
+            received=20,
+            charged=20,
+            raw_path=raw_path,
+            sha256=sha,
+            error=None,
+            config_sha256=config_sha,
+            response_headers="{}",
+            truncated=0,
+            completeness="UNKNOWN",
+            decoding="NOT_DECODED",
+            exposure="STRUCTURAL_RAW_INTAKE",
+        )
+        database = store / "captures.sqlite"
+        with sqlite3.connect(database) as db:
+            db.execute(
+                "CREATE TABLE attempts ("
+                + ",".join(k + (" INTEGER" if isinstance(v, int) else " TEXT") for k, v in row.items())
+                + ")"
+            )
+            db.execute(
+                "INSERT INTO attempts VALUES (" + ",".join("?" for _ in row) + ")", tuple(row.values())
+            )
+        node = MetadataNode(
+            version=VersionRecord(
+                record_id=token("fresh-capture-record", config_sha, "capture", "/features/0"),
+>               fields=VersionFields(
+                    family="WZDX",
+                    publisher="publisher",
+                    stream="WZDX",
+                    source_spec="4.0",
+                    source_identity=("organization", "source", "event", "b" * 64),
+                    raw_sha256=sha,
+                ),
+                raw_path=raw_path + "#/features/0",
+                origin="REAL_PUBLIC_CAPTURE",
+                exposure="STRUCTURAL",
+                source_policy_ready=True,
+                unresolved_membership=False,
+            )
+        )
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for VersionFields
+E       static_feed_version
+E         Field required [type=missing, input_value={'family': 'WZDX', 'publi...aaaaaaaaaaaaaaaaaaaaaa'}, input_type=dict]
+E           For further information visit https://errors.pydantic.dev/2.13/v/missing
+
+tests/test_development_pair.py:224: ValidationError
+=========================== short test summary info ============================
+FAILED tests/test_development_pair.py::test_bound_source_policy_pair_is_assessment_only_and_no_quota
+FAILED tests/test_development_pair.py::test_receipt_pin_and_native_record_identity_without_parent_body
+2 failed, 25 passed in 2.22s
