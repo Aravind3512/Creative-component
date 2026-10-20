@@ -6,7 +6,18 @@ Package remains SafeRev/saferev. This is an additive delivery contract; the
 and frozen research evidence remain intact. Execution status is only in the
 [worklog](../PROJECT_WORKLOG.md) and its [state summary](STATE.md).
 
-## Approved timeout amendment — October 19, 2026 (current)
+## Approved short-response amendment — October 19, 2026 (current allocation)
+
+The user approved [the four-call schema experiment](WEEK_ONE_RESPONSE_CONTRACT_PROPOSAL_2026-10-19.md).
+Its cumulative ceilings are **11 qualification / 93 study / 104 total**. It preserves
+all seven previous reservations and repeats the same two packets with 80-character
+explanations, context4096/output256/timeout180, stopping on the first failed case.
+This supersedes the allocations below; all other acceptance conditions remain.
+The immutable protocol and failures remain intact. Terminal execution status and
+consumed counters belong in the canonical state/worklog; unused capacity is not
+permission for another experiment.
+
+## Approved timeout amendment — October 19, 2026
 
 The user approved [the180second experiment](WEEK_ONE_TIMEOUT_DECISION_2026-10-19.md).
 It supersedes prior caps with **10qualification/94study/104total**, retains all six

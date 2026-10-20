@@ -1,0 +1,19 @@
+{
+  "unchanged_pinned_files_sha256": {
+    "src/saferev/source_views/workflow.py": "955c1630359194ae77d1d4d75f16cf6255e1f576bfa2af703524554fced5b24f",
+    "src/saferev/source_views/packet.py": "7959dd953ce067e195c704cc5ed514dcb9279515a9edb381e595629bcc4ddb79",
+    "src/saferev/source_views/domain.py": "f5540b22428fc9d2655b504931a268875dbaed1e97d634bd13f511c2e6256eb5",
+    "src/saferev/source_views/admission.py": "769604a4a854de5c6ee90e21ace61922b53482d368828192a30321cf1d894787",
+    "src/saferev/source_views/wzdx.py": "01a56f9013fb4f9d100cd888921951b5f62d98ceaab0bc9aeb93ba341408a2ab",
+    "src/saferev/research_store.py": "6aeda9a15673e2ccf3579b30ef0aff3836704991b1543683d03a45ae168ce73d",
+    "src/saferev/research_worker.py": "c3ce7776e7a7b1292c3e2a8331f8f0c0ab5439aef481edeac12c3a0d02541329",
+    "src/saferev/research_native.py": "41405a4e104031d1c8b673d9ae695a7a7d3108b5813dc84d379a7297eb145b6d",
+    "src/saferev/research_contract.py": "197093d7d40c69934eaae395ee4a59fe043cc7b9bfd8adef23896d02ac48a6cd",
+    "src/saferev/research_model.py": "c04d1d7867b63bbc363f3677437753ab8b546f2276f40e99ff6cf5f6dca3c083"
+  },
+  "qualification_reservations": 8,
+  "study_reservations": 0,
+  "unresolved_backend_reservations": 0,
+  "ledger_sha256": "89885b4c974ddf9b4a4508ced4aa2607d5b066dc66f9ca9e4fed8cf5f50a84c6",
+  "source_checkpoint": "eb0c4ee180fc5466ea2b186a196a8b5106132795"
+}

@@ -186,3 +186,6 @@ design: docs/REVISION_CHAIN_DESIGN.md. Real-source adapters/admission remain pen
 - Versioned WZDx packet preparation and retained checks: ../outputs/wzdx_domain_packet_v1/.
 
 - Domain assessment admission, deterministic worker and verification: ../outputs/wzdx_domain_workflow_v1/.
+
+- Read-only domain history evidence: ../outputs/wzdx_domain_history_ui_v1/.
+- Local inspection and recovery commands: maintenance/LOCAL_INSPECTION_REPRODUCTION.md.

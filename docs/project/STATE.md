@@ -1,7 +1,7 @@
 # Current state and next-session handoff
 
 Project: **Can Language Models Understand What an Update Actually Changes?**
-Package: `saferev` / SafeRev. Updated October 19, 2026 (America/Chicago).
+Package: `saferev` / SafeRev. Updated October 20, 2026 UTC (October19 America/Chicago).
 Existing checkout/main: `/Users/aravindadari/Documents/Codex/2026-09-20/i-a`.
 Verified checkout HEAD at October 16 startup: `b8d967588a24315092cc685a40201286a0d8f2e0`.
 The worklog is the single live tracker; this file is the compact recovery summary.
@@ -13,10 +13,10 @@ continuation: ../STEP2_WORK_PROMPT.md. Fixed start2026-10-18T05:30:32Z; deadline
 2026-10-25T05:30:32Z (October25,00:30:32America/Chicago). Existing five-hour
 heartbeat stays ACTIVE in this chat. Never reset timestamps, counters or studies.
 
-Latest verified implementation checkpoint before the real workflow evidence save:
-**29bc461f14090c79517602f5806199759680879d**, remote SHA matched;
-tree **6ec7951184b68cca956a874536f034fd642c4ab6**. It contains bound domain assessment
-admission/worker and preserved original store bytes. Detailed results remain in the
+Latest verified checkpoint before this UI increment:
+**eb0c4ee180fc5466ea2b186a196a8b5106132795**, remote SHA matched;
+tree **edab4b97faaeb4992a43f7c792b25af7ef96641f**. It contains bound domain assessment
+admission/worker, actual selected-view software evidence and preserved original store bytes. Detailed results remain in the
 canonical worklog.
 
 Software: authored CAP/GTFS/WZDx policy adapters and12-case protocol UI are verified.
@@ -41,11 +41,12 @@ match; vehicle impact/estimated accuracy equal, dates differ, event_status absen
 This is mechanical field inspection only. View numbering was selection order. The new receipt-bound comparison establishes
 an observation-order candidate, while complete ancestry remains unknown. Original
 selection-label draft is retained. Missing status must defer; schedules do not imply observed reopening.
-W3 now has versioned packet preparation; worker admission, ancestry/target integration
-and pair eligibility remain incomplete.
+W3 now has versioned packet preparation and deterministic assessment-only worker
+admission. Actual model admission, ancestry/target integration and pair eligibility
+remain incomplete.
 
-Latest code checks:85focused/6.12s,1017full/28.71s, whole Ruff and strict Mypy90files
-pass. New admission tests cover reserved/identity/locator/index/code rejection before
+Historical admission checks:85focused/6.12s,1017full/28.71s, whole Ruff and strict
+Mypy90files pass. New admission tests cover reserved/identity/locator/index/code rejection before
 body open, receipt binding, interruption, tamper, later membership changes and legacy
 denial. Saved synthetic round-trip is AUTHORED_ONLY and earns no real quota.
 
@@ -140,12 +141,39 @@ store source retained; changed core pin makes old queued permits fail closed.
 Shared parser/native/worker/packet producer and real feature custody pins unchanged.
 Code checkpoint 29bc461f14090c79517602f5806199759680879d pushed and remote matched.
 
-Next immediate software step: read-only UI inspection of the bound domain history,
-explicit simulation labels, both stages/failures and unchanged before/after state;
-then bounded recovery/reproduction handoff. Keep current source-admission checks
-without repeating unchanged scans for status. No inference is authorized under any
-stopped protocol. Software partial; model qualification failed; study not started;
-original research open. Full release remains the target, not achieved.
+Read-only domain history UI is implemented in ui/domain_history.py, called only
+inside the current source-verified Development fields panel. SQLite mode=ro plus
+one read transaction; no store migration/queue/worker controls. It checks the bound
+admission, external permit/job identity, source correspondence, current pins,
+simulation config and identical state history/hashes. Untrusted errors/raw contents
+are withheld. Source invalidation hides history; database reads are fresh on rerender.
+Actual app: source gate60.19s/history0.43s; two simulated stages VALIDATED, DEFER/
+UNCERTAIN, terminal DEFERRED, three unchanged catalog facts. Database/registry hashes
+unchanged; ten producer/workflow/core files remain byte-identical to prior checkpoint.
+Evidence outputs/wzdx_domain_history_ui_v1; checked reproduction guide
+../maintenance/LOCAL_INSPECTION_REPRODUCTION.md. Fast saved-evidence consistency
+command is not renewal of current custody. Fresh26focused/5.34s and1068full/33.31s;
+whole Ruff and strict Mypy96files pass. Nine new reader/UI regressions. PRD now
+includes the previously approved11/93/104 allocation, retaining older amendments.
+
+The canonical W1-W7 readiness audit is recorded in the latest worklog entry. W1/W2
+software examples and W5 simulation inspection are usable; W3 lacks an eligible real
+pair, W4 lacks qualified model operation, W6 has0study calls, W7 has checked local
+recovery but no independently reproduced final handoff. Original qualification had
+one completed annotation/verification case, insufficient to pass its frozen gate;
+do not misreport that history as zero valid judgments or as successful qualification.
+More hardware alone does not resolve the later wrong replacement; no measured GPU
+resource request or new inference protocol is justified by this review.
+
+Next immediate step: verify the coherent private GitHub checkpoint, then inspect
+for new actionable failures/authorized decisions or concrete reproduction/handoff
+defects. Reuse saved results when unchanged; no repeated scans or model proposals.
+At the deadline publish the complete/partial report at the first available window.
+Eight qualification reservations/zero study confirmed read-only; all backend flags
+resolved. No new inference authorized. Software partial; model qualification failed;
+study not started; original research open. Full release remains the target, not
+achieved. Historical active total remains UNKNOWN; deadline/budgets unchanged.
+
 
 ## Active continuation and R2 — October 17
 

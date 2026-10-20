@@ -6017,3 +6017,110 @@ Existing heartbeat exact prompt/ACTIVE status/five-hour cadence/current-chat tar
 verified; notification preference unchanged. It now resumes read-only domain-history
 UI work, keeping all model protocols terminal. Registry snapshots before/after match
 exactly; feature custody pins and eight actual qualification reservations unchanged.
+
+
+### October 19 local / October 20 UTC — Read-only simulated domain history UI
+
+Goal: make the supported source comparison and saved assessment disposition
+inspectable without enabling inference or execution. Recovered clean main at
+eb0c4ee180fc5466ea2b186a196a8b5106132795; series mode and original deadline/budgets.
+Codebase graph coverage remains missing for recent domain/UI paths; direct source
+checks used. No delegation, new service or tracker.
+
+Added src/saferev/ui/domain_history.py; existing domain_inspection calls it only after
+current source verification/fingerprint checks. Reader uses SQLite mode=ro and one
+consistent read transaction, validates full admission/permit/job identity/current
+pins/source correspondence/simulation config and unchanged transition claims/hashes.
+Shows simulated stage decisions, statuses, retained raw byte counts and failure
+indicators, plus unchanged catalog facts. No raw response/error echo, writable store,
+queueing/worker/retry/application control. On-demand load; fresh history each rerender;
+source invalidation withholds previous results. Added nine behavioral regressions in
+tests/test_domain_history_ui.py including actual simulated failed-stage retention.
+Synthetic custody in these tests is explicitly not real admission/eligibility.
+
+Review found missing metadata/history-hash checks and inconsistent read snapshots
+in the initial draft; added checks/read transaction before final verification.
+Failure contents can expose unrelated text, so only failure presence is rendered.
+Initial Ruff line-length and imported pytest fixture shadow diagnostics were resolved;
+original initial Ruff log retained. No runtime/parser/producer changes or guard waiver.
+Also found the maintained PRD omitted the already-approved short-response allocation;
+added that amendment11qualification/93study/104total, preserving prior amendments and
+frozen protocol bytes. This is documentation reconciliation, not new experiment authority.
+
+Actual root-app inspection: source gate60.1867s, history0.4251s, both simulated stages
+VALIDATED (223/199 raw bytes), DEFER/UNCERTAIN, terminal DEFERRED and3unchanged facts.
+Driver forbids parent rebind, model calls, enqueueing and domain worker. Source gate
+was necessary for this new UI trust boundary, not another status scan. Database and
+active registry hashes stayed identical. Ten workflow/producer/core source files
+are byte-identical to the prior checkpoint. Actual model ledger read-only confirms
+8qualification reservations,0study and0unresolved backend flags; no calls or writes.
+
+Focused26passed/5.34s (UI/worker/integration); full1068passed/33.31s without cache;
+Ruff no-cache and strict Mypy96files pass. Actual UI receipt, checks, preservation
+hashes and raw initial diagnostics: outputs/wzdx_domain_history_ui_v1/. Maintained
+diff check passes. No test rerun for subsequent prose-only saves.
+
+Added docs/maintenance/LOCAL_INSPECTION_REPRODUCTION.md with existing environment,
+clean-checkout registry restore prerequisites, UI steps, checked saved-consistency
+command and recovery checks. The fast saved-consistency command passed in a separate
+process and does not renew custody. Cross-platform/fresh-machine reproduction by
+another person remains unverified. Updated architecture, ownership and folder map.
+
+Observed recovery clock2026-10-20T05:30:59Z; verification/reproduction recorded by
+05:41:25Z. This observed wall window is not substituted for unknown historical
+cumulative active time. No start/deadline/budget reset;24hour plan/20hour feature cutoff
+remain, and a verified cumulative budget cannot currently be claimed.
+
+Next immediate step: audit W1-W7 acceptance/recovery readiness against retained
+artifacts, retain precise partial-release handoff and fix concrete blockers only.
+Actual model qualification and eligible real-pair admission remain unresolved; no
+study dispatch, reference freeze or full week-one completion claim is justified.
+Do not rerun stopped experiments or repeatedly propose retries. Original research
+coverage/reference gates remain open. Save coherent checkpoint under private GitHub
+policy; preserve source/evidence bytes and registry archives.
+
+
+### October 19 local / October 20 UTC — Week-one acceptance and recovery audit
+
+Reviewed the accepted requirements against retained evidence after the read-only UI
+increment; no new model/collection/registry operation. This is the canonical status
+assessment, not a replacement PRD or separate tracker.
+
+| Requirement | Evidence and remaining acceptance |
+| --- | --- |
+| W1 source relationships | Authored source-policy adapters/protocol inspector cover CAP, two GTFS families and WZDx; missing/ambiguous/context outcomes retained. Software evidence; no semantic-accuracy claim. |
+| W2 bounded domain | Four WZDx predicates mapped with identity/geometry/direction/date accuracy and explicit missing-status deferral. Real admitted-view mechanical comparison is inspectable. Uncertain ancestry/applicability remains unresolved. |
+| W3 real admission | Two selected real development features have audited custody and deterministic assessment-only admission. No eligible prior/next study pair established. This requirement is incomplete; no new quota credit. |
+| W4 model stages | Original qualification records one case with valid annotation and separate verification, but only1of4 cases completed both and timing qualification failed. All later approved recoveries stopped. Current domain two-stage walkthrough is simulation only. No qualified runtime or actual real-domain two-stage result. |
+| W5 local result | Source comparison and bound simulation history are inspectable with failures and unchanged before/after catalog. Authored guarded replay remains separate. Real-domain application remains forbidden with unknown ancestry/applicability and no external execution permit. Software is useful, full model-backed acceptance incomplete. |
+| W6 bounded study | Zero study reservations; reference/method/input/runtime freeze and qualified dispatch gate remain open. Authored development examples are not a secretly completed study. No denominator or accuracy claim can be inferred. |
+| W7 recovery/reproduction | Deterministic tests cover stage restart, raw interruption without resampling, duplicates, rollback, stale state and queue isolation; actual terminal CLI resume repeated no stage. Current UI/hash preservation and separate-process saved-consistency command verified. Fresh-machine independent reproduction and final release handoff remain open. |
+
+Software readiness: useful local partial candidate, required checks passing; no
+critical admission/preservation/replay defect found in this bounded review. Model
+operation: not qualified. Study: not started. Original research: incomplete. Full
+week-one release cannot be claimed. A valid JSON schema, quotation, test count or
+second model judgment cannot substitute for semantic correctness. No acceptance
+condition waived and no failure/case rewritten.
+
+Compute/resource conclusion: retained evidence shows both bounded-output/runtime
+failures and a later structurally wrong proposed replacement. More waiting or a GPU
+alone does not resolve that semantic failure. There is no evidence-based hardware
+specification to request or provision now. No automatic model installation, runtime
+substitution, hosted charge or further inference experiment is authorized. Any
+future experiment requires its own explicit protocol decision; do not repeat earlier
+requests merely because this heartbeat runs.
+
+Existing continuation advanced to acceptance/recovery/handoff; exact saved prompt,
+ACTIVE five-hour cadence, current-chat destination and unchanged notification
+preference verified. Registry snapshot bytes/archive match the prior checkpoint;
+no active registry file staged. Deadline remains2026-10-25T05:30:32Z, historical active
+total UNKNOWN,24hour plan and20hour feature cutoff unchanged. Do not invent a
+remaining-active-hours forecast from calendar time or the current check duration.
+
+Next immediate action: save/verify this coherent private GitHub checkpoint. On the
+next availability window inspect for genuinely new failures, authorized decisions
+or concrete handoff defects; continue only useful unblocked work. With unchanged
+qualification/eligibility blockers, reuse retained evidence and remain quiet until
+an actionable change or the day-seven complete/partial report window. Keep the
+continuation active for unfinished authorized work; do not mark overall closure.

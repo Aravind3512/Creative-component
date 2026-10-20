@@ -810,3 +810,20 @@ The source-store change updates implementation_pin, so previous queued permits
 fail closed; exact prior store bytes are retained in outputs/wzdx_domain_workflow_v1/
 original_implementation. Parser/native/worker/packet producer bytes are unchanged,
 so saved feature custody pins remain valid.
+
+
+## Read-only domain history presentation — October 20 UTC
+
+ui.domain_history is called by the existing on-demand Development fields viewer,
+only after current source verification/fingerprint checks. It opens the saved
+assessment database with SQLite mode=ro and an explicit read transaction; no store
+constructor, migration, queueing or worker call. It binds the saved admission/permit,
+job identity, current implementation, source documents/claims and simulation config
+to the caller's verified views. State history must preserve prior claims and hashes.
+Unbound history is withheld; raw responses and untrusted failure text are not rendered.
+
+The panel labels both stages as simulations, shows statuses/raw byte counts/failure
+indicators and unchanged before/after facts. History reads afresh on rerender;
+source provenance changes invalidate the enclosing display. No execution controls
+or actual LLM authority are added. Existing workflow/producer/custody pins stay at
+their established paths. Reproduction: ../maintenance/LOCAL_INSPECTION_REPRODUCTION.md.

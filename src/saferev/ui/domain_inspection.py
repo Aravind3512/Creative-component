@@ -7,6 +7,7 @@ import streamlit as st
 
 from saferev.source_views.admission import AdmittedView
 from saferev.source_views.domain import DomainComparison, compare_domain_views, input_from_admitted
+from saferev.ui.domain_history import render_domain_history
 
 ROOT = Path(__file__).resolve().parents[3]
 INPUTS = tuple(ROOT / f"outputs/wzdx_real_views_v1/view_{i}_admitted.json" for i in (1, 2))
@@ -74,6 +75,7 @@ def render_domain_inspection() -> None:
             st.info("Provenance changed. Inspect the saved views again before displaying them.")
             return
         result = DomainComparison.model_validate(st.session_state["domain_verified_result"])
+        admitted = _admitted_inputs()
     except (ValueError, OSError, RuntimeError) as error:
         st.session_state.pop("domain_verified_result", None)
         st.session_state.pop("domain_verified_key", None)
@@ -106,3 +108,4 @@ def render_domain_inspection() -> None:
         mime="application/json",
         key="download_development_fields",
     )
+    render_domain_history(result, admitted)

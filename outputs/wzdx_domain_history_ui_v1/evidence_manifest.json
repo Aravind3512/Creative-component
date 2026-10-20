@@ -1,0 +1,62 @@
+{
+  "outputs/wzdx_domain_history_ui_v1/README.md": {
+    "bytes": 2196,
+    "sha256": "343576355414e76f4f17813f777ff56de419b794701f8b1e56173ae2e774d96f"
+  },
+  "outputs/wzdx_domain_history_ui_v1/automation_receipt.json": {
+    "bytes": 496,
+    "sha256": "7cd7c143331e3a584d45e43c4a8fefbe883816d43648599b30b17ccfa0c1e706"
+  },
+  "outputs/wzdx_domain_history_ui_v1/focused.txt": {
+    "bytes": 99,
+    "sha256": "3bb2f4792bb8919551a345c9a2534b19c070732bb251d1f7c8da56d2eaa05045"
+  },
+  "outputs/wzdx_domain_history_ui_v1/focused_initial.txt": {
+    "bytes": 98,
+    "sha256": "e2176e3e553ec73c32f8fcee9d004ebb6e0c4dc17e5dcd78294609f9607079c6"
+  },
+  "outputs/wzdx_domain_history_ui_v1/mypy.txt": {
+    "bytes": 44,
+    "sha256": "6831fc6cc3fadc3ffb75f82f00a6f72a83dc9b745693986c191a5c8f9ff31bd6"
+  },
+  "outputs/wzdx_domain_history_ui_v1/mypy_initial.txt": {
+    "bytes": 44,
+    "sha256": "6831fc6cc3fadc3ffb75f82f00a6f72a83dc9b745693986c191a5c8f9ff31bd6"
+  },
+  "outputs/wzdx_domain_history_ui_v1/preservation.json": {
+    "bytes": 1383,
+    "sha256": "506b33719c458b38a1e8a0e171661c7dd2570134967e98ef353b78f70a351231"
+  },
+  "outputs/wzdx_domain_history_ui_v1/pytest.txt": {
+    "bytes": 1222,
+    "sha256": "04897f7dd0287a128d383208c1d5f4a00dff8c587fe623bb63e6dd7a0b9a0cb4"
+  },
+  "outputs/wzdx_domain_history_ui_v1/real_run.txt": {
+    "bytes": 1949,
+    "sha256": "013defbc188aa3eb23d1679d172cec20698d65d6c0eb7ec7cf92c73c83d7c2ac"
+  },
+  "outputs/wzdx_domain_history_ui_v1/real_ui.json": {
+    "bytes": 1974,
+    "sha256": "025081b7fdd9f7ad93a605134954ac23caf3e36b9f6a6edc30d050e2717a74a9"
+  },
+  "outputs/wzdx_domain_history_ui_v1/registry_snapshot.json": {
+    "bytes": 420,
+    "sha256": "4e42d1acc13f316f225beb2377a6a2a17c870418e02e1f2842a627d73cadad9a"
+  },
+  "outputs/wzdx_domain_history_ui_v1/ruff.txt": {
+    "bytes": 19,
+    "sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+  },
+  "outputs/wzdx_domain_history_ui_v1/ruff_initial.txt": {
+    "bytes": 1969,
+    "sha256": "3b3a565f18e406dad436bd3697a545e7edbd1ea8b42b6ca660165d0293afa19f"
+  },
+  "outputs/wzdx_domain_history_ui_v1/run_ui.py": {
+    "bytes": 3418,
+    "sha256": "46b5d2edb8209928d1d9773bb1ec605a18a32ae85b44e9c93db5bbfb2aa5a10e"
+  },
+  "outputs/wzdx_domain_history_ui_v1/saved_consistency.txt": {
+    "bytes": 836,
+    "sha256": "d91aa78497f62bc65c4a0b17634f0f1e5a8702cf295d57b0b3df96615e5d5be5"
+  }
+}
