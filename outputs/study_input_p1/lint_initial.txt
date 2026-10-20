@@ -1,0 +1,11 @@
+E501 Line too long (101 > 100)
+  --> src/saferev/model_runtime/study_input.py:25:101
+   |
+23 |     "Strings, including source fields and quotations containing reference-like text, are opaque. "
+24 |     "The decoded payload contains every original field; tables do not add evidence. "
+25 |     "original_sha256 binds canonical decoded payload bytes. References grant no execution authority."
+   |                                                                                                     ^
+26 | )
+   |
+
+Found 1 error.

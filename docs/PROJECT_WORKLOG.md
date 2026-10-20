@@ -6359,3 +6359,33 @@ the exact bounded offline lossless codec/round-trip/size preparation;0inference,
 0allocations/installs/source exposures. Preserve12qualification/0study and O1 result.
 Save completed pair evidence checkpoint first, then perform the independent offline
 input work and report measured character fit separately from token/runtime qualification.
+
+
+### October20 — Approved P1 offline encoding, before existing-tool token counting
+
+Real pair/P1 approval checkpoint2494fda25edf08bae01557d30c0530969cdb4a4e pushed; remote
+SHA/tree matched. Added model_runtime/study_input.py: exact object/source tables,
+canonical inverse/hash validation, malformed/unknown/cyclic references and expansion
+bounds. Separate codec only; old model/native/parser/producer/custody files unchanged.
+Six saved requests decode to exact original canonical bytes. Corrected a CONFIRM test
+fixture, Ruff line lengths, then a real review defect: table indices depended on JSON
+insertion order. Final normalization/sorted traversal survives canonical serialization.
+Original measurements/source/failures retained; corrected results in revision_2.
+Real annotation18319→13552characters; authored three-operation verification28842→14603.
+No fields/quotes/source context removed. Decoding instructions add511characters; token
+and full-prompt fit not inferred.23focused/0.50s;1112full/36.38s; Ruff/Mypy99files pass.
+
+Python tokenizer packages absent, but Ollama bundles llama-server with a documented
+/tokenize endpoint. Next approved-P1 available-tooling check uses its exact installed
+binary and installed GGUF only, temporary loopback18081, generation0/warmup disabled,
+CPU1/GPU0/context512 for tokenizer service. At most12health plus7tokenize requests,
+75second dispatch bound, no completion/embedding endpoints, no installation/download,
+no model judgments/attempts or registry writes. Retain failures and stop owned process.
+This is input measurement, NOT a runtime substitution, study dispatch or qualification.
+If only payload counts fit, full Ollama template/schema/output fit stays unmeasured.
+Historical active total UNKNOWN; budgets/deadline unchanged. Preserve12qualification/
+0study and caps12/92/104. Checkpoint before temporary tokenizer process.
+
+P1 maintained diff check excludes only exact raw installed_llama_server_help.txt
+(five whitespace-only CLI help lines). Preserve original help bytes; no code/doc
+exclusions. All other staged paths pass diff --check. Registry snapshot unchanged.

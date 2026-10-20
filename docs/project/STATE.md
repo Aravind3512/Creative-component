@@ -37,18 +37,15 @@ accuracy or live-worker/execute authority. New proof leaves packet-v1/old counts
 Code checkpointf5d3d77ff90170697be05dc3d2415b5e2505d08f verified remotely;
 1089full/36.89s,29focused/4.42s,Ruff/Mypy98files pass. No redundant tests for data save.
 
-Approved decision P1: WEEK_ONE_STUDY_INPUT_DECISION_2026-10-20.md. Real annotation18319
-characters fits character cap; three-operation verification28842 (22935even without
-redundant extraction) does not fit20000. Context4096token fit UNMEASURED; no tokenizer
-package available. Recommended45–75minute offline lossless object-table preparation
-with exact inverse/negative tests, ZERO inference or installs/allocation changes.
-Alternatives: concrete larger-runtime resource proposal or partial delivery with
-unmet gates retained. Direct user approved “Prepare lossless study inputs (recommended)”.
-Next: save pair evidence, implement/test/measure the offline lossless input codec,
-then present a concrete pinned inference/study decision if needed. Zero calls/install
-authority; do not transfer O1 success automatically to a new encoding.
-Current12qualification/0study,92study ceiling; no more O1 runs or study dispatch.
-Historical active total UNKNOWN; fixed deadline/24hour plan/20hour cutoff unchanged.
+Approved P1 offline codec implemented, full checks1112/36.38s,23focused/0.50s,
+Ruff/Mypy99files pass. Final revision_2 exact-roundtrips6saved requests with canonical
+serialization-independent indices. Real annotation18319→13552characters, verification
+28842→14603; instruction overhead511characters separate. No inference/install/source
+exposure/allocation change; old evidence retained including determinism defect/fix.
+Next: bounded offline token counts using tokenizer endpoint in the existing installed
+llama-server and exact installed GGUF (generation0/no warmup); stop temporary owned
+loopback process. This does not qualify a new model runtime or change authority.
+Counters12qualification/0study; historical active total UNKNOWN, deadline/budgets unchanged.
 
 ## Week-one evidence baseline before O1 (historical limits below)
 

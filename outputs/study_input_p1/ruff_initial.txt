@@ -1,0 +1,12 @@
+E501 Line too long (103 > 100)
+   --> src/saferev/model_runtime/study_input.py:229:101
+    |
+227 |         "version": VERSION,
+228 |         "implementation_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
+229 |         "source_table_sha256": hashlib.sha256(Path(research_native.__file__).read_bytes()).hexdigest(),
+    |                                                                                                     ^^^
+230 |         "canonical_contract_sha256": hashlib.sha256(
+231 |             Path(research_contract.__file__).read_bytes()
+    |
+
+Found 1 error.

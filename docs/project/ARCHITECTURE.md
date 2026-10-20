@@ -855,3 +855,17 @@ Eligibility is limited to a bounded development assessment pair; ancestry UNKNOW
 no authenticated lineage, model/execute authority false and global quota credit0.
 Existing packet/worker/replay interfaces are unchanged. A certificate must be renewed
 against current inputs before any later admission profile uses it.
+
+## Offline lossless study input — October20 P1
+
+model_runtime.study_input is an additive pure codec, not a gateway. It applies the
+unchanged source table, then exact repeated claim/scope/time/citation tables only
+when the full envelope shrinks. Stable canonical traversal, bounded inverse,
+original canonical SHA and exact round-trip retain every field and opaque source
+string. Unknown/cyclic/out-of-range references, reserved keys and excessive
+nesting/nodes/bytes/entries reject. No worker, model, permit or replay caller uses it.
+Offline configuration pins codec, original source-table implementation and canonical
+contract plus decoding instructions. Full chat/schema/output token fit remains a
+separate qualification gate. Evidence outputs/study_input_p1/revision_2; initial
+preparation remains retained. Runtime substitution and study dispatch need a separate
+concrete approved protocol, not merely compact characters below20000.
