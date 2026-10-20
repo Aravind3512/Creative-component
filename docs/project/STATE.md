@@ -120,10 +120,21 @@ eligibility or execution authority. Existing store still denies the inner transp
 Six new tests; focused 31 / 0.90s, full 1049 / 33.47s, Ruff and strict Mypy (94 files)
 pass. Evidence outputs/wzdx_domain_packet_v1; initial failures/source kept.
 
-Independent next software action: domain-aware worker admission and deterministic
-two-stage workflow consuming the verified envelope, retaining legacy denial and
-unknown ancestry/applicability replay guards. No more live calls under the stopped
-protocol. Software partial; model qualification failed; study not started; original
+Domain assessment admission/worker implemented and software-verified, real walkthrough
+not run yet. External DomainPermit binds full prepared envelope, code and gateway;
+new job/artifact commit atomically in existing store, legacy jobs/denials preserved.
+Ordinary worker skips domain jobs. Entry is deterministic-only, allow_apply=False;
+unknown direct context rejects attempted APPLY before verification. Valid simulated
+DEFER runs both stages, strips annotation reasoning, preserves raw outputs/history.
+Restart uses validated stages; partial calls remain interrupted, never resampled.
+Focused 64 / 6.65s, full 1059 / 32.84s, Ruff and strict Mypy (95 files) pass.
+Original store bytes retained; its implementation pin changes, old queued permits
+fail closed. Saved feature/packet producer pins are unchanged. No actual model calls.
+
+Next: checkpoint before the new actual selected-view assessment admission test,
+then run deterministic source workflow and verify its history/CLI and UI inspection.
+Do not reopen original parents, replay failed protocols or rerun unchanged scanners
+for status. Software partial; model qualification failed; study not started; original
 research open. Full release remains the target, not achieved.
 
 ## Active continuation and R2 — October 17

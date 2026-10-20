@@ -781,3 +781,32 @@ contains no legacy admission proof/receipt and cannot pass existing store admiss
 New domain worker admission remains an explicit next boundary. No pair eligibility,
 inference/execution authority or quota follows from preparation. verify_prepared_packet
 recomputes custody and payload instead of trusting a self-supplied digest.
+
+## Domain assessment admission and software worker — October 19
+
+source_views.workflow verifies PreparedDomainPacket custody and an external
+DomainPermit binding the full envelope, gateway configuration and workflow/core code.
+Permits require an isolated LOCAL_RESEARCH catalog and allow_apply=False. This
+version accepts DETERMINISTIC_TEST_ONLY/simulation gateways only; actual inference
+needs a later qualified, explicitly approved protocol and is not enabled here.
+
+ResearchStore.enqueue retains legacy admission. Its shared internal persistence
+primitive now commits the workflow-admission artifact and job atomically; the full
+admission hash enters the new job identity. Legacy identities are unchanged. Catalog
+state/permit checks occur in the same write transaction. Generic claim_next skips
+workflow jobs; the domain worker claims one explicit bound job under the existing
+worker lock. No new schema table, service or project tracker.
+
+The domain worker verifies current custody/config/state, uses the scoped field
+extraction, retains annotation and separate verification simulation raw bytes before
+parsing, and withholds annotation explanations from verification. Unknown direct
+context is retained; an APPLY attempt fails the existing mapping guard. Valid two-stage
+deferrals finish atomically with unchanged catalogs. Completed stages resume from
+artifacts; interrupted raw calls remain interrupted and are never resampled.
+
+Entry: .venv/bin/python -m saferev.source_views.workflow --database <sqlite>
+--job <bound-job-id> --max-seconds 180. This CLI is explicitly deterministic.
+The source-store change updates implementation_pin, so previous queued permits
+fail closed; exact prior store bytes are retained in outputs/wzdx_domain_workflow_v1/
+original_implementation. Parser/native/worker/packet producer bytes are unchanged,
+so saved feature custody pins remain valid.

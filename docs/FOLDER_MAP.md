@@ -184,3 +184,5 @@ design: docs/REVISION_CHAIN_DESIGN.md. Real-source adapters/admission remain pen
 - Approved short-response protocol (terminal result in ../outputs/week_one_response_contract_v1/): project/WEEK_ONE_RESPONSE_CONTRACT_PROPOSAL_2026-10-19.md.
 
 - Versioned WZDx packet preparation and retained checks: ../outputs/wzdx_domain_packet_v1/.
+
+- Domain assessment admission, deterministic worker and verification: ../outputs/wzdx_domain_workflow_v1/.

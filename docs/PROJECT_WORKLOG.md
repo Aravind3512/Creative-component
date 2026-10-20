@@ -5939,3 +5939,46 @@ snapshot is unchanged; no registry writes or further model reservations this uni
 Staged maintained diff check passes excluding only the exact retained raw
 outputs/wzdx_domain_packet_v1/focused_initial.txt traceback (three original
 trailing-space diagnostics). Failed evidence bytes were preserved, not cleaned.
+
+### October 19 — Domain-aware deterministic workflow implementation
+
+Recovered clean main at ead00b25857def5a516eb8d2d439ebcd389aaaf0; current source
+views/packet and terminal model evidence present. Eight actual qualification
+reservations, zero study; no inference authorized. Fixed start/deadline unchanged.
+
+Implemented source_views/workflow.py with externally issued DomainPermit binding
+full prepared envelope, implementation and runtime configuration. Deterministic-only
+provider, isolated LOCAL_RESEARCH catalog, application disabled. Existing store
+now atomically persists bound workflow admission/job; legacy proof denial and job
+identity remain, ordinary worker excludes domain jobs. Catalog/permit checks share
+the write transaction. Generic store schema reused; no new tracker or service.
+Preserved prior research_store.py exact bytes before feature edits. Core implementation
+pin changes; old permits fail closed, historical source remains reproducible. Shared
+parser/native/worker/packet producer and real feature custody pins unchanged.
+
+A dedicated bounded worker revalidates custody/config/state and retains two native
+stages with raw bytes before parse; verification omits annotation reasoning. It
+saves explicit deferred/rejected outcomes and identical before/after catalog history.
+Validated stages survive restart; partial calls cannot resample. New job identity
+checks bind admission even if a stored artifact checksum is maliciously recomputed.
+
+Initial tests exposed an incorrect simulation expectation: APPLY without declared
+direct context correctly failed the unchanged core mapping guard. Kept that guard,
+added explicit failure regression, and used DEFER for the context-limited walkthrough.
+PermissionError was initially caught as OSError/FAILED; now custody denial is REJECTED.
+Mypy optional module path fixed with explicit file-backed check. Failed logs retained.
+Ten deterministic cases cover atomic rollback, duplicate admission, legacy queue
+isolation, runtime/apply denial, saved-stage restart, raw interruption, proof/config/
+artifact changes and stale catalogs. Focused64/6.65s, full1059/32.84s, whole Ruff and
+strict Mypy95files pass. Graph newer-path coverage missing; direct source used.
+
+Next immediate step: checkpoint before actual new admission/worker trust-boundary
+verification using the saved real selected views and simulated stages. This is not
+a model experiment or study case. No parent reopen/collection; eight actual model
+reservations unchanged. Historical active total remains unknown; no budget/deadline
+reset or completion waiver. Recovery clock observed 2026-10-20T00:52:35Z; elapsed
+wall window is not substituted for unmeasured cumulative active time.
+
+Pre-demonstration maintained diff check passed, excluding only retained raw pytest
+tracebacks focused_initial.txt and diagnosis.txt under outputs/wzdx_domain_workflow_v1;
+original failure whitespace preserved. No source/document diff exception.

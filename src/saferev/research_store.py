@@ -58,6 +58,22 @@ def _object(payload: str) -> dict[str, object]:
     return value
 
 
+def job_identity(
+    packet: ResearchPacket,
+    permit: ResearchPermit,
+    workflow_admission: dict[str, object] | None = None,
+) -> str:
+    """Preserve legacy job identities; optionally bind the full external workflow receipt."""
+    identity: dict[str, object] = {
+        "packet": packet.model_dump(mode="json"),
+        "permit": permit.model_dump(mode="json"),
+        "pipeline": "research-pipeline-v1",
+    }
+    if workflow_admission is not None:
+        identity["workflow_admission_sha256"] = digest(workflow_admission)
+    return digest(identity)
+
+
 class ResearchStore:
     def __init__(self, path: Path) -> None:
         if path.is_symlink():
@@ -146,24 +162,52 @@ class ResearchStore:
             from saferev.research_admission import verify_development_packet
 
             verify_development_packet(packet)
-        job_id = digest(
-            {
-                "packet": packet.model_dump(mode="json"),
-                "permit": permit.model_dump(mode="json"),
-                "pipeline": "research-pipeline-v1",
-            }
-        )
-        with self._db() as db:
-            if db.execute("SELECT 1 FROM research_job WHERE id=?", (job_id,)).fetchone():
-                return job_id
-        state = self.catalog(permit.catalog_id)
+        return self._enqueue_verified(packet, permit)
+
+    def _enqueue_verified(
+        self,
+        packet: ResearchPacket,
+        permit: ResearchPermit,
+        *,
+        workflow_admission: dict[str, object] | None = None,
+    ) -> str:
+        """Persist only after a caller's admission checks; bind any workflow atomically.
+
+        Internal persistence primitive, not an alternative public admission API.
+        Domain admission owns its proof verification before calling this method.
+        """
+        packet = ResearchPacket.model_validate(packet)
+        permit = ResearchPermit.model_validate(permit)
+        job_id = job_identity(packet, permit, workflow_admission)
         if permit.packet_sha256 != digest(packet.model_dump(mode="json")):
             raise ValueError("Permit/packet mismatch")
-        if permit.expected_state_sha256 != catalog_hash(state):
-            raise ValueError("Permit is stale at admission")
-        if catalog_hash(packet.prior_claims) != catalog_hash(state):
-            raise ValueError("Packet does not bind complete saved prior state")
         with self._db() as db:
+            db.execute("BEGIN IMMEDIATE")
+            if db.execute("SELECT 1 FROM research_job WHERE id=?", (job_id,)).fetchone():
+                if workflow_admission is not None:
+                    saved = db.execute(
+                        "SELECT payload,sha256 FROM research_artifact WHERE job_id=? AND stage=?",
+                        (job_id, "workflow-admission"),
+                    ).fetchone()
+                    if (
+                        saved is None
+                        or saved[0] != canonical(workflow_admission).decode()
+                        or (saved[1] != digest(workflow_admission))
+                    ):
+                        raise ValueError("Existing workflow admission differs or is missing")
+                return job_id
+            row = db.execute(
+                "SELECT claims,sha256 FROM research_catalog WHERE id=?", (permit.catalog_id,)
+            ).fetchone()
+            if row is None:
+                raise ValueError("Unknown research catalog")
+            state = validate_catalog([ScopedClaim.model_validate(v) for v in json.loads(row[0])])
+            if catalog_hash(state) != row[1]:
+                raise ValueError("Catalog integrity failure")
+            if permit.expected_state_sha256 != catalog_hash(state):
+                raise ValueError("Permit is stale at admission")
+            if catalog_hash(packet.prior_claims) != catalog_hash(state):
+                raise ValueError("Packet does not bind complete saved prior state")
             db.execute(
                 "INSERT OR IGNORE INTO research_job "
                 "(id,catalog_id,packet,permit,method,status,created_at,updated_at) "
@@ -178,6 +222,16 @@ class ResearchStore:
                     _now(),
                 ),
             )
+            if workflow_admission is not None:
+                db.execute(
+                    "INSERT INTO research_artifact VALUES (?,?,?,?)",
+                    (
+                        job_id,
+                        "workflow-admission",
+                        canonical(workflow_admission).decode(),
+                        digest(workflow_admission),
+                    ),
+                )
         return job_id
 
     def job(self, job_id: str) -> Job:
@@ -209,14 +263,24 @@ class ResearchStore:
             ]
         return [self.job(job_id) for job_id in ids]
 
-    def claim_next(self) -> Job | None:
+    def claim_next(self, *, workflow_job_id: str | None = None) -> Job | None:
         with self._db() as db:
             db.execute("BEGIN IMMEDIATE")
             if db.execute("SELECT stop_requested FROM research_control").fetchone()[0]:
                 return None
-            row = db.execute(
-                "SELECT id FROM research_job WHERE status='PENDING' ORDER BY created_at,id LIMIT 1"
-            ).fetchone()
+            if workflow_job_id is None:
+                row = db.execute(
+                    "SELECT id FROM research_job AS job WHERE status='PENDING' AND NOT EXISTS "
+                    "(SELECT 1 FROM research_artifact WHERE job_id=job.id "
+                    "AND stage='workflow-admission') ORDER BY created_at,id LIMIT 1"
+                ).fetchone()
+            else:
+                row = db.execute(
+                    "SELECT id FROM research_job AS job WHERE status='PENDING' AND id=? "
+                    "AND EXISTS (SELECT 1 FROM research_artifact WHERE job_id=job.id "
+                    "AND stage='workflow-admission')",
+                    (workflow_job_id,),
+                ).fetchone()
             if row is None:
                 return None
             job_id = str(row[0])

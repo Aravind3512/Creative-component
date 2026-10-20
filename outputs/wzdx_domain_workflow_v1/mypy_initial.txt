@@ -1,0 +1,2 @@
+src/saferev/source_views/workflow.py:43: error: Argument 1 to "Path" has incompatible type "str | None"; expected "str | PathLike[str]"  [arg-type]
+Found 1 error in 1 file (checked 95 source files)

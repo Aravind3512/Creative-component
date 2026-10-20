@@ -323,3 +323,13 @@ stopped. Explicit same-packet experiment repeat, at most4calls,10/94/104cumulati
 caps retaining six old reservations. New experiment identity permits only this
 repeat, no automatic retries.365second job bound, stop on first failure. Study
 phase3→5hours, contingency3.5→1.5,24total unchanged. Prior failures/gates retained.
+
+### October 19 — Separate domain assessment admission, without execution
+
+Use a versioned external DomainPermit and full-envelope-bound job artifact in the
+existing ResearchStore. Preserve legacy real-packet denial and legacy job identities;
+ordinary workers skip domain jobs. New domain entry is deterministic software-only
+while actual model qualification is stopped. It never treats simulated judgments as
+LLM evidence or converts observed order into declared direct ancestry. Apply remains
+false; invalid APPLY mappings are retained failures, not rewritten to DEFER.
+Current valid context-limited walkthroughs explicitly defer through both stages.
