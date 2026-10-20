@@ -113,3 +113,22 @@ performance or satisfy real benchmark quotas.
 Actual model qualification, eligible real-pair admission, study freeze/dispatch and
 full week-one acceptance remain separate gates. Do not spend unused attempt capacity
 or rerun stopped protocols as part of reproduction.
+
+## Later bounded pair certificate and O1 result
+
+The O1 assessment-only operational experiment completed two previously exposed
+cases; its exact raw outputs, unchanged old rows and backend shutdown are in
+`outputs/week_one_operational_o1/`. This is not independent semantic accuracy.
+Do not rerun the frozen drivers or reuse their now-consumed12qualification slots.
+
+A later one-shot source-only assessment certified the saved views as a bounded
+real development pair, collapsing6receipt-bound observations to2contents under the
+original source policy. Inspect `outputs/wzdx_pair_certificate_v1/certificate.json`
+and `actual_result.json` for pins, limits and the unchanged registry hash. This
+certificate does not add model/execution authority or global benchmark quota credit.
+The original packet-v1 transport flags remain unchanged. Current admission must
+renew bindings; reading a saved proof is not current-custody validation.
+
+No full study has run. P1 records the measured verification-input size blocker and
+its pending strategy decision; do not raise limits, truncate inputs or install a
+model/tokenizer to bypass it. Preserve all prior protocols, failed outputs and counts.

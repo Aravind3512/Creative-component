@@ -194,3 +194,5 @@ design: docs/REVISION_CHAIN_DESIGN.md. Real-source adapters/admission remain pen
 - Selected-view eligibility gap analysis: project/WZDX_PAIR_ELIGIBILITY_GAP_2026-10-20.md; diagnostics ../outputs/wzdx_pair_gap_v1/.
 
 - Bounded development pair certificate and source-only checks: ../outputs/wzdx_pair_certificate_v1/.
+
+- Pending measured study-input decision P1: project/WEEK_ONE_STUDY_INPUT_DECISION_2026-10-20.md.

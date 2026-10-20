@@ -6317,3 +6317,45 @@ from the implementation/tests. No additional model calls authorized or dispatche
 Pre-assessment maintained staged diff check passes, excluding only the exact retained
 raw outputs/wzdx_pair_certificate_v1/focused_initial.txt traceback. Original failure
 bytes preserved; no source/document exception. Registry snapshot remains unchanged.
+
+
+### October20 — Actual bounded real-pair certificate and new study-input decision P1
+
+Pre-assessment code checkpoint f5d3d77ff90170697be05dc3d2415b5e2505d08f pushed and
+remote matched; tree5c408cf089c7b9a1812b868736f2a72a5ada552f. One actual current-custody
+assessment of saved views completed in94.4507seconds, within240second bound.
+CERTIFIED_BOUNDED_REAL_DEVELOPMENT_PAIR:6receipt-bound observed captures collapse to
+2distinct available feature versions, same source scope, one development component,
+exact complete current index, bound closed-cohort config/receipt DB pins, original
+WZDx clock/schema/relationship policy passed. Registry hash before/after identical.
+Driver forbade parent raw reads/rebind, HTTP and registry append. No protected sibling,
+new collection, model call or registry write. Certificate binds prepared envelope,
+current registry/index/group, exact6witnesses, policy/protocol/dependency hashes.
+
+This resolves source-pair eligibility for a bounded development assessment using
+existing evidence and original criteria. Older ancestry remains UNKNOWN; no complete
+history, semantic accuracy, observed reopening, live-worker authority or global quota
+credit. Existing packet-v1 status and historical benchmark counts are preserved.
+No evidence/scope waiver or additional source exposure was required. Exact artifacts
+outputs/wzdx_pair_certificate_v1/{certificate.json,actual_result.json,real_run.txt}.
+Source code unchanged since1089/Ruff/Mypy pass; no redundant tests for this data save.
+
+Next input preflight identified a NEW concrete blocker: current real annotation18319
+characters; O1-shaped three-operation verification28842, and even removing redundant
+extraction still22935, above20000. No model judgment generated for that shape. Context
+fit4096 remains UNMEASURED. Available environment has no tokenizers/transformers/
+tiktoken/llama_cpp/sentencepiece. Do not truncate or silently enlarge runtime/input.
+Prepared WEEK_ONE_STUDY_INPUT_DECISION_2026-10-20.md, versionP1: recommended one bounded
+offline lossless object-table preparation/round-trip test increment (45–75minutes),
+ZERO inference/allocation/resource installation changes. Alternatives are a concrete
+larger-runtime resource proposal or partial delivery with unmet gates retained.
+Bring this question promptly, preserve O1 terminal12qualification/0study and all
+failed protocols. No study dispatch is authorized; pending input/method/runtime
+freeze and concrete decision remain. No deadline/active-budget reset.
+
+
+P1 direct user approved “Prepare lossless study inputs (recommended)”. Proceed with
+the exact bounded offline lossless codec/round-trip/size preparation;0inference,
+0allocations/installs/source exposures. Preserve12qualification/0study and O1 result.
+Save completed pair evidence checkpoint first, then perform the independent offline
+input work and report measured character fit separately from token/runtime qualification.

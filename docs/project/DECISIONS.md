@@ -333,3 +333,24 @@ while actual model qualification is stopped. It never treats simulated judgments
 LLM evidence or converts observed order into declared direct ancestry. Apply remains
 false; invalid APPLY mappings are retained failures, not rewritten to DEFER.
 Current valid context-limited walkthroughs explicitly defer through both stages.
+
+
+## October20 — Explicit operational/semantic separation and ask-and-continue
+
+The user replaced quiet idling on consequential blockers with concrete decision
+prompts followed by useful independent work. Do not repeat unanswered questions or
+failed experiments. The user approved O1's assessment-only qualification criterion:
+complete schema-valid supplied-ID-bound rejected annotations can receive separate
+verification and count as operational judgments; unchanged execution guards still
+reject unsupported operations. Four O1 calls completed, all12cumulative qualification
+slots consumed;0study. Semantic/model agreement is not correctness.
+
+The original frozen source protocol permits missing older ancestry for bounded
+local pairs. Implemented current index/group/receipt/adjacency/source-policy proof;
+one actual saved development pair passed without extra source exposure or collection.
+This does not promote global benchmark counts or create execution permission.
+
+A measured larger verification payload exceeds current character limits. The user approved
+P1 offline lossless preparation only; further inference needs a concrete decision. No truncation, silent limit change, extra inference, installation
+or budget reset is authorized by preparation; current execution status is canonical
+worklog/state. No original research criterion or failed protocol was erased.

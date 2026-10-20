@@ -28,16 +28,27 @@ private checkpoint d20da7e96f32710a626a9bd0b25091c389bbfba4, tree
 24hour plan/20hour feature cutoff unchanged. Local run observed9180prompt/299generated
 tokens,219.49gateway seconds; hardware8GiB, observed55GiBfree disk. No extra resources.
 
-Pair-certificate implementation is verified: source_views/pair.py,12new deterministic
-boundary tests;29focused/4.42s,1089full/36.89s, Ruff/Mypy98files pass. Actual selected-view
-certificate is still PENDING. No eligibility assumed from tests.
-Next authorized work: checkpoint, then one real source-bound certificate assessment per
-WZDX_PAIR_ELIGIBILITY_GAP_2026-10-20.md; then concrete frozen study proposal/decision.
-Six same-event metadata observations have2feature contents; both views VALID_SYNTAX.
-Missing older ancestry alone is not a frozen-protocol exclusion. No eligibility or
-quota granted yet; current original-policy adjacency/group/custody binding is missing
-software. No protected parent reopening, reserved exposure or new collection.
-Raise consequential evidence/scope decisions promptly, then continue useful work.
+Bounded real development pair now CERTIFIED (one actual assessment94.45s):
+6capture/receipt witnesses collapse to2distinct available feature versions; exact
+current index/group, closed-cohort pins, source policy/schema and scope checks pass.
+Evidence outputs/wzdx_pair_certificate_v1/certificate.json. No parent reads, registry
+writes, collection/model calls or quota credit. Older ancestry UNKNOWN; no semantic
+accuracy or live-worker/execute authority. New proof leaves packet-v1/old counts intact.
+Code checkpointf5d3d77ff90170697be05dc3d2415b5e2505d08f verified remotely;
+1089full/36.89s,29focused/4.42s,Ruff/Mypy98files pass. No redundant tests for data save.
+
+Approved decision P1: WEEK_ONE_STUDY_INPUT_DECISION_2026-10-20.md. Real annotation18319
+characters fits character cap; three-operation verification28842 (22935even without
+redundant extraction) does not fit20000. Context4096token fit UNMEASURED; no tokenizer
+package available. Recommended45–75minute offline lossless object-table preparation
+with exact inverse/negative tests, ZERO inference or installs/allocation changes.
+Alternatives: concrete larger-runtime resource proposal or partial delivery with
+unmet gates retained. Direct user approved “Prepare lossless study inputs (recommended)”.
+Next: save pair evidence, implement/test/measure the offline lossless input codec,
+then present a concrete pinned inference/study decision if needed. Zero calls/install
+authority; do not transfer O1 success automatically to a new encoding.
+Current12qualification/0study,92study ceiling; no more O1 runs or study dispatch.
+Historical active total UNKNOWN; fixed deadline/24hour plan/20hour cutoff unchanged.
 
 ## Week-one evidence baseline before O1 (historical limits below)
 
