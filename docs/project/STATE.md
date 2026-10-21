@@ -22,8 +22,10 @@ in Pipeline, with checked reproduction instructions and actual app evidence in
 outputs/q2_failure_inspection_v1. Final checks19focused/1141fullpytest, Ruff and strict
 Mypy103files pass. Metadata0.051s/app1.676s; ledger and registry hashes unchanged.
 It reports empty response, NOT DISPATCHED verification/control and external abort,
-with no source custody scan, model call or application. Next: verify private checkpoint,
-then only new actionable defects/decisions or the fixed day-seven outcome report.
+with no source custody scan, model call or application. Code/evidence checkpoint
+63c3fdebe873c3dfa7a6d295fc9bf0cfbc23e141 is remotely verified with matching tree
+daa131e7989d84125b134465c39e7aa440a25793. Next: only new actionable defects/decisions
+or the fixed day-seven outcome report.
 Do not repeat stopped experiments or unchanged evidence checks for status.
 Full W1–W7/model/study gates remain open. Fixed deadline2026-10-25T05:30:32Z,
 24hour plan and20hour feature cutoff remain; historical active time is UNKNOWN.
