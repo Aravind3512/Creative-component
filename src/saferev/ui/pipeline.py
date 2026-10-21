@@ -15,6 +15,7 @@ from saferev.research_contract import Method
 from saferev.research_demo import AuthoredGateway, fixture_packet, make_permit
 from saferev.research_model import LocalOllama, ModelConfig
 from saferev.research_store import ResearchStore
+from saferev.ui.qualification_history import render_qualification_history
 
 ROOT = Path(__file__).resolve().parents[3]
 
@@ -52,6 +53,7 @@ def render_pipeline() -> None:
         "Isolated local research catalog · software demonstration and benchmark readiness "
         "are tracked separately. Reserved benchmark sources are not loaded here."
     )
+    render_qualification_history()
     engine = st.radio("Pipeline engine", ["Authored walkthrough", "Local Ollama"], horizontal=True)
     fixture = engine == "Authored walkthrough"
     directory = research_directory()

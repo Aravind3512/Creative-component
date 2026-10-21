@@ -1,4 +1,4 @@
-# Reproduce the local source and simulation inspector
+# Reproduce local source, simulation and actual failure inspection
 
 Run from the repository root. This guide covers software inspection and recovery,
 not a qualified model workflow or the bounded study. Current execution status and
@@ -129,6 +129,58 @@ certificate does not add model/execution authority or global benchmark quota cre
 The original packet-v1 transport flags remain unchanged. Current admission must
 renew bindings; reading a saved proof is not current-custody validation.
 
-No full study has run. P1 records the measured verification-input size blocker and
-its pending strategy decision; do not raise limits, truncate inputs or install a
-model/tokenizer to bypass it. Preserve all prior protocols, failed outputs and counts.
+No full study has run. P1 completed lossless preparation, then measured a4096token
+context failure. The approved Q2 context8192 probe fit its full6085token prompt but
+timed out180seconds with zero response bytes. Q2 is terminal FAILED_STOPPED; actual
+counters13qualification/0study, approved Q2 caps16/88/104. User chose continued
+software work with compute unavailable. No new inference or pending resource
+question exists. Preserve all prior protocols, failed outputs and counts.
+
+## Actual Q2 failure in Pipeline — October21
+
+Start the existing app with `.venv/bin/streamlit run app.py`. Open **Pipeline →
+Actual model qualification · Q2 failure → Inspect retained Q2 failure**. This works
+before any ordinary pipeline catalog exists. Do not queue a job or select Run next
+job for this inspection. No model server or registry restoration/use is needed for
+this metadata-only panel.
+
+Expected: actual annotation timed out, raw response0bytes, separate LLM verification
+and control case NOT DISPATCHED, backend ended by owned shutdown, no validated
+annotation or application. The record shows full input tokens, configured output
+cap, latency, cumulative reservations and frozen Q2 caps. It distinguishes backend
+abort resolution from a completed response. Source admission, model operation,
+study and original research readiness remain separate.
+
+The loader validates pinned historical manifest/failure/abort bytes against the
+read-only ledger in one transaction. It checks experiment ownership, empty raw
+chunks, prompt/proof bindings, terminal stage order and recorded before/after
+hashes. A mismatch withholds the result. It returns metadata only, never source
+fields, prompts or stored arbitrary error text. It does not renew current custody,
+read raw parents, instantiate a writable ledger or call a worker/model. Future
+experiments need their own inspection contract; do not edit frozen Q2 evidence to
+make this panel pass. Retained hash equality is evidence about the recorded
+assessment, not an independent audit of arbitrary current catalogs.
+
+Equivalent checked metadata command from the repository root:
+
+```sh
+.venv/bin/python - <<'PY'
+from pathlib import Path
+from saferev.model_runtime.failure_inspection import load_q2_failure
+print(load_q2_failure(
+    Path("outputs/week_one_qualification_v1/research.sqlite"),
+    Path("outputs/week_one_context_q2"),
+))
+PY
+```
+
+UI and recovery regression command:
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 .venv/bin/pytest -q -p no:cacheprovider tests/test_q2_failure_inspection.py tests/test_pipeline_ui.py
+```
+
+Actual app/hash preservation and required check results are retained in
+`outputs/q2_failure_inspection_v1/`. The existing terminal Q2 resume proof is in
+`outputs/week_one_context_q2/actual_terminal_resume.json`; inspection does not rerun
+that experiment. New inference still needs a separately approved finite protocol.

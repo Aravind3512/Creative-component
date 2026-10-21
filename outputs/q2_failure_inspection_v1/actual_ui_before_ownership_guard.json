@@ -1,0 +1,40 @@
+{
+  "version": "q2-read-only-failure-ui-v1",
+  "actual_app_inspection": true,
+  "inference_calls": 0,
+  "source_admission_renewals": 0,
+  "execution_authorized": false,
+  "metadata_seconds": 0.04883574999985285,
+  "app_initialization_and_inspection_seconds": 1.3049032910203096,
+  "before_sha256": {
+    "outputs/week_one_qualification_v1/research.sqlite": "99f1b24ad7852b24fc4cdd9d6ddde4a7daab1a13d73cbc54bbfb239f9545319e",
+    "data/collection_registry_v1/events.jsonl": "e1a6178daa33c0c7ee5ec95607983f7b82f509300fc5378cd7a0acddc425eaa4"
+  },
+  "after_sha256": {
+    "outputs/week_one_qualification_v1/research.sqlite": "99f1b24ad7852b24fc4cdd9d6ddde4a7daab1a13d73cbc54bbfb239f9545319e",
+    "data/collection_registry_v1/events.jsonl": "e1a6178daa33c0c7ee5ec95607983f7b82f509300fc5378cd7a0acddc425eaa4"
+  },
+  "displayed_metadata": {
+    "manifest_sha256": "749a6945da5c78c478e13fae650f844213c191f052f6484d6293a868e2480e09",
+    "experiment_sha256": "e10c6e596d3be70b6b45e5bb6121831b1e912b8412926872bf14159df0bd71d9",
+    "attempt_id": "991c4e9a-4080-4a72-ad1d-483cc4b75c38",
+    "qualification_attempts": 13,
+    "study_attempts": 0,
+    "context_tokens": 8192,
+    "output_cap": 512,
+    "prompt_tokens": 6085,
+    "timeout_seconds": 180,
+    "elapsed_seconds": 180.39566454199667,
+    "raw_response_bytes": 0,
+    "raw_response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "started_at": "2026-10-20T18:26:05.719663+00:00",
+    "finished_at": "2026-10-20T18:29:06.132670+00:00",
+    "catalog_sha256": "02fe8525165cd5e0b2e385b580786790a574327fc7d03a3bf1f1aa172eec69e1",
+    "backend_receipt_sha256": "187802a6a962ab0ec3fb6366f9f69c413f0767647ee3f3e9df46a8f7878baf2d"
+  },
+  "limitations": [
+    "Historical failure metadata only",
+    "No new actual annotation or verification",
+    "No study dispatch or semantic accuracy claim"
+  ]
+}

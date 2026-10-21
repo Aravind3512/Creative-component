@@ -6564,3 +6564,83 @@ outputs/week_one_context_q2/temporary_server_v2.log and
 outputs/week_one_context_q2/token_preflight/c13b11c9b7ed6ca4497b21ce8025cd4d3bd5c89c9f9cc26fe1ee59f278b39d9c/prompt.txt.
 No maintained source/document exceptions. State now puts the terminal Q2 result,
 latest counters and software-only user direction ahead of historical progression.
+
+### October21 — Actual Q2 failure inspection and reproduction milestone
+
+Goal: expose the actual failed real-input attempt in the existing Pipeline, without
+inference, source replay or mistaking backend shutdown for a completed annotation.
+Private failure checkpoint f77de0ab1232b0a50d9115380a530ae48476bb43 was verified at
+origin/main with matching tree8a6f8359fc1bb56de217b1e1fc71a4e8f9d24a4d before work.
+
+Changed src/saferev/model_runtime/failure_inspection.py: bounded metadata-only loader
+checks fixed historical manifest/result/abort pins, exact prompt/token proof,
+experiment/stage ownership, empty raw response and recorded unchanged prior state.
+SQLite mode=ro/query_only and one transaction; no writable ledger, custody renewal,
+raw-parent read, model/HTTP/worker or new admission authority. Changed
+src/saferev/ui/qualification_history.py and existing ui/pipeline.py: lazy inspection
+before the ordinary empty-catalog return, explicit actual timeout, NOT DISPATCHED
+verification/control, backend abort and13qualification/0study reservations. No retry,
+queue or application control added. Failed reload clears output and hides untrusted
+error text. Tests/test_q2_failure_inspection.py covers copied-record tampering,
+forged prompt/proof, extra experiment-owned attempts, missing ledger, zero writes,
+no dispatch and actual app behavior. Existing pipeline worker smoke remains passing.
+
+Review found three concrete weaknesses, fixed within this increment: receipt file
+bytes and canonical SQLite JSON had different encodings (bind exact pinned external
+bytes plus equal decoded receipt, without rewriting either); a matching forged prompt
+proof could otherwise hide changed input (compare complete frozen framing); and an
+extra experiment-owned attempt under another case hash could otherwise escape a
+case-only query (also query experiment ownership). Test setup initially referenced
+an incorrect certificate function name; corrected to actual certify_development_pair.
+Initial focused17pass/1setupfailure, Ruff two long test lines and Mypy one invariant
+dict annotation failure were corrected. No frozen protocol or evidence bytes changed.
+
+Final verification:19focused/5.45seconds,1141fullpytest/36.42seconds, Ruff no-cache,
+strictMypy103source files pass. Maintained diff check passes. Prior1140pass suite
+before ownership hardening is separately retained, not substituted for final checks.
+Actual installed app metadata load0.05117seconds; app initialization plus inspection
+1.67562seconds. Qualification SQLite SHA99f1b24ad7852b24fc4cdd9d6ddde4a7daab1a13d73cbc54bbfb239f9545319e
+and registry SHAe1a6178daa33c0c7ee5ec95607983f7b82f509300fc5378cd7a0acddc425eaa4
+are identical before/after. Zero model calls, source admission renewals and catalog
+applications. Evidence outputs/q2_failure_inspection_v1/, with implementation pins,
+actual app receipt and required test outputs. This is software evidence on the current
+macOS/Python environment, not model qualification or independent semantic accuracy.
+Graph coverage previously omitted newer domain/context modules; direct source checks
+were used. Existing feature-owned paths/public entry points remain intact. Ownership,
+architecture, folder index and LOCAL_INSPECTION_REPRODUCTION guide are updated.
+
+Current acceptance audit (not a replacement tracker):
+
+| Requirement | Evidence and remaining gate |
+| --- | --- |
+| W1 source relationships | Authored four-family policy/chain inspection retained; no semantic inference from links. |
+| W2 bounded claims | Four-predicate WZDx mapping retained; dates changed, impact preserved, absent status deferred. |
+| W3 real admission | One bounded real pair certificate and exact Q2 admission retained; no global quota promotion or ordinary live-worker waiver. |
+| W4 model stages | O1 completed authored annotation/separate verification operationally; actual real Q2 annotation timed out, real verification absent. |
+| W5 full local result | Source/simulation history and actual Q2 failure inspectable; actual real model-to-guarded-replay release path remains incomplete. |
+| W6 bounded study | No study freeze/dispatch/results; qualification/compute dependency unresolved. |
+| W7 recovery/handoff | Actual terminal cache resume preserved failure without writes/calls; failure UI/prose reproduction checked. Full end-to-end release reproduction still needs missing real/model/study gates. |
+
+Software increment complete; full week-one release remains incomplete. Actual counts
+13qualification/0study, approved caps16/88/104. Q2 stays FAILED_STOPPED, unused slots
+are not dispatch authority. No new resource question: user selected software with
+compute unavailable. Fixed deadline2026-10-25T05:30:32Z,24hour plan/20hour feature
+cutoff unchanged; historical cumulative active time UNKNOWN. This recovery/increment
+was observed from heartbeat23:13:39Z to this checkpoint around23:24Z; this wall interval
+is not a reconstructed cumulative active-time figure or permission to reset budgets.
+
+Next immediate action: complete private checkpoint and verify remote SHA/tree, then
+preserve this checked reproduction handoff. On subsequent wakes inspect only new
+user decisions, concrete failures or release/handoff defects. Do not rerun unchanged
+custody scans, token counts, stopped experiments or passing suites for status. Without
+an actionable change, keep the existing continuation quiet until the day-seven outcome
+report window. Any later compute opportunity requires a separate finite approved
+protocol; do not ask the answered resource question again without new facts. Publish
+an honest partial report at the deadline if missing gates persist; no acceptance waiver
+or overall project closure has occurred.
+
+The existing five-hour heartbeat was updated in place to this completed increment
+and next actionable/deadline workflow. Exact saved prompt matches STEP2_WORK_PROMPT;
+ACTIVE cadence, destination and absent notification preference are unchanged. Receipt
+outputs/q2_failure_inspection_v1/automation.json. Registry snapshot before checkpoint
+matches unchanged exact bytes; no new archives or sidecars were needed.

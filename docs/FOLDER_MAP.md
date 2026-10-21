@@ -201,3 +201,5 @@ design: docs/REVISION_CHAIN_DESIGN.md. Real-source adapters/admission remain pen
 - [Offline lossless study input evidence](../outputs/study_input_p1/README.md)
 
 - [Unsent measured compute request](project/WEEK_ONE_COMPUTE_RESOURCE_REQUEST_2026-10-20.md)
+
+- [Actual Q2 failure UI and preservation evidence](../outputs/q2_failure_inspection_v1/README.md)

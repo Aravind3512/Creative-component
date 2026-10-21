@@ -898,3 +898,20 @@ read, HTTP or registry append, then freezes exact case/configuration/approval pi
 backs up old ledger bytes before amendment. Tokenizer uses existing local binary/GGUF,
 warmup/generation disabled, closes its temporary owned loopback process, and retains
 exact counts. This software is not actual Q2 qualification until the approved calls pass.
+
+## Read-only actual Q2 failure inspection — October21
+
+Pipeline presentation calls ui.qualification_history on demand, before the ordinary
+job-ledger early return. model_runtime.failure_inspection owns bound historical
+metadata processing: pinned external Q2 manifest/result/abort receipts plus SQLite
+mode=ro, query_only, single consistent transaction. It checks stage/experiment
+ownership, exact saved prompt/proof and empty raw metadata; it does not construct a
+ContextLedger/ResearchStore, renew source pins, call HTTP or create a job. Output is
+a small metadata dataclass, with no source fields/prompt/model reasoning. Stale or
+altered evidence fails closed; UI clears output and suppresses arbitrary error text.
+The frozen server_complete flag is interpreted through its external abort receipt,
+not as annotation success. No queue/retry/apply control is added. Frozen Q2 caps are
+historical, not authority to dispatch; source/model/study readiness stays separate.
+Checks and actual app/hash-preservation evidence: outputs/q2_failure_inspection_v1/.
+Reproduction: docs/maintenance/LOCAL_INSPECTION_REPRODUCTION.md. New experiment
+formats require their own inspector; existing public imports and workers are intact.
