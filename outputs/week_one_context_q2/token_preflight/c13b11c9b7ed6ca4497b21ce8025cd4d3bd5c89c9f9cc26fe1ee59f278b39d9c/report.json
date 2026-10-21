@@ -1,0 +1,42 @@
+{
+  "command": [
+    "/Applications/Ollama.app/Contents/Resources/llama-server",
+    "--model",
+    "/Users/aravindadari/.ollama/models/blobs/sha256-3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18081",
+    "--ctx-size",
+    "512",
+    "--parallel",
+    "1",
+    "--threads",
+    "1",
+    "--gpu-layers",
+    "0",
+    "--predict",
+    "0",
+    "--no-warmup",
+    "--no-webui",
+    "--no-slots"
+  ],
+  "model_calls": 0,
+  "requests": [
+    "GET /health",
+    "GET /health",
+    "GET /health",
+    "GET /health",
+    "GET /health",
+    "GET /health",
+    "GET /health",
+    "GET /health",
+    "GET /health",
+    "GET /health",
+    "POST /tokenize"
+  ],
+  "status": "TOKENIZED_NO_INFERENCE",
+  "elapsed_seconds": 18.39897908299463,
+  "server_exit_code": 0,
+  "owned_process_stopped": true
+}

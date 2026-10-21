@@ -6,6 +6,24 @@ Existing checkout/main: `/Users/aravindadari/Documents/Codex/2026-09-20/i-a`.
 Verified checkout HEAD at October 16 startup: `b8d967588a24315092cc685a40201286a0d8f2e0`.
 The worklog is the single live tracker; this file is the compact recovery summary.
 
+## Current recovery summary — October21, 2026 UTC
+
+Q2 is terminal FAILED_STOPPED. The real annotation fit8192context (6085input tokens
+plus512output) but timed out after180.40gateway seconds with zero response bytes.
+Verification and control case were not dispatched. External abort ended backend
+activity; it did not produce a completed annotation. Actual cumulative counts are
+13qualification/0study; latest approved caps16/88/104. No stopped capacity may be
+reused. O1 remains PASSED_OPERATIONAL_ONLY, with a documented wrong unchanged-content
+proposal and supporting model verification; it is not semantic accuracy evidence.
+
+User direction: "Continue software; compute unavailable for now". No pending compute
+question or new inference authority. Next: read-only Q2 failure metadata in the
+existing Pipeline UI, then bounded reproduction/recovery checks. No source custody
+scan, model call, catalog application or frontend redesign is needed for this task.
+Full W1–W7/model/study gates remain open. Fixed deadline2026-10-25T05:30:32Z,
+24hour plan and20hour feature cutoff remain; historical active time is UNKNOWN.
+Earlier progression and allocations below are historical, superseded by this summary.
+
 ## Active decision policy — October20 (supersedes quiet-idle instructions)
 
 Direct user request: raise concrete consequential blocker decisions promptly, then
@@ -530,3 +548,30 @@ formatted draft builders remain with those unstaged bundles; their exact before/
 bytes are saved as .py.txt evidence in the checkpoint. Next: map frozen/pinned boundaries
 and decide the smallest remaining R1 groups; preserve source-hash bindings rather than
 bulk-moving. R2 then prioritizes source revision chains and previous/next assessment.
+
+
+Q2 TERMINAL FAILED_STOPPED: full input6085tokens+512output6597≤8192 fits, but
+real annotation timed out180.40gateway/180.65case seconds with0response bytes.
+Only1new call; verification/control case2 NOT DISPATCHED. Actual13qualification/
+0study; caps16/88/104 remain, unused Q2 capacity cannot be reused. Owned server/
+backend/tokenizer all stopped/ports closed; external abort receipt in
+backend_shutdown.json and week_context_resolution resolves only row13 backend flag,
+without changing its timeout/raw/result or implying annotation completion. Old12
+rows untouched. No model accuracy/release/study claim; catalog unchanged. Next
+prepare measured resource decision and checkpoint failure; no more Q2 inference.
+
+
+Pending resource clarification raised once: WEEK_ONE_COMPUTE_RESOURCE_REQUEST_2026-10-20.md
+is an UNSENT measured draft. User asked to identify faster existing compute/access/
+availability/cost, continue software without compute, or choose partial local release.
+No new inference/provisioning/install/send authority. Continue independent recovery/
+inspection/handoff; don't repeat unchanged model attempts, source scans or this question.
+
+
+LATEST USER CHOICE: “Continue software; compute unavailable for now”. No resource
+decision pending; do not re-ask without changed facts. Inference stays paused; Q2 is
+FAILED_STOPPED and unused slots cannot run. Full model/study gates unchanged; no
+partial-release waiver. Terminal cached actual failure resume proved0newcalls/registry
+writes/byte-identical SQLite in0.2338s; old tables/12row prefix preserved. Next bounded
+software work: read-only actual qualification/failure history in existing Pipeline UI,
+then recovery/reproduction acceptance. Save Q2 failure/resource/recovery first.

@@ -6497,3 +6497,70 @@ Next checkpoint adapter and raw startup failure, then use launch_json.py --case1
 cloud-disabled owned temporary server for the already approved Q2 experiment. Stop
 first actual case failure; case2 only if case1 passes. No study/application authority,
 original quotas/budgets/deadline unchanged; actual12qualification/0study.
+
+
+Q2 live case1 began through the pinned JSON adapter after checkpoint2482234b82b1f8d1c7d21d3b02e0455f5ac066b6
+(remote verified, treec0c5b1efb3b933786786a0864af6c44ea19c3a0d). Cloud-disabled owned
+server active. Initial exact full framed annotation6085tokens +512output =6597≤8192;
+native tokenizer process completed before inference. Reservation13 (annotation) is
+currently in flight;12old rows remain. This is positive input fit only, not model
+qualification or semantic result. No concurrent software checks or study dispatch.
+
+
+### October20 — Q2 real input fits; actual annotation timed out and experiment stopped
+
+Q2case1 exact full annotation6085tokens+512output6597≤8192; token-only preflight21.04s
+before job timer. One actual annotation reservation13 dispatched, installed digest/
+8192context verified. It timed out180.40gateway seconds/180.65case seconds with0raw
+response bytes, no valid annotation. Q2 FAILED_STOPPED as approved. Verification and
+case2 NOT DISPATCHED; unused capacity is NOT permission to continue or retry.
+Backend logs show complete6085input consumption,5632tokens processed by86.08s and
+366generated tokens near5.44tokens/s before timeout. These are diagnostic progress,
+not retained annotation content, complete token accounting or a semantic finding.
+
+Owned Ollama session87603 stopped bySIGINT/exit0; native backend57650, Ollama11434
+and tokenizer18081 ports closed; escalated pgrep found no remaining owned server/
+runner. backend_shutdown.json and append-only week_context_resolution bind external
+shutdown proof. Only new failed row13 server_complete flag resolves ended activity;
+its timeout/result/raw remain unchanged and no successful response is implied. All
+old12rows remain unchanged. Cumulative13qualification/0study, approved16/88/104.
+No application/catalog change or new source collection; no more inference authorized
+by this stopped Q2 protocol. Preserve exact source/input/configuration/failure history.
+
+Next save old-table preservation/resource evidence and raise a concrete resource/time
+decision without repeatedly proposing retries. Continue useful independent inspection/
+reproduction work after that decision is raised. No study dispatch, deadline reset or
+false full-week release claim; full real two-stage/model study gates remain unmet.
+
+
+Resource decision raised once asynchronously using the concrete unsent
+WEEK_ONE_COMPUTE_RESOURCE_REQUEST_2026-10-20.md. Asked whether faster existing compute
+is available (GPU/RAM/access/availability/cost constraints), software should continue
+without compute, or partial local release is preferred. No provisioning, installation,
+external request sending, inference or new protocol is authorized by describing
+resources. Do not repeat this pending question without new evidence/deadline impact.
+Independent immediate work: verify retained failure/restart inspection and reproduction
+commands without model/server or unchanged custody scans, then checkpoint/handoff.
+
+
+Direct user answered “Continue software; compute unavailable for now”. Continue
+authorized local software, no additional inference/resource provisioning or request
+sending. Do not treat this as a partial-release acceptance waiver. Actual retained
+terminal-resume check completed0.2338seconds with counter/HTTP/model/registry writes
+forbidden: exact cached failure returned,13attempts/1Q2case, SQLite bytes identical
+(SHA99f1b24ad7852b24fc4cdd9d6ddde4a7daab1a13d73cbc54bbfb239f9545319e). Old
+tables/first12attempt rows all equal their pre-Q2 backup; abort resolution changed only
+new failed row13 backend-activity flag, not failure/raw/result. Evidence actual_terminal_resume.json
+and old_table_preservation.json. No unchanged code tests repeated for these data checks.
+Next software increment: read-only actual Q2 qualification/failure inspection in the
+existing Pipeline UI, with explicit model/study readiness separation; no source replay
+scan/model call, no new tracker/service or frontend redesign. First checkpoint Q2
+failure/resource draft/recovery proof.
+
+October21 checkpoint recovery: retained raw server log has trailing whitespace and
+the exact token-preflight prompt ends with the required blank nonthinking suffix.
+Preserve both bytes. Maintained staged diff checking excludes only
+outputs/week_one_context_q2/temporary_server_v2.log and
+outputs/week_one_context_q2/token_preflight/c13b11c9b7ed6ca4497b21ce8025cd4d3bd5c89c9f9cc26fe1ee59f278b39d9c/prompt.txt.
+No maintained source/document exceptions. State now puts the terminal Q2 result,
+latest counters and software-only user direction ahead of historical progression.

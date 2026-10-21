@@ -199,3 +199,5 @@ design: docs/REVISION_CHAIN_DESIGN.md. Real-source adapters/admission remain pen
 
 - [Approved context experiment Q2](project/WEEK_ONE_CONTEXT_QUALIFICATION_PROPOSAL_2026-10-20.md)
 - [Offline lossless study input evidence](../outputs/study_input_p1/README.md)
+
+- [Unsent measured compute request](project/WEEK_ONE_COMPUTE_RESOURCE_REQUEST_2026-10-20.md)

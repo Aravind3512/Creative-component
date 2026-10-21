@@ -1,0 +1,28 @@
+{
+  "status": "FAILED_STOPPED",
+  "case1": "REAL_ANNOTATION_READ_TIMEOUT",
+  "case1_annotation_preflight_tokens": 6085,
+  "reserved_output_tokens": 512,
+  "fits8192": true,
+  "case1_job_seconds": 180.65039529200294,
+  "annotation_response_bytes": 0,
+  "annotation_validated": false,
+  "verification": "NOT_DISPATCHED",
+  "case2": "NOT_DISPATCHED",
+  "new_inference_attempts": 1,
+  "cumulative_reservations": {
+    "qualification": 13,
+    "study": 0
+  },
+  "approved_caps": {
+    "qualification": 16,
+    "study": 88,
+    "total": 104
+  },
+  "backend_work_resolved_by_abort": true,
+  "backend_annotation_response_completed": false,
+  "execution_authorized": false,
+  "catalog_unchanged": true,
+  "model_semantic_accuracy": "NOT_MEASURED",
+  "next": "No more Q2 calls. Measured resource/time decision and independent software/reproduction work."
+}

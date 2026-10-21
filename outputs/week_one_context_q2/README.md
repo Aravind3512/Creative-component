@@ -54,3 +54,17 @@ loads identical plan bytes in JSON mode, matching the ledger's existing loader.
 35focused/4.03s,1124full/35.58s,Ruff/Mypy101pass; actual adapter round-trip regression.
 The first owned server is stopped; subsequent server sets OLLAMA_NO_CLOUD=1.
 This is a launch fix only, not an experiment amendment or extra inference authority.
+
+## Actual experiment: FAILED_STOPPED
+
+Case1 full prompt6085tokens+512output6597≤8192. Annotation timed out180.40gateway/
+180.65case seconds,0raw response bytes. No valid annotation; verification/control
+case2 NOT DISPATCHED.13cumulative qualification/0study, caps16/88/104; no unused
+slot reuse. Owned processes stopped/ports closed. External abort resolution receipt
+resolves ended backend activity only; timeout/result/raw remain unchanged and no
+successful response is implied. All old tables/first12attempt rows are preserved.
+
+Actual failed-case cached resume in0.2338seconds returned the identical failure,
+0model/tokenizer/registry calls/writes and byte-identical SQLite. See summary.json,
+backend_shutdown.json, old_table_preservation.json and actual_terminal_resume.json.
+User chose continued software with compute unavailable; no further inference.
