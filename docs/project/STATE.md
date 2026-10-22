@@ -47,8 +47,10 @@ Historical Q2 test corrected to read actual cumulative phase counts from copied 
 without writes; prior full-suite failure and approval-service usage-limit rejection
 retained, final rerun approved/passed. No product research guard/ledger changed.
 Prompt synchronized; actual existing automation status PAUSED was preserved, along
-with5hour cadence/destination/notifications. No inferred reactivation. Git checkpoint
-verification follows docs/maintenance/GITHUB_SYNC.md; current receipt in bundle outputs.
+with5hour cadence/destination/notifications. No inferred reactivation. Private GitHub release checkpoint
+a1833fe07a77e44ac561abe81c0b3c9554134e52/treec04424f6ead8e958d257bee0b19cb2d0d236058c
+verified against ls-remote and fetched origin/main with clean checkout. CHECKPOINT.json
+records it; this prose-only receipt save follows the verified release commit.
 
 Next immediate action: user transfers the final code ZIP using their own interactive
 SSH, then runs init → offline selftest → actual doctor as the runbook specifies.

@@ -7091,3 +7091,13 @@ preparation. Lab allocation/model staging/finite new qualification, C2 HTTP401 c
 accounting, domain-worker bridge/real qualification and later study remain.88study cap
 cannot fit90planned calls; later concrete freeze/reforecast decision needed. Software
 bundle readiness is distinct from target/model/study/original research completion.
+
+
+October22 bundle persistence: release commit a1833fe07a77e44ac561abe81c0b3c9554134e52,
+treec04424f6ead8e958d257bee0b19cb2d0d236058c pushed to authorized private origin/main.
+Independent ls-remote SHA and fetched remote tree both equal local; checkout clean at
+verification. outputs/isu_inference_bundle_v1/CHECKPOINT.json retains receipt. This
+following save adds only that receipt and aligned shared state/worklog; code/export
+unchanged, no tests/model/source scans repeated. Registry snapshot repeated solely
+because policy requires exact bytes before every checkpoint. Next action remains
+user-run final ZIP transfer/init/selftest/doctor on ISU, not an automatic connection.
