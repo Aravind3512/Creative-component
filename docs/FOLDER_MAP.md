@@ -205,3 +205,9 @@ design: docs/REVISION_CHAIN_DESIGN.md. Real-source adapters/admission remain pen
 - [Actual Q2 failure UI and preservation evidence](../outputs/q2_failure_inspection_v1/README.md)
 
 - [Readable source change report and actual UI evidence](../outputs/readable_change_report_v1/README.md)
+
+
+- [Dated whole-workflow blocker audit](project/READINESS_BLOCKER_AUDIT_2026-10-22.md)
+- [Approved offline cloud preparation C1](project/OLLAMA_CLOUD_READINESS_DECISION_C1_2026-10-22.md)
+- [C1 mock-only software evidence](../outputs/ollama_cloud_c1_preparation_v1/README.md)
+- [Proposed authored-only cloud connection C2](project/OLLAMA_CLOUD_CONNECTIVITY_DECISION_C2_2026-10-22.md)

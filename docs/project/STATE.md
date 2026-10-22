@@ -6,6 +6,35 @@ Existing checkout/main: `/Users/aravindadari/Documents/Codex/2026-09-20/i-a`.
 Verified checkout HEAD at October 16 startup: `b8d967588a24315092cc685a40201286a0d8f2e0`.
 The worklog is the single live tracker; this file is the compact recovery summary.
 
+## Current checkpoint — October22 C1 offline cloud preparation complete
+
+User approved C1 offline preparation; implemented model_runtime/cloud_preparation.py
+and mocked contract/boundary tests. Focused55/full1178pass, Ruff pass, strict Mypy105
+files pass. Evidence outputs/ollama_cloud_c1_preparation_v1/. No UI change or actual
+model call/upload/download/charge/ledger write. Actual13qualification/0study and
+caps16/88/104 unchanged. C1 explicitly rejects live transports; local/Q2/worker/guard
+code remains unchanged. Existing user-owned Ollama server remains untouched.
+
+The dated READINESS_BLOCKER_AUDIT_2026-10-22.md maps B1–B8 across W1–W7/original gates.
+Workflow: certified previous/next selected views → bounded scoped comparison → readable
+report are implemented. Actual authored O1 two-stage operation exists, but actual real
+annotation/verification is not complete. Q2 is terminal failed; study0/unfrozen.
+Guarded replay remains conditional, and the real pair's unknown ancestry/applicability
+requires nonapplication. Model agreement is not independent accuracy.
+
+Next decision: C2 in OLLAMA_CLOUD_CONNECTIVITY_DECISION_C2_2026-10-22.md: implement a
+separate bounded dispatcher and at most2 authored-only signed-in cloud calls, unchanged
+caps, no extra charges/real-data delivery/study/application. Prepared input/config pins
+are retained. User explicitly approved C2 authored-only cloud test. Next implement/test its
+ledger/permit/recovery boundary before actual calls. Do not extend it to real sources, study or replay; stop on operational failure.
+
+After C2: separately approve actual real-data cloud delivery/domain-worker bridge and
+qualification, then freeze/run study, verify recovery/reproduction and report release.
+Original per-source coverage/reference gates still remain. Fixed deadlineOct25
+05:30:32Z and24hour/20hour limits unchanged; historical cumulative active time UNKNOWN.
+Current observed C1 unit started approximately05:31:10Z; checkpoint duration recorded
+in worklog, without reconstructing older usage. No full-project completion claim.
+
 ## Latest access check — October22, 2026
 
 User requested rechecking the Ollama access they provided. Read-only local API checks

@@ -1,0 +1,1 @@
+{"done":true,"done_reason":"stop","eval_count":20,"message":{"content":"{\"limitations\":\"No model or correctness evidence\",\"reason\":\"Authored mock only\",\"verdict\":\"UNCERTAIN\"}"},"model":"gemma4:31b-cloud","remote_host":"https://ollama.com","remote_model":"gemma4:31b","simulation":true}

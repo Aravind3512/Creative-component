@@ -1,0 +1,103 @@
+..FFF......................................                              [100%]
+=================================== FAILURES ===================================
+__ test_verification_rejects_leaked_reason_or_altered_candidate_facts[reason] __
+
+annotation = (ResearchPacket(version='research-packet-v1', material_kind='AUTHORED_FIXTURE', context=SourceContext(relation='UPDATE...n='DEFER', operations=[], preserve_ids=[], lifecycle='NONE', reference_indices=[], reason='ANNOTATOR_REASON_SENTINEL'))
+change = 'reason'
+
+    @pytest.mark.parametrize("change", ["reason", "host_verdict", "snapshot"])
+    def test_verification_rejects_leaked_reason_or_altered_candidate_facts(annotation, change):
+        packet, extraction, _, native = annotation
+        native = native.model_copy(update={"preserve_ids": [packet.prior_claims[0].claim_id]})
+>       payload = prepare_verification_input(packet, extraction, native)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_cloud_preparation.py:117: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+packet = ResearchPacket(version='research-packet-v1', material_kind='AUTHORED_FIXTURE', context=SourceContext(relation='UPDATE'...ote='CLOSED')])], prior_inventory_complete=True, inventory_reason=None, admission_receipt=None, development_proof=None)
+extraction = ExtractedCatalog(claims=[ScopedClaim(contract_version='scoped-claim-v1', claim_id='authored-NWS-access', entity='AUTHO..., quote='2026-10-17T00:00:00Z')])], complete=True, reason='Declared authored scalar/JSON fields; no NLP/default scope')
+annotation = NativeAssessment(decision='DEFER', operations=[], preserve_ids=['authored-NWS-access'], lifecycle='NONE', reference_indices=[], reason='ANNOTATOR_REASON_SENTINEL')
+
+    def prepare_verification_input(
+        packet: ResearchPacket, extraction: ExtractedCatalog, annotation: NativeAssessment
+    ) -> dict[str, object]:
+        """Reuse provider-neutral fact expansion; withhold annotation reasoning/host verdicts."""
+        packet = ResearchPacket.model_validate(packet)
+        extraction = validate_extraction(ExtractedCatalog.model_validate(extraction), packet)
+>       annotation = NativeAssessment.model_validate(annotation)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for NativeAssessment
+E         Value error, Only PRESERVE requires named no-change evidence [type=value_error, input_value=NativeAssessment(decision...OTATOR_REASON_SENTINEL'), input_type=NativeAssessment]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+src/saferev/model_runtime/cloud_preparation.py:58: ValidationError
+_ test_verification_rejects_leaked_reason_or_altered_candidate_facts[host_verdict] _
+
+annotation = (ResearchPacket(version='research-packet-v1', material_kind='AUTHORED_FIXTURE', context=SourceContext(relation='UPDATE...n='DEFER', operations=[], preserve_ids=[], lifecycle='NONE', reference_indices=[], reason='ANNOTATOR_REASON_SENTINEL'))
+change = 'host_verdict'
+
+    @pytest.mark.parametrize("change", ["reason", "host_verdict", "snapshot"])
+    def test_verification_rejects_leaked_reason_or_altered_candidate_facts(annotation, change):
+        packet, extraction, _, native = annotation
+        native = native.model_copy(update={"preserve_ids": [packet.prior_claims[0].claim_id]})
+>       payload = prepare_verification_input(packet, extraction, native)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_cloud_preparation.py:117: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+packet = ResearchPacket(version='research-packet-v1', material_kind='AUTHORED_FIXTURE', context=SourceContext(relation='UPDATE'...ote='CLOSED')])], prior_inventory_complete=True, inventory_reason=None, admission_receipt=None, development_proof=None)
+extraction = ExtractedCatalog(claims=[ScopedClaim(contract_version='scoped-claim-v1', claim_id='authored-NWS-access', entity='AUTHO..., quote='2026-10-17T00:00:00Z')])], complete=True, reason='Declared authored scalar/JSON fields; no NLP/default scope')
+annotation = NativeAssessment(decision='DEFER', operations=[], preserve_ids=['authored-NWS-access'], lifecycle='NONE', reference_indices=[], reason='ANNOTATOR_REASON_SENTINEL')
+
+    def prepare_verification_input(
+        packet: ResearchPacket, extraction: ExtractedCatalog, annotation: NativeAssessment
+    ) -> dict[str, object]:
+        """Reuse provider-neutral fact expansion; withhold annotation reasoning/host verdicts."""
+        packet = ResearchPacket.model_validate(packet)
+        extraction = validate_extraction(ExtractedCatalog.model_validate(extraction), packet)
+>       annotation = NativeAssessment.model_validate(annotation)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for NativeAssessment
+E         Value error, Only PRESERVE requires named no-change evidence [type=value_error, input_value=NativeAssessment(decision...OTATOR_REASON_SENTINEL'), input_type=NativeAssessment]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+src/saferev/model_runtime/cloud_preparation.py:58: ValidationError
+_ test_verification_rejects_leaked_reason_or_altered_candidate_facts[snapshot] _
+
+annotation = (ResearchPacket(version='research-packet-v1', material_kind='AUTHORED_FIXTURE', context=SourceContext(relation='UPDATE...n='DEFER', operations=[], preserve_ids=[], lifecycle='NONE', reference_indices=[], reason='ANNOTATOR_REASON_SENTINEL'))
+change = 'snapshot'
+
+    @pytest.mark.parametrize("change", ["reason", "host_verdict", "snapshot"])
+    def test_verification_rejects_leaked_reason_or_altered_candidate_facts(annotation, change):
+        packet, extraction, _, native = annotation
+        native = native.model_copy(update={"preserve_ids": [packet.prior_claims[0].claim_id]})
+>       payload = prepare_verification_input(packet, extraction, native)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_cloud_preparation.py:117: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+packet = ResearchPacket(version='research-packet-v1', material_kind='AUTHORED_FIXTURE', context=SourceContext(relation='UPDATE'...ote='CLOSED')])], prior_inventory_complete=True, inventory_reason=None, admission_receipt=None, development_proof=None)
+extraction = ExtractedCatalog(claims=[ScopedClaim(contract_version='scoped-claim-v1', claim_id='authored-NWS-access', entity='AUTHO..., quote='2026-10-17T00:00:00Z')])], complete=True, reason='Declared authored scalar/JSON fields; no NLP/default scope')
+annotation = NativeAssessment(decision='DEFER', operations=[], preserve_ids=['authored-NWS-access'], lifecycle='NONE', reference_indices=[], reason='ANNOTATOR_REASON_SENTINEL')
+
+    def prepare_verification_input(
+        packet: ResearchPacket, extraction: ExtractedCatalog, annotation: NativeAssessment
+    ) -> dict[str, object]:
+        """Reuse provider-neutral fact expansion; withhold annotation reasoning/host verdicts."""
+        packet = ResearchPacket.model_validate(packet)
+        extraction = validate_extraction(ExtractedCatalog.model_validate(extraction), packet)
+>       annotation = NativeAssessment.model_validate(annotation)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       pydantic_core._pydantic_core.ValidationError: 1 validation error for NativeAssessment
+E         Value error, Only PRESERVE requires named no-change evidence [type=value_error, input_value=NativeAssessment(decision...OTATOR_REASON_SENTINEL'), input_type=NativeAssessment]
+E           For further information visit https://errors.pydantic.dev/2.13/v/value_error
+
+src/saferev/model_runtime/cloud_preparation.py:58: ValidationError
+=========================== short test summary info ============================
+FAILED tests/test_cloud_preparation.py::test_verification_rejects_leaked_reason_or_altered_candidate_facts[reason]
+FAILED tests/test_cloud_preparation.py::test_verification_rejects_leaked_reason_or_altered_candidate_facts[host_verdict]
+FAILED tests/test_cloud_preparation.py::test_verification_rejects_leaked_reason_or_altered_candidate_facts[snapshot]
+3 failed, 40 passed in 3.16s

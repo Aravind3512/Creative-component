@@ -1,0 +1,54 @@
+{
+  "version": "ollama-cloud-c1-offline-preparation-v1",
+  "endpoint": "http://127.0.0.1:11434/api/chat",
+  "relay_model": "gemma4:31b-cloud",
+  "direct_inventory_model": "gemma4:31b",
+  "temperature": 0,
+  "requested_output_tokens": 512,
+  "timeout_seconds": 180,
+  "max_input_characters": 20000,
+  "max_request_bytes": 64000,
+  "max_response_bytes": 1000000,
+  "max_content_bytes": 16384,
+  "retries": 0,
+  "input_token_fit": "UNQUALIFIED_FOR_GEMMA",
+  "provider_option_enforcement": "UNVERIFIED",
+  "immutable_weights_pin": "NOT_AVAILABLE",
+  "live_dispatch_authorized": false,
+  "provider": "OFFLINE_CLOUD_PREPARATION_ONLY",
+  "simulation": true,
+  "interface": "compact-native-v2",
+  "actual_model_calls": 0,
+  "execution_authorized": false,
+  "schema_enforcement": "PROMPT_PLUS_STRICT_HOST_VALIDATION_NO_SERVER_GRAMMAR",
+  "codec": {
+    "version": "lossless-study-object-tables-p1",
+    "implementation_sha256": "2d2dcf8abd201f8301086ea61db51caa3f6355b68cf389978284f7f59f03b595",
+    "source_table_sha256": "41405a4e104031d1c8b673d9ae695a7a7d3108b5813dc84d379a7297eb145b6d",
+    "canonical_contract_sha256": "197093d7d40c69934eaae395ee4a59fe043cc7b9bfd8adef23896d02ac48a6cd",
+    "instructions": "Decode references before assessing evidence. Each one-key {$study_KIND:INDEX} object denotes tables[KIND][INDEX], recursively; KIND is claim, scope, time or citation. Each {$source:INDEX} denotes sources[INDEX]. Indices are zero-based integers. Strings, including source fields and quotations containing reference-like text, are opaque. The decoded payload contains every original field; tables do not add evidence. original_sha256 binds canonical decoded payload bytes. References grant no execution authority.",
+    "max_depth": 64,
+    "max_nodes": 100000,
+    "max_bytes": 1000000,
+    "max_table_entries": 1024,
+    "fallback_encoding": "source-identity-table-v1",
+    "model_dispatch_authorized": false,
+    "token_fit": "UNMEASURED"
+  },
+  "implementation_sha256": "c3b009afd429c3a213a87195d147c40fbeb4afe49443bf61b97ab134dce2f206",
+  "dependency_sha256": {
+    "bounded_http": "c582bbb9b76010f8eecacf884467b2078b764d6494600fe40ebdb1a8d9195cfb",
+    "research_model": "c04d1d7867b63bbc363f3677437753ab8b546f2276f40e99ff6cf5f6dca3c083",
+    "response_contract": "df97ad1b7c128bdb1149aec2ccfd899102cdc599b5d73d00ec53c3da01d9350f",
+    "verification_facts": "0af2f7d9c4a953daf51daa3e312463fffda2593daf4d832133e18a371171324f"
+  },
+  "schema_sha256": {
+    "annotation": "b998e2b71e03490c79c32f250ed780ed9b65aed41b062964564c3b1f0ebc5bc9",
+    "verification": "401b789c39cb8cb2e2abbc39cf696f741f9f6f92f55a97dc7a7b7433434303a1"
+  },
+  "libraries": {
+    "httpx": "0.28.1",
+    "pydantic": "2.13.5",
+    "jsonschema": "4.26.0"
+  }
+}

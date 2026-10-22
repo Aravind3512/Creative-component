@@ -6764,3 +6764,68 @@ concrete finite protocol before new inference. Do not repeat the old generic res
 question, reuse stopped Q2 capacity, inspect credentials or incur hosted charges.
 Documentation/metadata-only change: maintained diff and registry snapshot/checkpoint;
 no unchanged code tests rerun. Existing app feature/research gates otherwise unchanged.
+
+### October22 — Whole-workflow blocker audit and C1 preparation decision
+
+User requested checking remaining blockers so they can be solved one by one toward
+completion. Applied goal-evaluator to accepted W1–W7 and original requirements,
+without changing evaluated code. Snapshot at7868fdc is in
+READINESS_BLOCKER_AUDIT_2026-10-22.md; it is dated evidence, not a competing tracker.
+
+Confirmed provider/model pinning, cloud structured-output incompatibility per official
+Ollama docs, deterministic-only domain worker, nonauthored declared-extraction denial,
+missing actual real two-stage qualification/study, conditional replay ineligibility,
+new-runtime recovery/handoff requirements, original coverage/continuous-operation
+gates and unknown cumulative active time. Actual read-only ledger13qualification/
+0study,0unresolved backend flags,0study manifests; Q2 FAILED_STOPPED. No inference,
+model download, credential inspection, custody renewal or unchanged test rerun.
+Public cloud tags list gemma4:31b/descriptor221b330d11a8; this is not immutable weights
+or account access. OLLAMA_API_KEY binding absent in this process does not imply the
+signed-in relay lacks authentication. Local source graph is stale/missing for newer
+modules; direct source checks support the audit. Methods live in research_worker,
+not a separate research_methods.py module. Retained1152test pass remains historical.
+
+Raised concrete C1 offline-only card OLLAMA_CLOUD_READINESS_DECISION_C1_2026-10-22.md.
+User replied “Approve offline cloud preparation (recommended)”. Authorized now:
+prepare/test a separate Gemma cloud relay adapter with strict host validation using
+mock transport only; zero inference/uploads/downloads/charges/allocation changes.
+No change to old frozen protocols or actual13/0,caps16/88/104. Actual calls need a
+separate pinned finite proposal; four-call/two-case qualification would require an
+explicit allocation decision. Next switch from evaluation to how-to-code execution
+for approved C1, then required checks and a concrete next qualification decision.
+Budget/deadline unchanged; historical active total UNKNOWN. Track the next unit's
+observed duration prospectively, without reconstructing or resetting older usage.
+
+
+### October22 — C1 offline cloud preparation verified; C2 explicitly approved
+
+Implemented src/saferev/model_runtime/cloud_preparation.py and tests/test_cloud_preparation.py
+under model-integration ownership. C1 creates standard chat/P1 lossless requests,
+source-bound verifier facts without annotation reasoning, bounded raw-before-parse
+handling and strict local JSON/ID/model/stop validation. Exact MockTransport is mandatory;
+no live provider registration, worker change or inference. Configuration pins code,
+parser/HTTP/verifier/schema dependencies and library versions. Actual cloud auth,
+Gemma token fit, option enforcement and immutable remote weights remain unqualified.
+Updated architecture/ownership/folder map and existing exact continuation prompt.
+
+Verification:55focused tests pass2.50seconds; full1178pass35.85seconds; Ruff no-cache
+passes; strict Mypy105files passes; maintained diff check passes. No UI change; full
+suite includes existing UI coverage. Evidence outputs/ollama_cloud_c1_preparation_v1
+retains mock requests/raw, config/pins and all initial failures. Corrected inconsistent
+DEFER/preserve test fixture, bounded-prefix assertion, focused filename typo and explicit
+NativeReview import without relaxing production guards. Added dependency/schema pins
+on review and reran full checks. Before-dependency passing suite/config retained.
+Ledger SHA remains99f1b24ad7852b24fc4cdd9d6ddde4a7daab1a13d73cbc54bbfb239f9545319e;
+actual13qualification/0study, caps16/88/104 unchanged. Registry snapshot exact original
+189450082bytes/e1a6178d... retained. No model/account/daemon/source custody action.
+
+Prospective C1 unit approximately05:31:10Z–05:52Z (about21active minutes including checks,
+documents and decision preparation); older cumulative active time UNKNOWN, no budget
+reset or deadline extension. Private checkpoint follows this record. C2 versioned card
+OLLAMA_CLOUD_CONNECTIVITY_DECISION_C2_2026-10-22.md prepared with fixed authored input,
+route/config/bounds/stop/counters and no real source/cloud-charge authority. User
+explicitly answered “Approve C2 authored-only cloud test (recommended)”. Next implement
+and verify separate C2 bounded dispatcher/immutable manifest/nonapply permit/ledger/
+recovery; only then at most2 approved authored-only calls. No study/replay/allocation
+change, retries or terminal-Q2 reuse. Later actual real domain integration, separate
+real qualification, frozen study and recovery/release/original research gates remain.

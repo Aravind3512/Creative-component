@@ -930,3 +930,19 @@ withholds downloads and clears the verified session result. Existing JSON export
 read-only simulation history and Q2 failure inspection remain separate. No pinned
 source/domain/worker/protocol module was changed. Tests: test_change_report.py plus
 current domain-inspection and history AppTests. Evidence: readable_change_report_v1.
+
+
+## October22 — Offline cloud preparation boundary (C1)
+
+`model_runtime/cloud_preparation.py` is additive and mock-only. Its typed config fixes
+localhost Ollama relay/gemma4:31b-cloud, uses standard chat/P1 lossless source encoding
+and schema instructions rather than Qwen frames or cloud format grammar. It reuses
+source-bound reviewer facts without annotator reasoning, validates strict bounded JSON
+locally and retains raw bytes before parse/status failures. Its public configuration
+pins implementation/dependencies/schemas/libraries and declares token fit/options/
+immutable weights unqualified. OfflineCloudPreparation accepts only exact MockTransport;
+it is not registered as an actual provider and is rejected by existing domain workflow.
+No local config, worker admission, frozen experiments or replay guards are altered.
+Ownership: model integration; tests/test_cloud_preparation.py. Full required commands
+remain those above. C2 is a proposed separate actual dispatcher/permit/ledger/recovery
+increment, not present or authorized by C1. Evidence: outputs/ollama_cloud_c1_preparation_v1/.
