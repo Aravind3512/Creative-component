@@ -214,3 +214,5 @@ design: docs/REVISION_CHAIN_DESIGN.md. Real-source adapters/admission remain pen
 
 - [Actual C2 cloud authentication failure](../outputs/ollama_cloud_c2_connectivity_v1/README.md)
 - [Proposed sign-in recovery C3](project/OLLAMA_CLOUD_AUTH_DECISION_C3_2026-10-22.md)
+
+- [ISU Ollama staged setup and read-only resource checks](maintenance/ISU_OLLAMA_SETUP_2026-10-22.md)

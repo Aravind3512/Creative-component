@@ -6908,3 +6908,39 @@ protocol; otherwise no repeated401 or stopped-case dispatch. Final private check
 and remote SHA/tree verification follow; registry exact snapshot refreshed first.
 
 Receipt precision correction: terminal_resume.json measures1.782410667seconds (rounded1.78), not the earlier1.81 whole preservation helper duration. Database equality/0calls facts unchanged. C2 outcome checkpointadb6fe6 saved remotely; final maintained-doc/continuation correction follows without rerunning unchanged tests.
+
+
+### October22 — User-provided ISU compute option; staged setup guidance
+
+User supplied successful SSH/hardware output for research-linux1 and asked to start
+Ollama there with a subagent. Explicitly authorized one read-only advisory subagent;
+no remote work or source edits delegated. Reviewed official Ollama Linux/manual archive,
+configuration/GPU/current installer sources and OpenSSH forwarding; primary ISU page
+confirms shared research-linux purpose, one-server activity and campus/VPN requirement.
+It does not establish individual resource quotas or model/daemon policy. User replied
+“Not confirmed yet; show me what to check (recommended)” to allocation question.
+
+Saved docs/maintenance/ISU_OLLAMA_SETUP_2026-10-22.md and sanitized user-reported facts
+in outputs/isu_compute_readiness_2026-10-22/hardware_report.json. Do not treat nvidia-smi
+absence as no GPU,40logical CPUs as40physical cores/assigned resources,171GiB available
+as allocated memory or4.9Tfilesystem free as user quota. CPU-only old Xeon may be slower
+than Mac acceleration; local weights are needed to use ISU RAM. Cloud Gemma will not
+use ISU host RAM for cloud inference. No speed promise or model substitution.
+
+Guide supplies read-only checks and an unsent allocation/support message, then staged
+conditional user-space setup, bounded foreground localhost runtime, SSH forwarding
+Mac11436→ISU11435 distinct from Mac11434, metadata and separately pinned qualification.
+No system installer/sudo/systemd/permanent service, driver install, public bind, password
+capture, automatic model pull or inference. Proposed release0.35.0 exists officially;
+actual Linux compatibility/archive/digest/model staging remain to be confirmed after
+permitted paths/tooling are known. Existing C2/Q2/source/history/ledger untouched.
+
+Verification: five guide bash blocks passed bash -n (syntax only, no execution), hardware
+JSON parsed, maintained diff check. No code changed, so unchanged pytest/Ruff/Mypy/model
+experiments not rerun. Latest1192test evidence remains historical. No SSH login/install/
+download/remote process/account/model action performed by Codex.14qualification/0study,
+16/88/104 caps and original closure gates unchanged; deadline/active-budget not reset.
+Next user read-only output plus permitted CPU/RAM/window/storage/installation/forwarding
+limits, then exact confirmed setup commands and finite new qualification proposal.
+C3 stays unapproved; ISU assessment takes current priority, no repeated cloud401/sign-in
+question. Update existing continuation in place and private checkpoint this guidance.

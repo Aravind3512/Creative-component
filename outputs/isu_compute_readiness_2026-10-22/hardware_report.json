@@ -1,0 +1,36 @@
+{
+  "version": "isu-user-reported-hardware-v1",
+  "received_date_local": "2026-10-22",
+  "collection_timestamp": "UNKNOWN",
+  "verification": "USER_PASTED_OUTPUT_NOT_REMOTELY_VERIFIED",
+  "host": "research-linux1.ece.iastate.edu",
+  "os": "AlmaLinux 9.8",
+  "architecture": "x86_64",
+  "logical_cpus": 40,
+  "cpu_model": "Intel Xeon E5-2660 v3 @ 2.60GHz",
+  "ram_total_gib": 251,
+  "ram_available_gib_at_observation": 171,
+  "home_filesystem": "shared NFS",
+  "home_filesystem_free_reported": "4.9T",
+  "personal_storage_quota": "UNKNOWN",
+  "gpu_hardware": "UNKNOWN",
+  "nvidia_smi": "NOT_FOUND_IN_USER_OUTPUT",
+  "present_tools": [
+    "python3",
+    "gcc",
+    "git"
+  ],
+  "tmux": "NOT_FOUND_IN_USER_OUTPUT",
+  "ollama_runtime_models": "UNKNOWN",
+  "approved_cpu_ram_runtime_storage": "NOT_CONFIRMED_BY_USER",
+  "remote_actions_by_codex": [],
+  "inference_calls": 0,
+  "actual_qualification": 14,
+  "actual_study": 0,
+  "approved_caps": {
+    "qualification": 16,
+    "study": 88,
+    "total": 104
+  },
+  "guide": "docs/maintenance/ISU_OLLAMA_SETUP_2026-10-22.md"
+}

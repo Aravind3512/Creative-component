@@ -6,6 +6,36 @@ Existing checkout/main: `/Users/aravindadari/Documents/Codex/2026-09-20/i-a`.
 Verified checkout HEAD at October 16 startup: `b8d967588a24315092cc685a40201286a0d8f2e0`.
 The worklog is the single live tracker; this file is the compact recovery summary.
 
+## Current direction — October22 ISU compute setup guidance
+
+User now reports SSH access to research-linux1.ece.iastate.edu and requests an Ollama
+setup guide with a subagent. Bounded read-only subagent review completed; series mode
+and existing checkout remain. User confirms CPU/RAM/runtime/storage permission is
+NOT yet confirmed and asks what to check. User-pasted hardware: AlmaLinux9.8/x86_64,
+40logical CPUs/XeonE5-2660v3,251GiB RAM/171GiB available at observation, shared NFS
+home4.9Tfilesystem free, nvidia-smi/tmux unavailable. These are user observations,
+not verified remote resources or personal allocation. GPU hardware, quota, runtime/
+model installation and speed remain UNKNOWN; more RAM does not establish faster
+inference. Official ISU page confirms shared research-linux purpose, one-server use
+and campus/VPN requirement; no personal limits stated.
+
+Saved guide docs/maintenance/ISU_OLLAMA_SETUP_2026-10-22.md and sanitized hardware
+receipt outputs/isu_compute_readiness_2026-10-22/hardware_report.json. Five shell blocks
+syntax-checked only; no SSH, remote install, download, model call or service by Codex.
+Guide stages read-only hardware/tool/quota checks → confirm allocation/storage →
+approved user-space runtime/model staging → temporary loopback server → SSH tunnel
+Mac11436 toISU11435 → metadata → separately approved finite qualification. Existing
+Mac Ollama11434 stays separate. No public/permanent service or credential sharing.
+
+Next immediate action: user runs guide section2 in existing ISU shell and confirms
+section3 limits/storage/installation/forwarding policy. Then prepare exact confirmed
+runtime/model setup and a finite qualification proposal. No assumption of Slurm,
+sudo, GPU, model download or new inference. Local weights use ISU compute; cloud
+models still compute remotely. C3 cloud-signin proposal remains unapproved and is
+not required while this alternate route is assessed; do not keep prompting sign-in.
+C2/Q2 remain stopped;14qualification/0study, caps16/88/104, unresolved C2 auth-rejection
+accounting and fixed deadline/active-time UNKNOWN constraints remain unchanged.
+
 ## Current result — October22 C2 stopped on cloud authentication
 
 C2 actual annotation request received HTTP401 Unauthorized in0.10365call seconds,
