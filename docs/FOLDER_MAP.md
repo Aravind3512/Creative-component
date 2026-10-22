@@ -203,3 +203,5 @@ design: docs/REVISION_CHAIN_DESIGN.md. Real-source adapters/admission remain pen
 - [Unsent measured compute request](project/WEEK_ONE_COMPUTE_RESOURCE_REQUEST_2026-10-20.md)
 
 - [Actual Q2 failure UI and preservation evidence](../outputs/q2_failure_inspection_v1/README.md)
+
+- [Readable source change report and actual UI evidence](../outputs/readable_change_report_v1/README.md)

@@ -7,6 +7,7 @@ import streamlit as st
 
 from saferev.source_views.admission import AdmittedView
 from saferev.source_views.domain import DomainComparison, compare_domain_views, input_from_admitted
+from saferev.source_views.report import build_change_report
 from saferev.ui.domain_history import render_domain_history
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -76,6 +77,7 @@ def render_domain_inspection() -> None:
             return
         result = DomainComparison.model_validate(st.session_state["domain_verified_result"])
         admitted = _admitted_inputs()
+        readable_report = build_change_report(result)
     except (ValueError, OSError, RuntimeError) as error:
         st.session_state.pop("domain_verified_result", None)
         st.session_state.pop("domain_verified_key", None)
@@ -101,6 +103,16 @@ def render_domain_inspection() -> None:
     st.info("No qualified LLM annotation and separate LLM verification accompany this comparison.")
     with st.expander("Scoped claims, source quotations and observation-policy report"):
         st.json(result.model_dump(mode="json"))
+    st.download_button(
+        "Download readable change report",
+        readable_report,
+        file_name="wzdx-source-change-report.md",
+        mime="text/markdown",
+        key="download_development_report",
+    )
+    st.caption(
+        "The readable report lists comparison candidates and limitations; it applies no changes."
+    )
     st.download_button(
         "Download field comparison",
         result.model_dump_json(indent=2),

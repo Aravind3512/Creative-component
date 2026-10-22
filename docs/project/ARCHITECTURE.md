@@ -915,3 +915,18 @@ historical, not authority to dispatch; source/model/study readiness stays separa
 Checks and actual app/hash-preservation evidence: outputs/q2_failure_inspection_v1/.
 Reproduction: docs/maintenance/LOCAL_INSPECTION_REPRODUCTION.md. New experiment
 formats require their own inspector; existing public imports and workers are intact.
+
+## Readable source comparison export
+
+source_views.report owns pure, bounded Markdown generation from a DomainComparison;
+it performs no I/O, admission, inference or application. It revalidates typed inputs,
+claim/source/quote correspondence, row inventory and changed/preserved/deferred
+consistency. It exports four supported fields, reasons, exact cited evidence and
+source/version/hash bindings; complete envelopes and unrelated fields are omitted.
+Escaping keeps source Markdown/HTML literal; output over200000UTF-8bytes rejects.
+Existing ui.domain_inspection invokes it only inside the current source-verification
+path, before displaying either download. Failed validation or changed provenance
+withholds downloads and clears the verified session result. Existing JSON export,
+read-only simulation history and Q2 failure inspection remain separate. No pinned
+source/domain/worker/protocol module was changed. Tests: test_change_report.py plus
+current domain-inspection and history AppTests. Evidence: readable_change_report_v1.

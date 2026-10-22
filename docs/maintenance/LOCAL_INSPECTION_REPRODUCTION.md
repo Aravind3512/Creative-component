@@ -184,3 +184,47 @@ Actual app/hash preservation and required check results are retained in
 `outputs/q2_failure_inspection_v1/`. The existing terminal Q2 resume proof is in
 `outputs/week_one_context_q2/actual_terminal_resume.json`; inspection does not rerun
 that experiment. New inference still needs a separately approved finite protocol.
+
+## Readable source change report
+
+Open **Revision research → Development fields → Inspect saved development views**.
+After the existing source checks pass, select **Download readable change report**.
+The Markdown file opens in an ordinary text or Markdown viewer. The technical
+**Download field comparison** JSON remains available beside it.
+
+The readable report answers:
+
+1. Which of the four supported fields have different source values?
+2. Which values stayed the same?
+3. Which fields cannot be decided, and why?
+4. Which exact source quotations, versions and hashes support the comparison?
+
+It preserves date accuracy and the distinction between scheduled dates and observed
+reopening. It omits complete feed envelopes and unrelated description fields. Source
+text is escaped for Markdown, and excessive output rejects rather than truncates.
+Changing source provenance removes the download until reinspection. This adds no
+model call, custody bypass, state application or benchmark credit. LLM annotation
+and separate LLM verification are explicitly absent from this source-only report.
+A separately simulated history can still be inspected; it is not silently merged
+into the report as real model evidence.
+
+Current feature status is maintained only in [STATE](../project/STATE.md); this guide
+is the user workflow, not another live task tracker.
+
+```mermaid
+flowchart TD
+    A[Choose previous and next source observations] --> B[Verify identity, scope, ordering and admission]
+    B --> C[Compare changed, preserved and unknown fields]
+    C --> D[Inspect or download the readable source report]
+    C --> E[LLM annotation under an approved qualified runtime]
+    E --> F[Separate LLM verification against source evidence]
+    F --> G[Retain agreement, disagreement, rejection or deferral]
+    G --> H[External permit and guarded local replay if eligible]
+    G --> I[Fixed five-method study and bounded release report]
+```
+
+The source-only path through the readable report works without model compute. The
+model path must pass runtime qualification and any source/permit prerequisites;
+completion of one path does not imply the other is finished. Even a supporting
+verification judgment cannot grant an execution permit. Full study work also needs
+its separately approved input/method/runtime freeze and fixed-case accounting.

@@ -16,20 +16,60 @@ activity; it did not produce a completed annotation. Actual cumulative counts ar
 reused. O1 remains PASSED_OPERATIONAL_ONLY, with a documented wrong unchanged-content
 proposal and supporting model verification; it is not semantic accuracy evidence.
 
-User direction: "Continue software; compute unavailable for now". No pending compute
-question or new inference authority. Read-only Q2 failure inspection is now complete
-in Pipeline, with checked reproduction instructions and actual app evidence in
-outputs/q2_failure_inspection_v1. Final checks19focused/1141fullpytest, Ruff and strict
-Mypy103files pass. Metadata0.051s/app1.676s; ledger and registry hashes unchanged.
-It reports empty response, NOT DISPATCHED verification/control and external abort,
-with no source custody scan, model call or application. Code/evidence checkpoint
-63c3fdebe873c3dfa7a6d295fc9bf0cfbc23e141 is remotely verified with matching tree
-daa131e7989d84125b134465c39e7aa440a25793. Next: only new actionable defects/decisions
-or the fixed day-seven outcome report.
-Do not repeat stopped experiments or unchanged evidence checks for status.
-Full W1–W7/model/study gates remain open. Fixed deadline2026-10-25T05:30:32Z,
-24hour plan and20hour feature cutoff remain; historical active time is UNKNOWN.
+User direction: "Continue software; compute unavailable for now", followed by
+"continue working on the next feature" and request for an easy feature/workflow list.
+The next bounded software feature is now implemented: readable source change report
+in Revision research → Development fields → Download readable change report. It
+retains the existing source verification gate, comparison candidates, exact quotes,
+source hashes and unknowns; no LLM judgments or applied changes are implied.
+Actual app verification/export65.83seconds:2changed date candidates,1preserved vehicle
+impact,1deferred absent event status;5752report bytes. Registry and both research
+SQLite hashes unchanged,0model calls/registry writes/applications. Evidence:
+outputs/readable_change_report_v1. Checks22focused/1152fullpytest, Ruff and strict
+Mypy104files pass. Previous Q2 failure panel and simulation history remain available.
+
+No pending compute question or new inference authority. Next research-critical work
+requires available compute plus a separately approved bounded protocol: qualify the
+real annotation/verification path, freeze the fixed study, compare five methods,
+verify recovery and publish the bounded outcome. Original research completion is
+separate. Do not reuse stopped calls, repeat unchanged source/model scans for status,
+or turn this source-only export into semantic evidence. Fixed deadline remains
+2026-10-25T05:30:32Z;24hour plan/20hour feature cutoff unchanged. Historical cumulative
+active time UNKNOWN; this new user-authorized increment does not reset it.
 Earlier progression and allocations below are historical, superseded by this summary.
+
+## Plain-language feature map
+
+Status reflects bounded evidence, not a percentage of project completion. The live
+tracker remains the worklog; this is its recovery summary.
+
+| Area | Implemented and usable | Still to do |
+| --- | --- | --- |
+| Source inputs | Four-source capture/normalization and retained evidence | Original real-data coverage/context targets remain open; new collection needs separate campaign approval |
+| Revision relationships | Source policies, authored four-family cases and chain inspection | Broader eligible real chains and missing/ambiguous ancestry assessment |
+| Real WZDx evidence | Selected-feature safe views and one bounded development-pair certificate | This does not satisfy global four-source benchmark quotas |
+| Change assessment | Four-field mapping, changed/preserved candidates and explicit deferrals | Establish broader supported semantic correspondence; unknown scope/applicability must defer |
+| Model judgments | Separate annotation/verification infrastructure; O1 actual authored operation retained | Real two-stage model workflow remains incomplete after Q2 timeout; qualification needs new approved protocol/compute |
+| Durable workflow | Jobs, raw attempts, reservations, failure history and terminal resume | Qualify the complete actual real-data release path without repeating finished stages |
+| Guarded application | External permits, atomic replay and rejection/recovery checks in isolated local research | Demonstrate an eligible actual real model result through guarded replay; output alone never grants authority |
+| Inspection and reports | Chains, fields, simulated stages, actual Q2 failure; new readable Markdown and technical JSON exports | Complete actual model/replay history when its prerequisites pass |
+| Five comparison methods | Development implementations exist | Freeze methods/inputs/runtime, create separate model reference judgments, run fixed study and report failures/denominators |
+| Recovery and release | Deterministic recovery tests, checked local guide and private GitHub checkpoints | Full release acceptance/report; tests do not replace missing model/study evidence |
+| Full research study | Original protocols and targets preserved | Per source:50eligible pairs,10development groups,10reserved groups,3sequences of at least3real versions; original reference/closure gates |
+| Hosted operation | Resource-request draft prepared and unsent | Optional later compute/access qualification and separate deployment approval |
+
+## Simple delivery workflow
+
+1. Choose previous/next observations and verify source identity, scope and ordering.
+2. Compare the supported claims: possible changes, same values, or cannot decide.
+3. Inspect/download the source-only report. **This path works now.**
+4. Run LLM annotation and separate LLM verification under an approved qualified
+   runtime. **The real-data model path is currently blocked by compute/runtime.**
+5. Retain every judgment/failure; only externally permitted, eligible results can
+   reach guarded isolated replay. Verification cannot authorize application.
+6. Freeze and run the bounded five-method study, account for every case and failure,
+   verify reproduction and publish a complete/partial report honestly.
+7. Continue unmet original benchmark targets; assess optional hosting afterward.
 
 ## Active decision policy — October20 (supersedes quiet-idle instructions)
 

@@ -6669,3 +6669,65 @@ snapshot are required before the private prose checkpoint. Historical active tot
 remains UNKNOWN; no budget or fixed deadline reset. Next: keep the checked handoff,
 act only on genuinely new decisions/defects or publish the day-seven outcome at the
 first available window after2026-10-25T05:30:32Z. The answered compute choice stands.
+
+### October22 UTC (October21 Chicago) — Readable change report and clear feature map
+
+Direct user requested the next feature plus an understandable implemented/todo list
+and workflow. Chose an unblocked W5/W7 usability increment: readable source comparison
+export, alongside the existing technical JSON. This advances inspection of changed
+and unaffected claims without new inference, runtime/scope changes or a new tracker.
+Existing compute-unavailable choice, stopped protocols, deadlines and budgets remain.
+
+Changed source_views/report.py: pure bounded Markdown builder with four-field table,
+plain outcome labels, deferred reasons, date accuracy, exact quotations, source/version/
+capture/mapping hashes and comparison digest. Revalidates models, inventory, scoped
+claim/quote correspondence and changed/preserved/deferred consistency. Complete source
+envelopes and unrelated description fields are excluded; Markdown/HTML source text is
+escaped. Rejects over200000UTF-8bytes rather than truncating. No I/O/model/admission/
+application in builder. ui/domain_inspection.py adds the download inside the existing
+current-provenance gate. Changed provenance or report-binding failure clears session
+results and withholds downloads. Existing JSON and simulated history remain separate.
+No pinned domain/admission/policy/worker/protocol source or evidence bytes were changed.
+
+Added tests/test_change_report.py and extended test_domain_inspection_ui.py. Review
+checked changed and preserved values, missing status/restraint, wrong quotes/scope/
+inventory/status, unchecked execution flags, HTML/Markdown injection, unrelated-field
+omission, excessive output and lazy/stale/failing UI gates. Two initial expectations
+were corrected: authored prior impact was some-lanes-closed, and literal parentheses
+are Markdown-escaped. Initial19pass/1failure, then21pass/1failure; no implementation
+or evidence was weakened to make those assertions pass. Ruff long lines were fixed;
+final focused22passed/6.21seconds, fullpytest1152passed/40.31seconds, Ruff no-cache and
+strictMypy104files pass. Maintained diff check passes. Graph generationOctober18 does
+not track the newer domain/UI files; used direct full source checks for those paths.
+
+One actual current-source/app check for the new export completed65.8319seconds.
+The retained real selected pair produced2date-change candidates,1preserved impact,
+1deferred absent status;5752byte report. No reopening/semantic correctness inferred.
+Registry and qualification/domain workflow SQLite hashes matched before/after;
+0model calls, registry writes and applications. Evidence/report/checks retained in
+outputs/readable_change_report_v1. This check was for new-feature acceptance, not a
+repeated unchanged custody status scan. Actual source report does not claim current
+pair quota promotion, validated LLM annotation or separate LLM verification.
+
+Updated STATE with the requested easy implemented/todo map and ordered workflow;
+this remains the canonical recovery summary, not another tracker. Updated existing
+LOCAL_INSPECTION_REPRODUCTION guide with UI steps and software workflow diagram,
+architecture, module ownership and folder map. Full real-model/study gates remain
+unmet. Current actual reservations13qualification/0study; approved caps16/88/104;
+no stopped capacity reused. Historical active time UNKNOWN, fixed deadline and24hour/
+20hour limits unchanged. No new compute question; no authorization for another model
+experiment is inferred from this software request.
+
+Next: checkpoint the verified feature and workflow records privately, then prioritize
+only concrete independent acceptance/reproduction defects. The research-critical path
+is still compute availability → separately approved bounded qualification → real two-stage
+workflow → study freeze/approval → fixed-case comparison → guarded/recovery release
+verification and outcome report. Do not silently substitute authored examples for
+real evidence or rerun stopped protocols. Publish complete/partial outcome at the
+fixed deadline's first available execution window; original research closure is separate.
+
+Existing five-hour continuation updated in place for this completed feature and
+plain-language map; exact prompt matches STEP2_WORK_PROMPT and cadence/destination/
+notification preference remain unchanged. Receipt readable_change_report_v1/automation.json.
+Exact registry snapshot still matches unchanged bytes before checkpoint. No code tests
+were repeated for these documentation/continuation saves.
