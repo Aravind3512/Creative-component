@@ -36,16 +36,31 @@ appeared, so quota remains UNKNOWN. Unlimited shell CPU/memory limits are not a 
 allocation. Evidence diagnostics_v2.json retains user observations; no direct remote
 verification or new experiment. Do not repeat the completed hardware scan.
 
-Next immediate action: confirm section3 permitted CPU/RAM/runtime/storage and user-space
-installation/SSH forwarding; optionally obtain unsuppressed quota error for clarification.
-Proposed initial resource request8CPUthreads/16GiBRAM/10GiBstorage/30minute window is a
-planning request, not granted capacity or a measured requirement. Then provide exact
-confirmed temporary CPU runtime/model staging commands; benchmark the existing small
-model before relying on speed. No assumption of scheduler/sudo/GPU/download/inference.
-C3 remains unapproved and unnecessary while this alternate route is assessed; avoid
-repeating cloud-signin or unanswered allocation questions. C2/Q2 remain stopped;
-14qualification/0study,caps16/88/104, unresolved C2 rejection accounting, fixeddeadline
-and unknown historical cumulative active time remain unchanged.
+User follow-up: /usr/bin/quota exists and quota -s printed no limits/errors (exit
+status not captured); allocation remains unknown. User now explicitly requests moving
+forward with Ollama setup. Proceed with version-pinned user-local runtime preparation
+and temporary empty metadata-only serving instructions; no renewed allocation question
+blocks light runtime setup. Confirm permitted limits before model staging/inference.
+
+Official v0.35.0 release API verified archive1427765407bytes/SHA
+1c114a6b220c5efca2ef2b1e5f01d1e535e26f6cd6d1678c8489325d2835e525;
+metadata saved as runtime_asset_v0_35_0.json. One BatchMode/strict-host-key SSH probe
+reached the host but existing authentication was refused; no remote command executed.
+User must run exact guide section4 in their open ISU session; no password sharing.
+Guide now has exact fresh $HOME/saferev-ollama-0.35.0 install, single600second bounded
+archive request/size/hash checks, preserved bin/lib, local-version check, temporary
+15minute loopback11435 server, Mac11436 tunnel and metadata commands. No model pull,
+run/generate/chat, sudo/systemd, user-server shutdown or account sign-in. Normal Ollama
+startup may create its own local identity files if absent; existing key preserved,
+never exposed/copied. Old-curl size-limit nuance disclosed; post-download hash is exact.
+Five shell blocks syntax-checked, no installation/serving actually observed; see
+setup_preflight_v3.json. No source changes/unchanged tests or inference repeated.
+
+Next immediate action: user runs install section4 and returns client version/error;
+then temporary server/tunnel metadata validation. Model staging, actual resource limits,
+new finite qualification and endpoint integration remain later. C3 remains unapproved;
+C2/Q2 stay stopped,14qualification/0study,caps16/88/104, unresolved C2 rejection accounting,
+fixed deadline and historical cumulative active-time UNKNOWN unchanged.
 
 ## Current result — October22 C2 stopped on cloud authentication
 

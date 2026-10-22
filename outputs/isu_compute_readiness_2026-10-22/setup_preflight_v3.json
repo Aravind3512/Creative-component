@@ -1,0 +1,18 @@
+{
+  "version": "isu-runtime-install-guide-preflight-v3",
+  "quota_user_followup": "/usr/bin/quota found; quota -s printed no limits/errors; exit status not captured",
+  "runtime_archive_verified_metadata": true,
+  "remote_ssh_probe": {
+    "mode": "BatchMode=yes StrictHostKeyChecking=yes ConnectTimeout=10",
+    "result": "AUTHENTICATION_REFUSED",
+    "remote_command_executed": false,
+    "password_requested": false
+  },
+  "user_now_requests": "Proceed with Ollama setup",
+  "guide_shell_blocks_syntax_checked": 5,
+  "archive_downloaded_by_codex": false,
+  "model_downloads": 0,
+  "inference_calls": 0,
+  "allocation_status": "Still unconfirmed; runtime-only preparation does not prove inference allocation",
+  "subagent_review": "Validated dedicated-prefix runtime/loopback plan; identified local key creation and old-curl size-limit nuance"
+}

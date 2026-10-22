@@ -66,66 +66,109 @@ No message is sent automatically. A suggested initial request could be4–8CPU t
 not measured requirements or an allocation. Confirm actual limits before use. A GPU
 allocation would be worth investigating; no available/authorized GPU is established.
 
-## 4. After confirmation: choose an installation and resource boundary
+## 4. Exact user-local runtime installation — current requested step
 
-Prefer an existing approved Ollama/module. Otherwise use a dedicated user-space
-prefix, preserving archive bin/ and lib/ layout, within permitted storage. Pin a
-specific official runtime release and record exact archive SHA/size. v0.35.0 is a
-candidate matching the last observed Mac server version, not a qualified Linux choice.
-[Official release](https://github.com/ollama/ollama/releases/tag/v0.35.0).
+The user now asks to proceed with Ollama setup after `/usr/bin/quota -s` produced no
+output/error. This does not establish unlimited storage or an inference allocation.
+Proceed with user-local runtime preparation; model staging/inference remain separate.
+Codex's one noninteractive SSH check reached the host but existing authentication
+was refused. Run the following yourself in the already-open ISU Bash shell; no
+account sign-in or credential values are requested. No sudo, system installer or startup service.
 
-The official manual Linux distribution is tar.zst. Adapting its extraction destination
-to a user prefix avoids changing system directories. Confirm zstd/tar support first.
-Record an official expected checksum if supplied; a locally calculated hash alone
-records bytes but does not independently authenticate the archive. Never silently
-switch archive/version if unavailable. We will specify the exact download/extraction
-commands after allocation, permitted storage and existing software are known.
-[Manual package instructions](https://docs.ollama.com/linux).
+Official v0.35.0 x86_64 Linux archive metadata was verified from the GitHub release API:
+**1427765407bytes**, SHA256
+`1c114a6b220c5efca2ef2b1e5f01d1e535e26f6cd6d1678c8489325d2835e525`.
+The archive is about1.43GB and extraction needs additional space. The exact expanded
+footprint/personal quota are unmeasured. This version matches the last observed Mac
+Ollama server version; Linux compatibility remains to be exercised, not assumed.
+[Official pinned release](https://github.com/ollama/ollama/releases/tag/v0.35.0).
 
-Do not use sudo, a system-wide installer, driver installation or systemd/boot services
-for this plan. The existing project forbids permanent services. Use an approved
-scheduler/cgroup allocation if supplied. Thread/concurrency limits, nice and free-memory
-readings do not enforce a hard RAM allocation. Do not assume all40logical CPUs are yours.
-
-## 5. Temporary localhost-only server after those prerequisites
-
-This is a template, not a command to run before allocation/storage/software approval.
-Set these to the **confirmed** values in the ISU shell first:
+Copy this entire block into the ISU terminal. It uses a fresh private directory,
+one bounded download without retries, exact byte/hash checks and manual extraction.
+If it fails, keep the files/error output and return here; do not repeat or remove
+partial evidence automatically. A pre-existing destination makes it stop safely.
 
 ```bash
-# Example syntax only; replace paths/window with the confirmed values.
-ISU_OLLAMA_BIN=/approved/runtime/prefix/bin/ollama
-ISU_MODEL_DIR=/approved/model/storage/saferev-models
-ISU_RUN_WINDOW=15m
+(
+set -euo pipefail
+umask 077
+for ISU_TOOL in curl tar zstd sha256sum timeout wc ss grep tee; do
+    command -v "$ISU_TOOL" >/dev/null || { printf 'Missing tool: %s\n' "$ISU_TOOL"; exit 1; }
+done
+ISU_OLLAMA_ROOT="$HOME/saferev-ollama-0.35.0"
+if [ -e "$ISU_OLLAMA_ROOT" ]; then
+    printf 'Directory already exists; stop and inspect: %s\n' "$ISU_OLLAMA_ROOT"
+    exit 1
+fi
+mkdir -m 700 "$ISU_OLLAMA_ROOT"
+ISU_OLLAMA_ARCHIVE="$ISU_OLLAMA_ROOT/ollama-linux-amd64.tar.zst"
+curl --fail --location --proto '=https' --proto-redir '=https' \
+  --connect-timeout 10 --max-time 600 --max-filesize 1427765407 \
+  --output "$ISU_OLLAMA_ARCHIVE" \
+  https://github.com/ollama/ollama/releases/download/v0.35.0/ollama-linux-amd64.tar.zst
+[ "$(wc -c < "$ISU_OLLAMA_ARCHIVE")" -eq 1427765407 ]
+printf '%s  %s\n' \
+  1c114a6b220c5efca2ef2b1e5f01d1e535e26f6cd6d1678c8489325d2835e525 \
+  "$ISU_OLLAMA_ARCHIVE" | sha256sum -c -
+tar --zstd --no-same-owner -xf "$ISU_OLLAMA_ARCHIVE" -C "$ISU_OLLAMA_ROOT"
+[ -x "$ISU_OLLAMA_ROOT/bin/ollama" ]
+mkdir -m 700 "$ISU_OLLAMA_ROOT/models"
+OLLAMA_HOST=127.0.0.1:11435 "$ISU_OLLAMA_ROOT/bin/ollama" --version
+)
 ```
 
-Then, inside the approved allocation (not a login node if policy forbids compute):
+A warning that no server is running during the version check is expected; inspect
+its reported client version. The curl time/size options are client guards; older curl
+versions may rely on Content-Length for the size limit. Exact size/hash are verified
+after download; do not claim a universal transport-byte bound. Stop on missing runtime libraries, hash/size mismatch,
+quota/disk error or network/download failure. Do not substitute another release or
+run a system installer. This is a user-prefix adaptation of the official manual
+archive method, preserving bin/lib layout. [Manual installation](https://docs.ollama.com/linux).
+
+## 5. Start a temporary empty localhost server
+
+After successful installation, in the ISU shell run:
 
 ```bash
+(
+set -euo pipefail
+ISU_OLLAMA_ROOT="$HOME/saferev-ollama-0.35.0"
+[ -x "$ISU_OLLAMA_ROOT/bin/ollama" ]
+if ss -H -ltn 'sport = :11435' | grep -q .; then
+    printf 'Port 11435 is already occupied; stop and inspect.\n'
+    exit 1
+fi
 OLLAMA_HOST=127.0.0.1:11435 \
-OLLAMA_MODELS="$ISU_MODEL_DIR" \
+OLLAMA_MODELS="$ISU_OLLAMA_ROOT/models" \
 OLLAMA_NO_CLOUD=1 \
 OLLAMA_NUM_PARALLEL=1 \
 OLLAMA_MAX_LOADED_MODELS=1 \
 OLLAMA_MAX_QUEUE=1 \
 OLLAMA_CONTEXT_LENGTH=8192 \
 OLLAMA_KEEP_ALIVE=0 \
-timeout --signal=TERM --kill-after=15s "$ISU_RUN_WINDOW" "$ISU_OLLAMA_BIN" serve
+timeout --signal=TERM --kill-after=15s 15m \
+  "$ISU_OLLAMA_ROOT/bin/ollama" serve 2>&1 | tee "$ISU_OLLAMA_ROOT/server.log"
+)
 ```
 
-Check port11435 is unused first (`ss -ltn`); never stop someone else's listener.
-The server is initially foreground and bounded. Keep that terminal open; Ctrl-C
-stops your foreground server. A timeout does not prove every backend child exited:
-verify owned processes/listener are gone before reporting shutdown/restarting.
-One-request/context/residency settings are not CPU/RAM hard caps. Configure approved
-thread limits in the later pinned inference request/allocation, not invented env vars.
-[Ollama configuration reference](https://docs.ollama.com/faq).
+Ollama v0.35.0 may create its local `$HOME/.ollama/id_ed25519` and public-key file
+on startup if absent; an existing key is preserved. This is local identity setup,
+not a cloud account sign-in. Never display/share/copy the private key.
+[Pinned startup implementation](https://raw.githubusercontent.com/ollama/ollama/v0.35.0/cmd/cmd.go).
 
-If disconnect survival is required, use the lab-approved scheduler or existing screen.
-Do not install tmux or create a permanent daemon. A background/nohup process is not
-assumed permitted, reliably persistent or sufficient for interrupted-call recovery.
-Loopback prevents remote-network exposure but other users on the same host may reach
-its TCP port; confirm this boundary is acceptable for eligible research inputs.
+Leave this terminal open. This starts an empty server for at most15minutes; it does
+not pull a model or generate text. Timeout exit124 is expected when the window ends.
+Ctrl-C stops the foreground session. Do not kill another listener. Confirm the port
+and owned processes close before claiming shutdown or restarting. With no model
+loaded this is a connectivity/setup step, not a performance test.
+
+Concurrency/context/residency controls are not CPU/RAM hard caps. Before loading a
+model or running inference, confirm permitted thread/RAM/runtime/storage limits and
+pin the finite test. Do not infer that all40threads or171GiB belong to this project.
+Use an assigned scheduler/cgroup if required. This guide does not install screen/tmux,
+create a permanent service or assume a background process survives disconnects.
+Loopback is private to this host's network interface, but other accounts on the
+shared server may reach its TCP port. [Configuration reference](https://docs.ollama.com/faq).
 
 ## 6. Mac-to-server tunnel, in a new Mac terminal
 
@@ -189,12 +232,8 @@ later dispatch. No study/semantic/application gate advances just because a serve
 
 ## Next immediate action
 
-Section2 output has now been supplied:20physical cores/40threads andAVX2, only Matrox
-display hardware visible, no Ollama/scheduler/screen on PATH, quota still unknown because
-errors were suppressed. Plan CPU-only; no further identical hardware scan is needed.
-Obtain section3 allocation/storage guidance. A concrete initial request is8CPUthreads,
-16GiB RAM,10GiB storage and a30minute temporary window; it is not an allocation or
-performance promise. If quota needs clarification, run `command -v quota` then
-`quota -s` without suppressing stderr and return the output. Then
-select the exact existing/runtime/model staging path and prepare only the confirmed
-setup commands. No actual remote readiness/speed is claimed by this guide.
+Run section4 in the existing ISU session and return the client version or exact
+error. Then section5 starts the temporary empty server; sections6metadata/tunnel
+confirm Mac connectivity. No further identical hardware/quota scan is needed.
+User installation is now requested; actual remote setup success is not yet observed.
+Model staging/resource allocation and finite qualification remain subsequent gates.

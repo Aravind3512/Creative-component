@@ -1,0 +1,14 @@
+{
+  "source": "https://api.github.com/repos/ollama/ollama/releases/tags/v0.35.0",
+  "version": "0.35.0",
+  "asset": {
+    "name": "ollama-linux-amd64.tar.zst",
+    "size": 1427765407,
+    "digest": "sha256:1c114a6b220c5efca2ef2b1e5f01d1e535e26f6cd6d1678c8489325d2835e525",
+    "browser_download_url": "https://github.com/ollama/ollama/releases/download/v0.35.0/ollama-linux-amd64.tar.zst"
+  },
+  "archive_downloaded_by_codex": false,
+  "remote_setup_by_codex": false,
+  "ssh_check": "Existing BatchMode authentication refused; user executes in existing shell",
+  "quota_followup": "User ran /usr/bin/quota -s; no printed limits/errors; allowance still unknown"
+}

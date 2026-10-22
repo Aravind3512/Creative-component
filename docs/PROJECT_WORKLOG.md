@@ -6970,3 +6970,39 @@ Do not repeat identical CPU/GPU scans or unanswered permission questions. After 
 are known, provide exact temporary CPU setup/model staging and new finite qualification
 proposal; more RAM has not established faster inference. Existing deadline/time gates
 and C2 authentication-rejection resolution remain; ISU setup is not study completion.
+
+
+### October22 — Exact pinned ISU runtime installation instructions prepared
+
+User reports /usr/bin/quota exists and quota -s prints no limits/errors; exit status
+not shown, personal allowance still unknown. User explicitly requests proceeding with
+Ollama setup. Advance user-local runtime preparation/temporary empty server guidance;
+do not repeatedly block lightweight setup on the unanswered inference-allocation question.
+Actual model staging/inference remains gated by finite protocol/resource/data bounds.
+
+One authorized read-only SSH check (BatchMode/ConnectTimeout10/StrictHostKeyCheckingyes)
+reached server but authentication refused; no remote command executed, credential values
+requested or account changes. This is SSH authentication, not an automatic approval-review
+rejection. User performs commands in existing password SSH shell. Public bounded official
+release API fetch verified v0.35.0 linux-amd64.tar.zst1427765407bytes with published SHA
+1c114a6b220c5efca2ef2b1e5f01d1e535e26f6cd6d1678c8489325d2835e525; metadata receipt saved.
+No archive/model actually downloaded by Codex. Same version as observed Mac runtime;
+Linux compatibility not exercised yet. Web API reader failed to open metadata; bounded
+curl fetched it once successfully, no speculative fallback version.
+
+Updated existing ISU setup guide with exact one-shot600second download/size/hash checks,
+fresh private prefix, bin/lib extraction, pinned-version inspection,15minute localhost
+empty server, distinct SSH tunnel and metadata. Subagent read-only review identified
+startup local .ollama key creation if absent and older-curl Content-Length size-limit
+nuance; disclosed both without exposing/altering credentials or overclaiming byte bounds.
+No sudo/permanent service/cloud signin/model pull/inference. Existing keys preserved.
+
+Verification: five bash blocks passed syntax-only bash -n; metadata JSON parsed and
+exact expected release asset checked; maintained diff check. No project code changed,
+no unchanged pytest/Ruff/Mypy/model run repeated. runtime_asset_v0_35_0.json and
+setup_preflight_v3.json retain evidence/limits. No remote install/server readiness claim.
+Next user runs section4 and returns client version/error, then empty server/tunnel
+metadata, followed by explicit bounded model staging/qualification.14qualification/
+0study/caps16/88/104 and old failures/closure/deadline/time gates remain unchanged.
+
+Installer review tightened prerequisite checks to test each tool separately (multi-name command lookup is not used as an all-tools guarantee); five shell blocks rechecked with bash -n. This remains unexecuted remote guidance.
