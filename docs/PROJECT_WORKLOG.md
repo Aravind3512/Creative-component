@@ -6650,3 +6650,22 @@ private origin/main, matching treedaa131e7989d84125b134465c39e7aa440a25793; chec
 was clean after push. Reproduction/acceptance handoff is preserved. Next is only a
 new actionable defect/decision or the fixed deadline outcome report; current compute
 choice is already answered. No inference or broader release gate was advanced.
+
+### October22 UTC (October21 Chicago) — Correct accepted PRD amendment precedence
+
+Recovery found a concrete handoff defect: WEEK_ONE_PRD_2026-10-18.md still led with
+October19's11qualification/93study amendment labeled current, while the later approved
+O1 and Q2 protocols/state correctly specify16/88/104. Added a latest-amendment pointer
+to those exact approved proposals, clarifying precedence and the assessment-only
+operational criterion. Retained historical sections/requirements and frozen protocol
+bytes. This is a documentation correction to existing authority, not new inference,
+allocation, eligibility, acceptance or study authority. Consumed counters and execution
+status remain solely in state/worklog; no counter duplication in the PRD.
+
+Git was clean at6acf892a7ee30f2554da41880b21dd82560afb82 on recovery. No new user
+compute decision, failure or deadline-report window exists. No model/custody scan,
+code change, test rerun or automation update. Maintained diff check and exact registry
+snapshot are required before the private prose checkpoint. Historical active total
+remains UNKNOWN; no budget or fixed deadline reset. Next: keep the checked handoff,
+act only on genuinely new decisions/defects or publish the day-seven outcome at the
+first available window after2026-10-25T05:30:32Z. The answered compute choice stands.

@@ -6,6 +6,26 @@ Package remains SafeRev/saferev. This is an additive delivery contract; the
 and frozen research evidence remain intact. Execution status is only in the
 [worklog](../PROJECT_WORKLOG.md) and its [state summary](STATE.md).
 
+## Latest accepted amendments — October 20, 2026
+
+The user subsequently approved [O1 assessment-only operational qualification](WEEK_ONE_OPERATIONAL_QUALIFICATION_PROPOSAL_2026-10-20.md)
+and [Q2 context qualification](WEEK_ONE_CONTEXT_QUALIFICATION_PROPOSAL_2026-10-20.md).
+Q2 supersedes the older allocations below with cumulative ceilings of
+**16 qualification / 88 study / 104 total**, retaining every prior reservation.
+Historical headings and allocations below describe their own earlier amendments;
+they do not override Q2. Actual consumed counters and terminal experiment status
+remain exclusively in the canonical state/worklog.
+
+O1's assessment-only criterion permits separate LLM verification of schema-valid,
+host-rejected candidates. Completed rejected judgments count toward operational
+qualification only; they establish neither semantic correctness nor permission to
+execute. Host rejection remains nonexecutable regardless of verification agreement.
+Q2 adopts this criterion under its own fixed cases, runtime, input checks, at-most-four
+calls and stop-on-first-operational-failure rule. No amendment revives a stopped
+protocol or grants study dispatch. Method/input/runtime freeze and a separate study
+decision remain required; all other W1–W7 acceptance and original research gates,
+fixed start/deadline and time constraints remain unchanged.
+
 ## Approved short-response amendment — October 19, 2026 (current allocation)
 
 The user approved [the four-call schema experiment](WEEK_ONE_RESPONSE_CONTRACT_PROPOSAL_2026-10-19.md).
