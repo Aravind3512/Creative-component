@@ -6,6 +6,33 @@ Existing checkout/main: `/Users/aravindadari/Documents/Codex/2026-09-20/i-a`.
 Verified checkout HEAD at October 16 startup: `b8d967588a24315092cc685a40201286a0d8f2e0`.
 The worklog is the single live tracker; this file is the compact recovery summary.
 
+## Current result — October22 C2 stopped on cloud authentication
+
+C2 actual annotation request received HTTP401 Unauthorized in0.10365call seconds,
+25raw bytes retained. Verification NOT DISPATCHED; terminal FAILED_STOPPED. This is
+an authentication blocker, not a cloud model-speed/accuracy result. Actual14qualification/
+0study, caps16/88/104 unchanged. No retry, source upload beyond the authorized authored
+fixture, model download, account action, application or user-daemon shutdown.
+Evidence outputs/ollama_cloud_c2_connectivity_v1/result.json, actual raw/request/attempts,
+backup/preservation and terminal-resume receipts. All21old tables/first13rows unchanged;
+terminal CLI resume1.81seconds returns same failure with byte-identical database/0calls.
+Generic backend flag for row14 remains unresolved because HTTP rejection has no done
+marker; no further inference until explicit rejection/completion evidence is accounted.
+
+Next user action/decision: sign into the existing Ollama app/server via app or personal
+terminal `ollama signin`; no credentials shared here. Then approve proposed C3 in
+OLLAMA_CLOUD_AUTH_DECISION_C3_2026-10-22.md: separate immutable two-call authored-only
+protocol after sign-in, at most16cumulativequalification, unchanged caps/no extra charge/
+real-source upload/study/replay. C3 is not approved by this document. C2 must never
+redispatch. It requires explicit auth rejection receipt/new pins, checks/checkpoint
+before calls. If auth unavailable, preserve offline software without repeating401.
+
+After authenticated authored operation: actual real domain-worker bridge/cloud exposure
+approval and real qualification, frozen five-method study, recovery/reproduction/report,
+then remaining original coverage/reference gates. Current source comparison/reporting
+works; actual real annotation/verification/study still incomplete. DeadlineOct25
+05:30:32Z unchanged; historical cumulative active time UNKNOWN.
+
 ## Active C2 checkpoint — October22, before actual cloud dispatch
 
 User approved C2 authored-only cloud test. Separate cloud_probe.py ledger/runner and

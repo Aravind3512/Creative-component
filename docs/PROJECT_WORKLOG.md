@@ -6860,3 +6860,49 @@ before_c2.sqlite and before.json retained; original actual ledger still SHA99f1b
 C2 and at most2 approved actual authored cloud calls, stopping first operational failure.
 No real-source/model download/paid charge/study/replay authority. Historical cumulative
 time UNKNOWN; fixed deadline/24hour/20hour constraints remain.
+
+
+### October22 — Actual C2 authentication failure retained; next sign-in decision
+
+Pre-dispatch source checkpointc7eb9887db3303ebc7a614f8c3c578808e733eaf verified at
+private origin/main, treef6b49b38b1a73b322cc7f979cdc61f4092d4b86d. Registered exact
+C2 manifest242b8219... in existing ledger after explicit user approval. Three bounded
+local metadataGETs(version/tags/ps) returned200, total well below15second/3MB bounds.
+No downloads/credential inspection/account changes. C2 annotation dispatched once at
+2026-10-22T05:59:14.685Z and returned HTTP401 Unauthorized in0.103647seconds, raw25bytes
+{"error":"Unauthorized"}. Raw persisted before HTTP error/parse; case stopped0.127seconds.
+Verification NOT DISPATCHED. Actual14qualification/0study; caps16/88/104 unchanged.
+No valid annotation, cloud qualification, study, model accuracy or application result.
+Billing/token usage unavailable; no purchase/upgrade/account action occurred. Existing
+user daemon remains running and untouched. No model or source retries.
+
+Evidence outputs/ollama_cloud_c2_connectivity_v1 retains manifest/approval/preflight,
+actual request/raw/attempt/result, before/afterDB backups and preservation receipt.
+All21old tables and first13attempts compare equal. Actual terminal CLI resume returned
+same failure in1.81seconds, byte-identical SQLite/0calls/0writes. One C2 reservation is
+consumed. Generic backend flag remains0 because HTTP401 has no generation done marker;
+this is retained conservative state, not a successful model response. No subsequent
+inference before explicit authentication-rejection/completion handling in a new protocol.
+Required code checks1192full/40focused/Ruff/strictMypy106files already passed; no code
+change after those checks, no redundant tests for outcome documentation.
+
+Primary new blocker is project relay cloud authentication, not inability to contact
+Ollama. Official authentication docs say sign in locally (`ollama signin`) for cloud
+requests; Codex model selection does not prove this request's authentication. Prepared
+OLLAMA_CLOUD_AUTH_DECISION_C3_2026-10-22.md. User must privately sign in to the existing
+app/server, then decide separate at-most2authored-only calls under unchanged caps;
+no credentials requested, no account operation by Codex, no new real exposure or study.
+C2 stays stopped. Next raise this concrete required action/proposal asynchronously,
+then save verified outcome checkpoint. Current C2 unit approximately05:52–06:03Z,
+about11observed minutes including checks/call/recovery/documentation; historical total
+UNKNOWN, fixed deadline and24hour/20hour constraints not reset. Original research/
+real-model/study completion gates remain open.
+
+
+C3 sign-in action/proposal was raised asynchronously; no credentials requested and
+no C3 approval received at this checkpoint. Existing five-hour continuation updated
+in place, cadence/destination/preferences preserved, exact prompt bytes verified
+against saved automation (receipt in C2 evidence). No repeated code tests for these
+prose/outcome saves. Next user sign-in/decision, then only the approved bounded
+protocol; otherwise no repeated401 or stopped-case dispatch. Final private checkpoint
+and remote SHA/tree verification follow; registry exact snapshot refreshed first.

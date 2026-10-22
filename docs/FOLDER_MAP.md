@@ -211,3 +211,6 @@ design: docs/REVISION_CHAIN_DESIGN.md. Real-source adapters/admission remain pen
 - [Approved offline cloud preparation C1](project/OLLAMA_CLOUD_READINESS_DECISION_C1_2026-10-22.md)
 - [C1 mock-only software evidence](../outputs/ollama_cloud_c1_preparation_v1/README.md)
 - [Proposed authored-only cloud connection C2](project/OLLAMA_CLOUD_CONNECTIVITY_DECISION_C2_2026-10-22.md)
+
+- [Actual C2 cloud authentication failure](../outputs/ollama_cloud_c2_connectivity_v1/README.md)
+- [Proposed sign-in recovery C3](project/OLLAMA_CLOUD_AUTH_DECISION_C3_2026-10-22.md)
