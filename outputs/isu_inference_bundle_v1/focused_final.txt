@@ -1,0 +1,39 @@
+......F....s.................                       [100%]
+=================================== FAILURES ===================================
+__________ TestISUBundle.test_download_exact_hash_and_redirect_bound ___________
+ValueError: Runtime redirect missing or limit exceeded
+
+During handling of the above exception, another exception occurred:
+
+self = <saferev.model_runtime.isu_bundle.selftest.BundleTests testMethod=test_download_exact_hash_and_redirect_bound>
+
+    def test_download_exact_hash_and_redirect_bound(self) -> None:
+        import hashlib
+    
+        connection = mock.Mock()
+        response = connection.getresponse.return_value
+        response.status = 200
+        response.getheader.return_value = "3"
+        response.read.side_effect = [b"abc", b""]
+        output = self.layout.output("download")
+        with (
+            mock.patch.object(http.client, "HTTPSConnection", return_value=connection),
+            mock.patch.object(server, "ASSET_BYTES", 3),
+            mock.patch.object(server, "ASSET_SHA", hashlib.sha256(b"abc").hexdigest()),
+        ):
+            server.download_archive(self.base / "good", output)
+        self.assertEqual((self.base / "good").read_bytes(), b"abc")
+        self.assertEqual(json.loads((output / "download.json").read_bytes())["bytes"], 3)
+        response.status = 302
+        response.getheader.return_value = server.ASSET_URL
+        with (
+            mock.patch.object(http.client, "HTTPSConnection", return_value=connection),
+>           self.assertRaisesRegex(ValueError, "redirect bound"),
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        ):
+E       AssertionError: "redirect bound" does not match "Runtime redirect missing or limit exceeded"
+
+src/saferev/model_runtime/isu_bundle/selftest.py:334: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_isu_bundle.py::TestISUBundle::test_download_exact_hash_and_redirect_bound
+1 failed, 27 passed, 1 skipped, 21 subtests passed in 1.60s

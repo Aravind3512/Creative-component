@@ -105,3 +105,6 @@ src/saferev/ui/qualification_history.py	presentation	on_demand_actual_qualificat
 src/saferev/source_views/report.py	source_ingestion_and_policy	pure_bounded_readable_comparison_report_no_inference_or_application	tests/test_change_report.py
 src/saferev/model_runtime/cloud_preparation.py	model_integration	additive_offline_only; no live provider registration	tests/test_cloud_preparation.py
 src/saferev/model_runtime/cloud_probe.py	model_integration	additive_authored_only_C2; no general provider registration	tests/test_cloud_probe.py
+src/saferev/model_runtime/isu_bundle/__init__.py	model_integration	standalone_isolated_setup_no_model_dispatch	tests/test_isu_bundle.py
+src/saferev/model_runtime/isu_bundle/server.py	model_integration	standalone_isolated_setup_no_model_dispatch	tests/test_isu_bundle.py
+src/saferev/model_runtime/isu_bundle/selftest.py	model_integration	standalone_isolated_setup_no_model_dispatch	tests/test_isu_bundle.py

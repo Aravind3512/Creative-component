@@ -1,0 +1,12 @@
+E501 Line too long (101 > 100)
+   --> src/saferev/model_runtime/isu_bundle/server.py:410:101
+    |
+408 |             parsed = urlsplit(url)
+409 |             if (parsed.scheme != "https" or parsed.hostname not in {
+410 |                 "github.com", "release-assets.githubusercontent.com", "objects.githubusercontent.com"
+    |                                                                                                     ^
+411 |             } or parsed.username or parsed.password or parsed.port not in (None,443)):
+412 |                 raise ValueError("Runtime redirect left the approved HTTPS hosts")
+    |
+
+Found 7 errors (6 fixed, 1 remaining).

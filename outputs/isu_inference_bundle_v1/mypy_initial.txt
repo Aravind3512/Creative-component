@@ -1,0 +1,4 @@
+src/saferev/model_runtime/isu_bundle/server.py:450: error: Argument 1 to "extract_stream" has incompatible type "IO[bytes]"; expected "BinaryIO"  [arg-type]
+src/saferev/model_runtime/isu_bundle/server.py:486: error: Module has no attribute "sched_getaffinity"  [attr-defined]
+src/saferev/model_runtime/isu_bundle/server.py:487: error: Module has no attribute "sched_setaffinity"  [attr-defined]
+Found 3 errors in 1 file (checked 108 source files)

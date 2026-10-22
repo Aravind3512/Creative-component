@@ -1,3 +1,9 @@
+> Superseded for execution: use [the isolated bundle runbook](ISU_ISOLATED_INFERENCE_README.md)
+> and [implementation plan](../project/ISU_ISOLATED_INFERENCE_PLAN_2026-10-22.md).
+> The user has not run the old installer. Do not execute the loose blocks below;
+> they do not provide the new private-identity/filesystem isolation contract.
+> Historical diagnostic guidance is retained for context.
+
 # ISU Ollama setup: resource checks before a temporary local runtime
 
 User-requested guidance, October22,2026 America/Chicago. Existing project remains in

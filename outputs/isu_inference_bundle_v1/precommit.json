@@ -1,0 +1,10 @@
+{
+  "staged_files_before_receipt": 62,
+  "largest_staged_bytes": 505070,
+  "maintained_diff_check": "PASSED",
+  "active_registry_staged": false,
+  "runtime_volume_or_credentials_staged": false,
+  "raw_failed_logs_preserved_without_whitespace_rewrite": true,
+  "origin_ahead": 0,
+  "origin_behind": 0
+}

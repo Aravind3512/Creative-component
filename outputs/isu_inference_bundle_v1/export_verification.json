@@ -1,0 +1,32 @@
+{
+  "archive": "saferev-isu-8a09a1c7415476a0.zip",
+  "sha256": "8a09a1c7415476a077c929d60bdf56679b8c248caa9f57986a66bdecc58b3afd",
+  "platform": "Darwin",
+  "actual_linux_namespace": "NOT_RUN",
+  "actual_python39_interpreter": "NOT_RUN",
+  "model_calls": 0,
+  "runtime_downloads": 0,
+  "python39_grammar": "PASSED",
+  "file_hashes": "PASSED",
+  "init": {
+    "returncode": 0,
+    "expected_darwin_refusal": false
+  },
+  "selftest": {
+    "returncode": 0,
+    "expected_darwin_refusal": false
+  },
+  "doctor": {
+    "returncode": 1,
+    "expected_darwin_refusal": true
+  },
+  "selftest_result": {
+    "model_calls": 0,
+    "namespace_proof": "NOT_TESTED_BY_MOCK_SUITE; RUN_DOCTOR",
+    "passed": true,
+    "platform": "Darwin",
+    "python": "3.14.3",
+    "skips": 1,
+    "tests": 29
+  }
+}

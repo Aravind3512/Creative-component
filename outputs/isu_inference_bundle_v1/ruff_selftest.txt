@@ -1,0 +1,128 @@
+SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+   --> src/saferev/model_runtime/isu_bundle/selftest.py:184:9
+    |
+183 |       def test_other_os_cannot_claim_runtime_ready(self) -> None:
+184 | /         with mock.patch.object(platform, "system", return_value="Darwin"):
+185 | |             with self.assertRaisesRegex(RuntimeError, "Linux"):
+    | |_______________________________________________________________^
+186 |                   server.doctor(self.layout)
+    |
+help: Combine `with` statements
+
+SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+   --> src/saferev/model_runtime/isu_bundle/selftest.py:266:9
+    |
+264 |           partial = self.layout.path("runtime/downloads/ollama-0.35.0.partial")
+265 |           partial.write_bytes(b"INTERRUPTED")
+266 | /         with (
+267 | |             mock.patch.object(server, "doctor", return_value={}),
+268 | |             mock.patch.object(server, "download_archive", side_effect=AssertionError("no repeat")),
+269 | |         ):
+270 | |             with self.assertRaisesRegex(ValueError, "partial retained"):
+    | |________________________________________________________________________^
+271 |                   server.install(self.layout, self.layout.output("install"))
+272 |           self.assertEqual(partial.read_bytes(), b"INTERRUPTED")
+    |
+help: Combine `with` statements
+
+SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+   --> src/saferev/model_runtime/isu_bundle/selftest.py:277:9
+    |
+275 |           cached = self.layout.path("runtime/downloads/ollama-0.35.0.tar.zst")
+276 |           cached.write_bytes(b"BAD")
+277 | /         with (
+278 | |             mock.patch.object(server, "doctor", return_value={}),
+279 | |             mock.patch.object(server, "download_archive", side_effect=AssertionError("no network")),
+280 | |         ):
+281 | |             with self.assertRaisesRegex(ValueError, "Cached archive differs"):
+    | |______________________________________________________________________________^
+282 |                   server.install(self.layout, self.layout.output("install"))
+283 |           self.assertEqual(cached.read_bytes(), b"BAD")
+    |
+help: Combine `with` statements
+
+SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+   --> src/saferev/model_runtime/isu_bundle/selftest.py:297:9
+    |
+295 |           connection = mock.Mock()
+296 |           connection.getresponse.return_value = Response()
+297 | /         with (
+298 | |             mock.patch.object(http.client, "HTTPSConnection", return_value=connection),
+299 | |             mock.patch.object(server, "ASSET_BYTES", 2),
+300 | |         ):
+301 | |             with self.assertRaisesRegex(ValueError, "byte bound"):
+    | |__________________________________________________________________^
+302 |                   server.download_archive(self.base / "partial", self.layout.output("install"))
+303 |           self.assertEqual((self.base / "partial").read_bytes(), b"")
+    |
+help: Combine `with` statements
+
+SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+   --> src/saferev/model_runtime/isu_bundle/selftest.py:305:9
+    |
+303 |           self.assertEqual((self.base / "partial").read_bytes(), b"")
+304 |           self.assertEqual(connection.request.call_count, 1)
+305 | /         with mock.patch.object(server, "ASSET_URL", "http://unapproved.test/asset"):
+306 | |             with self.assertRaisesRegex(ValueError, "approved HTTPS"):
+    | |______________________________________________________________________^
+307 |                   server.download_archive(self.base / "otherpartial", self.layout.output("install"))
+    |
+help: Combine `with` statements
+
+E702 Multiple statements on one line (semicolon)
+   --> src/saferev/model_runtime/isu_bundle/selftest.py:358:32
+    |
+357 |     def test_forward_symlink_chain_and_cycle(self) -> None:
+358 |         stage=self.base/'chain';stage.mkdir()
+    |                                ^
+359 |         server.extract_stream(archive([
+360 |             ('lib/a',b'',tarfile.SYMTYPE,'b'),('lib/b',b'',tarfile.SYMTYPE,'real'),
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> src/saferev/model_runtime/isu_bundle/selftest.py:363:30
+    |
+361 |             ('lib/real',b'payload',tarfile.REGTYPE,'')]),stage)
+362 |         self.assertEqual((stage/'lib/a').read_bytes(),b'payload')
+363 |         bad=self.base/'cycle';bad.mkdir()
+    |                              ^
+364 |         with self.assertRaisesRegex(ValueError,'cycle'):
+365 |             server.extract_stream(archive([('a',b'',tarfile.SYMTYPE,'b'),
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> src/saferev/model_runtime/isu_bundle/selftest.py:373:28
+    |
+372 |     def test_shutdown_exit_race_still_waits(self) -> None:
+373 |         process=mock.Mock();process.poll.return_value=None
+    |                            ^
+374 |         with mock.patch.object(server.os,'killpg',side_effect=ProcessLookupError):
+375 |             server.terminate_owned(process)
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> src/saferev/model_runtime/isu_bundle/selftest.py:389:25
+    |
+387 |         proc_line='1 0 0:1 / /proc rw - proc proc rw'
+388 |         unexpected='2 0 0:2 / /outside rw - nfs host:/ rw'
+389 |         fake=mock.Mock();fake.f_flag=os.ST_RDONLY
+    |                         ^
+390 |         arguments=['probe',str(self.layout.root),'mock-name']
+391 |         with mock.patch.object(sys,'argv',arguments), \
+    |
+
+SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+   --> src/saferev/model_runtime/isu_bundle/selftest.py:395:9
+    |
+393 |                mock.patch.object(Path,'read_text',return_value=proc_line):
+394 |               exec(compile(check,'<probe assertions>','exec'),{})
+395 | /         with mock.patch.object(sys,'argv',arguments), \
+396 | |              mock.patch.object(os,'statvfs',return_value=fake), \
+397 | |              mock.patch.object(Path,'read_text',return_value=proc_line+'\n'+unexpected):
+398 | |             with self.assertRaisesRegex(AssertionError,'Unexpected writable mount'):
+    | |____________________________________________________________________________________^
+399 |                   exec(compile(check,'<probe assertions>','exec'),{})
+    |
+help: Combine `with` statements
+
+Found 11 errors (1 fixed, 10 remaining).

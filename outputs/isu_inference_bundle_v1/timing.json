@@ -1,0 +1,9 @@
+{
+  "known_resume_start_utc": "2026-10-22T16:04:38+00:00",
+  "checkpoint_utc": "2026-10-22T16:10:33.104663+00:00",
+  "checkpoint_local": "2026-10-22T11:10:33.104663-05:00",
+  "observed_uninterrupted_unit_seconds": 355.104663,
+  "historical_cumulative_active_hours": "UNKNOWN",
+  "prior_interrupted_bundle_unit_total": "NOT_RECONSTRUCTED",
+  "model_calls": 0
+}

@@ -216,3 +216,8 @@ design: docs/REVISION_CHAIN_DESIGN.md. Real-source adapters/admission remain pen
 - [Proposed sign-in recovery C3](project/OLLAMA_CLOUD_AUTH_DECISION_C3_2026-10-22.md)
 
 - [ISU Ollama staged setup and read-only resource checks](maintenance/ISU_OLLAMA_SETUP_2026-10-22.md)
+
+- [Isolated ISU setup plan](project/ISU_ISOLATED_INFERENCE_PLAN_2026-10-22.md)
+- [Isolated bundle transfer/runbook](maintenance/ISU_ISOLATED_INFERENCE_README.md)
+- [Detailed ISU continuation prompt](maintenance/ISU_ISOLATED_INFERENCE_PROMPT.md)
+- [Bundle source/export/check evidence](../outputs/isu_inference_bundle_v1/README.md)

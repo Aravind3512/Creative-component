@@ -961,3 +961,21 @@ orchestration requiring the existing database and external manifest hash; --help
 no side effects. Tests/test_cloud_probe.py uses synthetic ledgers and mock HTTP only.
 Actual model readiness depends on separately retained run evidence. Cloud preparation
 C1 stays mock-only; historical gateway/worker/Q2/replay paths are unchanged.
+
+
+## Isolated ISU runtime preparation — October22
+
+`model_runtime/isu_bundle/` owns standalone user-local Linux runtime preparation;
+stdlib-only export supports Python3.9 even though the main SafeRev package needs3.11+.
+It does not import existing research workers/gateways/ledger or grant model authority.
+`server.py` owns layout, download/extraction, bwrap, owned lifecycle and GET metadata;
+`selftest.py` owns portable unittest checks/fake subprocesses. Project test adapter:
+`tests/test_isu_bundle.py`. Thin `scripts/build_isu_bundle.py` exports code/docs only,
+with stable ZIP metadata, file manifest and content-addressed archive/SHA sidecar.
+No source modules moved; frozen pins and imports unchanged. Exported copies are
+build artifacts; maintained source stays in src/docs, not edited in outputs.
+
+Target run/check contract is in docs/maintenance/ISU_ISOLATED_INFERENCE_README.md.
+Runtime and model volume are not committed, copied back or used as project trackers.
+Endpoint ISUloopback11435/Mac tunnel11436. Python3.9 grammar checks do not replace
+target self-tests or bwrap proof; per-process limits are not aggregate allocation.

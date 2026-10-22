@@ -1,0 +1,15 @@
+..F......s.............                             [100%]
+=================================== FAILURES ===================================
+_____________ TestISUBundle.test_busy_port_is_not_taken_or_killed ______________
+
+self = <saferev.model_runtime.isu_bundle.selftest.BundleTests testMethod=test_busy_port_is_not_taken_or_killed>
+
+    def test_busy_port_is_not_taken_or_killed(self) -> None:
+        with socket.socket() as owner:
+>           owner.bind(("127.0.0.1", 0))
+E           PermissionError: [Errno 1] Operation not permitted
+
+src/saferev/model_runtime/isu_bundle/selftest.py:189: PermissionError
+=========================== short test summary info ============================
+FAILED tests/test_isu_bundle.py::TestISUBundle::test_busy_port_is_not_taken_or_killed
+1 failed, 21 passed, 1 skipped, 21 subtests passed in 1.42s

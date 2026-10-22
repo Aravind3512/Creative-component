@@ -39,6 +39,8 @@ def test_actual_failure_is_read_only_metadata_with_no_dispatch(saved, monkeypatc
     database, folder = saved
     before = database.read_bytes()
     paths_before = sorted(p.name for p in database.parent.iterdir())
+    with sqlite3.connect(database.as_uri() + "?mode=ro", uri=True) as db:
+        expected_counts = dict(db.execute("SELECT phase,count(*) FROM week_attempt GROUP BY phase"))
 
     def forbidden(*args, **kwargs):
         raise AssertionError("Inspection cannot dispatch, renew admission or create a ledger")
@@ -48,7 +50,8 @@ def test_actual_failure_is_read_only_metadata_with_no_dispatch(saved, monkeypatc
     monkeypatch.setattr(ContextLedger, "__init__", forbidden)
     monkeypatch.setattr("saferev.source_views.pair.certify_development_pair", forbidden)
     value = load_q2_failure(database, folder)
-    assert value.qualification_attempts == 13 and value.study_attempts == 0
+    assert value.qualification_attempts == expected_counts["qualification"] >= 13
+    assert value.study_attempts == expected_counts.get("study", 0)
     assert value.raw_response_bytes == 0
     assert value.prompt_tokens + value.output_cap < value.context_tokens
     assert 180 <= value.elapsed_seconds < 181

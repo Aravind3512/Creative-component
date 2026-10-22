@@ -6,7 +6,64 @@ Existing checkout/main: `/Users/aravindadari/Documents/Codex/2026-09-20/i-a`.
 Verified checkout HEAD at October 16 startup: `b8d967588a24315092cc685a40201286a0d8f2e0`.
 The worklog is the single live tracker; this file is the compact recovery summary.
 
-## Current direction — October22 ISU compute setup guidance
+## Current direction — October22 isolated ISU bundle
+
+User requested a plan, final code, separate runtime/model volume/outputs, localhost
+access and a detailed continuation prompt. User confirms Python3.9.25 and existing
+/usr/bin/bwrap on ISU; previous installer was NOT run. Supersedes the older loose
+manual installation instructions below. Work stays in this checkout/series mode.
+
+Standalone stdlib-only Python3.9-compatible tool is in
+src/saferev/model_runtime/isu_bundle/. Plan: docs/project/
+ISU_ISOLATED_INFERENCE_PLAN_2026-10-22.md; runbook and detailed prompt in
+docs/maintenance/ISU_ISOLATED_INFERENCE_{README,PROMPT}.md. Export built by
+scripts/build_isu_bundle.py contains only code/docs/manifest, no runtime/model/key/data.
+Private target root $HOME/saferev-inference separates runtime/, volume/{models,
+identity,cache,tmp}, outputs/, config/ and run/. HOME remains unchanged; bwrap private
+home maps Ollama identity into volume, exposes only declared persistent writable
+mounts, hides host /run and uses private temporary devices/proc/tmpfs. No unsandboxed
+fallback. Shared kernel/localhost/network and per-process memory limits are explicit
+limitations, not guaranteed VM isolation or a personal aggregate allocation.
+
+Tool implements guarded init/doctor/install/serve/health plus offline self-tests.
+Exact runtime archive0.35.0 size/hash pinned; bounded download/extraction, safe tar
+paths/links, cache reuse/tree hashes, duplicate manager/port rejection, foreground
+900second server/log cap/owned cleanup and raw-before-parse GET metadata. No model
+pull/generation/account/service/SSH automation. ISU127.0.0.1:11435 through Mac SSH
+127.0.0.1:11436; current Mac11434 separate. Code checks and exported-bundle result
+are retained in outputs/isu_inference_bundle_v1; see its README for final evidence.
+Actual AlmaLinux/Python3.9/bwrap/runtime install has NOT been executed by Codex.
+Mac has no Linux VM/container engine; BatchMode SSH authentication previously refused.
+Do not repeat that probe without changed authentication or claim Linux readiness.
+
+Local release verification completed: focused50passed/1Linux-only skip/21subtests;
+full1225passed/1skip/21subtests46.35seconds; Ruff pass; strictMypy109files pass.
+Exact final ZIP extraction/exported selftests and Python3.9 grammar pass on Mac3.14.3;
+actual Linux remains NOT_RUN. Final archive saferev-isu-1b9473e7630fc2c8.zip27308bytes,
+SHA1b9473e7630fc2c888f706fa4cb51fe6ea5fead00b6fdff70ed61f77d5542952.
+Earlier archives superseded/retained. Corrected exact runbook SHA argument avoids
+interactive-input/heredoc failure, rejects mismatch/duplicates/existing destinations.
+Historical Q2 test corrected to read actual cumulative phase counts from copied ledger
+without writes; prior full-suite failure and approval-service usage-limit rejection
+retained, final rerun approved/passed. No product research guard/ledger changed.
+Prompt synchronized; actual existing automation status PAUSED was preserved, along
+with5hour cadence/destination/notifications. No inferred reactivation. Git checkpoint
+verification follows docs/maintenance/GITHUB_SYNC.md; current receipt in bundle outputs.
+
+Next immediate action: user transfers the final code ZIP using their own interactive
+SSH, then runs init → offline selftest → actual doctor as the runbook specifies.
+Return result/error only, never identity/keys. Stop before download if any test or
+namespace proof fails. If these pass, explicit runtime install → temporary empty
+server → metadata/tunnel checks. Do not use earlier loose installer sections.
+Lab allocation/quota/model staging and finite inference protocol remain later gates;
+14qualification/0study/caps16/88/104 unchanged, no new calls. Resolve retained C2
+HTTP401 completion accounting before another dispatch. Current88study cap cannot
+fit90planned calls; a later concrete freeze/reforecast decision is required. No
+scope/acceptance waiver. Fixed start/deadline/24hour plan/20hour cutoff and historical
+active time UNKNOWN remain; record only this unit's measured prospective interval.
+
+## Earlier ISU setup guidance — retained history, superseded by isolated bundle
+
 
 User now reports SSH access to research-linux1.ece.iastate.edu and requests an Ollama
 setup guide with a subagent. Bounded read-only subagent review completed; series mode

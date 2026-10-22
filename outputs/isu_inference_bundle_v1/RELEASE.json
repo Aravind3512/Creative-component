@@ -1,0 +1,40 @@
+{
+  "status": "LOCAL_BUNDLE_VERIFIED_TARGET_NOT_RUN",
+  "archive": "saferev-isu-1b9473e7630fc2c8.zip",
+  "sha256": "1b9473e7630fc2c888f706fa4cb51fe6ea5fead00b6fdff70ed61f77d5542952",
+  "bytes": 27308,
+  "superseded_archives": [
+    "saferev-isu-7809d1fffa2b1275.zip",
+    "saferev-isu-8a09a1c7415476a0.zip"
+  ],
+  "focused": {
+    "passed": 50,
+    "skipped": 1,
+    "subtests_passed": 21,
+    "seconds": 10.56
+  },
+  "full_pytest": {
+    "passed": 1225,
+    "skipped": 1,
+    "subtests_passed": 21,
+    "seconds": 46.35
+  },
+  "ruff": "PASSED",
+  "strict_mypy": {
+    "status": "PASSED",
+    "source_files": 109
+  },
+  "actual_isu_execution": "NOT_RUN",
+  "actual_python39_interpreter": "NOT_RUN",
+  "python39_grammar": "PASSED",
+  "model_calls": 0,
+  "runtime_or_model_downloads": 0,
+  "automation_status_preserved": "PAUSED",
+  "qualification_attempts_unchanged": 14,
+  "study_attempts_unchanged": 0,
+  "caps_unchanged": [
+    16,
+    88,
+    104
+  ]
+}

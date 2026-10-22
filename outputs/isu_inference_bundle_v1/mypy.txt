@@ -1,0 +1,2 @@
+src/saferev/model_runtime/isu_bundle/selftest.py:387: error: Module "saferev.model_runtime.isu_bundle.server" does not explicitly export attribute "os"  [attr-defined]
+Found 1 error in 1 file (checked 109 source files)

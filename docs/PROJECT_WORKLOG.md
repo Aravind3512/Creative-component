@@ -7006,3 +7006,88 @@ metadata, followed by explicit bounded model staging/qualification.14qualificati
 0study/caps16/88/104 and old failures/closure/deadline/time gates remain unchanged.
 
 Installer review tightened prerequisite checks to test each tool separately (multi-name command lookup is not used as an all-tools guarantee); five shell blocks rechecked with bash -n. This remains unexecuted remote guidance.
+
+
+### October22 — Isolated ISU Ollama bundle implemented and locally verified
+
+Goal: deliver the user's separate-folder runtime/model-volume/output setup, detailed
+plan, final code and continuation prompt without connecting to ISU during preparation.
+User confirms Python3.9.25, /usr/bin/bwrap, no earlier installer run. Existing checkout
+main at ee532798168adbec29d8f1481f9496c73b78095a before this checkpoint; series mode.
+User approved finish/validate plan after interrupted implementation and Plan-mode audit.
+
+Authored src/saferev/model_runtime/isu_bundle/{__init__,server,selftest}.py implements
+stdlib-only standalone setup: private owned directories, exact config/endpoint limits,
+unchanged HOME/private bwrap identity mapping, readonly root/code/config/runtime,
+private /run/tmp/dev/proc, allowed writable mount proof, one-operation flock, fixed
+Ollama0.35.0 archive SHA/1427765407byte cache, bounded HTTPS redirects/download/time,
+manual safe tar extraction/link resolution/tree receipt, no automatic partial retry,
+foreground900second serving/8MiB log bound and owned process-group cleanup, GET-only
+raw-before-parse version/tags/ps. No research worker/provider/ledger/permit APIs changed.
+Per-process address-space/affinity limitations and shared kernel/localhost disclosed.
+No sudo/service/public bind/account/ISU connection/model download/inference occurred.
+
+scripts/build_isu_bundle.py exports only code/docs/manifest with stable metadata and
+content-addressed ZIP/SHA; no model/runtime/key/capture/registry. New tests/test_isu_bundle.py
+adapts portable unittest suite; tests/test_isu_bundle_transfer.py executes the exact
+runbook extraction body against temporary archives. Added plan docs/project/
+ISU_ISOLATED_INFERENCE_PLAN_2026-10-22.md and docs/maintenance/
+ISU_ISOLATED_INFERENCE_{README,PROMPT}.md. Older ISU_OLLAMA_SETUP guide marked superseded
+for execution; source ownership, architecture, folder map, STATE and saved continuation
+updated. Existing paths/frozen source pins/data preserved; no module moves/UI changes.
+
+Challenges/fixes: initial sandbox loopback bind EPERM resolved through normal approval
+for local fake tests; Mypy/lint issues corrected; /proc mount-root recognition, nested
+deadline preservation, forward tar-link chains/cycles/negative size and exit/kill race
+handled; wrapper-exit and bundle-only call counters no longer imply global backend
+completion. Initial redirect test expected wrong wording and was corrected. The actual
+export caught that failure, and earlier ZIPs are retained/superseded. Approved finish
+plan fixed input-inside-Python-heredoc: expected SHA is now an explicit argument, checked
+before destination writes; wrong/missing SHA, duplicate members and existing destination
+all tested. User's HOME is never reassigned. No claim of complete host-risk elimination.
+
+Full suite first retained1failure/1219pass: historical tests/test_q2_failure_inspection.py
+hard-coded13 cumulative attempts although C2 later correctly made14. Surgical test-only
+fix reads phase counts independently from the copied SQLite ledger using mode=ro,
+keeps13minimum ancestry plus byte/directory-preservation/no-dispatch assertions. No
+production guard/evidence/attempt mutated. Corrected full rerun was initially NOT executed
+because automatic approval review reported usage-limit failure, not network loss or an
+unsafe finding. Later normal approval succeeded; no bypass. All failed logs retained.
+
+Actual verification: focused50passed/1Linux-only skipped/21subtests10.56seconds;
+full no-cache pytest1225passed/1skip/21subtests46.35seconds; Ruff no-cache pass;
+strict Mypy no-cache109source files pass. Full suite includes existing Streamlit smoke
+checks; new UI smoke not applicable (UI unchanged). Final ZIP independently extracted
+using exact corrected runbook, file hashes/maintained source match, Python3.9 grammar
+pass, exported init and standalone29selftests (28pass/1Linux-only skip) pass on
+MacPython3.14.3; actual doctor refuses Darwin as expected. Real Linux/Python3.9/bwrap,
+1.43GB runtime installation/server/tunnel remain NOT_RUN; this Mac has no Linux VM.
+Evidence outputs/isu_inference_bundle_v1/README.md, RELEASE.json, release_export/,
+focused_release.txt, pytest_release.txt, ruff_release.txt, mypy_release.txt and failures.
+
+Final archive saferev-isu-1b9473e7630fc2c8.zip27308bytes/SHA
+1b9473e7630fc2c888f706fa4cb51fe6ea5fead00b6fdff70ed61f77d5542952.
+Earlier7809d1ff/8a09a1c7 ZIPs explicitly superseded. Exact registry snapshot taken:
+189450082bytes/SHAe1a6178daa33c0c7ee5ec95607983f7b82f509300fc5378cd7a0acddc425eaa4,
+unchanged archive/marker; oversized active file never staged. Origin fetched:0ahead/0behind
+before checkpoint. Private commit/push/remote SHA/tree verification is final save step.
+
+Existing heartbeat updated via automation tool; prompt exactly matches saved fence,
+receipt automation_verification.json. Actual pre-existing status PAUSED preserved,
+along with5hour recurrence, thread/destination/name/notification policy. No duplicate
+or silent restart. Saved header corrected to observed PAUSED rather than old ACTIVE.
+Observed resumed unit 2026-10-22T16:04:38+00:00→2026-10-22T16:10:33.104663+00:00,
+355.10seconds through this checkpoint write; earlier interrupted
+unit/historical cumulative active time UNKNOWN, never reset/invented. Fixed Oct25 deadline,
+24hour plan/20hour feature cutoff unchanged. All fourteen qualification reservations,
+zero study and16/88/104caps unchanged; no automatic budget consumption or resampling.
+
+Next immediate step after save: user transfers final ZIP through their own interactive
+SSH, verifies explicit SHA, runs init→offline selftest→actual doctor and returns result/
+error only, never volume/identity/keys. Stop before install on any failure; no unsandboxed
+fallback. After target pass, explicit pinned runtime install→temporary empty ISU11435
+server→GET metadata/Mac11436 tunnel→shutdown evidence. No connection by Codex in this
+preparation. Lab allocation/model staging/finite new qualification, C2 HTTP401 completion
+accounting, domain-worker bridge/real qualification and later study remain.88study cap
+cannot fit90planned calls; later concrete freeze/reforecast decision needed. Software
+bundle readiness is distinct from target/model/study/original research completion.
