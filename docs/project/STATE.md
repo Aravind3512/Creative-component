@@ -27,6 +27,8 @@ impact,1deferred absent event status;5752report bytes. Registry and both researc
 SQLite hashes unchanged,0model calls/registry writes/applications. Evidence:
 outputs/readable_change_report_v1. Checks22focused/1152fullpytest, Ruff and strict
 Mypy104files pass. Previous Q2 failure panel and simulation history remain available.
+Feature checkpoint1a0e4f25c5a6ba3991c0e364fd8cc038f6d6208b remotely verified,
+matching treef3de86b2586524b987f163a5646a4a117cd6cbaa; checkout clean after push.
 
 No pending compute question or new inference authority. Next research-critical work
 requires available compute plus a separately approved bounded protocol: qualify the

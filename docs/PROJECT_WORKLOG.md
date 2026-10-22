@@ -6731,3 +6731,8 @@ plain-language map; exact prompt matches STEP2_WORK_PROMPT and cadence/destinati
 notification preference remain unchanged. Receipt readable_change_report_v1/automation.json.
 Exact registry snapshot still matches unchanged bytes before checkpoint. No code tests
 were repeated for these documentation/continuation saves.
+
+Feature checkpoint1a0e4f25c5a6ba3991c0e364fd8cc038f6d6208b verified at private
+origin/main; matching treef3de86b2586524b987f163a5646a4a117cd6cbaa and clean checkout.
+The readable-report increment and requested status/workflow map are complete.
+No original research, real-model or study gate was advanced by the export.
