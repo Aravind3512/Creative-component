@@ -1,10 +1,29 @@
 # Current state and next-session handoff
 
 Project: **Can Language Models Understand What an Update Actually Changes?**
-Package: `saferev` / SafeRev. Updated October 21, 2026 UTC (October21 America/Chicago).
+Package: `saferev` / SafeRev. Updated October 22, 2026 UTC (October22 America/Chicago).
 Existing checkout/main: `/Users/aravindadari/Documents/Codex/2026-09-20/i-a`.
 Verified checkout HEAD at October 16 startup: `b8d967588a24315092cc685a40201286a0d8f2e0`.
 The worklog is the single live tracker; this file is the compact recovery summary.
+
+## Latest access check — October22, 2026
+
+User requested rechecking the Ollama access they provided. Read-only local API checks
+succeeded: Ollama0.35.0, qwen3:4b at the original digest, no currently loaded model.
+Codex configuration now selects gemma4:31b:cloud. SafeRev still hardcodes local
+qwen3:4b, so that project path does not inherit the Codex cloud model selection.
+Access is present; describing Ollama itself as unavailable is incorrect. The prior
+local timeout remains historical evidence. Cloud endpoint/account access, costs,
+project delivery and actual inference performance are NOT validated by these metadata
+checks. No credentials inspected, model calls, downloads or user-server shutdown.
+Evidence outputs/ollama_access_check_2026-10-22/metadata.json.
+
+Next: establish the exact intended project cloud route and cost/data-delivery bounds,
+then prepare a concrete finite qualification proposal before any inference. No hosted
+charges, cloud source delivery or new model experiment is inferred from a request to
+check access. Q2 stays stopped; counters13qualification/0study and caps16/88/104 remain.
+Do not repeat the old generic compute-unavailable question or resample Q2. Distinguish
+configured cloud model, successful local metadata access and qualified research runtime.
 
 ## Current recovery summary — October21, 2026 UTC
 

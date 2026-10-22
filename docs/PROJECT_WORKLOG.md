@@ -6736,3 +6736,31 @@ Feature checkpoint1a0e4f25c5a6ba3991c0e364fd8cc038f6d6208b verified at private
 origin/main; matching treef3de86b2586524b987f163a5646a4a117cd6cbaa and clean checkout.
 The readable-report increment and requested status/workflow map are complete.
 No original research, real-model or study gate was advanced by the export.
+
+### October22 — User-requested Ollama access recheck
+
+User said they provided Ollama access and requested a fresh check. Existing binary
+/usr/local/bin/ollama exists; user-owned process listens on localhost11434. Initial
+sandbox loopback requests were denied; explicit read-only escalation succeeded for
+GET /api/version,/api/tags,/api/ps using bounded_http (1MB/5second bounds). Version
+0.35.0; only qwen3:4b listed, same original359d7dd4...digest/2497293931bytes; no loaded
+models. One initial helper import typo failed before network access and was corrected
+to the existing read_response API. No generation, download, cloud call or account/
+credential change. The user's server was not stopped; its lifecycle is not ours.
+
+Read only nonsecret model/provider-selection metadata from Codex config: configured
+model gemma4:31b:cloud, no top-level provider details. This is a material distinction:
+Codex's cloud model selection is separate from SafeRev's hardcoded local qwen3:4b
+endpoint. Ollama access is present; prior generic compute-unavailable wording was
+imprecise. Neither this selection nor local metadata proves cloud inference access,
+project integration, cost permission or real-input performance. Old Q2 timeout remains
+valid historical evidence, terminal stop unchanged. No qualification/study reservations
+were created; actual13/0 and approved16/88/104 remain.
+
+Sanitized evidence outputs/ollama_access_check_2026-10-22/metadata.json. State/prompt
+record the new fact and distinguish access/integration/qualification. Next establish
+the exact intended project cloud route and cost/data-delivery bounds, then prepare a
+concrete finite protocol before new inference. Do not repeat the old generic resource
+question, reuse stopped Q2 capacity, inspect credentials or incur hosted charges.
+Documentation/metadata-only change: maintained diff and registry snapshot/checkpoint;
+no unchanged code tests rerun. Existing app feature/research gates otherwise unchanged.
