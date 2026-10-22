@@ -27,14 +27,25 @@ approved user-space runtime/model staging → temporary loopback server → SSH 
 Mac11436 toISU11435 → metadata → separately approved finite qualification. Existing
 Mac Ollama11434 stays separate. No public/permanent service or credential sharing.
 
-Next immediate action: user runs guide section2 in existing ISU shell and confirms
-section3 limits/storage/installation/forwarding policy. Then prepare exact confirmed
-runtime/model setup and a finite qualification proposal. No assumption of Slurm,
-sudo, GPU, model download or new inference. Local weights use ISU compute; cloud
-models still compute remotely. C3 cloud-signin proposal remains unapproved and is
-not required while this alternate route is assessed; do not keep prompting sign-in.
-C2/Q2 remain stopped;14qualification/0study, caps16/88/104, unresolved C2 auth-rejection
-accounting and fixed deadline/active-time UNKNOWN constraints remain unchanged.
+Follow-up diagnostics received:2sockets×10physical cores×2threads=20cores/40logical
+CPUs; AVX2 present. Only MatroxG200eR2 display adapter shown, no compute GPU/device
+reported; plan CPU-only unless a separate assigned GPU is identified. curl/tar/zstd/
+timeout/taskset/lspci available; Ollama/srun/sbatch/qsub/screen not found on PATH;
+module type printed nothing. Quota command stderr was suppressed and no output
+appeared, so quota remains UNKNOWN. Unlimited shell CPU/memory limits are not a lab
+allocation. Evidence diagnostics_v2.json retains user observations; no direct remote
+verification or new experiment. Do not repeat the completed hardware scan.
+
+Next immediate action: confirm section3 permitted CPU/RAM/runtime/storage and user-space
+installation/SSH forwarding; optionally obtain unsuppressed quota error for clarification.
+Proposed initial resource request8CPUthreads/16GiBRAM/10GiBstorage/30minute window is a
+planning request, not granted capacity or a measured requirement. Then provide exact
+confirmed temporary CPU runtime/model staging commands; benchmark the existing small
+model before relying on speed. No assumption of scheduler/sudo/GPU/download/inference.
+C3 remains unapproved and unnecessary while this alternate route is assessed; avoid
+repeating cloud-signin or unanswered allocation questions. C2/Q2 remain stopped;
+14qualification/0study,caps16/88/104, unresolved C2 rejection accounting, fixeddeadline
+and unknown historical cumulative active time remain unchanged.
 
 ## Current result — October22 C2 stopped on cloud authentication
 

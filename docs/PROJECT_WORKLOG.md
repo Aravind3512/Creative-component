@@ -6944,3 +6944,29 @@ Next user read-only output plus permitted CPU/RAM/window/storage/installation/fo
 limits, then exact confirmed setup commands and finite new qualification proposal.
 C3 stays unapproved; ISU assessment takes current priority, no repeated cloud401/sign-in
 question. Update existing continuation in place and private checkpoint this guidance.
+
+
+### October22 — ISU follow-up diagnostics narrow setup to CPU-only planning
+
+User returned requested read-only checks. Topology2sockets×10cores×2threads establishes
+20physical/40logical CPUs, AVX2 available. Only MatroxG200eR2 display adapter and no
+GPU device paths reported; plan CPU-only, while an assigned GPU elsewhere remains
+possible. curl/tar/zstd/timeout/taskset/lspci on PATH; Ollama/nvidia-smi/srun/sbatch/
+qsub/screen absent from command lookup; module printed no definition. Quota had no
+output with stderr suppressed: cannot infer no quota or even working quota utility.
+Unlimited ulimit values and low load are not permission to consume shared capacity.
+
+Retained sanitized user observations in diagnostics_v2.json, original hardware report
+unchanged; updated canonical current state and setup guide next step. No remote login,
+install/download/model call/account action or experiment. Hardware observation remains
+user-reported, not directly verified. Existing frozen protocols/counters14qualification/
+0study/caps16/88/104 unchanged. No code changed or unchanged tests rerun; guide edit
+adds no new shell block. Maintained diff/JSON checks and registry checkpoint only.
+
+Next confirm lab allocation/runtime/model storage/user-space installation/forwarding.
+Suggested concrete request8threads/16GiBRAM/10GiBstorage/30minutes is a request, not a
+right or proven need. Optional unsuppressed quota command can clarify the empty output.
+Do not repeat identical CPU/GPU scans or unanswered permission questions. After limits
+are known, provide exact temporary CPU setup/model staging and new finite qualification
+proposal; more RAM has not established faster inference. Existing deadline/time gates
+and C2 authentication-rejection resolution remain; ISU setup is not study completion.

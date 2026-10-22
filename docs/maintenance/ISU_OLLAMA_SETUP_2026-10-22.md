@@ -189,6 +189,12 @@ later dispatch. No study/semantic/application gate advances just because a serve
 
 ## Next immediate action
 
-Run section2 and return output; obtain section3 allocation/storage guidance. Then
+Section2 output has now been supplied:20physical cores/40threads andAVX2, only Matrox
+display hardware visible, no Ollama/scheduler/screen on PATH, quota still unknown because
+errors were suppressed. Plan CPU-only; no further identical hardware scan is needed.
+Obtain section3 allocation/storage guidance. A concrete initial request is8CPUthreads,
+16GiB RAM,10GiB storage and a30minute temporary window; it is not an allocation or
+performance promise. If quota needs clarification, run `command -v quota` then
+`quota -s` without suppressing stderr and return the output. Then
 select the exact existing/runtime/model staging path and prepare only the confirmed
 setup commands. No actual remote readiness/speed is claimed by this guide.
