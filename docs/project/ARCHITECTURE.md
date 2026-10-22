@@ -946,3 +946,18 @@ No local config, worker admission, frozen experiments or replay guards are alter
 Ownership: model integration; tests/test_cloud_preparation.py. Full required commands
 remain those above. C2 is a proposed separate actual dispatcher/permit/ledger/recovery
 increment, not present or authorized by C1. Evidence: outputs/ollama_cloud_c1_preparation_v1/.
+
+
+## October22 — C2 authored-only actual diagnostic
+
+model_runtime/cloud_probe.py owns the separate immutable CloudManifest/CloudLedger and
+actual relay dispatcher, with exact authored-input pin and external nonapply permit.
+C2 appends week_cloud_c2/case/raw tables to the existing budget database and at most2
+qualification rows, retaining thirteen prior rows/caps16/88/104. Shared worker lock,
+raw-before-parse, fixed365second case deadline,180second call bound, zero retries,
+terminal caching/completed-stage recovery and interrupted-call rejection apply.
+It cannot admit a real packet or apply a change. scripts/run_cloud_c2.py is thin
+orchestration requiring the existing database and external manifest hash; --help has
+no side effects. Tests/test_cloud_probe.py uses synthetic ledgers and mock HTTP only.
+Actual model readiness depends on separately retained run evidence. Cloud preparation
+C1 stays mock-only; historical gateway/worker/Q2/replay paths are unchanged.

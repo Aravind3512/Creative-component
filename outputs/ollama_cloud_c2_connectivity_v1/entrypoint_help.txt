@@ -1,0 +1,11 @@
+usage: run_cloud_c2.py [-h] --database DATABASE
+                       --manifest-sha256 MANIFEST_SHA256 --result RESULT
+
+Run/resume an already approved and pinned C2; never initialize or extend a
+protocol.
+
+options:
+  -h, --help            show this help message and exit
+  --database DATABASE
+  --manifest-sha256 MANIFEST_SHA256
+  --result RESULT

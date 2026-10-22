@@ -6,6 +6,24 @@ Existing checkout/main: `/Users/aravindadari/Documents/Codex/2026-09-20/i-a`.
 Verified checkout HEAD at October 16 startup: `b8d967588a24315092cc685a40201286a0d8f2e0`.
 The worklog is the single live tracker; this file is the compact recovery summary.
 
+## Active C2 checkpoint — October22, before actual cloud dispatch
+
+User approved C2 authored-only cloud test. Separate cloud_probe.py ledger/runner and
+scripts/run_cloud_c2.py implemented; focused40/full1192pass39.77seconds, Ruff pass,
+strict Mypy106files pass, CLI help smoke pass. No UI changes. Fixed manifest/source
+input/config/dependency/permit pins and database backup are retained in
+outputs/ollama_cloud_c2_connectivity_v1/. Manifest SHA
+242b8219ba2571490e8cda929b41477c952e5db4166d97500939682c0bd4b18c.
+Actual calls still0 for C2; cumulative13qualification/0study, caps16/88/104 unchanged.
+
+Next after this private checkpoint: register immutable C2 manifest in existing ledger,
+read at most3 bounded local metadata endpoints and run at most2 authored-only cloud
+calls through the signed-in local relay. No real-source upload, paid upgrade, retry,
+pull, installation, study or application. Stop first operational failure; unresolved
+backend prevents further inference. Terminal resume returns retained result/no HTTP;
+completed-stage recovery does not redispatch, and fixed case deadline never resets.
+Existing user-owned daemon remains untouched. All old experiments remain terminal.
+
 ## Current checkpoint — October22 C1 offline cloud preparation complete
 
 User approved C1 offline preparation; implemented model_runtime/cloud_preparation.py

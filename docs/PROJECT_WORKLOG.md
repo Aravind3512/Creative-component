@@ -6829,3 +6829,34 @@ and verify separate C2 bounded dispatcher/immutable manifest/nonapply permit/led
 recovery; only then at most2 approved authored-only calls. No study/replay/allocation
 change, retries or terminal-Q2 reuse. Later actual real domain integration, separate
 real qualification, frozen study and recovery/release/original research gates remain.
+
+
+### October22 — C2 approved software ready; pre-dispatch checkpoint
+
+C1 checkpoint4f502b2c624861b70865af594435203cba80512a is verified private origin/main,
+tree63c1ed196bfbf2294e161baa6da0ac08be47755b. Its raw failed-test logs have original
+whitespace warnings; preserved rather than rewritten. Maintained code/docs diff passes.
+
+Implemented additive model_runtime/cloud_probe.py and scripts/run_cloud_c2.py under
+model-integration ownership, tests/test_cloud_probe.py. C2 validates exact fixed authored
+input/config/dependencies/nonapply permit, appends immutable protocol tables to existing
+ledger, reserves before dispatch, bounds raw bytes/time/calls, rejects unknown model/
+IDs/malformed responses, caches terminal/stage records and forbids resampling. Fixed
+UTC365second case window survives resume. Shared nonblocking worker lock serializes
+inference. No catalog mutation or worker/provider registration. Old modules unchanged.
+
+Tests:40focused pass2.88seconds; full1192pass39.77seconds; Ruff no-cache pass; strict
+Mypy106files pass; CLI help smoke and maintained diff pass. Initial lint formatting/
+Literal annotation issues corrected. Added explicit previous-stage failure check on
+review. Deterministic cases cover invalid/stale input/permit/config/external pin,
+failed/malformed/capped/unknown-ID responses, unresolved timeout, terminal/partial-stage
+resume, duplicate/extra reservations and expired window. These are software mock results,
+not cloud performance or accuracy. No UI change; existing UI suite included.
+
+Manifest242b8219ba2571490e8cda929b41477c952e5db4166d97500939682c0bd4b18c,
+source input/C1 config and code/dependencies pinned before dispatch. Raw database backup
+before_c2.sqlite and before.json retained; original actual ledger still SHA99f1b24a...,
+13qualification/0study; caps16/88/104 unchanged. Next checkpoint first, then register
+C2 and at most2 approved actual authored cloud calls, stopping first operational failure.
+No real-source/model download/paid charge/study/replay authority. Historical cumulative
+time UNKNOWN; fixed deadline/24hour/20hour constraints remain.

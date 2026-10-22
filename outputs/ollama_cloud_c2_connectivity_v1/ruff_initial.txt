@@ -1,0 +1,44 @@
+E501 Line too long (104 > 100)
+   --> src/saferev/model_runtime/cloud_probe.py:226:101
+    |
+224 |                 raise ValueError("C2 raw requires pending owned attempt")
+225 |             size, seq = db.execute(
+226 |                 "SELECT coalesce(sum(length(bytes)),0),count(*) FROM week_cloud_raw WHERE attempt_id=?",
+    |                                                                                                     ^^^^
+227 |                 (attempt,),
+228 |             ).fetchone()
+    |
+
+E501 Line too long (107 > 100)
+  --> tests/test_cloud_probe.py:26:101
+   |
+24 | @pytest.fixture
+25 | def setup(tmp_path):
+26 |     source = json.loads(Path('outputs/ollama_cloud_c1_preparation_v1/c2_authored_input.json').read_bytes())
+   |                                                                                                     ^^^^^^^
+27 |     packet = ResearchPacket.model_validate(source['packet'])
+28 |     extraction = ExtractedCatalog.model_validate(source['current_extraction'])
+   |
+
+E501 Line too long (101 > 100)
+  --> tests/test_cloud_probe.py:70:101
+   |
+68 |         else:
+69 |             result={'decision':'DEFER','operations':[],'preserve_ids':[],
+70 |                     'lifecycle':'NONE','reference_indices':[], 'reason':'PRIVATE_ANNOTATOR_SENTINEL'}
+   |                                                                                                     ^
+71 |         if self.failure=='ids':
+72 |             result.update(decision='PRESERVE',preserve_ids=['unknown'])
+   |
+
+E501 Line too long (107 > 100)
+  --> tests/test_cloud_probe.py:77:101
+   |
+75 |             'done_reason':'length' if self.failure=='length' else 'stop',
+76 |             'eval_count':50,
+77 |             'message':{'role':'assistant','content':'bad' if self.failure=='json' else json.dumps(result)},
+   |                                                                                                     ^^^^^^^
+78 |         })
+   |
+
+Found 6 errors (2 fixed, 4 remaining).
