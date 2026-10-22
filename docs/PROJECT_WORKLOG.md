@@ -6906,3 +6906,5 @@ against saved automation (receipt in C2 evidence). No repeated code tests for th
 prose/outcome saves. Next user sign-in/decision, then only the approved bounded
 protocol; otherwise no repeated401 or stopped-case dispatch. Final private checkpoint
 and remote SHA/tree verification follow; registry exact snapshot refreshed first.
+
+Receipt precision correction: terminal_resume.json measures1.782410667seconds (rounded1.78), not the earlier1.81 whole preservation helper duration. Database equality/0calls facts unchanged. C2 outcome checkpointadb6fe6 saved remotely; final maintained-doc/continuation correction follows without rerunning unchanged tests.

@@ -15,7 +15,7 @@ an authentication blocker, not a cloud model-speed/accuracy result. Actual14qual
 fixture, model download, account action, application or user-daemon shutdown.
 Evidence outputs/ollama_cloud_c2_connectivity_v1/result.json, actual raw/request/attempts,
 backup/preservation and terminal-resume receipts. All21old tables/first13rows unchanged;
-terminal CLI resume1.81seconds returns same failure with byte-identical database/0calls.
+terminal CLI resume1.78seconds returns same failure with byte-identical database/0calls.
 Generic backend flag for row14 remains unresolved because HTTP rejection has no done
 marker; no further inference until explicit rejection/completion evidence is accounted.
 

@@ -11,7 +11,7 @@ Before dispatch: focused40pass2.88seconds, full1192pass39.77seconds, Ruff no-cac
 strict Mypy106files, CLI help smoke and maintained diff pass. Deterministic tests
 cover malformed/capped/wrong-ID/HTTP/timeout failures, raw retention, stage/terminal
 resume, duplicate/extra/interrupted reservations, stale permit/input/config/pin and
-expired deadline. No UI changed. Actual CLI terminal resume1.81seconds returned the
+expired deadline. No UI changed. Actual CLI terminal resume1.78seconds returned the
 same failure with byte-identical SQLite and no network/counter writes. All21old tables
 and first13attempts compare equal to before_c2.sqlite. before/after backups retained.
 
