@@ -979,3 +979,26 @@ Target run/check contract is in docs/maintenance/ISU_ISOLATED_INFERENCE_README.m
 Runtime and model volume are not committed, copied back or used as project trackers.
 Endpoint ISUloopback11435/Mac tunnel11436. Python3.9 grammar checks do not replace
 target self-tests or bwrap proof; per-process limits are not aggregate allocation.
+
+
+## Offline scoped outcome accounting — independent development feature
+
+Feature owner revision/scorecard.py validates authored expected cases and recorded
+outcomes, compares stable-ID catalogs through claim_contract.claim_content and
+research_contract.validate_catalog, and emits intended/recorded structural scorecards.
+It imports shared contracts only; it never invokes model gateways, ResearchStore,
+source/registry admission or guarded_replay. Existing pinned modules remain untouched.
+revision/scorecard_demo.py supplies explicitly authored development profiles and a
+`python -m saferev.revision.scorecard_demo` CLI; --output creates only a new file.
+ui/scoped_scorecard.py owns lazy presentation/download/state invalidation, composed by
+ui/research.py under the existing baseline tab. Definitions/tests are distinct from
+legacy unscoped benchmark.py and future frozen study/reference procedures.
+
+Measure expected change achieved/missed, wrong/unexpected mutations, unaffected
+preservation, terminal accounting, exact structural state and joint decision/state
+agreement. All ratios retain denominators and undefined values; unavailable after
+snapshots remain unmeasured. Metadata-only provenance differences are excluded by the
+existing content helper. IDs are declared fixture correspondence; no text-based join.
+Input bound2MB,500cases/outcomes,100claims per catalog. Scope/time/active fields stay
+in content comparison. UI accepts only packaged authored profiles, no real-data upload.
+Focused tests: tests/test_scoped_scorecard.py and test_scoped_scorecard_ui.py.

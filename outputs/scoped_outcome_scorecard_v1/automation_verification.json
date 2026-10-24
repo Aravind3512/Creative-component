@@ -1,0 +1,13 @@
+{
+  "prompt_exact_match": true,
+  "prompt_sha256": "fe64704dfa667683fd83f3d341e6f3839ada439c6ccf021b43d19d82654d1a26",
+  "preserved": {
+    "id": "continue-saferev-goal-first-delivery",
+    "kind": "heartbeat",
+    "name": "Continue SafeRev \u2014 goal-first delivery",
+    "rrule": "FREQ=HOURLY;INTERVAL=5",
+    "status": "ACTIVE",
+    "target_thread_id": "01a1480f-fcef-77b2-997c-6f4c95b54cf1",
+    "notification_policy": null
+  }
+}

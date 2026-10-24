@@ -1,0 +1,131 @@
+{
+  "kind": "AUTHORED_DEVELOPMENT_SOFTWARE_DEMONSTRATION_NOT_STUDY",
+  "profiles": [
+    {
+      "profile": "Expected outcomes",
+      "input_sha256": "a872ae7a8c7091d6ccc717ee02d58a77e4f86d71ca59c28ce579f59ab3c31361",
+      "scheduled": 3,
+      "statuses": {
+        "COMPLETED": 3,
+        "REJECTED": 0,
+        "FAILED": 0,
+        "NOT_RUN": 0
+      },
+      "achieved": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0
+      },
+      "preserved": {
+        "numerator": 5,
+        "denominator": 5,
+        "value": 1.0
+      },
+      "completed_joint": {
+        "numerator": 3,
+        "denominator": 3,
+        "value": 1.0
+      }
+    },
+    {
+      "profile": "Preserve everything",
+      "input_sha256": "b052ab2d2930256cbf2a727e4993687174e1eb01686740d3bcf796401f9d6fbe",
+      "scheduled": 3,
+      "statuses": {
+        "COMPLETED": 3,
+        "REJECTED": 0,
+        "FAILED": 0,
+        "NOT_RUN": 0
+      },
+      "achieved": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0
+      },
+      "preserved": {
+        "numerator": 5,
+        "denominator": 5,
+        "value": 1.0
+      },
+      "completed_joint": {
+        "numerator": 1,
+        "denominator": 3,
+        "value": 0.3333333333333333
+      }
+    },
+    {
+      "profile": "Change unaffected claim",
+      "input_sha256": "013646b96d5f9970669b092411274839b0a1e96913a02f8ef8fd4257530cc6d5",
+      "scheduled": 3,
+      "statuses": {
+        "COMPLETED": 3,
+        "REJECTED": 0,
+        "FAILED": 0,
+        "NOT_RUN": 0
+      },
+      "achieved": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0
+      },
+      "preserved": {
+        "numerator": 4,
+        "denominator": 5,
+        "value": 0.8
+      },
+      "completed_joint": {
+        "numerator": 2,
+        "denominator": 3,
+        "value": 0.6666666666666666
+      }
+    },
+    {
+      "profile": "Rejected / failed / pending",
+      "input_sha256": "b8def839185c1dfa27b31f37e8c4741ebc46d645ae0f7535b9212eedc96a0029",
+      "scheduled": 3,
+      "statuses": {
+        "COMPLETED": 0,
+        "REJECTED": 1,
+        "FAILED": 1,
+        "NOT_RUN": 1
+      },
+      "achieved": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0
+      },
+      "preserved": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0
+      },
+      "completed_joint": {
+        "numerator": 0,
+        "denominator": 3,
+        "value": 0.0
+      }
+    }
+  ],
+  "new_model_calls": 0,
+  "research_attempt_caps_changed": false,
+  "source_or_registry_access": false,
+  "execution_authorized": false,
+  "study_dispatch_or_freeze": false,
+  "files_sha256": {
+    "src/saferev/revision/scorecard.py": "939ac49fa08d32b0903d70a11c2fb57b6772e99bf7c7a834bd89fb6d3ea43428",
+    "src/saferev/revision/scorecard_demo.py": "7b4b89feb14d0d873cdf68d79763aa090f891dfb04e5f144b872f58df6b05f89",
+    "src/saferev/ui/scoped_scorecard.py": "68051892cbd5ad245b2bc8997ed90a0b0e2831722b7c404fb9e998cac8000b37",
+    "src/saferev/ui/research.py": "83a6261ff4eb4f5cdf432eb948a11fa7d7c54863c2de619cbe8385e6dbc38377",
+    "tests/test_scoped_scorecard.py": "a4a79079f7896fdee8a551338fee4abbbc790a99b89bc5b0d7d0f6a39530ba56",
+    "tests/test_scoped_scorecard_ui.py": "6f381e52bba4ddbb1b02089d89f5962a3518c19e49e1f2f246d37cb992d577d2"
+  },
+  "retained_code_pins": {
+    "claim_contract.py": "009eae996f495ef5e8c8560539381a0035f8ddbebcec3a592917970a417f3c73",
+    "research_contract.py": "197093d7d40c69934eaae395ee4a59fe043cc7b9bfd8adef23896d02ac48a6cd",
+    "research_store.py": "6aeda9a15673e2ccf3579b30ef0aff3836704991b1543683d03a45ae168ce73d",
+    "research_worker.py": "c3ce7776e7a7b1292c3e2a8331f8f0c0ab5439aef481edeac12c3a0d02541329",
+    "research_model.py": "c04d1d7867b63bbc363f3677437753ab8b546f2276f40e99ff6cf5f6dca3c083",
+    "research_native.py": "41405a4e104031d1c8b673d9ae695a7a7d3108b5813dc84d379a7297eb145b6d",
+    "research_admission.py": "af36d998aa6e045c9952ad7d0c16c1f3879a9f93c4821e20b5aeb62ab4e07f47"
+  }
+}

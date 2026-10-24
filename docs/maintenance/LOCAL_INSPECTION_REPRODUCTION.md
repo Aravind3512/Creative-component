@@ -228,3 +228,26 @@ model path must pass runtime qualification and any source/permit prerequisites;
 completion of one path does not imply the other is finished. Even a supporting
 verification judgment cannot grant an execution permit. Full study work also needs
 its separately approved input/method/runtime freeze and fixed-case accounting.
+
+
+## Offline scoped outcome scorecard
+
+While the user configures ISU/Nova, use Revision research → Baseline scorecard →
+Scoped outcome scorecard. Select a source family and authored outcome profile, then
+Build scoped scorecard. Try Preserve everything:5/5unaffected claims remain, but the
+required change is0/1 and only1/3decisions+states match. Try Rejected / failed / pending:
+all3scheduled cases remain visible; intended and recorded snapshots differ, and two
+unmeasured after-states are not credited as preserved. Download JSON/Markdown. Changing
+family/profile invalidates the old result until another explicit build.
+
+CLI from repository root:
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -m saferev.revision.scorecard_demo --family WZDX --profile 'Preserve everything'
+PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -m saferev.revision.scorecard_demo --family NWS --profile 'Expected outcomes' --format json
+```
+
+For a new output path use --output; existing output files are refused. This is
+controlled structural agreement only, with zero model calls, replay, source/registry
+access or real-data quota. Actual LLM annotation/separate LLM verification and study
+remain gated. No server setup is required for this software feature.

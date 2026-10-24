@@ -1,0 +1,8 @@
+{
+  "recovery_checkpoint_utc": "2026-10-24T12:48:21.945344+00:00",
+  "known_first_clock_previous_implementation": "2026-10-24T04:03:18Z",
+  "known_clock_current_recovery": "2026-10-24T09:40:21Z",
+  "historical_active_hours": "UNKNOWN",
+  "interruption_wait_gap_not_counted": true,
+  "new_model_attempts": 0
+}

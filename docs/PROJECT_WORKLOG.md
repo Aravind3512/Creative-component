@@ -7101,3 +7101,98 @@ following save adds only that receipt and aligned shared state/worklog; code/exp
 unchanged, no tests/model/source scans repeated. Registry snapshot repeated solely
 because policy requires exact bytes before every checkpoint. Next action remains
 user-run final ZIP transfer/init/selftest/doctor on ISU, not an automatic connection.
+
+
+### October23 user task / October24 UTC recovery — Offline scoped outcome scorecard
+
+Goal: follow the user's new instruction to leave server/Nova setup (user plans
+Sunday/Monday) and implement a useful independent feature. Keep highest research
+priority: supported change with unaffected-claim preservation. Selected development
+feature scores declared authored prior/expected/intended/recorded scoped states,
+without compute, new collection, real-source admission, reference generation or replay.
+Existing checkout/main at ad5a93bd7b85c82dee3423a49e7609c0b38cb3ba; no prior dirty edits.
+
+Plan stated before implementation: pure scoped scorer→controlled examples and readable
+reports→read-only local UI→required verification/checkpoint. Implemented new
+src/saferev/revision/scorecard.py, scorecard_demo.py, ui/scoped_scorecard.py;
+minimal import/call in ui/research.py under existing Baseline scorecard tab. Tests:
+test_scoped_scorecard.py and test_scoped_scorecard_ui.py. No old module moved or
+frozen research boundary changed;7original boundary SHA values equal HEAD, verified.
+Architecture/ownership/folder map/reproduction guide/STATE/current prompt updated.
+Graph generation2026-10-18T04:25:31Z1071nodes5005edges checked first; graph identifies
+legacy benchmark.score_baseline/replay_case and guarded_replay. New source_views modules
+not_tracked; direct source read used. New feature is additive and does not modify pins.
+
+Scorer validates ContractModel/ScopedClaim/100claim catalogs, rejects duplicate IDs,
+nonfixture source providers, unscheduled/duplicate outcomes and unchecked copies.
+Stable authored IDs define correspondence; no text rematching. claim_content includes
+geography/affected scope/time/active, excludes provenance-only changes. Every scheduled
+case retained; absent outcome becomes NOT_RUN. Null after-state means unmeasured,
+empty supplied catalog means a measured empty state. Intended and recorded catalogs
+scored separately; REJECTED can retain bad intended content but must preserve exact
+prior recorded snapshot. FAILED/NOT_RUN cannot invent recorded states. PRESERVE/DEFER
+cannot carry structural mutations. Rejections cannot pass completed joint agreement
+merely because recorded state is unchanged.2MBinput/export,500case/outcome bounds;
+CLI --output refuses overwrite. No executor, permits, model, DB, source or registry calls.
+
+Ratios retain numerator/denominator/null at zero. Report required changes achieved/missed,
+unaffected preserved/altered, actual/unexpected/wrong/unsupported mutations, exact states,
+decision agreement, completed decision+state agreement, unmeasured cases/claim totals,
+terminal counts and explicit DEFERs. HTML/Markdown text escaped. Intended/recorded
+snapshots are supplied authored fixtures, never fabricated model results or asserted
+applications. Existing unscoped baseline remains separate; no frozen study metric,
+method/input/runtime freeze or real-source quota credit is established.
+
+UI: Revision research→Baseline scorecard→Scoped outcome scorecard. Explicit Build
+button; source/profile switch invalidates stale result/download. Intended/recorded
+summary and case tables, detailed IDs, JSON/Markdown downloads. No UI redesign.
+Authored profiles expected, preserve-all, altered unaffected, and rejected/failed/pending.
+Actual WZDx supplied examples: preserve-all5/5unaffected but0/1required changes and
+1/3completed joint matches; over-revision1/1change but4/5preserved; failure profile
+1rejected/1failed/1notrun,0/3joint,2unmeasured after-states. Four profiles' inputs/outputs
+retained in outputs/scoped_outcome_scorecard_v1; all4source families covered by tests.
+This development demonstration is not the scheduled twelve-case model study.
+
+Review: bounded explorer confirmed reuse boundaries and5consequential pitfalls—scope
+loss in legacy scoring, preserve-all's misleading preservation, hidden rejected intent,
+failed/unrun omission and implicit ID rematching. Parent implementation/review covered
+these, with UI worker adding stale-selection guards. Workers owned disjoint files,
+no revert/commit/deployment. UI worker completed files but stopped on service usage
+limit; its old session47400 was missing at recovery. No blind duplicate job: parent
+inspected work and revalidated UI. Initial lint diagnostics corrected by formatting;
+core35tests pass6.25seconds, initial Ruff/Mypy pass. No inference/retries occurred.
+
+Actual final checks: focused40pass7.81seconds including core, new UI and old scoped
+inspector. Full no-cache pytest1264passed/1Linux-only skip/21subtests40.25seconds;
+Ruff no-cache pass; strictMypy112source files pass. AppTest component and actual app
+composition pass; network/ResearchStore/worker/replay seams forbidden in UI test,
+no research-dir files created; selection changes remove exports. Core covers wrong
+values, ADD/RETRACT/missing IDs, scope/time/active, provenance-only updates, zero
+ratios, empty/missing catalogs, rejected matching state, invalid copies and CLI overwrite.
+No actual model inference executed; deterministic checks establish only software behavior.
+Full stdout/evidence in pytest_full.txt, ruff_full.txt, mypy_full.txt and
+focused_verification.json. No unchanged tests will be repeated for prose-only save.
+
+Current wake initially had only temporary-folder write access. Requested specific
+existing project write permission; granted for turn. This was a filesystem permission
+change, not a new research/server decision. Existing automation updated through tool;
+actual pre-update status ACTIVE preserved,5hour cadence/thread/name/notification
+policy preserved; saved prompt exact-match proof retained. Prior documented PAUSED
+header corrected to current observed ACTIVE; no implicit restart by this increment.
+New prompt supersedes server-wait-only next action and preserves all restrictions.
+
+Recovery checkpoint 2026-10-24T12:48:21.945344+00:00; prior first known implementation clock04:03:18Z,
+current recovered clock09:40:21Z. Usage interruption gap not counted as active work;
+historical cumulative active time UNKNOWN, no budget reset/extension. User plans
+compute setupSunday/Monday, which may fall after fixedOct25week-one deadline; honest
+complete/partial report remains due at first available deadline window.14qualification/
+0study,caps16/88/104, unresolved C2 rejection accounting and88vs90study mismatch unchanged.
+
+Next immediate step: save exact registry snapshot and coherent private GitHub checkpoint,
+then inspect/use the new offline scorecard or address concrete feedback/reproduction
+defects while user sets up ISU/Nova. Actual model qualification and real-domain workflow,
+references/frozen study/guarded eligible replay remain gated; do not rerun stopped
+Q2/C2/O1 or auto-connect/download/upload. Week-one software progress is distinct from
+model/study/original research closure. No full-project completion claim.
+
+Checkpoint diff caught one duplicate terminal newline in each generated authored Markdown example. Removed only that generator-added blank line so saved export equals the renderer output; no frozen/raw/model evidence changed, no unchanged code tests repeated.

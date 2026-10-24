@@ -25,6 +25,7 @@ from saferev.schemas import NormalizedMessage, RevisionProposal
 from saferev.ui.change_inspection import render_change_inspection
 from saferev.ui.domain_inspection import render_domain_inspection
 from saferev.ui.protocol_inspection import render_protocol_inspection
+from saferev.ui.scoped_scorecard import render_scoped_scorecard
 
 MAX_UPLOAD_BYTES = 2_000_000
 MAX_RESEARCH_MESSAGES = 500
@@ -423,6 +424,7 @@ def render_research(messages: Sequence[NormalizedMessage]) -> None:
         _render_replay(cases)
     with tabs[3]:
         _render_scorecard(cases)
+        render_scoped_scorecard()
     with tabs[4]:
         render_protocol_inspection()
     with tabs[5]:

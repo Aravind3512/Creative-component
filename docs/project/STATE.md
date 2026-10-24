@@ -6,7 +6,46 @@ Existing checkout/main: `/Users/aravindadari/Documents/Codex/2026-09-20/i-a`.
 Verified checkout HEAD at October 16 startup: `b8d967588a24315092cc685a40201286a0d8f2e0`.
 The worklog is the single live tracker; this file is the compact recovery summary.
 
-## Current direction — October22 isolated ISU bundle
+## Current direction — independent offline scorecard; server setup deferred
+
+Latest direct user instruction (October23): user has server/Nova access and will set
+it up Sunday/Monday; move to an independent feature. No automatic remote connection
+or compute experiment is requested. Preserve fixed Oct25deadline and all research
+gates; deferred compute is not a deadline extension or evidence of a full release.
+
+Implemented offline scoped outcome scorecard in revision/scorecard.py and
+scorecard_demo.py, with lazy ui/scoped_scorecard.py integrated under Revision research
+→ Baseline scorecard → Scoped outcome scorecard. It compares supplied authored
+prior/expected/intended/recorded scoped catalogs, preserving explicit scope/time,
+stable IDs, failures/rejections/deferrals/unrun cases and measured/unmeasured counts.
+JSON/Markdown exports and a CLI are usable without a server or model. Existing
+unscoped baseline/frozen contracts, real source gates and guarded executor unchanged.
+This is development structural agreement, not semantic correctness, model evaluation,
+reference annotation, study dispatch/freeze or real-source quota credit.
+
+Actual checks recovered/completed at2026-10-24 UTC:40focused pass7.81seconds including
+UI/component/full-app tests; full1264pass/1Linux-only skip/21subtests40.25seconds;
+Ruff no-cache pass; strictMypy112files pass. Evidence outputs/scoped_outcome_scorecard_v1
+contains four supplied WZDx profiles: preserve-all retains5/5unaffected claims but
+misses1/1required change and matches decision+state on only1/3scheduled cases. Rejected/
+failed/pending profile keeps all3cases, intent separate from unchanged recorded catalog,
+failed/unrun snapshots unmeasured; no model output was fabricated. Review/helper work
+completed; UI worker stopped on a service usage limit, missing session handle; parent
+revalidated its files with passing focused/full checks. Current wake required restoring
+project write permission; granted for this turn. No model/source/registry operation.
+
+Next immediate action: inspect the new scorecard in the existing local app or run
+`.venv/bin/python -m saferev.revision.scorecard_demo --profile 'Preserve everything'`.
+Complete canonical/private checkpoint before reporting release. User handles server/
+Nova setup Sunday/Monday, then returns actual bundle selftest/doctor metadata. After
+that prepare a concrete bounded model/endpoint qualification decision, not a stopped
+protocol rerun. Independent software tooling does not satisfy missing real model/study
+gates.14qualification/0study,caps16/88/104, C2 rejection accounting and88vs90planned
+study-call mismatch remain. Historical cumulative active time UNKNOWN; interruption
+wait gaps are not counted as active work. Fixed start/deadline/24hour/20hour gates stay.
+
+## Earlier delivered isolated ISU bundle — retained for user setup
+
 
 User requested a plan, final code, separate runtime/model volume/outputs, localhost
 access and a detailed continuation prompt. User confirms Python3.9.25 and existing
