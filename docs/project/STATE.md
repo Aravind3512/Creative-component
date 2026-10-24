@@ -36,7 +36,9 @@ project write permission; granted for this turn. No model/source/registry operat
 
 Next immediate action: inspect the new scorecard in the existing local app or run
 `.venv/bin/python -m saferev.revision.scorecard_demo --profile 'Preserve everything'`.
-Complete canonical/private checkpoint before reporting release. User handles server/
+Private feature checkpoint ad390a467d2033042c0b10d14913b2443bde5482/tree
+f86b61e95c29660e42ac2bf2938931943704242d verified remotely with clean checkout;
+CHECKPOINT.json retains evidence. User handles server/
 Nova setup Sunday/Monday, then returns actual bundle selftest/doctor metadata. After
 that prepare a concrete bounded model/endpoint qualification decision, not a stopped
 protocol rerun. Independent software tooling does not satisfy missing real model/study

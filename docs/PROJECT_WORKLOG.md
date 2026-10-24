@@ -7196,3 +7196,11 @@ Q2/C2/O1 or auto-connect/download/upload. Week-one software progress is distinct
 model/study/original research closure. No full-project completion claim.
 
 Checkpoint diff caught one duplicate terminal newline in each generated authored Markdown example. Removed only that generator-added blank line so saved export equals the renderer output; no frozen/raw/model evidence changed, no unchanged code tests repeated.
+
+
+Offline feature persistence verified: ad390a467d2033042c0b10d14913b2443bde5482,
+treef86b61e95c29660e42ac2bf2938931943704242d, pushed private origin/main. Independent
+ls-remote and fetched remote SHA/tree equal local; checkout clean. CHECKPOINT.json
+records proof. Following save is prose/receipt only; no unchanged code tests repeated.
+The user can now use the authored scorecard while arranging server/Nova. Research
+runtime/study remain incomplete, not promoted by this checkpoint.
