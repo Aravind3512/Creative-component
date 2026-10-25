@@ -7277,3 +7277,69 @@ independent ls-remote returned the exact commit, local/tracking trees agree.
 Only the pre-existing untracked readiness report/evidence remain outside this
 checkpoint. Following receipt save changes prose only; PDF bytes and source snapshot
 remain unchanged, with no repeated product tests or research operations.
+
+### October 24, 2026 — Demo 2 Markdown presentation content base
+
+Goal: user requested professional minimal bullet content in a definite order,
+comprehensive post-Demo1 progress, technical choices/challenges/practices, actual
+working demo, risks and remaining-work timeline; Markdown only before later visuals.
+Course slot20minutes; user requests25minute preparation baseline. Confirmed group
+SC_CC_1, Sai Ujwal opening/Aravind Adari after midpoint, and TuesdayOct27Demo2 date.
+
+Recovered own report at0121610 and currentmain3b4fa19. Applied presentation-writing
+guidance; did not open a slide-generation workspace or create/export a deck because
+user explicitly scoped this step to the Markdown base. Used existing source/evidence
+context, exact saved WZDx report values and current readiness/attempt evidence.
+Preserved original submitted reports and existing untracked readiness artifacts.
+
+Credits: local Week6/Week8 PDFs found in the sibling Biweekly folder after Downloads
+metadata access was denied. Read all report pages and rendered/inspected contribution
+pages3–4 of both. Aravind's documented emphasis: source provenance/validation,
+dataset/intake/grouping/protection and registry corrections; Sai: research interface,
+model integration, comparison methods/guards and automated validation. Shared review
+and historical scope explicitly retained; presenter order is not development ownership.
+No invented later individual attribution, meeting outcome or client acceptance.
+
+Authored outputs/presentations/SC_CC_1_demo2_outline.md; updated FOLDER_MAP navigation
+and STATE only.24main/12backup slides,25:00baseline/20:00core; each presenter12:30/
+10:00, one switch afterSlide12. Optional08/10/17/20 each75seconds. Demonstration2:40,
+hardstop3:00: saved real WZDx comparison -> supplied authored profiles -> retained
+actual Q2 failure, with explicit evidence-type changes and offline fallback.
+Main slides have minimal unique bullets; detailed code/claim/graph/pilot/quota/budget/
+bug/reproduction/contribution/demo material follows ThankYou. All26feature IDs,
+14resolved-defect/limitation IDs and8risk IDs mapped. Actual diagrams/screenshots and
+PPTX/PDF rendering are future work, not claimed complete. Final filename contract
+SC_CC_1_demo2_slides.pdf/.pptx retained.
+
+Verification: independent Markdown parsing confirmed24main/12backup,1500baseline/
+1200core seconds,750/600per presenter, exactlyone speaker switch,160second demo;
+all timing-table start/end ranges match separately summed metadata.2–4bullets/main
+slide,32word maximum,467total on-slide words. No repeated technical bullet; only
+closing team credit repeats.126local references/80unique targets exist. Week6/8PDF
+contribution text matches rendered pages; Oct27,2026weekday verified Tuesday.
+Initial validation script needed non-greedy title matching and whitespace-normalized
+speaker names; corrected parser, not content/timing. Initial intentional Markdown
+hard-break spaces were replaced with blank-line paragraphs for clean maintained diff.
+No application code changed, so historical1264pass/1skip/Ruff/Mypy results reused
+and labeled historical; no unchanged product tests or experiments repeated.
+
+Timeline: four proposed biweekly windows anchored afterDemo2,Oct28–Nov10,
+Nov11–24,Nov25–Dec8,Dec9–22. Final course deadline not supplied; proposals are not
+commitments/extensions or permission for new calls. OriginalOct25week-one gate,
+14qualification/0study,16/88/104caps and all source/reference gates unchanged.
+ISU/Nova access available but unused/unqualified. User-provided rubric includes
+GitLab updates; current evidence is private GitHub plus historical GitLab URLs.
+Flagged current GitLab freshness/delivery policy for instructor confirmation; no
+GitLab access/sync, client message, target connection, model/download or automation.
+
+Next immediate step: user reviews Markdown; refresh evidence beforeOct27, confirm
+final deadline/delivery policy, then build slide visuals and final deck only when
+requested. Project compute qualification remains separately gated. Save owned
+document checkpoint under existing private GitHub policy; snapshot result follows.
+
+Final artifact QA passed after paragraph-spacing cleanup; Markdown SHA256
+189dc8df686cc6bf8870d9ebf5013928ddb8325413ae5b675f18d8593d93254b.
+Required registry checkpoint snapshot reproduced unchanged rawSHAe1a6178daa33c0c7ee5ec95607983f7b82f509300fc5378cd7a0acddc425eaa4,
+189450082bytes and existing32647777byte lossless archive; no new registry events.
+Fetch origin succeeded; main ahead/behind0/0 before staging. Existing untracked
+readiness files remain outside this task's owned checkpoint.

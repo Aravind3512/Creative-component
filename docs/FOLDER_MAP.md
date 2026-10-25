@@ -44,6 +44,7 @@ The code-review links are a local navigation view, not a portable export.
 | [Original progress report](../outputs/SafeRev_Biweekly_Project_Progress_Update.docx) | Distinct historical report; retained |
 | [Submitted Week 6 report](../outputs/SafeRev_W6_Biweekly_Project_Progress_Update.docx) | Submitted historical evidence; unchanged |
 | [Demo 1 to current progress PDF](../output/pdf/SafeRev_Demo1_to_Current_Progress_2026-10-24.pdf) / [report source and evidence](../outputs/project_progress_2026-10-24/REPORT.md) | October 24 fixed snapshot: 26 features, chain/graph work, 14 resolved defects/limitations, 8 bottlenecks and proposed biweekly next actions; content shares are not completion percentages |
+| [SC_CC_1 Demo 2 Markdown content base](../outputs/presentations/SC_CC_1_demo2_outline.md) | October 27 presentation: 24 main/12 backup slides, 25-minute preparation baseline, explicit 20-minute route, equal sequential speakers, 2:40 demo, sources and later visual placeholders; final deck not yet created |
 | [Final presentation](../outputs/presentations/Language_Models_Understanding_Updates.pptx) | Canonical deck |
 | [Speaker guide](../outputs/presentations/Language_Models_Updates_Speaker_Guide.md) / [slide plan](../outputs/presentations/Language_Models_Updates_Slide_Plan.md) | Final deck companions |
 | [Presentation authoring ZIP](../outputs/presentations/presentation_authoring_sources.zip) | Nine rebuild inputs/assets; keep compressed and intact |

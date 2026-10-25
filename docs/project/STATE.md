@@ -6,6 +6,35 @@ Existing checkout/main: `/Users/aravindadari/Documents/Codex/2026-09-20/i-a`.
 Verified checkout HEAD at October 16 startup: `b8d967588a24315092cc685a40201286a0d8f2e0`.
 The worklog is the single live tracker; this file is the compact recovery summary.
 
+## October 24 Demo 2 content draft — presentation on October 27
+
+User requested Markdown only as the base for a professional Demo2 presentation,
+focused on development after Demo1. Confirmed group SC_CC_1; Sai Ujwal presents
+the opening half, Aravind Adari the second half, with one midpoint handoff.
+Presentation date confirmed TuesdayOct27,2026. Contributions recovered from actual
+Week6/Week8 PDFs in the sibling Biweekly folder: Aravind emphasized provenance,
+source/dataset validation and safeguards; Sai emphasized interface, model workflow,
+methods/guards and regression validation; shared review retained. These historical
+credits do not imply exclusive ownership of later work. Originals remain unchanged.
+
+Authored outputs/presentations/SC_CC_1_demo2_outline.md:24main/12backup slides,
+25:00preparation baseline/20:00required route; each speaker12:30/10:00;2:40demo.
+Slides08/10/17/20 are optional75second extensions, balanced across presenters.
+All main slides use2–4bullets/at most32words, separate speaker cues, visual placeholders
+and evidence. All26features/14resolved-defect-or-limitation IDs/8risks are mapped.
+No actual slides/artwork/demo recording created. Instructor rubric asks GitLab;
+current verified saves use private GitHub, historical reports list GitLab, current
+GitLab update status unverified. Flagged for instructor delivery-policy confirmation;
+no GitLab operation or claim of client approval.
+
+Next presentation step: review content/order, refresh actual runtime/source status
+Oct26, confirm final course deadline and GitLab submission arrangement, then create
+visuals/deck when requested. Proposed two-week windows now anchor to Demo2:
+Oct28–Nov10/Nov11–24/Nov25–Dec8/Dec9–22; these are presentation planning only, not an
+approved project deadline extension or research gate/budget change. OriginalOct25
+week-one acceptance remains separate. ISU/Nova access remains unused/unqualified;
+no inference, source collection, target login or research operation was run for draft.
+
 ## October 24 report and compute-access clarification
 
 User requested an evidence-linked PDF explaining Demo 1, later features, chain/graph
