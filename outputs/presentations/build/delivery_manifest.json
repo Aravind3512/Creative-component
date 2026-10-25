@@ -1,0 +1,289 @@
+{
+  "date": "2026-10-25",
+  "research_evidence_through": "2026-10-24",
+  "slide_count": 36,
+  "main_slides": 24,
+  "technical_backups": 12,
+  "preparation_seconds": 1500,
+  "required_route_seconds": 1200,
+  "omit_for_required_route": [
+    8,
+    10,
+    17,
+    20
+  ],
+  "demo_seconds": 160,
+  "handoff_after_slide": 12,
+  "speakers": [
+    "Sai Ujwal",
+    "Aravind Adari"
+  ],
+  "english_checks": {
+    "slide_xml_parts": 36,
+    "speaker_note_xml_parts": 36,
+    "unintended_CJK_matches": 0,
+    "manual_visible_slide_review_count": 36,
+    "manual_screenshot_review_count": 3,
+    "pdf_bookmarks": 36,
+    "reference_descriptions": "English; exact identifiers and source paths retained"
+  },
+  "native_checks": {
+    "package_findings": 0,
+    "layout_findings": 0,
+    "layout_warnings": 0,
+    "first_party_import": true,
+    "native_tables": 16,
+    "native_charts": 1,
+    "embedded_chart_workbooks": 1,
+    "native_powerpoint_application_opened": false
+  },
+  "coverage": {
+    "feature_ids": 26,
+    "bug_or_instrumentation_ids": 14,
+    "risk_ids": 8
+  },
+  "codex_slides": {
+    "project_id": "ba657680-7e19-4dfe-a3de-b3a037ea7273",
+    "url": "http://127.0.0.1:4311/project/ba657680-7e19-4dfe-a3de-b3a037ea7273",
+    "status": "ready",
+    "rendered_pages": 36,
+    "page_images_with_native_notes": true,
+    "automatic_generation_issue": "Unsupported hard-coded gpt-5.4; recovered through supported outline, notes and image upload tools",
+    "cached_finalization_run": "run-6c240dda-5dd8-427d-8831-978a31037ed0"
+  },
+  "skill_preference": {
+    "path": "/Users/aravindadari/.codex/plugins/cache/codex-slides/codex-slides/0.1.0+codex.20260713/skills/codex-slides/SKILL.md",
+    "sha256": "4589f861f64e3169ad4db02cd8b55b4079e9945b66598e63ca97a17a7a7cacb5",
+    "official_validator": "Unavailable: PyYAML absent; narrow frontmatter/preference manually checked",
+    "update_risk": "Versioned plugin cache may be overwritten by plugin updates"
+  },
+  "scope": {
+    "new_research_model_calls": 0,
+    "new_source_fetches": 0,
+    "reserved_capture_access": false,
+    "temporary_app_server_stopped": true,
+    "target_ISU_Nova_used": false
+  },
+  "files": [
+    {
+      "path": "SC_CC_1_demo2_outline.md",
+      "bytes": 79127,
+      "sha256": "62c3f81d4279eaf5882de356ba77cab97059f453faa156293447be1a12cb3796"
+    },
+    {
+      "path": "final/SC_CC_1_demo2_slides.pdf",
+      "bytes": 5693179,
+      "sha256": "8711429ad59b13218ab4ec6834697bcaca0b26d580c22705061e9ba750504ca3"
+    },
+    {
+      "path": "final/SC_CC_1_demo2_slides.pptx",
+      "bytes": 366706,
+      "sha256": "db3942758dcae482c29821984d33083882930ad3e0bb7a54346cf3954b59551c"
+    },
+    {
+      "path": "final/SC_CC_1_demo2_speaker_notes.md",
+      "bytes": 57318,
+      "sha256": "a61a9f2615cc32f00a70fa92f5454c56f1870c0d9bd3812b0e635d37b2399455"
+    },
+    {
+      "path": "assets/codex_slides_english_preview.jpg",
+      "bytes": 17927,
+      "sha256": "b10635a22258c98d5ae73c5f36ebd92256d1bc48efc6a36230a3263f1ae7a0b0"
+    },
+    {
+      "path": "assets/q2_failure.jpg",
+      "bytes": 78962,
+      "sha256": "15544c74280cd0b2a7d2ca44b72b9de41e21cb4dab3b22c11995cf81b58fe6b4"
+    },
+    {
+      "path": "assets/scoped_comparison.jpg",
+      "bytes": 78193,
+      "sha256": "6ab47c0c5cd4bf5cbac6608822e501d9d81655964c3587dceda24edc9ac744d6"
+    },
+    {
+      "path": "assets/scoped_scorecard.jpg",
+      "bytes": 62158,
+      "sha256": "08284f0e07d601c6e6e5fe4d7cb014db5707374825751dc74769daa472fc2a49"
+    },
+    {
+      "path": "build/renders/slide-01.png",
+      "bytes": 120811,
+      "sha256": "83bae4a880612b23ee1c791b6bcd83a1674b389e1e2afcd7cfcf02d7fb76b4a9"
+    },
+    {
+      "path": "build/renders/slide-02.png",
+      "bytes": 150870,
+      "sha256": "9f51c2d6f1f75f6479b2d615124d1a8a96b305f82f15ac92b63253f303b1cfc8"
+    },
+    {
+      "path": "build/renders/slide-03.png",
+      "bytes": 145716,
+      "sha256": "12020db068ed274a337786e9e63745fd25bc0731df8b289fc4c46d6acaececb5"
+    },
+    {
+      "path": "build/renders/slide-04.png",
+      "bytes": 128481,
+      "sha256": "a128dddf906bc705224d8bd21e4fb1023e777db23a427cbbe64819ef5fe79387"
+    },
+    {
+      "path": "build/renders/slide-05.png",
+      "bytes": 166477,
+      "sha256": "8438ccb0a1a47e84bc9f0f07910fe12c2f2998e7545bb2681ada14ce373f7113"
+    },
+    {
+      "path": "build/renders/slide-06.png",
+      "bytes": 168318,
+      "sha256": "6a48a390bdff4e69e85ce21f78a96bba10061dfe494dcd013ecc47c46e9c3625"
+    },
+    {
+      "path": "build/renders/slide-07.png",
+      "bytes": 162070,
+      "sha256": "175648340daf0959aaea33c4361be3983b11a496008592989bece263b719990a"
+    },
+    {
+      "path": "build/renders/slide-08.png",
+      "bytes": 158413,
+      "sha256": "f7a9645a3d7605037d442c250049ac43523640d50043ebdd0f06f6d97b103dc8"
+    },
+    {
+      "path": "build/renders/slide-09.png",
+      "bytes": 191702,
+      "sha256": "72c63210595b1f4c1e37a0f89a05d7a0a563be029f356e0517ced6004cf1328b"
+    },
+    {
+      "path": "build/renders/slide-10.png",
+      "bytes": 175904,
+      "sha256": "b7e49e771e2751fc4f4765db90bf232df9caa3a239ed2aa171d0a2e0d99fca42"
+    },
+    {
+      "path": "build/renders/slide-11.png",
+      "bytes": 163168,
+      "sha256": "2059323a0340a406be04905d09cd6f32c51c081bf0b99d384bed5bfcf1cb1363"
+    },
+    {
+      "path": "build/renders/slide-12.png",
+      "bytes": 416818,
+      "sha256": "3dd880e2c3f467ec0d40541c217e53cd5c491b4383584a12a7f2dfba3fd33bd5"
+    },
+    {
+      "path": "build/renders/slide-13.png",
+      "bytes": 154101,
+      "sha256": "feafad7107eb1713070deb3c4bbbbf7b46c05814f0327d07ab66f506135fab53"
+    },
+    {
+      "path": "build/renders/slide-14.png",
+      "bytes": 167375,
+      "sha256": "fca6574a1c9ce703c08f43b60755cfc97762855874b0d320e451c517577a8aee"
+    },
+    {
+      "path": "build/renders/slide-15.png",
+      "bytes": 150872,
+      "sha256": "bd85c43b4eedfa740ccc5ff73322f63c7d4fbb53e2c00bb618c87a729c9bc018"
+    },
+    {
+      "path": "build/renders/slide-16.png",
+      "bytes": 157128,
+      "sha256": "94909968a6b0f712b72e49384b511956c83ba928cb7a9aa70381f23991eca800"
+    },
+    {
+      "path": "build/renders/slide-17.png",
+      "bytes": 155288,
+      "sha256": "72dc8e466656197178dac0d41290020adf744637f16c2626bcceb478beb08b26"
+    },
+    {
+      "path": "build/renders/slide-18.png",
+      "bytes": 340878,
+      "sha256": "e809529f7fd76b93968987f8ec13e773eff97d3fc21fc73ef780241d741a813a"
+    },
+    {
+      "path": "build/renders/slide-19.png",
+      "bytes": 440522,
+      "sha256": "ad7e9a6523d3c97ca6b14ad461ef5c50b33e697cac2975b5ba480b72ecc91011"
+    },
+    {
+      "path": "build/renders/slide-20.png",
+      "bytes": 155170,
+      "sha256": "c7e10f82ad9006c42bcca5d060cccaa733f10736fb9db6706ad2ddc6d503e68e"
+    },
+    {
+      "path": "build/renders/slide-21.png",
+      "bytes": 128646,
+      "sha256": "f13d885c81ad716280da9d7535caf35c5ffa9f36fd08aa5a0ffb240b76b4aa0b"
+    },
+    {
+      "path": "build/renders/slide-22.png",
+      "bytes": 155423,
+      "sha256": "7213260e175591308f8371002b7a49a25a42459a56778d0afe52be7e0ce5ae58"
+    },
+    {
+      "path": "build/renders/slide-23.png",
+      "bytes": 182192,
+      "sha256": "5beb809b7f61b71473688559d046d4cfd44a267c3e220dbe8254d006f6da7d12"
+    },
+    {
+      "path": "build/renders/slide-24.png",
+      "bytes": 67343,
+      "sha256": "7cab2df47dd6511ed9e4fb8bb4a99827f6376b7a6c4f60f704bae33f6948bf07"
+    },
+    {
+      "path": "build/renders/slide-25.png",
+      "bytes": 156431,
+      "sha256": "2be208991dcc38ebed5d42d117bb97f8ede8409e320cbe0ae14b908d5a149894"
+    },
+    {
+      "path": "build/renders/slide-26.png",
+      "bytes": 171290,
+      "sha256": "c8a4d4a4bd7dcf3279643bd3e5572b7205c406034d99ae9ffef5d7ebabb20ae8"
+    },
+    {
+      "path": "build/renders/slide-27.png",
+      "bytes": 155053,
+      "sha256": "25f5ce1ab76c4b318cfe5ae53fc0b36bf77d72ad12e4a1986e209481b7d9f8a5"
+    },
+    {
+      "path": "build/renders/slide-28.png",
+      "bytes": 152928,
+      "sha256": "b511497532733304b5770987bed708171e50d696f28fd2a2309f236084928305"
+    },
+    {
+      "path": "build/renders/slide-29.png",
+      "bytes": 170410,
+      "sha256": "c5aa62dbab1a728e8910dad9983d1d5492e4cd627bd80e805622109285f368c3"
+    },
+    {
+      "path": "build/renders/slide-30.png",
+      "bytes": 153276,
+      "sha256": "681a62f968c48a5b0212073c4b97fa0f043f3af0550c62c9a4e942d87b356f2b"
+    },
+    {
+      "path": "build/renders/slide-31.png",
+      "bytes": 211980,
+      "sha256": "3a0a30ddbb4e7d40a80d4e0e1dbb5caf64ecc3a596cad585f17a4cc7e177dfa8"
+    },
+    {
+      "path": "build/renders/slide-32.png",
+      "bytes": 257193,
+      "sha256": "158656f3c590131835a8353d8ef4b8726711152060b78b22b81ad1c17dcf9472"
+    },
+    {
+      "path": "build/renders/slide-33.png",
+      "bytes": 187978,
+      "sha256": "c135d006774d0af271863f2676c053257ecfabdda46d574a377d61a8220f223a"
+    },
+    {
+      "path": "build/renders/slide-34.png",
+      "bytes": 165021,
+      "sha256": "8f3463dca26c6a23f93bda1b59acbfff9bfd25e914ee03ebcad426c2c7be7574"
+    },
+    {
+      "path": "build/renders/slide-35.png",
+      "bytes": 159640,
+      "sha256": "8492ccb6bcc27a1499ac02b58bdfa52cd25b3ee7c79e525ac2ed4489f6a77e5e"
+    },
+    {
+      "path": "build/renders/slide-36.png",
+      "bytes": 133698,
+      "sha256": "8e0174d1bd856b76aeeb5e194b29e7ea0aae221c70b4ac0cf2aeb7e2ac790c02"
+    }
+  ]
+}

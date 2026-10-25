@@ -10,13 +10,13 @@
 
 **Presenters:** Sai Ujwal, followed by Aravind Adari
 
-**Format:** Markdown content draft; slide artwork and final deck are not created yet
+**Format:** Reviewed Markdown content base; English visual deck and exports created October 25, 2026
 
 **Preparation baseline:** 25:00, including a 2:40 demonstration
 
 **Required delivery route:** 20:00, omitting four explicitly marked extension slides
 
-**Future submission filename:** `SC_CC_1_demo2_slides.pdf` or `SC_CC_1_demo2_slides.pptx`
+**Exports:** [Presentation PDF](final/SC_CC_1_demo2_slides.pdf), [editable PowerPoint](final/SC_CC_1_demo2_slides.pptx), and [English speaker notes](final/SC_CC_1_demo2_speaker_notes.md)
 
 ## Authoring and delivery rules
 
@@ -1315,17 +1315,21 @@ Use these only when a question requires additional detail. Technical terms below
 - Label real inputs, supplied tests and simulated responses.
 - Keep the demonstration within three minutes.
 
-### Assets to create later — not claimed as complete
+### Prepared assets — October 25, 2026
 
 | Asset | Source to use | Required caption |
 | --- | --- | --- |
-| Current architecture figure | Slide 04 stage specification | Implemented / supplied-simulated / incomplete path legend |
-| Graph example | Slide 07 authored topology | Illustrative authored structure |
-| Real field comparison | Saved WZDx readable report | Real source fields; semantic execution not assessed |
-| Source-protocol inspection screenshot | Existing authored examples UI | Authored protocol example |
-| Scorecard screenshot | Preserve everything and Expected outcomes profiles | Supplied authored outcomes; not model accuracy |
-| Failure-history screenshot | Retained Q2 inspection | Actual real-input timeout; verification not dispatched |
-| Optional short fallback recording | Same allowed views and same 2:40 sequence | Recorded date and evidence type |
+| Current architecture figure | Native editable diagram on Slide 04 | Implemented / supplied-simulated / incomplete path legend |
+| Graph example | Native editable diagram on Slide 07 | Illustrative authored structure |
+| Real field comparison | Native table on Slide 11 from the saved WZDx report | Real source fields; semantic execution not assessed |
+| Scoped comparison screenshot | Actual application capture on Slide 12 | Supplied authored example; no catalog change |
+| Scorecard screenshot | Actual Preserve everything profile on Slide 18 | Supplied authored outcomes; not model accuracy |
+| Failure-history screenshot | Actual retained Q2 inspection on Slide 19 | Actual real-input timeout; verification not dispatched |
+
+All visible slide text, diagrams, chart labels, captions, reference descriptions and
+speaker notes are English. The 36-page native deck has 24 main slides and 12 backups;
+the reviewed page images are also saved in the local Codex Slides project. No fallback
+video was recorded. The saved figures and screenshots support the same 2:40 demo.
 
 ### Rehearsal and publication checks
 

@@ -1,0 +1,28 @@
+{
+  "explicitTotalSlideCount": 36,
+  "tableOwners": [
+    3,
+    5,
+    9,
+    11,
+    17,
+    20,
+    25,
+    26,
+    28,
+    29,
+    31,
+    32,
+    33,
+    34
+  ],
+  "chartOwners": [
+    8
+  ],
+  "fontPolicy": {
+    "basis": "design",
+    "families": [
+      "Arial"
+    ]
+  }
+}

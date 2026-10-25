@@ -1,0 +1,9 @@
+{"schema":"openai.presentation.layout/v5","unit":"px","slide":{"id":"sl/93zeub","index":23,"layout":{"id":"ly/ri10b2tw","name":"Blank"},"backgroundColor":"rgba(21,43,64,1)","position":{"left":0,"top":0,"width":1280,"height":720}},
+"elements":[
+{"id":"sh/gra94nqd","kind":"textbox","position":{"left":64,"top":52,"width":1152,"height":116},"text":"Thank You / Questions","style":{"fontSize":45,"typeface":"Arial","color":"#FFFFFF","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/fq1sbi9s","kind":"textbox","position":{"left":64,"top":678,"width":700,"height":38},"text":"SC_CC_1 · Demo 2","style":{"fontSize":17,"typeface":"Arial","color":"#BDCFD7","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/ep8r2d87","kind":"textbox","position":{"left":1164,"top":675,"width":52,"height":28},"text":"24","style":{"fontSize":18,"typeface":"Arial","color":"#BDCFD7","alignment":"right"},"geometry":"rect","lineWidth":0},
+{"id":"sh/toza98rm","kind":"textbox","position":{"left":64,"top":300,"width":1100,"height":80},"text":"Questions and feedback","style":{"fontSize":44,"typeface":"Arial","color":"#BDCFD7","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/snq903qh","kind":"textbox","position":{"left":64,"top":485,"width":1100,"height":45},"text":"SC_CC_1","style":{"fontSize":30,"typeface":"Arial","color":"#80D3C3","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/rmhs7y9w","kind":"textbox","position":{"left":64,"top":542,"width":1100,"height":55},"text":"Sai Ujwal  ·  Aravind Adari","style":{"fontSize":30,"typeface":"Arial","color":"#FFFFFF","alignment":"left"},"geometry":"rect","lineWidth":0}
+]}

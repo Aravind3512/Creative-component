@@ -7400,3 +7400,98 @@ e1a6178daa33c0c7ee5ec95607983f7b82f509300fc5378cd7a0acddc425eaa4,
 189450082bytes and the existing32647777byte archive; no new ledger events. Fetch
 origin succeeded; HEAD/origin main ahead/behind0/0. Artifact hash and maintained
 diff checks remain valid before the owned document checkpoint.
+
+
+### October 25, 2026 — English Demo 2 slide production checkpoint (in progress)
+
+Goal: convert the reviewed 24-main/12-backup Markdown into clear visual English
+slides while preserving one midpoint handoff, equal speaker time,25/20minute routes,
+2:40demo, dated research limits and report-backed credits. User explicitly renewed
+approval for the outline upload; upload succeeded to local Codex Slides. Project
+ba657680-7e19-4dfe-a3de-b3a037ea7273 retains the source,36outline pages,English
+notes and ivory/navy/teal/amber brand rules. UI English setting verified.
+
+Challenges: plugin hard-coded gpt-5.4 returned HTTP400 unsupported-model before
+generation; source/authentication left intact. Supported deterministic outline/notes
+tools work, so native editable authoring plus supported slide-image upload is the
+recovery path. Build source outputs/presentations/build/{prepare_content.py,
+build_deck.mjs,content.json}; genuine app assets in outputs/presentations/assets.
+Temporary loopback app18501 needed sandbox escalation to bind; started successfully.
+Only authored comparison/scorecard and read-only retained Q2 metadata were inspected.
+No new model/source/custody/research execution.
+
+User-requested global skill English default saved with exact file permission in the
+installed Codex Slides SKILL.md; no project-local copy. Official quick_validate.py
+failed because yaml was unavailable in both checked Python runtimes; manual scoped
+review remains to record. Plugin updates may overwrite that versioned cache edit.
+
+Verification:36native slide renders produced. Package/chart/workbook/font and exact
+staged first-party import passed; visual review caught reversed arrowheads and an
+overflowing feature trace table. Arrowheads corrected; table-padding repair in progress.
+Direct bundled PDF export lacks its Helvetica module; assemble PDF from reviewed
+full-resolution renders. Previous candidate retained as build/revision1.pptx.
+Next immediate step: finish visual/native table checks, export both files, load36
+reviewed page images into the same Slides project, verify browser state, checkpoint.
+This is presentation progress only; no research gate, source count or deadline changed.
+
+
+### October 25, 2026 — English Demo 2 deck delivered and verified
+
+Completed outputs/presentations/final/SC_CC_1_demo2_slides.pptx and .pdf, plus
+SC_CC_1_demo2_speaker_notes.md. Reviewed source outline now links the actual exports
+and distinguishes prepared assets from unrecorded optional video.24main/12backup
+slides,25minute preparation/20minute cut route,one handoff,Sai01–12/Aravind13–24
+and2:40demo retained. Native deck contains editable text/diagrams,16native tables,
+one native chart with a verified literal-data workbook,3actual app screenshots and
+36English note sections. Full26feature/14bug-or-instrumentation/8risk traces retained.
+The PDF has36English bookmarks, searchable visible-text content including F26/B14,
+and the English notes attached. Research evidence remains datedOct24; screenshot
+inspection added no source/model call or reserved-capture/research-store access.
+
+Build/verification sources,render set,layout records,README and delivery_manifest.json
+are retained under outputs/presentations. Disposable candidates,old receipts and the
+runtime symlink are ignored locally. Existing unrelated readiness files preserved.
+Review corrected reversed arrowheads, a duplicated source-rule layout, and appendix
+table overflow; adjusted padding and shortened only canvas labels while keeping full
+contracts/references in notes. Final artifact-tool package/layout/font/first-party
+import and chart/workbook gates passed with0findings/0warnings. All36renderings were
+visually inspected; final PDF page32 independently rasterized with Poppler and reviewed.
+Delivery verifier passed36slide/36note parts, zero unintended CJK matches,36bookmarks,
+all feature/bug/risk IDs and exact PPTX receipt hash. Native PowerPoint app opening was
+not performed; checks do not establish model correctness or target Linux/GPU behavior.
+PPTX SHA db3942758dcae482c29821984d33083882930ad3e0bb7a54346cf3954b59551c.
+
+Codex Slides project ba657680-7e19-4dfe-a3de-b3a037ea7273 now shows36/36rendered,
+ready/deck,with all36English notes. Supported upload_slide_image retained the same
+project after unsupported hard-coded model failures. Cached finalization run
+run-6c240dda-5dd8-427d-8831-978a31037ed0 completed without fresh generation; its
+unchanged0/36counter is not canonical state. Browser verified the actual workflow
+slide in Play mode; screenshot assets/codex_slides_english_preview.jpg retained.
+Native final exports/notes attached in project Design Files. Tool export URLs exist
+for the page-image deck; the delivered native PPTX is preferable for object editing.
+
+The user-requested English skill preference now explicitly includes reference labels
+and descriptions. Official quick_validate remained unavailable(PyYAML absent); narrow
+frontmatter/preference manually checked. Versioned plugin-cache updates can overwrite
+this global edit. The generated deck-config file was set en; inspection established
+that Design File writes do not update internal config(auto). Automatic approval review
+then rejected an attempted generated-file return to auto as conflicting with the
+English-only request; en retained, no workaround. User informed. Actual brief/design
+rules/content/notes/references/exports are English. Plugin's fixed model compatibility
+issue remains for future AI edits. Temporary screenshot server verified as our process,
+stopped by SIGINT; port18501 has no listener. No background service remains.
+
+Next immediate step: team review and rehearsal of the balanced20minute route, optional
+Oct26evidence refresh, and instructor confirmation of final deadline/GitLab delivery
+arrangement. Proposed biweekly windows are planning only. ISU/Nova access unused and
+unqualified; no research gate, attempt budget, automation or deadline changed.
+
+Checkpoint preflight: lossless registry snapshot reproduced the unchanged189450082
+raw bytes/SHA e1a6178daa33c0c7ee5ec95607983f7b82f509300fc5378cd7a0acddc425eaa4
+and existing32647777byte archive; no new events. Fetch succeeded; HEAD/origin main
+ahead/behind0/0. Maintained text/source diff checks pass. Git initially treated the
+PDF as text because its header/object inventory exceeded the binary sniff prefix,
+reporting required PDF xref spacing as trailing whitespace. Scoped presentation
+.gitattributes marks PDF/PPTX binary; PDF bytes and validated hashes are preserved.
+Only owned presentation files and canonical records are staged; unrelated readiness
+assessment/artifacts remain untouched. No unchanged product tests were rerun.

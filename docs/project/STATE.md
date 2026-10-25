@@ -6,6 +6,55 @@ Existing checkout/main: `/Users/aravindadari/Documents/Codex/2026-09-20/i-a`.
 Verified checkout HEAD at October 16 startup: `b8d967588a24315092cc685a40201286a0d8f2e0`.
 The worklog is the single live tracker; this file is the compact recovery summary.
 
+## October 25 Demo 2 English slide production — delivered
+
+User authorized final visual slides and explicitly confirmed all slide content,
+diagram/chart labels, captions, notes and reference labels must be English. User
+renewed approval to upload the reviewed outline after the first browser upload
+was declined. The renewed upload succeeded. Codex Slides project
+ba657680-7e19-4dfe-a3de-b3a037ea7273 retains the source, 36-page outline, English
+notes and project design system. Interface English setting is verified. Generation
+failed before an outline because this plugin hard-codes unsupported gpt-5.4 for the
+connected ChatGPT account; no plugin source/authentication was altered to bypass it.
+Deterministic outline/note tools worked. Native editable slide authoring completed
+the deliverables;36 reviewed images populated that same Codex Slides project through
+supported upload_slide_image. Cached finalization run
+run-6c240dda-5dd8-427d-8831-978a31037ed0 completed without fresh page generation.
+Canonical project and visible workspace verified ready/deck,36/36,with36English notes.
+The cached run's progress counter retained0/36; do not mistake it for canonical status.
+
+Build sources/assets are under outputs/presentations/{build,assets}; final exports
+are under outputs/presentations/final:SC_CC_1_demo2_slides.pptx/.pdf and English
+speaker-notes Markdown. The native PPTX has editable text/diagrams,16native tables,
+one native chart/embedded workbook and3genuine screenshots; the local Slides canvas
+uses page images with native notes. Both final exports/notes are attached as Design
+Files. Actual offline application screenshots
+captured October25: supplied scoped comparison, supplied-outcome scorecard, and
+read-only historical Q2 metadata. No source fetch, model call, reserved capture access
+or research-store mutation was performed. Temporary loopback app port18501 was stopped
+after capture; no listener remains. Research facts retain Oct24 scope.
+The user-requested global Codex Slides skill English default was saved in its
+versioned plugin SKILL.md with explicit filesystem permission. Official quick_validate
+could not run because yaml is absent; do not claim that validator passed.
+
+Final verification: all36 native pages visually reviewed; arrow direction and appendix
+table overflow corrected. Exact final PPTX package/layout/font/import and chart/workbook
+checks pass with zero findings/warnings. PPTX SHA
+db3942758dcae482c29821984d33083882930ad3e0bb7a54346cf3954b59551c.
+PDF has36bookmarked/searchable pages and embedded English notes; page32 independently
+rasterized/reviewed. All36slide/36note XML parts have zero unintended CJK matches;
+source labels, screenshots and references manually checked in English. See
+outputs/presentations/build/{validation,delivery_manifest}.json and README.md.
+Native PowerPoint opening was not performed. Direct bundled PDF export lacked its
+Helvetica module, so the PDF packages reviewed1920x1080renders with a search layer.
+Automatic review rejected reverting a generated config file from en to auto because
+that conflicted with the English-only request; the generated file retained en. The
+internal project config remains auto; the explicit English brief, skill preference,
+design rules and all actual outputs are English. No bypass or approval request needed
+to complete the deliverables. Future automatic AI edits may still hit the model issue.
+Next: team review/rehearsal, refresh evidence before Oct27 if changed, confirm course
+deadline/GitLab delivery policy. The presentation is complete; research gates remain open.
+
 ## October 24 Demo 2 content draft — presentation on October 27
 
 User requested Markdown only as the base for a professional Demo2 presentation,

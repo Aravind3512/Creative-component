@@ -1,0 +1,9 @@
+{"schema":"openai.presentation.layout/v5","unit":"px","slide":{"id":"sl/msremp","index":25,"layout":{"id":"ly/ri10b2tw","name":"Blank"},"backgroundColor":"rgba(248,247,242,1)","position":{"left":0,"top":0,"width":1280,"height":720}},
+"elements":[
+{"id":"sh/qhwvuto7","kind":"textbox","position":{"left":64,"top":52,"width":1152,"height":116},"text":"Source-chain algorithms and limits","style":{"fontSize":45,"typeface":"Arial","color":"#152B40","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/d4nu5o7i","kind":"shape","position":{"left":64,"top":174,"width":1152,"height":0},"geometry":"straightConnector1","lineColor":"#C9D1D5","lineWidth":1.5},
+{"id":"sh/s3edw36x","kind":"textbox","position":{"left":64,"top":678,"width":700,"height":38},"text":"SC_CC_1 · Technical backup 02","style":{"fontSize":17,"typeface":"Arial","color":"#516476","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/f6pc7ypo","kind":"textbox","position":{"left":1164,"top":675,"width":52,"height":28},"text":"26","style":{"fontSize":18,"typeface":"Arial","color":"#516476","alignment":"right"},"geometry":"rect","lineWidth":0},
+{"id":"tb/nupwbq9g","kind":"table","position":{"left":64,"top":220,"width":1152,"height":376},"text":"Check\tContract\nIdentity\tSource + sender + exact message ID + timestamp\nBounds\tAt most 500 contexts; 10,000 predecessor declarations\nDiagnostics\tMissing parents; conflicts; branches; merges; cycles\nSequence selection\tImmediate edges; deterministic longest path\nLimit\tStructure alone grants no semantic validity or quota credit","rows":6,"cols":2},
+{"id":"sh/187u98nu","kind":"textbox","position":{"left":64,"top":629,"width":1152,"height":48},"text":"Invalid duplicate identities and cycles fail explicitly; older ancestry may remain unknown.","style":{"fontSize":22,"typeface":"Arial","color":"#AF6A12","alignment":"left"},"geometry":"rect","lineWidth":0}
+]}

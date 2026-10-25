@@ -1,0 +1,243 @@
+[
+  {
+    "i": 1,
+    "title": "Can Language Models Understand What an Update Actually Changes?",
+    "bullets": [
+      "Demo 2: progress beyond the controlled prototype",
+      "SC_CC_1 \u00b7 Sai Ujwal \u00b7 Aravind Adari",
+      "October 27, 2026"
+    ],
+    "visual": "- Clean title treatment; a small source-document-to-revised-claim motif. Avoid an unexplained emergency-response photograph."
+  },
+  {
+    "i": 2,
+    "title": "What should an update change?",
+    "bullets": [
+      "Change only the facts supported by the new message.",
+      "Keep unrelated information unchanged.",
+      "Wait when the available evidence does not support a decision."
+    ],
+    "visual": "- One update beside three claim cards: change, preserve, unresolved. Label this conceptual illustration as authored."
+  },
+  {
+    "i": 3,
+    "title": "What Demo 1 demonstrated",
+    "bullets": [
+      "Four example zones; only Zone A changed.",
+      "The application checked the proposal before saving it.",
+      "Live weather-alert collection was demonstrated separately."
+    ],
+    "visual": "- Compact before/after strip for Zones A\u2013D, beside a small \u201cDemo 1 baseline\u201d label. Do not repeat this example elsewhere in the main talk."
+  },
+  {
+    "i": 4,
+    "title": "How the current application works",
+    "bullets": [
+      "Collect \u2192 connect \u2192 compare \u2192 review \u2192 update or wait.",
+      "Save source records and processing history.",
+      "Inspect each stage in the local application."
+    ],
+    "visual": "- Architecture figure with five boxes and a persistent-evidence rail. Solid lines: demonstrated source/software path; amber: supplied/simulated demonstrations; dashed lines: incomplete real-model route. Include a small legend."
+  },
+  {
+    "i": 5,
+    "title": "Four sources, different update rules",
+    "bullets": [
+      "Weather and emergency alerts: declared links and cancellations.",
+      "Transit alerts: affected routes, stops and time periods.",
+      "Road-work alerts: event, location, direction and update time."
+    ],
+    "visual": "- Four source icons feeding three policy lanes: CAP (two families), transit and road work. Put the differing identity/scope fields inside each lane."
+  },
+  {
+    "i": 6,
+    "title": "Keeping source evidence traceable",
+    "bullets": [
+      "Keep original files and their digital fingerprints.",
+      "Record collection limits, failures and processing steps.",
+      "Track which examples are available for development or evaluation."
+    ],
+    "visual": "- Evidence chain: request \u2192 raw bytes \u2192 checksum/receipt \u2192 normalized version \u2192 registry group. Show the failed attempt as a retained record beside the successful path."
+  },
+  {
+    "i": 7,
+    "title": "Connecting messages to their earlier versions",
+    "bullets": [
+      "Represent each message version as a point in a graph.",
+      "Link versions only when source rules support the relationship.",
+      "Show missing history, conflicting links and unusual paths."
+    ],
+    "visual": "- Small authored graph: one resolved edge, one missing predecessor, one branch. Clearly label the graph \u201cillustrative structure,\u201d not a reconstructed real chain."
+  },
+  {
+    "i": 8,
+    "title": "What the saved alert history revealed",
+    "bullets": [
+      "113 saved alerts; 15 possible links between versions.",
+      "Seven pairs still had missing earlier history.",
+      "No three-message path was resolved in that saved collection."
+    ],
+    "visual": "- Three metric cards plus a missing-parent fragment. Use a visible \u201chistorical saved CAP corpus\u201d caption; no success percentage."
+  },
+  {
+    "i": 9,
+    "title": "Recording where and when a fact applies",
+    "bullets": [
+      "Describe the fact and what it concerns.",
+      "Record its location, affected group and valid times.",
+      "A cancelled alert does not prove the incident ended."
+    ],
+    "visual": "- One annotated claim card with identity, value, location/direction, time and evidence fields. Use a supplied authored example; reserve the actual real values for Slide 11."
+  },
+  {
+    "i": 10,
+    "title": "Selecting data without exposing reserved examples",
+    "bullets": [
+      "A saved feed can contain reserved evaluation examples.",
+      "Select only the permitted record and necessary context.",
+      "Check the selection and its history before use."
+    ],
+    "visual": "- Full feed envelope with one permitted feature selected; sibling records remain outside the delivered view. This represents dataset exposure protection, not redaction of private personal information."
+  },
+  {
+    "i": 11,
+    "title": "A real road-work update",
+    "bullets": [
+      "Scheduled start and end dates moved earlier.",
+      "The vehicle-impact field kept the same value.",
+      "Event status was missing, so no value was inferred."
+    ],
+    "visual": "- Before/after four-row table using the exact saved values. Teal: unchanged impact; amber: unknown status; neutral highlight: the two differing dates. Keep UTC and \u201cestimated\u201d visible."
+  },
+  {
+    "i": 12,
+    "title": "When the application compares, and when it waits",
+    "bullets": [
+      "Compare the same event, location and affected entities.",
+      "Leave missing or ambiguous information unresolved.",
+      "A detected difference does not authorize an edit."
+    ],
+    "visual": "- Three-way decision junction: compared change candidate / same compared content / unresolved. All remain upstream of execution."
+  },
+  {
+    "i": 13,
+    "title": "A model proposal followed by a separate review",
+    "bullets": [
+      "First pass: propose changes using source evidence.",
+      "Second pass: check the proposal against that evidence.",
+      "Save both responses and any disagreements."
+    ],
+    "visual": "- Annotation and verification boxes with separate input arrows. Both raw outputs enter an evidence store; neither has a direct arrow granting execution authority."
+  },
+  {
+    "i": 14,
+    "title": "Checks before changing stored information",
+    "bullets": [
+      "Require permission and a match with the expected old values.",
+      "Reject changes that fail evidence or consistency checks.",
+      "Save revised information and its history together."
+    ],
+    "visual": "- Permit + proposal + review + expected-state checks entering one gate; pass to an atomic state/history transaction or reject with unchanged state."
+  },
+  {
+    "i": 15,
+    "title": "Restarting work without losing or repeating it",
+    "bullets": [
+      "Resume from saved, completed stages.",
+      "Keep failed or interrupted responses for inspection.",
+      "Avoid repeated calls and duplicate changes."
+    ],
+    "visual": "- One job interrupted between two stages, then resumed from its stored artifact. Show the attempt count staying unchanged for the completed stage."
+  },
+  {
+    "i": 16,
+    "title": "What happened in the model experiments",
+    "bullets": [
+      "Test examples: two cases completed; an incorrect change was rejected.",
+      "Real input: the model timed out before returning an answer.",
+      "Cloud attempt: authentication failed; no model answer was obtained."
+    ],
+    "visual": "- Three outcome cards labeled \u201cactual model calls on test examples,\u201d \u201cactual real-input timeout,\u201d and \u201cactual authentication failure.\u201d"
+  },
+  {
+    "i": 17,
+    "title": "Five ways to handle an update",
+    "bullets": [
+      "Keep everything; compare selected source fields.",
+      "Ask directly; request a structured proposal.",
+      "Replace everything in an isolated offline comparison."
+    ],
+    "visual": "- Five compact strategy cards across conservative \u2192 model-based \u2192 aggressive, with an \u201coffline only\u201d badge on replace-all."
+  },
+  {
+    "i": 18,
+    "title": "Measuring useful changes and unwanted edits",
+    "bullets": [
+      "Did the required changes happen?",
+      "Did unrelated facts stay unchanged?",
+      "Were failures and rejected changes counted?"
+    ],
+    "visual": "- Three metric groups: required change achieved; unaffected content retained; outcome status/coverage. Keep example numbers for the live demonstration rather than duplicating them here."
+  },
+  {
+    "i": 19,
+    "title": "Demonstration: comparison, scoring and failure history",
+    "bullets": [
+      "Compare two saved road-work observations.",
+      "Inspect supplied test outcomes in the scorecard.",
+      "Review an actual model timeout and its history."
+    ],
+    "visual": "- Three prepared screenshots/tabs with evidence-type labels. Capture them later from the exact allowed views; no new screenshot or video is claimed in this draft."
+  },
+  {
+    "i": 20,
+    "title": "Three defects and how we fixed them",
+    "bullets": [
+      "Simultaneous updates: detect changes made after screening.",
+      "Compressed responses: limit expansion while reading.",
+      "Incomplete responses: reject unfinished compressed content."
+    ],
+    "visual": "- Three-row problem/fix/protection graphic; one small decompression illustration. Cite the retained reproducer, not a fabricated live incident."
+  },
+  {
+    "i": 21,
+    "title": "How we build and check the software",
+    "bullets": [
+      "Validate data, test failures and check the interface.",
+      "Latest saved checks: 1,264 tests passed; one Linux-only test skipped.",
+      "Save versioned code, reports and failure evidence."
+    ],
+    "visual": "- Review loop: requirement \u2192 bounded change \u2192 regression/UI checks \u2192 saved evidence \u2192 checkpoint. Avoid a decorative wall of tool logos."
+  },
+  {
+    "i": 22,
+    "title": "What works and what still needs proof",
+    "bullets": [
+      "Working: source inspection, limited real-data comparison and test scoring.",
+      "Unfinished: real-model integration, final evaluation and repeatable server runs.",
+      "Available but unused: ISU Linux and Nova GPU access."
+    ],
+    "visual": "- Readiness board with three rows: usable software / incomplete real-model evidence / available but unqualified compute. Use labels, not a project-completion pie chart."
+  },
+  {
+    "i": 23,
+    "title": "Next steps and proposed timeline",
+    "bullets": [
+      "Oct 28\u2013Nov 10: test server and model readiness.",
+      "Nov 11\u201324: connect the workflow; finalize evaluation setup.",
+      "Nov 25\u2013Dec 8: compare methods; address missing data.",
+      "Dec 9\u201322: reproduce results; assess release readiness."
+    ],
+    "visual": "- Four milestones with a short exit-evidence label: target proof \u2192 real stage history/freeze \u2192 fixed results/coverage \u2192 reproduction/closure review. Add a small \u201cproposed; dependent on prior gate\u201d caption."
+  },
+  {
+    "i": 24,
+    "title": "Thank You / Questions",
+    "bullets": [
+      "Thank you.",
+      "Questions and feedback.",
+      "SC_CC_1 \u00b7 Sai Ujwal \u00b7 Aravind Adari"
+    ],
+    "visual": "- Clean closing slide; optional small project mark. No new evidence or dense references.\n\n---\n\n# Backup slides \u2014 after Thank You / Questions\n\nUse these only when a question requires additional detail. Technical terms below are defined in the audience language guide. The tables below are content references for later visual design, not instructions to put a dense table on every backup slide."
+  }
+]

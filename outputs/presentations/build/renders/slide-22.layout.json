@@ -1,0 +1,17 @@
+{"schema":"openai.presentation.layout/v5","unit":"px","slide":{"id":"sl/p0jvh5","index":21,"layout":{"id":"ly/ri10b2tw","name":"Blank"},"backgroundColor":"rgba(248,247,242,1)","position":{"left":0,"top":0,"width":1280,"height":720}},
+"elements":[
+{"id":"sh/n61of2h4","kind":"textbox","position":{"left":64,"top":52,"width":1152,"height":116},"text":"What works and what still needs proof","style":{"fontSize":45,"typeface":"Arial","color":"#152B40","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/87a587yp","kind":"shape","position":{"left":64,"top":174,"width":1152,"height":0},"geometry":"straightConnector1","lineColor":"#C9D1D5","lineWidth":1.5},
+{"id":"sh/9sj6hcza","kind":"textbox","position":{"left":64,"top":678,"width":700,"height":38},"text":"SC_CC_1 · Demo 2","style":{"fontSize":17,"typeface":"Arial","color":"#516476","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/atsnahgv","kind":"textbox","position":{"left":1164,"top":675,"width":52,"height":28},"text":"22","style":{"fontSize":18,"typeface":"Arial","color":"#516476","alignment":"right"},"geometry":"rect","lineWidth":0},
+{"id":"sh/vu1ojmhg","kind":"textbox","position":{"left":64,"top":228,"width":330,"height":60},"text":"Working","style":{"fontSize":31,"typeface":"Arial","color":"#0F766E","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/wvu5cry1","kind":"textbox","position":{"left":440,"top":228,"width":760,"height":85},"text":"Source inspection · bounded real comparison · supplied-test scoring","style":{"fontSize":29,"typeface":"Arial","color":"#152B40","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/xw36lwz6","kind":"shape","position":{"left":64,"top":333,"width":1152,"height":0},"geometry":"straightConnector1","lineColor":"#C9D1D5","lineWidth":1.5},
+{"id":"sh/ixcnehgr","kind":"textbox","position":{"left":64,"top":354,"width":330,"height":60},"text":"Needs proof","style":{"fontSize":31,"typeface":"Arial","color":"#AF6A12","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/jylonmhc","kind":"textbox","position":{"left":440,"top":354,"width":760,"height":85},"text":"Real-model integration · final evaluation · repeatable server runs","style":{"fontSize":29,"typeface":"Arial","color":"#152B40","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/buxwbqlk","kind":"shape","position":{"left":64,"top":459,"width":1152,"height":0},"geometry":"straightConnector1","lineColor":"#C9D1D5","lineWidth":1.5},
+{"id":"sh/atof2l4z","kind":"textbox","position":{"left":64,"top":480,"width":330,"height":60},"text":"Available, unused","style":{"fontSize":31,"typeface":"Arial","color":"#152B40","bold":true,"alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/xgfed03q","kind":"textbox","position":{"left":440,"top":480,"width":760,"height":85},"text":"Iowa State University Linux servers and Nova GPU access","style":{"fontSize":29,"typeface":"Arial","color":"#152B40","alignment":"left"},"geometry":"rect","lineWidth":0},
+{"id":"sh/wv6x4vm5","kind":"shape","position":{"left":64,"top":585,"width":1152,"height":0},"geometry":"straightConnector1","lineColor":"#C9D1D5","lineWidth":1.5},
+{"id":"sh/nqdw7ql8","kind":"textbox","position":{"left":64,"top":632,"width":1152,"height":48},"text":"An available GPU is not a qualified runtime or measured speed improvement.","style":{"fontSize":23,"typeface":"Arial","color":"#AF6A12","alignment":"left"},"geometry":"rect","lineWidth":0}
+]}

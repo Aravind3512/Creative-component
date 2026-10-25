@@ -1,0 +1,7 @@
+node_modules
+candidate.pptx
+candidate.pptx.*
+revision*.pptx
+revision*.validation.json
+pdf-page*.png
+__pycache__/
