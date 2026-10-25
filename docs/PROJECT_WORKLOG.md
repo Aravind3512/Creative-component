@@ -7343,3 +7343,60 @@ Required registry checkpoint snapshot reproduced unchanged rawSHAe1a6178daa33c0c
 189450082bytes and existing32647777byte lossless archive; no new registry events.
 Fetch origin succeeded; main ahead/behind0/0 before staging. Existing untracked
 readiness files remain outside this task's owned checkpoint.
+
+### October 25, 2026 — Demo 2 clarity, grammar and technical-detail refinement
+
+Goal: edit the existing Demo 2 Markdown so a nontechnical audience can follow the
+main story while technical reviewers can inspect the implementation details. User
+asked for clear content, grammar review and in-place edits, then explicitly asked
+to continue after interruption. Resumed the same bounded documentation task; no
+new startup interview or research activity.
+
+Edited outputs/presentations/SC_CC_1_demo2_outline.md directly. Rewrote main titles,
+visible bullets and speaker explanations in plain language; defined a claim and
+deferral before use. Added a14term glossary, expanded abbreviations and21technical
+Q&A sections for contracts, identity/graph algorithms, raw-response handling,
+transactions, guards, exact counts and limitations. Separated production/rehearsal/
+submission directions from spoken narration. Preserved all12backup sections and
+their detailed registers. Grammar corrections included active subjects, consistent
+tense, clearer compound wording and the explicit difference between scheduled dates
+and observed events. Current source/model/research claims remain qualified; separate
+LLM review is not presented as an independent correctness guarantee.
+
+Unchanged content authority: groupSC_CC_1, TuesdayOct27presentation, Sai Ujwal first,
+Aravind second with one handoff;25minute preparation/20minute delivery;2:40demo;
+optional08/10/17/20 balanced between speakers. Exact source dates, historical counts,
+authored-vs-real-vs-simulated labels, reported contribution credits and proposed
+timeline kept. October25 editorial date is separate from Oct24research evidence.
+Original week-one deadline and all research/call/source gates remain unchanged.
+
+Verification: independent parse confirmed24main/12backup/21technical Q&A sections;
+1500baseline/1200core seconds,750/600per speaker, one switch and160second demo.
+Every timing-table range agrees with independently summed slide metadata. Main
+slides have2–4bullets,31words maximum and538total visible words. No repeated
+technical bullet; only the closing team credit repeats. All26feature/14bug-or-gap/
+8risk IDs retained. All126local references/80unique targets exist; the complete
+evidence-reference list is unchanged from HEAD60043c8. No empty content section,
+adjacent repeated word or trailing whitespace; git diff --check passes. Reviewed
+wording against saved real-report/O1/Q2 and prior code/evidence findings. This is
+editorial/content verification, not a fresh software or model validation run.
+
+Final Markdown SHA256:
+63d5b988f035f0ab1094a24293cb539ebdc50f15ee718145d450989c0234380c.
+Updated only the artifact and relevant canonical state/worklog. No product code
+changed, so no unchanged pytest/Ruff/Mypy run was repeated. No source collection,
+model dispatch/retry, reserved access, server/GPU operation, new deck/image/video,
+GitLab update, client message or automation change. Prior untracked readiness
+files remain preserved and unowned by this checkpoint. Required registry snapshot
+and private GitHub checkpoint follow the existing persistence policy.
+
+Next immediate step: user reviews the clearer content, then creates slide visuals
+and the final deck when requested. Refresh actual status before presenting, confirm
+final course deadline and GitLab delivery policy, and rehearse the balanced20minute
+route. No claim of full project closure or successful real-model integration.
+
+Checkpoint preflight: exact registry snapshot reproduced unchanged rawSHA
+e1a6178daa33c0c7ee5ec95607983f7b82f509300fc5378cd7a0acddc425eaa4,
+189450082bytes and the existing32647777byte archive; no new ledger events. Fetch
+origin succeeded; HEAD/origin main ahead/behind0/0. Artifact hash and maintained
+diff checks remain valid before the owned document checkpoint.

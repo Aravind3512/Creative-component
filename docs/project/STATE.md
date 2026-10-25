@@ -20,7 +20,7 @@ credits do not imply exclusive ownership of later work. Originals remain unchang
 Authored outputs/presentations/SC_CC_1_demo2_outline.md:24main/12backup slides,
 25:00preparation baseline/20:00required route; each speaker12:30/10:00;2:40demo.
 Slides08/10/17/20 are optional75second extensions, balanced across presenters.
-All main slides use2–4bullets/at most32words, separate speaker cues, visual placeholders
+All main slides use2–4bullets/at most31words, separate speaker cues, visual placeholders
 and evidence. All26features/14resolved-defect-or-limitation IDs/8risks are mapped.
 No actual slides/artwork/demo recording created. Instructor rubric asks GitLab;
 current verified saves use private GitHub, historical reports list GitLab, current
@@ -34,6 +34,17 @@ Oct28–Nov10/Nov11–24/Nov25–Dec8/Dec9–22; these are presentation planning
 approved project deadline extension or research gate/budget change. OriginalOct25
 week-one acceptance remains separate. ISU/Nova access remains unused/unqualified;
 no inference, source collection, target login or research operation was run for draft.
+
+October25 language refinement completed in the same Markdown file: simpler titles
+and visible bullets for nontechnical readers; short spoken explanations;21separate
+technical Q&A sections; a14term glossary and expanded abbreviations. Production/
+submission instructions are separate from narration. Grammar, terminology, research
+qualifications, source links and timing were reviewed.24main/12backup,25:00/20:00,
+equal sequential speakers and2:40demo unchanged. All26feature/14bug-or-limitation/
+8risk IDs and126local references(80unique targets) preserved. No new experiment,
+application code, artwork or slide export; underlying results remain the dated
+Oct24evidence snapshot. Next: user content review, then visual/deck production when
+requested; final deadline/GitLab arrangement and Oct26status refresh remain pending.
 
 ## October 24 report and compute-access clarification
 
