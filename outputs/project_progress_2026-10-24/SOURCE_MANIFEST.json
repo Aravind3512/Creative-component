@@ -1,0 +1,484 @@
+{
+  "evaluated_commit": "b4b114d836e2b5a2be609c801fcd4b355e7dc5f2",
+  "pdf": "output/pdf/SafeRev_Demo1_to_Current_Progress_2026-10-24.pdf",
+  "user_compute_update": "ISU Linux and Nova GPU access reported; not yet used for project inference",
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "11c4f77fb9c02c381884ca16ebb6d032013c0f1e8c50b8d2995af271ee516e74",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/AGENTS.md",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "README.md",
+      "sha256": "c4ba120fe7aa8ccc57db8a83967fcf2d13bc64867535b9ab3ade2c7a332acdd3",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/README.md",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "app.py",
+      "sha256": "c9ab0b7a118d0fc559bf7eab30bed9aa954d8aefb4e4ad2dc22d8b4fcd96a372",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/app.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "docs/PROJECT_REQUIREMENTS.md",
+      "sha256": "4e365d2c015153dc8b47248c432f6126ba20ab97b7200b573cfc7acd431e6a2d",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/docs/PROJECT_REQUIREMENTS.md",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "docs/PROJECT_WORKLOG.md",
+      "sha256": "57c48db3c0171526112ccde95cc1fb7ecbdaed4daa4edcdb40e61e374b00e548",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/docs/PROJECT_WORKLOG.md",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "docs/maintenance/ISU_ISOLATED_INFERENCE_README.md",
+      "sha256": "57bbb86a143cbf0064e46642c38bab3728bc7ecf8fb4be164b35065ef7cc9f30",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/docs/maintenance/ISU_ISOLATED_INFERENCE_README.md",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "docs/project/DECISIONS.md",
+      "sha256": "fda4372d0f31a4e932ad4cdffb66443c5918732d0abdae8181854aac8718d2a3",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/docs/project/DECISIONS.md",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "docs/project/STATE.md",
+      "sha256": "4a249267c0435d042974322f9aa07b168a988a8464e5a1292bac07dd18db7860",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/docs/project/STATE.md",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "docs/project/WEEK_ONE_PRD_2026-10-18.md",
+      "sha256": "9456dee1d170fe3c7c43c2e322a5f93a5684391a155e3c3732c255f40e124989",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/docs/project/WEEK_ONE_PRD_2026-10-18.md",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "docs/project/WEEK_ONE_READINESS_2026-10-24.md",
+      "sha256": "2ac0883362406c93c1391945ad41aa2e986a052a76c6a89110063069cd51631b",
+      "url": "file:///Users/aravindadari/Documents/Codex/2026-09-20/i-a/docs/project/WEEK_ONE_READINESS_2026-10-24.md",
+      "tracked_at_snapshot": false
+    },
+    {
+      "path": "outputs/CAP_cancellation_audit.json",
+      "sha256": "1064e2191c1ff610bf5128aa6ebcbe2527defa491f53636cf8b0ee0b72ba4d5f",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/outputs/CAP_cancellation_audit.json",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "outputs/CAP_source_completeness_groups.json",
+      "sha256": "a36f217c8945fb399943e6a4b23703ab7fc22210c872792d32f47e10ebf48a57",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/outputs/CAP_source_completeness_groups.json",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "outputs/bounded_decode_fix_v1/README.md",
+      "sha256": "f50422a3a3a09dd205c155837f2d59b6332d8d93ef8d62d4f418ec7ee54fde90",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/outputs/bounded_decode_fix_v1/README.md",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "outputs/isu_inference_bundle_v1/README.md",
+      "sha256": "d1ded0bd96b2f9424bf5997352d5e7444dff612c1bcecdca28ed9bf7639ab67b",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/outputs/isu_inference_bundle_v1/README.md",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "outputs/ollama_cloud_c2_connectivity_v1/result.json",
+      "sha256": "7a72d355d1a162a64b8ac7180dc6059b69fddff583141342c82065f07f7f5101",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/outputs/ollama_cloud_c2_connectivity_v1/result.json",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "outputs/readable_change_report_v1/README.md",
+      "sha256": "68a07e24cd6848cafe444dbc38f3db25072b03b38857eb930587c9ec1cd1b3db",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/outputs/readable_change_report_v1/README.md",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "outputs/real_wzdx_five_capture_v1/coverage_checkpoint.json",
+      "sha256": "6c5b6c2e29ecf240f95dd4fda5abf7288e688c1b6815b128e1b6f63597d7d917",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/outputs/real_wzdx_five_capture_v1/coverage_checkpoint.json",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "outputs/registry_race_fix_v1/verification.json",
+      "sha256": "2ec2b9fede51520ec05e9ad7a7066a2ad59e01b17399cc8c745aa4668b258892",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/outputs/registry_race_fix_v1/verification.json",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "outputs/scoped_outcome_scorecard_v1/README.md",
+      "sha256": "25947dca224e3b6ecfa6ccd53849a91d2b9c91a0904720a3e370b2f863eb4b1a",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/outputs/scoped_outcome_scorecard_v1/README.md",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "outputs/week_one_context_q2/summary.json",
+      "sha256": "34b219027200b0b0ce3cd783dab9467ed2cb72e57f85319e1e52395a7b6fd415",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/outputs/week_one_context_q2/summary.json",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "outputs/week_one_operational_o1/summary.json",
+      "sha256": "21e29334e4a93a74a6430d67cd67eeb0c4dc37b17ac9bee42e226992eab6e575",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/outputs/week_one_operational_o1/summary.json",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "outputs/wzdx_pair_certificate_v1/actual_result.json",
+      "sha256": "79ab9b7fea5dbd641294397629eed92dac1ffeda139def59c3b587c06dc3941e",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/outputs/wzdx_pair_certificate_v1/actual_result.json",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/bounded_http.py",
+      "sha256": "c582bbb9b76010f8eecacf884467b2078b764d6494600fe40ebdb1a8d9195cfb",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/bounded_http.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/cap.py",
+      "sha256": "528e09a0f7e6ad7c47b6152f6bea72c50f7833d29738124f8c5a19db577550d1",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/cap.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/capture_guard.py",
+      "sha256": "8c8fbc9d69e09cc43ce2ad6b258ac6c459766c406ab7f1541b6697436f4191c2",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/capture_guard.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/chains.py",
+      "sha256": "3e2737898194b2795671fa33effe49537aca2b3547ae780815b09fbdc6f88f68",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/chains.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/claim_contract.py",
+      "sha256": "009eae996f495ef5e8c8560539381a0035f8ddbebcec3a592917970a417f3c73",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/claim_contract.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/decision_replay.py",
+      "sha256": "d2a0dbcf2c85bbc9f9c07a6a4dc5ad4bf64376c29012622fa334410a2720ba5a",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/decision_replay.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/group_registry.py",
+      "sha256": "5945e3bd4d54c25068a85a00116bdb0d632eea0965eacdf9a780afd697f0b17b",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/group_registry.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/membership.py",
+      "sha256": "35a4201c2eea8a2fc683cfa3f3d87902c17ea58c467f072255faec820eaa4a09",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/membership.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/model_runtime/budget.py",
+      "sha256": "3395353d82aa8e54ec29b5dd577af158a5dc403dc68c94f47e7c8b4742926a88",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/model_runtime/budget.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/model_runtime/isu_bundle/__init__.py",
+      "sha256": "bcc460e8d0e4097dc0d4dd0b4c34ee9caae094f4f011495aa540bf1eb76fa0a2",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/model_runtime/isu_bundle/__init__.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/model_runtime/isu_bundle/server.py",
+      "sha256": "f51f5dc105361bdc756b8ea693990a987c47bec93b065b1c2862b2d674b05ce4",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/model_runtime/isu_bundle/server.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/ollama_client.py",
+      "sha256": "4a4b3db2a7f66851a7b81c1a9564041ea8cbfb3899ad3f87ef42a0b43e79fc6b",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/ollama_client.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/pilot_protocol.py",
+      "sha256": "bbb18d7edaa7b2b8ff2a30de19fee38efce32598a1130d272f5f31a0dabac456",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/pilot_protocol.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/registry_snapshot.py",
+      "sha256": "c6f6904ae735036cbe7a9cf934b61d3f46bc8201cc9dc65fb59da7bde66c908f",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/registry_snapshot.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/research_native.py",
+      "sha256": "41405a4e104031d1c8b673d9ae695a7a7d3108b5813dc84d379a7297eb145b6d",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/research_native.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/research_store.py",
+      "sha256": "6aeda9a15673e2ccf3579b30ef0aff3836704991b1543683d03a45ae168ce73d",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/research_store.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/research_worker.py",
+      "sha256": "c3ce7776e7a7b1292c3e2a8331f8f0c0ab5439aef481edeac12c3a0d02541329",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/research_worker.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/revision/cap_adapter.py",
+      "sha256": "588ea6c152cecfb90ebc72fb6fbcd47e3b6dbe18023ce6f1ea45d0bf9bb4ceeb",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/revision/cap_adapter.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/revision/chains.py",
+      "sha256": "bfefcceed131f54f9dd6283c33cbbd9f89b02808d901034b980b3d5c7302f5c9",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/revision/chains.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/revision/comparison.py",
+      "sha256": "371a624c84245173492635f6e933fd4ebb53c11771a1aa0a16a4cea579091cec",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/revision/comparison.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/revision/demo.py",
+      "sha256": "3a723c07137012760952fedc961decc5d61474856d875fbb0f985699f5056a9f",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/revision/demo.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/revision/scorecard.py",
+      "sha256": "939ac49fa08d32b0903d70a11c2fb57b6772e99bf7c7a834bd89fb6d3ea43428",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/revision/scorecard.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/revision/scorecard_demo.py",
+      "sha256": "7b4b89feb14d0d873cdf68d79763aa090f891dfb04e5f144b872f58df6b05f89",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/revision/scorecard_demo.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/revision/snapshot_adapters.py",
+      "sha256": "6692cf6433d96ecc560c9ff90656f6f24ee199e533724cd5d9acc1cb89eb669f",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/revision/snapshot_adapters.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/schemas.py",
+      "sha256": "d1a8099cb6ff30a014b7ba912f1960f15be4228e109501b6b38c36f71fae2cde",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/schemas.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/sequence_paths.py",
+      "sha256": "b10b2835744e7ad00f025e6e0f5ef9e41bc3cfe9958f0e411acb4469504658f0",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/sequence_paths.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/source_manifest.py",
+      "sha256": "b9a37f697fcf1f0a3fabd1aa2d47867aeff3a09d77fd0f53a2d24c1be5355458",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/source_manifest.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/source_views/admission.py",
+      "sha256": "769604a4a854de5c6ee90e21ace61922b53482d368828192a30321cf1d894787",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/source_views/admission.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/source_views/domain.py",
+      "sha256": "f5540b22428fc9d2655b504931a268875dbaed1e97d634bd13f511c2e6256eb5",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/source_views/domain.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/source_views/report.py",
+      "sha256": "b11318b16137cc1eb0ed7daaddc165c23fdb0add24383b92bf09a79b0e8b2062",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/source_views/report.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/source_views/workflow.py",
+      "sha256": "955c1630359194ae77d1d4d75f16cf6255e1f576bfa2af703524554fced5b24f",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/source_views/workflow.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/source_views/wzdx.py",
+      "sha256": "01a56f9013fb4f9d100cd888921951b5f62d98ceaab0bc9aeb93ba341408a2ab",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/source_views/wzdx.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/sources.py",
+      "sha256": "5aea00fb23898d8782509b3b05cb2d39a8a699095353995ec27017b006a7c94b",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/sources.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/state.py",
+      "sha256": "1007a94f75604843501f5c39d3efbd7155daf429d69da278b7a13b7ee87078f3",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/state.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/storage.py",
+      "sha256": "bafe9c85b7dc7ac28871c7a2cbf2d61ce268ccca2a7c067d185b51ffbd496839",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/storage.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/transit.py",
+      "sha256": "ac7178f6559d13022a3d6bb543e09f73562f4bc9d31d313d0c7b4b70e30b33f1",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/transit.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/ui/change_inspection.py",
+      "sha256": "bdbd73af723515edba149bc0a6a3ec32e46a89b1f28521221172241f25ddf13e",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/ui/change_inspection.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/ui/domain_history.py",
+      "sha256": "dad8feb1c729e992a506cadc8d4208ceb632032be97389f0c3e5dcd41938cbdb",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/ui/domain_history.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "src/saferev/ui/protocol_inspection.py",
+      "sha256": "23866281e98421affd6042841cef40e20940b1dde51d25f0db1978d9ad24e4f9",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/src/saferev/ui/protocol_inspection.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "tests/test_analysis.py",
+      "sha256": "cfae761c9b71781326c086ea54b3b9eb72d3955ec2475dd47bebca2bb0a89271",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/tests/test_analysis.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "tests/test_app.py",
+      "sha256": "d03a5504f540faa612af320d666fd4c56eabfaa68a29aa4659e5a42e0e94a2d5",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/tests/test_app.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "tests/test_bounded_http.py",
+      "sha256": "032b28721a838d7f02ee0690de1141ccb9f26a7d742b0e59e4681a6eaa563ca1",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/tests/test_bounded_http.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "tests/test_capture_guard.py",
+      "sha256": "34e1aa3d24dac78e5b283c5e7ad753b401462a0ba2d276b5d97436b2d4bee9a9",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/tests/test_capture_guard.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "tests/test_chains.py",
+      "sha256": "cf2f5c0d05943c3dbf4d81c8be51fff0abbf020e38a4f950e9bffcd694daf80f",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/tests/test_chains.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "tests/test_claim_comparison.py",
+      "sha256": "acd27a770473540362ac6dd37da25e133447c1ab0837cdb2069d4a8acfad111f",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/tests/test_claim_comparison.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "tests/test_claim_contract.py",
+      "sha256": "f02035291f67bac49dd6bcff67b7cfb0280905f6c4f5727743e3fc7cbeac6764",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/tests/test_claim_contract.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "tests/test_domain_workflow.py",
+      "sha256": "929245d534770dda1d48e800a3c05e1dd1874c29c49702427670498851b48848",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/tests/test_domain_workflow.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "tests/test_isu_bundle.py",
+      "sha256": "a58620f340faaaa927b758f29b051ece99920628d84f6656da6fcbf7d2923c04",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/tests/test_isu_bundle.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "tests/test_membership.py",
+      "sha256": "58e206b41af5c8c38be1d84eea0f181c14eb5d24a05d3e4d5487eb8dca8b2c73",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/tests/test_membership.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "tests/test_model_budget.py",
+      "sha256": "fc78c52f45fbf446efc382160192fe70596459e3444a9fb0f37e625816f3c01f",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/tests/test_model_budget.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "tests/test_nws_attachment.py",
+      "sha256": "34da32cd70a63ca709685be39f0f8cd7a315ff3e91bb8e97a6a08eb921f6983e",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/tests/test_nws_attachment.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "tests/test_research_pipeline.py",
+      "sha256": "ee03fd8cac351530b6a446ccfb518818c720ddcd0dac8c743d20cc80d7b2b22d",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/tests/test_research_pipeline.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "tests/test_revision_chains.py",
+      "sha256": "26c074c606205cc23425f8d1a0b9b87f10efc55330086f3988cd710c13b83f7a",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/tests/test_revision_chains.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "tests/test_scoped_scorecard.py",
+      "sha256": "a4a79079f7896fdee8a551338fee4abbbc790a99b89bc5b0d7d0f6a39530ba56",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/tests/test_scoped_scorecard.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "tests/test_sources.py",
+      "sha256": "64fa61115379ac30f8210d0485488b661425d9dfe4e31902e570f2a14beca8fc",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/tests/test_sources.py",
+      "tracked_at_snapshot": true
+    },
+    {
+      "path": "tests/test_state.py",
+      "sha256": "5d3da298e93736da01566f52c1a5ced6b37e7ac0fbf48e952b83daeee9fec788",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/b4b114d836e2b5a2be609c801fcd4b355e7dc5f2/tests/test_state.py",
+      "tracked_at_snapshot": true
+    }
+  ],
+  "pdf_sha256": "1c2e6f449bd00a4ba2e515c7b219d9e2747d2fe27d817ebe4cfacde7676db193",
+  "historical_sources": [
+    {
+      "path": "README.md",
+      "commit": "5b5db3b8db26ad53681c4437cbe8882763ee612a",
+      "sha256": "acf6695872ae37a0d5b81aa2c0a8fd06fb6ff8d87b50075e072a1057f70a73e7",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/5b5db3b8db26ad53681c4437cbe8882763ee612a/README.md"
+    }
+  ]
+}

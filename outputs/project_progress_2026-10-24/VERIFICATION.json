@@ -1,0 +1,41 @@
+{
+  "pdf_pages": 20,
+  "outline_bookmarks": 20,
+  "external_source_links": 104,
+  "internal_navigation_links": 8,
+  "unique_evidence_files": 78,
+  "historical_demo1_source": [
+    {
+      "path": "README.md",
+      "commit": "5b5db3b8db26ad53681c4437cbe8882763ee612a",
+      "sha256": "acf6695872ae37a0d5b81aa2c0a8fd06fb6ff8d87b50075e072a1057f70a73e7",
+      "url": "https://github.com/Aravind3512/Creative-component/blob/5b5db3b8db26ad53681c4437cbe8882763ee612a/README.md"
+    }
+  ],
+  "feature_ids": "F01-F26",
+  "resolved_bug_ids": "B01-B14",
+  "bottleneck_ids": "R01-R08",
+  "action_ids": "A01-A04",
+  "all_source_paths_exist": true,
+  "tracked_links_bound_to_evaluated_revision": true,
+  "local_only_readiness_source": true,
+  "all_text_within_page_bounds": true,
+  "visual_qa": "All 20 rendered pages reviewed in 4 contact sheets; pages 8,17,20 additionally inspected at full size; no clipping/overlap/illegible glyphs observed.",
+  "checks_not_run": "No product tests repeated; no inference, source/registry operation, server connection or GPU job.",
+  "pdf_sha256": "1c2e6f449bd00a4ba2e515c7b219d9e2747d2fe27d817ebe4cfacde7676db193",
+  "code_snapshot": "b4b114d836e2b5a2be609c801fcd4b355e7dc5f2",
+  "content_allocation": {
+    "overview": 2,
+    "demo1": 3,
+    "current_development": 14,
+    "next_actions": 1
+  },
+  "bookmark_pages_exact": true,
+  "internal_link_targets_resolve": true,
+  "authoring_script_syntax": "AST parse passed",
+  "registry_checkpoint_snapshot": {
+    "sha256": "e1a6178daa33c0c7ee5ec95607983f7b82f509300fc5378cd7a0acddc425eaa4",
+    "raw_bytes": 189450082,
+    "changed": false
+  }
+}

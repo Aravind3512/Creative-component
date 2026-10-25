@@ -6,6 +6,32 @@ Existing checkout/main: `/Users/aravindadari/Documents/Codex/2026-09-20/i-a`.
 Verified checkout HEAD at October 16 startup: `b8d967588a24315092cc685a40201286a0d8f2e0`.
 The worklog is the single live tracker; this file is the compact recovery summary.
 
+## October 24 report and compute-access clarification
+
+User requested an evidence-linked PDF explaining Demo 1, later features, chain/graph
+work, solved bugs, current bottlenecks and biweekly next actions. Final clarification:
+15–20% /65–75% /last5% describe PDF space, **not project completion estimates**.
+Delivered `output/pdf/SafeRev_Demo1_to_Current_Progress_2026-10-24.pdf`:20pages,
+3Demo1/14later-development/2overview/1next-actions,26featureIDs,14resolved-defect/
+limitationIDs,8open-bottleneckIDs. Source/build/hash/QA evidence is retained under
+`outputs/project_progress_2026-10-24/`; this is a dated report, not another live tracker.
+All20rendered pages reviewed;20bookmarks,104source links and8internal links validated.
+No application code/test/source/model/registry operation was needed to author it;
+historical1264pass/1skip evidence is labeled historical. Required checkpoint registry
+snapshot/sync is recorded separately in the worklog. Existing untracked readiness
+assessment/artifacts belong to earlier work and were preserved, not staged as ours.
+
+User confirms access to **ISU Linux servers and Nova GPU**, not yet used for this
+project. This is available access, not a qualified installed runtime, measured speed,
+assigned resource/window or actual inference. The report's Oct25–Dec19 biweekly windows
+are conditional planning only; original deadline/budgets/coverage/reference gates and
+terminal O1/Q2/C2 outcomes remain unchanged. No automatic server connection, GPU job,
+installation, model staging, study, automation change or deadline extension follows.
+Next immediate action after report review: user supplies target setup/allocation/model
+metadata, then prepare an additive bounded qualification/bridge decision after supported
+C2 rejection accounting. Preserve the smaller in-cap study option from the existing
+readiness assessment:12authored+1real at6calls each is78<=88;15cases would need90>88.
+
 ## Current direction — independent offline scorecard; server setup deferred
 
 Latest direct user instruction (October23): user has server/Nova access and will set

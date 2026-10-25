@@ -7204,3 +7204,69 @@ ls-remote and fetched remote SHA/tree equal local; checkout clean. CHECKPOINT.js
 records proof. Following save is prose/receipt only; no unchanged code tests repeated.
 The user can now use the authored scorecard while arranging server/Nova. Research
 runtime/study remain incomplete, not promoted by this checkpoint.
+
+### October 24, 2026 — Requested Demo 1 to current progress PDF
+
+Goal: produce a comprehensive, understandable, trackable PDF describing the historical
+Demo 1 foundation, everything substantial added afterward (including chain/graph),
+resolved bugs/limitations, actual bottlenecks and proposed biweekly next actions.
+User's final clarification: percentage bands are **PDF space allocation**, not
+completion estimates. User explicitly reports ISU Linux and Nova GPU access, not yet
+used. Report this as available access; target qualification/model performance remain
+unverified. This task authorizes report authoring, not a server/inference operation.
+
+Recovered existing main HEADb4b114d836e2b5a2be609c801fcd4b355e7dc5f2 and historical
+Demo1 commit5b5db3b8db26ad53681c4437cbe8882763ee612a. Cross-checked canonical records,
+actual source/test files, saved experiment/coverage/scorecard receipts and original
+Demo1 README. Code graph indexedOct18 missed newer adapters; read newer implementation
+directly rather than reindexing or claiming exhaustive graph coverage. Existing
+untracked docs/project/WEEK_ONE_READINESS_2026-10-24.md and outputs/week_one_readiness_
+2026-10-24/ were read as prior evidence and preserved; not owned/staged by this task.
+
+Authored output/pdf/SafeRev_Demo1_to_Current_Progress_2026-10-24.pdf and
+outputs/project_progress_2026-10-24/{build_report.py,REPORT.md,report_content.json,
+SOURCE_MANIFEST.json,VERIFICATION.json}. Added navigation in docs/FOLDER_MAP.md and
+this scoped STATE update.20pages:2overview/3Demo1(15%)/14later-development(70%)/
+1next-actions(5%). Stable IDs F01–F26/B01–B14/R01–R08/A01–A04 support review. Report
+separates authored software, real source comparison, actual LLM operation, simulated
+history and unfinished W1–W7/original research gates. B13 is a scoring limitation
+addressed by new instrumentation, not a claim that an authored profile is model data.
+
+Verification: ReportLab build succeeded; pypdf confirmed20pages/20bookmarks,104source
+links/8internal-navigation links;78evidence files plus historical original README
+exist and are hash-bound. Tracked evidence URLs pin the evaluated commit; existing
+untracked readiness URL is local. PDF text contains all26feature/14bug/8risk/4action
+IDs; page20 is the timeline. pdfplumber coordinate checks found all text within page
+bounds. Rendered all20pages with bundled Poppler; reviewed four contact sheets and
+full-size pages8,17,20; no clipping, overlaps or missing glyphs observed. First builds
+overflowed the tracker page; shortened tracker rows and adjusted typography/padding,
+then rebuilt/rerendered and verified exactly20pages. Final PDF SHA256 is retained in
+VERIFICATION.json/SOURCE_MANIFEST.json. No application code changed; existing product
+checks were not rerun. No source capture, inference, reserved access, GPU/server login,
+download, service, account or automation operation occurred during report authoring.
+
+Limits: no audited project-completion percentage; datesOct25–Dec19 are conditional
+biweekly planning windows, not a deadline extension, compute guarantee or closure
+claim. Original Oct25week-one deadline,14qualification/0study,16/88/104caps and all
+source/reference gates remain. The13-case/78-call arithmetic option is distinguished
+from the over-cap15-case/90-call option; no case freeze/dispatch follows this report.
+
+Next immediate step: user reviews the PDF and completes/returns target setup,
+allocation/environment/model/endpoint evidence for ISU/Nova. Then prepare supported
+C2 rejection accounting and a new additive bounded qualification/real-domain bridge
+decision. Do not resume old terminal experiments or change budgets. Persist this
+owned document checkpoint under the approved private GitHub policy; exact registry
+snapshot and actual sync outcome follow below.
+
+Pre-checkpoint persistence checks: required registry snapshot reproduced existing raw
+SHAe1a6178daa33c0c7ee5ec95607983f7b82f509300fc5378cd7a0acddc425eaa4,
+189450082bytes; existing lossless archive32647777bytes unchanged, no new ledger
+events. Fetch origin succeeded; HEAD/origin/main ahead/behind0/0. Maintained diff
+check passed. All20PDF bookmarks map to the correct pages; all8internal destinations
+resolve. Report authoring script AST parse passed. Disposable report renders were
+removed after visual QA; no retained research evidence was removed.
+
+Git initially treated ReportLab's valid ASCII-encoded PDF as text and reported its
+serializer's trailing whitespace. Added output/pdf/.gitattributes with the standard
+PDF binary attribute so Git preserves exact PDF bytes and uses binary diffs. No PDF
+bytes or checksum were changed; maintained text/authoring diff checks pass.
