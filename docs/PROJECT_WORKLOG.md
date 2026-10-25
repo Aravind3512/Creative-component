@@ -7270,3 +7270,10 @@ Git initially treated ReportLab's valid ASCII-encoded PDF as text and reported i
 serializer's trailing whitespace. Added output/pdf/.gitattributes with the standard
 PDF binary attribute so Git preserves exact PDF bytes and uses binary diffs. No PDF
 bytes or checksum were changed; maintained text/authoring diff checks pass.
+
+Report checkpoint0121610181ef355e0d0c7e578c804262d18a67cf/tree
+d4495004149517b041c177de04d52b4054d0b00e pushed to approved private origin/main;
+independent ls-remote returned the exact commit, local/tracking trees agree.
+Only the pre-existing untracked readiness report/evidence remain outside this
+checkpoint. Following receipt save changes prose only; PDF bytes and source snapshot
+remain unchanged, with no repeated product tests or research operations.
