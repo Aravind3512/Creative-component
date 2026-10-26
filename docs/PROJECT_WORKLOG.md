@@ -7495,3 +7495,51 @@ reporting required PDF xref spacing as trailing whitespace. Scoped presentation
 .gitattributes marks PDF/PPTX binary; PDF bytes and validated hashes are preserved.
 Only owned presentation files and canonical records are staged; unrelated readiness
 assessment/artifacts remain untouched. No unchanged product tests were rerun.
+
+
+### October 25, 2026 — Demo 2 annotated deck revision completed
+
+Goal: apply all11 user comments to the existing deliverable, improve design and make
+post-Demo1 features, solved bugs and current bottlenecks explicit. Updated source
+SC_CC_1_demo2_outline.md, build/main_slides.mjs, build_deck.mjs, verification sources,
+README, REVIEW_CHANGES.md, render/layout set, native PPTX/PDF/English notes and receipts
+under outputs/presentations. Preserved the original native file/receipt in revisions/v1
+and original exports in prior Git checkpoint d683d4de5affa9ba0e94891044b45be8b2b5fb91.
+
+Changes: pure white on all36slides; meaningful title; ADD with claim/message distinction;
+removed Zone A-D grid and repetitive update explanations; distinct graph/history,
+provenance, data-model and execution diagrams; detailed IA92 real-source schedule
+table; authentic cropped UI screenshots; explicit new-feature overview; runtime
+blockers and response; four practical bug corrections; test scenarios with protection.
+Constructive Delivered/Integration focus/Compute next labels retain honest scope.
+All26feature/14bug-or-instrumentation/8risk traces retained. New optional08/10/15/17
+keeps bug20/test21 in the required20minute route. Timing remains25:00/20:00, balanced
+12:30/10:00per speaker, one handoff after12,2:40demo. No research gate advanced.
+
+Review challenges resolved: source-block decorative rules overlapped textbox bounds;
+removed rules. Screenshot labels crowded; shortened to Compare/Inspect/Export. Native
+renderer duplicated chart data labels; removed labels while retaining integer axes,
+correct series and embedded literal workbook. Corrected feature cross-references
+after changing slide roles and aligned bug speaker notes with cancellation example.
+
+Verification:36/36native renders visually reviewed, with changed pages rechecked.
+Artifact-tool finalizer passes package/layout/font/import/chart/workbook gates with
+0findings/0warnings.14native tables,1chart on18,3actual screenshots,36notes. Final
+PPTX SHA539feefaf06fcebb0fd234b293bb0fb969333f7bfee79653b91ca27380bd627f.
+PDF36searchable/bookmarked pages with English notes attached; pages20/21 independently
+rasterized/reviewed. Delivery checks verify all36slide/36note parts, pure-white36
+backgrounds, English inventory, feature/bug/risk IDs, exact final hash and route timing.
+No native PowerPoint app opening or fresh product regression run claimed.
+
+Same Codex Slides project revised via supported tools: outline/36images/36notes and
+white brand system; ready/deck36/36 after cached run
+run-4d32c3c1-b5cf-463b-af00-6dd8e7e50eb0. Browser Play verified actual revised bug slide;
+assets/codex_slides_revision_preview.jpg retained. Final native files/notes/review map
+attached as Design Files. No automatic model generation or credentials/source patch.
+
+Research facts remain Oct24; no source capture, model attempt, reserved-data inspection,
+research-store execution or ISU/Nova run. Registry snapshot reproduced unchanged raw
+189450082bytes/SHAe1a6178daa33c0c7ee5ec95607983f7b82f509300fc5378cd7a0acddc425eaa4
+and existing32647777byte archive. Remote fetch succeeded. Unrelated readiness assessment
+and artifacts preserved. Next immediate step: team review and rehearsal of revised
+route, then instructor submission-policy confirmation; research work remains separate.

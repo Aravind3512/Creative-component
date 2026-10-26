@@ -1,2 +1,5 @@
 final/*.pdf binary
 final/*.pptx binary
+
+revised/*.pptx binary
+revisions/**/*.pptx binary

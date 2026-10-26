@@ -6,7 +6,7 @@
 
 **Content verified through:** October 24, 2026; refresh evidence before presenting
 
-**Language and structure refined:** October 25, 2026; research results remain those of the stated evidence snapshot
+**Language, structure and visual review:** revised October 25, 2026 in response to the annotated deck; research results retain the stated evidence snapshot
 
 **Presenters:** Sai Ujwal, followed by Aravind Adari
 
@@ -20,14 +20,14 @@
 
 ## Authoring and delivery rules
 
-- Render only **On-slide bullets** and the specified visual on each slide. Use the plain-language labels consistently.
-- Keep speaker cues, technical details, citations, timing and production instructions off the slide canvas unless a citation or limitation must be visible.
+- Use a pure-white background on every slide. Render only essential audience-facing text and meaningful visuals; move production notes and nonessential caveats off canvas.
+- Keep speaker cues, technical detail, references and production instructions in English notes. Keep necessary source/evidence distinctions concise and place them beside the relevant example.
 - Use one principal message per slide; explain the visual rather than reading bullets.
 - Sai Ujwal presents Slides 01–12. Aravind Adari presents Slides 13–24.
 - Use exactly one handoff: after Slide 12, at 10:00 in the required route or 12:30 in the preparation baseline.
 - Sai introduces himself and names the team on Slide 01; Aravind briefly introduces himself on Slide 13. No additional speaker switches are needed.
 - Presenting a component does not imply sole development ownership. Contribution credits follow the reports, with shared review acknowledged.
-- Omit Slides **08, 10, 17 and 20** for the 20-minute route. Each contributes 1:15 of optional explanation; neither presenter loses more speaking time than the other.
+- Omit Slides **08, 10, 15 and 17** for the 20-minute route. Each contributes 1:15 of optional explanation; neither presenter loses more speaking time than the other.
 - Keep the demonstration at 2:40 in both routes; hard stop at 3:00.
 - Treat all times as rehearsal targets, not measured speaking performance. Rehearse the required route toward 18:30–19:00 if the 20-minute slot must also absorb delays or questions.
 - Keep the detailed reference slides after **Thank You / Questions**. Backup material is not included in either timed route.
@@ -65,58 +65,55 @@
 
 | Slide | Topic | Speaker | Duration | 20-minute route | 25-minute baseline |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Title and team | Sai Ujwal | 0:30 | 00:00–00:30 | 00:00–00:30 |
-| 02 | The update decision | Sai Ujwal | 0:45 | 00:30–01:15 | 00:30–01:15 |
-| 03 | Demo 1 baseline | Sai Ujwal | 0:45 | 01:15–02:00 | 01:15–02:00 |
-| 04 | Application workflow | Sai Ujwal | 1:15 | 02:00–03:15 | 02:00–03:15 |
-| 05 | Source-specific rules | Sai Ujwal | 1:00 | 03:15–04:15 | 03:15–04:15 |
-| 06 | Traceable source evidence | Sai Ujwal | 1:00 | 04:15–05:15 | 04:15–05:15 |
-| 07 | Message relationships | Sai Ujwal | 1:15 | 05:15–06:30 | 05:15–06:30 |
-| 08 | Historical alert findings | Sai Ujwal | 1:15 | Extension — omit | 06:30–07:45 |
-| 09 | Where and when facts apply | Sai Ujwal | 1:15 | 06:30–07:45 | 07:45–09:00 |
-| 10 | Protecting reserved examples | Sai Ujwal | 1:15 | Extension — omit | 09:00–10:15 |
-| 11 | Real road-work example | Sai Ujwal | 1:15 | 07:45–09:00 | 10:15–11:30 |
-| 12 | Comparison and uncertainty | Sai Ujwal | 1:00 | 09:00–10:00 | 11:30–12:30 |
-| 13 | Proposal and separate review | Aravind Adari | 0:55 | 10:00–10:55 | 12:30–13:25 |
-| 14 | Checks before saving changes | Aravind Adari | 0:55 | 10:55–11:50 | 13:25–14:20 |
-| 15 | Restart and recovery | Aravind Adari | 0:45 | 11:50–12:35 | 14:20–15:05 |
-| 16 | Actual model outcomes | Aravind Adari | 1:00 | 12:35–13:35 | 15:05–16:05 |
-| 17 | Five update strategies | Aravind Adari | 1:15 | Extension — omit | 16:05–17:20 |
-| 18 | Useful changes and unwanted edits | Aravind Adari | 0:50 | 13:35–14:25 | 17:20–18:10 |
-| 19 | Demonstration | Aravind Adari | 2:40 | 14:25–17:05 | 18:10–20:50 |
-| 20 | Three defects corrected | Aravind Adari | 1:15 | Extension — omit | 20:50–22:05 |
-| 21 | Development checks | Aravind Adari | 0:45 | 17:05–17:50 | 22:05–22:50 |
-| 22 | Working features and remaining gaps | Aravind Adari | 0:50 | 17:50–18:40 | 22:50–23:40 |
-| 23 | Proposed timeline | Aravind Adari | 1:10 | 18:40–19:50 | 23:40–24:50 |
+| 01 | SafeRev: Evidence-Guided Information Updates | Sai Ujwal | 0:30 | 00:00–00:30 | 00:00–00:30 |
+| 02 | Four decisions for an incoming update | Sai Ujwal | 0:45 | 00:30–01:15 | 00:30–01:15 |
+| 03 | Demo 1: a guarded revision transaction | Sai Ujwal | 0:45 | 01:15–02:00 | 01:15–02:00 |
+| 04 | Features developed since Demo 1 | Sai Ujwal | 1:15 | 02:00–03:15 | 02:00–03:15 |
+| 05 | One workspace for four source formats | Sai Ujwal | 1:00 | 03:15–04:15 | 03:15–04:15 |
+| 06 | Traceable evidence behind each result | Sai Ujwal | 1:00 | 04:15–05:15 | 04:15–05:15 |
+| 07 | Message history: connect related versions | Sai Ujwal | 1:15 | 05:15–06:30 | 05:15–06:30 |
+| 08 | Recovering missing alert history | Sai Ujwal | 1:15 | Extension — omit | 06:30–07:45 |
+| 09 | A richer claim model for place, time and evidence | Sai Ujwal | 1:15 | 06:30–07:45 | 07:45–09:00 |
+| 10 | Selecting a record without exposing the evaluation set | Sai Ujwal | 1:15 | Extension — omit | 09:00–10:15 |
+| 11 | Real-data milestone: an Iowa road-work comparison | Sai Ujwal | 1:15 | 07:45–09:00 | 10:15–11:30 |
+| 12 | New inspection tools: compare, explain and export | Sai Ujwal | 1:00 | 09:00–10:00 | 11:30–12:30 |
+| 13 | Proposal and separate verification | Aravind Adari | 0:50 | 10:00–10:50 | 12:30–13:20 |
+| 14 | Application safeguards beyond model approval | Aravind Adari | 0:50 | 10:50–11:40 | 13:20–14:10 |
+| 15 | Persistent jobs and restart-safe history | Aravind Adari | 1:15 | Extension — omit | 14:10–15:25 |
+| 16 | Runtime bottlenecks and our response | Aravind Adari | 1:00 | 11:40–12:40 | 15:25–16:25 |
+| 17 | Five methods prepared for comparison | Aravind Adari | 1:15 | Extension — omit | 16:25–17:40 |
+| 18 | Scorecard: missed changes and collateral edits | Aravind Adari | 0:45 | 12:40–13:25 | 17:40–18:25 |
+| 19 | Demonstration: inspect a result end to end | Aravind Adari | 2:40 | 13:25–16:05 | 18:25–21:05 |
+| 20 | Major bugs fixed and why they mattered | Aravind Adari | 1:15 | 16:05–17:20 | 21:05–22:20 |
+| 21 | What the tests protect in practice | Aravind Adari | 0:45 | 17:20–18:05 | 22:20–23:05 |
+| 22 | Current delivery and next integration milestones | Aravind Adari | 0:45 | 18:05–18:50 | 23:05–23:50 |
+| 23 | Next steps: proposed biweekly plan | Aravind Adari | 1:00 | 18:50–19:50 | 23:50–24:50 |
 | 24 | Thank You / Questions | Aravind Adari | 0:10 | 19:50–20:00 | 24:50–25:00 |
 
 **Equal participation:** 10:00 each in the required route; 12:30 each in the preparation baseline. Questions follow the main talk unless the instructor includes them inside the slot.
 
 ---
 
-## Slide 01: Can Language Models Understand What an Update Actually Changes?
+## Slide 01: SafeRev: Evidence-Guided Information Updates
 
 **Presenter:** Sai Ujwal
 
 **Duration:** 0:30 — CORE
 
-**Purpose:** Establish the team and the specific focus of Demo 2.
-
 ### On-slide bullets
 
-- Demo 2: progress beyond the controlled prototype
+- Demo 2: source history, guarded revision and outcome evaluation
 - SC_CC_1 · Sai Ujwal · Aravind Adari
 - October 27, 2026
 
 ### Speaker cues
 
-- Introduce yourself and Aravind: “I’m Sai Ujwal. Aravind Adari and I will present the progress since Demo 1.”
-- Explain the focus: the application now connects source history, comparisons, review and recorded outcomes.
-- Acknowledge shared development and review. The documented individual contributions are available in Backup 11.
+- Introduce the team and the project focus. The formal research question remains: Can Language Models Understand What an Update Actually Changes?
+- The talk emphasizes the software and research infrastructure added since Demo 1, what we can demonstrate, and the next integration milestones.
 
 ### Visual placeholder
 
-- Clean title treatment; a small source-document-to-revised-claim motif. Avoid an unexplained emergency-response photograph.
+- White cover with a clear title and one meaningful subtitle; no dark background.
 
 ### Evidence
 
@@ -125,29 +122,27 @@
 
 ---
 
-## Slide 02: What should an update change?
+## Slide 02: Four decisions for an incoming update
 
 **Presenter:** Sai Ujwal
 
 **Duration:** 0:45 — CORE
 
-**Purpose:** Give the minimum problem statement needed for the new work.
-
 ### On-slide bullets
 
-- Change only the facts supported by the new message.
-- Keep unrelated information unchanged.
-- Wait when the available evidence does not support a decision.
+- ADD a new, explicitly supported fact.
+- REVISE an existing fact; PRESERVE unrelated facts.
+- DEFER a decision when essential context is missing.
 
 ### Speaker cues
 
-- A claim is one stored statement, such as a road-work end date. An update may change that date without changing other information.
-- The challenge is deciding which earlier statements the new message affects. Summarizing the latest message does not answer that question.
-- “Wait” means make no edit and record the missing evidence. In the software, this outcome is called DEFER.
+- Use one illustrative road-work message: work now ends at 20:00 and a new detour is open. The existing catalog identifies Bridge A, eastbound.
+- Add the explicitly stated detour fact; revise the old 18:00 end time to 20:00; retain the location; leave actual reopening unresolved because the message does not establish it.
+- ADD concerns a new claim, not merely receiving a new message. This illustration explains decisions; it is not a newly executed real WZDx example. The specific real-domain mapper still has its documented four-field boundary.
 
 ### Visual placeholder
 
-- One update beside three claim cards: change, preserve, unresolved. Label this conceptual illustration as authored.
+- One illustrative message above four decision rows, with concrete outputs. Explain the update concept here once.
 
 ### Evidence
 
@@ -155,25 +150,23 @@
 
 ---
 
-## Slide 03: What Demo 1 demonstrated
+## Slide 03: Demo 1: a guarded revision transaction
 
 **Presenter:** Sai Ujwal
 
 **Duration:** 0:45 — CORE
 
-**Purpose:** Establish the baseline once, then move to subsequent work.
-
 ### On-slide bullets
 
-- Four example zones; only Zone A changed.
-- The application checked the proposal before saving it.
-- Live weather-alert collection was demonstrated separately.
+- A typed proposal identified the action, target and evidence.
+- Application checks ran before any state change.
+- Successful edits saved the before-and-after record in SQLite.
 
 ### Speaker cues
 
-- Zone A changed from CLOSED to OPEN while B, C and D stayed CLOSED. The presenter inspected the proposal before applying it.
-- If any proposed operation failed a check, the original information stayed unchanged. Successful changes were saved with their before-and-after values.
-- The weather-alert fetch was a separate feature. Demo 1 did not connect a real alert history to automatic changes in the example zones.
+- Walk through the Demo 1 transaction: input and existing claims, a proposed operation with its evidence, validation on a copy, and a persisted before-and-after receipt.
+- The original controlled scenario supported this transaction. Live NWS retrieval was demonstrated through a separate path. Do not claim a real alert was already driving the controlled revision executor.
+- Demo 2 adds source history, broader ingestion, a richer claim contract, durable jobs and evaluation tools to this baseline.
 
 ### Technical detail for questions
 
@@ -182,7 +175,7 @@
 
 ### Visual placeholder
 
-- Compact before/after strip for Zones A–D, beside a small “Demo 1 baseline” label. Do not repeat this example elsewhere in the main talk.
+- Four-stage transaction with the concrete information produced at each stage; no repeated road or zone before/after example.
 
 ### Evidence
 
@@ -191,39 +184,32 @@
 
 ---
 
-## Slide 04: How the current application works
+## Slide 04: Features developed since Demo 1
 
 **Presenter:** Sai Ujwal
 
 **Duration:** 1:15 — CORE
 
-**Purpose:** Give the audience a map for the technical discussion.
-
 ### On-slide bullets
 
-- Collect → connect → compare → review → update or wait.
-- Save source records and processing history.
-- Inspect each stage in the local application.
+- Four-source workspace with source-specific parsing.
+- Message-history graphs and scoped comparison tools.
+- Persistent review pipeline, recovery and outcome scorecards.
 
 ### Speaker cues
 
-- First, save the incoming messages. Then identify related versions and compare the information they contain.
-- The model can propose a change and a separate pass can review it. Application checks control whether a permitted change can be saved.
-- The source tools and supplied test workflows work today. The complete real-data model route remains unfinished.
+- Name the new capabilities directly: four source formats, traceable evidence and relationship inspection, claims with location/time/citations, persistent proposal/review history, and methods with scoped scoring.
+- Each following slide covers a distinct developed capability or a concrete engineering issue, rather than restating the update rule.
+- The complete real-data model route is still an integration milestone. Demonstrated source tools and supplied test workflows do not constitute a finished real-model study.
 
 ### Technical detail for questions
 
 - Source adapters, relationship policies, scoped comparisons, model interfaces and guarded execution are separate boundaries. SQLite persists jobs, attempts, stage artifacts and transitions.
 - General authored execution and the deterministic real-view assessment route have different capabilities. Current real-domain assessment does not authorize application.
 
-### Production note
-
-- Show a legend distinguishing implemented source/software paths, supplied or simulated test paths, and the incomplete real-model route.
-- Describe the application as a bounded local research tool. The recurring development chat is not a continuously running feed-monitoring service.
-
 ### Visual placeholder
 
-- Architecture figure with five boxes and a persistent-evidence rail. Solid lines: demonstrated source/software path; amber: supplied/simulated demonstrations; dashed lines: incomplete real-model route. Include a small legend.
+- A flat feature overview: source workspace, history inspection, scoped data model, durable pipeline, evaluation. Each has one concrete user benefit.
 
 ### Evidence
 
@@ -233,25 +219,23 @@
 
 ---
 
-## Slide 05: Four sources, different update rules
+## Slide 05: One workspace for four source formats
 
 **Presenter:** Sai Ujwal
 
 **Duration:** 1:00 — CORE
 
-**Purpose:** Explain why one generic text-difference rule was insufficient.
-
 ### On-slide bullets
 
-- Weather and emergency alerts: declared links and cancellations.
-- Transit alerts: affected routes, stops and time periods.
-- Road-work alerts: event, location, direction and update time.
+- NWS: weather alerts and declared message references.
+- FEMA IPAWS: archived emergency alerts.
+- GTFS-Realtime and WZDx: transit notices and road work.
 
 ### Speaker cues
 
-- The workspace reads weather alerts, archived emergency alerts, transit notices and road-work feeds. Each source describes updates differently.
-- Some alerts explicitly name an earlier message. Other feeds provide snapshots, so the application must check identity and order before treating two records as versions of the same event.
-- Preserve the source’s meaning: separate transit operating periods remain separate, and a road restriction remains tied to its location and direction.
+- We expanded the original weather-only collection path to four source families in one workspace.
+- CAP alerts use declared identities and references. Transit records retain affected routes/stops and separate active periods. Road-work records retain event, location, direction and update times.
+- Explain how each source identifies events and represents updates. The workspace preserves those source-specific distinctions.
 
 ### Technical detail for questions
 
@@ -261,7 +245,7 @@
 
 ### Visual placeholder
 
-- Four source icons feeding three policy lanes: CAP (two families), transit and road work. Put the differing identity/scope fields inside each lane.
+- Four clean source blocks, without decorative boxes or a footnote. Put archive context inside the IPAWS description.
 
 ### Evidence
 
@@ -271,25 +255,23 @@
 
 ---
 
-## Slide 06: Keeping source evidence traceable
+## Slide 06: Traceable evidence behind each result
 
 **Presenter:** Sai Ujwal
 
 **Duration:** 1:00 — CORE
 
-**Purpose:** Explain the evidence and dataset-management design.
-
 ### On-slide bullets
 
-- Keep original files and their digital fingerprints.
-- Record collection limits, failures and processing steps.
-- Track which examples are available for development or evaluation.
+- Retain the original source file and a digital fingerprint.
+- Link normalized records and analysis results to that source.
+- Keep collection receipts, failures and version history.
 
 ### Speaker cues
 
-- A digital fingerprint, or hash, helps detect whether saved bytes have changed. Retaining the original file makes later comparisons inspectable.
-- Record how the data was obtained and processed, including failed attempts. Collection limits prevent an approved task from growing into uncontrolled downloading.
-- The dataset registry records versions and which examples have already been seen. Related examples are kept together to reduce leakage between development and evaluation.
+- The new evidence path makes a result inspectable: the original bytes are retained before processing, their hash identifies the saved content, and later records point back to it.
+- This lets the team reproduce a comparison and diagnose whether a problem came from collection, parsing or model output.
+- Receipts, normalized records, the dataset registry and the model-attempt ledger have separate responsibilities. A hash checks retained bytes, not the truth of a source claim.
 
 ### Technical detail for questions
 
@@ -299,7 +281,7 @@
 
 ### Visual placeholder
 
-- Evidence chain: request → raw bytes → checksum/receipt → normalized version → registry group. Show the failed attempt as a retained record beside the successful path.
+- A full-width evidence chain with five labeled artifacts; one practical benefit below, with no repeated global application workflow.
 
 ### Evidence
 
@@ -309,25 +291,23 @@
 
 ---
 
-## Slide 07: Connecting messages to their earlier versions
+## Slide 07: Message history: connect related versions
 
 **Presenter:** Sai Ujwal
 
 **Duration:** 1:15 — CORE
 
-**Purpose:** Make the chain/graph contribution explicit.
-
 ### On-slide bullets
 
-- Represent each message version as a point in a graph.
-- Link versions only when source rules support the relationship.
-- Show missing history, conflicting links and unusual paths.
+- Build candidate links from declared references or source rules.
+- Detect missing parents, conflicts, branches and cycles.
+- Inspect message history before preparing a comparison.
 
 ### Speaker cues
 
-- A graph is a set of points and connections. Here, a point is a message version and a connection is a candidate relationship to an earlier version.
-- For an explicit reference, the application checks whether the named earlier message exists and matches the source identity. Similar wording alone is insufficient.
-- Missing history stays visible. Finding one earlier message does not prove that the entire chain has been recovered.
+- This is the chain/graph feature. Each node is a message version; a directed connection represents a source-supported candidate relationship to another version.
+- The software checks source identity and ordering. Similar wording alone cannot create a link.
+- The illustration shows what the logic can diagnose. It is an authored structural example, not evidence that a real three-message chain was recovered or that the current UI is an interactive graph canvas.
 
 ### Technical detail for questions
 
@@ -335,13 +315,9 @@
 - The common inspector diagnoses missing direct context, unknown or missing older ancestry, conflicting version bytes, cross-provider mismatches, branches, merges and cycles.
 - Sequence selection uses supplied successor edges and deterministic longest-path selection; it grants zero automatic real-sequence quota credit. Some graph shapes are demonstrated only with authored fixtures.
 
-### Production note
-
-- The current UI presents relationship tables and diagnostic exports. A node-link illustration on the future slide must not imply that an interactive graph visualization already exists.
-
 ### Visual placeholder
 
-- Small authored graph: one resolved edge, one missing predecessor, one branch. Clearly label the graph “illustrative structure,” not a reconstructed real chain.
+- One large editable graph with a linked pair, branch and missing predecessor. Label it simply as a message-linking example.
 
 ### Evidence
 
@@ -351,25 +327,23 @@
 
 ---
 
-## Slide 08: What the saved alert history revealed
+## Slide 08: Recovering missing alert history
 
 **Presenter:** Sai Ujwal
 
 **Duration:** 1:15 — EXTENSION; omit in the 20-minute route
 
-**Purpose:** Present concrete historical graph findings without generalizing them to today's entire collection.
-
 ### On-slide bullets
 
-- 113 saved alerts; 15 possible links between versions.
-- Seven pairs still had missing earlier history.
-- No three-message path was resolved in that saved collection.
+- An update can name an earlier message that was not collected.
+- We audited 113 saved alerts and their declared references.
+- Missing history is now visible before comparison.
 
 ### Speaker cues
 
-- These figures describe the original saved CAP collection, not a fresh count of every record collected later.
-- The parser was extended to accept valid cancellations without a message body. Ten such records could then be inspected instead of being excluded.
-- Recovery attempts found mentions of missing identifiers, but not the exact missing message bodies. That difference prevented us from overstating chain completeness.
+- Explain the reason for the audit first: a later message may depend on an older alert that is absent from our saved collection.
+- The historical audit found 15 candidate links and seven pairs with incomplete older history. These are counts of retained records and structural relationships, not accuracy rates.
+- Valid header-only cancellations were normalized rather than discarded. Recovery probes found mentions of missing identifiers but not the exact missing message bodies. No three-message path was resolved in this saved corpus.
 
 ### Technical detail for questions
 
@@ -378,7 +352,7 @@
 
 ### Visual placeholder
 
-- Three metric cards plus a missing-parent fragment. Use a visible “historical saved CAP corpus” caption; no success percentage.
+- Problem → audit → result. Use 113 records,15 candidate links and7 context gaps with words explaining each count; remove the unhelpful NWS/IPAWS bar chart.
 
 ### Evidence
 
@@ -387,25 +361,23 @@
 
 ---
 
-## Slide 09: Recording where and when a fact applies
+## Slide 09: A richer claim model for place, time and evidence
 
 **Presenter:** Sai Ujwal
 
 **Duration:** 1:15 — CORE
 
-**Purpose:** Explain the central representation decision.
-
 ### On-slide bullets
 
-- Describe the fact and what it concerns.
-- Record its location, affected group and valid times.
-- A cancelled alert does not prove the incident ended.
+- Store event identity separately from the reported fact.
+- Retain location, direction and active time periods.
+- Attach the source version and citations to each claim.
 
 ### Speaker cues
 
-- A road-work statement concerns a particular event, road section and direction. Its validity may also be limited to certain times.
-- We added these details to the claim representation so that a change affecting one place or period does not automatically affect others.
-- Keep the notice’s status separate from the situation it describes. Withdrawing an alert does not by itself show that a road reopened.
+- Focus on a concrete data-model change. The earlier prototype used a simpler claim representation; the additive ScopedClaim contract records the context needed for real-source comparison.
+- Two directions of the same road or two separate operating periods must not collapse into one undifferentiated status.
+- Explain how storing location, active periods and citations prevents unrelated facts from being merged. Unknown fields remain explicit, and legacy artifacts stay unchanged.
 
 ### Technical detail for questions
 
@@ -414,7 +386,7 @@
 
 ### Visual placeholder
 
-- One annotated claim card with identity, value, location/direction, time and evidence fields. Use a supplied authored example; reserve the actual real values for Slide 11.
+- Before/now data-model comparison with a compact field map and the practical result: different places and time windows stay distinct.
 
 ### Evidence
 
@@ -423,25 +395,23 @@
 
 ---
 
-## Slide 10: Selecting data without exposing reserved examples
+## Slide 10: Selecting a record without exposing the evaluation set
 
 **Presenter:** Sai Ujwal
 
 **Duration:** 1:15 — EXTENSION; omit in the 20-minute route
 
-**Purpose:** Explain a real admission challenge and the selected-feature design response.
-
 ### On-slide bullets
 
-- A saved feed can contain reserved evaluation examples.
-- Select only the permitted record and necessary context.
-- Check the selection and its history before use.
+- A saved feed can contain both development and reserved records.
+- Deliver only the permitted feature and required context.
+- Bind that view to its original capture and current permissions.
 
 ### Speaker cues
 
-- A feed contains many records. Even when one record is usable for development, others in the same file may be reserved for later evaluation.
-- The original loader correctly blocked a file containing protected examples. We retained that refusal and added a controlled way to select the permitted feature.
-- This is about preventing evaluation leakage. It does not turn an unapproved source record into an eligible example.
+- Explain the engineering obstacle: permission to inspect one record did not permit opening every sibling record in the same saved feed.
+- The selected-feature view preserves the parent hash, feature identity and transformation history. Admission and pair certification add separate checks.
+- The earlier full-envelope denial remains retained. This selection protects evaluation exposure and does not grant new source or model-delivery authority.
 
 ### Technical detail for questions
 
@@ -451,7 +421,7 @@
 
 ### Visual placeholder
 
-- Full feed envelope with one permitted feature selected; sibling records remain outside the delivered view. This represents dataset exposure protection, not redaction of private personal information.
+- One source envelope, one selected development feature and reserved siblings left outside the delivered view.
 
 ### Evidence
 
@@ -460,25 +430,23 @@
 
 ---
 
-## Slide 11: A real road-work update
+## Slide 11: Real-data milestone: an Iowa road-work comparison
 
 **Presenter:** Sai Ujwal
 
 **Duration:** 1:15 — CORE
 
-**Purpose:** Provide one concrete real-data example for the research design.
-
 ### On-slide bullets
 
-- Scheduled start and end dates moved earlier.
-- The vehicle-impact field kept the same value.
-- Event status was missing, so no value was inferred.
+- Compared the same IA-92 eastbound feature across two versions.
+- Two estimated schedule fields changed; vehicle impact stayed unchanged.
+- Missing event status remained unresolved.
 
 ### Speaker cues
 
-- The example is a retained Iowa DOT record for eastbound IA-92. We compare the same selected feature across two distinct versions.
-- The estimated start moved from October 19 to October 14; the estimated end moved from October 22 to October 16. These are source schedule changes, not observations that work actually began or ended.
-- Vehicle impact stayed `all-lanes-open`. Event status was absent, so the application left it unresolved instead of inferring a value.
+- This is a real saved Iowa DOT road-work record. Estimated start moved from October19 to October14; estimated end moved from October22 to October16.
+- Show UTC and estimated labels beside the dates. These source schedule changes do not establish that work actually began or ended on those dates.
+- Six observations contained two distinct versions, producing one bounded development pair. Vehicle impact remained all-lanes-open; event status was not supplied. This did not grant global quota credit or permission to execute a real-domain edit.
 
 ### Technical detail for questions
 
@@ -488,7 +456,7 @@
 
 ### Visual placeholder
 
-- Before/after four-row table using the exact saved values. Teal: unchanged impact; amber: unknown status; neutral highlight: the two differing dates. Keep UTC and “estimated” visible.
+- A clean two-version comparison with exact saved UTC dates. Keep source identity, estimated dates, vehicle impact and absent status visible.
 
 ### Evidence
 
@@ -498,25 +466,23 @@
 
 ---
 
-## Slide 12: When the application compares, and when it waits
+## Slide 12: New inspection tools: compare, explain and export
 
 **Presenter:** Sai Ujwal
 
-**Duration:** 1:00 — CORE; includes the only speaker handoff
-
-**Purpose:** Explain the comparison rules and close the source-focused half.
+**Duration:** 1:00 — CORE
 
 ### On-slide bullets
 
-- Compare the same event, location and affected entities.
-- Leave missing or ambiguous information unresolved.
-- A detected difference does not authorize an edit.
+- Inspect a comparison row and its reason.
+- Open source citations and context diagnostics.
+- Export the result for review and reproduction.
 
 ### Speaker cues
 
-- Before comparing values, check that the records concern the same fact. A changed location or affected group may mean the records no longer match.
-- If a fact disappears from the new record, that alone does not justify deleting it. The application records the uncertainty and makes no automatic edit.
-- **Handoff:** “We can now identify and explain candidate changes. Aravind will show how proposed edits are reviewed, checked and measured.”
+- Show the actual scoped comparison interface as a newly developed inspection tool. Explain the row-level outcome, supporting context/citations and export control.
+- The captured view uses supplied authored WZDx examples. It demonstrates software behavior without a model call or catalog mutation.
+- Conclude Sai Ujwal’s section. Handoff once: Aravind will explain proposal/review stages, execution safeguards, evaluation and the engineering results.
 
 ### Technical detail for questions
 
@@ -525,7 +491,7 @@
 
 ### Visual placeholder
 
-- Three-way decision junction: compared change candidate / same compared content / unresolved. All remain upstream of execution.
+- Large genuine comparison screenshot with three short callouts: row-level reasons, context/citations, export. No repeated decision-flow diagram.
 
 ### Evidence
 
@@ -534,25 +500,23 @@
 
 ---
 
-## Slide 13: A model proposal followed by a separate review
+## Slide 13: Proposal and separate verification
 
 **Presenter:** Aravind Adari
 
-**Duration:** 0:55 — CORE
-
-**Purpose:** Explain the model-stage design without claiming completed real operation.
+**Duration:** 0:50 — CORE
 
 ### On-slide bullets
 
-- First pass: propose changes using source evidence.
-- Second pass: check the proposal against that evidence.
-- Save both responses and any disagreements.
+- The proposer receives source evidence and suggests operations.
+- A separate pass checks those operations against the evidence.
+- Both raw responses and disagreements are retained.
 
 ### Speaker cues
 
-- Introduce yourself: “I’m Aravind Adari. I’ll cover the review process, execution checks, test findings and remaining work.”
-- The first model pass suggests changes or preservation. The second examines the source and the proposed edits separately.
-- The review is another recorded judgment, not a guarantee of correctness. Both responses and disagreements remain available for inspection.
+- Aravind introduces himself at the single midpoint handoff.
+- The first stage produces a candidate change; the second stage evaluates the proposal against source evidence. Separate passes do not guarantee statistically independent judgments.
+- Responses are saved before parsing. A verifier’s supporting label is evidence to inspect; it is not permission for the model to write application state.
 
 ### Technical detail for questions
 
@@ -561,7 +525,7 @@
 
 ### Visual placeholder
 
-- Annotation and verification boxes with separate input arrows. Both raw outputs enter an evidence store; neither has a direct arrow granting execution authority.
+- Two distinct input/output lanes for proposal and verification, feeding retained records and a host-controlled application gate.
 
 ### Evidence
 
@@ -570,25 +534,23 @@
 
 ---
 
-## Slide 14: Checks before changing stored information
+## Slide 14: Application safeguards beyond model approval
 
 **Presenter:** Aravind Adari
 
-**Duration:** 0:55 — CORE
-
-**Purpose:** Explain the actual authority and transaction boundary.
+**Duration:** 0:50 — CORE
 
 ### On-slide bullets
 
-- Require permission and a match with the expected old values.
-- Reject changes that fail evidence or consistency checks.
-- Save revised information and its history together.
+- Check permission, evidence bindings and expected old values.
+- Apply permitted operations and their history atomically.
+- Reject an operation that cannot produce a valid change.
 
 ### Speaker cues
 
-- A model recommendation cannot authorize itself. The application needs permission for the named local research state and must pass its own checks.
-- Checking the expected old values prevents an outdated proposal from overwriting newer information.
-- Changes are all-or-nothing. A failed check leaves the previous information intact; a successful transaction saves the change and its history together.
+- Use O1 as a concrete safeguard result. In actual calls on authored tests, a model proposed replacing unchanged content and a verification pass supported it; the host rejected the non-executable operation.
+- O1 completed two authored cases/four calls operationally. That is evidence that the host boundary can reject the bad operation, not a model accuracy result.
+- Current real-domain assessment remains application-disabled. The general controlled executor and that real-domain path have distinct capabilities.
 
 ### Technical detail for questions
 
@@ -597,7 +559,7 @@
 
 ### Visual placeholder
 
-- Permit + proposal + review + expected-state checks entering one gate; pass to an atomic state/history transaction or reject with unchanged state.
+- Three host checks, followed by a compact O1 evidence strip: unchanged content → proposed REPLACE → verifier support → host rejection.
 
 ### Evidence
 
@@ -606,25 +568,23 @@
 
 ---
 
-## Slide 15: Restarting work without losing or repeating it
+## Slide 15: Persistent jobs and restart-safe history
 
 **Presenter:** Aravind Adari
 
-**Duration:** 0:45 — CORE
-
-**Purpose:** Explain persistent execution behavior and its practical value.
+**Duration:** 1:15 — EXTENSION; omit in the 20-minute route
 
 ### On-slide bullets
 
-- Resume from saved, completed stages.
-- Keep failed or interrupted responses for inspection.
-- Avoid repeated calls and duplicate changes.
+- Save stage artifacts, raw attempts and job transitions.
+- Reuse a completed stage after an interruption.
+- Prevent duplicate model calls and repeated application.
 
 ### Speaker cues
 
-- A restart should not erase the history or repeat a completed model call. The worker saves stage results and resumes from those records.
-- An interrupted response is retained as a failure rather than automatically replaced with another answer.
-- A walkthrough using a real selected input and simulated responses ended with no edit. Restarting returned the same outcome without repeating stages.
+- SQLite stores job, attempt and transition history. Restart handling identifies the completed stage and reuses its saved artifact.
+- Controlled recovery tests verify that completed inference is not repeated and that a completed job returns the same receipt without applying a second edit.
+- Failed or partial responses stay visible. Terminal O1/Q2/C2 outcomes cannot be turned into permission to retry by restarting the interface.
 
 ### Technical detail for questions
 
@@ -634,7 +594,7 @@
 
 ### Visual placeholder
 
-- One job interrupted between two stages, then resumed from its stored artifact. Show the attempt count staying unchanged for the completed stage.
+- A horizontal stage timeline interrupted once, then resumed from its stored artifact; a preserved attempt count makes the benefit concrete.
 
 ### Evidence
 
@@ -643,25 +603,23 @@
 
 ---
 
-## Slide 16: What happened in the model experiments
+## Slide 16: Runtime bottlenecks and our response
 
 **Presenter:** Aravind Adari
 
 **Duration:** 1:00 — CORE
 
-**Purpose:** Present the actual model findings, including negative outcomes.
-
 ### On-slide bullets
 
-- Test examples: two cases completed; an incorrect change was rejected.
-- Real input: the model timed out before returning an answer.
-- Cloud attempt: authentication failed; no model answer was obtained.
+- Local operational test: two authored cases completed.
+- Real-input attempt: context fit, but the call timed out.
+- Cloud attempt: HTTP401 required connection and accounting follow-up.
 
 ### Speaker cues
 
-- Two supplied test cases completed actual model proposal and review calls. In one case, both passes supported an unnecessary change, but the application rejected it.
-- The real-input request fit within the context limit but timed out with no answer. Its review stage never began.
-- A separate cloud attempt failed authentication. These are different outcomes, so they do not form a common accuracy or speed score.
+- Explain what each experiment taught us. O1 exercised the two-stage software on authored cases. Q2 accepted the full input within context but returned zero bytes before the180second timeout. C2 failed authentication with HTTP401.
+- Q2 used6,085input tokens plus512reserved output within8,192context; this retained attempt did not fail because the declared packet exceeded that context. The runtime cause has not been proven.
+- The response is staged qualification: the isolated ISU bundle/runbook is prepared, Linux/Nova access is secured, and target runtime/model qualification is the next step. C2 rejection/completion accounting remains unresolved. No server or GPU workload is claimed as already run.
 
 ### Technical detail for questions
 
@@ -671,7 +629,7 @@
 
 ### Visual placeholder
 
-- Three outcome cards labeled “actual model calls on test examples,” “actual real-input timeout,” and “actual authentication failure.”
+- Experiment → observed bottleneck → next response. Use a small context-fit arithmetic diagram and a concrete compute/connection action, not three unexplained experiment IDs.
 
 ### Evidence
 
@@ -681,25 +639,23 @@
 
 ---
 
-## Slide 17: Five ways to handle an update
+## Slide 17: Five methods prepared for comparison
 
 **Presenter:** Aravind Adari
 
 **Duration:** 1:15 — EXTENSION; omit in the 20-minute route
 
-**Purpose:** Explain the experimental comparison design.
-
 ### On-slide bullets
 
-- Keep everything; compare selected source fields.
-- Ask directly; request a structured proposal.
-- Replace everything in an isolated offline comparison.
+- Preserve all and metadata-only baselines.
+- Direct prompting and structured proposals.
+- Aggressive replace-all as an isolated offline stress comparison.
 
 ### Speaker cues
 
-- The first two methods are simple comparisons: make no changes, or compare a selected set of source fields.
-- The model methods compare direct prompting with a structured proposal format. Both face the same execution checks.
-- Replace-all is an intentionally aggressive comparison in a separate offline result. It does not replace the shared research state.
+- These are five implemented comparison methods, not five demonstrated successful real-model strategies.
+- The controlled development harness exercised20family/method combinations, with8fixture updates applied. The study remains to be frozen and run.
+- The replace-all method is confined to the isolated offline comparison. It is not an automatic production action.
 
 ### Technical detail for questions
 
@@ -709,7 +665,7 @@
 
 ### Visual placeholder
 
-- Five compact strategy cards across conservative → model-based → aggressive, with an “offline only” badge on replace-all.
+- Five flat strategy lanes with one short behavior each; group the two baselines, two model methods and offline stress method without card clutter.
 
 ### Evidence
 
@@ -718,25 +674,23 @@
 
 ---
 
-## Slide 18: Measuring useful changes and unwanted edits
+## Slide 18: Scorecard: missed changes and collateral edits
 
 **Presenter:** Aravind Adari
 
-**Duration:** 0:50 — CORE
-
-**Purpose:** Explain what the newer scoped scorecard measures.
+**Duration:** 0:45 — CORE
 
 ### On-slide bullets
 
-- Did the required changes happen?
-- Did unrelated facts stay unchanged?
-- Were failures and rejected changes counted?
+- Count required changes that actually occurred.
+- Check whether unrelated claims were preserved.
+- Keep rejected, failed and unrun cases in the accounting.
 
 ### Speaker cues
 
-- A method that changes nothing can preserve unrelated facts perfectly and still miss the update we needed.
-- The scorecard separates the proposed result from what was actually recorded. It also retains rejected, failed and unrun cases.
-- The demonstration uses supplied test outcomes so we can inspect how the scorer behaves. Those numbers are not model-accuracy results.
+- Show the supplied WZDx scorecard profiles. Expected outcomes achieve1/1required change and preserve5/5unaffected claims. Preserve everything achieves0/1and5/5. Changing an unaffected claim achieves1/1but preserves only4/5.
+- The point is practical: leaving everything untouched avoids collateral edits but misses the required revision; changing an unrelated fact is a different error.
+- These are supplied authored outcomes and structural measurements. They are not measured LLM semantic accuracy. Decision/state agreement and unmeasured outcomes are retained separately.
 
 ### Technical detail for questions
 
@@ -746,7 +700,7 @@
 
 ### Visual placeholder
 
-- Three metric groups: required change achieved; unaffected content retained; outcome status/coverage. Keep example numbers for the live demonstration rather than duplicating them here.
+- One editable grouped bar chart with explicit count denominators: required changes(out of1) and unrelated claims preserved(out of5), comparing the three supplied profiles.
 
 ### Evidence
 
@@ -755,35 +709,23 @@
 
 ---
 
-## Slide 19: Demonstration: comparison, scoring and failure history
+## Slide 19: Demonstration: inspect a result end to end
 
-**Presenter/operator:** Aravind Adari
+**Presenter:** Aravind Adari
 
-**Duration:** 2:40 — CORE; hard stop at 3:00
-
-**Purpose:** Show current working behavior without relying on fresh inference.
+**Duration:** 2:40 — CORE
 
 ### On-slide bullets
 
-- Compare two saved road-work observations.
-- Inspect supplied test outcomes in the scorecard.
-- Review an actual model timeout and its history.
-
-### Demonstration sequence
-
-| Elapsed | Action | What the audience should see |
-| --- | --- | --- |
-| 0:00–0:20 | Open the prepared Development fields result or saved readable report. | Saved real Iowa DOT record, with its source and selected-event details. |
-| 0:20–1:05 | Point to the two date differences, unchanged impact and missing status. | Two changed dates, one unchanged impact value and one unknown status; no saved claim edit. |
-| 1:05–1:55 | Open Scoped outcome scorecard; contrast Preserve everything with Expected outcomes. | Supplied test outcomes: keeping everything preserves 5/5 unrelated claims but makes 0/1 required changes; expected supplied outcomes achieve 1/1. These are not model-accuracy scores. |
-| 1:55–2:25 | Open the saved Q2 failure inspection/history. | Actual timeout on real input: zero response bytes, no review call and unchanged stored claims. |
-| 2:25–2:40 | Return to the deck. | Briefly state what was demonstrated, then return to the next slide; no new model request or retry. |
+- Saved real road-work comparison.
+- Supplied-outcome scorecard.
+- Retained real-input timeout history.
 
 ### Speaker cues
 
-- Name each evidence type as the view changes: real source comparison, supplied test outcomes, then an actual saved model failure.
-- Show how the application explains a difference, a missed required change and an unfinished model step.
-- The demonstration uses retained evidence. It does not claim that a live model successfully revised this real pair.
+- Keep the demo to2:40:0:00–0:50saved real report;0:50–1:45scorecard;1:45–2:40retained Q2 metadata.
+- Preload permitted views; use the saved report if a current admission check fails. Do not expose reserved siblings, start a fresh capture, or rerun a stopped model experiment.
+- Show what the interface records and how a reviewer can inspect it, rather than repeating the general update rules.
 
 ### Technical detail for questions
 
@@ -791,14 +733,9 @@
 - The test scorecard contrasts 5/5 unaffected claims retained with 0/1 required changes achieved. Expected supplied outcomes achieve 1/1; these are authored profiles, not inference results.
 - The Q2 view should show zero response bytes, verification NOT_DISPATCHED and unchanged catalog state. Do not restart the stopped experiment.
 
-### Production note
-
-- Keep the existing 2:40 sequence and 3:00 hard stop. Complete current admission checks before the timed demo; if a check fails, retain the refusal and use a clearly dated saved report or screenshot.
-- Do not run a new capture, model request or retry during the presentation. Label screenshots or recordings with their date and evidence type.
-
 ### Visual placeholder
 
-- Three prepared screenshots/tabs with evidence-type labels. Capture them later from the exact allowed views; no new screenshot or video is claimed in this draft.
+- A readable genuine scorecard screenshot and a small timed route. Retained failure-history screenshot can support the final demo step or backup.
 
 ### Evidence
 
@@ -808,25 +745,23 @@
 
 ---
 
-## Slide 20: Three defects and how we fixed them
+## Slide 20: Major bugs fixed and why they mattered
 
 **Presenter:** Aravind Adari
 
-**Duration:** 1:15 — EXTENSION; omit in the 20-minute route
-
-**Purpose:** Give three concrete problem → fix → protection examples.
+**Duration:** 1:15 — CORE
 
 ### On-slide bullets
 
-- Simultaneous updates: detect changes made after screening.
-- Compressed responses: limit expansion while reading.
-- Incomplete responses: reject unfinished compressed content.
+- Source identity: prevent a reference matching the wrong provider.
+- Registry races: reject a write when screened data changed.
+- Network decoding: bound expansion and reject incomplete responses.
 
 ### Speaker cues
 
-- First, another process could change the dataset registry after it was checked. The fix detects that change instead of accepting unscreened data.
-- Second, a small compressed response could expand before its size was checked. We now enforce the output limit during decompression.
-- Third, unfinished compressed content could appear usable. Completion checks now reject it. Each fix has a targeted regression case.
+- Explain four concrete corrections. Source-scoped identity fixes cross-source resolution. Header-only cancellation normalization retains valid notices. Registry pins and compare-and-swap reject changes made after screening. Decoder v2 bounds decompressed output, verifies stream completion and preserves budget charges on failure.
+- For each correction, connect the trigger to its user consequence: wrong history, discarded cancellation records, invalid dataset selection, or excessive/invalid input.
+- This slide is required in the20minute route. The complete14item register and the distinction between fixed defects and instrumentation gaps remain in Backup7.
 
 ### Technical detail for questions
 
@@ -836,7 +771,7 @@
 
 ### Visual placeholder
 
-- Three-row problem/fix/protection graphic; one small decompression illustration. Cite the retained reproducer, not a fabricated live incident.
+- Four concise issue/fix/benefit rows. Emphasize practical protection and keep implementation terms such as compare-and-swap in notes.
 
 ### Evidence
 
@@ -845,25 +780,23 @@
 
 ---
 
-## Slide 21: How we build and check the software
+## Slide 21: What the tests protect in practice
 
 **Presenter:** Aravind Adari
 
 **Duration:** 0:45 — CORE
 
-**Purpose:** Explain tools, verification and communication through concrete practices.
-
 ### On-slide bullets
 
-- Validate data, test failures and check the interface.
-- Latest saved checks: 1,264 tests passed; one Linux-only test skipped.
-- Save versioned code, reports and failure evidence.
+- A bad operation cannot leave a partial catalog update.
+- Restarting cannot repeat a completed call or edit.
+- Changed inputs and failed outcomes cannot disappear from review.
 
 ### Speaker cues
 
-- Input checks reject invalid data. Tests reproduce known failure cases, and interface checks verify what users see.
-- The latest saved full test run passed 1,264 tests with one Linux-only skip. This supports software behavior, not the model’s understanding of meaning.
-- Versioned code, dated reports and preserved failures make progress reviewable. The biweekly updates document each presenter’s reported contributions.
+- Explain tests as controlled failure scenarios, not a large unexplained number. A batch with one invalid operation must leave the catalog unchanged; a resumed job must reuse completed stages; edited inputs must invalidate stale exports; the scorecard must retain failed/rejected/unrun cases.
+- Actual regression entry points: tests/test_state.py::test_unknown_target_raises_without_partial_state; tests/test_research_pipeline.py::test_resume_between_completed_stages_without_repeating_inference and test_duplicate_completed_job_returns_same_receipt_without_reapplication; tests/test_research_ui.py::test_annotation_draft_saves_and_invalidates_export_on_edit; tests/test_scoped_scorecard.py status-accounting cases.
+- The latest saved suite had1,264passed,oneLinux-only skip and21subtests; Ruff and strictMypy112files passed. Those are dated software checks, not a fresh run for this slide revision and not a semantic accuracy measurement.
 
 ### Technical detail for questions
 
@@ -871,54 +804,45 @@
 - These results are historical and were not rerun for this writing revision. Source/runtime availability and semantic correctness need separate evidence.
 - Current verified checkpoints use private GitHub. Historical reports list GitLab, but current GitLab freshness is unverified. Biweekly agenda items are not proof of client approval.
 
-### Production note
-
-- Confirm the rubric’s GitLab delivery requirement before final submission. No GitLab operation or external client message is part of this content revision.
-
 ### Visual placeholder
 
-- Review loop: requirement → bounded change → regression/UI checks → saved evidence → checkpoint. Avoid a decorative wall of tool logos.
+- Four failure scenarios paired with the practical protection each test checks. Keep the historical suite count secondary.
 
 ### Evidence
 
 - [Latest saved verification](../scoped_outcome_scorecard_v1/README.md).
 - [Environment and commands](../../docs/project/ARCHITECTURE.md), [checkpoint policy](../../docs/maintenance/GITHUB_SYNC.md).
 - [Canonical worklog](../../docs/PROJECT_WORKLOG.md).
+- [Atomic execution tests](../../tests/test_state.py), [restart tests](../../tests/test_research_pipeline.py), [stale export tests](../../tests/test_research_ui.py), [outcome accounting tests](../../tests/test_scoped_scorecard.py).
 
 ---
 
-## Slide 22: What works and what still needs proof
+## Slide 22: Current delivery and next integration milestones
 
 **Presenter:** Aravind Adari
 
-**Duration:** 0:50 — CORE
-
-**Purpose:** State current readiness and remaining risks without an invented completion percentage.
+**Duration:** 0:45 — CORE
 
 ### On-slide bullets
 
-- Working: source inspection, limited real-data comparison and test scoring.
-- Unfinished: real-model integration, final evaluation and repeatable server runs.
-- Available but unused: ISU Linux and Nova GPU access.
+- Delivered: source inspection, guarded test workflows and scoring.
+- Integration focus: connect both model stages to the real-data route.
+- Compute next: qualify the secured ISU Linux and Nova GPU access.
 
 ### Speaker cues
 
-- The local inspection and comparison tools are usable. We still need a complete real-data model workflow and the final evaluation.
-- We have access to Iowa State University’s Linux servers and the Nova GPU system, but have not run this workload there. Access alone does not establish runtime readiness or model performance.
-- More compute may help runtime limits. It cannot recover missing source history or guarantee that a model’s interpretation is correct.
+- Source inspection, controlled guarded workflows and outcome scoring are delivered. The next integration milestone connects both model stages to the real-data assessment route.
+- The usable local software can inspect source history, compare a bounded real road-work pair, run controlled guarded workflows, resume jobs and score supplied outcomes.
+- Current integration work still includes runtime qualification, C2 accounting, the actual two-stage real-data bridge, frozen evaluation and repeatable target runs. Access is secured; workload execution has not yet occurred. Do not turn positive framing into a completed-study or GPU-performance claim.
 
 ### Technical detail for questions
 
 - The current real-domain route is deterministic-only and application-disabled. Study dispatch remains zero; original source quotas, isolated reference prerequisites and target reproduction are still open.
 - The ISU code-only bundle is locally tested; actual target setup, resource allocation, model digest, endpoint and measured inference remain unqualified. Nova may require a cluster-native route.
 
-### Production note
-
-- Refresh status on October 26 using new retained evidence only. Preserve historical failures if later setup succeeds; do not present expected future success as completed work.
-
 ### Visual placeholder
 
-- Readiness board with three rows: usable software / incomplete real-model evidence / available but unqualified compute. Use labels, not a project-completion pie chart.
+- A delivery ladder: Demonstrable today → Next integrated run → Compute qualification. Use precise milestones rather than Needs proof or Available, unused.
 
 ### Evidence
 
@@ -928,26 +852,24 @@
 
 ---
 
-## Slide 23: Next steps and proposed timeline
+## Slide 23: Next steps: proposed biweekly plan
 
 **Presenter:** Aravind Adari
 
-**Duration:** 1:10 — CORE
-
-**Purpose:** Give a concrete proposed timeline anchored to the confirmed presentation date.
+**Duration:** 1:00 — CORE
 
 ### On-slide bullets
 
-- Oct 28–Nov 10: test server and model readiness.
-- Nov 11–24: connect the workflow; finalize evaluation setup.
-- Nov 25–Dec 8: compare methods; address missing data.
-- Dec 9–22: reproduce results; assess release readiness.
+- Oct28–Nov10: qualify the server and model workload.
+- Nov11–24: connect the workflow and freeze evaluation.
+- Nov25–Dec8: run comparisons and address data gaps.
+- Dec9–22: reproduce results and review release readiness.
 
 ### Speaker cues
 
-- First, validate the permitted server environment and run an approved, limited real-input model test.
-- Then connect the working model route, finalize the evaluation inputs and methods, and run the agreed comparisons while retaining every outcome.
-- Finally, repeat the workflow on the target system and review what is ready to release. These are proposed checkpoints, not promised completion dates.
+- Present four proposed two-week windows anchored after Demo2. Each window depends on the prior technical gates.
+- Target proof precedes the real two-stage integration/freeze; fixed results and coverage evidence precede reproduction and closure review.
+- These are planning windows, not an approved final-deadline extension. Confirm the course deadline and delivery requirements. Original research budgets, reserved-data and reference gates remain unchanged.
 
 ### Technical detail for questions
 
@@ -955,13 +877,9 @@
 - Freeze deterministic case selection, five methods, runtime and separate LLM reference stages within approved caps. Review W1–W7 separately from original coverage/reference/closure requirements.
 - The final course deadline is not supplied. Original October 25 week-one acceptance is separate; the proposed post-Demo 2 windows do not retroactively extend it. Coverage may take longer.
 
-### Production note
-
-- Confirm the final course deadline before converting this proposal into committed dates. Keep dependency/exit-evidence labels visible in the final timeline.
-
 ### Visual placeholder
 
-- Four milestones with a short exit-evidence label: target proof → real stage history/freeze → fixed results/coverage → reproduction/closure review. Add a small “proposed; dependent on prior gate” caption.
+- A four-step roadmap with dates, one action and one tangible exit artifact per window. Put detailed scheduling qualifications in notes.
 
 ### Evidence
 
@@ -977,22 +895,19 @@
 
 **Duration:** 0:10 — CORE
 
-**Purpose:** End the main presentation cleanly.
-
 ### On-slide bullets
 
-- Thank you.
-- Questions and feedback.
 - SC_CC_1 · Sai Ujwal · Aravind Adari
+- Questions and feedback
 
 ### Speaker cues
 
-- Thank the audience and pause for questions.
-- Both presenters should be ready to explain the system and their documented individual contributions.
+- Thank the audience and invite questions about the developed features, engineering decisions, bugs, demonstration or next milestones.
+- Both presenters should be ready to discuss documented contributions. Technical backups follow this slide and are outside the timed talk.
 
 ### Visual placeholder
 
-- Clean closing slide; optional small project mark. No new evidence or dense references.
+- White closing slide, navy title and teal team names; no new claims or dense text.
 
 ---
 
@@ -1182,7 +1097,7 @@ Use these only when a question requires additional detail. Technical terms below
 | --- | --- | --- | --- |
 | F01 | Typed proposal and explicit user apply | 03 | `schemas.py`, `ollama_client.py`; original Demo 1 README |
 | F02 | Atomic supplied-state executor | 03, 14 | `state.py`; `test_state.py` |
-| F03 | Live NWS CAP ingest and retained XML | 03, 06 | `cap.py`, `sources.py` |
+| F03 | Live NWS CAP ingest and retained XML | 03, 05 | `cap.py`, `sources.py` |
 | F04 | Demo successful-run SQLite/UI history | 03, 15 | `storage.py`; original Demo 1 README |
 | F05 | Explicit narrow deterministic demo fallback | 03 notes | `state.py`; historical Demo 1 flow |
 | F06 | Four-source adapters/workspace | 05 | `sources.py`, `transit.py`, `app.py` |
@@ -1193,7 +1108,7 @@ Use these only when a question requires additional detail. Technical terms below
 | F11 | Ancestor completeness/review grouping | 07–08 | `source_manifest.py` |
 | F12 | Source-specific authored chain adapters | 05, 07 | `revision/cap_adapter.py`, `revision/snapshot_adapters.py` |
 | F13 | General chain diagnostics/sequence selector | 07 | `revision/chains.py`, `sequence_paths.py` |
-| F14 | Source-protocol chain inspection UI | 07 notes | `ui/protocol_inspection.py` |
+| F14 | Source-protocol chain inspection UI | 07 and Backup 02 notes | `ui/protocol_inspection.py` |
 | F15 | Additive scoped claim contract | 09 | `claim_contract.py` |
 | F16 | Authored scoped comparison/UI | 09, 12 | `revision/comparison.py`, `ui/change_inspection.py` |
 | F17 | Selected-feature view/admission/pair certificate | 10–11 | `source_views/{wzdx,admission,pair}.py` |
@@ -1202,7 +1117,7 @@ Use these only when a question requires additional detail. Technical terms below
 | F20 | Durable finite attempt/runtime guard | 16 notes, 22 | `model_runtime/budget.py`; qualification/context/cloud probes |
 | F21 | Jobs/raw attempts/atomic research store | 14–15 | `research_store.py`, `research_contract.py` |
 | F22 | Bounded worker, recovery and history UI | 15, 19 | `research_worker.py`, `source_views/workflow.py`, `ui/domain_history.py` |
-| F23 | Silver pilots, source packet and frozen definitions | 18 notes | `pilot_protocol.py`, `development_packet.py`; annotation/closure artifacts |
+| F23 | Silver pilots, source packet and frozen definitions | Backup 03 notes | `pilot_protocol.py`, `development_packet.py`; annotation/closure artifacts |
 | F24 | Five development comparison methods | 17 | `research_worker.py`, `research_demo.py` |
 | F25 | Scoped outcome scorer/CLI/UI | 18–19 | `revision/{scorecard,scorecard_demo}.py`, `ui/scoped_scorecard.py` |
 | F26 | Isolated ISU setup bundle/runbook | 22–23 notes | `model_runtime/isu_bundle/`; runbook and release evidence |
@@ -1305,7 +1220,7 @@ Use these only when a question requires additional detail. Technical terms below
 
 **Local availability note:** The PDF source links above are outside this repository and require the original local collection. Their contribution facts are paraphrased in this outline; no external report was modified or silently uploaded.
 
-## Backup 12: Demo contingency and final-production checklist
+## Backup 12: Retained model history for the demo
 
 **Question answered:** How will the presentation remain clear if the live demo fails?
 

@@ -20,6 +20,15 @@ pdf=BASE/'final/SC_CC_1_demo2_slides.pdf'
 content=json.loads((BASE/'build/content.json').read_text())
 receipt=json.loads((BASE/'build/validation.json').read_text())
 assert receipt['finalSha256']==digest(pptx)
+seconds=[]
+for s in content[:24]:
+    m=re.search(r'\n(\d+):(\d{2}) — (?:CORE|EXTENSION)',s['notes'])
+    assert m, s['index']
+    seconds.append(int(m[1])*60+int(m[2]))
+assert sum(seconds[:12])==sum(seconds[12:])==750
+assert sum(v for i,v in enumerate(seconds,1) if i not in {8,10,15,17})==1200
+assert sum(v for i,v in enumerate(seconds[:12],1) if i not in {8,10})==600
+assert sum(v for i,v in enumerate(seconds[12:],13) if i not in {15,17})==600
 assert receipt['presentationLayout']['warning_count']==0
 assert receipt['presentationLayout']['finding_count']==0
 with zipfile.ZipFile(pptx) as z:
@@ -29,7 +38,17 @@ with zipfile.ZipFile(pptx) as z:
     notes=[text_from(z.read(n)) for n in note_names]
     assert all('Evidence snapshot' in t for t in notes)
     assert all(not cjk.search(t) for t in slides+notes)
-    assert 'Thank You / Questions' in slides[23]
+    assert 'Thank You' in slides[23] and 'Questions and feedback' in slides[23]
+    assert 'ADD' in slides[1] and 'Major bugs fixed' in slides[19]
+    assert 'What the tests protect' in slides[20]
+    assert not any('Needs proof' in t or 'Available, unused' in t for t in slides)
+    assert len([n for n in z.namelist() if re.fullmatch(r'ppt/slides/slide\d+\.xml',n)])==36
+    for name in slide_names:
+        root=ET.fromstring(z.read(name))
+        color=root.find('.//{http://schemas.openxmlformats.org/presentationml/2006/main}bg//a:srgbClr',NS)
+        assert color is not None and color.attrib['val'].upper()=='FFFFFF', name
+    assert receipt['nativeTableArithmetic']['native_table_count']==14
+    assert receipt['nativeChartValidation']['detectedOwnerSlides']==[18]
     assert all(f'F{i:02}' in slides[31] for i in range(1,27))
     assert all(f'B{i:02}' in slides[30] for i in range(1,15))
     assert all(f'R{i:02}' in slides[32] for i in range(1,9))
@@ -46,26 +65,26 @@ assert '## User language preference' in skill_text
 assert 'reference labels and descriptions' in skill_text
 assert 'Default to English' in skill_text
 manifest={
-    'date':'2026-10-25',
+    'date':'2026-10-25','revision':'User annotation review: 11 comments addressed',
     'research_evidence_through':'2026-10-24',
     'slide_count':36,'main_slides':24,'technical_backups':12,
     'preparation_seconds':1500,'required_route_seconds':1200,
-    'omit_for_required_route':[8,10,17,20],
+    'omit_for_required_route':[8,10,15,17],
     'demo_seconds':160,'handoff_after_slide':12,
     'speakers':['Sai Ujwal','Aravind Adari'],
     'english_checks':{'slide_xml_parts':36,'speaker_note_xml_parts':36,
        'unintended_CJK_matches':0,'manual_visible_slide_review_count':36,
-       'manual_screenshot_review_count':3,'pdf_bookmarks':36,
+       'manual_screenshot_review_count':3,'white_background_slides':36,'pdf_bookmarks':36,
        'reference_descriptions':'English; exact identifiers and source paths retained'},
     'native_checks':{'package_findings':0,'layout_findings':0,'layout_warnings':0,
-       'first_party_import':True,'native_tables':16,'native_charts':1,
+       'first_party_import':True,'native_tables':14,'native_charts':1,
        'embedded_chart_workbooks':1,'native_powerpoint_application_opened':False},
     'coverage':{'feature_ids':26,'bug_or_instrumentation_ids':14,'risk_ids':8},
     'codex_slides':{'project_id':'ba657680-7e19-4dfe-a3de-b3a037ea7273',
        'url':'http://127.0.0.1:4311/project/ba657680-7e19-4dfe-a3de-b3a037ea7273',
        'status':'ready','rendered_pages':36,'page_images_with_native_notes':True,
        'automatic_generation_issue':'Unsupported hard-coded gpt-5.4; recovered through supported outline, notes and image upload tools',
-       'cached_finalization_run':'run-6c240dda-5dd8-427d-8831-978a31037ed0'},
+       'cached_finalization_run':'run-4d32c3c1-b5cf-463b-af00-6dd8e7e50eb0'},
     'skill_preference':{'path':str(skill),'sha256':digest(skill),
        'official_validator':'Unavailable: PyYAML absent; narrow frontmatter/preference manually checked',
        'update_risk':'Versioned plugin cache may be overwritten by plugin updates'},

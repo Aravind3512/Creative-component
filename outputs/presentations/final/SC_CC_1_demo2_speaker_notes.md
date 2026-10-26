@@ -1,42 +1,41 @@
-# Slide 01 — Can Language Models Understand What an Update Actually Changes?
+# Slide 01 — SafeRev: Evidence-Guided Information Updates
 
 Sai Ujwal
 0:30 — CORE
 Evidence snapshot: October 24, 2026.
 
 SPEAKER CUES
-- Introduce yourself and Aravind: “I’m Sai Ujwal. Aravind Adari and I will present the progress since Demo 1.”
-- Explain the focus: the application now connects source history, comparisons, review and recorded outcomes.
-- Acknowledge shared development and review. The documented individual contributions are available in Backup 11.
+- Introduce the team and the project focus. The formal research question remains: Can Language Models Understand What an Update Actually Changes?
+- The talk emphasizes the software and research infrastructure added since Demo 1, what we can demonstrate, and the next integration milestones.
 
 EVIDENCE
 - Project state: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/docs/project/STATE.md.
 - Week 6 and Week 8 contribution reports: see Backup 11: #backup-11-contribution-credits-and-client-communication.
 
-# Slide 02 — What should an update change?
+# Slide 02 — Four decisions for an incoming update
 
 Sai Ujwal
 0:45 — CORE
 Evidence snapshot: October 24, 2026.
 
 SPEAKER CUES
-- A claim is one stored statement, such as a road-work end date. An update may change that date without changing other information.
-- The challenge is deciding which earlier statements the new message affects. Summarizing the latest message does not answer that question.
-- “Wait” means make no edit and record the missing evidence. In the software, this outcome is called DEFER.
+- Use one illustrative road-work message: work now ends at 20:00 and a new detour is open. The existing catalog identifies Bridge A, eastbound.
+- Add the explicitly stated detour fact; revise the old 18:00 end time to 20:00; retain the location; leave actual reopening unresolved because the message does not establish it.
+- ADD concerns a new claim, not merely receiving a new message. This illustration explains decisions; it is not a newly executed real WZDx example. The specific real-domain mapper still has its documented four-field boundary.
 
 EVIDENCE
 - Requirements: intended system and boundaries: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/docs/PROJECT_REQUIREMENTS.md.
 
-# Slide 03 — What Demo 1 demonstrated
+# Slide 03 — Demo 1: a guarded revision transaction
 
 Sai Ujwal
 0:45 — CORE
 Evidence snapshot: October 24, 2026.
 
 SPEAKER CUES
-- Zone A changed from CLOSED to OPEN while B, C and D stayed CLOSED. The presenter inspected the proposal before applying it.
-- If any proposed operation failed a check, the original information stayed unchanged. Successful changes were saved with their before-and-after values.
-- The weather-alert fetch was a separate feature. Demo 1 did not connect a real alert history to automatic changes in the example zones.
+- Walk through the Demo 1 transaction: input and existing claims, a proposed operation with its evidence, validation on a copy, and a persisted before-and-after receipt.
+- The original controlled scenario supported this transaction. Live NWS retrieval was demonstrated through a separate path. Do not claim a real alert was already driving the controlled revision executor.
+- Demo 2 adds source history, broader ingestion, a richer claim contract, durable jobs and evaluation tools to this baseline.
 
 TECHNICAL DETAIL FOR QUESTIONS
 - Demo 1 used Pydantic RevisionProposal validation and the copied-state executor. APPLY was all-or-nothing; successful mutations were persisted before session state advanced.
@@ -46,16 +45,16 @@ EVIDENCE
 - Original Demo 1 README: https://github.com/Aravind3512/Creative-component/blob/5b5db3b8db26ad53681c4437cbe8882763ee612a/README.md.
 - Historical foundation and subsequent milestones: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/docs/PROJECT_WORKLOG.md.
 
-# Slide 04 — How the current application works
+# Slide 04 — Features developed since Demo 1
 
 Sai Ujwal
 1:15 — CORE
 Evidence snapshot: October 24, 2026.
 
 SPEAKER CUES
-- First, save the incoming messages. Then identify related versions and compare the information they contain.
-- The model can propose a change and a separate pass can review it. Application checks control whether a permitted change can be saved.
-- The source tools and supplied test workflows work today. The complete real-data model route remains unfinished.
+- Name the new capabilities directly: four source formats, traceable evidence and relationship inspection, claims with location/time/citations, persistent proposal/review history, and methods with scoped scoring.
+- Each following slide covers a distinct developed capability or a concrete engineering issue, rather than restating the update rule.
+- The complete real-data model route is still an integration milestone. Demonstrated source tools and supplied test workflows do not constitute a finished real-model study.
 
 TECHNICAL DETAIL FOR QUESTIONS
 - Source adapters, relationship policies, scoped comparisons, model interfaces and guarded execution are separate boundaries. SQLite persists jobs, attempts, stage artifacts and transitions.
@@ -66,16 +65,16 @@ EVIDENCE
 - Current architecture and later additive boundaries: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/docs/project/ARCHITECTURE.md.
 - Research contracts: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/research_contract.py, store: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/research_store.py, worker: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/research_worker.py.
 
-# Slide 05 — Four sources, different update rules
+# Slide 05 — One workspace for four source formats
 
 Sai Ujwal
 1:00 — CORE
 Evidence snapshot: October 24, 2026.
 
 SPEAKER CUES
-- The workspace reads weather alerts, archived emergency alerts, transit notices and road-work feeds. Each source describes updates differently.
-- Some alerts explicitly name an earlier message. Other feeds provide snapshots, so the application must check identity and order before treating two records as versions of the same event.
-- Preserve the source’s meaning: separate transit operating periods remain separate, and a road restriction remains tied to its location and direction.
+- We expanded the original weather-only collection path to four source families in one workspace.
+- CAP alerts use declared identities and references. Transit records retain affected routes/stops and separate active periods. Road-work records retain event, location, direction and update times.
+- Explain how each source identifies events and represents updates. The workspace preserves those source-specific distinctions.
 
 TECHNICAL DETAIL FOR QUESTIONS
 - National Weather Service (NWS) and the Federal Emergency Management Agency’s Integrated Public Alert and Warning System (FEMA IPAWS) use Common Alerting Protocol (CAP) identities and references. The FEMA route here is an archive, not live emergency dispatch.
@@ -87,16 +86,16 @@ EVIDENCE
 - Four-source policy definitions: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/source_policies_v1/README.md.
 - Current application usage: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/README.md.
 
-# Slide 06 — Keeping source evidence traceable
+# Slide 06 — Traceable evidence behind each result
 
 Sai Ujwal
 1:00 — CORE
 Evidence snapshot: October 24, 2026.
 
 SPEAKER CUES
-- A digital fingerprint, or hash, helps detect whether saved bytes have changed. Retaining the original file makes later comparisons inspectable.
-- Record how the data was obtained and processed, including failed attempts. Collection limits prevent an approved task from growing into uncontrolled downloading.
-- The dataset registry records versions and which examples have already been seen. Related examples are kept together to reduce leakage between development and evaluation.
+- The new evidence path makes a result inspectable: the original bytes are retained before processing, their hash identifies the saved content, and later records point back to it.
+- This lets the team reproduce a comparison and diagnose whether a problem came from collection, parsing or model output.
+- Receipts, normalized records, the dataset registry and the model-attempt ledger have separate responsibilities. A hash checks retained bytes, not the truth of a source claim.
 
 TECHNICAL DETAIL FOR QUESTIONS
 - Receipts bind requests, transport/raw hashes and normalization inputs. Source acceptance and benchmark eligibility require additional checks beyond successful capture or parsing.
@@ -108,16 +107,16 @@ EVIDENCE
 - Registry: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/group_registry.py, membership: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/membership.py.
 - Bounded HTTP amendment: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/bounded_decode_fix_v1/README.md.
 
-# Slide 07 — Connecting messages to their earlier versions
+# Slide 07 — Message history: connect related versions
 
 Sai Ujwal
 1:15 — CORE
 Evidence snapshot: October 24, 2026.
 
 SPEAKER CUES
-- A graph is a set of points and connections. Here, a point is a message version and a connection is a candidate relationship to an earlier version.
-- For an explicit reference, the application checks whether the named earlier message exists and matches the source identity. Similar wording alone is insufficient.
-- Missing history stays visible. Finding one earlier message does not prove that the entire chain has been recovered.
+- This is the chain/graph feature. Each node is a message version; a directed connection represents a source-supported candidate relationship to another version.
+- The software checks source identity and ordering. Similar wording alone cannot create a link.
+- The illustration shows what the logic can diagnose. It is an authored structural example, not evidence that a real three-message chain was recovered or that the current UI is an interactive graph canvas.
 
 TECHNICAL DETAIL FOR QUESTIONS
 - CAP lookup is scoped by source, sender, identifier and timestamp. Snapshot relationships depend on source-specific identity, ordering, adjacency and context checks.
@@ -129,16 +128,16 @@ EVIDENCE
 - General chain inspector: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/revision/chains.py, sequence selector: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/sequence_paths.py.
 - Source-protocol UI: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/ui/protocol_inspection.py.
 
-# Slide 08 — What the saved alert history revealed
+# Slide 08 — Recovering missing alert history
 
 Sai Ujwal
 1:15 — EXTENSION; omit in the 20-minute route
 Evidence snapshot: October 24, 2026.
 
 SPEAKER CUES
-- These figures describe the original saved CAP collection, not a fresh count of every record collected later.
-- The parser was extended to accept valid cancellations without a message body. Ten such records could then be inspected instead of being excluded.
-- Recovery attempts found mentions of missing identifiers, but not the exact missing message bodies. That difference prevented us from overstating chain completeness.
+- Explain the reason for the audit first: a later message may depend on an older alert that is absent from our saved collection.
+- The historical audit found 15 candidate links and seven pairs with incomplete older history. These are counts of retained records and structural relationships, not accuracy rates.
+- Valid header-only cancellations were normalized rather than discarded. Recovery probes found mentions of missing identifiers but not the exact missing message bodies. No three-message path was resolved in this saved corpus.
 
 TECHNICAL DETAIL FOR QUESTIONS
 - The historical corpus contains 65 locally classified IPAWS and 48 NWS records, with eight Update links and seven Cancel links. Seven candidate pairs have incomplete declared ancestry.
@@ -148,16 +147,16 @@ EVIDENCE
 - CAP audit: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/CAP_cancellation_audit.json, completeness summary: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/CAP_source_completeness_groups.json.
 - Recovery notes: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/CAP_saved_envelope_recovery_notes.md, archive-probe notes: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/CAP_official_archive_probe_notes.md.
 
-# Slide 09 — Recording where and when a fact applies
+# Slide 09 — A richer claim model for place, time and evidence
 
 Sai Ujwal
 1:15 — CORE
 Evidence snapshot: October 24, 2026.
 
 SPEAKER CUES
-- A road-work statement concerns a particular event, road section and direction. Its validity may also be limited to certain times.
-- We added these details to the claim representation so that a change affecting one place or period does not automatically affect others.
-- Keep the notice’s status separate from the situation it describes. Withdrawing an alert does not by itself show that a road reopened.
+- Focus on a concrete data-model change. The earlier prototype used a simpler claim representation; the additive ScopedClaim contract records the context needed for real-source comparison.
+- Two directions of the same road or two separate operating periods must not collapse into one undifferentiated status.
+- Explain how storing location, active periods and citations prevents unrelated facts from being merged. Unknown fields remain explicit, and legacy artifacts stay unchanged.
 
 TECHNICAL DETAIL FOR QUESTIONS
 - ScopedClaim is an additive contract covering entity, predicate/value, geography, affected sub-entities, separate validity periods, source identity/version and indexed citations. Unknown fields remain explicit.
@@ -167,16 +166,16 @@ EVIDENCE
 - Scoped contract: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/claim_contract.py, contract evidence: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/claim_contract_v1/README.md.
 - Authored scoped comparison: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/revision/comparison.py.
 
-# Slide 10 — Selecting data without exposing reserved examples
+# Slide 10 — Selecting a record without exposing the evaluation set
 
 Sai Ujwal
 1:15 — EXTENSION; omit in the 20-minute route
 Evidence snapshot: October 24, 2026.
 
 SPEAKER CUES
-- A feed contains many records. Even when one record is usable for development, others in the same file may be reserved for later evaluation.
-- The original loader correctly blocked a file containing protected examples. We retained that refusal and added a controlled way to select the permitted feature.
-- This is about preventing evaluation leakage. It does not turn an unapproved source record into an eligible example.
+- Explain the engineering obstacle: permission to inspect one record did not permit opening every sibling record in the same saved feed.
+- The selected-feature view preserves the parent hash, feature identity and transformation history. Admission and pair certification add separate checks.
+- The earlier full-envelope denial remains retained. This selection protects evaluation exposure and does not grant new source or model-delivery authority.
 
 TECHNICAL DETAIL FOR QUESTIONS
 - The selected-feature view binds the parent capture hash, original feature index/hash, provider/event identity, transformation code and derived bytes.
@@ -187,16 +186,16 @@ EVIDENCE
 - Feature projection: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/source_views/wzdx.py, admission: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/source_views/admission.py, pair certification: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/source_views/pair.py.
 - Admission regressions: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/tests/test_view_admission.py, actual pair certificate: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/wzdx_pair_certificate_v1/actual_result.json.
 
-# Slide 11 — A real road-work update
+# Slide 11 — Real-data milestone: an Iowa road-work comparison
 
 Sai Ujwal
 1:15 — CORE
 Evidence snapshot: October 24, 2026.
 
 SPEAKER CUES
-- The example is a retained Iowa DOT record for eastbound IA-92. We compare the same selected feature across two distinct versions.
-- The estimated start moved from October 19 to October 14; the estimated end moved from October 22 to October 16. These are source schedule changes, not observations that work actually began or ended.
-- Vehicle impact stayed all-lanes-open. Event status was absent, so the application left it unresolved instead of inferring a value.
+- This is a real saved Iowa DOT road-work record. Estimated start moved from October19 to October14; estimated end moved from October22 to October16.
+- Show UTC and estimated labels beside the dates. These source schedule changes do not establish that work actually began or ended on those dates.
+- Six observations contained two distinct versions, producing one bounded development pair. Vehicle impact remained all-lanes-open; event status was not supplied. This did not grant global quota credit or permission to execute a real-domain edit.
 
 TECHNICAL DETAIL FOR QUESTIONS
 - Exact 2026 values in UTC: start 2026-10-19T13:00:00Z → 2026-10-14T13:00:00Z; end 2026-10-22T23:00:00Z → 2026-10-16T23:00:00Z. Both date-accuracy fields are estimated.
@@ -208,16 +207,16 @@ EVIDENCE
 - Domain mapper: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/source_views/domain.py, report exporter: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/source_views/report.py.
 - Pair certificate: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/wzdx_pair_certificate_v1/actual_result.json.
 
-# Slide 12 — When the application compares, and when it waits
+# Slide 12 — New inspection tools: compare, explain and export
 
 Sai Ujwal
-1:00 — CORE; includes the only speaker handoff
+1:00 — CORE
 Evidence snapshot: October 24, 2026.
 
 SPEAKER CUES
-- Before comparing values, check that the records concern the same fact. A changed location or affected group may mean the records no longer match.
-- If a fact disappears from the new record, that alone does not justify deleting it. The application records the uncertainty and makes no automatic edit.
-- Handoff: “We can now identify and explain candidate changes. Aravind will show how proposed edits are reviewed, checked and measured.”
+- Show the actual scoped comparison interface as a newly developed inspection tool. Explain the row-level outcome, supporting context/citations and export control.
+- The captured view uses supplied authored WZDx examples. It demonstrates software behavior without a model call or catalog mutation.
+- Conclude Sai Ujwal’s section. Handoff once: Aravind will explain proposal/review stages, execution safeguards, evaluation and the engineering results.
 
 TECHNICAL DETAIL FOR QUESTIONS
 - The authored comparator uses unique exact entity/predicate/geography/affected-scope keys and compares value, active status and validity separately. Ambiguous matches defer.
@@ -227,16 +226,16 @@ EVIDENCE
 - Comparison implementation: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/revision/comparison.py, bounded real-domain comparison: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/source_views/domain.py.
 - Domain regressions: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/tests/test_wzdx_domain.py.
 
-# Slide 13 — A model proposal followed by a separate review
+# Slide 13 — Proposal and separate verification
 
 Aravind Adari
-0:55 — CORE
+0:50 — CORE
 Evidence snapshot: October 24, 2026.
 
 SPEAKER CUES
-- Introduce yourself: “I’m Aravind Adari. I’ll cover the review process, execution checks, test findings and remaining work.”
-- The first model pass suggests changes or preservation. The second examines the source and the proposed edits separately.
-- The review is another recorded judgment, not a guarantee of correctness. Both responses and disagreements remain available for inspection.
+- Aravind introduces himself at the single midpoint handoff.
+- The first stage produces a candidate change; the second stage evaluates the proposal against source evidence. Separate passes do not guarantee statistically independent judgments.
+- Responses are saved before parsing. A verifier’s supporting label is evidence to inspect; it is not permission for the model to write application state.
 
 TECHNICAL DETAIL FOR QUESTIONS
 - The native route separates LLM annotation from LLM verification. Verification receives source facts and candidate operations while annotation reasoning is withheld; it cannot silently repair the original response.
@@ -246,16 +245,16 @@ EVIDENCE
 - Native model contracts: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/research_native.py, verification transform and budgets: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/model_runtime/budget.py.
 - Domain workflow: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/source_views/workflow.py.
 
-# Slide 14 — Checks before changing stored information
+# Slide 14 — Application safeguards beyond model approval
 
 Aravind Adari
-0:55 — CORE
+0:50 — CORE
 Evidence snapshot: October 24, 2026.
 
 SPEAKER CUES
-- A model recommendation cannot authorize itself. The application needs permission for the named local research state and must pass its own checks.
-- Checking the expected old values prevents an outdated proposal from overwriting newer information.
-- Changes are all-or-nothing. A failed check leaves the previous information intact; a successful transaction saves the change and its history together.
+- Use O1 as a concrete safeguard result. In actual calls on authored tests, a model proposed replacing unchanged content and a verification pass supported it; the host rejected the non-executable operation.
+- O1 completed two authored cases/four calls operationally. That is evidence that the host boundary can reject the bad operation, not a model accuracy result.
+- Current real-domain assessment remains application-disabled. The general controlled executor and that real-domain path have distinct capabilities.
 
 TECHNICAL DETAIL FOR QUESTIONS
 - An external LOCAL_RESEARCH permit binds source/context, configuration, implementation and execution scope. Review and complete expected-catalog checks precede guarded replay.
@@ -265,16 +264,16 @@ EVIDENCE
 - Guarded research contracts: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/research_contract.py, transactional store: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/research_store.py.
 - Pipeline guard regressions: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/tests/test_research_pipeline.py, domain route restrictions: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/tests/test_domain_workflow.py.
 
-# Slide 15 — Restarting work without losing or repeating it
+# Slide 15 — Persistent jobs and restart-safe history
 
 Aravind Adari
-0:45 — CORE
+1:15 — EXTENSION; omit in the 20-minute route
 Evidence snapshot: October 24, 2026.
 
 SPEAKER CUES
-- A restart should not erase the history or repeat a completed model call. The worker saves stage results and resumes from those records.
-- An interrupted response is retained as a failure rather than automatically replaced with another answer.
-- A walkthrough using a real selected input and simulated responses ended with no edit. Restarting returned the same outcome without repeating stages.
+- SQLite stores job, attempt and transition history. Restart handling identifies the completed stage and reuses its saved artifact.
+- Controlled recovery tests verify that completed inference is not repeated and that a completed job returns the same receipt without applying a second edit.
+- Failed or partial responses stay visible. Terminal O1/Q2/C2 outcomes cannot be turned into permission to retry by restarting the interface.
 
 TECHNICAL DETAIL FOR QUESTIONS
 - ResearchStore persists jobs, attempts, raw chunks, validated artifacts and transitions. The bounded foreground worker supports queue/run/stop/refresh without installing a permanent service.
@@ -285,16 +284,16 @@ EVIDENCE
 - Store recovery: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/research_store.py, worker: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/research_worker.py.
 - History UI: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/ui/domain_history.py, recovery tests: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/tests/test_domain_workflow.py.
 
-# Slide 16 — What happened in the model experiments
+# Slide 16 — Runtime bottlenecks and our response
 
 Aravind Adari
 1:00 — CORE
 Evidence snapshot: October 24, 2026.
 
 SPEAKER CUES
-- Two supplied test cases completed actual model proposal and review calls. In one case, both passes supported an unnecessary change, but the application rejected it.
-- The real-input request fit within the context limit but timed out with no answer. Its review stage never began.
-- A separate cloud attempt failed authentication. These are different outcomes, so they do not form a common accuracy or speed score.
+- Explain what each experiment taught us. O1 exercised the two-stage software on authored cases. Q2 accepted the full input within context but returned zero bytes before the180second timeout. C2 failed authentication with HTTP401.
+- Q2 used6,085input tokens plus512reserved output within8,192context; this retained attempt did not fail because the declared packet exceeded that context. The runtime cause has not been proven.
+- The response is staged qualification: the isolated ISU bundle/runbook is prepared, Linux/Nova access is secured, and target runtime/model qualification is the next step. C2 rejection/completion accounting remains unresolved. No server or GPU workload is claimed as already run.
 
 TECHNICAL DETAIL FOR QUESTIONS
 - O1 completed two authored cases/four calls. An unchanged-content REPLACE received a SUPPORTED verification judgment; host binding returned REJECTED_NONEXECUTABLE. The result is operational-only, not semantic accuracy.
@@ -306,16 +305,16 @@ EVIDENCE
 - Q2 actual summary: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/week_one_context_q2/summary.json.
 - C2 actual result: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/ollama_cloud_c2_connectivity_v1/result.json.
 
-# Slide 17 — Five ways to handle an update
+# Slide 17 — Five methods prepared for comparison
 
 Aravind Adari
 1:15 — EXTENSION; omit in the 20-minute route
 Evidence snapshot: October 24, 2026.
 
 SPEAKER CUES
-- The first two methods are simple comparisons: make no changes, or compare a selected set of source fields.
-- The model methods compare direct prompting with a structured proposal format. Both face the same execution checks.
-- Replace-all is an intentionally aggressive comparison in a separate offline result. It does not replace the shared research state.
+- These are five implemented comparison methods, not five demonstrated successful real-model strategies.
+- The controlled development harness exercised20family/method combinations, with8fixture updates applied. The study remains to be frozen and run.
+- The replace-all method is confined to the isolated offline comparison. It is not an automatic production action.
 
 TECHNICAL DETAIL FOR QUESTIONS
 - The five development methods are preserve-all, metadata-only, direct prompting, structured guarded revision and offline replace-all.
@@ -326,16 +325,16 @@ EVIDENCE
 - Implemented workflow and method behavior: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/docs/INTEGRATED_WORKFLOW.md.
 - Development fixtures: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/research_demo.py, method execution: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/research_worker.py.
 
-# Slide 18 — Measuring useful changes and unwanted edits
+# Slide 18 — Scorecard: missed changes and collateral edits
 
 Aravind Adari
-0:50 — CORE
+0:45 — CORE
 Evidence snapshot: October 24, 2026.
 
 SPEAKER CUES
-- A method that changes nothing can preserve unrelated facts perfectly and still miss the update we needed.
-- The scorecard separates the proposed result from what was actually recorded. It also retains rejected, failed and unrun cases.
-- The demonstration uses supplied test outcomes so we can inspect how the scorer behaves. Those numbers are not model-accuracy results.
+- Show the supplied WZDx scorecard profiles. Expected outcomes achieve1/1required change and preserve5/5unaffected claims. Preserve everything achieves0/1and5/5. Changing an unaffected claim achieves1/1but preserves only4/5.
+- The point is practical: leaving everything untouched avoids collateral edits but misses the required revision; changing an unrelated fact is a different error.
+- These are supplied authored outcomes and structural measurements. They are not measured LLM semantic accuracy. Decision/state agreement and unmeasured outcomes are retained separately.
 
 TECHNICAL DETAIL FOR QUESTIONS
 - Stable supplied claim IDs bind correspondence. Scoring compares scoped content, including geography, affected scope, validity and activity, rather than citation/provenance refreshes alone.
@@ -346,25 +345,16 @@ EVIDENCE
 - Scoped scorecard: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/revision/scorecard.py, UI: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/ui/scoped_scorecard.py.
 - Profile evidence and limitations: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/scoped_outcome_scorecard_v1/README.md.
 
-# Slide 19 — Demonstration: comparison, scoring and failure history
+# Slide 19 — Demonstration: inspect a result end to end
 
 Aravind Adari
-2:40 — CORE; hard stop at 3:00
+2:40 — CORE
 Evidence snapshot: October 24, 2026.
 
-DEMONSTRATION SEQUENCE
-| Elapsed | Action | What the audience should see |
-| --- | --- | --- |
-| 0:00–0:20 | Open the prepared Development fields result or saved readable report. | Saved real Iowa DOT record, with its source and selected-event details. |
-| 0:20–1:05 | Point to the two date differences, unchanged impact and missing status. | Two changed dates, one unchanged impact value and one unknown status; no saved claim edit. |
-| 1:05–1:55 | Open Scoped outcome scorecard; contrast Preserve everything with Expected outcomes. | Supplied test outcomes: keeping everything preserves 5/5 unrelated claims but makes 0/1 required changes; expected supplied outcomes achieve 1/1. These are not model-accuracy scores. |
-| 1:55–2:25 | Open the saved Q2 failure inspection/history. | Actual timeout on real input: zero response bytes, no review call and unchanged stored claims. |
-| 2:25–2:40 | Return to the deck. | Briefly state what was demonstrated, then return to the next slide; no new model request or retry. |
-
 SPEAKER CUES
-- Name each evidence type as the view changes: real source comparison, supplied test outcomes, then an actual saved model failure.
-- Show how the application explains a difference, a missed required change and an unfinished model step.
-- The demonstration uses retained evidence. It does not claim that a live model successfully revised this real pair.
+- Keep the demo to2:40:0:00–0:50saved real report;0:50–1:45scorecard;1:45–2:40retained Q2 metadata.
+- Preload permitted views; use the saved report if a current admission check fails. Do not expose reserved siblings, start a fresh capture, or rerun a stopped model experiment.
+- Show what the interface records and how a reviewer can inspect it, rather than repeating the general update rules.
 
 TECHNICAL DETAIL FOR QUESTIONS
 - The saved source-view verification took 65.83 seconds. This is software/custody-check time, not model-inference time.
@@ -376,16 +366,16 @@ EVIDENCE
 - Inspection/reproduction guide: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/docs/maintenance/LOCAL_INSPECTION_REPRODUCTION.md.
 - Scorecard profiles: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/scoped_outcome_scorecard_v1/README.md, actual Q2 outcome: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/week_one_context_q2/summary.json.
 
-# Slide 20 — Three defects and how we fixed them
+# Slide 20 — Major bugs fixed and why they mattered
 
 Aravind Adari
-1:15 — EXTENSION; omit in the 20-minute route
+1:15 — CORE
 Evidence snapshot: October 24, 2026.
 
 SPEAKER CUES
-- First, another process could change the dataset registry after it was checked. The fix detects that change instead of accepting unscreened data.
-- Second, a small compressed response could expand before its size was checked. We now enforce the output limit during decompression.
-- Third, unfinished compressed content could appear usable. Completion checks now reject it. Each fix has a targeted regression case.
+- Explain four concrete corrections. Source-scoped identity fixes cross-source resolution. Header-only cancellation normalization retains valid notices. Registry pins and compare-and-swap reject changes made after screening. Decoder v2 bounds decompressed output, verifies stream completion and preserves budget charges on failure.
+- For each correction, connect the trigger to its user consequence: wrong history, discarded cancellation records, invalid dataset selection, or excessive/invalid input.
+- This slide is required in the20minute route. The complete14item register and the distinction between fixed defects and instrumentation gaps remain in Backup7.
 
 TECHNICAL DETAIL FOR QUESTIONS
 - Registry race (P1): pin before screening, compare-and-swap access/commit heads and retain lock-bound receipts; deterministic interleaving tests reproduce the trigger.
@@ -396,16 +386,16 @@ EVIDENCE
 - Registry correction: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/registry_race_fix_v1/verification.json, membership regressions: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/tests/test_membership.py.
 - HTTP correction and review limits: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/bounded_decode_fix_v1/README.md.
 
-# Slide 21 — How we build and check the software
+# Slide 21 — What the tests protect in practice
 
 Aravind Adari
 0:45 — CORE
 Evidence snapshot: October 24, 2026.
 
 SPEAKER CUES
-- Input checks reject invalid data. Tests reproduce known failure cases, and interface checks verify what users see.
-- The latest saved full test run passed 1,264 tests with one Linux-only skip. This supports software behavior, not the model’s understanding of meaning.
-- Versioned code, dated reports and preserved failures make progress reviewable. The biweekly updates document each presenter’s reported contributions.
+- Explain tests as controlled failure scenarios, not a large unexplained number. A batch with one invalid operation must leave the catalog unchanged; a resumed job must reuse completed stages; edited inputs must invalidate stale exports; the scorecard must retain failed/rejected/unrun cases.
+- Actual regression entry points: tests/test_state.py::test_unknown_target_raises_without_partial_state; tests/test_research_pipeline.py::test_resume_between_completed_stages_without_repeating_inference and test_duplicate_completed_job_returns_same_receipt_without_reapplication; tests/test_research_ui.py::test_annotation_draft_saves_and_invalidates_export_on_edit; tests/test_scoped_scorecard.py status-accounting cases.
+- The latest saved suite had1,264passed,oneLinux-only skip and21subtests; Ruff and strictMypy112files passed. Those are dated software checks, not a fresh run for this slide revision and not a semantic accuracy measurement.
 
 TECHNICAL DETAIL FOR QUESTIONS
 - Tools: Python/Pydantic contracts, SQLite transactions, Streamlit UI, HTTPX transport and Ollama model interfaces. Pytest includes AppTest; saved Ruff checks passed, and strict Mypy checking passed for 112 source files.
@@ -416,17 +406,18 @@ EVIDENCE
 - Latest saved verification: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/scoped_outcome_scorecard_v1/README.md.
 - Environment and commands: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/docs/project/ARCHITECTURE.md, checkpoint policy: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/docs/maintenance/GITHUB_SYNC.md.
 - Canonical worklog: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/docs/PROJECT_WORKLOG.md.
+- Atomic execution tests: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/tests/test_state.py, restart tests: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/tests/test_research_pipeline.py, stale export tests: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/tests/test_research_ui.py, outcome accounting tests: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/tests/test_scoped_scorecard.py.
 
-# Slide 22 — What works and what still needs proof
+# Slide 22 — Current delivery and next integration milestones
 
 Aravind Adari
-0:50 — CORE
+0:45 — CORE
 Evidence snapshot: October 24, 2026.
 
 SPEAKER CUES
-- The local inspection and comparison tools are usable. We still need a complete real-data model workflow and the final evaluation.
-- We have access to Iowa State University’s Linux servers and the Nova GPU system, but have not run this workload there. Access alone does not establish runtime readiness or model performance.
-- More compute may help runtime limits. It cannot recover missing source history or guarantee that a model’s interpretation is correct.
+- Source inspection, controlled guarded workflows and outcome scoring are delivered. The next integration milestone connects both model stages to the real-data assessment route.
+- The usable local software can inspect source history, compare a bounded real road-work pair, run controlled guarded workflows, resume jobs and score supplied outcomes.
+- Current integration work still includes runtime qualification, C2 accounting, the actual two-stage real-data bridge, frozen evaluation and repeatable target runs. Access is secured; workload execution has not yet occurred. Do not turn positive framing into a completed-study or GPU-performance claim.
 
 TECHNICAL DETAIL FOR QUESTIONS
 - The current real-domain route is deterministic-only and application-disabled. Study dispatch remains zero; original source quotas, isolated reference prerequisites and target reproduction are still open.
@@ -437,16 +428,16 @@ EVIDENCE
 - Current state and user compute clarification: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/docs/project/STATE.md.
 - ISU bundle verification: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/isu_inference_bundle_v1/README.md.
 
-# Slide 23 — Next steps and proposed timeline
+# Slide 23 — Next steps: proposed biweekly plan
 
 Aravind Adari
-1:10 — CORE
+1:00 — CORE
 Evidence snapshot: October 24, 2026.
 
 SPEAKER CUES
-- First, validate the permitted server environment and run an approved, limited real-input model test.
-- Then connect the working model route, finalize the evaluation inputs and methods, and run the agreed comparisons while retaining every outcome.
-- Finally, repeat the workflow on the target system and review what is ready to release. These are proposed checkpoints, not promised completion dates.
+- Present four proposed two-week windows anchored after Demo2. Each window depends on the prior technical gates.
+- Target proof precedes the real two-stage integration/freeze; fixed results and coverage evidence precede reproduction and closure review.
+- These are planning windows, not an approved final-deadline extension. Confirm the course deadline and delivery requirements. Original research budgets, reserved-data and reference gates remain unchanged.
 
 TECHNICAL DETAIL FOR QUESTIONS
 - Before new dispatch, resolve C2 accounting and obtain an additive finite qualification protocol. Terminal O1/Q2/C2 experiments do not restart.
@@ -465,8 +456,8 @@ Aravind Adari
 Evidence snapshot: October 24, 2026.
 
 SPEAKER CUES
-- Thank the audience and pause for questions.
-- Both presenters should be ready to explain the system and their documented individual contributions.
+- Thank the audience and invite questions about the developed features, engineering decisions, bugs, demonstration or next milestones.
+- Both presenters should be ready to discuss documented contributions. Technical backups follow this slide and are outside the timed talk.
 
 # Slide 25 — Operations, decisions and lifecycle
 
@@ -600,7 +591,7 @@ COVERAGE REGISTER
 | --- | --- | --- | --- |
 | F01 | Typed proposal and explicit user apply | 03 | schemas.py, ollama_client.py; original Demo 1 README |
 | F02 | Atomic supplied-state executor | 03, 14 | state.py; test_state.py |
-| F03 | Live NWS CAP ingest and retained XML | 03, 06 | cap.py, sources.py |
+| F03 | Live NWS CAP ingest and retained XML | 03, 05 | cap.py, sources.py |
 | F04 | Demo successful-run SQLite/UI history | 03, 15 | storage.py; original Demo 1 README |
 | F05 | Explicit narrow deterministic demo fallback | 03 notes | state.py; historical Demo 1 flow |
 | F06 | Four-source adapters/workspace | 05 | sources.py, transit.py, app.py |
@@ -611,7 +602,7 @@ COVERAGE REGISTER
 | F11 | Ancestor completeness/review grouping | 07–08 | source_manifest.py |
 | F12 | Source-specific authored chain adapters | 05, 07 | revision/cap_adapter.py, revision/snapshot_adapters.py |
 | F13 | General chain diagnostics/sequence selector | 07 | revision/chains.py, sequence_paths.py |
-| F14 | Source-protocol chain inspection UI | 07 notes | ui/protocol_inspection.py |
+| F14 | Source-protocol chain inspection UI | 07 and Backup 02 notes | ui/protocol_inspection.py |
 | F15 | Additive scoped claim contract | 09 | claim_contract.py |
 | F16 | Authored scoped comparison/UI | 09, 12 | revision/comparison.py, ui/change_inspection.py |
 | F17 | Selected-feature view/admission/pair certificate | 10–11 | source_views/{wzdx,admission,pair}.py |
@@ -620,7 +611,7 @@ COVERAGE REGISTER
 | F20 | Durable finite attempt/runtime guard | 16 notes, 22 | model_runtime/budget.py; qualification/context/cloud probes |
 | F21 | Jobs/raw attempts/atomic research store | 14–15 | research_store.py, research_contract.py |
 | F22 | Bounded worker, recovery and history UI | 15, 19 | research_worker.py, source_views/workflow.py, ui/domain_history.py |
-| F23 | Silver pilots, source packet and frozen definitions | 18 notes | pilot_protocol.py, development_packet.py; annotation/closure artifacts |
+| F23 | Silver pilots, source packet and frozen definitions | Backup 03 notes | pilot_protocol.py, development_packet.py; annotation/closure artifacts |
 | F24 | Five development comparison methods | 17 | research_worker.py, research_demo.py |
 | F25 | Scoped outcome scorer/CLI/UI | 18–19 | revision/{scorecard,scorecard_demo}.py, ui/scoped_scorecard.py |
 | F26 | Isolated ISU setup bundle/runbook | 22–23 notes | model_runtime/isu_bundle/; runbook and release evidence |
@@ -701,7 +692,7 @@ SOURCE PDFS — LOCAL HISTORICAL ORIGINALS, UNCHANGED
 
 Local availability note: The PDF source links above are outside this repository and require the original local collection. Their contribution facts are paraphrased in this outline; no external report was modified or silently uploaded.
 
-# Slide 36 — Demo contingency and final-production checklist
+# Slide 36 — Retained model history for the demo
 
 Technical backup; outside timed talk
 Evidence snapshot: October 24, 2026.

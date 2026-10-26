@@ -1,12 +1,10 @@
 {
   "explicitTotalSlideCount": 36,
   "tableOwners": [
-    3,
-    5,
     9,
     11,
-    17,
     20,
+    21,
     25,
     26,
     28,
@@ -17,7 +15,7 @@
     34
   ],
   "chartOwners": [
-    8
+    18
   ],
   "fontPolicy": {
     "basis": "design",

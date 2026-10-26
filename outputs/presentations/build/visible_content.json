@@ -1,243 +1,242 @@
 [
   {
     "i": 1,
-    "title": "Can Language Models Understand What an Update Actually Changes?",
+    "title": "SafeRev: Evidence-Guided Information Updates",
     "bullets": [
-      "Demo 2: progress beyond the controlled prototype",
+      "Demo 2: source history, guarded revision and outcome evaluation",
       "SC_CC_1 \u00b7 Sai Ujwal \u00b7 Aravind Adari",
       "October 27, 2026"
     ],
-    "visual": "- Clean title treatment; a small source-document-to-revised-claim motif. Avoid an unexplained emergency-response photograph."
+    "visual": "- White cover with a clear title and one meaningful subtitle; no dark background."
   },
   {
     "i": 2,
-    "title": "What should an update change?",
+    "title": "Four decisions for an incoming update",
     "bullets": [
-      "Change only the facts supported by the new message.",
-      "Keep unrelated information unchanged.",
-      "Wait when the available evidence does not support a decision."
+      "ADD a new, explicitly supported fact.",
+      "REVISE an existing fact; PRESERVE unrelated facts.",
+      "DEFER a decision when essential context is missing."
     ],
-    "visual": "- One update beside three claim cards: change, preserve, unresolved. Label this conceptual illustration as authored."
+    "visual": "- One illustrative message above four decision rows, with concrete outputs. Explain the update concept here once."
   },
   {
     "i": 3,
-    "title": "What Demo 1 demonstrated",
+    "title": "Demo 1: a guarded revision transaction",
     "bullets": [
-      "Four example zones; only Zone A changed.",
-      "The application checked the proposal before saving it.",
-      "Live weather-alert collection was demonstrated separately."
+      "A typed proposal identified the action, target and evidence.",
+      "Application checks ran before any state change.",
+      "Successful edits saved the before-and-after record in SQLite."
     ],
-    "visual": "- Compact before/after strip for Zones A\u2013D, beside a small \u201cDemo 1 baseline\u201d label. Do not repeat this example elsewhere in the main talk."
+    "visual": "- Four-stage transaction with the concrete information produced at each stage; no repeated road or zone before/after example."
   },
   {
     "i": 4,
-    "title": "How the current application works",
+    "title": "Features developed since Demo 1",
     "bullets": [
-      "Collect \u2192 connect \u2192 compare \u2192 review \u2192 update or wait.",
-      "Save source records and processing history.",
-      "Inspect each stage in the local application."
+      "Four-source workspace with source-specific parsing.",
+      "Message-history graphs and scoped comparison tools.",
+      "Persistent review pipeline, recovery and outcome scorecards."
     ],
-    "visual": "- Architecture figure with five boxes and a persistent-evidence rail. Solid lines: demonstrated source/software path; amber: supplied/simulated demonstrations; dashed lines: incomplete real-model route. Include a small legend."
+    "visual": "- A flat feature overview: source workspace, history inspection, scoped data model, durable pipeline, evaluation. Each has one concrete user benefit."
   },
   {
     "i": 5,
-    "title": "Four sources, different update rules",
+    "title": "One workspace for four source formats",
     "bullets": [
-      "Weather and emergency alerts: declared links and cancellations.",
-      "Transit alerts: affected routes, stops and time periods.",
-      "Road-work alerts: event, location, direction and update time."
+      "NWS: weather alerts and declared message references.",
+      "FEMA IPAWS: archived emergency alerts.",
+      "GTFS-Realtime and WZDx: transit notices and road work."
     ],
-    "visual": "- Four source icons feeding three policy lanes: CAP (two families), transit and road work. Put the differing identity/scope fields inside each lane."
+    "visual": "- Four clean source blocks, without decorative boxes or a footnote. Put archive context inside the IPAWS description."
   },
   {
     "i": 6,
-    "title": "Keeping source evidence traceable",
+    "title": "Traceable evidence behind each result",
     "bullets": [
-      "Keep original files and their digital fingerprints.",
-      "Record collection limits, failures and processing steps.",
-      "Track which examples are available for development or evaluation."
+      "Retain the original source file and a digital fingerprint.",
+      "Link normalized records and analysis results to that source.",
+      "Keep collection receipts, failures and version history."
     ],
-    "visual": "- Evidence chain: request \u2192 raw bytes \u2192 checksum/receipt \u2192 normalized version \u2192 registry group. Show the failed attempt as a retained record beside the successful path."
+    "visual": "- A full-width evidence chain with five labeled artifacts; one practical benefit below, with no repeated global application workflow."
   },
   {
     "i": 7,
-    "title": "Connecting messages to their earlier versions",
+    "title": "Message history: connect related versions",
     "bullets": [
-      "Represent each message version as a point in a graph.",
-      "Link versions only when source rules support the relationship.",
-      "Show missing history, conflicting links and unusual paths."
+      "Build candidate links from declared references or source rules.",
+      "Detect missing parents, conflicts, branches and cycles.",
+      "Inspect message history before preparing a comparison."
     ],
-    "visual": "- Small authored graph: one resolved edge, one missing predecessor, one branch. Clearly label the graph \u201cillustrative structure,\u201d not a reconstructed real chain."
+    "visual": "- One large editable graph with a linked pair, branch and missing predecessor. Label it simply as a message-linking example."
   },
   {
     "i": 8,
-    "title": "What the saved alert history revealed",
+    "title": "Recovering missing alert history",
     "bullets": [
-      "113 saved alerts; 15 possible links between versions.",
-      "Seven pairs still had missing earlier history.",
-      "No three-message path was resolved in that saved collection."
+      "An update can name an earlier message that was not collected.",
+      "We audited 113 saved alerts and their declared references.",
+      "Missing history is now visible before comparison."
     ],
-    "visual": "- Three metric cards plus a missing-parent fragment. Use a visible \u201chistorical saved CAP corpus\u201d caption; no success percentage."
+    "visual": "- Problem \u2192 audit \u2192 result. Use 113 records,15 candidate links and7 context gaps with words explaining each count; remove the unhelpful NWS/IPAWS bar chart."
   },
   {
     "i": 9,
-    "title": "Recording where and when a fact applies",
+    "title": "A richer claim model for place, time and evidence",
     "bullets": [
-      "Describe the fact and what it concerns.",
-      "Record its location, affected group and valid times.",
-      "A cancelled alert does not prove the incident ended."
+      "Store event identity separately from the reported fact.",
+      "Retain location, direction and active time periods.",
+      "Attach the source version and citations to each claim."
     ],
-    "visual": "- One annotated claim card with identity, value, location/direction, time and evidence fields. Use a supplied authored example; reserve the actual real values for Slide 11."
+    "visual": "- Before/now data-model comparison with a compact field map and the practical result: different places and time windows stay distinct."
   },
   {
     "i": 10,
-    "title": "Selecting data without exposing reserved examples",
+    "title": "Selecting a record without exposing the evaluation set",
     "bullets": [
-      "A saved feed can contain reserved evaluation examples.",
-      "Select only the permitted record and necessary context.",
-      "Check the selection and its history before use."
+      "A saved feed can contain both development and reserved records.",
+      "Deliver only the permitted feature and required context.",
+      "Bind that view to its original capture and current permissions."
     ],
-    "visual": "- Full feed envelope with one permitted feature selected; sibling records remain outside the delivered view. This represents dataset exposure protection, not redaction of private personal information."
+    "visual": "- One source envelope, one selected development feature and reserved siblings left outside the delivered view."
   },
   {
     "i": 11,
-    "title": "A real road-work update",
+    "title": "Real-data milestone: an Iowa road-work comparison",
     "bullets": [
-      "Scheduled start and end dates moved earlier.",
-      "The vehicle-impact field kept the same value.",
-      "Event status was missing, so no value was inferred."
+      "Compared the same IA-92 eastbound feature across two versions.",
+      "Two estimated schedule fields changed; vehicle impact stayed unchanged.",
+      "Missing event status remained unresolved."
     ],
-    "visual": "- Before/after four-row table using the exact saved values. Teal: unchanged impact; amber: unknown status; neutral highlight: the two differing dates. Keep UTC and \u201cestimated\u201d visible."
+    "visual": "- A clean two-version comparison with exact saved UTC dates. Keep source identity, estimated dates, vehicle impact and absent status visible."
   },
   {
     "i": 12,
-    "title": "When the application compares, and when it waits",
+    "title": "New inspection tools: compare, explain and export",
     "bullets": [
-      "Compare the same event, location and affected entities.",
-      "Leave missing or ambiguous information unresolved.",
-      "A detected difference does not authorize an edit."
+      "Inspect a comparison row and its reason.",
+      "Open source citations and context diagnostics.",
+      "Export the result for review and reproduction."
     ],
-    "visual": "- Three-way decision junction: compared change candidate / same compared content / unresolved. All remain upstream of execution."
+    "visual": "- Large genuine comparison screenshot with three short callouts: row-level reasons, context/citations, export. No repeated decision-flow diagram."
   },
   {
     "i": 13,
-    "title": "A model proposal followed by a separate review",
+    "title": "Proposal and separate verification",
     "bullets": [
-      "First pass: propose changes using source evidence.",
-      "Second pass: check the proposal against that evidence.",
-      "Save both responses and any disagreements."
+      "The proposer receives source evidence and suggests operations.",
+      "A separate pass checks those operations against the evidence.",
+      "Both raw responses and disagreements are retained."
     ],
-    "visual": "- Annotation and verification boxes with separate input arrows. Both raw outputs enter an evidence store; neither has a direct arrow granting execution authority."
+    "visual": "- Two distinct input/output lanes for proposal and verification, feeding retained records and a host-controlled application gate."
   },
   {
     "i": 14,
-    "title": "Checks before changing stored information",
+    "title": "Application safeguards beyond model approval",
     "bullets": [
-      "Require permission and a match with the expected old values.",
-      "Reject changes that fail evidence or consistency checks.",
-      "Save revised information and its history together."
+      "Check permission, evidence bindings and expected old values.",
+      "Apply permitted operations and their history atomically.",
+      "Reject an operation that cannot produce a valid change."
     ],
-    "visual": "- Permit + proposal + review + expected-state checks entering one gate; pass to an atomic state/history transaction or reject with unchanged state."
+    "visual": "- Three host checks, followed by a compact O1 evidence strip: unchanged content \u2192 proposed REPLACE \u2192 verifier support \u2192 host rejection."
   },
   {
     "i": 15,
-    "title": "Restarting work without losing or repeating it",
+    "title": "Persistent jobs and restart-safe history",
     "bullets": [
-      "Resume from saved, completed stages.",
-      "Keep failed or interrupted responses for inspection.",
-      "Avoid repeated calls and duplicate changes."
+      "Save stage artifacts, raw attempts and job transitions.",
+      "Reuse a completed stage after an interruption.",
+      "Prevent duplicate model calls and repeated application."
     ],
-    "visual": "- One job interrupted between two stages, then resumed from its stored artifact. Show the attempt count staying unchanged for the completed stage."
+    "visual": "- A horizontal stage timeline interrupted once, then resumed from its stored artifact; a preserved attempt count makes the benefit concrete."
   },
   {
     "i": 16,
-    "title": "What happened in the model experiments",
+    "title": "Runtime bottlenecks and our response",
     "bullets": [
-      "Test examples: two cases completed; an incorrect change was rejected.",
-      "Real input: the model timed out before returning an answer.",
-      "Cloud attempt: authentication failed; no model answer was obtained."
+      "Local operational test: two authored cases completed.",
+      "Real-input attempt: context fit, but the call timed out.",
+      "Cloud attempt: HTTP401 required connection and accounting follow-up."
     ],
-    "visual": "- Three outcome cards labeled \u201cactual model calls on test examples,\u201d \u201cactual real-input timeout,\u201d and \u201cactual authentication failure.\u201d"
+    "visual": "- Experiment \u2192 observed bottleneck \u2192 next response. Use a small context-fit arithmetic diagram and a concrete compute/connection action, not three unexplained experiment IDs."
   },
   {
     "i": 17,
-    "title": "Five ways to handle an update",
+    "title": "Five methods prepared for comparison",
     "bullets": [
-      "Keep everything; compare selected source fields.",
-      "Ask directly; request a structured proposal.",
-      "Replace everything in an isolated offline comparison."
+      "Preserve all and metadata-only baselines.",
+      "Direct prompting and structured proposals.",
+      "Aggressive replace-all as an isolated offline stress comparison."
     ],
-    "visual": "- Five compact strategy cards across conservative \u2192 model-based \u2192 aggressive, with an \u201coffline only\u201d badge on replace-all."
+    "visual": "- Five flat strategy lanes with one short behavior each; group the two baselines, two model methods and offline stress method without card clutter."
   },
   {
     "i": 18,
-    "title": "Measuring useful changes and unwanted edits",
+    "title": "Scorecard: missed changes and collateral edits",
     "bullets": [
-      "Did the required changes happen?",
-      "Did unrelated facts stay unchanged?",
-      "Were failures and rejected changes counted?"
+      "Count required changes that actually occurred.",
+      "Check whether unrelated claims were preserved.",
+      "Keep rejected, failed and unrun cases in the accounting."
     ],
-    "visual": "- Three metric groups: required change achieved; unaffected content retained; outcome status/coverage. Keep example numbers for the live demonstration rather than duplicating them here."
+    "visual": "- One editable grouped bar chart with explicit count denominators: required changes(out of1) and unrelated claims preserved(out of5), comparing the three supplied profiles."
   },
   {
     "i": 19,
-    "title": "Demonstration: comparison, scoring and failure history",
+    "title": "Demonstration: inspect a result end to end",
     "bullets": [
-      "Compare two saved road-work observations.",
-      "Inspect supplied test outcomes in the scorecard.",
-      "Review an actual model timeout and its history."
+      "Saved real road-work comparison.",
+      "Supplied-outcome scorecard.",
+      "Retained real-input timeout history."
     ],
-    "visual": "- Three prepared screenshots/tabs with evidence-type labels. Capture them later from the exact allowed views; no new screenshot or video is claimed in this draft."
+    "visual": "- A readable genuine scorecard screenshot and a small timed route. Retained failure-history screenshot can support the final demo step or backup."
   },
   {
     "i": 20,
-    "title": "Three defects and how we fixed them",
+    "title": "Major bugs fixed and why they mattered",
     "bullets": [
-      "Simultaneous updates: detect changes made after screening.",
-      "Compressed responses: limit expansion while reading.",
-      "Incomplete responses: reject unfinished compressed content."
+      "Source identity: prevent a reference matching the wrong provider.",
+      "Registry races: reject a write when screened data changed.",
+      "Network decoding: bound expansion and reject incomplete responses."
     ],
-    "visual": "- Three-row problem/fix/protection graphic; one small decompression illustration. Cite the retained reproducer, not a fabricated live incident."
+    "visual": "- Four concise issue/fix/benefit rows. Emphasize practical protection and keep implementation terms such as compare-and-swap in notes."
   },
   {
     "i": 21,
-    "title": "How we build and check the software",
+    "title": "What the tests protect in practice",
     "bullets": [
-      "Validate data, test failures and check the interface.",
-      "Latest saved checks: 1,264 tests passed; one Linux-only test skipped.",
-      "Save versioned code, reports and failure evidence."
+      "A bad operation cannot leave a partial catalog update.",
+      "Restarting cannot repeat a completed call or edit.",
+      "Changed inputs and failed outcomes cannot disappear from review."
     ],
-    "visual": "- Review loop: requirement \u2192 bounded change \u2192 regression/UI checks \u2192 saved evidence \u2192 checkpoint. Avoid a decorative wall of tool logos."
+    "visual": "- Four failure scenarios paired with the practical protection each test checks. Keep the historical suite count secondary."
   },
   {
     "i": 22,
-    "title": "What works and what still needs proof",
+    "title": "Current delivery and next integration milestones",
     "bullets": [
-      "Working: source inspection, limited real-data comparison and test scoring.",
-      "Unfinished: real-model integration, final evaluation and repeatable server runs.",
-      "Available but unused: ISU Linux and Nova GPU access."
+      "Delivered: source inspection, guarded test workflows and scoring.",
+      "Integration focus: connect both model stages to the real-data route.",
+      "Compute next: qualify the secured ISU Linux and Nova GPU access."
     ],
-    "visual": "- Readiness board with three rows: usable software / incomplete real-model evidence / available but unqualified compute. Use labels, not a project-completion pie chart."
+    "visual": "- A delivery ladder: Demonstrable today \u2192 Next integrated run \u2192 Compute qualification. Use precise milestones rather than Needs proof or Available, unused."
   },
   {
     "i": 23,
-    "title": "Next steps and proposed timeline",
+    "title": "Next steps: proposed biweekly plan",
     "bullets": [
-      "Oct 28\u2013Nov 10: test server and model readiness.",
-      "Nov 11\u201324: connect the workflow; finalize evaluation setup.",
-      "Nov 25\u2013Dec 8: compare methods; address missing data.",
-      "Dec 9\u201322: reproduce results; assess release readiness."
+      "Oct28\u2013Nov10: qualify the server and model workload.",
+      "Nov11\u201324: connect the workflow and freeze evaluation.",
+      "Nov25\u2013Dec8: run comparisons and address data gaps.",
+      "Dec9\u201322: reproduce results and review release readiness."
     ],
-    "visual": "- Four milestones with a short exit-evidence label: target proof \u2192 real stage history/freeze \u2192 fixed results/coverage \u2192 reproduction/closure review. Add a small \u201cproposed; dependent on prior gate\u201d caption."
+    "visual": "- A four-step roadmap with dates, one action and one tangible exit artifact per window. Put detailed scheduling qualifications in notes."
   },
   {
     "i": 24,
     "title": "Thank You / Questions",
     "bullets": [
-      "Thank you.",
-      "Questions and feedback.",
-      "SC_CC_1 \u00b7 Sai Ujwal \u00b7 Aravind Adari"
+      "SC_CC_1 \u00b7 Sai Ujwal \u00b7 Aravind Adari",
+      "Questions and feedback"
     ],
-    "visual": "- Clean closing slide; optional small project mark. No new evidence or dense references.\n\n---\n\n# Backup slides \u2014 after Thank You / Questions\n\nUse these only when a question requires additional detail. Technical terms below are defined in the audience language guide. The tables below are content references for later visual design, not instructions to put a dense table on every backup slide."
+    "visual": "- White closing slide, navy title and teal team names; no new claims or dense text.\n\n---\n\n# Backup slides \u2014 after Thank You / Questions\n\nUse these only when a question requires additional detail. Technical terms below are defined in the audience language guide. The tables below are content references for later visual design, not instructions to put a dense table on every backup slide."
   }
 ]

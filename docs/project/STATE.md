@@ -6,6 +6,43 @@ Existing checkout/main: `/Users/aravindadari/Documents/Codex/2026-09-20/i-a`.
 Verified checkout HEAD at October 16 startup: `b8d967588a24315092cc685a40201286a0d8f2e0`.
 The worklog is the single live tracker; this file is the compact recovery summary.
 
+## October 25 Demo 2 annotation revision — delivered
+
+Addressed all11 comments on the delivered PPTX. Replaced the canonical final exports
+under outputs/presentations/final and updated the source Markdown. Every one of36
+slides now uses pure white. Main talk explicitly shows features since Demo1, distinct
+source/evidence/graph/data-model workflows, ADD, a detailed real Iowa schedule
+comparison, runtime bottlenecks and responses, four major bug fixes, and practical
+regression protections. Constructive milestone labels retain actual integration and
+runtime limits in English notes; no research completion or GPU result is implied.
+All26feature/14bug-or-instrumentation/8risk IDs remain in technical backups/notes.
+See outputs/presentations/REVIEW_CHANGES.md for the11comment trace.
+
+24main/12backup;25:00preparation/20:00required; Sai01–12 then Aravind13–24.
+New optional cut is08/10/15/17;20major bugs and21practical tests remain CORE.
+Each speaker retains12:30/10:00; demonstration2:40. The previous native file and
+receipt are preserved in revisions/v1; original PDF/renders remain in Git history.
+Current PPTX SHA539feefaf06fcebb0fd234b293bb0fb969333f7bfee79653b91ca27380bd627f.
+Native object deck:14tables,one chart on18 with embedded workbook,3actual screenshots.
+All36renderings visually reviewed; final package/layout/font/import/chart checks pass
+with0findings/0warnings. PDF36searchable/bookmarked pages,English notes attached;
+pages20/21 independently rasterized/reviewed. All36slide/36note parts pass English
+inventory checks. Native PowerPoint app opening was not performed. Product tests were
+not rerun for presentation edits; historical suite counts remain dated evidence.
+
+Same Codex Slides project ba657680-7e19-4dfe-a3de-b3a037ea7273 synchronized with revised
+outline,36images/notes and white brand rules. Canonical status ready/deck,36/36;
+cached finalization run run-4d32c3c1-b5cf-463b-af00-6dd8e7e50eb0 reused supplied images.
+Actual revised bug slide checked in Browser Play mode; proof screenshot retained at
+outputs/presentations/assets/codex_slides_revision_preview.jpg. Updated native exports,
+notes and review mapping attached as Design Files. Unsupported automatic model route
+remains a known plugin limitation; no plugin source/auth changes were made.
+Research evidence remains Oct24. No fresh source/model call, reserved capture access,
+research-store mutation, target-server operation or automation/deadline change.
+Registry checkpoint snapshot reproduced unchanged189450082bytes/existing archive.
+Next: team review/rehearse the revised cut route and confirm course submission policy;
+research integration and workload qualification remain separate authorized work.
+
 ## October 25 Demo 2 English slide production — delivered
 
 User authorized final visual slides and explicitly confirmed all slide content,
