@@ -4,8 +4,9 @@ const {P,C,content,base,text,label,rule,node,link,rect,table,image,applyPresenta
 const rows=(s,items,x,y,w,step=92)=>items.forEach((r,i)=>{text(s,r[0],x,y+i*step,270,42,27,C.teal,true);text(s,r[1],x+310,y+i*step,w-310,68,27);if(i<items.length-1)rule(s,x,y+i*step+step-15,w);});
 // Cover: clear application title, meaningful scope, white throughout.
 {
-const s=base(1,'SafeRev');
-text(s,'Evidence-Guided\nInformation Updates',64,195,1152,166,68,C.ink,true);
+const s=base(1,'');
+text(s,'SafeRev',64,72,1152,44,28,C.teal,true);
+text(s,'Can LLMs Understand\nWhat an Update Changes?',64,195,1152,166,64,C.ink,true);
 text(s,'Demo 2 · Source history, guarded revision and outcome evaluation',64,407,1115,82,31,C.muted);
 rule(s,64,532,1152);
 text(s,'SC_CC_1',64,561,260,42,28,C.teal,true);

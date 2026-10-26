@@ -7543,3 +7543,25 @@ research-store execution or ISU/Nova run. Registry snapshot reproduced unchanged
 and existing32647777byte archive. Remote fetch succeeded. Unrelated readiness assessment
 and artifacts preserved. Next immediate step: team review and rehearsal of revised
 route, then instructor submission-policy confirmation; research work remains separate.
+
+
+### October 26, 2026 — Demo 2 cover title clarified
+
+User PDF annotation requested a clear title about LLM update understanding. Changed
+main_slides.mjs cover headline to “Can LLMs Understand What an Update Changes?” with
+SafeRev as a smaller teal application label. Updated source outline, parsed content,
+cover PNG/layout, native model/PPTX, PDF/bookmark and delivery receipts/manifest.
+Previous validated native deck/receipt retained in outputs/presentations/revisions/v2.
+36pages, route timings, speaker order and content on2–36 retained; native text equality
+on2–36 checked against v2. Native PPTX SHA
+6aa11f4da03c2ffd8a3dfc5f61afea4f69b82b2c44b6aa331c288624350a7750.
+
+Cover visually checked in native rendering, independently rasterized PDF page1 and
+Browser Play; screenshot assets/codex_slides_cover_title_preview.jpg. Package/layout/
+font/import/chart/workbook gates pass0findings/0warnings; delivery checks pass36pages,
+36notes,white backgrounds,English inventory,coverage IDs and balanced timing. Same
+Slides project cover/title and Design Files updated; no automatic generation needed.
+No product tests rerun for the title edit. Registry snapshot reproduced unchanged
+189450082raw bytes and existing archive; remote fetch succeeded. No research/model/
+source/reserved-data or ISU/Nova operation. Existing unrelated readiness files remain
+untouched. Next immediate step: team review/rehearse and confirm submission policy.

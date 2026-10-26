@@ -6,6 +6,19 @@ Existing checkout/main: `/Users/aravindadari/Documents/Codex/2026-09-20/i-a`.
 Verified checkout HEAD at October 16 startup: `b8d967588a24315092cc685a40201286a0d8f2e0`.
 The worklog is the single live tracker; this file is the compact recovery summary.
 
+## October 26 Demo 2 cover-title clarification — delivered
+
+Updated the cover to “Can LLMs Understand What an Update Changes?” following the
+PDF annotation; SafeRev is a small application label. Source Markdown, native PPTX,
+PDF/bookmark, Slides cover and uploaded deliverables updated.36pages and timing kept;
+native text on2–36 matches the previous validated deck. Previous native bytes/receipt
+retained in outputs/presentations/revisions/v2. Current native PPTX SHA
+6aa11f4da03c2ffd8a3dfc5f61afea4f69b82b2c44b6aa331c288624350a7750.
+Cover rendered and visually checked in native render, exported PDF and Browser Play;
+package/layout/font/import/chart/workbook checks pass0findings/0warnings, delivery
+checks pass. No product test rerun or research operation. Same Slides project remains
+ready36/36. Next: team review/rehearsal and course submission-policy confirmation.
+
 ## October 25 Demo 2 annotation revision — delivered
 
 Addressed all11 comments on the delivered PPTX. Replaced the canonical final exports

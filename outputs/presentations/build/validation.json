@@ -1,7 +1,7 @@
 {
   "schemaVersion": "presentation-finalization.v1",
-  "finalSha256": "539feefaf06fcebb0fd234b293bb0fb969333f7bfee79653b91ca27380bd627f",
-  "byteCount": 362643,
+  "finalSha256": "6aa11f4da03c2ffd8a3dfc5f61afea4f69b82b2c44b6aa331c288624350a7750",
+  "byteCount": 362772,
   "packageIntegrity": {
     "chart_count": 1,
     "claim_boundary": "Structural package checks only; no slide text, notes, formulas, chart values, or native PowerPoint execution were inspected.",
@@ -75,7 +75,7 @@
     "performed": true,
     "passed": true,
     "slideCount": 36,
-    "sha256": "539feefaf06fcebb0fd234b293bb0fb969333f7bfee79653b91ca27380bd627f",
+    "sha256": "6aa11f4da03c2ffd8a3dfc5f61afea4f69b82b2c44b6aa331c288624350a7750",
     "runtimeNodeModules": "/Users/aravindadari/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules",
     "nodeExecutable": "/Users/aravindadari/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node"
   },
@@ -180,7 +180,7 @@
     "native_chart_count": 1,
     "native_powerpoint_verified": false,
     "passed": true,
-    "presentation_sha256": "539feefaf06fcebb0fd234b293bb0fb969333f7bfee79653b91ca27380bd627f",
+    "presentation_sha256": "6aa11f4da03c2ffd8a3dfc5f61afea4f69b82b2c44b6aa331c288624350a7750",
     "schema_version": "presentation-native-chart-titles.v1",
     "slide_count": 36,
     "source_text_emitted": false,
@@ -241,7 +241,7 @@
       "failed_slides": [],
       "formal_human_reviewed": false,
       "native_application_open_verified": false,
-      "package_sha256": "539feefaf06fcebb0fd234b293bb0fb969333f7bfee79653b91ca27380bd627f",
+      "package_sha256": "6aa11f4da03c2ffd8a3dfc5f61afea4f69b82b2c44b6aa331c288624350a7750",
       "passed": true,
       "results": [
         {
@@ -295,10 +295,10 @@
       18
     ],
     "experimental": true,
-    "input_sha256": "d46e7ed6be34f58dcbe9f3dcf70489c626bc58f86afcbc6d6027b93e08fcb79e",
+    "input_sha256": "bb81c789f1086813e02ecb19917fa60e6630c032c5b3a292f886ba342891cc7d",
     "new_formulas_describe_snapshot_only": true,
-    "output_bytes": 362643,
-    "output_sha256": "539feefaf06fcebb0fd234b293bb0fb969333f7bfee79653b91ca27380bd627f",
+    "output_bytes": 362772,
+    "output_sha256": "6aa11f4da03c2ffd8a3dfc5f61afea4f69b82b2c44b6aa331c288624350a7750",
     "portable_chart_validation_passed": true,
     "portable_validated_owner_slides": [
       18

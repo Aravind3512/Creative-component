@@ -39,6 +39,7 @@ with zipfile.ZipFile(pptx) as z:
     assert all('Evidence snapshot' in t for t in notes)
     assert all(not cjk.search(t) for t in slides+notes)
     assert 'Thank You' in slides[23] and 'Questions and feedback' in slides[23]
+    assert 'Can LLMs Understand' in slides[0] and 'What an Update Changes?' in slides[0]
     assert 'ADD' in slides[1] and 'Major bugs fixed' in slides[19]
     assert 'What the tests protect' in slides[20]
     assert not any('Needs proof' in t or 'Available, unused' in t for t in slides)
@@ -65,7 +66,7 @@ assert '## User language preference' in skill_text
 assert 'reference labels and descriptions' in skill_text
 assert 'Default to English' in skill_text
 manifest={
-    'date':'2026-10-25','revision':'User annotation review: 11 comments addressed',
+    'date':'2026-10-26','revision':'Cover title clarified for PDF annotation',
     'research_evidence_through':'2026-10-24',
     'slide_count':36,'main_slides':24,'technical_backups':12,
     'preparation_seconds':1500,'required_route_seconds':1200,

@@ -1,7 +1,7 @@
 [
   {
     "i": 1,
-    "title": "SafeRev: Evidence-Guided Information Updates",
+    "title": "Can LLMs Understand What an Update Changes?",
     "bullets": [
       "Demo 2: source history, guarded revision and outcome evaluation",
       "SC_CC_1 \u00b7 Sai Ujwal \u00b7 Aravind Adari",

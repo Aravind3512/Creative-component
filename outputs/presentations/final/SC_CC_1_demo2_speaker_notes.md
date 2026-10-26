@@ -1,4 +1,4 @@
-# Slide 01 — SafeRev: Evidence-Guided Information Updates
+# Slide 01 — Can LLMs Understand What an Update Changes?
 
 Sai Ujwal
 0:30 — CORE

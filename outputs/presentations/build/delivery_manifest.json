@@ -1,6 +1,6 @@
 {
-  "date": "2026-10-25",
-  "revision": "User annotation review: 11 comments addressed",
+  "date": "2026-10-26",
+  "revision": "Cover title clarified for PDF annotation",
   "research_evidence_through": "2026-10-24",
   "slide_count": 36,
   "main_slides": 24,
@@ -69,23 +69,28 @@
   "files": [
     {
       "path": "SC_CC_1_demo2_outline.md",
-      "bytes": 77583,
-      "sha256": "e485ac286e98794c06fdb353bad8c38eb4aa3f9149a660a4c058c5a1ecd64ea2"
+      "bytes": 77582,
+      "sha256": "786238e88c15dca5dd29e156d14b0cd58a186c8c87461d79923d9722dee878f0"
     },
     {
       "path": "final/SC_CC_1_demo2_slides.pdf",
-      "bytes": 5234879,
-      "sha256": "a52ad86e8e8589b58cd45526de6495d565d3ea2d61523d4730c26f5780587d05"
+      "bytes": 5243788,
+      "sha256": "eb02b6c509d68f09a15e2d38acb670024f082470f992d3e25d2ee588dfd1b000"
     },
     {
       "path": "final/SC_CC_1_demo2_slides.pptx",
-      "bytes": 362643,
-      "sha256": "539feefaf06fcebb0fd234b293bb0fb969333f7bfee79653b91ca27380bd627f"
+      "bytes": 362772,
+      "sha256": "6aa11f4da03c2ffd8a3dfc5f61afea4f69b82b2c44b6aa331c288624350a7750"
     },
     {
       "path": "final/SC_CC_1_demo2_speaker_notes.md",
-      "bytes": 59135,
-      "sha256": "83bb36b7652f147e9ed1a849c7d116f057074c20dde35eeac6a942d5298dded8"
+      "bytes": 59134,
+      "sha256": "b8803b156dcc53f019f7906b637853c036e34b28f4384a892c1bc31bfd35bfb1"
+    },
+    {
+      "path": "assets/codex_slides_cover_title_preview.jpg",
+      "bytes": 22029,
+      "sha256": "3e89356db36554ac890804e1fd694e6984ef81ee9f99898672e1f20b627f6163"
     },
     {
       "path": "assets/codex_slides_english_preview.jpg",
@@ -114,8 +119,8 @@
     },
     {
       "path": "build/renders/slide-01.png",
-      "bytes": 110465,
-      "sha256": "6f46ec76d277c1487817ab2fe8e55fb990aa5e8585c35972664d183e6bd93984"
+      "bytes": 118760,
+      "sha256": "76ab6710d0e0b80706c65859b284b0a1372fdeef711052939d0f31b22af0c6aa"
     },
     {
       "path": "build/renders/slide-02.png",

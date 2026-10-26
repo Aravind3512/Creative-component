@@ -15,3 +15,9 @@
 Timing:24main/12backup;25:00preparation and20:00required. Omit08,10,15,17. One handoff after12;12:30/10:00per speaker. Major bugs(Slide20) and practical tests(Slide21) remain core.
 
 Evidence: research claims retain the October24snapshot; no new source collection, research model attempt or target-server execution. Original deck is retained under revisions/v1 and in Git checkpoint d683d4de5affa9ba0e94891044b45be8b2b5fb91.
+
+## Cover-title follow-up — October 26, 2026
+
+Replaced the cover headline with “Can LLMs Understand What an Update Changes?”
+and reduced SafeRev to a small application label. Source outline, PDF, native PPTX
+and Slides cover updated. The36page structure, content and timing are retained.
