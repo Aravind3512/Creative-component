@@ -1,3 +1,7 @@
+## October 26 Demo 2 no-backup submission outline
+
+Replaced outputs/presentations/SC_CC_1_demo2_outline.md with a focused 18-slide submission route. Exactly20:00 total: Sai slides1–9/10:00; Aravind slides10–18/10:00; one handoff; one2:40 demo; no backup or optional slides. The document includes the requested editing prompt, minimal nonrepeating audience bullets, speaker cues, visual directions and evidence links. It emphasizes post-Demo1 work: four source families, retained provenance, cautious message history, scoped claim representation, selected-view admission, bounded real WZDx comparison, proposal/verification and host safeguards, durable failure recovery, O1/Q2/C2 evidence, authored scoped scorecard, major fixes, practices, risks and next gates. It distinguishes authored outcomes from real source comparison and operational checks from semantic accuracy. Timing sums were checked for each presenter and the full route. Existing presentation exports precede this revision; no PDF/PPTX generation, product tests, inference or collection was done. Next: rehearse, regenerate only after content approval, and confirm course/GitLab submission expectations.
+
 # Current state and next-session handoff
 
 Project: **Can Language Models Understand What an Update Actually Changes?**
