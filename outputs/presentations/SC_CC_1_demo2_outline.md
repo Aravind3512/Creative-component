@@ -4,13 +4,15 @@
 
 **Presentation date:** Tuesday, October 27, 2026
 
-**Content verified through:** October 24, 2026; refresh evidence before presenting
+**Research evidence through:** October 24, 2026; repository checked at `ae29fc073b9f3b3dffb9755467f9ecc6e548dcf2`.
+
+**Editorial revision:** October 26, 2026. This Markdown is the revised authoring base; existing PDF/PPTX exports precede this revision and must be regenerated after content review.
 
 **Language, structure and visual review:** revised October 25, 2026 in response to the annotated deck; research results retain the stated evidence snapshot
 
 **Presenters:** Sai Ujwal, followed by Aravind Adari
 
-**Format:** Reviewed Markdown content base; English visual deck and exports created October 25, 2026
+**Format:** Markdown slide draft with minimal visible bullets, spoken explanations, visual briefs and technical backups.
 
 **Preparation baseline:** 25:00, including a 2:40 demonstration
 
@@ -65,7 +67,7 @@
 
 | Slide | Topic | Speaker | Duration | 20-minute route | 25-minute baseline |
 | --- | --- | --- | --- | --- | --- |
-| 01 | SafeRev: Evidence-Guided Information Updates | Sai Ujwal | 0:30 | 00:00–00:30 | 00:00–00:30 |
+| 01 | Can LLMs Understand What an Update Changes? | Sai Ujwal | 0:30 | 00:00–00:30 | 00:00–00:30 |
 | 02 | Four decisions for an incoming update | Sai Ujwal | 0:45 | 00:30–01:15 | 00:30–01:15 |
 | 03 | Demo 1: a guarded revision transaction | Sai Ujwal | 0:45 | 01:15–02:00 | 01:15–02:00 |
 | 04 | Features developed since Demo 1 | Sai Ujwal | 1:15 | 02:00–03:15 | 02:00–03:15 |
@@ -83,7 +85,7 @@
 | 16 | Runtime bottlenecks and our response | Aravind Adari | 1:00 | 11:40–12:40 | 15:25–16:25 |
 | 17 | Five methods prepared for comparison | Aravind Adari | 1:15 | Extension — omit | 16:25–17:40 |
 | 18 | Scorecard: missed changes and collateral edits | Aravind Adari | 0:45 | 12:40–13:25 | 17:40–18:25 |
-| 19 | Demonstration: inspect a result end to end | Aravind Adari | 2:40 | 13:25–16:05 | 18:25–21:05 |
+| 19 | Demonstration: inspect evidence, outcomes and failure | Aravind Adari | 2:40 | 13:25–16:05 | 18:25–21:05 |
 | 20 | Major bugs fixed and why they mattered | Aravind Adari | 1:15 | 16:05–17:20 | 21:05–22:20 |
 | 21 | What the tests protect in practice | Aravind Adari | 0:45 | 17:20–18:05 | 22:20–23:05 |
 | 22 | Current delivery and next integration milestones | Aravind Adari | 0:45 | 18:05–18:50 | 23:05–23:50 |
@@ -192,9 +194,9 @@
 
 ### On-slide bullets
 
-- Four-source workspace with source-specific parsing.
-- Message-history graphs and scoped comparison tools.
-- Persistent review pipeline, recovery and outcome scorecards.
+- Capture four source formats in one workspace.
+- Trace message history and compare scoped facts.
+- Inspect durable workflows and measure revision outcomes.
 
 ### Speaker cues
 
@@ -263,9 +265,9 @@
 
 ### On-slide bullets
 
-- Retain the original source file and a digital fingerprint.
-- Link normalized records and analysis results to that source.
-- Keep collection receipts, failures and version history.
+- Save the original source and its digital fingerprint.
+- Trace each result back to the exact input.
+- Retain failures alongside successful attempts.
 
 ### Speaker cues
 
@@ -299,9 +301,9 @@
 
 ### On-slide bullets
 
-- Build candidate links from declared references or source rules.
-- Detect missing parents, conflicts, branches and cycles.
-- Inspect message history before preparing a comparison.
+- Link versions using source identities and update rules.
+- Expose missing history, conflicting versions and cycles.
+- Prepare comparisons only when the relationship is supported.
 
 ### Speaker cues
 
@@ -369,9 +371,9 @@
 
 ### On-slide bullets
 
-- Store event identity separately from the reported fact.
-- Retain location, direction and active time periods.
-- Attach the source version and citations to each claim.
+- Represent what happened, where and when.
+- Keep affected entities and time periods distinct.
+- Attach evidence to each claim.
 
 ### Speaker cues
 
@@ -444,7 +446,7 @@
 
 ### Speaker cues
 
-- This is a real saved Iowa DOT road-work record. Estimated start moved from October19 to October14; estimated end moved from October22 to October16.
+- This is a real saved Iowa DOT road-work record. Estimated start moved from October 19 to October 14; estimated end moved from October 22 to October 16.
 - Show UTC and estimated labels beside the dates. These source schedule changes do not establish that work actually began or ended on those dates.
 - Six observations contained two distinct versions, producing one bounded development pair. Vehicle impact remained all-lanes-open; event status was not supplied. This did not grant global quota credit or permission to execute a real-domain edit.
 
@@ -474,9 +476,9 @@
 
 ### On-slide bullets
 
-- Inspect a comparison row and its reason.
-- Open source citations and context diagnostics.
-- Export the result for review and reproduction.
+- Inspect each comparison and its supporting evidence.
+- See unresolved context beside the result.
+- Export a readable report or technical JSON.
 
 ### Speaker cues
 
@@ -508,9 +510,9 @@
 
 ### On-slide bullets
 
-- The proposer receives source evidence and suggests operations.
-- A separate pass checks those operations against the evidence.
-- Both raw responses and disagreements are retained.
+- One model pass proposes evidence-based changes.
+- A separate pass checks the proposal.
+- Retain both responses, including disagreement.
 
 ### Speaker cues
 
@@ -542,9 +544,9 @@
 
 ### On-slide bullets
 
-- Check permission, evidence bindings and expected old values.
-- Apply permitted operations and their history atomically.
-- Reject an operation that cannot produce a valid change.
+- Check permission, source evidence and expected old values.
+- Save the permitted change and history together.
+- Reject unsupported or non-executable operations.
 
 ### Speaker cues
 
@@ -611,14 +613,14 @@
 
 ### On-slide bullets
 
-- Local operational test: two authored cases completed.
-- Real-input attempt: context fit, but the call timed out.
-- Cloud attempt: HTTP401 required connection and accounting follow-up.
+- Authored cases: both model stages completed.
+- Real input: context fit; inference timed out.
+- Cloud request: authentication failed; follow-up remains.
 
 ### Speaker cues
 
-- Explain what each experiment taught us. O1 exercised the two-stage software on authored cases. Q2 accepted the full input within context but returned zero bytes before the180second timeout. C2 failed authentication with HTTP401.
-- Q2 used6,085input tokens plus512reserved output within8,192context; this retained attempt did not fail because the declared packet exceeded that context. The runtime cause has not been proven.
+- Explain what each experiment taught us. O1 exercised the two-stage software on authored cases. Q2 accepted the full input within context but returned zero bytes before the 180second timeout. C2 failed authentication with HTTP 401.
+- Q2 used 6,085 input tokens plus512reserved output within 8,192 context; this retained attempt did not fail because the declared packet exceeded that context. The runtime cause has not been proven.
 - The response is staged qualification: the isolated ISU bundle/runbook is prepared, Linux/Nova access is secured, and target runtime/model qualification is the next step. C2 rejection/completion accounting remains unresolved. No server or GPU workload is claimed as already run.
 
 ### Technical detail for questions
@@ -654,7 +656,7 @@
 ### Speaker cues
 
 - These are five implemented comparison methods, not five demonstrated successful real-model strategies.
-- The controlled development harness exercised20family/method combinations, with8fixture updates applied. The study remains to be frozen and run.
+- The controlled development harness exercised20family/method combinations, with 8fixture updates applied. The study remains to be frozen and run.
 - The replace-all method is confined to the isolated offline comparison. It is not an automatic production action.
 
 ### Technical detail for questions
@@ -682,13 +684,13 @@
 
 ### On-slide bullets
 
-- Count required changes that actually occurred.
-- Check whether unrelated claims were preserved.
-- Keep rejected, failed and unrun cases in the accounting.
+- Measure required changes and unaffected claims separately.
+- Distinguish proposed edits from recorded outcomes.
+- Account for rejected, failed and unrun cases.
 
 ### Speaker cues
 
-- Show the supplied WZDx scorecard profiles. Expected outcomes achieve1/1required change and preserve5/5unaffected claims. Preserve everything achieves0/1and5/5. Changing an unaffected claim achieves1/1but preserves only4/5.
+- Show the supplied WZDx scorecard profiles. Expected outcomes achieve 1/1 required change and preserve5/5 unaffected claims. Preserve everything achieves 0/1and5/5. Changing an unaffected claim achieves 1/1but preserves only 4/5.
 - The point is practical: leaving everything untouched avoids collateral edits but misses the required revision; changing an unrelated fact is a different error.
 - These are supplied authored outcomes and structural measurements. They are not measured LLM semantic accuracy. Decision/state agreement and unmeasured outcomes are retained separately.
 
@@ -709,7 +711,7 @@
 
 ---
 
-## Slide 19: Demonstration: inspect a result end to end
+## Slide 19: Demonstration: inspect evidence, outcomes and failure
 
 **Presenter:** Aravind Adari
 
@@ -717,9 +719,9 @@
 
 ### On-slide bullets
 
-- Saved real road-work comparison.
-- Supplied-outcome scorecard.
-- Retained real-input timeout history.
+- Inspect a saved real road-work comparison.
+- Contrast supplied scorecard outcomes.
+- Review the retained model timeout.
 
 ### Speaker cues
 
@@ -753,15 +755,15 @@
 
 ### On-slide bullets
 
-- Source identity: prevent a reference matching the wrong provider.
-- Registry races: reject a write when screened data changed.
-- Network decoding: bound expansion and reject incomplete responses.
+- Correct source identity and header-only cancellation handling.
+- Reject registry writes when screened data changes.
+- Bound decoding and reject incomplete responses.
 
 ### Speaker cues
 
 - Explain four concrete corrections. Source-scoped identity fixes cross-source resolution. Header-only cancellation normalization retains valid notices. Registry pins and compare-and-swap reject changes made after screening. Decoder v2 bounds decompressed output, verifies stream completion and preserves budget charges on failure.
 - For each correction, connect the trigger to its user consequence: wrong history, discarded cancellation records, invalid dataset selection, or excessive/invalid input.
-- This slide is required in the20minute route. The complete14item register and the distinction between fixed defects and instrumentation gaps remain in Backup7.
+- This slide is required in the 20minute route. The complete14item register and the distinction between fixed defects and instrumentation gaps remain in Backup7.
 
 ### Technical detail for questions
 
@@ -788,15 +790,18 @@
 
 ### On-slide bullets
 
-- A bad operation cannot leave a partial catalog update.
-- Restarting cannot repeat a completed call or edit.
-- Changed inputs and failed outcomes cannot disappear from review.
+- Test invalid edits, interrupted jobs and stale results.
+- Check code quality and retain reproducible evidence.
+- Track contributions, client questions and submission readiness.
 
 ### Speaker cues
 
+- Name the working tools briefly: Python and Pydantic for validated data, SQLite for durable history, Streamlit for inspection, and pytest, Ruff and Mypy for checks.
+- Show the latest dated progress report and identify the next client decision: confirm the acceptable study scope and delivery timeline. Reports demonstrate communication artifacts; they do not prove client acceptance.
+- State repository status accurately: private GitHub checkpoints are verified; current GitLab updates and the course submission arrangement still require confirmation.
 - Explain tests as controlled failure scenarios, not a large unexplained number. A batch with one invalid operation must leave the catalog unchanged; a resumed job must reuse completed stages; edited inputs must invalidate stale exports; the scorecard must retain failed/rejected/unrun cases.
 - Actual regression entry points: tests/test_state.py::test_unknown_target_raises_without_partial_state; tests/test_research_pipeline.py::test_resume_between_completed_stages_without_repeating_inference and test_duplicate_completed_job_returns_same_receipt_without_reapplication; tests/test_research_ui.py::test_annotation_draft_saves_and_invalidates_export_on_edit; tests/test_scoped_scorecard.py status-accounting cases.
-- The latest saved suite had1,264passed,oneLinux-only skip and21subtests; Ruff and strictMypy112files passed. Those are dated software checks, not a fresh run for this slide revision and not a semantic accuracy measurement.
+- The latest saved suite had 1,264 passed,oneLinux-only skip and21subtests; Ruff and strictMypy112files passed. Those are dated software checks, not a fresh run for this slide revision and not a semantic accuracy measurement.
 
 ### Technical detail for questions
 
@@ -825,9 +830,9 @@
 
 ### On-slide bullets
 
-- Delivered: source inspection, guarded test workflows and scoring.
-- Integration focus: connect both model stages to the real-data route.
-- Compute next: qualify the secured ISU Linux and Nova GPU access.
+- Working: source inspection, controlled workflows and scoring.
+- Next: qualify compute and connect the real model workflow.
+- Pending: frozen study, broader coverage and reproduction.
 
 ### Speaker cues
 
@@ -846,7 +851,7 @@
 
 ### Evidence
 
-- [Readiness assessment](../../docs/project/WEEK_ONE_READINESS_2026-10-24.md).
+- [Readiness assessment](../../docs/project/STATE.md).
 - [Current state and user compute clarification](../../docs/project/STATE.md).
 - [ISU bundle verification](../isu_inference_bundle_v1/README.md).
 
@@ -860,7 +865,7 @@
 
 ### On-slide bullets
 
-- Oct28–Nov10: qualify the server and model workload.
+- Oct 28–Nov10: qualify the server and model workload.
 - Nov11–24: connect the workflow and freeze evaluation.
 - Nov25–Dec8: run comparisons and address data gaps.
 - Dec9–22: reproduce results and review release readiness.
@@ -873,6 +878,8 @@
 
 ### Technical detail for questions
 
+- Proposed checkpoint artifacts: Oct 28–Nov 10, target environment and completed workload receipt; Nov 11–24, real workflow demonstration and frozen study manifest; Nov 25–Dec 8, comparison table with failures and coverage accounting; Dec 9–22, reproducible release package and client review record.
+- Review scope, blockers and the next acceptance decision with the client at each checkpoint. These dates are proposals, not recorded client commitments.
 - Before new dispatch, resolve C2 accounting and obtain an additive finite qualification protocol. Terminal O1/Q2/C2 experiments do not restart.
 - Freeze deterministic case selection, five methods, runtime and separate LLM reference stages within approved caps. Review W1–W7 separately from original coverage/reference/closure requirements.
 - The final course deadline is not supplied. Original October 25 week-one acceptance is separate; the proposed post-Demo 2 windows do not retroactively extend it. Coverage may take longer.
@@ -884,7 +891,7 @@
 ### Evidence
 
 - [Accepted week-one criteria](../../docs/project/WEEK_ONE_PRD_2026-10-18.md).
-- [Remaining dependency order](../../docs/project/WEEK_ONE_READINESS_2026-10-24.md).
+- [Remaining dependency order](../../docs/project/STATE.md).
 - [Original research requirements](../../docs/PROJECT_REQUIREMENTS.md).
 
 ---
@@ -1022,7 +1029,7 @@ Use these only when a question requires additional detail. Technical terms below
 - Terminal resume should return retained outcomes without repeating HTTP/model stages. An aborted backend is not a completed model response.
 - Historical active work time is unknown; waiting gaps and five-hour recurrence do not measure active research time.
 
-**Evidence:** [Runtime budget](../../src/saferev/model_runtime/budget.py), [O1](../week_one_operational_o1/summary.json), [Q2](../week_one_context_q2/summary.json), [C2](../ollama_cloud_c2_connectivity_v1/result.json), [readiness accounting](../../docs/project/WEEK_ONE_READINESS_2026-10-24.md).
+**Evidence:** [Runtime budget](../../src/saferev/model_runtime/budget.py), [O1](../week_one_operational_o1/summary.json), [Q2](../week_one_context_q2/summary.json), [C2](../ollama_cloud_c2_connectivity_v1/result.json), [readiness accounting](../../docs/project/STATE.md).
 
 ## Backup 06: Safe-view and real-domain trust boundaries
 
@@ -1164,7 +1171,7 @@ Use these only when a question requires additional detail. Technical terms below
 - October 27: confirmed Demo 2 presentation, not a replacement deadline.
 - October 28 onward: proposed planning windows, subject to actual final course deadline and gate evidence.
 
-**Evidence:** [Accepted PRD](../../docs/project/WEEK_ONE_PRD_2026-10-18.md), [readiness assessment](../../docs/project/WEEK_ONE_READINESS_2026-10-24.md), [canonical state](../../docs/project/STATE.md).
+**Evidence:** [Accepted PRD](../../docs/project/WEEK_ONE_PRD_2026-10-18.md), [readiness assessment](../../docs/project/STATE.md), [canonical state](../../docs/project/STATE.md).
 
 ## Backup 10: Reproduction, persistence and ISU/Nova setup
 
@@ -1259,6 +1266,15 @@ video was recorded. The saved figures and screenshots support the same 2:40 demo
 
 # Editorial coverage and verification notes — not slides
 
+## Rehearsal priorities — not additional slides
+
+- Use the 20-minute route for delivery; the 25-minute version is preparation material. Fast speech is not a substitute for the cut plan.
+- Rehearse each presenter to 9:30, keeping one minute total for navigation and the handoff. The timing table is the maximum planned allocation, not a measured rehearsal result.
+- Spend the main narration on the reason for each design choice and its practical consequence. Use technical notes only when asked.
+- For Slide 21, cover tools, one failure-test example, and reporting/submission status. Keep exact test names in notes.
+- Confirm the course deadline and whether current GitHub evidence must also be submitted through GitLab. Do not claim GitLab freshness without checking it.
+- Keep the demo entirely within prepared inspection paths. If loading is slow, switch immediately to the retained screenshot or report.
+
 ## Rubric coverage
 
 | Expectation | Main coverage | Supporting detail |
@@ -1272,8 +1288,8 @@ video was recorded. The saved figures and screenshots support the same 2:40 demo
 | Current status/risks | 22 | W1–W7 and R01–R08 in Backup 09 |
 | Clear working demonstration | 19 | 2:40 scripted sequence and fallback in Backup 12 |
 | Remaining work/timeline | 23 | Four conditional biweekly checkpoints |
-| Client communication | 21 notes | Historical reporting and agenda evidence in Backup 11 |
-| GitLab updates | 21 notes | Explicit unresolved delivery-policy check; no unsupported update claim |
+| Client communication | 21 bullets and cues | Historical reporting and agenda evidence in Backup 11 |
+| GitLab updates | 21 cues; rehearsal checklist | Explicit unresolved delivery-policy check; no unsupported update claim |
 | Equal sequential participation | Timing table | 10:00/10:00 core; 12:30/12:30 baseline; one handoff |
 | Thank You / Questions | 24 | Backups follow the closing slide |
 
@@ -1285,5 +1301,5 @@ video was recorded. The saved figures and screenshots support the same 2:40 demo
 - Main slide bullets do not state an audited project-completion percentage. Earlier percentage bands described PDF space only.
 - Every main slide has a distinct purpose: architecture, evidence, graph, scope, admission, example, decision boundary, model stages, execution, recovery, outcomes, methods, measurement, demonstration, fixes, practices, status, timeline.
 - Numeric results have a declared context: original CAP corpus, bounded real WZDx pair, authored method walkthrough, actual operational attempts or supplied scorecard profiles. Do not combine their denominators.
-- No current source scan, product test run, model call, raw-source/registry operation, target connection, GPU job, new application screenshot, client message or deck rendering was performed to create this Markdown draft. Historical report contribution pages were rendered for reading; required checkpoint snapshotting is a separate project-persistence operation.
+- This editorial revision inspected repository text and saved results. It performed no source collection, model inference, target-server operation, application test rerun, screenshot capture or slide rendering. Contribution descriptions are retained from the earlier report-backed outline; the external source PDFs were not reread in this revision.
 - This file is a presentation content artifact, not a replacement for the canonical state/worklog, frozen protocols or original biweekly reports.

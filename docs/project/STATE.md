@@ -6,6 +6,10 @@ Existing checkout/main: `/Users/aravindadari/Documents/Codex/2026-09-20/i-a`.
 Verified checkout HEAD at October 16 startup: `b8d967588a24315092cc685a40201286a0d8f2e0`.
 The worklog is the single live tracker; this file is the compact recovery summary.
 
+## October 26 Demo 2 Markdown refinement
+
+Refined the existing outline for minimal audience bullets and distinct slide purposes, with technical backup detail retained. Corrected timing-table title, clarified the inspection demo, surfaced client/reporting and GitLab checks, added roadmap exit artifacts and rehearsal guidance, and repaired the unavailable readiness-document link. Timing verified: 24 main slides, 12 backups; 25 minutes preparation and 20 minutes delivery; 12:30/10:00 each speaker, one handoff, 2:40 demo. Detailed feature/defect/risk coverage retained. Repository-relative file targets checked; historical external contribution PDFs were not reread. No application tests, inference, collection, registry mutation or slide rendering. Existing PDF/PPTX/notes predate this Markdown revision. Next: review and rehearse, then regenerate the deck/notes and confirm submission requirements.
+
 ## October 26 Demo 2 cover-title clarification — delivered
 
 Updated the cover to “Can LLMs Understand What an Update Changes?” following the

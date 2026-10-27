@@ -7565,3 +7565,9 @@ No product tests rerun for the title edit. Registry snapshot reproduced unchange
 189450082raw bytes and existing archive; remote fetch succeeded. No research/model/
 source/reserved-data or ISU/Nova operation. Existing unrelated readiness files remain
 untouched. Next immediate step: team review/rehearse and confirm submission policy.
+
+
+## October 26 Demo 2 Markdown refinement
+
+Refined the existing outline for minimal audience bullets and distinct slide purposes, with technical backup detail retained. Corrected timing-table title, clarified the inspection demo, surfaced client/reporting and GitLab checks, added roadmap exit artifacts and rehearsal guidance, and repaired the unavailable readiness-document link. Timing verified: 24 main slides, 12 backups; 25 minutes preparation and 20 minutes delivery; 12:30/10:00 each speaker, one handoff, 2:40 demo. Detailed feature/defect/risk coverage retained. Repository-relative file targets checked; historical external contribution PDFs were not reread. No application tests, inference, collection, registry mutation or slide rendering. Existing PDF/PPTX/notes predate this Markdown revision. Next: review and rehearse, then regenerate the deck/notes and confirm submission requirements.
+
