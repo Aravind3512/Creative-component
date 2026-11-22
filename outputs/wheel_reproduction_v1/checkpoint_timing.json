@@ -1,0 +1,7 @@
+{
+  "observed_verification_start_utc": "2026-11-22T18:56:39+00:00",
+  "observed_checkpoint_utc": "2026-11-22T19:15:51.246318+00:00",
+  "earlier_recovery_duration": "UNKNOWN",
+  "historical_active_total": "UNKNOWN",
+  "schedule_waits_counted_as_active": false
+}

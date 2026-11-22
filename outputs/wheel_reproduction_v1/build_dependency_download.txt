@@ -1,0 +1,6 @@
+Collecting setuptools>=75
+  Downloading setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)
+Downloading setuptools-84.2.1-py3-none-any.whl (876 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 876.3/876.3 kB 12.1 MB/s  0:00:00
+Saved ./outputs/wheel_reproduction_v1/build_dependencies/setuptools-84.2.1-py3-none-any.whl
+Successfully downloaded setuptools

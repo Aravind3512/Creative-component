@@ -185,6 +185,42 @@ Actual app/hash preservation and required check results are retained in
 `outputs/week_one_context_q2/actual_terminal_resume.json`; inspection does not rerun
 that experiment. New inference still needs a separately approved finite protocol.
 
+## Clean wheel installation — verified macOS scope
+
+W7 evidence is in outputs/wheel_reproduction_v1: clean-source archive, regular
+saferev0.2.0wheel, exact dependency lock, package/install manifests and authored/UI
+smoke outputs. The wheel is SHA256
+`596ac8fdb73a538673f8165a8fd06f89fe10b389c64164475c46c8c9e2bb5927`.
+It was built from committed a1139d4 with all134source/resource files checked.
+
+In a **new disposable directory**, using Python3.14.3 on macOS arm64, create a new
+venv, then install the supplied wheel with the retained requirements-lock.txt:
+
+```sh
+python3 -m venv env
+env/bin/python -m pip install --index-url https://pypi.org/simple --only-binary=:all: \
+  -r /absolute/path/to/wheel_reproduction_v1/requirements-lock.txt \
+  /absolute/path/to/wheel_reproduction_v1/saferev-0.2.0-py3-none-any.whl
+env/bin/python -m pip check
+env/bin/python -m saferev.revision.scorecard_demo --family WZDX \
+  --profile 'Preserve everything' --format json
+```
+
+Use the actual absolute artifact paths. Keep this env separate from the repository's
+existing .venv. The code-only archive also supplies app.py for offline app inspection;
+its package imports resolve to the regular wheel when launched with this env's
+Streamlit. A cold fresh-install app check exceeded20seconds; the retained diagnostic
+60second AppTest passed and sampled pandas native imports at15seconds. Do not treat
+a cold-start timeout as a model result or silently claim a startup SLA.
+
+This recipe's lock is derived from the actual successful fresh installation; its
+source/direct pins, resolved transitives and full pip report are retained.16authored
+profiles, four saved WZDx matches, app boot/scorecard UI and pip check passed. Full
+pytest in fresh dependencies and actual target Linux/ISU/Nova remain NOT_RUN.
+The wheel/archive exclude captures, registry, reference answers and shared project
+records; these runtime artifacts are not a complete project transfer or real model
+qualification. No source fetch/model call is needed for the authored scorecard.
+
 ## Retained C2 authentication rejection — read only
 
 Open **Pipeline → Actual cloud diagnostic · C2 authentication rejection** and click

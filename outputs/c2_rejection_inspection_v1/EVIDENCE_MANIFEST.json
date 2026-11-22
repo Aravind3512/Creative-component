@@ -1,5 +1,9 @@
 {
   "files": {
+    "CHECKPOINT.json": {
+      "bytes": 474,
+      "sha256": "8aa6beee88753b4ff35894decf496df17c6a568578c49de3bf779c6b2638da8c"
+    },
     "README.md": {
       "bytes": 3375,
       "sha256": "ea1fe5fe77aaa1a2b0c1e6fa0a036528f390bc8d6e6d7faee6ea8637cd9c0f15"

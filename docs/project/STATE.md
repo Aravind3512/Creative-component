@@ -16,8 +16,9 @@ untracked raw captures and October24 readiness files remain untouched.
 **Week-one outcome: PARTIAL, recorded after the fixed October25deadline.** W1–W3
 have bounded authored/source-only acceptance evidence; W4/W5 actual real annotation,
 separate LLM verification and eligible replay remain incomplete. W6 study is unrun;
-W7 recovery/source reproduction is partial, with fresh installation, target Linux
-and final real workflow unverified. Original coverage/reference gates remain open.
+W7 remains partial: fresh macOS wheel/dependency installation and authored app smoke
+now pass; target Linux, final real workflow and full handoff remain unverified.
+Original coverage/reference gates remain open.
 No deadline, budget, acceptance criterion or stopped experiment was reset.
 
 Implemented additive model_runtime/cloud_rejection.py and lazy Pipeline C2 panel.
@@ -36,12 +37,27 @@ report scripts byte-identical to HEAD; config unchanged. No lint exclusions/arti
 rewrites. Actual inspection0.002285seconds; ledger and five evidence files identical.
 Maintained diff/CLI checks pass. Historical cumulative active time remains UNKNOWN.
 
+Local C2 feature checkpoint: a1139d4fbf423e2b53387de7ef1d63d1d03b6a20, tree
+c3b4659dc6697b8e7aad8d84ce81a3d9999b7cdf. Source/test/evidence saved locally.
+W7 continuation PASSED within macOS/Python3.14.3 scope: clean-source wheel build,
+regular noneditable install, fresh isolated dependencies, pip check,16authored profiles
+and app boot/scorecard UI.134source/resource files match export, including21resources;
+four saved WZDx results match. Initial20second app timeout/harness retained in
+fresh_attempt_1. Diagnostic15second stack showed pandas native-module import;
+bounded60second cold-start rerun passed without product changes. Entire fresh install/
+smoke/check unit52.53seconds, not app/model latency. Full suite in fresh dependencies
+NOT_RUN; existing1292pass remains separate evidence. Existing environment unchanged.
+Wheel SHA596ac8fdb73a538673f8165a8fd06f89fe10b389c64164475c46c8c9e2bb5927,
+368939bytes. Evidence outputs/wheel_reproduction_v1; runtime-only artifact excludes
+captures/registry/reference answers/shared project records, not a full project transfer.
+
 Persistence: exact registry snapshot unchanged189450082bytes/SHAe1a6178d/existing
 archive. GitHub fetch reached origin but failed authentication on November22; remote
-HEAD is not freshly verified and no push succeeded. Owned local checkpoint pending
-save; preserve it without changing credentials or claiming remote synchronization.
+HEAD is not freshly verified and no push succeeded. Preserve the owned local checkpoint
+without changing credentials or claiming remote synchronization.
 
-Next: save the local checkpoint, then use actual chosen-server selftest/doctor,
+W7 evidence is retained locally with its source checkpoint; GitHub sync waits for
+working existing auth. Next use actual chosen-server selftest/doctor,
 runtime/resource/model/endpoint results to prepare a separately approved finite
 qualification protocol. This rejection receipt does not clear backend uncertainty
 or authorize inference. Never rerun C2/Q2 or unchanged source/SSH scans. Counters stay

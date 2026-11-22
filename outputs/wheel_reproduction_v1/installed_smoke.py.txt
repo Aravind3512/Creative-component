@@ -1,0 +1,43 @@
+"""Run with installed wheel first on sys.path and the existing dependency environment."""
+import importlib.metadata
+import json
+import pathlib
+import socket
+import sqlite3
+import sys
+import time
+
+installed = pathlib.Path(sys.argv[1]).resolve()
+sys.path.insert(0, str(installed))
+
+def forbidden(*args, **kwargs):
+    raise AssertionError("Installed-wheel smoke cannot access network or databases")
+
+socket.create_connection = forbidden
+sqlite3.connect = forbidden
+from saferev.research_demo import FAMILIES
+from saferev.revision.scorecard_demo import DEMO_PROFILES, demo_scorecard
+
+began = time.perf_counter()
+results = [
+    {"family": family, "profile": index, "score": demo_scorecard(family, profile).model_dump(mode="json")}
+    for family in FAMILIES for index, profile in enumerate(DEMO_PROFILES, 1)
+]
+origins = {}
+for name, module in list(sys.modules.items()):
+    if name == "saferev" or name.startswith("saferev."):
+        origin = pathlib.Path(module.__file__).resolve()
+        assert origin.is_relative_to(installed), (name, str(origin))
+        origins[name] = str(origin.relative_to(installed))
+dist = importlib.metadata.distribution("saferev")
+assert pathlib.Path(dist.locate_file("")).resolve() == installed
+direct_url = json.loads(dist.read_text("direct_url.json"))
+assert not direct_url.get("dir_info", {}).get("editable", False)
+print(json.dumps({
+    "results": results, "seconds": time.perf_counter() - began,
+    "import_origins": origins, "installed_distribution": dist.version,
+    "noneditable_install": True, "network_and_database_seams": "FORBIDDEN",
+    "dependency_versions": {name: importlib.metadata.version(name)
+                            for name in ("pydantic", "streamlit", "httpx")},
+    "model_calls": 0,
+}))

@@ -1,0 +1,104 @@
+"""W7 clean-source build, offline regular installation and authored smoke verification."""
+import hashlib
+import importlib.util
+import json
+import os
+import pathlib
+import platform
+import subprocess
+import sys
+import tarfile
+import tempfile
+import time
+import venv
+import zipfile
+
+repo = pathlib.Path.cwd()
+out = repo / "outputs/wheel_reproduction_v1"
+commit = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
+archive = out / ("code-only-" + commit[:12] + ".tar.gz")
+assert not archive.exists()
+assert importlib.util.find_spec("setuptools") is None
+subprocess.run(["git", "archive", "--format=tar.gz", "--output=" + str(archive), commit,
+                "src", "app.py", "pyproject.toml", "README.md"], check=True, timeout=20)
+dependencies = list((out / "build_dependencies").glob("setuptools-*.whl"))
+assert len(dependencies) == 1
+dependency = dependencies[0]
+environment = {**os.environ, "PIP_CONFIG_FILE": os.devnull, "PIP_NO_INDEX": "1",
+               "PIP_DISABLE_PIP_VERSION_CHECK": "1", "PYTHONDONTWRITEBYTECODE": "1"}
+environment.pop("PYTHONPATH", None)
+
+def run(name, args, cwd, timeout=60):
+    result = subprocess.run(args, cwd=cwd, env=environment,
+                            capture_output=True, timeout=timeout)
+    (out / (name + ".stdout.txt")).write_bytes(result.stdout)
+    (out / (name + ".stderr.txt")).write_bytes(result.stderr)
+    assert result.returncode == 0, (name, result.stderr.decode())
+    return result
+
+began = time.monotonic()
+with tempfile.TemporaryDirectory(prefix="saferev-wheel-") as temporary:
+    root = pathlib.Path(temporary).resolve()
+    source, empty = root / "source", root / "empty"
+    source.mkdir()
+    empty.mkdir()
+    with tarfile.open(archive) as handle:
+        assert all(n.split('/')[0] in ('src', 'app.py', 'pyproject.toml', 'README.md')
+                   for n in handle.getnames())
+        handle.extractall(source, filter="data")
+    assert not any((source / name).exists() for name in ("data", "outputs", ".git", ".venv"))
+    build_env, install_env = root / "build-env", root / "install-env"
+    venv.EnvBuilder(with_pip=True).create(build_env)
+    build_python = str(build_env / "bin/python")
+    run("install_build_dependency", [build_python, "-m", "pip", "install", "--no-index",
+        "--no-deps", "--no-compile", str(dependency)], empty)
+    run("build_wheel", [build_python, "-m", "pip", "wheel", "--no-index", "--no-deps",
+        "--no-build-isolation", "--no-cache-dir", "--wheel-dir", str(out), str(source)], empty)
+    wheels = list(out.glob("saferev-*.whl"))
+    assert len(wheels) == 1
+    wheel = wheels[0]
+    expected = {str(p.relative_to(source / "src")): hashlib.sha256(p.read_bytes()).hexdigest()
+                for p in (source / "src/saferev").rglob("*")
+                if p.is_file() and p.suffix in (".py", ".json", ".xsd")}
+    with zipfile.ZipFile(wheel) as package:
+        members = package.namelist()
+        assert not any(n.endswith(".pth") for n in members)
+        for name, checksum in expected.items():
+            assert hashlib.sha256(package.read(name)).hexdigest() == checksum, name
+    venv.EnvBuilder(with_pip=True).create(install_env)
+    install_python = str(install_env / "bin/python")
+    run("regular_install", [install_python, "-m", "pip", "install", "--no-index",
+        "--no-deps", "--no-compile", str(wheel)], empty)
+    installed = install_env / f"lib/python{sys.version_info.major}.{sys.version_info.minor}/site-packages"
+    result = run("installed_smoke", [sys.executable, "-B",
+        str(out / "installed_smoke.py.txt"), str(installed)], empty)
+    proof = json.loads(result.stdout)
+    for item in proof["results"]:
+        if item["family"] == "WZDX":
+            previous = json.loads((repo / "outputs/scoped_outcome_scorecard_v1" /
+                                  f"authored_wzdx_profile_{item['profile']}.json").read_bytes())
+            assert item["score"] == previous
+    assert not list(empty.iterdir())
+    assert not any(source.rglob("__pycache__"))
+    proof.pop("results")
+    proof.update({
+        "source_commit": commit, "source_archive": archive.name,
+        "source_archive_sha256": hashlib.sha256(archive.read_bytes()).hexdigest(),
+        "wheel": wheel.name, "wheel_sha256": hashlib.sha256(wheel.read_bytes()).hexdigest(),
+        "wheel_bytes": wheel.stat().st_size,
+        "packaged_source_and_resource_files_verified": len(expected),
+        "resource_files_verified": sum(name.endswith((".xsd", ".json")) for name in expected),
+        "build_dependency": dependency.name,
+        "build_dependency_sha256": hashlib.sha256(dependency.read_bytes()).hexdigest(),
+        "regular_wheel_install": "PASSED_NONEDITABLE_OFFLINE_NO_DEPS",
+        "dependency_environment": "REUSED_EXISTING_VENV_NOT_FULL_FRESH_DEPENDENCIES",
+        "authored_profiles_reproduced": 16, "saved_wzdx_profiles_match": 4,
+        "source_captures_registry_or_reference_data_included": False,
+        "existing_environment_modified": False,
+        "python": platform.python_version(), "platform": platform.platform(),
+        "whole_verification_seconds": time.monotonic() - began,
+        "target_linux": "NOT_RUN", "full_fresh_dependency_install": "NOT_RUN",
+    })
+assert importlib.util.find_spec("setuptools") is None
+(out / "verification.json").write_text(json.dumps(proof, indent=2, sort_keys=True) + "\n")
+print(json.dumps(proof, indent=2, sort_keys=True))

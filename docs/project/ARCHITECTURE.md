@@ -1,5 +1,27 @@
 # Architecture and execution reference
 
+## November 22 — Regular wheel and fresh macOS reproduction
+
+The existing PyPA src layout and setuptools backend are unchanged. W7 evidence in
+outputs/wheel_reproduction_v1 binds clean committed source a1139d4 to a regular
+saferev0.2.0wheel.134source/resource files, including21JSON/XSDresources, match export
+bytes. No editable .pth. Declared build dependency setuptools84.2.1was isolated to
+a disposable build environment; existing .venv remains unchanged.
+
+Fresh macOS26.7.3arm64/Python3.14.3 installation of the wheel and exact six direct
+dependency pins passes16authored scorecard profiles, four saved WZDx comparisons,
+app boot/scorecard AppTest and pip check. Full dependency freeze/install-report and
+portable lock are retained. All saferev imports originate in installed wheel paths.
+Initial20second cold-start timeout retained; diagnostic15second stack sampled pandas
+native-module loading,60second rerun passed without product changes. This does not
+establish a latency SLO, fresh full-suite result or target Linux/model readiness.
+
+Wheel/source archive contain runtime code, resources and app launcher; they exclude
+private data, registries, reference answers and shared project records. They are not
+a full project handoff. Original repository data/context paths remain authoritative.
+Use the existing local inspection guide's clean-install section for reproducible
+commands; capture/ledger transfer still requires its existing authorized protocol.
+
 ## November 22 — Additive C2 rejection inspection
 
 model_runtime/cloud_rejection.py owns historical HTTP401evidence inspection under

@@ -1,0 +1,85 @@
+"""Fresh macOS wheel/dependency installation and offline authored/UI acceptance."""
+import hashlib
+import importlib.metadata
+import json
+import os
+import pathlib
+import platform
+import subprocess
+import sys
+import tarfile
+import tempfile
+import time
+import venv
+
+repo = pathlib.Path.cwd()
+out = repo / "outputs/wheel_reproduction_v1"
+wheel = out / "saferev-0.2.0-py3-none-any.whl"
+proof = json.loads((out / "verification.json").read_bytes())
+assert hashlib.sha256(wheel.read_bytes()).hexdigest() == proof["wheel_sha256"]
+names = ("httpx", "pydantic", "streamlit", "gtfs-realtime-bindings", "xmlschema", "jsonschema")
+versions = {name: importlib.metadata.version(name) for name in names}
+requirements = [f"{name}[format-nongpl]=={version}" if name == "jsonschema"
+                else f"{name}=={version}" for name, version in versions.items()]
+(out / "fresh_requirements.txt").write_text("\n".join(requirements) + "\n")
+environment = {**os.environ, "PIP_CONFIG_FILE": os.devnull,
+               "PIP_DISABLE_PIP_VERSION_CHECK": "1", "PYTHONDONTWRITEBYTECODE": "1"}
+environment.pop("PYTHONPATH", None)
+environment.pop("PIP_NO_INDEX", None)
+
+def run(name, args, cwd, timeout=60):
+    result = subprocess.run(args, cwd=cwd, env=environment, capture_output=True, timeout=timeout)
+    (out / (name + ".stdout.txt")).write_bytes(result.stdout)
+    (out / (name + ".stderr.txt")).write_bytes(result.stderr)
+    assert result.returncode == 0, (name, result.stderr.decode())
+    return result
+
+began = time.monotonic()
+with tempfile.TemporaryDirectory(prefix="saferev-fresh-install-") as temporary:
+    root = pathlib.Path(temporary).resolve()
+    target, empty, source = root / "venv", root / "empty", root / "source"
+    empty.mkdir()
+    source.mkdir()
+    venv.EnvBuilder(with_pip=True, system_site_packages=False).create(target)
+    python = str(target / "bin/python")
+    run("fresh_install", [python, "-m", "pip", "install", "--index-url",
+        "https://pypi.org/simple", "--only-binary=:all:", "--no-cache-dir",
+        "--timeout", "20", "--retries", "0", "--no-compile", "--report",
+        str(out / "fresh_install_report.json"), "-r", str(out / "fresh_requirements.txt"),
+        str(wheel)], empty, timeout=300)
+    installed = target / f"lib/python{sys.version_info.major}.{sys.version_info.minor}/site-packages"
+    result = run("fresh_installed_smoke", [python, "-B", str(out / "installed_smoke.py.txt"),
+                 str(installed)], empty)
+    fresh = json.loads(result.stdout)
+    assert fresh["dependency_versions"] == {name: versions[name]
+                                           for name in ("httpx", "pydantic", "streamlit")}
+    assert len(fresh["results"]) == 16
+    for item in fresh["results"]:
+        if item["family"] == "WZDX":
+            saved = json.loads((repo / "outputs/scoped_outcome_scorecard_v1" /
+                               f"authored_wzdx_profile_{item['profile']}.json").read_bytes())
+            assert item["score"] == saved
+    with tarfile.open(out / proof["source_archive"]) as handle:
+        handle.extractall(source, filter="data")
+    app_result = run("fresh_app_smoke", [python, "-B", str(out / "fresh_app_smoke.py.txt"),
+                    str(source / "app.py"), str(installed)], empty, timeout=90)
+    ui = json.loads(app_result.stdout)
+    run("fresh_pip_check", [python, "-m", "pip", "check"], empty)
+    freeze = run("fresh_freeze", [python, "-m", "pip", "freeze", "--all"], empty)
+    assert not list(empty.iterdir())
+    summary = {
+        "source_commit": proof["source_commit"], "wheel_sha256": proof["wheel_sha256"],
+        "fresh_macOS_dependency_install": "PASSED",
+        "direct_dependency_pins": versions, "isolated_from_existing_site_packages": True,
+        "regular_noneditable_wheel_install": True, "authored_profiles_reproduced": 16,
+        "saved_wzdx_profiles_match": 4, "app_boot_and_scorecard_ui": ui["installed_scorecard_ui"],
+        "network_or_model_calls_during_smoke": 0, "new_research_database_created": False,
+        "pip_check": "PASSED", "existing_environment_modified": False,
+        "full_pytest_in_fresh_environment": "NOT_RUN",
+        "target_linux_or_real_model_qualification": "NOT_RUN",
+        "platform": platform.platform(), "python": platform.python_version(),
+        "seconds": time.monotonic() - began,
+        "freeze_sha256": hashlib.sha256(freeze.stdout).hexdigest(),
+    }
+(out / "fresh_verification.json").write_text(json.dumps(summary, sort_keys=True, indent=2) + "\n")
+print(json.dumps(summary, sort_keys=True, indent=2))

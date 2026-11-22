@@ -1,0 +1,207 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 3893,
+      "sha256": "349cdc26ec21fef5f57b24c8417694a8e4063255f46e0f250480bc13799817b9"
+    },
+    "build_dependencies/setuptools-84.2.1-py3-none-any.whl": {
+      "bytes": 876263,
+      "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2"
+    },
+    "build_dependency_download.txt": {
+      "bytes": 434,
+      "sha256": "e55d4a898f71ce30f726b449f90b7a1e1b4a1c4ed3170f2d4bd602f7dfbad74d"
+    },
+    "build_wheel.stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "build_wheel.stdout.txt": {
+      "bytes": 748,
+      "sha256": "d8686560b6db591e7d15b3e87ef5ff7c072cff37f0791e2a0e22fa0404917d12"
+    },
+    "checkpoint_timing.json": {
+      "bytes": 261,
+      "sha256": "cb0fb385b931d3bf4833537265831a63bc3570da839060ad7e90265af111be2c"
+    },
+    "code-only-a1139d4fbf42.tar.gz": {
+      "bytes": 285098,
+      "sha256": "9cd62b6430767ff08d2be64d041101ab6447d4918357261a077c4fa89fbb0bee"
+    },
+    "fresh_app_smoke.py.txt": {
+      "bytes": 1687,
+      "sha256": "2f61fab2a23db4d77b0e02d744ca9c1dfca9621b342d1906cbecb1275b016ddd"
+    },
+    "fresh_app_smoke.stderr.txt": {
+      "bytes": 8806,
+      "sha256": "e08cd8aee587b2506b65dca050da2ae7007c7f83976c4309fd93e4aef37d9079"
+    },
+    "fresh_app_smoke.stdout.txt": {
+      "bytes": 4314,
+      "sha256": "2af6690c6007622ef9d9ebe55d54fef227289ae688f54f10193f33d6b04df6ef"
+    },
+    "fresh_attempt_1/fresh_app_smoke.py.txt": {
+      "bytes": 1586,
+      "sha256": "7cb090823ac9ba8eea7b7dead2994776aad9f0c05e823d83ed468610962ee992"
+    },
+    "fresh_attempt_1/fresh_app_smoke.stderr.txt": {
+      "bytes": 1983,
+      "sha256": "104e71f451987961fa5ea898c250a2b754be0440c8582c8f238aef8cf0925728"
+    },
+    "fresh_attempt_1/fresh_app_smoke.stdout.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fresh_attempt_1/fresh_install.stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fresh_attempt_1/fresh_install.stdout.txt": {
+      "bytes": 19988,
+      "sha256": "84e5bc6c08dcf8059e396adff9f9c9563214da22b9763a5f7815dd68c5555d9a"
+    },
+    "fresh_attempt_1/fresh_install_report.json": {
+      "bytes": 554466,
+      "sha256": "3df8151adbd2f6243820310b65d44b086ae6e0b950a7624b74e27f4f1555a188"
+    },
+    "fresh_attempt_1/fresh_installed_smoke.stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fresh_attempt_1/fresh_installed_smoke.stdout.txt": {
+      "bytes": 74548,
+      "sha256": "9546c53e5f76ce08a25b11ff977c41d2ad2ee555931c51d356a8c41c5f1a6bdf"
+    },
+    "fresh_attempt_1/fresh_requirements.txt": {
+      "bytes": 130,
+      "sha256": "936c0f8e37ad4ae68b6ec1a613485ec014c3190b337f5e47da4f32fa53ca6c44"
+    },
+    "fresh_attempt_1/fresh_verification_stderr.txt": {
+      "bytes": 2626,
+      "sha256": "6bd130deedff397d6bcd2fb81cdabac506d90ca328d64a631c12b94774ca6312"
+    },
+    "fresh_attempt_1/fresh_verification_stdout.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fresh_attempt_1/verify_fresh_environment.py.txt": {
+      "bytes": 4532,
+      "sha256": "48ca3941ebac021b424387bffbba70d5ce0deb67a881797624c253161c805f9d"
+    },
+    "fresh_freeze.stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fresh_freeze.stdout.txt": {
+      "bytes": 1206,
+      "sha256": "b836e87e10f0fbe277b20169f37df2fc8573d25ce898217471e2c00526492f66"
+    },
+    "fresh_install.stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fresh_install.stdout.txt": {
+      "bytes": 19983,
+      "sha256": "6639cecba8a22db4d2e4cacb99a4587bf3e57438ce48caef6c947e838c778091"
+    },
+    "fresh_install_report.json": {
+      "bytes": 554466,
+      "sha256": "3df8151adbd2f6243820310b65d44b086ae6e0b950a7624b74e27f4f1555a188"
+    },
+    "fresh_installed_smoke.stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fresh_installed_smoke.stdout.txt": {
+      "bytes": 74548,
+      "sha256": "983520b9b0184f39ec34cdc967943fc49f2a2060e2b80fbec77ef5fc5e25d020"
+    },
+    "fresh_pip_check.stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fresh_pip_check.stdout.txt": {
+      "bytes": 30,
+      "sha256": "9261363b733079a641c2e4cc9bc46ffa1d8336945a87f807b6cf68847dbc9b09"
+    },
+    "fresh_requirements.txt": {
+      "bytes": 130,
+      "sha256": "936c0f8e37ad4ae68b6ec1a613485ec014c3190b337f5e47da4f32fa53ca6c44"
+    },
+    "fresh_verification.json": {
+      "bytes": 1060,
+      "sha256": "013a230307f0d4bc64430686eea370bb702e3a686b15aab11c0ba4ec66a6fc4a"
+    },
+    "fresh_verification_stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fresh_verification_stdout.txt": {
+      "bytes": 1060,
+      "sha256": "013a230307f0d4bc64430686eea370bb702e3a686b15aab11c0ba4ec66a6fc4a"
+    },
+    "install_build_dependency.stderr.txt": {
+      "bytes": 280,
+      "sha256": "c101b8984cf4c2992227ea9def7968cbc9fc93da1b9c7c4ad120991d1b418e0c"
+    },
+    "install_build_dependency.stdout.txt": {
+      "bytes": 229,
+      "sha256": "d4bc4856c41c8f66754260637c5f3c8015bd2dde4c4b68fd495fddf6d4d61463"
+    },
+    "installed_smoke.py.txt": {
+      "bytes": 1748,
+      "sha256": "22931f8d501ff21fcca28a0bbda6dcef5492f83597eb58bc57b521d3471e7e0e"
+    },
+    "installed_smoke.stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "installed_smoke.stdout.txt": {
+      "bytes": 74548,
+      "sha256": "463d4870b5d3007b83a785f0935ebe4cc3ad01221fb9fa478c91291172354f63"
+    },
+    "registry_snapshot.json": {
+      "bytes": 420,
+      "sha256": "4e42d1acc13f316f225beb2377a6a2a17c870418e02e1f2842a627d73cadad9a"
+    },
+    "regular_install.stderr.txt": {
+      "bytes": 280,
+      "sha256": "c101b8984cf4c2992227ea9def7968cbc9fc93da1b9c7c4ad120991d1b418e0c"
+    },
+    "regular_install.stdout.txt": {
+      "bytes": 199,
+      "sha256": "c9090ad38ac066a9ecfe50502bee32bac9f199d580c15a1aa8a9ac163113dff6"
+    },
+    "requirements-lock.txt": {
+      "bytes": 995,
+      "sha256": "8a00acfc96af101253423b081ab580b44770ad407d5ff00be956d58bf1fa4828"
+    },
+    "saferev-0.2.0-py3-none-any.whl": {
+      "bytes": 368939,
+      "sha256": "596ac8fdb73a538673f8165a8fd06f89fe10b389c64164475c46c8c9e2bb5927"
+    },
+    "verification.json": {
+      "bytes": 2385,
+      "sha256": "1abaaeee3c025efdc21446c3900fb8aa701c7c51a1ac62fb01c6199cc914323f"
+    },
+    "verification_stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "verification_stdout.txt": {
+      "bytes": 2385,
+      "sha256": "1abaaeee3c025efdc21446c3900fb8aa701c7c51a1ac62fb01c6199cc914323f"
+    },
+    "verify_fresh_environment.py.txt": {
+      "bytes": 4544,
+      "sha256": "23cefe6282eb5786ff293ff8e492ccf90c0987244a11e7e017862279be6ab50d"
+    },
+    "verify_wheel.py.txt": {
+      "bytes": 5417,
+      "sha256": "cb3962b405c690bf4eb4502f72167a42e2cc096533961404949ea7802b45df6c"
+    }
+  },
+  "includes_failures": true,
+  "new_dispatch_authorized": false,
+  "new_model_calls": 0
+}

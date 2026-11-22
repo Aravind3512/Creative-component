@@ -1,0 +1,35 @@
+"""Boot exported app using the regular wheel in a fresh dependency environment."""
+import json
+import os
+import pathlib
+import socket
+import sys
+
+import httpx
+from streamlit.testing.v1 import AppTest
+
+def forbidden(*args, **kwargs):
+    raise AssertionError("Fresh app smoke cannot call sources or models")
+
+socket.create_connection = forbidden
+httpx.Client.__init__ = forbidden
+os.environ["SAFEREV_RESEARCH_DIR"] = str(pathlib.Path(sys.argv[1]).parent / "research")
+app = AppTest.from_file(sys.argv[1], default_timeout=20).run()
+assert not app.exception, app.exception
+app.selectbox(key="scorecard_family").select("WZDX")
+app.selectbox(key="scorecard_profile").select("Preserve everything")
+app.button(key="build_scoped_scorecard").click().run()
+assert not app.exception, app.exception
+assert any(item.label == "Completed decision and state matches" and item.value == "1/3"
+           for item in app.metric)
+assert not pathlib.Path(os.environ["SAFEREV_RESEARCH_DIR"]).exists()
+origins = {}
+installed = pathlib.Path(sys.argv[2]).resolve()
+for name, module in list(sys.modules.items()):
+    if name == "saferev" or name.startswith("saferev."):
+        origin = pathlib.Path(module.__file__).resolve()
+        assert origin.is_relative_to(installed), (name, str(origin))
+        origins[name] = str(origin.relative_to(installed))
+print(json.dumps({"fresh_app_boot": "PASSED", "installed_scorecard_ui": "PASSED",
+                  "import_origins": origins, "network_and_model_clients": "FORBIDDEN",
+                  "source_or_model_calls": 0, "new_research_database_created": False}))

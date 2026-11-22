@@ -1,0 +1,10 @@
+{
+  "feature_commit": "a1139d4fbf423e2b53387de7ef1d63d1d03b6a20",
+  "feature_tree": "c3b4659dc6697b8e7aad8d84ce81a3d9999b7cdf",
+  "local_checkpoint_saved": true,
+  "remote_sync_verified": false,
+  "remote_blocker": "Git HTTPS authentication rejected during fetch",
+  "full_existing_environment_tests": "1292 passed, 1 skipped, 21 subtests passed",
+  "whole_repository_ruff": "FAILED: 298 pre-existing findings in unchanged files",
+  "model_or_study_gate_completed": false
+}

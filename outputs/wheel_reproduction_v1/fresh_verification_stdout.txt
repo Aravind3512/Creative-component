@@ -1,0 +1,28 @@
+{
+  "app_boot_and_scorecard_ui": "PASSED",
+  "authored_profiles_reproduced": 16,
+  "direct_dependency_pins": {
+    "gtfs-realtime-bindings": "2.2.0",
+    "httpx": "0.28.1",
+    "jsonschema": "4.26.0",
+    "pydantic": "2.13.5",
+    "streamlit": "1.64.0",
+    "xmlschema": "4.3.2"
+  },
+  "existing_environment_modified": false,
+  "freeze_sha256": "b836e87e10f0fbe277b20169f37df2fc8573d25ce898217471e2c00526492f66",
+  "fresh_macOS_dependency_install": "PASSED",
+  "full_pytest_in_fresh_environment": "NOT_RUN",
+  "isolated_from_existing_site_packages": true,
+  "network_or_model_calls_during_smoke": 0,
+  "new_research_database_created": false,
+  "pip_check": "PASSED",
+  "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+  "python": "3.14.3",
+  "regular_noneditable_wheel_install": true,
+  "saved_wzdx_profiles_match": 4,
+  "seconds": 52.53444041701732,
+  "source_commit": "a1139d4fbf423e2b53387de7ef1d63d1d03b6a20",
+  "target_linux_or_real_model_qualification": "NOT_RUN",
+  "wheel_sha256": "596ac8fdb73a538673f8165a8fd06f89fe10b389c64164475c46c8c9e2bb5927"
+}

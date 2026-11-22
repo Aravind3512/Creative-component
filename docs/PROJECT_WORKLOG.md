@@ -19,8 +19,11 @@ original HTTP401failure, completion flag0, reservations/raw/catalog unchanged.
 strictMypy113files/changed Ruff/diff pass. Whole Ruff retains298pre-existing findings
 in five unchanged builders. Evidence outputs/c2_rejection_inspection_v1/; detailed
 entry appended. No inference/source access. Counts14qualification/0study, caps16/88/104.
-GitHub fetch failed authentication; local save pending, remote sync unverified.
-Next: preserve owned local checkpoint; actual target setup evidence and a separately
+GitHub fetch failed authentication; local C2 checkpoint a1139d4 is saved, sync unverified.
+W7 clean-source wheel, regular install, fresh macOS dependencies/pip check and authored
+app/scorecard smoke pass after a retained20second cold-start timeout and diagnostic
+60second rerun. Target Linux/final real reproduction remain open; fresh full pytest
+NOT_RUN. W7 evidence retained locally; actual target setup evidence and a separately
 approved qualification protocol precede real model continuation. No unchanged retries.
 
 ## Historical status snapshot — October 16, 2026
@@ -7644,3 +7647,81 @@ Receipt informs that decision but grants no dispatch or backend-completion clear
 No duplicate source/hardware/SSH scans. Future12authored+1real at78<=88calls is
 feasible, not selected/frozen/authorized. Continue concrete recovery defects when
 evidenced; no unrelated feature expansion around mandatory model/study gates.
+
+Local C2 feature checkpoint saved a1139d4fbf423e2b53387de7ef1d63d1d03b6a20/tree
+c3b4659dc6697b8e7aad8d84ce81a3d9999b7cdf. Only owned26files staged; unrelated
+database/raw/readiness changes preserved. Remote sync remains blocked by authentication.
+Continued W7: declared setuptools build dependency downloaded from public PyPI only
+into retained build folder; installed in disposable build environment. Existing project
+environment unchanged. Clean-source library wheel/noneditable offline install passes,
+134source/resource files checked/21resources;16authored profiles/four saved WZDx results
+reproduced with existing dependencies. Fresh dependency installation and app smoke are
+currently IN_PROGRESS and will be reported only after actual results.
+
+
+### November 22, 2026 — W7 clean-source wheel and fresh macOS installation verified
+
+Goal: close the concrete missing build/regular-install/dependency-environment proof
+while inference remains paused. Continued series from local a1139d4 rather than
+stopping after the C2 unit. No application implementation or frozen code changed.
+
+Authored retained drivers/evidence in outputs/wheel_reproduction_v1. Exported only
+src/app.py/pyproject.toml/README from committed a1139d4 into a code-only archive,
+without .git/.venv/captures/registry/reference labels/shared project records. Declared
+setuptools>=75 was absent locally; downloaded public PyPI setuptools84.2.1wheel
+876263bytes into retained build_dependencies and installed only in a disposable
+build environment. Built saferev0.2.0wheel offline/no-build-isolation and installed
+it noneditably into another disposable environment. Verified exact bytes of all134
+source/resource files, including21JSON/XSDresources; no editable .pth. All imported
+saferev modules resolve to installed wheel paths, not repository src.
+
+First installed-wheel smoke reused existing dependencies, reproduced16authored
+family/profile combinations and matched all4saved WZDx scorecards. Then, in a
+separate fresh venv without system site-packages, installed local wheel plus exact
+six direct dependency versions from existing environment through public PyPI,
+binary wheels only, no retries; all transitives/report/full freeze retained. Nothing
+was installed into the existing project environment, whose setuptools absence
+remained unchanged. New package downloads were build/runtime dependencies, no models.
+
+Fresh attempt1: dependency installation and16authored profiles passed; app boot hit
+20second AppTest timeout. Preserved every initial output and exact driver under
+fresh_attempt_1, no passing claim. One diagnostic rerun captured a15second stack in
+pandas native-module import during the protocol table render; bounded60second cold
+start passed and the supplied preserve-all scorecard UI returned1/3completed matches.
+No product code/timeout setting was changed; this is diagnostic test-bound evidence,
+not a measured app-startup SLO or proof of the first timeout's unique root cause.
+Fresh pip check: no broken requirements. All16authored profiles/four saved WZDx
+results match, imported modules/metadata from the regular wheel. Fresh install plus
+smoke/check phase52.53444041701732seconds. No network/model/database allowed in
+authored computation; app smoke forbids source/model clients and creates no research
+database. Network was used only for explicitly approved public dependency installs.
+
+Artifacts: source archive9cd62b6430767ff08d2be64d041101ab6447d4918357261a077c4fa89fbb0bee;
+wheel368939bytes/SHA596ac8fdb73a538673f8165a8fd06f89fe10b389c64164475c46c8c9e2bb5927.
+verification.json/fresh_verification.json, full pip report/freeze, portable dependency
+lock, installed-origin checks, app output and diagnostic stack retained. Build test
+host macOS26.7.3arm64/Python3.14.3. These establish regular package/fresh dependency
+and authored UI reproduction on this host. They do not establish actual Linux/ISU/
+Nova execution, full pytest in fresh dependencies, real model/study success or complete
+project transfer. Runtime archive omits canonical records/private data by design.
+
+No unchanged full pytest/Ruff/Mypy rerun for artifact/docs-only work; preceding
+1292pass/1skip/21subtests, strictMypy113files and changed-file Ruff remain dated
+current-code evidence. Whole Ruff298existing failures remain separately recorded.
+Shared state/architecture/reproduction guide updated; partial week-one status and
+14qualification/0study/caps16/88/104 unchanged. No model inference, source admission,
+research ledger/registry writes, credentials, service, automation or GitLab changes.
+
+Next immediate action: snapshot exact unchanged registry and retain W7/receipt
+checkpoint locally. Remote authentication failure remains; do not retry without
+changed access. Then actual chosen-server selftest/doctor/resources/model/endpoint
+evidence and a separately approved finite qualification decision precede real LLM
+annotation/separate LLM verification. W7 still lacks target/final real workflow and
+complete handoff; original research coverage/reference/study gates remain open.
+
+W7 evidence saved locally for the current checkpoint; GitHub still unsynchronized.
+Observed verification span18:56:39→19:15:51UTC November22(19minutes12seconds),
+including builds/dependency-install/check time; earlier recovery duration and
+historical active total remain UNKNOWN. The first C2 feature commit is recorded
+above; git log identifies the subsequent evidence-only checkpoint. No unchanged
+product tests rerun for this receipt save.
