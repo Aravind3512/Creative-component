@@ -1,10 +1,52 @@
 # Current state and next-session handoff
 
 Project: **Can Language Models Understand What an Update Actually Changes?**
-Package: `saferev` / SafeRev. Updated October 22, 2026 UTC (October22 America/Chicago).
+Package: `saferev` / SafeRev. Updated November 22, 2026 (America/Chicago).
 Existing checkout/main: `/Users/aravindadari/Documents/Codex/2026-09-20/i-a`.
-Verified checkout HEAD at October 16 startup: `b8d967588a24315092cc685a40201286a0d8f2e0`.
+Historical checkout HEAD at October 16 startup: `b8d967588a24315092cc685a40201286a0d8f2e0`.
 The worklog is the single live tracker; this file is the compact recovery summary.
+
+## November 22 — Series PRD continuation and partial outcome
+
+User requested PRD continuation and explicitly selected series in this chat. Owner:
+current PRD continuation, existing main/checkout; recovered HEAD
+ae29fc073b9f3b3dffb9755467f9ecc6e548dcf2. Existing modified data/saferev.db,
+untracked raw captures and October24 readiness files remain untouched.
+
+**Week-one outcome: PARTIAL, recorded after the fixed October25deadline.** W1–W3
+have bounded authored/source-only acceptance evidence; W4/W5 actual real annotation,
+separate LLM verification and eligible replay remain incomplete. W6 study is unrun;
+W7 recovery/source reproduction is partial, with fresh installation, target Linux
+and final real workflow unverified. Original coverage/reference gates remain open.
+No deadline, budget, acceptance criterion or stopped experiment was reset.
+
+Implemented additive model_runtime/cloud_rejection.py and lazy Pipeline C2 panel.
+Five externally pinned historical files bind manifest, request, raw HTTP401response,
+attempt snapshot and terminal result to the read-only ledger. Downloadable receipt
+records HTTP rejection, NOT model generation or backend shutdown. server_complete=0,
+FAILED_STOPPED, raw bytes, reservations and catalog remain unchanged. No new calls,
+network/source admission, research database changes or registry writes. Frozen budget,
+cloud and Q2 dispatchers match recovered HEAD. Evidence outputs/c2_rejection_inspection_v1/.
+
+Checks:61focused/UI pass6.80seconds; full1292pass/1Linux-only skip/21subtests40.44seconds
+after permission for an existing temporary loopback test. Initial sandbox full run
+retained1291pass/1failure/1skip due to socket bind denial. Strict Mypy113files and
+changed-file Ruff pass. Whole Ruff FAILS298pre-existing findings in five presentation/
+report scripts byte-identical to HEAD; config unchanged. No lint exclusions/artifact
+rewrites. Actual inspection0.002285seconds; ledger and five evidence files identical.
+Maintained diff/CLI checks pass. Historical cumulative active time remains UNKNOWN.
+
+Persistence: exact registry snapshot unchanged189450082bytes/SHAe1a6178d/existing
+archive. GitHub fetch reached origin but failed authentication on November22; remote
+HEAD is not freshly verified and no push succeeded. Owned local checkpoint pending
+save; preserve it without changing credentials or claiming remote synchronization.
+
+Next: save the local checkpoint, then use actual chosen-server selftest/doctor,
+runtime/resource/model/endpoint results to prepare a separately approved finite
+qualification protocol. This rejection receipt does not clear backend uncertainty
+or authorize inference. Never rerun C2/Q2 or unchanged source/SSH scans. Counters stay
+14qualification/0study, caps16/88/104. Future12authored+1real at78<=88calls is feasible,
+not frozen/authorized. No automation, account, deployment, GitLab or Week6 changes.
 
 ## October 26 Demo 2 cover-title clarification — delivered
 

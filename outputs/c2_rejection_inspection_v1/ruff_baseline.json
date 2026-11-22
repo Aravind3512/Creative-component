@@ -1,0 +1,39 @@
+{
+  "all_finding_paths_byte_identical_to_HEAD": true,
+  "codes": {
+    "B905": 1,
+    "E501": 290,
+    "E701": 3,
+    "E731": 1,
+    "I001": 3
+  },
+  "configuration_matches_HEAD": true,
+  "paths": [
+    {
+      "matches_HEAD": true,
+      "path": "outputs/presentations/build/export_pdf.py",
+      "sha256": "d974f300388344c8730f5639727ec71b3b73908812bcce820e596f1a15172c1d"
+    },
+    {
+      "matches_HEAD": true,
+      "path": "outputs/presentations/build/prepare_content.py",
+      "sha256": "e7546de15070de0331102ac0f9d9f9057bfd0ecbf6a4129ce51ad4dccfeaefcb"
+    },
+    {
+      "matches_HEAD": true,
+      "path": "outputs/presentations/build/revise_content.py",
+      "sha256": "9c244f6e1ee024eee23846cc6d50422f0d9eb0c518821948dea5f2553e4a72c1"
+    },
+    {
+      "matches_HEAD": true,
+      "path": "outputs/presentations/build/verify_delivery.py",
+      "sha256": "a8101a65af18e730681bfda4194f47ba275d3cc2036443509ee006ffe14de9ec"
+    },
+    {
+      "matches_HEAD": true,
+      "path": "outputs/project_progress_2026-10-24/build_report.py",
+      "sha256": "334ee183cb04fee23e920ff387a9e333dde2189a00c74392733b1b6da1347a05"
+    }
+  ],
+  "total_findings": 298
+}

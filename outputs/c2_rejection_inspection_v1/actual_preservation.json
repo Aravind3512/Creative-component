@@ -1,0 +1,23 @@
+{
+  "byte_identical": true,
+  "clients_and_dispatch_ledgers_forbidden": true,
+  "completion_flag_changed": false,
+  "database_sha256_after": "b1488b5eb8f1e8d7b0e3b4bbb7dc594d1c353a13584d379c6ec96fad5d1ec64d",
+  "database_sha256_before": "b1488b5eb8f1e8d7b0e3b4bbb7dc594d1c353a13584d379c6ec96fad5d1ec64d",
+  "frozen_dispatcher_and_budget_match_HEAD": {
+    "src/saferev/model_runtime/budget.py": true,
+    "src/saferev/model_runtime/cloud_probe.py": true,
+    "src/saferev/model_runtime/context_probe.py": true
+  },
+  "historical_evidence_sha256": {
+    "attempts.json": "2f61053944d7be13ec1a8449792cc2c50232abf2234353d7bb8c4929cb56c37b",
+    "compact-propose.actual.raw.json": "f39b276ac5d639eed5759569c68389c85b2c222219d8c7f6abfb420f1013379c",
+    "compact-propose.actual.request.json": "25f1cbf51cafef9e08346992f451eb38c288cc02f0318d23610ffe0393b1edf6",
+    "manifest.json": "242b8219ba2571490e8cda929b41477c952e5db4166d97500939682c0bd4b18c",
+    "result.json": "7a72d355d1a162a64b8ac7180dc6059b69fddff583141342c82065f07f7f5101"
+  },
+  "inspection_seconds": 0.0022851249668747187,
+  "new_inference_authorized": false,
+  "new_model_calls": 0,
+  "source_access_or_registry_writes": 0
+}

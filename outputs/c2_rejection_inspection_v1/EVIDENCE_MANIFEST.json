@@ -1,0 +1,75 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 3375,
+      "sha256": "ea1fe5fe77aaa1a2b0c1e6fa0a036528f390bc8d6e6d7faee6ea8637cd9c0f15"
+    },
+    "actual_preservation.json": {
+      "bytes": 1186,
+      "sha256": "562212873a0d4c4292bb085c27e72d5d9fe41521558a01d0f1fd156e0837df70"
+    },
+    "actual_receipt.json": {
+      "bytes": 1247,
+      "sha256": "6ce8346a7f124b7c3ce6c1c324f821ac31ef22696cd01e143931495f55885f95"
+    },
+    "actual_verification.txt": {
+      "bytes": 927,
+      "sha256": "4ff0ce483762743f421537c44bde19a9a4cf4a49c1502fe3ca86a1771aecdd1c"
+    },
+    "cli_receipt.json": {
+      "bytes": 1201,
+      "sha256": "ab7fec3dc09e746c02d7282f3526d37399d96e53d4d2f923e3f2394c8b73051b"
+    },
+    "focused.txt": {
+      "bytes": 99,
+      "sha256": "503beff650d9c1115d136d3e4b526268351b6407e76552b6d2d0bea921354355"
+    },
+    "focused_initial.txt": {
+      "bytes": 99,
+      "sha256": "d05d4f014413c488234bc07d100827758ddfd3d4c7170bbcaec64428642998c8"
+    },
+    "mypy.txt": {
+      "bytes": 45,
+      "sha256": "d197d6017d587f21ad64746c2d6847a7ecaac183b973fcf4aa19a188a269cd3f"
+    },
+    "pytest.txt": {
+      "bytes": 2280,
+      "sha256": "77bd4192da6d889bc10643cebb6ea4c033d9ebbb259007466fc05642c41fa7fe"
+    },
+    "pytest_loopback.txt": {
+      "bytes": 1552,
+      "sha256": "86c552d5f9685056ea455e547d031173a3f6e41e8693eaaeddaa478d3fdb6a81"
+    },
+    "registry_snapshot.json": {
+      "bytes": 420,
+      "sha256": "4e42d1acc13f316f225beb2377a6a2a17c870418e02e1f2842a627d73cadad9a"
+    },
+    "ruff.txt": {
+      "bytes": 224435,
+      "sha256": "237b0faadad5960dae100ba2981b4b87438bdbed69f0ebffce5da3f0178a5cbb"
+    },
+    "ruff_baseline.json": {
+      "bytes": 1168,
+      "sha256": "e878db359a6f323e01b7a1a32c01f9ca38a337f8da6479146950c81e821eba17"
+    },
+    "ruff_changed.txt": {
+      "bytes": 19,
+      "sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    "ruff_findings.json": {
+      "bytes": 149737,
+      "sha256": "c3b7a9995d26ca572a8bfff8afeefbcb2bc13a8b1a1d4acc33c9c48d8aa0ac55"
+    },
+    "sync_status.json": {
+      "bytes": 415,
+      "sha256": "a573808872a81089e010b7d97d6addaa755a3c11c0e17e93feffe76448a24a88"
+    },
+    "verify_actual.py.txt": {
+      "bytes": 3546,
+      "sha256": "803f499c2fb0e982a25d3f9043b94d1c84f4774f819264670bb6397b9900ceec"
+    }
+  },
+  "includes_failures": true,
+  "new_dispatch_authorized": false,
+  "new_model_calls": 0
+}

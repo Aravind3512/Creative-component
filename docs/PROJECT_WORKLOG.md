@@ -2,11 +2,28 @@
 
 Project status and worklog. Existing internal prototype/package name: SafeRev.
 
-Last reviewed: **October 16, 2026 (America/Chicago)**. This is the running explanation of
+Last reviewed: **November 22, 2026 (America/Chicago)**. This is the running explanation of
 what was changed, why, what was verified, and what should happen next. Update it after
 every meaningful project task using [STEP2_WORK_PROMPT.md](STEP2_WORK_PROMPT.md).
 Historical entries describe the evidence available at that time; newer audits supersede
 older counts without erasing them.
+
+## Current status — November 22, 2026
+
+User explicitly selected series PRD continuation. Week-one outcome is PARTIAL after
+the fixed October25deadline: W1–W3 bounded evidence exists, W4/W5 actual real model/
+disposition incomplete, W6 unrun, W7 partially proved. No deadline/budget reset.
+New read-only C2 rejection inspector/CLI and Pipeline receipt export are implemented;
+original HTTP401failure, completion flag0, reservations/raw/catalog unchanged.
+61focused/UI pass; full1292pass/1skip/21subtests40.44seconds with loopback permission;
+strictMypy113files/changed Ruff/diff pass. Whole Ruff retains298pre-existing findings
+in five unchanged builders. Evidence outputs/c2_rejection_inspection_v1/; detailed
+entry appended. No inference/source access. Counts14qualification/0study, caps16/88/104.
+GitHub fetch failed authentication; local save pending, remote sync unverified.
+Next: preserve owned local checkpoint; actual target setup evidence and a separately
+approved qualification protocol precede real model continuation. No unchanged retries.
+
+## Historical status snapshot — October 16, 2026
 
 Current migration status: private GitHub checkpoint persistence is authorized and
 verified; follow docs/maintenance/GITHUB_SYNC.md. Step1 remains complete.
@@ -7565,3 +7582,65 @@ No product tests rerun for the title edit. Registry snapshot reproduced unchange
 189450082raw bytes and existing archive; remote fetch succeeded. No research/model/
 source/reserved-data or ISU/Nova operation. Existing unrelated readiness files remain
 untouched. Next immediate step: team review/rehearse and confirm submission policy.
+
+
+### November 22, 2026 — PRD continuation: bound C2 rejection inspection and partial outcome
+
+Goal: advance W4/W5/W7 failure accounting without compute, retries, credential changes
+or modifying frozen experiments. User explicitly chose series. Existing checkout/main,
+recovered ae29fc073b9f3b3dffb9755467f9ecc6e548dcf2; preserve unrelated modified
+data/saferev.db, untracked raw captures and October24 readiness files/artifacts.
+
+Changed src/saferev/model_runtime/cloud_rejection.py: additive bounded mode=ro,
+query_only transaction inspector and stdout-only CLI under model-integration ownership.
+Five fixed historical hashes bind manifest, terminal result, full attempt snapshot,
+request and25raw bytes to the ledger. Exact stopped attempt/completion flag retained;
+tampering, hidden tagged calls, invalid cumulative counts and missing/symlinked inputs
+fail explicitly. Only sanitized metadata leaves the boundary. No dispatcher/ledger
+construction, source admission, HTTP call or write. Receipt is retained HTTP401evidence,
+NOT generation completion/backend-shutdown proof, sign-in repair or inference clearance.
+
+Changed src/saferev/ui/qualification_history.py: on-demand Pipeline C2 panel/JSON
+download; failed reload hides prior results and arbitrary error text. Existing Q2
+inspection remains available. Added tests/test_cloud_rejection.py for historical
+copied evidence, substitutions, original flag preservation, hidden owned attempts,
+chunk ordering/segmentation, missing/symlink paths, CLI output and full-app lazy/
+failed-reload behavior. Reproduction guide, architecture/ownership and state updated.
+outputs/c2_rejection_inspection_v1 retains receipt, byte proofs, driver, test failures
+and final checks, plus exact existing lint classification. No new tracker/service.
+
+Checks:61focused/UI pass6.80seconds. Initial full1291pass/1fail/1skip/21subtests in
+41.89seconds: existing ISU busy-port test blocked by sandbox loopback socket permission.
+Approved unchanged full rerun1292pass/1Linux-only skip/21subtests40.44seconds; no test
+expectation weakened. Strict Mypy113files and changed-file Ruff pass. Whole Ruff FAILS
+298findings, all in five older presentation/report scripts byte-identical to HEAD;
+pyproject.toml unchanged. ruff_baseline.json records codes/paths/hashes. No artifact
+rewrite or lint exclusions. Maintained diff and actual CLI pass.
+
+Actual receipt inspection0.0022851249668747187seconds with HTTP-client/dispatch-ledger
+construction forbidden. Live research.sqlite and all five evidence files byte-identical.
+budget.py/cloud_probe.py/context_probe.py unchanged from HEAD.14qualification/0study,
+caps16/88/104, original C2 FAILED_STOPPED/server_complete0 retained; no annotation or
+verification. No source fetch/admission, model call, reserved access, research-store
+execution or registry write. New protocol must still explicitly handle upstream
+uncertainty; this inspector cannot clear it or restart C2/Q2.
+
+Overdue week-one outcome recorded PARTIAL after original2026-10-25T05:30:32Zdeadline.
+Bounded W1–W3 evidence remains; W4/W5 real model/disposition and W6study incomplete,
+W7 target/fresh-install/final real reproduction unverified. Original research gates
+unchanged; no acceptance waiver, deadline extension, budget reset or overall closure.
+Observed verification phase began2026-11-22T18:56:39Z; earlier recovery duration and
+historical cumulative active total UNKNOWN. Scheduling gaps are not active work.
+
+Registry snapshot refreshed: unchanged189450082raw bytes/SHAe1a6178daa33c0c7ee5ec95607983f7b82f509300fc5378cd7a0acddc425eaa4,
+existing32647777byte archive. First fetch blocked .git/FETCH_HEAD in sandbox; approved
+retry reached origin but failed Invalid username or token. No credentials inspected/
+changed, no fresh remote HEAD proof or push. Preserve owned local checkpoint and mark
+remote sync pending; no repeated unchanged authentication retries.
+
+Next: complete local checkpoint; actual chosen-server setup/resource/model/endpoint
+results and a separately approved finite qualification decision precede inference.
+Receipt informs that decision but grants no dispatch or backend-completion clearance.
+No duplicate source/hardware/SSH scans. Future12authored+1real at78<=88calls is
+feasible, not selected/frozen/authorized. Continue concrete recovery defects when
+evidenced; no unrelated feature expansion around mandatory model/study gates.

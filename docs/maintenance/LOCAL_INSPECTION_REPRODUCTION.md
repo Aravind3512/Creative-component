@@ -185,6 +185,34 @@ Actual app/hash preservation and required check results are retained in
 `outputs/week_one_context_q2/actual_terminal_resume.json`; inspection does not rerun
 that experiment. New inference still needs a separately approved finite protocol.
 
+## Retained C2 authentication rejection — read only
+
+Open **Pipeline → Actual cloud diagnostic · C2 authentication rejection** and click
+**Inspect retained C2 rejection**. The panel verifies five externally pinned saved
+files against a read-only ledger transaction before showing sanitized metadata.
+**Download verified C2 rejection receipt** exports JSON without source/prompt/error
+text. A failed verification withholds the result; it never creates a replacement
+database or repairs evidence. Loading the app alone does not inspect C2.
+
+Equivalent stdout-only CLI from the repository root:
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -m saferev.model_runtime.cloud_rejection \
+  --database outputs/week_one_qualification_v1/research.sqlite \
+  --artifacts outputs/ollama_cloud_c2_connectivity_v1
+```
+
+The receipt records the original HTTP401/25-byte rejection, FAILED_STOPPED attempt,
+NOT DISPATCHED verification and unchanged catalog. It does not claim completed model
+generation or backend shutdown. The original completion flag remains0; neither this
+screen nor CLI changes reservations, signs in, calls a model, clears that flag or
+authorizes new inference. Qualification remains14/0study, caps16/88/104 as of the
+November22inspection. C2 cannot be retried. A new finite approved protocol must
+explicitly account for the rejection and any backend uncertainty before dispatch.
+
+Evidence/checks: `outputs/c2_rejection_inspection_v1/README.md`. No new server or
+provider setup is needed to use this historical inspection.
+
 ## Readable source change report
 
 Open **Revision research → Development fields → Inspect saved development views**.

@@ -1,5 +1,28 @@
 # Architecture and execution reference
 
+## November 22 — Additive C2 rejection inspection
+
+model_runtime/cloud_rejection.py owns historical HTTP401evidence inspection under
+model integration; ui/qualification_history.py renders it on demand in Pipeline.
+The model-runtime module depends only on standard-library I/O/SQLite/dataclasses and
+existing canonical-digest/strict-JSON helpers. It does not instantiate stores, model
+gateways or dispatch ledgers. No runtime provider/permit/budget contract is changed.
+
+Input: existing research.sqlite plus five fixed-hash C2 files (manifest, terminal
+result, attempt snapshot, request, raw response). Bounded reads and one mode=ro,
+query_only SQLite transaction bind the single stopped annotation, exact result and
+request, contiguous raw chunks, immutable external pins and cumulative ceilings.
+Output: CloudRejectionReceipt sanitized metadata or explicit failure. Original flag0
+and all historical rows/bytes persist; no source/label fields or arbitrary error text
+are returned. It proves retained HTTP rejection only, not upstream backend completion
+or new dispatch authority. Frozen C2/Q2/budget modules are unchanged.
+
+Entry: `.venv/bin/python -m saferev.model_runtime.cloud_rejection --database <sqlite>
+--artifacts <C2-folder>` prints JSON only. Existing UI adds a receipt download and
+withholds failed reloads. Tests: tests/test_cloud_rejection.py plus existing Q2/cloud/
+Pipeline checks. Reproduction guide documents actual paths; retained verification
+and known whole-repository lint failures: outputs/c2_rejection_inspection_v1/.
+
 Project: **Can Language Models Understand What an Update Actually Changes?**
 Inspected October 12, 2026. Current status is in [STATE.md](STATE.md); intended future
 architecture and acceptance gates are in [the requirements](../PROJECT_REQUIREMENTS.md).
