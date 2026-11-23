@@ -1,3 +1,27 @@
+## November 23 — Shared private execution ledger verified locally
+
+User excludes SSH, Nova Slurm and related integration; series non-Nova implementation
+continues. OperationalLedger now shares ingestion/stage/recovery/finalization rules
+between the existing SQLite reference and an optional private PostgreSQL operator
+backend. Migration004 prepares private tables and atomic retained-intake transfer;
+exact raw/source normalization is reparsed, original rows retained as TRANSFERRED,
+and immutable receipts recover lost commit acknowledgments without duplicate jobs.
+
+Review found/fixed a fields-only finalization gap: retained prior scope is now checked
+too. Legacy interrupted work without prior_scope requires review, never silent repair
+or replay. PublicSnapshot v1 and public runtime boundary are unchanged. Actual capture
+inference remains disabled; no source/model/registry/cloud/Nova activity occurred.
+
+Checks:105focused passed7.63s; full1,414passed/1skipped/21subtests57.10s; strict Mypy130
+files and changed Ruff/diff pass. Whole Ruff retains298pre-existing findings in five
+unchanged builders. Actual prepared SQL/shared Python runs in disposable PGlite0.5.17;
+real wire/TLS/Supabase gateways and simultaneous-session behavior are unverified.
+Evidence: outputs/hosted_ledger_v1/. No production dependency installed in .venv.
+Next: checkpoint this usable increment, then connect guarded offline collector/vault/
+intake orchestration and refresh local packaging. Nova transport/qualification remains
+open and excluded. Original14qualification/0study,16/88/104ceilings, PARTIAL October25
+outcome and reserved/reference gates remain unchanged. Unrelated user work preserved.
+
 ## November 22 — Standalone requirements/design Draft Version 3 delivered
 
 New artifact: output/pdf/Design_SC_CC_1_v2.pdf. Content is Draft Version 3; the filename

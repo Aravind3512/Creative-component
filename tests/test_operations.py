@@ -1,5 +1,6 @@
 """Operational reference ledger/domain checks; no live source, model or reserved data."""
 
+import json
 import sqlite3
 from datetime import UTC, datetime, timedelta
 
@@ -316,3 +317,24 @@ def test_late_old_arrival_cannot_reset_source_clock_guard(store, clock_step):
     process_item(store, item, AuthoredControl(), allow_apply=True)
     record = store.snapshot(datetime.now(UTC)).records[0]
     assert record.status == "DEFERRED" and record.recorded == latest.fields
+
+
+def test_catalog_scope_is_part_of_expected_state_guard(store):
+    first = authored_observation("WZDX", 1)
+    store.ingest(first)
+    process_item(store, store.claim(datetime.now(UTC)), AuthoredControl(), allow_apply=True)
+    store.ingest(authored_observation("WZDX", 2))
+    item = store.claim(datetime.now(UTC))
+
+    class ConcurrentScope(AuthoredControl):
+        def generate(self, stage, payload, sink):
+            result = super().generate(stage, payload, sink)
+            if stage == "verification":
+                with sqlite3.connect(store.path) as db:
+                    db.execute("UPDATE op_catalog SET scope=?", ('{"road_names":"CONCURRENT"}',))
+            return result
+
+    with pytest.raises(ValueError, match="scope"):
+        process_item(store, item, ConcurrentScope(), allow_apply=True)
+    with sqlite3.connect(store.path) as db:
+        assert json.loads(db.execute("SELECT fields FROM op_catalog").fetchone()[0]) == first.fields

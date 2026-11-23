@@ -1,5 +1,55 @@
 # Architecture and execution reference
 
+
+## November 23 — Shared private execution ledger
+
+`operations/store.py` now owns OperationalLedger business rules and the existing
+OperationalStore SQLite backend. `operations/database.py` defines the small typed SQL
+boundary; `operations/postgres.py` adapts those same statements to parameterized
+Psycopg PostgreSQL. No frozen research module or persisted research schema changed.
+
+Reviewed preparation migration `deploy/supabase/004_private_execution.sql` follows
+002/003 and creates the private observation/identity/catalog/job/stage/receipt tables.
+RLS and revoked public grants keep these outside the public API. Existing service-role
+access is retained; no role, credential, migration or actual cloud connection is created.
+The optional `saferev[postgres]` extra is operator-only. Environment inputs are
+SAFEREV_OPERATIONS_DATABASE_URL and SAFEREV_OPERATIONS_CA_FILE; the latter must name a
+trusted existing CA file. Verified TLS, ten-second connection/statement timeouts,
+five-second lock timeout and explicit transactions are enforced. Constructor validates
+existing schema/engine markers, never provisions storage. No automatic retry occurs.
+
+Write transactions share a PostgreSQL advisory lock; reads use a repeatable-read
+snapshot. PostgreSQL owns execution lease expiry and analysis time. Raw stage responses
+remain binary, capped at128000bytes and retained before validation. Completed stages
+can resume; uncertain completion blocks dispatch. Final catalog/result writes are
+atomic and compare both prior field digest and prior scope. WorkItem.prior_scope is
+private retained input; legacy interrupted items without it require explicit review,
+without migration, repair or resampling. PublicSnapshot v1 is unchanged.
+
+PostgresStore.ingest_intake revalidates IntakeLease and reparses selected CAP/GTFS/WZDx
+identity from exact raw bytes through operations/domain.verify_raw_observation. One
+transaction retains the observation, optional deduplicated job and transfer receipt,
+then advances the existing intake row to TRANSFERRED. No row/raw deletion occurs.
+Lost commit acknowledgment is resolved by reading the same immutable receipt with the
+same source binding; no inference is performed. Direct captured-source ingest is denied.
+The intake lease/receipt still grants no model authority, and process_item continues
+to reject OPERATIONAL_CAPTURE inference. AuthoredControl remains a software fixture.
+
+This is a trusted operator database backend, independent of Nova. The agreed future
+outbound HTTPS worker transport is not implemented or changed by this increment.
+SSH, Slurm, cluster scheduling and GPU qualification remain excluded by the user.
+Public UI/export never imports this backend or its credentials.
+
+Verification: tests/test_postgres_operations.py executes actual migrations/shared
+Python behavior through tests/operational_postgres_bridge.mjs in disposable PGlite.
+Set SAFEREV_PGLITE_PREFIX to a directory containing @electric-sql/pglite0.5.17 and run
+`.venv/bin/pytest -q -p no:cacheprovider tests/test_postgres_operations.py
+ tests/test_postgres_boundary.py`. Without that explicit optional test runtime the
+PostgreSQL integration cases skip. The bridge uses stdio and no listener. Actual
+Psycopg wire/TLS, Supabase gateways, managed permissions and simultaneous sessions
+remain unverified. Evidence: outputs/hosted_ledger_v1/. No source/model/registry calls.
+
+
 ## November 22 — Refreshed local runtime package
 
 outputs/local_release_v1 contains source archive, wheel, exact source manifest and
@@ -30,8 +80,8 @@ claim up to20records, inspect and release. PostgreSQL timestamptz identity prese
 microsecond source time. Row locks/SKIP LOCKED and server-clock30minute leases support
 exclusive intake handling and expired-lease recovery. This is not model-stage recovery:
 IntakeLease has execution_authorized=false and cannot replace WorkItem/host permits.
-There is deliberately no destructive acknowledgment before the durable execution/
-catalog ledger is connected. No public UI/import/export changes. Construction makes
+There is no destructive acknowledgment; migration004 now adds atomic retained
+transfer into the shared execution/catalog ledger described above. No public UI/import/export changes. Construction makes
 no network call; requests have explicit byte bounds, no redirect and no blind retry.
 
 Tests: tests/test_operational_intake.py; representative PGlite Storage/RPC checks in
@@ -79,8 +129,8 @@ Source-clock ordering uses normalized UTC microseconds, not last arrival or SQLi
 julianday (which loses sub-millisecond precision). Clock-only duplicate content avoids
 new work; failures/uncertain backend completion
 survive restart. Single-worker leases, stage request/config binding, raw-before-parse,
-saved successful stages and atomic final CAS are local reference behavior. Exact raw
-source capture/vault integration and hosted private queue are still unfinished.
+saved successful stages and atomic final CAS are local reference behavior. Guarded collector/vault orchestration and actual hosted activation remain unfinished;
+the private intake and execution preparation are described above.
 
 Public UI depends on contracts/publication and existing read-only helpers, never the
 OperationalStore/worker/publisher. Publication supports bounded local JSON or one fixed

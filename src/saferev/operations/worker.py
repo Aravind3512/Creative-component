@@ -5,7 +5,7 @@ from typing import Protocol
 
 from saferev.operations.contracts import Annotation, Verification, WorkItem
 from saferev.operations.domain import check_annotation, expected_partition
-from saferev.operations.store import OperationalStore
+from saferev.operations.store import OperationalLedger
 from saferev.research_contract import canonical, digest
 from saferev.research_model import RawSink
 
@@ -41,7 +41,7 @@ class AuthoredControl:
 
 
 def process_item(
-    store: OperationalStore, item: WorkItem, gateway: Gateway, *, allow_apply: bool
+    store: OperationalLedger, item: WorkItem, gateway: Gateway, *, allow_apply: bool
 ) -> None:
     """Retain stage outputs, withhold annotation reasoning from verification, then CAS.
 

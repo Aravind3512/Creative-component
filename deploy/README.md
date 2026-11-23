@@ -1,8 +1,9 @@
 # SafeRev public release: implementation and activation
 
 The local authored workflow and read-only interface work. The public service is
-**not deployed**. The private raw-vault adapter is offline-tested; hosted operational queue, collectors
-and qualified Nova inference are still required. Canonical status and progress remain in
+**not deployed**. The private vault, intake and shared execution-ledger preparation
+are locally tested; guarded collector orchestration and actual hosted activation
+remain open. Nova work is excluded under the current user instruction. Canonical status and progress remain in
 [STATE](../docs/project/STATE.md) and the [worklog](../docs/PROJECT_WORKLOG.md).
 
 ## One pipeline, two clocks
@@ -34,8 +35,8 @@ flowchart TD
 ```
 
 This is the target flow. Current local controls exercise Q → A → V → H → P → U
-with explicitly AUTHORED examples. They do not call an LLM. C/R, the hosted Q/D
-adapter and real GPU admission have not been connected. NWS operational records
+with explicitly AUTHORED examples. They do not call an LLM. Hosted Q/D is now prepared and tested locally, including atomic retained-intake
+transfer. C/R orchestration and actual hosted activation are not connected. NWS operational records
 need the bound CAP body, not only a JSON alert stub. Missing context defers changes;
 CAP cancellation is a lifecycle signal and never an inferred all-clear.
 
@@ -132,7 +133,8 @@ bind the receipt's exact hash/length to the selected source before enqueuing; ne
 a hash nor an uploaded object grants source admission or research access.
 See [standard uploads](https://supabase.com/docs/guides/storage/uploads/standard-uploads)
 and [Storage access control](https://supabase.com/docs/guides/storage/security/access-control).
-Next implement/test the private hosted queue, then connect admitted collectors.
+The private queue/ledger preparations below are now implemented; next connect
+guarded collector orchestration without activating source capture.
 
 ## Prepare Nova and the finite operating campaign
 
@@ -164,8 +166,8 @@ record the missed window; do not resample uncertain calls or auto-increase limit
 
 ## Remaining delivery order
 
-1. Implement and verify the private hosted queue, connect the offline-tested raw vault,
-   and integrate guarded collectors.
+1. Connect the locally tested vault/intake/execution boundaries through guarded
+   collector orchestration; keep source activation behind finite campaign approval.
 2. Obtain Nova resource facts, prepare the exact qualification and operating manifests.
 3. Qualify the backend; integrate real annotation, separate verification and host checks.
 4. Run recovery/permission checks on the actual hosts; conduct the frozen five-method
@@ -188,11 +190,41 @@ authenticated roles cannot access the table or call its RPCs.
 
 This queue stores retained observations for later admission. It is separate from the
 execution ledger: no intake lease permits an LLM call, and there is no destructive
-acknowledgment/delete API. Hosted catalog and model-stage reservation/finalization must
-be connected atomically before consumed intake can be archived. The current local
-reference ledger remains the executable authored control. Gateway behavior, real
+acknowledgment/delete API. Migration004 and PostgresStore now connect retained intake atomically to private
+observation/job/receipt persistence. Catalog and model-stage rules are shared with
+the local reference ledger; both can exercise authored controls. Original intake rows
+remain retained as TRANSFERRED; there is no archive/delete operation. Gateway behavior, real
 multi-session races and actual project permissions still need target integration tests.
 
 For the user's Nova explanation and optional read-only readiness steps, see
 [Nova readiness](NOVA_READINESS.md). Continue local development and packaging while
 login/project details are unknown; no new setup question or activation is implied.
+
+
+## Private execution preparation, without activation
+
+Apply `004_private_execution.sql` only after reviewed002/003 in an explicitly selected
+project. It prepares private catalog/job/stage/transfer tables and TRANSFERRED intake
+status; the client never applies migrations. No project is currently activated.
+`PostgresStore.from_environment()` is the trusted operator API. It requires an
+operator-installed optional `saferev[postgres]` extra, an explicit Supabase database URL
+in SAFEREV_OPERATIONS_DATABASE_URL, and the provider's trusted CA file path in
+SAFEREV_OPERATIONS_CA_FILE. Keep both in operator secure settings; no database URL,
+password or service credential belongs in the public Streamlit host/export.
+
+The API verifies the existing schema and enforces TLS hostname/certificate validation.
+`ingest_intake(lease, raw)` checks exact source bytes and selected normalized identity,
+then commits observation, optional job, receipt and TRANSFERRED status together.
+A failed transfer rolls back together. If the commit acknowledgment is lost, inspect
+or repeat the same bound transfer to read its immutable receipt; no model call occurs.
+A clock-only unchanged version is retained without another model job. Do not delete
+or re-enqueue retained stages to resolve uncertain inference.
+
+The shared ledger retains raw model stages, supports validated-stage recovery, blocks
+uncertain completion, and atomically compares prior field values and scope before
+finalizing. Actual capture inference is still disabled; tests use authored controls.
+This database API is independent of the future Nova HTTPS worker transport. Current
+work leaves SSH, Slurm, scheduling and GPU qualification untouched. Local PGlite tests
+exercise actual SQL semantics; real managed database/TLS/REST/Storage permissions and
+concurrent sessions still require target checks before use. See
+`outputs/hosted_ledger_v1/` and the canonical architecture for exact verification.

@@ -398,3 +398,24 @@ assessment-only experiment, real pair first then exposed unchanged control; max4
 prospective16qualification/88study/104total, stop first operational failure. Requires
 exact full-input preflight/pinning and preserves all old failures and execution guards.
 This is neither new runtime qualification by assertion nor study-dispatch permission.
+
+
+## November 23 — Shared ledger and retained transfer, without Nova integration
+
+Reuse one OperationalLedger implementation for isolated SQLite and private PostgreSQL
+rather than maintaining divergent annotation/recovery/application policies. Add only
+a small parameterized SQL adapter and optional operator driver. Keep the existing
+public API/export and research paths separate. PostgreSQL server time owns its leases;
+serialized write transactions and prior fields/scope checks guard finalization.
+
+Intake transfer retains an immutable receipt and the original row, atomically with
+observation/job persistence. TRANSFERRED is ownership bookkeeping, never model
+admission. Repeating the same transfer after a lost commit acknowledgment reads the
+retained receipt; it cannot start inference. Verify exact raw/source normalization
+before transfer. Old interrupted WorkItems without a retained prior scope fail closed
+and require review; do not invent missing context or resample successful stages.
+
+Direct PostgreSQL is a trusted non-Nova operator boundary only. Future outbound HTTPS
+worker transport is still open. Do not use this component to connect SSH, Slurm or
+cluster jobs while the user's exclusion applies. No actual cloud migration or model
+execution is implied by local PostgreSQL-WASM test success.

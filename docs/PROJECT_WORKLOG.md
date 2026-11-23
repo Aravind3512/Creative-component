@@ -8039,3 +8039,81 @@ Receipt: outputs/design_v3/github_checkpoint.json. Final authoring Ruff/format a
 staged diff checks pass. No unchanged application tests rerun. Prior drafts and
 unrelated user database/raw files remain untouched. Next: user review of the delivered
 standalone draft; development status and open research/runtime gates are unchanged.
+
+## November 22 — Non-Nova implementation continuation started
+
+User authorized all remaining software work except SSH, Nova Slurm and related
+integration. Continue in the established series mode; no remote cluster access,
+GPU qualification, job submission or schedule changes. Next bounded unit is the
+private execution/catalog/stage ledger and atomic intake handoff. Keep actual capture
+inference and protected research gates disabled until their separate prerequisites.
+
+Codebase-memory index is dated October18 and lacks the new operations paths; checked
+coverage and read the relevant source directly instead of treating graph absence as
+proof. Extracted the existing operational business rules into OperationalLedger,
+retaining the public OperationalStore interface and isolated SQLite schema. Added a
+private PostgreSQL transaction boundary/preparation migration, raw-source revalidation
+and retained transfer receipts; actual database connection is not configured/run.
+Initial focused43tests pass. Initial Mypy protocol/config typing findings and Ruff
+findings are retained in outputs/hosted_ledger_v1/; correction/integration checks are
+in progress. No app completion or hosted success is claimed. Next: run shared behavior
+against disposable PostgreSQL, verify rollback/lease/raw/stage/CAS boundaries, then
+complete the required full checks and checkpoint. Unrelated local work is preserved.
+
+## November 22 — Shared PostgreSQL ledger initial integration results
+
+34 PostgreSQL/boundary checks pass in5.61s; strict Mypy130source files passes.
+Disposable PostgreSQL-WASM executes the actual prepared schema and shared Python
+worker/ledger calls through a test-only stdio adapter, without opening a socket.
+Covers all four authored families, exact-raw intake transfer, idempotent receipts,
+rollback after partial transfer/finalization, binary stage bytes, saved-stage resume,
+uncertain-completion stops, server-clock leases and public/service-role permissions.
+Initial teardown timeout was a test-harness stdin lifecycle issue; fixed closing the
+owned pipe and retaining the initial failure. No actual PostgreSQL wire/cloud service
+or concurrent-session proof is claimed. Production optional driver is isolated and
+requires verified TLS plus an explicit trusted CA. Public reads remain unchanged.
+
+Implementation decision: the private PostgreSQL operator backend is independent of
+Nova and does not activate or select the future worker transport. The agreed outbound
+HTTPS worker connection is still a separate integration boundary; no Nova transport,
+SSH, Slurm or scheduling work is performed under the current exclusion. Final-state
+scope/CAS review is in progress before full verification. Next: finish that review,
+full checks and a coherent checkpoint, then continue non-Nova collector software.
+
+
+## November 23 — Shared private execution ledger verified
+
+Goal: make private intake, durable jobs/stages and guarded catalog updates one
+restart-safe operational unit without Nova integration. Factored existing business
+rules into operations/store.OperationalLedger; added database protocols and optional
+PostgresStore, private migration004, exact raw/source revalidation, TRANSFERRED intake
+status and immutable atomic transfer receipts. Worker accepts the shared ledger; demo
+can expose authored fixture bytes. No pinned research modules moved/edited.
+
+Review exposed a prior-scope race missed by fields-only CAS. Retained failing case in
+outputs/hosted_ledger_v1/scope_guard_before.txt. WorkItem now retains prior_scope;
+both backends compare fields and scope before committing catalog/result. Legacy
+interrupted items lacking that context fail for review, without changing saved evidence
+or resampling. PublicSnapshot v1 is unchanged. Initial typing/lint/harness failures
+are retained; cleanup closes the owned test bridge instead of leaving a process alive.
+
+Verification:105focused passed7.63s; full1,414passed/1skipped/21subtests57.10s; strict
+Mypy130files, changed Ruff and diff checks pass. Whole Ruff298findings match the same
+five unchanged builders. Actual migrations/shared Python are exercised through
+PGlite0.5.17, including all four authored families, raw binary, rollback, source-order
+precision, server-clock leases, interruption/validated-stage recovery, public denial,
+service-role use, lost commit receipt, dedup and captured-inference denial. Real
+Psycopg/TLS/cloud gateways and simultaneous sessions remain unverified. README/logs
+in outputs/hosted_ledger_v1/ preserve exact commands/results/limits. Architecture,
+decisions, ownership and deploy runbook updated. No installed-environment change.
+
+No actual capture, model call, cloud migration, SSH, Nova Slurm or scheduler action.
+Original budgets/gates remain. Next immediate step: save this coherent GitHub
+checkpoint, then implement guarded collector/vault/intake orchestration offline and
+refresh packaging. Actual finite collection approval is a separate activation gate.
+
+Checkpoint diff note: maintained code/docs pass. Raw initial pytest failure logs
+postgres_initial.txt and scope_guard_before.txt retain six trailing-space diagnostics;
+these original evidence bytes are preserved. Registry snapshot remains189450082bytes,
+SHA e1a6178daa33c0c7ee5ec95607983f7b82f509300fc5378cd7a0acddc425eaa4. Unrelated
+data/saferev.db retains SHA e01f54f83d2cfd2e8a2aaee119a8a27c8be426856a6976ea17f69940d901f2e9.

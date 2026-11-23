@@ -95,6 +95,7 @@ class WorkItem(ContractModel):
     observation: Observation
     prior: dict[str, str]
     prior_sha256: Checksum
+    prior_scope: dict[str, str] | None = None
     blockers: list[str]
     lease: str = Field(min_length=1, max_length=100)
 

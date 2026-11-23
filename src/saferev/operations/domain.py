@@ -237,3 +237,63 @@ def check_annotation(item: WorkItem, annotation: Annotation) -> None:
             raise ValueError("Changed or missing field cannot be credited as preserved")
     if item.blockers and (annotation.changed or annotation.preserved):
         raise ValueError("Unresolved context/scope requires deferral")
+
+
+def verify_raw_observation(observation: Observation, raw: bytes) -> Observation:
+    """Rebuild the selected observation from exact raw bytes before durable intake.
+
+    This proves parser/source binding only. Collection/research admission and model
+    execution permissions are separate, external prerequisites.
+    """
+    from pathlib import Path
+
+    observation = Observation.model_validate(observation)
+    if len(raw) > 20_000_000 or hashlib.sha256(raw).hexdigest() != observation.raw_sha256:
+        raise ValueError("Intake raw bytes differ from the selected observation")
+    path = Path("OPERATIONAL_RAW_REVALIDATION")
+    if observation.family in {"NWS", "IPAWS"}:
+        from saferev.cap import parse_cap_xml
+
+        message = parse_cap_xml(raw, path, source=observation.family).model_copy(
+            update={
+                "source_url": observation.source_url,
+                "archived": observation.archived,
+            }
+        )
+    elif observation.family == "GTFS":
+        from saferev.transit import parse_transit
+
+        messages, _ = parse_transit(raw, path, observation.source_url, 10_000)
+        selected = [m for m in messages if m.message_id == observation.native_id]
+        if len(selected) != 1:
+            raise ValueError("Intake selected transit identity is missing or ambiguous")
+        message = selected[0]
+    else:
+        from saferev.research_model import parse_json
+        from saferev.sources import SourceBatch, _Feature, _wzdx_message
+
+        envelope = parse_json(raw.decode())
+        if not isinstance(envelope, dict) or not isinstance(envelope.get("features"), list):
+            raise ValueError("Intake requires a WZDx feature envelope")
+        matches = [
+            f
+            for f in envelope["features"]
+            if isinstance(f, dict) and str(f.get("id")) == observation.native_id
+        ]
+        if len(matches) != 1:
+            raise ValueError("Intake selected road identity is missing or ambiguous")
+        message = _wzdx_message(
+            _Feature.model_validate(matches[0]),
+            SourceBatch(
+                source="WZDX",
+                fetched_at=observation.collected_at,
+                endpoint=observation.source_url,
+                raw_path=path,
+            ),
+        )
+    rebuilt = project_message(
+        message, raw, observation.collected_at, authored=observation.material == "AUTHORED"
+    )
+    if rebuilt != observation:
+        raise ValueError("Intake normalized observation differs from retained source")
+    return rebuilt

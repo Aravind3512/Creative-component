@@ -35,7 +35,7 @@ class IntakeReceipt(ContractModel):
     id: Checksum
     binding_sha256: Checksum
     duplicate: StrictBool
-    status: Literal["PENDING", "LEASED"]
+    status: Literal["PENDING", "LEASED", "TRANSFERRED"]
     seen_count: StrictInt = Field(ge=1)
     last_collected_at: AwareDatetime
 
@@ -58,7 +58,7 @@ class IntakeLease(ContractModel):
 
 class IntakeStatus(ContractModel):
     id: Checksum
-    status: Literal["PENDING", "LEASED"]
+    status: Literal["PENDING", "LEASED", "TRANSFERRED"]
     seen_count: StrictInt = Field(ge=1)
     last_collected_at: AwareDatetime
     expires_at: AwareDatetime | None

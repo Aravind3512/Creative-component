@@ -15,7 +15,7 @@ from saferev.sources import SOURCES, SourceBatch, _Feature, _wzdx_message
 from saferev.transit import parse_transit
 
 
-def authored_observation(family: Family, version: int) -> Observation:
+def authored_source(family: Family, version: int) -> tuple[Observation, bytes]:
     if version not in {1, 2}:
         raise ValueError("Authored walkthrough has two versions")
     base = datetime(2026, 11, 22, 12, tzinfo=UTC)
@@ -95,7 +95,11 @@ def authored_observation(family: Family, version: int) -> Observation:
                 raw_path=path,
             ),
         )
-    return project_message(message, raw, sent + timedelta(minutes=1), authored=True)
+    return project_message(message, raw, sent + timedelta(minutes=1), authored=True), raw
+
+
+def authored_observation(family: Family, version: int) -> Observation:
+    return authored_source(family, version)[0]
 
 
 def run_demo(database: Path) -> OperationalStore:
