@@ -7876,3 +7876,33 @@ and concurrent upload checks remain unrun. No live transfer/source/model/registr
 action. Public runtime/export unchanged. Next: GitHub checkpoint, then private hosted
 queue implementation; final activation still needs actual project/resources and finite
 approved operating bounds.
+
+## November 22 — Source ordering regression found during hosted-queue preparation
+
+A targeted review found that the new local operational queue compared source time
+against the last arrival, rather than the newest retained source clock. Reproduced:
+14:00 state established → late 13:20 arrival deferred → subsequent 13:40 arrival
+incorrectly passed the clock blocker. The retained failing regression is
+outputs/operational_order_guard_v1/regression_before.txt. This affects new operational
+code only; real inference remains disabled and no catalog/source/research data was
+used. Corrected the comparison to highest parsed source timestamp, with arrival order
+only as a tie-breaker. Focused verification is running; full required checks follow.
+Vault checkpoint e6bd45f141c2ace0a96ab7fc58d15e143efb5d80 was pushed and remote-verified.
+Next immediate step: verify/checkpoint this ordering fix before porting queue behavior.
+
+
+## November 22 — Operational source-order guard verified
+
+Completed the reproduced ordering fix before the hosted queue port. The first fix
+used SQLite julianday; a new 100-microsecond regression exposed its lost precision,
+retained in precision_before.txt. Final implementation registers a deterministic
+UTC fixed-width microsecond normalization function for each connection and orders
+retained source versions by that exact value, using arrival only for ties. Both
+20-minute and 100-microsecond stale-arrival scenarios now defer and preserve newer
+state. No historical database or frozen source was changed.
+
+27 focused tests passed in 0.75s; full suite 1,359 passed, one skipped, 21 subtests
+in 49.46s; strict Mypy 127 files and changed Ruff passed. Evidence and source hashes
+are in outputs/operational_order_guard_v1/. No source/model/reserved/registry action.
+Next: snapshot/checkpoint the fix, then the hosted private intake queue. Actual hosted
+model execution remains disabled; intake leases must never authorize inference.

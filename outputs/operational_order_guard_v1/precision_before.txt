@@ -1,0 +1,48 @@
+.F                                                                       [100%]
+=================================== FAILURES ===================================
+______ test_late_old_arrival_cannot_reset_source_clock_guard[clock_step1] ______
+
+store = <saferev.operations.store.OperationalStore object at 0x10cbadd10>
+clock_step = datetime.timedelta(microseconds=100)
+
+    @pytest.mark.parametrize("clock_step", [timedelta(minutes=20), timedelta(microseconds=100)])
+    def test_late_old_arrival_cannot_reset_source_clock_guard(store, clock_step):
+        # After version2 establishes 14:00, an old 13:20 arrival must not make a
+        # subsequent 13:40 arrival eligible to replace the already newer state.
+        for version in (1, 2):
+            observation = authored_observation("WZDX", version)
+            observation = observation.model_copy(
+                update={"source_time": observation.source_time + timedelta(microseconds=300)}
+            )
+            store.ingest(observation)
+            process_item(store, store.claim(datetime.now(UTC)), AuthoredControl(), allow_apply=True)
+        latest = authored_observation("WZDX", 2)
+        latest = latest.model_copy(
+            update={"source_time": latest.source_time + timedelta(microseconds=300)}
+        )
+        older = latest.model_copy(
+            update={
+                "source_time": latest.source_time - 2 * clock_step,
+                "collected_at": latest.collected_at + timedelta(hours=1),
+                "fields": {**latest.fields, "event_status": "planned"},
+            }
+        )
+        store.ingest(older)
+        process_item(store, store.claim(datetime.now(UTC)), AuthoredControl(), allow_apply=True)
+        middle = latest.model_copy(
+            update={
+                "source_time": latest.source_time - clock_step,
+                "collected_at": latest.collected_at + timedelta(hours=1, minutes=5),
+                "fields": {**latest.fields, "event_status": "closed"},
+            }
+        )
+        store.ingest(middle)
+        item = store.claim(datetime.now(UTC))
+>       assert "Out-of-order source clock" in item.blockers
+E       AssertionError: assert 'Out-of-order source clock' in []
+E        +  where [] = WorkItem(job_id='d1086f19fcd5c7a00bd0d1f47bb6514e99f2bb786f4783e664217df9868905d4', entity_key='a53470786a86e0a359466a...762f091d5db5688b32fb30bd9c9c02e18d7ee855049c7752d7ba8872be', blockers=[], lease='3338851c-9fd0-439d-a27f-1d09c4e46f81').blockers
+
+tests/test_operations.py:315: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_operations.py::test_late_old_arrival_cannot_reset_source_clock_guard[clock_step1]
+1 failed, 1 passed, 25 deselected in 1.70s

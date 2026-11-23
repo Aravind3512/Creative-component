@@ -92,6 +92,16 @@ class OperationalStore:
             self.path.resolve().as_uri() + "?mode=" + mode, uri=True, timeout=5
         )
         with_context.row_factory = sqlite3.Row
+        # SQLite's julianday truncates sub-millisecond source clocks. Normalize
+        # to fixed-width UTC text in Python to preserve exact datetime ordering.
+        with_context.create_function(
+            "op_source_clock",
+            1,
+            lambda value: (
+                datetime.fromisoformat(value).astimezone(UTC).isoformat(timespec="microseconds")
+            ),
+            deterministic=True,
+        )
         try:
             with with_context:
                 with_context.execute("BEGIN IMMEDIATE" if write else "BEGIN")
@@ -126,7 +136,9 @@ class OperationalStore:
             if observation.source_time > observation.collected_at + timedelta(minutes=5):
                 blockers.append("Source clock is ahead of collection")
             previous = db.execute(
-                "SELECT observation FROM op_seen WHERE entity=? ORDER BY rowid DESC LIMIT 1",
+                "SELECT observation FROM op_seen WHERE entity=? "
+                "ORDER BY op_source_clock(json_extract(observation,'$.source_time')) DESC, "
+                "rowid DESC LIMIT 1",
                 (entity,),
             ).fetchone()
             if previous:

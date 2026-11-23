@@ -1,3 +1,17 @@
+## November 22 — Operational source-order guard corrected
+
+Retained failing regressions proved that late older arrivals could reset the source
+clock guard, and that an intermediate SQLite julianday fix lost sub-millisecond
+precision. The guard now orders by fixed-width UTC microsecond timestamps, with
+arrival order only as a tie-breaker. Both older-arrival cases defer without changing
+the newer catalog state. This affects new operations/store.py only, not frozen research.
+Focused: 27 passed in 0.75s; full: 1,359 passed, one skipped, 21 subtests in 49.46s.
+Strict Mypy passed for 127 files; changed Ruff passes. Evidence and both failures:
+outputs/operational_order_guard_v1/. No source/model/registry activity occurred.
+Vault checkpoint e6bd45f was pushed and verified. Next: checkpoint this correction,
+then implement the hosted private intake queue, retaining the same ordering policy
+when the hosted execution ledger is connected. External resource question is pending.
+
 ## November 22 — Private raw-vault increment verified offline
 
 Operator-only raw vault and private bucket/RLS preparation implemented. Source bytes

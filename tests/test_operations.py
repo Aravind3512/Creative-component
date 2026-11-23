@@ -277,3 +277,42 @@ def test_final_write_rejects_expired_lease_and_stale_catalog(store):
         store.complete(item, annotation, review, allow_apply=True, now=now)
     with sqlite3.connect(store.path) as db:
         assert db.execute("SELECT fields FROM op_catalog").fetchone()[0] == '{"cause":"CONCURRENT"}'
+
+
+@pytest.mark.parametrize("clock_step", [timedelta(minutes=20), timedelta(microseconds=100)])
+def test_late_old_arrival_cannot_reset_source_clock_guard(store, clock_step):
+    # After version2 establishes 14:00, an old 13:20 arrival must not make a
+    # subsequent 13:40 arrival eligible to replace the already newer state.
+    for version in (1, 2):
+        observation = authored_observation("WZDX", version)
+        observation = observation.model_copy(
+            update={"source_time": observation.source_time + timedelta(microseconds=300)}
+        )
+        store.ingest(observation)
+        process_item(store, store.claim(datetime.now(UTC)), AuthoredControl(), allow_apply=True)
+    latest = authored_observation("WZDX", 2)
+    latest = latest.model_copy(
+        update={"source_time": latest.source_time + timedelta(microseconds=300)}
+    )
+    older = latest.model_copy(
+        update={
+            "source_time": latest.source_time - 2 * clock_step,
+            "collected_at": latest.collected_at + timedelta(hours=1),
+            "fields": {**latest.fields, "event_status": "planned"},
+        }
+    )
+    store.ingest(older)
+    process_item(store, store.claim(datetime.now(UTC)), AuthoredControl(), allow_apply=True)
+    middle = latest.model_copy(
+        update={
+            "source_time": latest.source_time - clock_step,
+            "collected_at": latest.collected_at + timedelta(hours=1, minutes=5),
+            "fields": {**latest.fields, "event_status": "closed"},
+        }
+    )
+    store.ingest(middle)
+    item = store.claim(datetime.now(UTC))
+    assert "Out-of-order source clock" in item.blockers
+    process_item(store, item, AuthoredControl(), allow_apply=True)
+    record = store.snapshot(datetime.now(UTC)).records[0]
+    assert record.status == "DEFERRED" and record.recorded == latest.fields

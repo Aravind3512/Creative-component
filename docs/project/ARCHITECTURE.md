@@ -36,7 +36,9 @@ Observation → isolated SQLite OperationalStore → annotation/control + separa
 verification/control → host expected-state check → sanitized PublicSnapshot → public
 UI. Actual operational capture inference is refused, not silently mapped to controls.
 Domain fields/scopes and CAP predecessor/lifecycle blockers are in operations/domain.py.
-Clock-only duplicate content avoids new work; failures/uncertain backend completion
+Source-clock ordering uses normalized UTC microseconds, not last arrival or SQLite
+julianday (which loses sub-millisecond precision). Clock-only duplicate content avoids
+new work; failures/uncertain backend completion
 survive restart. Single-worker leases, stage request/config binding, raw-before-parse,
 saved successful stages and atomic final CAS are local reference behavior. Exact raw
 source capture/vault integration and hosted private queue are still unfinished.
