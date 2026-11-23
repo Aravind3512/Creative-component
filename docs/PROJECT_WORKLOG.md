@@ -8164,3 +8164,23 @@ receipt in outputs/hosted_ledger_v1/github_checkpoint.json. Next immediate actio
 checkpoint handoff/package, then guarded collector/source-context and finite campaign
 preparation. Actual activation requires concrete resource/endpoint/window/bound approvals;
 research and reserved gates remain open. SSH/Nova/Slurm stay excluded.
+
+
+## November 23 — Runtime persistence and public export verified
+
+Handoff/package checkpoint7d82fd903e39e7b074ec85ae47ceee2459b6b1b4 is pushed and
+ls-remote verified. GitHub commit API tree3d9371e97fb32a0d01ab9f556cba54a520be372b matches
+local; receipt outputs/local_release_v2/github_checkpoint.json. All162packaged source
+inputs still match their source manifest. User database and active registry hashes
+remain unchanged. Full application checks were not repeated for this export/prose save.
+
+Built separate current public-only runtime outputs/public_runtime_v2:16allowlisted
+files plus hash manifest. Exact exported-entrypoint AppTest passes empty boot with
+actual HTTP construction forbidden; every SafeRev import originates in the export,
+and operator store/PostgreSQL/worker/vault/intake/handoff/publisher remain unimported.
+No raw data, model, queue, registry, service credential or private context is bundled.
+Verification script/result/stderr in outputs/public_runtime_v2_verification/. One
+standard AppTest missing-ScriptRunContext warning is retained; no app exception.
+No deployment or target Linux claim. Next immediate task: guarded collector/source-
+context integration and a concrete finite campaign preparation; actual activation
+still requires its separate exact approvals/resources. SSH/Nova/Slurm remain excluded.

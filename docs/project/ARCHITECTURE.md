@@ -1,5 +1,14 @@
 # Architecture and execution reference
 
+## November 23 — Current minimal public export
+
+outputs/public_runtime_v2 contains16allowlisted runtime/config files and its exact
+EXPORT_MANIFEST.json. It is distinct from the full private project and operator wheel.
+The exported app boots empty using only its exported modules; hashes match, actual
+HTTP construction is forbidden during smoke, and store/PostgreSQL/worker/vault/intake/
+handoff/publisher are absent from imported modules. No data/credentials or deployment.
+Reproduction script and result: outputs/public_runtime_v2_verification/.
+
 ## November 23 — Refreshed local runtime package v2
 
 outputs/local_release_v2 adds the shared database/PostgreSQL backend, handoff and

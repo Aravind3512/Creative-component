@@ -21,8 +21,13 @@ artifacts, PDF drafts, budgets/research gates and unrelated user files remain in
 Ledger checkpoint696131ad5e3bbac35a89470ed7fe6afee6861498 is pushed; GitHub commit/tree
 receipt matches local21d394796355c133a1eda0cec31d402e7591cd79. Receipt/evidence:
 outputs/hosted_ledger_v1/github_checkpoint.json and outputs/private_handoff_v1/.
-Next immediate task: save handoff/package checkpoint, then finite collector/source-
-context integration and campaign preparation. No actual capture without its exact
+Handoff/package checkpoint7d82fd903e39e7b074ec85ae47ceee2459b6b1b4 is now pushed and
+remote-verified; GitHub tree3d9371e97fb32a0d01ab9f556cba54a520be372b matches local.
+Receipt: outputs/local_release_v2/github_checkpoint.json. Separate current public
+export: outputs/public_runtime_v2/ (16allowlisted files plus manifest). Exact hash and
+exported-entrypoint AppTest pass with HTTP construction forbidden and all private
+operator modules absent. Evidence: outputs/public_runtime_v2_verification/.
+Next immediate task: finite collector/source-context integration and campaign preparation. No actual capture without its exact
 approved endpoints/windows/aggregate bounds; no inference without qualified admission.
 The platform is locally reviewable, not deployed. Worklog remains the sole live tracker.
 

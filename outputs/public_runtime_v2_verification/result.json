@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "manifest_files": 16,
+  "hashes_match": true,
+  "actual_http_forbidden": true,
+  "empty_public_app": "PASS",
+  "module_origins": {
+    "saferev": "src/saferev/__init__.py",
+    "saferev.ui": "src/saferev/ui/__init__.py",
+    "saferev.operations": "src/saferev/operations/__init__.py",
+    "saferev.schemas": "src/saferev/schemas.py",
+    "saferev.claim_contract": "src/saferev/claim_contract.py",
+    "saferev.research_contract": "src/saferev/research_contract.py",
+    "saferev.operations.contracts": "src/saferev/operations/contracts.py",
+    "saferev.bounded_http": "src/saferev/bounded_http.py",
+    "saferev.research_model": "src/saferev/research_model.py",
+    "saferev.operations.publication": "src/saferev/operations/publication.py",
+    "saferev.ui.public": "src/saferev/ui/public.py"
+  },
+  "public_host_deployment": "NOT_RUN"
+}
