@@ -175,3 +175,24 @@ record the missed window; do not resample uncertain calls or auto-increase limit
 
 Original research evidence, stopped C2/Q2 attempts and ceilings remain unchanged.
 The November29 target is a new release target, not a reset of the October25 outcome.
+
+## Prepared private intake queue
+
+`supabase/003_private_intake.sql` and `operations/intake.py` prepare a private service-
+only intake boundary. Enqueue requires matching source/blob hashes, byte length and
+existing private object metadata. Duplicate intake retains its original source view
+and records presence count/latest collection time; conflicting bound metadata fails.
+Claims are limited to 20 versions with 30-minute server-clock leases and use row
+locking/SKIP LOCKED. Stale leases cannot release another worker's claim. Anonymous and
+authenticated roles cannot access the table or call its RPCs.
+
+This queue stores retained observations for later admission. It is separate from the
+execution ledger: no intake lease permits an LLM call, and there is no destructive
+acknowledgment/delete API. Hosted catalog and model-stage reservation/finalization must
+be connected atomically before consumed intake can be archived. The current local
+reference ledger remains the executable authored control. Gateway behavior, real
+multi-session races and actual project permissions still need target integration tests.
+
+For the user's Nova explanation and optional read-only readiness steps, see
+[Nova readiness](NOVA_READINESS.md). Continue local development and packaging while
+login/project details are unknown; no new setup question or activation is implied.

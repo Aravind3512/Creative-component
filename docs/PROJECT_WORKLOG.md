@@ -10,24 +10,22 @@ older counts without erasing them.
 
 ## Current status — November 22, 2026
 
-The additive PUBLIC_RELEASE_PRD_2026-11-22.md is approved for series implementation:
-a public read-only Streamlit site, all four source families with core fields, free
-hosting with idle wake-up, and a November 29 target. The local operational/authored
-control and five-page interface increment is VERIFIED; the live release is unfinished.
-Focused: 48 passed in 11.51s. Full: 1,340 passed, one skipped, 21 subtests in 57.09s.
-Strict Mypy passed for 125 source files; changed-file Ruff passed. Whole Ruff retains
-298 pre-existing findings in five unchanged builders. Ten local PostgreSQL-WASM
-permission/CAS checks and macOS export smoke passed. Hosted Supabase, Linux installation,
-real Nova qualification, study and deployment are unrun. Actual inference stays disabled.
-Private raw-vault adapter and preparation migration are also verified offline: 65
-focused tests and full 1,357 passed / one skipped / 21 subtests; Mypy 127 files passes.
-Actual hosted Storage is unrun. Evidence: outputs/private_vault_v1/.
-Evidence: outputs/public_platform_v1/. Git CLI works; merge 50d677d preserves both
-histories. Checkpoint 1388532 was pushed and remote-verified; private hosted persistence
-and collectors are next.
-Supabase and Nova resource names were requested once. Original October 25 PARTIAL
-outcome, research gates, 14 qualification / 0 study calls and 16/88/104 ceilings remain.
-Internal app, stopped C2/Q2, frozen evidence and unrelated local work are preserved.
+The user requests continued local development and packaging while Nova setup is
+unknown. No cloud project/login details are available; no setup question is pending.
+The additive public-release contract remains IN PROGRESS. Local five-page UI, authored
+four-source workflow, private raw-vault adapter and hosted intake preparation are
+implemented and offline-tested. The private execution/catalog and model-stage ledger,
+collector integration, actual qualification/study and public activation are unfinished.
+
+Latest: 83 focused tests passed in 5.25s; full 1,375 passed, one skipped, 21 subtests
+in 47.67s; Mypy: 128 and changed Ruff pass. Whole Ruff still has 298 pre-existing findings
+in five unchanged builders. Thirty-three representative intake SQL/RPC checks pass; actual hosted
+integration/multi-session races are unrun. New wheel/source package and isolated import/
+UI smoke pass using current macOS dependencies; fresh Linux/dependencies are unrun.
+Evidence: outputs/hosted_intake_v1/ and outputs/local_release_v1/. Git history through
+de4f676 is pushed and remote-verified; latest checkpoint next. No source/model calls,
+registry writes, reserved access, deployment or Nova jobs. Original research outcome,
+counters, gates and unrelated local work are preserved. See deploy/NOVA_READINESS.md.
 
 ## Historical status snapshot — October 16, 2026
 
@@ -7906,3 +7904,73 @@ in 49.46s; strict Mypy 127 files and changed Ruff passed. Evidence and source ha
 are in outputs/operational_order_guard_v1/. No source/model/reserved/registry action.
 Next: snapshot/checkpoint the fix, then the hosted private intake queue. Actual hosted
 model execution remains disabled; intake leases must never authorize inference.
+
+## November 22 — Nova explanation and local continuation preference
+
+User permits Nova SSH but does not know its setup; asked for an explanation and
+explicitly requested continued local implementation, development and packaging.
+Explained the proposed separation: web host serves the read-only page; independent
+collectors retain work; Slurm requests finite GPU windows; available GPUs run LLM
+annotation and separate verification, while unavailable GPU capacity leaves work
+waiting. SSH readiness would establish exact host/account/partition/existing runtime,
+not automatically dispatch jobs or pull models. No hostname or project was supplied;
+no Nova connection, cloud deployment or job submission performed. Resource question
+is answered as unavailable/unknown for now; do not repeatedly request setup. Continue
+local software/package work, then document a simple Nova readiness handoff. The private
+intake queue is next; its leases must not grant model execution authority.
+
+## November 22 — Private hosted intake preparation, verification in progress
+
+Continued local development per the user's preference. Added operations/intake.py
+and deploy/supabase/003_private_intake.sql: service-only source/blob binding, retained
+private-object metadata prerequisite, duplicate receipt/presence tracking, bounded
+atomic intake leases, stale/expired lease rejection, inspection and release. Leases
+explicitly grant no execution authority; no destructive acknowledgment exists before
+a durable execution ledger is connected. This is intake transport, not a completed
+hosted execution/catalog adapter. No cloud calls ran. Sixteen mocked HTTP tests and
+33 representative PGlite SQL/RPC/permission checks passed; Mypy 128 files passed.
+Full required suite is running. New deploy/NOVA_READINESS.md explains Nova/SSH/Slurm,
+read-only readiness and the separate finite qualification/operating gates. Next: finish
+checks, package the local implementation and checkpoint; do not deploy or submit jobs.
+
+
+## November 22 — Hosted intake preparation and refreshed local release verified
+
+Goal: continue local software/package delivery while Nova/cloud setup is unknown.
+Added operations/intake.py and migration 003_private_intake.sql for retained observations,
+not model execution. Validated source/blob binding and private object metadata precede
+enqueue. Duplicate intake preserves the source view and records presence; conflicting
+metadata fails. Service-only RPCs issue bounded row-locked intake leases, inspect and
+release; stale leases fail. No destructive acknowledgment or model authority is exposed.
+The durable execution/catalog and stage ledger are explicitly still unfinished.
+
+Checks: 16 new HTTP-contract tests;83 combined focused passed in 5.25s. Full: 1,375 passed,
+one skipped, 21 subtests in 47.67s. Strict Mypy: 128 files / changed Ruff pass. Whole Ruff retains
+298 baseline findings in the same five unchanged builders. Thirty-three PGlite SQL/RPC checks passed
+using representative Storage metadata: permission denial, raw prerequisite, idempotency,
+conflicting binding, bounded/nonoverlapping sequential claims, stale/released/expired
+leases and retained rows. Not actual Storage bytes, hosted REST or multi-session proof.
+Evidence and source hashes: outputs/hosted_intake_v1/. No product test failures in this
+increment. No source/model/registry/reserved access or hosted activation.
+
+Packaging: outputs/local_release_v1/ has a clean allowlisted runtime-source archive,
+158 runtime/guide files, 149 package modules/resources and exact manifests. Built regular
+saferev 0.2.0 wheel offline with retained setuptools 84.2.1 in a disposable target; current
+.venv unchanged. Wheel: 398,481 bytes / SHA 8a671a4373c75ac12bc89479c7e5060b33e6e142ceb4080f7e7160a3d453a68f.
+Every package file matches exported bytes. Regular noneditable --target installation
+imports only installed saferev modules, runs eight authored versions and public empty/preview/
+entity-history AppTest with real HTTP construction forbidden. Current macOS dependencies
+were reused; this is not a fresh dependency/Linux qualification. Build/install/smoke unit
+6.91 seconds, not model or app latency. All raw logs and reproducible harnesses retained.
+Source manifest binds verified pending intake changes with de4f676 base; no datasets,
+raw captures, registries, reference answers, credentials or Git internals are bundled.
+Original research repository retains those records separately. Public-only16fileexport
+remains distinct/unchanged. No old wheel/source/failure artifact was replaced.
+
+User explanation: deploy/NOVA_READINESS.md separates webpage, collectors, SSH and Slurm
+GPU worker, explains waiting when GPUs are unavailable, and lists optional read-only
+readiness commands with placeholders. No host was guessed/contacted and no job/model
+was run. Architecture, deployment guide, ownership and navigation updated. Source-order
+fix checkpoint de4f676 was pushed and verified; latest intake/package persistence follows.
+Next: durable hosted execution/catalog and stage persistence, then guarded collectors;
+actual runtime/operating manifests wait for resource facts and finite approval.

@@ -234,3 +234,7 @@ design: docs/REVISION_CHAIN_DESIGN.md. Real-source adapters/admission remain pen
 
 Canonical status/worklog paths above remain authoritative; the deployment guide is
 not a second tracker. Raw/research/frozen paths remain unchanged.
+
+- [Nova purpose and readiness](../deploy/NOVA_READINESS.md): no jobs or setup required for local preview.
+- [Current local runtime package](../outputs/local_release_v1/README.md)
+- [Private intake preparation evidence](../outputs/hosted_intake_v1/README.md)

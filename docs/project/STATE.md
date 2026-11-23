@@ -1,3 +1,43 @@
+## November 22 — Local platform, intake preparation and package verified
+
+Latest user preference: continue local implementation/development/packaging while
+Nova setup is unknown. Nova SSH is permitted, but no host/account/partition or cloud
+project was supplied. No setup question remains pending. No Nova connection, cloud
+migration, deployment, live collection, model dispatch or new service occurred.
+Explanation/read-only readiness guide: deploy/NOVA_READINESS.md.
+
+Current implementation: five-page public Streamlit UI; four-source core-field projection;
+isolated local queue and authored two-stage controls; raw-vault adapter and private
+bucket preparation; service-only hosted intake preparation with exact source/blob
+binding, duplicate tracking, bounded leases, inspection/release. Intake leases grant
+no model authority, and no destructive acknowledgment exists before durable execution
+is connected. Actual capture inference remains disabled. The hosted execution/catalog
+and stage ledger, collector integration, actual Nova qualification and study remain open.
+
+Latest checks: 83 focused tests passed in 5.25s; full 1,375 passed, one skipped,
+21 subtests in 47.67s. Mypy: 128 source files and changed Ruff pass. Whole Ruff retains
+298 pre-existing findings in five unchanged builders. Thirty-three PGlite intake/RPC
+checks pass; actual Supabase gateway/object bytes/concurrent sessions unrun. Previous
+vault/public SQL checks remain separate evidence. Details: outputs/hosted_intake_v1/.
+
+New local release: outputs/local_release_v1/. A source-only archive and regular wheel
+contain all 149 package code/resource files with exact byte hashes. Wheel: 398,481 bytes,
+SHA 8a671a4373c75ac12bc89479c7e5060b33e6e142ceb4080f7e7160a3d453a68f.
+Offline noneditable target install, eight authored versions and public empty/preview/
+history smoke pass from installed package paths. Uses current macOS dependencies;
+clean Linux/fresh dependency installation unrun. Existing .venv unchanged. Source
+manifest pins pending intake changes alongside base de4f676; same checkpoint retains
+all source/tests/evidence. Minimal public-only export remains separate and unchanged.
+
+Git de4f67645b46ddcc6bdd1191fb82da8f8342a1bc was pushed and remote-verified;
+latest intake/package checkpoint is next. Unrelated database/raw/readiness files remain
+untouched. Registry exact snapshot unchanged; original 14 qualification / 0 study,
+16/88/104 ceilings, PARTIAL October 25 outcome and reserved/reference gates remain.
+Next local increment: durable hosted execution/catalog and model-stage persistence,
+then guarded collector integration; actual activation needs concrete resources and
+finite reviewed approvals. Worklog remains the sole live tracker; deploy/README.md
+shows implemented versus planned boundaries and one complete target pipeline diagram.
+
 ## November 22 — Operational source-order guard corrected
 
 Retained failing regressions proved that late older arrivals could reset the source
@@ -10,7 +50,9 @@ Strict Mypy passed for 127 files; changed Ruff passes. Evidence and both failure
 outputs/operational_order_guard_v1/. No source/model/registry activity occurred.
 Vault checkpoint e6bd45f was pushed and verified. Next: checkpoint this correction,
 then implement the hosted private intake queue, retaining the same ordering policy
-when the hosted execution ledger is connected. External resource question is pending.
+when the hosted execution ledger is connected. The user prefers continued local
+development/packaging while Nova setup is unknown; no resource question remains pending.
+Nova SSH permission is not a finite job/model-dispatch approval. No cloud deployment.
 
 ## November 22 — Private raw-vault increment verified offline
 

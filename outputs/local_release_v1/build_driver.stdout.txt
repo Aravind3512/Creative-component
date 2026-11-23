@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "source_base_commit": "de4f67645b46ddcc6bdd1191fb82da8f8342a1bc",
+  "source_pin": "source_manifest.json; includes verified uncommitted intake changes saved in the same checkpoint",
+  "runtime_files": 158,
+  "packaged_modules_resources": 149,
+  "wheel": "saferev-0.2.0-py3-none-any.whl",
+  "wheel_bytes": 398481,
+  "wheel_sha256": "8a671a4373c75ac12bc89479c7e5060b33e6e142ceb4080f7e7160a3d453a68f",
+  "source_archive": "runtime-source.tar.gz",
+  "source_sha256": "9bcdc15de041eda836273a28d23f73f080a84040ccd6d3b8304b64907fb36a02",
+  "regular_offline_target_install": "PASS",
+  "dependency_environment": "REUSED_EXISTING_MACOS_DEPENDENCIES",
+  "existing_venv_modified": false,
+  "clean_linux_install": "NOT_RUN",
+  "source_model_cloud_calls": 0,
+  "seconds": 6.9087515830178745
+}

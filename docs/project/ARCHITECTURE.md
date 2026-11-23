@@ -1,5 +1,44 @@
 # Architecture and execution reference
 
+## November 22 — Refreshed local runtime package
+
+outputs/local_release_v1 contains source archive, wheel, exact source manifest and
+regular-install smoke evidence for current operations/UI/intake code.149package code/
+resource files match exported wheel bytes.158runtime/guide files are allowlisted in
+the source archive; data, registries, saved answers, credentials and Git state are
+excluded. This is a runtime artifact, not a full project/handoff transfer. The full
+private repository retains canonical context and evidence at their original paths.
+
+Build uses retained setuptools84.2.1 offline in a disposable target, without changing
+.venv. Installed package paths, eight authored versions and public empty/preview/history
+AppTest pass with HTTP-client construction forbidden. Dependencies reuse current macOS
+versions; fresh Linux/dependency checks are unrun. Commands, pins and source/wheel
+hashes are in its README/verification logs. Minimal public-only export remains separate.
+
+
+## November 22 — Private hosted intake preparation
+
+operations/intake.py and deploy/supabase/003_private_intake.sql own retained observation
+transport, separate from the execution ledger. Source binding hashes include the
+validated observation excluding collection time and the strict raw BlobRef. Enqueue
+requires existing private Storage metadata, rejects conflicting retained source views,
+and counts repeated presence. Raw byte readback and finite source/transfer admission
+remain caller prerequisites; metadata alone is not byte proof or research authority.
+
+The private schema has no anonymous/authenticated access. Service-only RPCs enqueue,
+claim up to20records, inspect and release. PostgreSQL timestamptz identity preserves
+microsecond source time. Row locks/SKIP LOCKED and server-clock30minute leases support
+exclusive intake handling and expired-lease recovery. This is not model-stage recovery:
+IntakeLease has execution_authorized=false and cannot replace WorkItem/host permits.
+There is deliberately no destructive acknowledgment before the durable execution/
+catalog ledger is connected. No public UI/import/export changes. Construction makes
+no network call; requests have explicit byte bounds, no redirect and no blind retry.
+
+Tests: tests/test_operational_intake.py; representative PGlite Storage/RPC checks in
+outputs/hosted_intake_v1/. Actual Supabase REST, Storage bytes and concurrent sessions
+are unverified. deploy/NOVA_READINESS.md records the user's local-continuation choice
+and explains SSH readiness separately from finite qualification/job dispatch.
+
 ## November 22 — Private raw-vault boundary
 
 operations/vault.py owns operator-only content-addressed raw-byte I/O to the fixed
