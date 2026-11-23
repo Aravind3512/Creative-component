@@ -1,5 +1,28 @@
 # Architecture and execution reference
 
+## November 22 — Private raw-vault boundary
+
+operations/vault.py owns operator-only content-addressed raw-byte I/O to the fixed
+Supabase saferev-raw-v1 bucket. BlobRef binds a strict SHA256 and length (0–20 MB);
+VaultReceipt distinguishes existing, created/read-verified and conflicting/read-verified
+objects. Existing/corrupt bytes are never overwritten. One new object uses at most
+one POST and two GETs; redirects and write retries are disabled. The current bounded
+HTTP decoder caps readback to the declared object size, including compressed content.
+operations/operator.py centralizes canonical-host/service credential validation for
+vault and publisher. Neither module is imported by public UI or its runtime export.
+
+Migration deploy/supabase/002_private_raw_vault.sql checks the existing managed Storage
+RLS boundary and exact private bucket settings, then installs a restrictive denial for
+anonymous/authenticated roles on this bucket. It preserves access behavior for other
+buckets and existing service-role bypass. No migration/transfer was run against a
+real project. Tests use mocked HTTP and representative Storage SQL tables in PGlite;
+actual gateway/object storage, provider permissions and cross-client races remain open.
+
+The client is not a collector or research admission mechanism. The next hosted queue
+must validate the receipt/source binding and finite campaign limits before ingest.
+No source, reservation, model or registry action is implied by saving bytes. Existing
+local authored workflow, public export and frozen research contracts remain unchanged.
+
 ## November 22 — Operational/public platform foundation
 
 Profile remains feature-oriented ownership inside existing PyPA src layout. New

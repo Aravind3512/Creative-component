@@ -6,6 +6,16 @@ requirements list. Dated evidence and the original discussion outcomes remain in
 [PROJECT_WORKLOG.md](../PROJECT_WORKLOG.md). [STATE.md](STATE.md) identifies what is
 actually complete. Historical experiments do not establish current live availability.
 
+## November 22 — Raw-vault retention decision
+
+Retain raw operational bytes by content hash in a fixed private Supabase bucket, with
+create-only uploads and exact readback before issuing a receipt. No overwrite, signed
+public URL, anonymous access, automatic bucket provisioning or blind write retry.
+A restrictive bucket policy composes safely with broader permissive Storage policies.
+Operator credentials remain separate from the public projection reader; the adapter
+has no source/collection/research admission authority. Campaign accounting includes
+verification reads. Provider gateway behavior still requires actual-project tests.
+
 ## November 22 — Public release decisions
 
 The user selected series delivery, public read-only access, redesigned Streamlit,

@@ -19,8 +19,12 @@ Strict Mypy passed for 125 source files; changed-file Ruff passed. Whole Ruff re
 298 pre-existing findings in five unchanged builders. Ten local PostgreSQL-WASM
 permission/CAS checks and macOS export smoke passed. Hosted Supabase, Linux installation,
 real Nova qualification, study and deployment are unrun. Actual inference stays disabled.
+Private raw-vault adapter and preparation migration are also verified offline: 65
+focused tests and full 1,357 passed / one skipped / 21 subtests; Mypy 127 files passes.
+Actual hosted Storage is unrun. Evidence: outputs/private_vault_v1/.
 Evidence: outputs/public_platform_v1/. Git CLI works; merge 50d677d preserves both
-histories. Checkpoint/push is next, followed by private hosted persistence/collectors.
+histories. Checkpoint 1388532 was pushed and remote-verified; private hosted persistence
+and collectors are next.
 Supabase and Nova resource names were requested once. Original October 25 PARTIAL
 outcome, research gates, 14 qualification / 0 study calls and 16/88/104 ceilings remain.
 Internal app, stopped C2/Q2, frozen evidence and unrelated local work are preserved.
@@ -7828,3 +7832,47 @@ once, with no credentials requested in chat. Next: checkpoint/push this incremen
 then implement and offline-verify private hosted persistence while external connection
 waits for concrete resources and approved finite bounds. Original research history,
 counters and gates remain intact.
+
+
+## November 22 — Public-platform GitHub persistence verified
+
+Checkpoint 1388532e8ab391d61ead3856d6188cc028932738 was pushed to the authorized
+private main branch and verified with git ls-remote. Exact merge preserves local C2/W7
+commits and all six remote presentation commits. Account identity Aravind3512 confirmed.
+The staged inventory contained 78 paths; unrelated database/raw/readiness files and
+caches were excluded. All files were below GitHub's size limit. Staged diff check
+reported six whitespace diagnostics only in the exact retained initial pytest failure
+log; maintained source/docs passed and original log bytes were preserved. Receipt:
+outputs/public_platform_v1/github_checkpoint.json. No unchanged tests were repeated
+for persistence. Next: private object-vault boundary, then hosted durable queue.
+
+## November 22 — Private raw-vault boundary, checks in progress
+
+Goal: retain exact operational source bytes privately before future hosted queue
+admission. Added operations/vault.py, shared operator credential validation and the
+private bucket/RLS preparation migration; publisher now reuses the same operator
+boundary. Raw objects are hash/length bound, create-only and read-verified; no write
+retry, overwrite, public link, bucket creation or automatic transfer is exposed.
+65 focused tests passed in 7.32s; strict Mypy passed for 127 source files. Seventeen
+PGlite checks passed on representative Storage tables, including restrictive denial
+even with a broader permissive policy, preservation of other buckets, operator access,
+incompatible-bucket refusal and refusal when Storage RLS is disabled. Initial Mypy
+reported a literal-default typing issue; corrected with a Final constant and retained
+the failure log. Full suite is still running; actual hosted Storage checks are unrun.
+Architecture, deployment guide, ownership and decisions updated. No live transfer,
+source/model calls, reserved access or registry writes. Next: finish full verification,
+record actual result and checkpoint; private hosted queue remains the next component.
+
+
+## November 22 — Private raw-vault offline verification complete
+
+Finished the prior vault increment: 65 focused tests passed in 7.32s; full suite
+1,357 passed, one skipped, 21 subtests in 52.55s; strict Mypy passed for 127 source
+files. Changed-file Ruff/diff checks pass. Whole Ruff retains exactly 298 findings
+in the same five unchanged historical builders. Seventeen representative PostgreSQL-
+WASM bucket/RLS checks pass. Source hashes, final results and initial typing failure
+are retained in outputs/private_vault_v1/. Actual Storage gateway/project permission
+and concurrent upload checks remain unrun. No live transfer/source/model/registry
+action. Public runtime/export unchanged. Next: GitHub checkpoint, then private hosted
+queue implementation; final activation still needs actual project/resources and finite
+approved operating bounds.

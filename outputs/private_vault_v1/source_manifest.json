@@ -1,0 +1,7 @@
+{
+  "src/saferev/operations/operator.py": "02049467d8f0f8da1a836c230f164dfbcb5795cccfcc466ced5aae973e02c0d8",
+  "src/saferev/operations/vault.py": "55cd3518f8220fb143ec74c23e8f1000248f0a04612b654e33d68bbcc57208d3",
+  "src/saferev/operations/publisher.py": "f133216d79be6466ced39849d94aea27ec2548ced4f356d995724987f90228f4",
+  "tests/test_operational_vault.py": "0c130605ba647a22ddf74c74b70b88e528ab046ad0baf6a3a9cfb20378c4c7e5",
+  "deploy/supabase/002_private_raw_vault.sql": "7071eadbb31e5e63b6ca4b0136e96f58bc61314320868ad5585c3f5e6c27632c"
+}

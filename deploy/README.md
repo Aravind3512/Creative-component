@@ -1,8 +1,8 @@
 # SafeRev public release: implementation and activation
 
 The local authored workflow and read-only interface work. The public service is
-**not deployed**. Hosted operational persistence, collectors and qualified Nova
-inference are still required. Canonical status and progress remain in
+**not deployed**. The private raw-vault adapter is offline-tested; hosted operational queue, collectors
+and qualified Nova inference are still required. Canonical status and progress remain in
 [STATE](../docs/project/STATE.md) and the [worklog](../docs/PROJECT_WORKLOG.md).
 
 ## One pipeline, two clocks
@@ -115,7 +115,24 @@ See [Supabase API keys](https://supabase.com/docs/guides/getting-started/api-key
 Before live use, apply the migration in the selected development project, verify
 public SELECT/operator publication against its real REST API, and confirm anonymous
 write/RPC denial. Local PostgreSQL-WASM testing is not a hosted permission audit.
-Design and test the private hosted queue/object vault next, then connect collectors.
+The private raw vault now has a separate operator-only adapter in operations/vault.py
+and migration `supabase/002_private_raw_vault.sql`. Objects use SHA256 paths in the
+fixed private bucket, an explicit 20 MB ceiling, create-only upload and exact readback.
+An existing object must hash-match; conflicts are read-verified, never overwritten.
+A lost acknowledgment propagates without a second upload. New-object accounting is
+at most one POST plus two GETs; include these in the finite campaign's aggregate limits.
+No bucket is created by the client. The migration refuses incompatible existing
+bucket settings and requires Storage RLS. Its restrictive policy denies raw access
+to anonymous/authenticated users even alongside broader permissive policies.
+Operator keys bypass RLS and remain outside the public app.
+
+These are callable APIs, not an activated transfer campaign. Actual Storage gateway,
+cloud permissions and quota behavior are unverified. Hosted queue integration must
+bind the receipt's exact hash/length to the selected source before enqueuing; neither
+a hash nor an uploaded object grants source admission or research access.
+See [standard uploads](https://supabase.com/docs/guides/storage/uploads/standard-uploads)
+and [Storage access control](https://supabase.com/docs/guides/storage/security/access-control).
+Next implement/test the private hosted queue, then connect admitted collectors.
 
 ## Prepare Nova and the finite operating campaign
 
@@ -147,7 +164,8 @@ record the missed window; do not resample uncertain calls or auto-increase limit
 
 ## Remaining delivery order
 
-1. Implement and verify the private hosted queue/object vault and guarded collectors.
+1. Implement and verify the private hosted queue, connect the offline-tested raw vault,
+   and integrate guarded collectors.
 2. Obtain Nova resource facts, prepare the exact qualification and operating manifests.
 3. Qualify the backend; integrate real annotation, separate verification and host checks.
 4. Run recovery/permission checks on the actual hosts; conduct the frozen five-method

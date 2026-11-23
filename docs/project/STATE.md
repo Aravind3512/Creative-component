@@ -1,3 +1,20 @@
+## November 22 — Private raw-vault increment verified offline
+
+Operator-only raw vault and private bucket/RLS preparation implemented. Source bytes
+use SHA256/length references, create-only upload and exact readback; no overwrites or
+blind write retry. Shared operator credential validation is separate from the unchanged
+public runtime. Seventeen representative PGlite SQL/RLS checks passed, including
+broader-policy denial, other-bucket preservation, incompatible settings and missing RLS.
+Focused: 65 passed in 7.32s; full: 1,357 passed, one skipped, 21 subtests in 52.55s.
+Strict Mypy: 127 source files passed. Changed Ruff/diff pass; whole Ruff retains the
+same 298 pre-existing findings in five unchanged builders. Evidence: outputs/private_vault_v1/.
+No actual Supabase connection, live transfer, source/model/reserved access or registry
+write occurred. Initial Mypy literal-default failure retained; Final typing corrected.
+Hosted private queue and collector/runtime integration remain unfinished. Next: save
+this verified increment, then implement the hosted queue against the tested contract.
+Foundation checkpoint 1388532 is pushed and remote-verified; its exact Git receipt is
+outputs/public_platform_v1/github_checkpoint.json. Unrelated user work remains intact.
+
 ## November 22 — Public-platform local increment verified
 
 Accepted contract: PUBLIC_RELEASE_PRD_2026-11-22.md. The user chose series delivery,
@@ -28,7 +45,8 @@ Nova qualification/admission, gated study and reviewed public activation are unf
 Supabase project and Nova resource names were requested once. Original October 25
 PARTIAL outcome, coverage/reference gates, 14 qualification / 0 study calls and
 16/88/104 research ceilings remain unchanged. Exact registry snapshot is unchanged:
-189,450,082 bytes, SHA e1a6178d. Checkpoint/push is next.
+189,450,082 bytes, SHA e1a6178d. Checkpoint 1388532e8ab391d61ead3856d6188cc028932738
+was pushed and verified at the private remote; receipt in outputs/public_platform_v1/.
 
 Next authorized unit: implement and offline-verify the private hosted queue/object vault.
 Live connections require the actual project/resources and approved finite bounds.
