@@ -8273,3 +8273,16 @@ bytes. Maintained source/docs checks pass with raw evidence excluded; the diagno
 report is retained as evidence. Registry snapshot remains189450082bytes with SHA
 e1a6178daa33c0c7ee5ec95607983f7b82f509300fc5378cd7a0acddc425eaa4. All164corrected package
 inputs still match their manifest; unrelated data/saferev.db/raw/readiness are excluded.
+
+
+## November 23 — Collector/runtime GitHub persistence verified
+
+Checkpointd98ccec88d77456720697c8efe6a66320858dc71 pushed and verified through
+ls-remote. Local tree5a61ecc7b1b5971014545717806586fefe6e2c8c; GitHub commit/tree
+receipt retained at outputs/local_release_v4/github_checkpoint.json. Authored bundle
+raw objects and operational.sqlite are tracked alongside code/tests/failures/packages.
+Unrelated existing database/raw/readiness files remain untouched and unstaged. This
+receipt/state update reruns no unchanged application tests. No live activation or
+source/model/registry action. Next: finite collector/controller and exact campaign
+preparation while SSH/Nova/Slurm remain excluded; selected cloud resources and concrete
+endpoint/window/aggregate approval are still required before actual activation.

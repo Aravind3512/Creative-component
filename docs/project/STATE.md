@@ -28,8 +28,10 @@ Public UI/schema/minimal public_runtime_v2 unchanged. Folder map points to curre
 
 No actual capture, model, registry, cloud migration/deployment, SSH/Nova/Slurm or schedule
 change. Original14qualification/0study,16/88/104caps, PARTIALOctober25 outcome and reserved/
-reference gates remain. Next immediate action: save this coherent GitHub checkpoint,
-then finite collector/controller and exact campaign preparation. Live activation still
+reference gates remain. Checkpointd98ccec88d77456720697c8efe6a66320858dc71 is pushed and ls-remote verified;
+local tree5a61ecc7b1b5971014545717806586fefe6e2c8c. Receipt is retained in
+outputs/local_release_v4/github_checkpoint.json. Next immediate action: finite
+collector/controller and exact campaign preparation. Live activation still
 needs the selected cloud resources and concrete approved endpoints/windows/aggregate
 bounds; actual inference is unqualified and Nova remains excluded. Local development
 preference continues; no repeated resource question is pending.
