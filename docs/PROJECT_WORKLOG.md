@@ -8028,3 +8028,14 @@ checks apply; application pytest/Mypy not rerun for documentation-only work. No 
 model, registry, Nova, deployment, credentials or automation changes. Next: save the
 authored artifact/evidence to private GitHub and present for user review. Software
 continuation remains the existing durable execution/catalog/stage-ledger unit.
+
+
+## November 22 — Draft Version 3 persistence verified
+
+Document checkpoint 0605c02eb9ee123588861082ed2dbe716d5f0ff4 was pushed to private
+main and verified by git ls-remote. GitHub's content API reports PDF blob
+b2aee1b4cf50c1c3ee08e89f3e4b88d538af7883, identical to the local committed PDF.
+Receipt: outputs/design_v3/github_checkpoint.json. Final authoring Ruff/format and
+staged diff checks pass. No unchanged application tests rerun. Prior drafts and
+unrelated user database/raw files remain untouched. Next: user review of the delivered
+standalone draft; development status and open research/runtime gates are unchanged.

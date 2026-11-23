@@ -12,7 +12,9 @@ in outputs/design_v3/. All110textblocks/cells match the correct PDF page, page n
 bounds/glyphs/link checks pass; all five final pages visually checked. PDF: 79,755 bytes,
 SHA 9708ddf25abf3a293213abb56b9ec36667f3dba9d9e5fef42eebb3a67d7acb3d.
 Documentation-only work: no app tests, source/model calls, Nova/cloud activation,
-registry mutation or application changes. GitHub document checkpoint follows.
+registry mutation or application changes. Document checkpoint
+0605c02eb9ee123588861082ed2dbe716d5f0ff4 is pushed and remote-verified; GitHub
+retains the same PDF blob. Receipt: outputs/design_v3/github_checkpoint.json.
 Next: user review of this draft; authorized development continuation still starts with
 durable execution/catalog and stage persistence. Original research gates remain open.
 
