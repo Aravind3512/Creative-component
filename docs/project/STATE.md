@@ -1,3 +1,39 @@
+## November 23 — Collector preparation, provenance transfer and local package verified
+
+New collection.py prepares bounded admitted NWS/IPAWS/GTFS/WZDx root bytes. NWS
+requires separately supplied advertised CAP bodies; IPAWS preserves carrier/derived-
+UTF-8 provenance; GTFS/WZDx bind complete snapshots and exact selected identities.
+Malformed/missing/omitted statuses remain explicit. Externally pinned private bundles
+reparse exact bytes and reject changed/extra/missing/symlinked objects. No fetch occurs.
+
+Prepared-batch handoff retains source objects/provenance before enqueue with exclusive
+fsynced pending/ack/failure journals. Independently rebuilt snapshots prevent caller
+mutation during I/O; retained failing regression proves the fix. No automatic retry,
+delete, source/model authority or cross-service atomicity is implied. New collection-
+demo produces eight authored bundles, local control/catalog stages and public JSON.
+
+Final:159focused pass10.86s; full1491pass/1skip/21subtests58.42s; strict Mypy133files
+and changed Ruff/maintained diff pass. Whole Ruff retains298existing findings in five
+unchanged builders. All-four-family/two-version prepared-batch composition runs through
+mocked Storage/REST and actual disposable PostgreSQL. No real gateways/TLS/concurrent-
+session proof. Evidence: outputs/operational_collection_v1/ (includes actual authored CLI).
+
+Corrected local package: outputs/local_release_v4/,164runtime/guide inputs and154package
+resources byte-match the412476byte wheel, SHA
+6e04468cb7285955a79ce6f64a5bdccbf3455e15d5041530b2a1173afbc8d0bc. Offline regular install,
+installed origins, eight bundle roundtrips and collection-preview/history AppTests pass;
+actual HTTP construction forbidden. Existing .venv unchanged; clean Linux/driver/target
+checks unrun. local_release_v3 is retained as a superseded pre-snapshot-fix candidate.
+Public UI/schema/minimal public_runtime_v2 unchanged. Folder map points to current package.
+
+No actual capture, model, registry, cloud migration/deployment, SSH/Nova/Slurm or schedule
+change. Original14qualification/0study,16/88/104caps, PARTIALOctober25 outcome and reserved/
+reference gates remain. Next immediate action: save this coherent GitHub checkpoint,
+then finite collector/controller and exact campaign preparation. Live activation still
+needs the selected cloud resources and concrete approved endpoints/windows/aggregate
+bounds; actual inference is unqualified and Nova remains excluded. Local development
+preference continues; no repeated resource question is pending.
+
 ## November 23 — Exact-source handoff and refreshed package verified
 
 Private raw/intake/ledger orchestration is now composed in operations/handoff.py:

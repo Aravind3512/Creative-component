@@ -1,0 +1,56 @@
+outputs/operational_collection_v1/authored_demo/gtfs-1/raw/bb953ce3a74ff44ede098425a686e3e71b748e681098e2dc8df745391f6734ad:7: trailing whitespace.
++ 
+outputs/operational_collection_v1/authored_demo/gtfs-2/raw/bd6fa30e6e02fd8c8dd1843e59ef634a29ebd25d9f150677a9e4630d2b9a9bf5:7: trailing whitespace.
++ 
+outputs/operational_collection_v1/focused_initial.txt:18: trailing whitespace.
++src/saferev/cap.py:68: 
+outputs/operational_collection_v1/focused_initial.txt:19: trailing whitespace.
++_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+outputs/operational_collection_v1/focused_initial.txt:26: trailing whitespace.
++    
+outputs/operational_collection_v1/focused_initial.txt:28: trailing whitespace.
++    
+outputs/operational_collection_v1/focused_initial.txt:31: trailing whitespace.
++    
+outputs/operational_collection_v1/focused_initial.txt:33: trailing whitespace.
++    
+outputs/operational_collection_v1/focused_initial.txt:69: trailing whitespace.
++tests/test_operational_collection.py:55: 
+outputs/operational_collection_v1/focused_initial.txt:70: trailing whitespace.
++_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+outputs/operational_collection_v1/focused_initial.txt:77: trailing whitespace.
++_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+outputs/operational_collection_v1/focused_initial.txt:110: trailing whitespace.
++src/saferev/cap.py:68: 
+outputs/operational_collection_v1/focused_initial.txt:111: trailing whitespace.
++_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+outputs/operational_collection_v1/focused_initial.txt:118: trailing whitespace.
++    
+outputs/operational_collection_v1/focused_initial.txt:120: trailing whitespace.
++    
+outputs/operational_collection_v1/focused_initial.txt:123: trailing whitespace.
++    
+outputs/operational_collection_v1/focused_initial.txt:125: trailing whitespace.
++    
+outputs/operational_collection_v1/focused_initial.txt:146: trailing whitespace.
++tests/test_operational_collection.py:84: 
+outputs/operational_collection_v1/focused_initial.txt:147: trailing whitespace.
++_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+outputs/operational_collection_v1/focused_initial.txt:154: trailing whitespace.
++_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+outputs/operational_collection_v1/snapshot_guard_before.txt:11: trailing whitespace.
++    
+outputs/operational_collection_v1/snapshot_guard_before.txt:26: trailing whitespace.
++    
+outputs/operational_collection_v1/snapshot_guard_before.txt:28: trailing whitespace.
++    
+outputs/operational_collection_v1/snapshot_guard_before.txt:32: trailing whitespace.
++    
+outputs/operational_collection_v1/snapshot_guard_before.txt:38: trailing whitespace.
++tests/test_collection_handoff.py:180: 
+outputs/operational_collection_v1/snapshot_guard_before.txt:39: trailing whitespace.
++_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+outputs/operational_collection_v1/snapshot_guard_before.txt:71: trailing whitespace.
++_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+outputs/operational_collection_v1/snapshot_guard_before.txt:79: trailing whitespace.
++E         

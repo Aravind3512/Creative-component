@@ -1,0 +1,14 @@
+B007 Loop control variable `sha` not used within loop body
+   --> src/saferev/operations/collection.py:381:9
+    |
+379 |     ):
+380 |         raise ValueError("Private bundle manifest or object inventory differs")
+381 |     for sha, raw in rebuilt.objects.items():
+    |         ^^^
+382 |         if read_object(_ref(raw)) != raw:
+383 |             raise ValueError("Private bundle content differs")
+    |
+help: Rename unused `sha` to `_sha`
+
+Found 1 error.
+No fixes available (1 hidden fix can be enabled with the `--unsafe-fixes` option).

@@ -1,0 +1,76 @@
+"""Offline source/wheel packaging; only allowlisted runtime files, no repository data."""
+import hashlib
+import importlib.metadata
+import json
+import os
+from pathlib import Path
+import shutil
+import subprocess
+import tarfile
+import tempfile
+import time
+import zipfile
+
+repo=Path.cwd().resolve()
+out=repo/'outputs/local_release_v4'
+work=Path(tempfile.mkdtemp(prefix='saferev-local-release-'))
+source=work/'source';source.mkdir()
+python=str(repo/'.venv/bin/python')
+started=time.perf_counter()
+files=[p for p in (repo/'src/saferev').rglob('*') if p.is_file() and p.suffix in {'.py','.json','.xsd'}]
+files += [repo/p for p in ['pyproject.toml','README.md','app.py','public_app.py',
+                          'deploy/README.md','deploy/NOVA_READINESS.md']]
+files += list((repo/'deploy/supabase').glob('*.sql'))
+manifest={}
+for p in sorted(files):
+ relative=p.relative_to(repo)
+ target=source/relative;target.parent.mkdir(parents=True,exist_ok=True)
+ assert not p.is_symlink()
+ shutil.copyfile(p,target)
+ manifest[str(relative)]=hashlib.sha256(p.read_bytes()).hexdigest()
+(source/'SOURCE_MANIFEST.json').write_text(json.dumps(manifest,indent=2)+'\n')
+requirements=[]
+for name in ['httpx','pydantic','streamlit','gtfs-realtime-bindings','xmlschema','jsonschema']:
+ version=importlib.metadata.version(name)
+ requirements.append(f'{name}[format-nongpl]=={version}' if name=='jsonschema' else f'{name}=={version}')
+(source/'runtime-pins.txt').write_text('\n'.join(requirements)+'\n')
+archive=out/'runtime-source.tar.gz'
+with tarfile.open(archive,'x:gz') as tar:
+ for p in sorted(source.rglob('*')):
+  if p.is_file():tar.add(p,arcname=str(p.relative_to(source)))
+(out/'source_manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
+(out/'runtime-pins.txt').write_text((source/'runtime-pins.txt').read_text())
+env={**os.environ,'PIP_DISABLE_PIP_VERSION_CHECK':'1','PYTHONDONTWRITEBYTECODE':'1'}
+def run(name,args,*,cwd=work,environment=env):
+ result=subprocess.run(args,cwd=cwd,env=environment,capture_output=True,text=True)
+ (out/(name+'.stdout.txt')).write_text(result.stdout)
+ (out/(name+'.stderr.txt')).write_text(result.stderr)
+ if result.returncode:raise RuntimeError(f'{name} failed with exit {result.returncode}; retained logs')
+ return result
+build_deps=work/'build-deps'
+setuptools=repo/'outputs/wheel_reproduction_v1/build_dependencies/setuptools-84.2.1-py3-none-any.whl'
+run('install_build_dependency',[python,'-m','pip','install','--no-deps','--no-index','--target',str(build_deps),str(setuptools)])
+run('wheel_build',[python,'-m','pip','wheel','--no-index','--no-deps','--no-build-isolation',
+                  '--no-cache-dir','--wheel-dir',str(out),str(source)],environment={**env,'PYTHONPATH':str(build_deps)})
+wheels=list(out.glob('saferev-*.whl'));assert len(wheels)==1
+wheel=wheels[0]
+with zipfile.ZipFile(wheel) as z:
+ metadata=z.read('saferev-0.2.0.dist-info/METADATA').decode()
+ assert 'Provides-Extra: postgres' in metadata and 'psycopg[binary]' in metadata
+ packaged={name for name in z.namelist() if name.startswith('saferev/') and not name.endswith('/')}
+ expected={name.removeprefix('src/') for name in manifest if name.startswith('src/')}
+ assert packaged==expected,(packaged-expected,expected-packaged)
+ for name in packaged:assert hashlib.sha256(z.read(name)).hexdigest()==manifest['src/'+name]
+installed=work/'installed'
+run('regular_install',[python,'-m','pip','install','--no-index','--no-deps','--target',str(installed),str(wheel)])
+run('installed_smoke',[python,'-B',str(out/'installed_smoke.py.txt'),str(installed),str(source),str(work/'smoke')])
+receipt={'status':'PASS','source_base_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=repo,text=True).strip(),
+ 'source_pin':'source_manifest.json; includes verified uncommitted collection preparation, handoff and guide changes saved in the same checkpoint',
+ 'runtime_files':len(manifest),'packaged_modules_resources':len(expected),
+ 'wheel':wheel.name,'wheel_bytes':wheel.stat().st_size,'wheel_sha256':hashlib.sha256(wheel.read_bytes()).hexdigest(),
+ 'source_archive':archive.name,'source_sha256':hashlib.sha256(archive.read_bytes()).hexdigest(),
+ 'regular_offline_target_install':'PASS','dependency_environment':'REUSED_EXISTING_MACOS_DEPENDENCIES',
+ 'existing_venv_modified':False,'clean_linux_install':'NOT_RUN','source_model_cloud_calls':0,
+ 'seconds':time.perf_counter()-started}
+(out/'verification.json').write_text(json.dumps(receipt,indent=2)+'\n')
+print(json.dumps(receipt,indent=2))

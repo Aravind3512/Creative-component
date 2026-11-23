@@ -1,0 +1,65 @@
+{
+  "version": "operational-feed-bundle-v1",
+  "family": "IPAWS",
+  "endpoint": "https://www.fema.gov/api/open/v1/IpawsArchivedAlerts",
+  "collected_at": "2026-11-22T14:01:00Z",
+  "material": "AUTHORED",
+  "carrier": {
+    "bucket": "saferev-raw-v1",
+    "sha256": "8309128e83c836893dab192506d2a8f7da8942def6b5d0bbd3a933e2de536507",
+    "size": 737
+  },
+  "supplied_bodies": [],
+  "selection_limit": 20,
+  "envelope_records": 1,
+  "candidate_records": 1,
+  "omitted_records": 0,
+  "rows": [
+    {
+      "selector": "/IpawsArchivedAlerts/0/originalMessage",
+      "status": "PREPARED",
+      "transform": "JSON_STRING_TO_UTF8",
+      "source_url": null,
+      "raw": {
+        "bucket": "saferev-raw-v1",
+        "sha256": "3a303d8d7c6ce3d346588d214aa106e002856c38107137886a611f820204bca5",
+        "size": 685
+      },
+      "observation": {
+        "version": "operational-observation-v1",
+        "family": "IPAWS",
+        "provider": "AUTHORED-PROVIDER",
+        "native_id": "AUTHORED-IPAWS-2",
+        "native_key": "c23e86f83f52a4d7d0ed76e5dcd975c80f73c22bc3f37db079417aaac9d207f8",
+        "scope": {
+          "areas": "[\"<ns0:area xmlns:ns0=\\\"urn:oasis:names:tc:emergency:cap:1.2\\\"><ns0:areaDesc>AUTHORED ZONE A</ns0:areaDesc></ns0:area>\"]"
+        },
+        "fields": {
+          "event": "Authored warning",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "effective": "2026-11-22T12:00:00+00:00",
+          "expires": "2026-11-23T12:00:00+00:00"
+        },
+        "lifecycle": "UPDATE",
+        "predecessors": [
+          "e22c103547a143939a20bf00f19b65b2a98f545608ad563188170616042eadeb"
+        ],
+        "blockers": [],
+        "headline": "AUTHORED IPAWS example 2",
+        "source_url": "https://www.fema.gov/api/open/v1/IpawsArchivedAlerts",
+        "source_time": "2026-11-22T14:00:00Z",
+        "collected_at": "2026-11-22T14:01:00Z",
+        "raw_sha256": "3a303d8d7c6ce3d346588d214aa106e002856c38107137886a611f820204bca5",
+        "archived": true,
+        "material": "AUTHORED"
+      },
+      "issue": null
+    }
+  ],
+  "issues": [],
+  "interpretation": "SOURCE_PROJECTION_ONLY",
+  "model_calls": 0,
+  "execution_authorized": false
+}

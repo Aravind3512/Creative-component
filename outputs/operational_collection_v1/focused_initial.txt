@@ -1,0 +1,175 @@
+..........F.F...............                                             [100%]
+=================================== FAILURES ===================================
+_________ test_nws_wrong_or_stale_advertised_body_is_not_prepared[xml] _________
+
+xml_bytes = b'<broken>', raw_path = PosixPath('PREPARED_CAP_BODY')
+source = 'NWS'
+
+    def parse_cap_xml(xml_bytes: bytes, raw_path: Path, *, source: str = "NWS") -> NormalizedMessage:
+        """Normalize the required fields from bounded CAP 1.2 XML bytes."""
+        if not xml_bytes or len(xml_bytes) > MAX_CAP_BYTES:
+            raise CapIngestError(f"CAP XML must contain 1 to {MAX_CAP_BYTES} bytes")
+        if b"<!DOCTYPE" in xml_bytes.upper() or b"<!ENTITY" in xml_bytes.upper():
+            raise CapIngestError("CAP XML declarations and entities are not supported")
+        try:
+>           root = ElementTree.fromstring(xml_bytes)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+src/saferev/cap.py:68: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+text = b'<broken>'
+parser = <xml.etree.ElementTree.XMLParser object at 0x10f937560>
+
+    def XML(text, parser=None):
+        """Parse XML document from string constant.
+    
+        This function can be used to embed "XML Literals" in Python code.
+    
+        *text* is a string containing XML data, *parser* is an
+        optional parser instance, defaulting to the standard XMLParser.
+    
+        Returns an Element instance.
+    
+        """
+        if not parser:
+            parser = XMLParser(target=TreeBuilder())
+        parser.feed(text)
+>       return parser.close()
+               ^^^^^^^^^^^^^^
+E       xml.etree.ElementTree.ParseError: no element found: line 1, column 8
+
+/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/xml/etree/ElementTree.py:1353: ParseError
+
+The above exception was the direct cause of the following exception:
+
+corruption = 'xml'
+
+    @pytest.mark.parametrize("corruption", ["id", "sender", "sent", "url", "clock", "xml"])
+    def test_nws_wrong_or_stale_advertised_body_is_not_prepared(corruption):
+        original = authored_batch("NWS", 1)
+        value = json.loads(original.carrier)
+        body = original.bodies[0]
+        if corruption in {"id", "sender", "sent"}:
+            value["features"][0]["properties"][corruption] = "WRONG"
+        elif corruption == "url":
+            body = body.model_copy(update={"raw": authored_source("NWS", 2)[1]})
+        elif corruption == "clock":
+            body = body.model_copy(update={"collected_at": body.collected_at - timedelta(seconds=1)})
+        else:
+            body = body.model_copy(update={"raw": b"<broken>"})
+>       batch = prepare_batch(
+            "NWS",
+            json.dumps(value).encode(),
+            original.manifest.collected_at,
+            nws_bodies=(body,),
+            authored=True,
+        )
+
+tests/test_operational_collection.py:55: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/saferev/operations/collection.py:222: in prepare_batch
+    observation = _cap(body_raw, family, url, body.collected_at, authored)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/saferev/operations/collection.py:96: in _cap
+    message = parse_cap_xml(raw, Path("PREPARED_CAP_BODY"), source=family).model_copy(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+xml_bytes = b'<broken>', raw_path = PosixPath('PREPARED_CAP_BODY')
+source = 'NWS'
+
+    def parse_cap_xml(xml_bytes: bytes, raw_path: Path, *, source: str = "NWS") -> NormalizedMessage:
+        """Normalize the required fields from bounded CAP 1.2 XML bytes."""
+        if not xml_bytes or len(xml_bytes) > MAX_CAP_BYTES:
+            raise CapIngestError(f"CAP XML must contain 1 to {MAX_CAP_BYTES} bytes")
+        if b"<!DOCTYPE" in xml_bytes.upper() or b"<!ENTITY" in xml_bytes.upper():
+            raise CapIngestError("CAP XML declarations and entities are not supported")
+        try:
+            root = ElementTree.fromstring(xml_bytes)
+        except ElementTree.ParseError as error:
+>           raise CapIngestError(f"invalid CAP XML: {error}") from error
+E           saferev.cap.CapIngestError: invalid CAP XML: no element found: line 1, column 8
+
+src/saferev/cap.py:70: CapIngestError
+_____ test_ipaws_bad_row_does_not_erase_next_good_row_or_original_carrier ______
+
+xml_bytes = b'<broken>', raw_path = PosixPath('PREPARED_CAP_BODY')
+source = 'IPAWS'
+
+    def parse_cap_xml(xml_bytes: bytes, raw_path: Path, *, source: str = "NWS") -> NormalizedMessage:
+        """Normalize the required fields from bounded CAP 1.2 XML bytes."""
+        if not xml_bytes or len(xml_bytes) > MAX_CAP_BYTES:
+            raise CapIngestError(f"CAP XML must contain 1 to {MAX_CAP_BYTES} bytes")
+        if b"<!DOCTYPE" in xml_bytes.upper() or b"<!ENTITY" in xml_bytes.upper():
+            raise CapIngestError("CAP XML declarations and entities are not supported")
+        try:
+>           root = ElementTree.fromstring(xml_bytes)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+src/saferev/cap.py:68: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+text = b'<broken>'
+parser = <xml.etree.ElementTree.XMLParser object at 0x10fc70040>
+
+    def XML(text, parser=None):
+        """Parse XML document from string constant.
+    
+        This function can be used to embed "XML Literals" in Python code.
+    
+        *text* is a string containing XML data, *parser* is an
+        optional parser instance, defaulting to the standard XMLParser.
+    
+        Returns an Element instance.
+    
+        """
+        if not parser:
+            parser = XMLParser(target=TreeBuilder())
+        parser.feed(text)
+>       return parser.close()
+               ^^^^^^^^^^^^^^
+E       xml.etree.ElementTree.ParseError: no element found: line 1, column 8
+
+/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/xml/etree/ElementTree.py:1353: ParseError
+
+The above exception was the direct cause of the following exception:
+
+    def test_ipaws_bad_row_does_not_erase_next_good_row_or_original_carrier():
+        original = authored_batch("IPAWS", 1)
+        value = json.loads(original.carrier)
+        value["IpawsArchivedAlerts"].insert(0, {"originalMessage": "<broken>"})
+        raw = json.dumps(value).encode()
+>       batch = prepare_batch("IPAWS", raw, original.manifest.collected_at, authored=True)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_operational_collection.py:84: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/saferev/operations/collection.py:247: in prepare_batch
+    observation = _cap(body_raw, family, endpoint, collected_at, authored)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/saferev/operations/collection.py:96: in _cap
+    message = parse_cap_xml(raw, Path("PREPARED_CAP_BODY"), source=family).model_copy(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+xml_bytes = b'<broken>', raw_path = PosixPath('PREPARED_CAP_BODY')
+source = 'IPAWS'
+
+    def parse_cap_xml(xml_bytes: bytes, raw_path: Path, *, source: str = "NWS") -> NormalizedMessage:
+        """Normalize the required fields from bounded CAP 1.2 XML bytes."""
+        if not xml_bytes or len(xml_bytes) > MAX_CAP_BYTES:
+            raise CapIngestError(f"CAP XML must contain 1 to {MAX_CAP_BYTES} bytes")
+        if b"<!DOCTYPE" in xml_bytes.upper() or b"<!ENTITY" in xml_bytes.upper():
+            raise CapIngestError("CAP XML declarations and entities are not supported")
+        try:
+            root = ElementTree.fromstring(xml_bytes)
+        except ElementTree.ParseError as error:
+>           raise CapIngestError(f"invalid CAP XML: {error}") from error
+E           saferev.cap.CapIngestError: invalid CAP XML: no element found: line 1, column 8
+
+src/saferev/cap.py:70: CapIngestError
+=========================== short test summary info ============================
+FAILED tests/test_operational_collection.py::test_nws_wrong_or_stale_advertised_body_is_not_prepared[xml]
+FAILED tests/test_operational_collection.py::test_ipaws_bad_row_does_not_erase_next_good_row_or_original_carrier
+2 failed, 26 passed in 1.81s

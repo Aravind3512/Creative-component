@@ -1,0 +1,27 @@
+..............................................F......................... [ 60%]
+...............................................                          [100%]
+=================================== FAILURES ===================================
+_ test_invalid_json_shapes_and_duplicate_keys_are_retained_as_failed_envelopes[IPAWS-{"IpawsArchivedAlerts":[],"extra":NaN}] _
+
+family = 'IPAWS', payload = b'{"IpawsArchivedAlerts":[],"extra":NaN}'
+
+    @pytest.mark.parametrize(
+        "family,payload",
+        [
+            ("NWS", b'{"type":"FeatureCollection","features":[],"features":[]}'),
+            ("IPAWS", b'{"IpawsArchivedAlerts":[],"extra":NaN}'),
+            ("WZDX", b"[]"),
+        ],
+    )
+    def test_invalid_json_shapes_and_duplicate_keys_are_retained_as_failed_envelopes(family, payload):
+        at = authored_source(family, 1)[0].collected_at
+        batch = prepare_batch(family, payload, at)
+>       assert batch.manifest.issues and not batch.manifest.rows
+E       assert ([])
+E        +  where [] = BatchManifest(version='operational-feed-bundle-v1', family='IPAWS', endpoint='https://www.fema.gov/api/open/v1/IpawsAr...tted_records=0, rows=[], issues=[], interpretation='SOURCE_PROJECTION_ONLY', model_calls=0, execution_authorized=False).issues
+E        +    where BatchManifest(version='operational-feed-bundle-v1', family='IPAWS', endpoint='https://www.fema.gov/api/open/v1/IpawsAr...tted_records=0, rows=[], issues=[], interpretation='SOURCE_PROJECTION_ONLY', model_calls=0, execution_authorized=False) = PreparedBatch(carrier=b'{"IpawsArchivedAlerts":[],"extra":NaN}', bodies=(), manifest=BatchManifest(version='operationa...bjects={'2edaf98b58ff3353294cffb7ad8b6ab454e8566a059a13d1452a213178d0c3d0': b'{"IpawsArchivedAlerts":[],"extra":NaN}'}).manifest
+
+tests/test_operational_collection.py:284: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_operational_collection.py::test_invalid_json_shapes_and_duplicate_keys_are_retained_as_failed_envelopes[IPAWS-{"IpawsArchivedAlerts":[],"extra":NaN}]
+1 failed, 118 passed in 6.01s

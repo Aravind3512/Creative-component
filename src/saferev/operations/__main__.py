@@ -5,6 +5,7 @@ import json
 from datetime import UTC, date, datetime
 from pathlib import Path
 
+from saferev.operations.collection_demo import run_collection_demo
 from saferev.operations.demo import run_demo
 from saferev.operations.export import export_public
 from saferev.operations.publication import write_snapshot
@@ -30,6 +31,8 @@ def main() -> None:
     schedule.add_argument("--partition", required=True)
     export = sub.add_parser("export-public")
     export.add_argument("--output", type=Path, required=True)
+    collection = sub.add_parser("collection-demo")
+    collection.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     if args.command == "init":
         OperationalStore.create(args.database)
@@ -44,6 +47,8 @@ def main() -> None:
         )
         write_snapshot(store.snapshot(datetime.now(UTC)), args.output)
         print(str(args.output))
+    elif args.command == "collection-demo":
+        print(json.dumps(run_collection_demo(args.output), indent=2))
     elif args.command == "export-public":
         manifest = export_public(args.output)
         print(f"Exported {len(manifest)} allowlisted runtime files; not deployed")

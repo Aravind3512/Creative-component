@@ -419,3 +419,20 @@ Direct PostgreSQL is a trusted non-Nova operator boundary only. Future outbound 
 worker transport is still open. Do not use this component to connect SSH, Slurm or
 cluster jobs while the user's exclusion applies. No actual cloud migration or model
 execution is implied by local PostgreSQL-WASM test success.
+
+
+## November 23 — Source carriers precede operational intake
+
+Add pure bounded batch preparation rather than fetching from the public webpage or
+calling legacy source/capture network APIs. Preserve missing NWS CAP bodies as context
+requirements and retain IPAWS carrier/derived-UTF-8 links explicitly. Source-order
+prefix limits and malformed/omitted accounting are visible; no valid-looking record
+is invented to fill a failed row. Use external manifest pins and source reparse for
+private bundle recovery, without changing frozen research contracts/parsers.
+
+Retain all private objects/provenance before enqueue and preserve partial transfer
+in a new fsynced journal. This spans Storage and PostgreSQL without claiming a single
+atomic transaction. Lost acknowledgments remain pending/failed evidence; no hidden
+retry or cleanup. Ordinary `continue` does not supply exact live-campaign endpoints,
+windows/aggregate approval or select cloud resources. Continue independent local
+software, keeping actual collection/model/deployment unactivated and Nova excluded.

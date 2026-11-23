@@ -444,10 +444,14 @@ def test_captured_material_transfer_never_admits_authored_inference(pg, bridge):
 
 
 @pytest.mark.parametrize("family", FAMILIES)
-def test_private_handoff_to_public_projection_across_two_versions(pg, bridge, family, tmp_path):
+@pytest.mark.parametrize("mode", ["selected_source", "collected_batch"])
+def test_private_handoff_to_public_projection_across_two_versions(
+    pg, bridge, family, mode, tmp_path
+):
     import httpx
 
-    from saferev.operations.handoff import retain_source, transfer_source
+    from saferev.operations.collection_demo import authored_batch
+    from saferev.operations.handoff import retain_prepared_batch, retain_source, transfer_source
     from saferev.operations.intake import HostedIntake
     from saferev.operations.publication import read_snapshot, write_snapshot
 
@@ -494,16 +498,28 @@ def test_private_handoff_to_public_projection_across_two_versions(pg, bridge, fa
     with httpx.Client(transport=httpx.MockTransport(handler)) as client:
         intake = HostedIntake(url, key, client=client)
         for version in (1, 2):
-            observation, raw = authored_source(family, version)
-            retained = retain_source(observation, raw, url, key, client=client)
-            repeated = retain_source(observation, raw, url, key, client=client)
-            assert repeated.intake.duplicate and repeated.intake.id == retained.intake.id
+            if mode == "selected_source":
+                observation, raw = authored_source(family, version)
+                retained = retain_source(observation, raw, url, key, client=client).intake
+                repeated = retain_source(observation, raw, url, key, client=client).intake
+            else:
+                batch = authored_batch(family, version)
+                result = retain_prepared_batch(
+                    batch, url, key, journal=tmp_path / f"transfer-{version}", client=client
+                )
+                repeated_result = retain_prepared_batch(
+                    batch, url, key, journal=tmp_path / f"repeat-{version}", client=client
+                )
+                retained, repeated = result.intakes[0].receipt, repeated_result.intakes[0].receipt
+            assert repeated.duplicate and repeated.id == retained.id
             claimed = intake.claim(limit=1)[0]
             receipt = transfer_source(claimed, pg, url, key, client=client)
-            assert receipt.intake_id == retained.intake.id
+            assert receipt.intake_id == retained.id
             process_item(pg, pg.claim(datetime.now(UTC)), AuthoredControl(), allow_apply=True)
         assert intake.claim(limit=1) == []
-    assert sum(method == "POST" and path.startswith("/storage/") for method, path in calls) == 2
+    assert sum(method == "POST" and path.startswith("/storage/") for method, path in calls) == len(
+        blobs
+    )
     assert scalar(bridge, "SELECT count(*)::int FROM saferev_ops.op_attempt") == 4
     assert scalar(bridge, "SELECT count(*)::int FROM saferev_ops.op_intake_receipt") == 2
     snapshot = pg.snapshot(datetime.now(UTC))

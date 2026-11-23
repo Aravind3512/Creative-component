@@ -1,5 +1,58 @@
 # Architecture and execution reference
 
+## November 23 — Corrected collector runtime package
+
+outputs/local_release_v4 is the current local operator/runtime export:164runtime/guide
+inputs,154package resources with exact wheel hashes. Offline regular target install
+and installed-module origins pass. Its smoke round-trips eight private collection
+bundles against external manifest hashes and renders collection preview/history with
+actual HTTP construction forbidden. Optional PostgreSQL driver is not installed;
+current macOS dependencies are reused, existing .venv unchanged. Clean Linux/target
+services remain unverified. local_release_v3 is retained as the pre-snapshot-fix build
+candidate, not the current package. Public_runtime_v2 is unchanged. README/verification
+in local_release_v4 contain exact source/wheel hashes and reproduction instructions.
+
+## November 23 — Bounded collector preparation and provenance handoff
+
+Feature ownership stays in operations/. collection.py is pure source preparation:
+canonical four-root endpoint metadata, admitted bytes and aware collection clock;
+strict duplicate-key/nonfinite JSON; at most20selected records. It imports only the
+pure URL validator from the retained nws_body module, never its network worker.
+NWS requires selected current source-advertised CAP bodies with URL/identifier and
+available sender/time agreement; missing bodies remain explicit context requests.
+IPAWS records retain their original JSON carrier and explicitly derived UTF-8 body;
+conflicting encoding declarations reject without repair. GTFS/WZDx observations bind
+complete bounded snapshots; selectors preserve original protobuf entity positions.
+Duplicate IDs outside the prefix still reject. GTFS differential/malformed snapshots
+fail as a whole through the existing parser; WZDx/IPAWS row failures remain isolated.
+
+BatchManifest retains supplied-body hashes/clocks, raw BlobRefs, selected-row outcomes,
+selectors/transforms and omitted counts. No format/source binding grants authenticity,
+benchmark eligibility, model or execution permission. Caps:20MBroot,1000NWS/IPAWS
+carrier rows,10000GTFS/WZDx records,5MB/body and20MBaggregate supplied NWS bodies,
+5MBmanifest. write_bundle creates a new private directory, fsyncs object/manifest
+files and retains a partial directory on failure. read_bundle requires an external
+manifest SHA, reparses original bytes and rejects altered/extra/missing/symlink objects.
+
+validate_batch returns its independently rebuilt private snapshot; writer/handoff
+use it so caller-owned mutation during I/O cannot alter validated input.
+handoff.retain_prepared_batch verifies all objects and immutable provenance manifest
+before enqueuing PREPARED rows. Exclusive fsynced JSONL journals retain each pending/
+acknowledged step and failure type, without provider exception prose/credentials.
+No retries, replay, deletion, batch claiming or cross-service atomicity is implied.
+At most21source objects +1manifest,66Storage requests +20enqueue RPCs; later transfer
+and publication are separate campaign charges. The manifest/journal provides private
+provenance-to-intake receipts, not a new public source/provenance endpoint.
+
+collection_demo.py owns authored envelopes and the new `python -m saferev.operations
+collection-demo --output <new-directory>` entry. It produces eight private bundles,
+isolated local SQLite catalog/control stages and public.json with zero actual
+collection/model calls. Internal/public UI/source/research paths remain intact.
+Tests: test_operational_collection.py, test_collection_handoff.py and the expanded
+PostgreSQL integration. Evidence: outputs/operational_collection_v1/. Live acquisition
+must still use admitted capture_guard v2 four-root cards; scheduling/controller,
+source-policy/research gates and actual cloud/Nova activation are separate and open.
+
 ## November 23 — Current minimal public export
 
 outputs/public_runtime_v2 contains16allowlisted runtime/config files and its exact

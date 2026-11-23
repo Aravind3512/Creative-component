@@ -8184,3 +8184,92 @@ standard AppTest missing-ScriptRunContext warning is retained; no app exception.
 No deployment or target Linux claim. Next immediate task: guarded collector/source-
 context integration and a concrete finite campaign preparation; actual activation
 still requires its separate exact approvals/resources. SSH/Nova/Slurm remain excluded.
+
+## November 23 — Collector/source-context preparation in progress
+
+Continuing non-Nova software work in series. Current bounded unit: pure four-root
+feed preparation, exact carrier/selected-body provenance and retained batch handoff.
+No network source collection, model dispatch or deployment is enabled. Existing
+capture_guard v2 remains the required new four-root live path and is unchanged.
+Graph generation remains October18; relevant existing CAP/NWS/source paths have no
+recorded coverage gaps, while operations paths are not tracked and were read directly.
+
+New operations/collection.py prepares at most20selected records from admitted input
+bytes, preserves malformed/missing/omitted accounting, distinguishes derived IPAWS
+UTF-8 from its original carrier and requires separately supplied advertised NWS CAP
+bodies. No index stub becomes source fields. New collection_demo drives authored
+carriers into the existing local catalog/public projection. Private bundles reparse
+against external manifest hashes; staged batch transfer retains carrier/provenance
+before enqueue with an exclusive fsynced progress journal. No automatic retries.
+
+Initial28tests produced two CAP exception-isolation failures; fixed handling the
+existing CapIngestError without changing the frozen parser. Added original protobuf
+entity selectors, supplied-body provenance and external-pin bundle revalidation.
+Further focused/type/lint/recovery checks are in progress; do not claim the collector
+or live release complete. Evidence: outputs/operational_collection_v1/. Next: finish
+fault/format/roundtrip tests, verify all-four-family private handoff and local CLI/UI,
+then full regression, canonical architecture and GitHub checkpoint. Research budgets,
+reserved/reference gates, user database and historical raw evidence remain untouched.
+
+Collector preparation verification update:158focused tests pass10.30s, strict
+Mypy133source files passes, changed Ruff has no remaining findings. Full regression
+is running. Expanded PostgreSQL composition now exercises both selected-source and
+full prepared-batch handoff for all four families/two versions using mocked Storage/
+REST and actual disposable SQL. Carriers/manifests are retained before enqueue;
+exclusive fsynced journals retain lost object/enqueue acknowledgment states and do
+not automatically retry or remove evidence. Source projections grant no authority.
+
+Review/test exposed that the existing shared JSON helper accepts non-JSON NaN. The
+new preparation boundary now uses the existing CAP-carrier duplicate-key/nonfinite
+rejection helpers; frozen research JSON code is unchanged. Initial failure logs are
+retained. Empty feeds, wrong NWS body identity/time, body-before-index, duplicate IDs
+outside the selected prefix, derived encoding conflicts, malformed rows, oversized
+inputs, bundle tampering/extra objects and original GTFS entity positions are covered.
+Next: complete full verification and installed collector/demo smoke, then save the
+prepared local release and resume finite collector/controller preparation.
+
+Final review found a mutable-input gap: although the bundle was reparsed before I/O,
+a caller mutation during Storage requests could alter the subsequently enqueued
+observation. Retained failing regression snapshot_guard_before.txt. validate_batch
+now returns its independently rebuilt snapshot; writer/handoff use that snapshot,
+so caller-owned model/dict mutation cannot alter the validated transfer. This does
+not change frozen modules or authorize model execution. Focused/full checks are being
+repeated because of this concrete fix. The first collection wheel in local_release_v3
+passed its install/UI smoke but predates this guard; retain it as superseded evidence.
+Build local_release_v4 from the corrected source before reporting final readiness.
+
+
+## November 23 — Collector/provenance increment and corrected package verified
+
+Final review fix passes159focused10.86s; full1491passed/1skipped/21subtests58.42s;
+strict Mypy133files, changed Ruff and maintained diff pass. Whole Ruff remains298
+pre-existing findings in five unchanged builders. Final logs and original failures
+are retained in outputs/operational_collection_v1/; no failed attempt was repaired.
+
+Corrected package local_release_v4 includes164runtime/guide files and154package code/
+resources, matching exact wheel bytes. Wheel412476bytes SHA
+6e04468cb7285955a79ce6f64a5bdccbf3455e15d5041530b2a1173afbc8d0bc. Offline build, regular
+noneditable install, installed origins, eight external-pin collection-bundle roundtrips
+and public empty/collection-preview/history AppTests pass with actual HTTP construction
+forbidden. Current macOS dependencies reused, no .venv change. Source inputs still match
+the retained manifest. First candidate local_release_v3 remains superseded evidence.
+Clean Linux/dependency, actual managed gateways/TLS and simultaneous sessions unrun.
+
+Goal accomplished for this increment: pure four-source carrier/context preparation,
+private bundle recovery/provenance and staged enqueue integrate through all-four-family
+SQL/control/catalog/public projection tests. Actual authored CLI evidence is retained;
+no source/model/registry/cloud/Nova action or schedule change. Architecture, decisions,
+ownership, deploy guide and canonical navigation updated. No duplicate tracker.
+
+Next immediate action: checkpoint exact code/tests/evidence/package to private GitHub,
+then finite collector/controller and concrete campaign preparation. Actual collection
+requires explicit endpoint/window/aggregate approval; cloud activation needs selected
+resources; actual inference remains unqualified and excluded Nova work is untouched.
+User database hash remains e01f54f83d2cfd2e8a2aaee119a8a27c8be426856a6976ea17f69940d901f2e9.
+
+Checkpoint diff note:28initial staged whitespace diagnostics are confined to retained
+pytest failure logs and two original authored protobuf byte objects. Preserve those
+bytes. Maintained source/docs checks pass with raw evidence excluded; the diagnostic
+report is retained as evidence. Registry snapshot remains189450082bytes with SHA
+e1a6178daa33c0c7ee5ec95607983f7b82f509300fc5378cd7a0acddc425eaa4. All164corrected package
+inputs still match their manifest; unrelated data/saferev.db/raw/readiness are excluded.

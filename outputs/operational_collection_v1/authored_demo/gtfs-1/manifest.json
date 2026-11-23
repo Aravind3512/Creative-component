@@ -1,0 +1,60 @@
+{
+  "version": "operational-feed-bundle-v1",
+  "family": "GTFS",
+  "endpoint": "https://cdn.mbta.com/realtime/Alerts.pb",
+  "collected_at": "2026-11-22T13:01:00Z",
+  "material": "AUTHORED",
+  "carrier": {
+    "bucket": "saferev-raw-v1",
+    "sha256": "bb953ce3a74ff44ede098425a686e3e71b748e681098e2dc8df745391f6734ad",
+    "size": 124
+  },
+  "supplied_bodies": [],
+  "selection_limit": 20,
+  "envelope_records": 1,
+  "candidate_records": 1,
+  "omitted_records": 0,
+  "rows": [
+    {
+      "selector": "/entity/0/alert",
+      "status": "PREPARED",
+      "transform": "IDENTITY",
+      "source_url": null,
+      "raw": {
+        "bucket": "saferev-raw-v1",
+        "sha256": "bb953ce3a74ff44ede098425a686e3e71b748e681098e2dc8df745391f6734ad",
+        "size": 124
+      },
+      "observation": {
+        "version": "operational-observation-v1",
+        "family": "GTFS",
+        "provider": "cdn.mbta.com",
+        "native_id": "AUTHORED-SERVICE-1",
+        "native_key": "3d240853ae5e04510cd5679484bddb996ae8cbd944b678cd37e8e6b6a90a6c78",
+        "scope": {
+          "informed_entity": "[{\"route_id\":\"AUTHORED-ROUTE\",\"stop_id\":\"AUTHORED-STOP\"}]"
+        },
+        "fields": {
+          "cause": "CONSTRUCTION",
+          "effect": "DETOUR",
+          "active_period": "[{\"end\":\"1795435200\",\"start\":\"1795348800\"}]"
+        },
+        "lifecycle": "SNAPSHOT",
+        "predecessors": [],
+        "blockers": [],
+        "headline": "AUTHORED transit example 1",
+        "source_url": "https://cdn.mbta.com/realtime/Alerts.pb",
+        "source_time": "2026-11-22T13:00:00Z",
+        "collected_at": "2026-11-22T13:01:00Z",
+        "raw_sha256": "bb953ce3a74ff44ede098425a686e3e71b748e681098e2dc8df745391f6734ad",
+        "archived": false,
+        "material": "AUTHORED"
+      },
+      "issue": null
+    }
+  ],
+  "issues": [],
+  "interpretation": "SOURCE_PROJECTION_ONLY",
+  "model_calls": 0,
+  "execution_authorized": false
+}

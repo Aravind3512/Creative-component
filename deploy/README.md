@@ -251,3 +251,52 @@ The all-four-family integration test exercises two versions each through mocked
 Storage HTTP plus actual disposable PostgreSQL SQL, duplicate enqueue, leased transfer,
 authored annotation/separate verification, guarded catalog and sanitized JSON readback.
 This is offline integration evidence; it does not activate a collector or qualify an LLM.
+
+## Four-source collector preparation and local walkthrough
+
+`operations.collection.prepare_batch` accepts already admitted four-root response
+bytes; it makes no request and does not open a research registry. NWS input is a
+FeatureCollection plus separately supplied current advertised CAP bodies. It validates
+body URL/identifier and any advertised sender/source time; an absent body remains
+CONTEXT_REQUIRED. References are not silently fetched or promoted to established ancestry.
+IPAWS retains its JSON carrier and exact JSON-string-to-UTF-8 derivative separately;
+incompatible XML encoding declarations reject without rewriting bytes. GTFS/WZDx bind
+the selected native identity to the complete retained snapshot. Duplicate identities,
+including outside the selected prefix, cannot silently win. Differential GTFS fails;
+malformed transit snapshots fail as a whole under the existing parser. Empty feeds
+produce no cancellation. Feed/row failures and omitted-prefix counts remain explicit.
+
+Bounds:20MB/carrier;1000NWS/IPAWS carrier rows;10000GTFS/WZDx records; at most20selected
+versions;5MB/NWS CAP body and20MB total supplied NWS bodies. A bundle retains carrier,
+derivatives, supplied bodies, failed rows, selectors and transformations. `write_bundle`
+requires a new directory; `read_bundle` requires its externally retained manifest SHA,
+reparses exact bytes and rejects missing, changed, symlinked or extra objects. These
+are private source artifacts, excluded from the public runtime.
+
+`handoff.retain_prepared_batch(..., journal=<new-file>)` independently rebuilds the whole bundle,
+uses its private snapshot to prevent caller mutation during I/O,
+read-verifies every private object, retains its immutable provenance manifest, then
+enqueues only PREPARED observations. Its exclusive fsynced journal records pending
+and acknowledged operations, including partial failure, without exception prose or
+credentials. It never resumes/retries automatically. Up to21source objects plus one
+manifest mean at most22objects/66Storage requests, plus20enqueue RPCs per batch when
+all are new. Budget downstream claim/readback/transfer/publication separately. Include
+all bytes/requests in the exact finite approved campaign before invoking real services.
+The retained manifest/journal joins provenance to intake receipts; this is not a new
+public provenance RPC or a cross-service atomic transaction. A partial transfer keeps
+its private objects/journal; inspect before any separately authorized continuation.
+
+Review the complete authored carrier-to-catalog path with a new output directory:
+
+```sh
+.venv/bin/python -m saferev.operations collection-demo --output /private/tmp/saferev-collection-new
+SAFEREV_PUBLIC_MODE=preview \
+SAFEREV_PUBLIC_SNAPSHOT=/private/tmp/saferev-collection-new/public.json \
+  .venv/bin/streamlit run public_app.py --browser.gatherUsageStats false
+```
+
+Eight bundles cover two versions of each family, existing local two-stage controls,
+guarded catalog and public JSON. This collects nothing and calls no LLM. Actual
+four-root collection still uses capture_guard v2 and its separately approved exact
+card/window/aggregate bounds. Collector/controller scheduling and real Storage/REST/
+PostgreSQL/Streamlit activation remain separate unfinished steps. Nova work is excluded.

@@ -236,8 +236,10 @@ Canonical status/worklog paths above remain authoritative; the deployment guide 
 not a second tracker. Raw/research/frozen paths remain unchanged.
 
 - [Nova purpose and readiness](../deploy/NOVA_READINESS.md): no jobs or setup required for local preview.
-- [Current local runtime package](../outputs/local_release_v1/README.md)
+- [Current local runtime package](../outputs/local_release_v4/README.md)
 - [Private intake preparation evidence](../outputs/hosted_intake_v1/README.md)
+- [Collector preparation and private-batch verification](../outputs/operational_collection_v1/README.md)
+- [Minimal public runtime](../outputs/public_runtime_v2/README.md)
 
 ## Standalone design Draft Version3
 
