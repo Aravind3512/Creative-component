@@ -7725,3 +7725,33 @@ including builds/dependency-install/check time; earlier recovery duration and
 historical active total remain UNKNOWN. The first C2 feature commit is recorded
 above; git log identifies the subsequent evidence-only checkpoint. No unchanged
 product tests rerun for this receipt save.
+## October 26 Demo 2 Markdown refinement
+
+Refined the existing outline for minimal audience bullets and distinct slide purposes, with technical backup detail retained. Corrected timing-table title, clarified the inspection demo, surfaced client/reporting and GitLab checks, added roadmap exit artifacts and rehearsal guidance, and repaired the unavailable readiness-document link. Timing verified: 24 main slides, 12 backups; 25 minutes preparation and 20 minutes delivery; 12:30/10:00 each speaker, one handoff, 2:40 demo. Detailed feature/defect/risk coverage retained. Repository-relative file targets checked; historical external contribution PDFs were not reread. No application tests, inference, collection, registry mutation or slide rendering. Existing PDF/PPTX/notes predate this Markdown revision. Next: review and rehearse, then regenerate the deck/notes and confirm submission requirements.
+
+
+
+## October 26 Demo 2 no-backup submission outline
+
+Replaced outputs/presentations/SC_CC_1_demo2_outline.md with a focused 18-slide submission route. Exactly20:00 total: Sai slides1–9/10:00; Aravind slides10–18/10:00; one handoff; one2:40 demo; no backup or optional slides. The document includes the requested editing prompt, minimal nonrepeating audience bullets, speaker cues, visual directions and evidence links. It emphasizes post-Demo1 work: four source families, retained provenance, cautious message history, scoped claim representation, selected-view admission, bounded real WZDx comparison, proposal/verification and host safeguards, durable failure recovery, O1/Q2/C2 evidence, authored scoped scorecard, major fixes, practices, risks and next gates. It distinguishes authored outcomes from real source comparison and operational checks from semantic accuracy. Timing sums were checked for each presenter and the full route. Existing presentation exports precede this revision; no PDF/PPTX generation, product tests, inference or collection was done. Next: rehearse, regenerate only after content approval, and confirm course/GitLab submission expectations.
+
+
+## October 26 Demo 2 submission deck revision
+
+Replaced outputs/presentations/SC_CC_1_demo2_outline.md with a submission-focused outline containing18 slides and no backup/optional section. Exactly20:00: Sai slides1–9/10:00; Aravind slides10–18/10:00; one handoff; 2:40 demo. Audience bullets are limited and distinct; speaker cues carry the detail. Covers post-Demo1 source ingestion/provenance, relationship/history checks, scoped claims, exposure admission, one bounded Iowa WZDx pair, proposal/verification, host safeguards, durable failure history, O1/Q2/C2 results, authored scorecard, software practices, risks, reporting and next gates. Explicitly distinguishes source comparison, authored examples, operational tests and semantic accuracy. Prompt included in file. Time arithmetic checked; actual evidence claims retained as dated. Existing slides exports predate the outline and require regeneration. No tests, inference, collection, server use or rendering. Next: team review and rehearsal, regenerate final deck after approval, confirm course/GitLab requirements.
+
+
+
+## November 22 — Git CLI authentication and exact-history merge
+
+Goal: restore checkpoint persistence before continuing the public-release plan. The
+user completed normal gh authentication/setup-git. Fetch succeeded, revealing six
+remote presentation/documentation commits and two local C2/W7 commits. Merged
+origin/main e330616d2ca51a71c35e81b2d0ca7ba6808f0675 into local main
+6f91e23b5bc4ec2b9078a5fe37848d99f3207f62 without rewriting either history.
+Resolved STATE.md and this worklog by preserving both dated histories; retained the
+remote 18-slide submission outline unchanged. No presentation regeneration.
+Unrelated data/saferev.db hash matches outputs/public_platform_v1/premerge.json;
+prior raw captures/readiness files remain untouched. This docs-only merge requires
+no new application tests. Next immediate step: verify/commit the merge, then finish
+the new operational/public UI increment and save its actual verification separately.
