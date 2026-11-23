@@ -1,3 +1,36 @@
+## November 23 — Finite root controller and package verified
+
+New campaign plan/ledger/capture/demo modules compile exact finite UTC15minute slots,
+adding IPAWS every6hours. Full cycles use unchanged v2 guard; fast three-root cycles
+reuse its pinned transport/decoder/worker with explicit IPAWS skip and URL allowlist.
+Atomic worst-case request/transport/decoded reservations persist through failure/restart;
+missed/terminal windows never replay or renew, and unknown expired ownership blocks.
+PostgreSQL server-clock/project-bound ledger and operator script are prepared; local
+SQLite/authored approval cannot perform actual capture. Migration005 is unactivated.
+
+Final checks:134focused passed6.18s; full1524passed/1skipped/21subtests49.51s; strict
+Mypy137files and changed Ruff pass. Whole Ruff retains298existing findings in the same
+five unchanged builders. PostgreSQL-WASM tests cover atomic rollback, unknown commit,
+server time, restart and service/public role boundaries; actual host integration unrun.
+Decoder accounting fix uses emitted-prefix receipts rather than discarded client bytes;
+initial failures and proof remain in outputs/finite_controller_v1/.
+
+Actual authored CLI demo:7mock root requests across two windows;5prepared observations,
+3unique PENDING queued versions,2missing NWS CAP contexts,0model attempts. Root-only
+scope fetches no child CAP URL or Storage transfer. No live capture/model/registry/
+cloud migration/deployment, SSH/Nova/Slurm or permanent trigger. Original research
+budgets/gates remain. Installed release outputs/local_release_v5 is verified:170runtime/guide inputs,
+158package resources byte-match the427044byte wheel, SHA
+0f7e37d4a3ec1c6597fd05527eee1fb5c50802ba4721701d180ae8ae96d0b985. Offline regular install,
+installed origins, authored bundle/history checks and campaign PENDING public AppTest
+pass; actual HTTPTransport construction is forbidden, mock-backed clients permitted.
+Initial overly strict smoke harness failure is retained and corrected; wheel unchanged.
+Existing .venv unchanged; macOS dependencies reused, Linux/target checks remain unrun.
+Next: checkpoint, then NWS child-body/durable raw-export integration under separate finite admission.
+Actual controller needs selected PostgreSQL/project and persistent private CPU capture
+filesystem plus exact reviewed plan/approval pins; ephemeral hosted export is not yet
+implemented. No resource question is pending; local development preference continues.
+
 ## November 23 — Collector preparation, provenance transfer and local package verified
 
 New collection.py prepares bounded admitted NWS/IPAWS/GTFS/WZDx root bytes. NWS

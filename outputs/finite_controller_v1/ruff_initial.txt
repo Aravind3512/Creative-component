@@ -1,0 +1,122 @@
+E501 Line too long (101 > 100)
+   --> src/saferev/operations/campaign_capture.py:170:101
+    |
+168 |         with _process_lock(worker.folder / "worker.lock"), closing(worker._connect()) as db:
+169 |             db.execute(
+170 |                 "UPDATE attempts SET status='INTERRUPTED',finished=?,error=? WHERE status='PENDING'",
+    |                                                                                                     ^
+171 |                 (
+172 |                     clock().isoformat(),
+    |
+
+E501 Line too long (103 > 100)
+  --> src/saferev/operations/campaign_store.py:89:101
+   |
+87 |         plan = CampaignPlan.model_validate(plan)
+88 |         db.execute(
+89 |             "INSERT INTO op_collection_campaign(id,sha,plan) VALUES(?,?,?) ON CONFLICT(id) DO NOTHING",
+   |                                                                                                     ^^^
+90 |             (plan.campaign_id, campaign_sha(plan), plan.model_dump_json()),
+91 |         )
+   |
+
+E501 Line too long (112 > 100)
+   --> src/saferev/operations/campaign_store.py:121:101
+    |
+119 |         for cycle in expected:
+120 |             db.execute(
+121 |                 "INSERT INTO op_collection_cycle(id,campaign,ordinal,cycle,due_at,ends_at) VALUES(?,?,?,?,?,?)",
+    |                                                                                                     ^^^^^^^^^^^^
+122 |                 (
+123 |                     cycle.id,
+    |
+
+E501 Line too long (101 > 100)
+   --> src/saferev/operations/campaign_store.py:153:101
+    |
+151 |                 if now >= datetime.fromisoformat(running[0]):
+152 |                     raise RuntimeError(
+153 |                         "Unresolved expired campaign cycle blocks dispatch; inspect retained capture"
+    |                                                                                                     ^
+154 |                     )
+155 |                 return None
+    |
+
+E501 Line too long (118 > 100)
+   --> src/saferev/operations/campaign_store.py:161:101
+    |
+159 |             )
+160 |             db.execute(
+161 |                 "UPDATE op_collection_cycle SET status='MISSED' WHERE campaign=? AND status='PENDING' AND ends_at<=?",
+    |                                                                                                     ^^^^^^^^^^^^^^^^^^
+162 |                 (self.identifier, now.isoformat()),
+163 |             )
+    |
+
+E501 Line too long (133 > 100)
+   --> src/saferev/operations/campaign_store.py:165:101
+    |
+163 |             )
+164 |             pending = db.execute(
+165 |                 "SELECT cycle FROM op_collection_cycle WHERE campaign=? AND status='PENDING' AND due_at<=? ORDER BY ordinal LIMIT 1",
+    |                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+166 |                 (self.identifier, now.isoformat()),
+167 |             ).fetchone()
+    |
+
+E501 Line too long (115 > 100)
+   --> src/saferev/operations/campaign_store.py:180:101
+    |
+178 |             ):
+179 |                 db.execute(
+180 |                     "UPDATE op_collection_cycle SET status='BUDGET_BLOCKED' WHERE campaign=? AND status='PENDING'",
+    |                                                                                                     ^^^^^^^^^^^^^^^
+181 |                     (self.identifier,),
+182 |                 )
+    |
+
+E501 Line too long (171 > 100)
+   --> src/saferev/operations/campaign_store.py:186:101
+    |
+184 | …fund uncertain bytes/requests.
+185 | …
+186 | …arged_requests+?,charged_transport=charged_transport+?,charged_decoded=charged_decoded+? WHERE id=?",
+    |                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+187 | …
+188 | …
+    |
+
+E501 Line too long (106 > 100)
+   --> src/saferev/operations/campaign_store.py:239:101
+    |
+237 |                 )
+238 |             db.execute(
+239 |                 "UPDATE op_collection_cycle SET status=?,lease=NULL,expires=NULL,completion=? WHERE id=?",
+    |                                                                                                     ^^^^^^
+240 |                 (completion.status, completion.model_dump_json(), item.cycle.id),
+241 |             )
+    |
+
+E501 Line too long (115 > 100)
+   --> src/saferev/operations/campaign_store.py:251:101
+    |
+249 |             plan = self._bound(db)
+250 |             row = db.execute(
+251 |                 "SELECT charged_requests,charged_transport,charged_decoded FROM op_collection_campaign WHERE id=?",
+    |                                                                                                     ^^^^^^^^^^^^^^^
+252 |                 (self.identifier,),
+253 |             ).fetchone()
+    |
+
+E501 Line too long (103 > 100)
+   --> src/saferev/operations/campaign_store.py:259:101
+    |
+257 |                 r[0]: r[1]
+258 |                 for r in db.execute(
+259 |                     "SELECT status,count(*) FROM op_collection_cycle WHERE campaign=? GROUP BY status",
+    |                                                                                                     ^^^
+260 |                     (self.identifier,),
+261 |                 )
+    |
+
+Found 11 errors.

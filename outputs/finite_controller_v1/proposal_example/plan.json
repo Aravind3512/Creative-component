@@ -1,0 +1,57 @@
+{
+  "version": "operational-root-campaign-v1",
+  "campaign_id": "AUTHORED-REVIEW-PROPOSAL",
+  "status": "PROPOSED",
+  "project_url": null,
+  "capture_root": null,
+  "starts_at": "2026-11-23T12:00:00Z",
+  "ends_at": "2026-11-23T13:00:00Z",
+  "feeds": [
+    {
+      "family": "NWS",
+      "endpoint": "https://api.weather.gov/alerts/active",
+      "params": {}
+    },
+    {
+      "family": "IPAWS",
+      "endpoint": "https://www.fema.gov/api/open/v1/IpawsArchivedAlerts",
+      "params": {
+        "$top": "20",
+        "$orderby": "sent desc"
+      }
+    },
+    {
+      "family": "GTFS",
+      "endpoint": "https://cdn.mbta.com/realtime/Alerts.pb",
+      "params": {}
+    },
+    {
+      "family": "WZDX",
+      "endpoint": "https://iowa-atms.cloud-q-free.com/api/rest/dataprism/wzdx/wzdxfeed",
+      "params": {}
+    }
+  ],
+  "fast_seconds": 900,
+  "archive_seconds": 21600,
+  "max_requests": 13,
+  "max_transport_response_bytes": 10000,
+  "max_decoded_response_bytes": 10000,
+  "max_transport_total_bytes": 130000,
+  "max_decoded_total_bytes": 130000,
+  "max_wall_seconds": 120,
+  "timeout_seconds": 20,
+  "implementation": {
+    "operations/campaign.py": "51ff3393be14baac62cb7079c377c850575d4b2fdad2cf9a01a50e58a352fd90",
+    "operations/campaign_store.py": "f46c6e324a263d5682e55a4b2dc3ca52f5d5261c407bd490525ac40409c22a09",
+    "operations/campaign_capture.py": "5af8f49b30772745d827c1f2d3b26b3b45ce1ca3a642dee921c6823cea9aecb3",
+    "capture_guard.py": "8c8fbc9d69e09cc43ce2ad6b258ac6c459766c406ab7f1541b6697436f4191c2",
+    "capture_worker.py": "ab07c0ec7afac9336d91e3514aaa36d41f7f9be902e149c783f0e2a9817befbd",
+    "bounded_http.py": "c582bbb9b76010f8eecacf884467b2078b764d6494600fe40ebdb1a8d9195cfb"
+  },
+  "retries": 0,
+  "redirects": false,
+  "model_calls": 0,
+  "storage_requests": 0,
+  "automatic_renewal": false,
+  "scope": "FOUR_PUBLIC_ROOTS_ONLY_NO_CAP_BODY_OR_STORAGE_TRANSFER"
+}

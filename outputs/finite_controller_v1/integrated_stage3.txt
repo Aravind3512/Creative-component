@@ -1,0 +1,61 @@
+............................................................F..          [100%]
+=================================== FAILURES ===================================
+_ test_postgres_campaign_atomic_reservation_server_clock_and_no_restart_reset __
+
+pg = <saferev.operations.postgres.PostgresStore object at 0x1101de3a0>
+bridge = <test_postgres_operations.Bridge object at 0x10fbc6900>
+
+    def test_postgres_campaign_atomic_reservation_server_clock_and_no_restart_reset(pg, bridge):
+        from saferev.operations.campaign import proposed_plan
+        from saferev.operations.campaign_store import PostgresCampaignLedger
+    
+        current = datetime.fromisoformat(scalar(bridge, "SELECT clock_timestamp()::text"))
+        aligned = current.replace(minute=current.minute // 15 * 15, second=0, microsecond=0)
+        url = "https://abcdefghijklmnopqrst.supabase.co"
+        plan = proposed_plan(
+            "AUTHORED-SQL-CAMPAIGN",
+            aligned,
+            hours=1,
+            response_bytes=1000,
+            transport_total=20_000,
+            decoded_total=20_000,
+            project_url=url,
+        )
+>       ledger = PostgresCampaignLedger.prepare(pg, plan, url)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_postgres_operations.py:551: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/saferev/operations/campaign_store.py:364: in prepare
+    marker = db.execute(
+src/saferev/operations/postgres.py:95: in execute
+    cursor = self.raw.execute(query, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_postgres_operations.py:58: in execute
+    return self.bridge.execute(query, parameters)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <test_postgres_operations.Bridge object at 0x10fbc6900>
+query = "SELECT value FROM op_collection_meta WHERE key='schema'"
+parameters = ()
+
+    def execute(self, query, parameters=()):
+        if self.fail_query and self.fail_query in query:
+            self.fail_query = None
+            raise RuntimeError("AUTHORED injected transaction failure")
+        encoded = [
+            {"__bytea_b64": base64.b64encode(p).decode()} if isinstance(p, bytes) else p
+            for p in parameters
+        ]
+        self.process.stdin.write(json.dumps({"query": query, "parameters": encoded}) + "\n")
+        self.process.stdin.flush()
+        value = json.loads(self.process.stdout.readline())
+        if "error" in value:
+>           raise BridgeError(value)
+E           test_postgres_operations.BridgeError: relation "op_collection_meta" does not exist
+
+tests/test_postgres_operations.py:92: BridgeError
+=========================== short test summary info ============================
+FAILED tests/test_postgres_operations.py::test_postgres_campaign_atomic_reservation_server_clock_and_no_restart_reset
+1 failed, 62 passed in 7.31s

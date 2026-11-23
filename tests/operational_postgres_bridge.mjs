@@ -10,7 +10,7 @@ create schema storage;
 create table storage.buckets(id text primary key,name text,public boolean,file_size_limit bigint,allowed_mime_types text[]);
 create table storage.objects(bucket_id text,name text,metadata jsonb);
 alter table storage.objects enable row level security;`);
-for (const file of ['002_private_raw_vault.sql','003_private_intake.sql','004_private_execution.sql']) {
+for (const file of ['002_private_raw_vault.sql','003_private_intake.sql','004_private_execution.sql','005_private_collection_campaign.sql']) {
  await db.exec(readFileSync('deploy/supabase/'+file,'utf8'));
 }
 process.stdout.write('{"ready":true}\n');

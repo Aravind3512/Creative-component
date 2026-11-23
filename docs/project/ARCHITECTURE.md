@@ -1,5 +1,57 @@
 # Architecture and execution reference
 
+## November 23 — Finite controller runtime package
+
+outputs/local_release_v5 is current:170runtime/guide files,158package modules/resources
+with exact wheel/source hashes. Source archive includes the thin operator script and
+migration005; the public-only export remains separate/unchanged. Offline regular target
+install and installed module origins pass. Corrected smoke forbids actual HTTPTransport
+construction while permitting mock-backed controller clients; earlier all-client denial
+and its failure logs remain. Eight bundle roundtrips, authored history and campaign
+PENDING public AppTest pass. Existing .venv unchanged; current macOS dependencies reused.
+Clean Linux/real services remain unverified. README/verification.json give commands,
+actual outcomes/limits and exact source/wheel pins. Historical packages are preserved.
+
+## November 23 — Finite root controller
+
+operations/campaign.py owns immutable proposed scope, fixed four-root/query contracts,
+UTC15minute slots/6hour archive cadence, absolute <=7day end, generated cycle hashes,
+explicit aggregate bounds and controller/guard/worker/decoder pins. campaign_store.py
+owns shared reservation/finalization rules with isolated SQLite authored ledger and
+private PostgreSQL adapter using existing operator transactions/advisory serialization.
+Migration005 prepares private schema/grants/RLS only; no actual migration occurred.
+PostgreSQL server clock owns leases. Atomic worst-case reservation is never refunded;
+observed request/transport/decoder counts are separate. Missed/budget-blocked/terminal
+windows never replay. Expired unresolved work blocks dispatch for explicit inspection.
+Stored cycle identity/scope/clock are re-derived from the retained plan before charge.
+
+campaign_capture.py owns one-cycle execution. Authored mode requires exact MockTransport;
+actual mode requires explicit live opt-in, external plan/approval hashes, project-bound
+PostgreSQL and the reviewed persistent capture destination, using the system clock.
+Admission metadata is copied byte-exact into the private run before dispatch. The file
+entry checks pins/resources before connecting the database; no function creates live
+approval. Four-root cycles use unchanged capture_guard v2. The named fast-subset path
+reuses its pinned _Transport/_Decoded and CaptureWorker, seeding only non-due IPAWS skip
+state plus an exact GET/unique-three-URL wrapper. Frozen source files are not altered.
+This deliberate private API dependency is pinned/fails on drift; do not silently repin
+old campaigns. Capture wall alarms and partial/raw receipts are preserved.
+
+campaign_demo.py owns review-file output and a no-network fixed authored controller-to-
+queue walkthrough. CLI: propose-campaign (review files only), campaign-demo (seven mock
+root requests, three unique PENDING versions, missing NWS body context, no model stage).
+scripts/run_collection_campaign.py is a thin explicit operator one-window entry, not a
+trigger/service installer. It is excluded from the public runtime. Helpers do not
+perform CAP-body fetch, semantic source admission, Storage transfer, enqueue or publish.
+The authored demo separately binds its owned receipts and prepares the local queue.
+
+Live execution supports a reviewed persistent CPU capture filesystem + private database.
+Ephemeral hosted-worker raw export is not implemented; root-only scope explicitly has
+zero Storage requests. NWS child-body campaigns and actual transfer/publication need
+separate exact admission. No Nova, SSH, Slurm or model work. Tests cover local/actual
+PostgreSQL-WASM state transitions, v2 full/fast mock capture, decode failures/interrupts,
+RLS, server clock, rollback and unknown commit. Real target TLS/gateways/concurrency and
+Linux installation remain unverified. Evidence: outputs/finite_controller_v1/.
+
 ## November 23 — Corrected collector runtime package
 
 outputs/local_release_v4 is the current local operator/runtime export:164runtime/guide

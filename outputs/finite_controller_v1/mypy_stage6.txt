@@ -1,0 +1,2 @@
+src/saferev/operations/campaign_demo.py:90: error: Cannot infer type of lambda  [misc]
+Found 1 error in 1 file (checked 137 source files)

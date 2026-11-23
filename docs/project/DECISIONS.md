@@ -436,3 +436,26 @@ atomic transaction. Lost acknowledgments remain pending/failed evidence; no hidd
 retry or cleanup. Ordinary `continue` does not supply exact live-campaign endpoints,
 windows/aggregate approval or select cloud resources. Continue independent local
 software, keeping actual collection/model/deployment unactivated and Nova excluded.
+
+
+## November 23 — Finite CPU collection is separate from model/Nova scheduling
+
+Preserve the existing four-root v2 guard. For intermediate15minute checks add a named
+fast subset adapter using its pinned transport/decoder/worker with explicit IPAWS skip
+and exact three-root allowlist; full cycles still use the original entry. This meets
+selected root cadences without extra archive requests, forged responses or altered
+frozen bytes. Child CAP and Storage requests remain outside the root-only manifest.
+
+Reserve full worst-case campaign capacity before dispatch and do not refund uncertain
+work. Skip missed windows, never replay terminal windows, and block on unresolved
+expired ownership. Bind/re-derive exact cycle scope before charging. Final results
+report actual stored EXPIRED status rather than an optimistic earlier return value.
+Decoder-emitted bytes are taken from retained decoder receipts, independently of an
+HTTPX client buffer that can discard a failed prefix. Preserve both byte layers.
+
+Actual root operation requires a matching central PostgreSQL project and persistent
+private capture filesystem with exact external approval pins/live opt-in. SQLite and
+authored approval are offline-only. No permanent schedule is installed, no actor can
+auto-create approval, and no model output authorizes collection/execution. An ephemeral
+hosted collector still needs durable raw export integration; this increment does not
+claim that target complete. Nova remains excluded by current user scope.

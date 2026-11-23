@@ -1,0 +1,21 @@
+{
+  "status": "AUTHORED_OFFLINE_CONTROLLER_TO_QUEUE",
+  "simulated_root_requests": 7,
+  "prepared_observations": 5,
+  "missing_nws_cap_bodies": 2,
+  "queued_unique_versions": 3,
+  "analysis": "NOT_RUN",
+  "actual_source_requests": 0,
+  "actual_model_calls": 0,
+  "ledger": {
+    "campaign_sha256": "6041ee9e545a3c3d28b9433d71344677a55605fa6b691bb30406b80320ec683d",
+    "charged_requests": 7,
+    "charged_transport_bytes": 70000,
+    "charged_decoded_bytes": 70000,
+    "cycles": {
+      "CAPTURED": 2,
+      "PENDING": 2
+    }
+  },
+  "public_projection": "public.json"
+}

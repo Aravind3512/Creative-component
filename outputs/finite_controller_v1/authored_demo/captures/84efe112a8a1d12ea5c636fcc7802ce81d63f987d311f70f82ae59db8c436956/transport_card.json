@@ -1,0 +1,20 @@
+{
+  "version": "guarded-four-source-cycle-v2",
+  "capture_config": {
+    "path": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/finite_controller_v1/authored_demo/captures/84efe112a8a1d12ea5c636fcc7802ce81d63f987d311f70f82ae59db8c436956/config.json",
+    "sha256": "c8f33bf13a795d35c7971750b52f11886b799d4c146805e7597e1fcdd82cb616"
+  },
+  "collection_manifest": {
+    "path": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/finite_controller_v1/authored_demo/captures/84efe112a8a1d12ea5c636fcc7802ce81d63f987d311f70f82ae59db8c436956/approval.json",
+    "sha256": "ab9599cc3e08d0042cad6aa8f151581f736b2178d6d298e5bb1925e15e9b753f"
+  },
+  "implementation_sha256": "8c8fbc9d69e09cc43ce2ad6b258ac6c459766c406ab7f1541b6697436f4191c2",
+  "decoder_sha256": "c582bbb9b76010f8eecacf884467b2078b764d6494600fe40ebdb1a8d9195cfb",
+  "max_wall_seconds": 120,
+  "max_transport_response_bytes": 10000,
+  "max_transport_total_bytes": 30000,
+  "max_dispatch_attempts": 4,
+  "retries": 0,
+  "redirects": false,
+  "model_calls": 0
+}

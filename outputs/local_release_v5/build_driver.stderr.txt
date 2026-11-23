@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/local_release_v5/build_release.py.txt", line 66, in <module>
+    run('installed_smoke',[python,'-B',str(out/'installed_smoke.py.txt'),str(installed),str(source),str(work/'smoke')])
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/local_release_v5/build_release.py.txt", line 48, in run
+    if result.returncode:raise RuntimeError(f'{name} failed with exit {result.returncode}; retained logs')
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: installed_smoke failed with exit 1; retained logs

@@ -5,6 +5,9 @@ import json
 from datetime import UTC, date, datetime
 from pathlib import Path
 
+from saferev.operations.campaign import proposed_plan
+from saferev.operations.campaign_demo import run_demo as run_campaign_demo
+from saferev.operations.campaign_demo import write_proposal
 from saferev.operations.collection_demo import run_collection_demo
 from saferev.operations.demo import run_demo
 from saferev.operations.export import export_public
@@ -33,6 +36,19 @@ def main() -> None:
     export.add_argument("--output", type=Path, required=True)
     collection = sub.add_parser("collection-demo")
     collection.add_argument("--output", type=Path, required=True)
+    campaign = sub.add_parser("propose-campaign")
+    campaign.add_argument("--id", required=True)
+    campaign.add_argument("--start", required=True, type=datetime.fromisoformat)
+    campaign.add_argument("--hours", type=int, default=24)
+    campaign.add_argument("--response-bytes", required=True, type=int)
+    campaign.add_argument("--transport-total", required=True, type=int)
+    campaign.add_argument("--decoded-total", required=True, type=int)
+    campaign.add_argument("--project-url")
+    campaign.add_argument("--area")
+    campaign.add_argument("--capture-root", type=Path)
+    campaign.add_argument("--output", required=True, type=Path)
+    campaign_demo = sub.add_parser("campaign-demo")
+    campaign_demo.add_argument("--output", required=True, type=Path)
     args = parser.parse_args()
     if args.command == "init":
         OperationalStore.create(args.database)
@@ -47,6 +63,21 @@ def main() -> None:
         )
         write_snapshot(store.snapshot(datetime.now(UTC)), args.output)
         print(str(args.output))
+    elif args.command == "propose-campaign":
+        plan = proposed_plan(
+            args.id,
+            args.start,
+            hours=args.hours,
+            response_bytes=args.response_bytes,
+            transport_total=args.transport_total,
+            decoded_total=args.decoded_total,
+            project_url=args.project_url,
+            area=args.area,
+            capture_root=args.capture_root,
+        )
+        print(json.dumps(write_proposal(plan, args.output), indent=2))
+    elif args.command == "campaign-demo":
+        print(json.dumps(run_campaign_demo(args.output), indent=2))
     elif args.command == "collection-demo":
         print(json.dumps(run_collection_demo(args.output), indent=2))
     elif args.command == "export-public":

@@ -125,6 +125,7 @@ def pg(bridge):
     bridge.execute(
         "TRUNCATE saferev_ops.op_intake_receipt,saferev_ops.op_attempt,saferev_ops.op_job,"
         "saferev_ops.op_catalog,saferev_ops.op_seen,saferev_ops.op_identity,"
+        "saferev_ops.op_collection_cycle,saferev_ops.op_collection_campaign,"
         "saferev_ops.intake_v1,storage.objects RESTART IDENTITY CASCADE"
     )
     return PostgresStore(lambda: BridgeConnection(bridge))
@@ -530,3 +531,96 @@ def test_private_handoff_to_public_projection_across_two_versions(
     assert public.records[0].status == "APPLIED" and len(public.records[0].changed) == 1
     for forbidden in [key, "server_complete", "lease", "sb_secret_", "raw_sha256"]:
         assert forbidden not in output.read_text()
+
+
+def test_postgres_campaign_atomic_reservation_server_clock_and_no_restart_reset(pg, bridge):
+    from saferev.operations.campaign import proposed_plan
+    from saferev.operations.campaign_store import PostgresCampaignLedger
+
+    current = datetime.fromisoformat(scalar(bridge, "SELECT clock_timestamp()::text"))
+    aligned = current.replace(minute=current.minute // 15 * 15, second=0, microsecond=0)
+    url = "https://abcdefghijklmnopqrst.supabase.co"
+    plan = proposed_plan(
+        "AUTHORED-SQL-CAMPAIGN",
+        aligned,
+        hours=1,
+        response_bytes=1000,
+        transport_total=20_000,
+        decoded_total=20_000,
+        project_url=url,
+    )
+    ledger = PostgresCampaignLedger.prepare(pg, plan, url)
+    bridge.fail_query = "SET status='RUNNING',lease="
+    with pytest.raises(RuntimeError, match="injected"):
+        ledger.claim(current, approval_sha256="a" * 64)
+    assert ledger.inspect()["charged_requests"] == 0
+    assert ledger.inspect()["cycles"] == {"PENDING": 4}
+    item = ledger.claim(current + timedelta(days=2000), approval_sha256="a" * 64)
+    assert item.cycle.index == 0  # Server time ignores the caller's future clock.
+    reopened = PostgresCampaignLedger.prepare(pg, plan, url)
+    assert reopened.claim(current, approval_sha256="a" * 64) is None
+    assert reopened.inspect()["charged_requests"] == 4
+    with pytest.raises(ValueError, match="different plan"):
+        PostgresCampaignLedger.prepare(pg, plan.model_copy(update={"max_requests": 4}), url)
+    assert ledger.inspect()["charged_requests"] == 4
+
+
+@pytest.mark.parametrize("role", ["anon", "authenticated"])
+def test_collection_campaign_private_tables_deny_public_roles(pg, bridge, role):
+    bridge.execute("SET ROLE " + role)
+    try:
+        with pytest.raises(BridgeError) as error:
+            bridge.execute("SELECT * FROM saferev_ops.op_collection_campaign")
+        assert error.value.code == "42501"
+    finally:
+        bridge.execute("RESET ROLE")
+
+
+def test_campaign_lost_reservation_commit_ack_never_repeats_or_refunds(pg, bridge):
+    from saferev.operations.campaign import proposed_plan
+    from saferev.operations.campaign_store import PostgresCampaignLedger
+
+    current = datetime.fromisoformat(scalar(bridge, "SELECT clock_timestamp()::text"))
+    aligned = current.replace(minute=current.minute // 15 * 15, second=0, microsecond=0)
+    url = "https://abcdefghijklmnopqrst.supabase.co"
+    plan = proposed_plan(
+        "AUTHORED-UNKNOWN-COMMIT",
+        aligned,
+        hours=1,
+        response_bytes=1000,
+        transport_total=20_000,
+        decoded_total=20_000,
+        project_url=url,
+    )
+    ledger = PostgresCampaignLedger.prepare(pg, plan, url)
+    bridge.fail_after_commit = True
+    with pytest.raises(ConnectionError, match="lost commit"):
+        ledger.claim(current, approval_sha256="a" * 64)
+    assert ledger.inspect()["charged_requests"] == 4
+    assert ledger.inspect()["cycles"]["RUNNING"] == 1
+    assert ledger.claim(current, approval_sha256="a" * 64) is None
+
+
+def test_existing_service_role_can_reserve_private_campaign_without_owner(pg, bridge):
+    from saferev.operations.campaign import proposed_plan
+    from saferev.operations.campaign_store import PostgresCampaignLedger
+
+    current = datetime.fromisoformat(scalar(bridge, "SELECT clock_timestamp()::text"))
+    aligned = current.replace(minute=current.minute // 15 * 15, second=0, microsecond=0)
+    url = "https://abcdefghijklmnopqrst.supabase.co"
+    plan = proposed_plan(
+        "AUTHORED-SERVICE-ROLE",
+        aligned,
+        hours=1,
+        response_bytes=1000,
+        transport_total=20_000,
+        decoded_total=20_000,
+        project_url=url,
+    )
+    bridge.execute("SET ROLE service_role")
+    try:
+        ledger = PostgresCampaignLedger.prepare(pg, plan, url)
+        assert ledger.claim(current, approval_sha256="a" * 64) is not None
+        assert ledger.inspect()["charged_requests"] == 4
+    finally:
+        bridge.execute("RESET ROLE")

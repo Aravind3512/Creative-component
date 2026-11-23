@@ -1,0 +1,6 @@
+{
+  "version": "operational-campaign-approval-v1",
+  "campaign_sha256": "6041ee9e545a3c3d28b9433d71344677a55605fa6b691bb30406b80320ec683d",
+  "mode": "AUTHORED_OFFLINE",
+  "scope": "ROOT_CAPTURE_ONLY_NO_MODELS_NO_STORAGE_TRANSFER"
+}

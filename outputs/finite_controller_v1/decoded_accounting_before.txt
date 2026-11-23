@@ -1,0 +1,27 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_ test_fast_compression_failure_reports_decoder_prefix_even_if_client_discards_it _
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-46/test_fast_compression_failure_0')
+
+    def test_fast_compression_failure_reports_decoder_prefix_even_if_client_discards_it(tmp_path):
+        import gzip
+        p = plan(max_decoded_response_bytes=100)
+        store = LocalCampaignLedger.create(tmp_path / "ledger", p)
+        approval, sha = approval_file(tmp_path, p)
+        calls = []
+        def bomb(request):
+            calls.append(request)
+            return httpx.Response(200, headers={"Content-Encoding": "gzip"},
+                                  stream=httpx.ByteStream(gzip.compress(b"x" * 10_000)))
+        result = run_due(store, approval, expected_approval_sha256=sha, capture_root=tmp_path / "captures",
+                         transport=httpx.MockTransport(bomb), clock=lambda: NOW + timedelta(minutes=15))
+        assert result.status == "FAILED" and len(calls) == 3
+>       assert result.decoded_bytes == 300
+E       AssertionError: assert 0 == 300
+E        +  where 0 = CycleCompletion(status='FAILED', dispatch_attempts=3, transport_bytes=135, decoded_bytes=0, error_type=None, proof_sha256='2eb72dd661a2fd6a9ef5417535e5f15c09a8db0e351c69724ec78e7eff1b2843').decoded_bytes
+
+tests/test_collection_campaign.py:270: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_collection_campaign.py::test_fast_compression_failure_reports_decoder_prefix_even_if_client_discards_it
+1 failed in 2.16s

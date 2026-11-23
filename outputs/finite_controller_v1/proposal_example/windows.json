@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1263f53ba34db811ef7bbc179551478afad890d28046e727dc6866d98f72f941",
+    "index": 0,
+    "due_at": "2026-11-23T12:00:00Z",
+    "ends_at": "2026-11-23T12:15:00Z",
+    "families": [
+      "NWS",
+      "IPAWS",
+      "GTFS",
+      "WZDX"
+    ]
+  },
+  {
+    "id": "847522f12775f49b724922cb38fc0024a11a608900a69c7de6e4825b69c33fcd",
+    "index": 1,
+    "due_at": "2026-11-23T12:15:00Z",
+    "ends_at": "2026-11-23T12:30:00Z",
+    "families": [
+      "NWS",
+      "GTFS",
+      "WZDX"
+    ]
+  },
+  {
+    "id": "889be9d7558a48370f07ddcf10e9fd3e55e50b7bae0c6932d8ffd7d5e389424e",
+    "index": 2,
+    "due_at": "2026-11-23T12:30:00Z",
+    "ends_at": "2026-11-23T12:45:00Z",
+    "families": [
+      "NWS",
+      "GTFS",
+      "WZDX"
+    ]
+  },
+  {
+    "id": "ed937eed396aed24f06975887b04c86697f690f03bd52b9f882e2a4c42addbd0",
+    "index": 3,
+    "due_at": "2026-11-23T12:45:00Z",
+    "ends_at": "2026-11-23T13:00:00Z",
+    "families": [
+      "NWS",
+      "GTFS",
+      "WZDX"
+    ]
+  }
+]

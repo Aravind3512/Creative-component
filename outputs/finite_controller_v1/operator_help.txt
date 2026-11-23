@@ -1,0 +1,14 @@
+usage: run_collection_campaign.py [-h] --plan PLAN --plan-sha256 PLAN_SHA256
+                                  --approval APPROVAL
+                                  --approval-sha256 APPROVAL_SHA256 [--live]
+
+One explicitly approved CPU collection window; no model, Nova or scheduler
+setup.
+
+options:
+  -h, --help            show this help message and exit
+  --plan PLAN
+  --plan-sha256 PLAN_SHA256
+  --approval APPROVAL
+  --approval-sha256 APPROVAL_SHA256
+  --live

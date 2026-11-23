@@ -1,0 +1,10 @@
+{
+  "mode": "FAST_ROOT_SUBSET_V1_USING_V2_TRANSPORT",
+  "families": [
+    "NWS",
+    "GTFS",
+    "WZDX"
+  ],
+  "started_at": "2026-11-23T12:15:00+00:00",
+  "max_elapsed_seconds": 120
+}

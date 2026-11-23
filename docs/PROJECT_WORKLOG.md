@@ -8286,3 +8286,96 @@ receipt/state update reruns no unchanged application tests. No live activation o
 source/model/registry action. Next: finite collector/controller and exact campaign
 preparation while SSH/Nova/Slurm remain excluded; selected cloud resources and concrete
 endpoint/window/aggregate approval are still required before actual activation.
+
+## November 23 — Finite collection controller implementation in progress
+
+Continuing series non-Nova work. New campaign contracts compile explicit finite UTC
+15minute root windows, adding IPAWS every6hours. New controller ledger reserves full
+request/transport/decoded bounds atomically before dispatch, retains failed/unknown
+reservations without refund, skips missed windows and never renews/retries. Local
+SQLite is authored-only; actual capture requires project-bound PostgreSQL and an
+externally pinned explicit finite approval plus live opt-in. New migration005 is
+preparation only; no actual project has been configured or migrated.
+
+All-four-root cycles call unchanged capture_guard v2. New fast subset adapter uses
+its pinned transport/decoder and original worker with IPAWS skip state plus an exact
+three-root allowlist; no frozen worker/guard bytes changed. Existing main-thread/
+process alarm and raw-partial retention boundaries remain. No child CAP URLs, Storage
+requests, source parsing, model calls or permanent scheduler are added to capture.
+
+Graph generation remains October18; guarded_capture/CaptureWorker were located and
+relevant source/coverage read. New operations paths remain untracked by the graph.
+Initial21focused tests include two retained failures: expired finish returned no
+stored outcome, and modified due-cycle scope was not checked. Fixed both: finish
+returns its actual stored status and cycle inventory is re-derived from its bound
+plan before reservation. Independently retained approval bytes prevent mutable-file
+provenance drift. Initial Mypy/lint findings and one test harness migration-load failure
+are retained in outputs/finite_controller_v1/; integration is still in progress.
+Next: verify PostgreSQL atomic claim/server clock/RLS, compressed/partial failure and
+restart, then provide a no-network controller-to-queue demo and full required checks.
+No live source/model/registry/cloud/Nova action or schedule change occurred.
+
+Controller verification update:63initial integrated tests passed6.30s before adding
+compression/interruption checks. Review found v2 emits/records bounded decoded prefixes
+that HTTPX may discard from its failed client buffer; the controller initially reported
+zero decoded bytes for a compression failure. Retained failing
+outputs/finite_controller_v1/decoded_accounting_before.txt. Fixed observed decoded
+accounting to use bounded retained v2 decode_result records; full worst-case reservations
+remain charged independently. No frozen decoder/guard/worker changes were made.
+
+Added exact-pinned proposal/calendar output, an explicit operator one-window script
+(no scheduler installation), and an authored controller-to-queue demo. The live file
+entry checks both pins/current implementation/project/destination before database
+setup; authored approvals cannot open real network transport and local SQLite cannot
+run actual capture. Approval bytes are copied into the run directory, preserving
+original provenance even if the external file changes during requests. Unresolved
+expired leases require inspection and never become automatic retries. Next: final
+focused/full/type/lint, installed demo/UI smoke, source/resource guide and checkpoint.
+
+
+## November 23 — Finite controller verification milestone
+
+134focused pass6.18s; full1524passed/1skip/21subtests49.51s; strict Mypy137files and
+changed Ruff pass. Whole Ruff retains298existing findings in the same five unchanged
+builders. Final run exercises shared controller SQL against PostgreSQL-WASM, including
+transaction rollback, lost reservation commit acknowledgment (charged/RUNNING, no
+repeat), server-clock scheduling, identity-bound restart and service/public grants.
+Raw initial failures/type/lint/harness migration-load errors remain in finite_controller_v1.
+
+Actual authored campaign-demo CLI produced7mock root requests in one full/one fast
+window,5prepared observations,3unique PENDING versions and2missing NWS body contexts,
+without op_attempt rows/model calls. Proposal CLI creates only plan/windows/summary,
+never approval or trigger. Operator --help is retained; no --live invocation occurred.
+No source/model/registry/cloud/Nova action. Next: installed-package/pending-public UI
+smoke, canonical guide/ownership and GitHub checkpoint, then child-body/durable raw
+export integration. Do not imply full hosted collector or source/model eligibility.
+
+
+## November 23 — Finite controller package and public pending smoke verified
+
+Current local_release_v5 source archive/wheel includes170runtime/guide inputs and158
+package resources, all byte-matched to current source. Wheel427044bytes SHA
+0f7e37d4a3ec1c6597fd05527eee1fb5c50802ba4721701d180ae8ae96d0b985. Offline regular target
+installation and installed origins pass. Authored bundle/history checks plus the new
+campaign PENDING public view pass. First smoke failed because the previous harness
+forbade mock-backed HTTPX client construction; original script/logs retained. Corrected
+harness forbids actual HTTPTransport construction, permits explicit guard/mock clients,
+and passes against the same unchanged installed wheel. No real source/model/cloud call.
+Existing .venv unchanged; current macOS dependencies reused. Clean Linux/target checks
+remain unrun. No combined build/smoke duration is claimed after the retry.
+
+Code/full test results remain134focused6.18s/1524full49.51s/1skip/21subtests, Mypy137,
+changed Ruff/diff pass; full Ruff298unchanged. Scope/limits/failures in
+outputs/finite_controller_v1/README.md. Canonical architecture/decisions/ownership,
+deploy guide and folder map now match. No public UI/schema/export changes, no frozen
+source edits or research gate promotion. Next immediate step: private GitHub checkpoint,
+then NWS child-body/durable export integration under finite explicit admission. Actual
+root capture/activation still needs selected persistent CPU storage and project/approval;
+Nova/SSH/Slurm remain excluded. User database retains its pre-existing hash/state.
+
+Checkpoint diff note:10initial staged whitespace diagnostics are confined to retained
+failure logs/authored protobuf bytes; preserve those evidence bytes. Maintained code/
+docs checks pass with raw evidence excluded; diagnostic report retained. All170package
+inputs still match their exact manifest. Active registry snapshot unchanged:
+189450082bytes, SHA e1a6178daa33c0c7ee5ec95607983f7b82f509300fc5378cd7a0acddc425eaa4.
+Unrelated database/raw/readiness files are excluded from staging and unchanged by this work.

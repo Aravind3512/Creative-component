@@ -300,3 +300,78 @@ guarded catalog and public JSON. This collects nothing and calls no LLM. Actual
 four-root collection still uses capture_guard v2 and its separately approved exact
 card/window/aggregate bounds. Collector/controller scheduling and real Storage/REST/
 PostgreSQL/Streamlit activation remain separate unfinished steps. Nova work is excluded.
+
+## Finite root-capture controller preparation
+
+`operations.campaign` compiles explicit UTC windows, up to seven days: NWS/GTFS/WZDx
+are due every15minutes, with IPAWS added every6hours. Plans bind exact root endpoints,
+query parameters, request/transport/decoded totals and implementation hashes. No child
+CAP URL or Storage transfer is covered. Source completeness/eligibility and actual
+model execution are separate gates. `PROPOSED` never becomes approval by itself.
+
+Prepare review files in a new directory with explicit bounds:
+
+```sh
+.venv/bin/python -m saferev.operations propose-campaign \
+  --id REVIEWED_CAMPAIGN_ID --start YYYY-MM-DDT00:00:00+00:00 --hours 24 \
+  --response-bytes REVIEWED_PER_RESPONSE_BYTES \
+  --transport-total REVIEWED_TRANSPORT_TOTAL --decoded-total REVIEWED_DECODED_TOTAL \
+  --output /ABSOLUTE/NEW_PROPOSAL_DIRECTORY
+```
+
+This produces plan.json, exact windows.json and summary.json with hashes/counts. It
+creates no approval or scheduler. For actual operation include the selected canonical
+`--project-url` and absolute `--capture-root` on the approved persistent CPU host.
+The deadline is absolute; no automatic renewal or late catch-up is generated. Aggregate
+byte bounds may stop the campaign before every proposed window runs; inspect the
+calendar's worst-case totals against those caps. NWS area selection is explicit via
+`--area`; the archive query is fixed to20records ordered by sent time.
+
+Migration005 prepares private PostgreSQL campaign/cycle tables. Existing service role
+can reserve/finish; anonymous/authenticated roles cannot read or write. Apply it only
+in the separately selected reviewed project. The client never runs migrations or
+creates roles/credentials. Actual capture requires direct verified-TLS operator
+PostgreSQL and matching project destination; SQLite is restricted to authored controls.
+
+A claim atomically reserves the whole cycle's worst-case requests and both byte layers
+before dispatch. Completion records observed counts separately and never refunds the
+reservation, including unknown/failed work. MISSED windows never dispatch later;
+BUDGET_BLOCKED work never silently gets a new allocation. Unresolved expired RUNNING
+leases stop further dispatch for operator inspection; there is no automatic reclaim.
+The retained private controller.json contains the exact lease for that inspection.
+Database server time controls PostgreSQL leases, and finalization reports EXPIRED if
+its ownership deadline passed. Failed/terminal windows cannot be rerun by reopening.
+
+Four-root cycles call the unchanged capture_guard v2 entry. The separately identified
+fast subset adapter uses the same pinned v2 pre-decoding transport/decoder and worker,
+explicit non-due IPAWS skip state and a three-root allowlist. It cannot issue duplicate
+or additional URLs. Raw transport, bounded decoded output, failures and receipts remain
+local/private. Decoder-emitted byte counts come from retained v2 decode_result records;
+a failed HTTPX buffer may retain fewer bytes. Main-thread/process-alarm limitations
+apply; this Unix implementation is tested on the current macOS environment.
+
+The operator-only entry `scripts/run_collection_campaign.py --help` describes one due
+window invocation. It requires explicit --live plus externally pinned plan/approval,
+checks current implementation/resource binding, and never creates an approval. The
+approval file must correspond to the user's already-approved exact finite campaign;
+a generated flag or model output grants no authorization. Do not supply secret values
+in arguments; use operator secure environment settings for the database URL and CA.
+Root scope excludes child CAP URLs, uploads, enqueue and publication; those requests
+need their own explicit aggregate admission. No permanent trigger is installed.
+
+The capture destination must be a reviewed persistent private filesystem. An ephemeral
+hosted runner with automatic Storage export is not implemented by this root-only
+controller; durable export/child-body integration remains open before that deployment.
+Neither Nova nor GPU access is required for CPU collection preparation.
+
+Offline review, with no source/model calls:
+
+```sh
+.venv/bin/python -m saferev.operations campaign-demo --output /private/tmp/saferev-campaign-new
+```
+
+Its fixed authored clock drives one four-root cycle and one three-root cycle through
+v2 capture, receipt binding, batch preparation and an isolated pending queue. NWS body
+context stays missing; it issues no additional URL. The three unique queued versions
+remain PENDING and op_attempt stays empty. Preview its public.json with the existing
+public app. This demonstrates collection/analysis independence, not an activated feed.

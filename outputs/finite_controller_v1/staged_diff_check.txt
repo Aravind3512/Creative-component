@@ -1,0 +1,20 @@
+outputs/finite_controller_v1/authored_demo/bundles/0-gtfs/raw/bb953ce3a74ff44ede098425a686e3e71b748e681098e2dc8df745391f6734ad:7: trailing whitespace.
++ 
+outputs/finite_controller_v1/authored_demo/bundles/1-gtfs/raw/bb953ce3a74ff44ede098425a686e3e71b748e681098e2dc8df745391f6734ad:7: trailing whitespace.
++ 
+outputs/finite_controller_v1/authored_demo/captures/7a4f8c64e3eb01eea13782ddb2d0ae8806ab29c6ce53d02d57519370deae8e5a/capture/raw/bb953ce3a74ff44ede098425a686e3e71b748e681098e2dc8df745391f6734ad:7: trailing whitespace.
++ 
+outputs/finite_controller_v1/authored_demo/captures/7a4f8c64e3eb01eea13782ddb2d0ae8806ab29c6ce53d02d57519370deae8e5a/capture/transport/efa82f8cf2704367b8fac45e660d5364/transport.body:7: trailing whitespace.
++ 
+outputs/finite_controller_v1/authored_demo/captures/84efe112a8a1d12ea5c636fcc7802ce81d63f987d311f70f82ae59db8c436956/capture/raw/bb953ce3a74ff44ede098425a686e3e71b748e681098e2dc8df745391f6734ad:7: trailing whitespace.
++ 
+outputs/finite_controller_v1/authored_demo/captures/84efe112a8a1d12ea5c636fcc7802ce81d63f987d311f70f82ae59db8c436956/capture/transport/dcf25e4b93d849a79d86050dcebd66b8/transport.body:7: trailing whitespace.
++ 
+outputs/finite_controller_v1/integrated_stage3.txt:11: trailing whitespace.
++    
+outputs/finite_controller_v1/integrated_stage3.txt:27: trailing whitespace.
++tests/test_postgres_operations.py:551: 
+outputs/finite_controller_v1/integrated_stage3.txt:28: trailing whitespace.
++_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+outputs/finite_controller_v1/integrated_stage3.txt:37: trailing whitespace.
++_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 

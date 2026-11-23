@@ -1,0 +1,39 @@
+............F.F......                                                    [100%]
+=================================== FAILURES ===================================
+____ test_expired_unresolved_cycle_blocks_dispatch_and_never_reclaims_lease ____
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-42/test_expired_unresolved_cycle_0')
+
+    def test_expired_unresolved_cycle_blocks_dispatch_and_never_reclaims_lease(tmp_path):
+        store = LocalCampaignLedger.create(tmp_path / "ledger", plan())
+        item = store.claim(NOW, approval_sha256="a" * 64)
+        with pytest.raises(RuntimeError, match="Unresolved expired"):
+            store.claim(NOW + timedelta(minutes=15), approval_sha256="a" * 64)
+        assert store.inspect()["charged_requests"] == 4
+        result = store.finish(item, completion(), NOW + timedelta(minutes=16))
+>       assert result.status == "EXPIRED"
+               ^^^^^^^^^^^^^
+E       AttributeError: 'NoneType' object has no attribute 'status'
+
+tests/test_collection_campaign.py:130: AttributeError
+_________ test_tampered_due_cycle_scope_fails_before_any_budget_charge _________
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-42/test_tampered_due_cycle_scope_0')
+
+    def test_tampered_due_cycle_scope_fails_before_any_budget_charge(tmp_path):
+        store = LocalCampaignLedger.create(tmp_path / "ledger", plan())
+        with sqlite3.connect(store.path) as db:
+            saved = json.loads(
+                db.execute("SELECT cycle FROM op_collection_cycle WHERE ordinal=0").fetchone()[0]
+            )
+            saved["families"] = ["NWS", "GTFS", "WZDX"]
+            db.execute("UPDATE op_collection_cycle SET cycle=? WHERE ordinal=0", (json.dumps(saved),))
+>       with pytest.raises(ValueError, match="cycle"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests/test_collection_campaign.py:154: Failed
+=========================== short test summary info ============================
+FAILED tests/test_collection_campaign.py::test_expired_unresolved_cycle_blocks_dispatch_and_never_reclaims_lease
+FAILED tests/test_collection_campaign.py::test_tampered_due_cycle_scope_fails_before_any_budget_charge
+2 failed, 19 passed in 1.83s

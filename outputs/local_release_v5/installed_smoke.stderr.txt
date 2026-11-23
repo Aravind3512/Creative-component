@@ -1,0 +1,29 @@
+Traceback (most recent call last):
+  File "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/local_release_v5/installed_smoke.py.txt", line 29, in <module>
+    campaign=run_campaign_demo(work/"campaign")
+  File "/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/saferev-local-release-ds69vqt7/installed/saferev/operations/campaign_demo.py", line 88, in run_demo
+    result = run_due(
+        ledger,
+    ...<4 lines>...
+        clock=authored_clock,
+    )
+  File "/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/saferev-local-release-ds69vqt7/installed/saferev/operations/campaign_capture.py", line 276, in run_due
+    answer = capture_guard.guarded_capture(
+        card_path,
+    ...<3 lines>...
+        clock=active_clock,
+    )
+  File "/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/saferev-local-release-ds69vqt7/installed/saferev/capture_guard.py", line 311, in guarded_capture
+    with httpx.Client(
+         ~~~~~~~~~~~~^
+        transport=guarded,
+        ^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        headers={"Accept-Encoding": "gzip, deflate, identity"},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as client:
+    ^
+  File "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/local_release_v5/installed_smoke.py.txt", line 27, in forbidden
+    def forbidden(*args,**kwargs):raise AssertionError('No real HTTP client allowed')
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: No real HTTP client allowed
