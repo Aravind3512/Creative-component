@@ -8379,3 +8379,16 @@ docs checks pass with raw evidence excluded; diagnostic report retained. All170p
 inputs still match their exact manifest. Active registry snapshot unchanged:
 189450082bytes, SHA e1a6178daa33c0c7ee5ec95607983f7b82f509300fc5378cd7a0acddc425eaa4.
 Unrelated database/raw/readiness files are excluded from staging and unchanged by this work.
+
+
+## November 23 — Finite controller checkpoint persistence verified
+
+Feature checkpoint0481c14b502db7465a31bc09d82f067719f301fb pushed and ls-remote verified;
+local tree7f881d83c6d4cf04a67b08c2b1e03b1f94c33b04. GitHub commit/tree receipt retained
+in outputs/local_release_v5/github_checkpoint.json. Code/tests, prepared migration,
+private authored capture/queue demos, original failure logs and package are tracked.
+Unrelated database/raw/readiness files remain untouched and unstaged. This final
+receipt/state save repeats no unchanged application checks. No live source/model/
+registry/cloud/Nova action or schedule activation. Next immediate task: NWS child-body
+and durable raw-export integration under separate finite admission; actual resources/
+operator approval remain open. Scope and research gates unchanged.

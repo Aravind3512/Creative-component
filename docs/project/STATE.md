@@ -26,7 +26,10 @@ installed origins, authored bundle/history checks and campaign PENDING public Ap
 pass; actual HTTPTransport construction is forbidden, mock-backed clients permitted.
 Initial overly strict smoke harness failure is retained and corrected; wheel unchanged.
 Existing .venv unchanged; macOS dependencies reused, Linux/target checks remain unrun.
-Next: checkpoint, then NWS child-body/durable raw-export integration under separate finite admission.
+Checkpoint0481c14b502db7465a31bc09d82f067719f301fb is pushed and ls-remote verified;
+local tree7f881d83c6d4cf04a67b08c2b1e03b1f94c33b04. Receipt:
+outputs/local_release_v5/github_checkpoint.json. Next: NWS child-body/durable raw-export
+integration under separate finite admission.
 Actual controller needs selected PostgreSQL/project and persistent private CPU capture
 filesystem plus exact reviewed plan/approval pins; ephemeral hosted export is not yet
 implemented. No resource question is pending; local development preference continues.
