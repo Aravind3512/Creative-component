@@ -1,0 +1,62 @@
+.......................F................                                 [100%]
+=================================== FAILURES ===================================
+_____ test_public_supabase_reader_is_get_only_and_rejects_privileged_keys ______
+
+public_data = (<saferev.operations.store.OperationalStore object at 0x109682550>, PublicSnapshot(version='operational-public-v1', ge...ders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-5/test_public_supabase_reader_is0/public.json'))
+
+    def test_public_supabase_reader_is_get_only_and_rejects_privileged_keys(public_data):
+        _, snapshot, _ = public_data
+        calls = []
+    
+        def handle(request):
+            calls.append(request)
+            assert request.method == "GET" and request.url.path == "/rest/v1/saferev_public"
+            assert request.url.params == {"id": "eq.current", "select": "payload"}
+            return httpx.Response(200, json=[{"payload": snapshot.model_dump(mode="json")}])
+    
+        with httpx.Client(transport=httpx.MockTransport(handle)) as client:
+>           actual = read_supabase_snapshot(
+                "https://abcdefghijklmnopqrst.supabase.co", "sb_publishable_AUTHORED", client=client
+            )
+
+tests/test_public_platform.py:58: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/saferev/operations/publication.py:60: in read_supabase_snapshot
+    raw = read_response(
+src/saferev/bounded_http.py:83: in read_response
+    with client.stream(
+/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/contextlib.py:141: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/httpx/_client.py:868: in stream
+    response = self.send(
+.venv/lib/python3.14/site-packages/httpx/_client.py:914: in send
+    response = self._send_handling_auth(
+.venv/lib/python3.14/site-packages/httpx/_client.py:942: in _send_handling_auth
+    response = self._send_handling_redirects(
+.venv/lib/python3.14/site-packages/httpx/_client.py:979: in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/httpx/_client.py:1014: in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/httpx/_transports/mock.py:24: in handle_request
+    response = self.handler(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+request = <Request('GET', 'https://abcdefghijklmnopqrst.supabase.co/rest/v1/saferev_public?id=eq.current&select=payload')>
+
+    def handle(request):
+        calls.append(request)
+        assert request.method == "GET" and request.url.path == "/rest/v1/saferev_public"
+>       assert request.url.params == {"id": "eq.current", "select": "payload"}
+E       AssertionError: assert QueryParams('...lect=payload') == {'id': 'eq.cu...t': 'payload'}
+E         
+E         Omitting 2 identical items, use -vv to show
+E         Use -v to get more diff
+
+tests/test_public_platform.py:54: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_public_platform.py::test_public_supabase_reader_is_get_only_and_rejects_privileged_keys
+1 failed, 39 passed in 5.82s

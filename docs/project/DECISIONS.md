@@ -6,6 +6,29 @@ requirements list. Dated evidence and the original discussion outcomes remain in
 [PROJECT_WORKLOG.md](../PROJECT_WORKLOG.md). [STATE.md](STATE.md) identifies what is
 actually complete. Historical experiments do not establish current live availability.
 
+## November 22 — Public release decisions
+
+The user selected series delivery, public read-only access, redesigned Streamlit,
+all four source families/core fields, free external hosting with idle wake-up accepted,
+and a November29 target. Selected topology: Community Cloud read-only projection,
+Supabase durable operations/object vault, lightweight collectors and finite Nova Slurm
+analysis windows. This is additive scope; previous PARTIAL research outcome and gates
+remain. No framework/backend rewrite or frozen artifact migration was authorized.
+
+Separate the webpage, collection clock and GPU clock so queued work survives absent
+GPU allocation. Proposed local windows06/14/22 Chicago are converted to UTC; actual
+resource names, scheduler semantics and finite hashed operating bounds precede dispatch.
+Authored deterministic controls exercise software only; actual source material cannot
+use them or a generic gateway to bypass qualified runtime admission. Partial unknown
+fields defer and preserve prior state; CAP cancellation never proves all-clear.
+
+The public host receives a reviewed runtime-only export and a publishable/anon key.
+Private operational writes/publication require separate operator credentials and CAS;
+no raw attempts/queue permits are exposed through the projection. The initial SQL
+migration deliberately covers only that public read boundary; the hosted queue/vault
+must be implemented and tested before live collectors. Local SQLite proves reference
+behavior, not cross-host durability or actual semantic accuracy.
+
 ## Settled decisions
 
 | Decision | Why selected; alternatives and limits |

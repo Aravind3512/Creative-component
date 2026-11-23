@@ -1,5 +1,52 @@
 # Architecture and execution reference
 
+## November 22 — Operational/public platform foundation
+
+Profile remains feature-oriented ownership inside existing PyPA src layout. New
+operations/ owns the additive contracts/domain/store/worker/publication/schedule/export
+boundaries; ui/public.py owns presentation and root public_app.py launches it. No
+existing pinned modules or internal app.py were moved/modified. Old research stores,
+reserved inputs, source protocols and study freezes retain their paths/authority.
+
+Current data flow is explicit authored raw fixtures → existing parsers → core-field
+Observation → isolated SQLite OperationalStore → annotation/control + separate
+verification/control → host expected-state check → sanitized PublicSnapshot → public
+UI. Actual operational capture inference is refused, not silently mapped to controls.
+Domain fields/scopes and CAP predecessor/lifecycle blockers are in operations/domain.py.
+Clock-only duplicate content avoids new work; failures/uncertain backend completion
+survive restart. Single-worker leases, stage request/config binding, raw-before-parse,
+saved successful stages and atomic final CAS are local reference behavior. Exact raw
+source capture/vault integration and hosted private queue are still unfinished.
+
+Public UI depends on contracts/publication and existing read-only helpers, never the
+OperationalStore/worker/publisher. Publication supports bounded local JSON or one fixed
+Supabase GET. Operator publisher has a separate import path and explicit expected
+revision; SQL migration deploy/supabase/001_public_projection.sql creates only the public
+relation/RPC, not an operational database. RLS denies anonymous writes/RPC calls.
+Hosted credentials/resources, REST integration and real multi-client races are unverified.
+
+Commands: `.venv/bin/python -m saferev.operations --help`; `authored-demo --database
+<new.sqlite> --output <new.json>`; `publish --database <existing.sqlite> --output
+<new.json>` is LOCAL export only; `export-public --output <new-directory>` builds an
+allowlisted runtime; `plan-slurm --start YYYY-MM-DD --days 7 --account <name>
+--partition <name>` prints finite UTC windows and submits nothing. Public preview:
+`SAFEREV_PUBLIC_MODE=preview SAFEREV_PUBLIC_SNAPSHOT=<json> .venv/bin/streamlit run
+public_app.py`. Default live mode has no generated sample. See deploy/README.md for
+workflow, secure host configuration, limits and exact next integration order.
+
+Public export includes 11 package modules plus app.py, requirements/pyproject/theme/
+README and a content manifest; it excludes databases/raw/reference/project context and
+store/worker/publisher. A retained research_model.py supplies strict JSON parsing only;
+no inference client is instantiated by the UI. Three direct runtime dependencies are
+pinned to tested macOS versions; target Linux installation/boot remains NOT_RUN.
+
+Tests: tests/test_operations.py and tests/test_public_platform.py. Checks use existing
+no-cache commands below. SQL checks use disposable PGlite0.5.17 (not a new project
+runtime dependency), with retained script/initial harness metadata failure/final result
+in outputs/public_platform_v1/. Temporary preview server was stopped after inspection.
+Full verification/results and next task stay in STATE.md/worklog, not this component map.
+
+
 ## November 22 — Regular wheel and fresh macOS reproduction
 
 The existing PyPA src layout and setuptools backend are unchanged. W7 evidence in

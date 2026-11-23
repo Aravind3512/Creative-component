@@ -1,3 +1,39 @@
+## November 22 — Public-platform local increment verified
+
+Accepted contract: PUBLIC_RELEASE_PRD_2026-11-22.md. The user chose series delivery,
+a public read-only Streamlit site, all four source families with core fields, free
+hosting with idle wake-up, and a November 29 target. Git CLI works as Aravind3512;
+merge 50d677d preserves the two local and six remote commits and remote presentation.
+The unrelated database, raw captures and readiness files remain untouched.
+
+New operations/ modules implement domain projection, an isolated SQLite queue,
+two-stage raw/control retention and recovery, host CAS, public projection transport,
+operator publication, a finite Slurm planner and public runtime export. public_app.py
+and ui/public.py provide five read-only pages. Eight authored versions retain sixteen
+deterministic stage outputs. Actual capture inference is refused until qualified
+admission exists. The internal app and frozen research modules are unchanged.
+
+Evidence: outputs/public_platform_v1/. Focused: 48 passed in 11.51s. Full: 1,340 passed,
+one skipped, 21 subtests passed in 57.09s. Strict Mypy: 125 source files passed.
+Changed-file Ruff passed; whole Ruff still fails on 298 pre-existing findings in five
+unchanged historical builders. Ten local PGlite SQL/role/CAS checks passed. Hosted
+Supabase and multi-session checks are unrun. The exported package passes macOS
+empty-app/authored-preview/history checks; its 16 files plus manifest exclude stores,
+workers, publisher, raw/reference data and credentials. Clean Linux install is unrun.
+Browser overview/detail inspected; temporary preview server stopped. Initial failures
+and draft artifacts remain retained. No source/model calls or registry writes occurred.
+
+Full release remains IN PROGRESS: private hosted queue/vault and collector integration,
+Nova qualification/admission, gated study and reviewed public activation are unfinished.
+Supabase project and Nova resource names were requested once. Original October 25
+PARTIAL outcome, coverage/reference gates, 14 qualification / 0 study calls and
+16/88/104 research ceilings remain unchanged. Exact registry snapshot is unchanged:
+189,450,082 bytes, SHA e1a6178d. Checkpoint/push is next.
+
+Next authorized unit: implement and offline-verify the private hosted queue/object vault.
+Live connections require the actual project/resources and approved finite bounds.
+See deploy/README.md and ARCHITECTURE.md; the worklog remains the sole live tracker.
+
 ## November 22 — Git history reconciliation
 
 Terminal authentication now works after the user completed GitHub CLI sign-in.

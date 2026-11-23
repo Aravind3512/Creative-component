@@ -1,5 +1,18 @@
 # Project instructions
 
+## Additive public-release authority — November 22, 2026
+
+The user approved series implementation of docs/project/PUBLIC_RELEASE_PRD_2026-11-22.md:
+read-only Streamlit public release target November29, all four source families and
+core structured fields, durable Supabase operations and finite Nova windows. Follow
+that additive contract alongside the original research gates; do not reset historical
+outcomes/budgets or infer deployment/inference approval from tests. Local authored
+controls remain explicitly labeled. Actual capture inference stays disabled until
+qualified runtime/finite approval admission is implemented. No deployment/activation
+has occurred. See deploy/README.md for actual implementation and remaining gates.
+Public hosting receives only a reviewed runtime export, never this research repository
+or its data. Existing context paths, frozen-history and persistence rules still apply.
+
 ## Active delivery authority — October 18, 2026
 
 Accepted week-one scope: docs/project/WEEK_ONE_PRD_2026-10-18.md. Deliver a local

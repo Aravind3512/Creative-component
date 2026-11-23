@@ -1,0 +1,18 @@
+{
+  "deploy/supabase/001_public_projection.sql": "525afd6b06136ab06b44b59928b89979a84e6347918a1ce5f8b96132e6b5b014",
+  "public_app.py": "e5de064b2a09505e8d8c29c40fdece772fd45e90c638f0f647a1626bc8e31890",
+  "src/saferev/operations/__init__.py": "e5c2ec81e4b44b234c012809b50a42004af00a32a5d1ebfb221f46ef0eddb273",
+  "src/saferev/operations/__main__.py": "363b151bd61a13bbcc0086442235b5d87ead3233f081ad2eac0634e01b15a4b1",
+  "src/saferev/operations/contracts.py": "4c54123ddb7146239494d21c124c5134bf78a4f597d9e334f7af878211d1cded",
+  "src/saferev/operations/demo.py": "e4fb155770d7ae19c7f33760836c2494fe8a263118ff9678d717af15923c8f2c",
+  "src/saferev/operations/domain.py": "30d6f3675d9d394e973739d36e8a9e402599abe12091388390e10216d631d609",
+  "src/saferev/operations/export.py": "8c649b575af447116aaf7ccafe5cdb6833b326786332f2182793752abfde2be0",
+  "src/saferev/operations/publication.py": "1b16dac001ccafbd51b458d3595e2aeacddadb4ff7df40bb11862bd00af10a46",
+  "src/saferev/operations/publisher.py": "daa7790973f82d6459ab1a99f7b33ccbdc2d3672c2701b4c679cb6d4093bfa10",
+  "src/saferev/operations/schedule.py": "1b765cb59afbb7fdb28dc67f09add7ff61ae3f4cc72dd8b1a605484fcd672fea",
+  "src/saferev/operations/store.py": "8309cb6ba79ab6ee9e3843385f76e9ee998bfcc04870a6e48c96f61d49de70d5",
+  "src/saferev/operations/worker.py": "48c2d9064cad3f29ec5972daef3b1d8f175d4ad50dd438b6e854ce48eb430117",
+  "src/saferev/ui/public.py": "22e44c38a1fc52f4110b0482d036e0eb1a22e24d4c1474d70f05bbf053238a77",
+  "tests/test_operations.py": "420797f2fc4252b409e8ac22564496917f5cb6d0b55c61120704298307ea1cba",
+  "tests/test_public_platform.py": "79596ddf794082459b5d4e58e7acd61e54e8d2189c43db918659ddcc2be26de2"
+}

@@ -1,0 +1,51 @@
+{
+  "status": "VERIFIED_LOCAL_AUTHORED_INCREMENT",
+  "full_pytest": {
+    "passed": 1340,
+    "skipped": 1,
+    "subtests_passed": 21,
+    "seconds": 57.09
+  },
+  "focused": {
+    "passed": 48,
+    "seconds": 11.51
+  },
+  "mypy_source_files": 125,
+  "ruff_changed": "PASS",
+  "ruff_whole": {
+    "status": "BASELINE_FAILURE",
+    "findings": 298,
+    "unchanged_files": 5
+  },
+  "sql": {
+    "checks": 10,
+    "runtime": "PGlite 0.5.17",
+    "hosted_supabase": "NOT_RUN",
+    "multi_session_concurrency": "NOT_RUN"
+  },
+  "export": {
+    "manifest_entries": 16,
+    "macos_import_app_smoke": "PASS",
+    "hosted_linux": "NOT_RUN",
+    "sha256": "0f18bcfc221c076ae7b0573c328db1086a9ea40ac88e875d4b2711dfe0e87007"
+  },
+  "preview": {
+    "overview_and_detail": "BROWSER_INSPECTED",
+    "other_pages": "APPTEST",
+    "server": "STOPPED"
+  },
+  "model_calls": 0,
+  "source_requests": 0,
+  "registry_writes": 0,
+  "qualification_cumulative": 14,
+  "study_cumulative": 0,
+  "research_ceilings": [
+    16,
+    88,
+    104
+  ],
+  "deployment": "NOT_RUN",
+  "real_operational_gateway": "DISABLED_PENDING_QUALIFIED_ADMISSION",
+  "hosted_operational_queue": "NOT_IMPLEMENTED",
+  "git_merge": "50d677daa50b02c5f28c97aae33945c9c12d5b15"
+}

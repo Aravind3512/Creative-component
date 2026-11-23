@@ -10,21 +10,20 @@ older counts without erasing them.
 
 ## Current status — November 22, 2026
 
-User explicitly selected series PRD continuation. Week-one outcome is PARTIAL after
-the fixed October25deadline: W1–W3 bounded evidence exists, W4/W5 actual real model/
-disposition incomplete, W6 unrun, W7 partially proved. No deadline/budget reset.
-New read-only C2 rejection inspector/CLI and Pipeline receipt export are implemented;
-original HTTP401failure, completion flag0, reservations/raw/catalog unchanged.
-61focused/UI pass; full1292pass/1skip/21subtests40.44seconds with loopback permission;
-strictMypy113files/changed Ruff/diff pass. Whole Ruff retains298pre-existing findings
-in five unchanged builders. Evidence outputs/c2_rejection_inspection_v1/; detailed
-entry appended. No inference/source access. Counts14qualification/0study, caps16/88/104.
-GitHub fetch failed authentication; local C2 checkpoint a1139d4 is saved, sync unverified.
-W7 clean-source wheel, regular install, fresh macOS dependencies/pip check and authored
-app/scorecard smoke pass after a retained20second cold-start timeout and diagnostic
-60second rerun. Target Linux/final real reproduction remain open; fresh full pytest
-NOT_RUN. W7 evidence retained locally; actual target setup evidence and a separately
-approved qualification protocol precede real model continuation. No unchanged retries.
+The additive PUBLIC_RELEASE_PRD_2026-11-22.md is approved for series implementation:
+a public read-only Streamlit site, all four source families with core fields, free
+hosting with idle wake-up, and a November 29 target. The local operational/authored
+control and five-page interface increment is VERIFIED; the live release is unfinished.
+Focused: 48 passed in 11.51s. Full: 1,340 passed, one skipped, 21 subtests in 57.09s.
+Strict Mypy passed for 125 source files; changed-file Ruff passed. Whole Ruff retains
+298 pre-existing findings in five unchanged builders. Ten local PostgreSQL-WASM
+permission/CAS checks and macOS export smoke passed. Hosted Supabase, Linux installation,
+real Nova qualification, study and deployment are unrun. Actual inference stays disabled.
+Evidence: outputs/public_platform_v1/. Git CLI works; merge 50d677d preserves both
+histories. Checkpoint/push is next, followed by private hosted persistence/collectors.
+Supabase and Nova resource names were requested once. Original October 25 PARTIAL
+outcome, research gates, 14 qualification / 0 study calls and 16/88/104 ceilings remain.
+Internal app, stopped C2/Q2, frozen evidence and unrelated local work are preserved.
 
 ## Historical status snapshot — October 16, 2026
 
@@ -7755,3 +7754,77 @@ Unrelated data/saferev.db hash matches outputs/public_platform_v1/premerge.json;
 prior raw captures/readiness files remain untouched. This docs-only merge requires
 no new application tests. Next immediate step: verify/commit the merge, then finish
 the new operational/public UI increment and save its actual verification separately.
+
+## November 22 — Public-platform foundation verification checkpoint
+
+Series goal: implement the first usable increment of PUBLIC_RELEASE_PRD_2026-11-22.md.
+New operations contracts, four-source core-field projection, isolated SQLite queue,
+stage reservations/raw retention/recovery, host CAS, public projection transport,
+operator-only publisher, finite non-submitting Slurm planner and five-page read-only
+Streamlit entry point are implemented. Authored controls only; actual capture inference
+is refused until qualified admission exists. Existing internal app and frozen modules
+are unchanged. Focused 47pass/4.30s; full1339pass/1skip/21subtests54.71s with existing
+loopback-test permission. Strict Mypy124source files passes. Whole Ruff has exactly
+298 findings in the same five unchanged historical builders; no new findings.
+Evidence outputs/public_platform_v1/. SQL role/CAS and browser review still finishing;
+no hosted deployment, live collection, inference, registry writes or research result.
+Next immediate step: finish SQL/UI verification, deployment documentation and private
+GitHub persistence. Supabase project and Nova host/account/partition requested once;
+independent software work continues while those details are unavailable.
+
+
+## November 22 — Public-platform local foundation and export verified
+
+Goal: deliver a usable increment of the accepted public-release plan, separating
+frequent collection, intermittent GPU analysis and a read-only webpage. New operations/
+modules own typed core-field contracts, four-source projection, an isolated SQLite
+ledger, identity/scope/clock blockers, content deduplication, leases, two-stage raw
+retention and recovery, uncertain-completion stops, host CAS and sanitized publication.
+Actual capture inference remains disabled until qualified admission exists. Authored
+controls exercise software only and never replace failed real model attempts.
+
+public_app.py and ui/public.py provide overview, alert explorer, field comparison and
+entity history, methods/results and processing status. Source, collection and analysis
+clocks, CAP lifecycle and separate verifier verdict/reason are visible. There is no
+default demo, ledger import, write control or fabricated replacement on failure. Preview
+requires explicit mode and labels authored material. The bounded public GET reader
+refuses privileged keys. A separate operator publisher requires an expected revision
+and exact acknowledgment, with no blind retry. The Supabase migration creates only
+the public relation/RPC; the private queue and vault remain unfinished. Slurm planning
+emits 21 illustrative windows and at most 840 proposed calls without submission.
+The public export contains 16 allowlisted runtime/configuration files plus a manifest;
+stores, workers, publisher, raw/reference data and credentials are absent. Existing
+strict JSON helper source is retained without instantiating its model client.
+
+Verification: 48 focused tests passed in 11.51s; full suite 1,340 passed, one skipped,
+21 subtests passed in 57.09s with permission for existing loopback tests. Strict Mypy
+passed for 125 source files; changed Ruff and diff checks passed. Whole Ruff still
+fails on 298 findings in five byte-unchanged historical builders. No lint exclusions
+or frozen-script rewrites. Ten PGlite 0.5.17 checks passed for SQL migration, public
+read, anonymous write/RPC denial and initial/stale/valid publication revisions. This
+is not hosted REST or multi-session proof. A separate export-root process imports
+only the exported package, confirms forbidden modules are absent and passes empty
+boot, authored preview and entity-history AppTest. It uses current macOS dependencies;
+clean Linux installation is unrun. All five pages have AppTest coverage. Browser
+overview/detail inspected at narrow app width; final screenshot shows the authored
+notice. The temporary preview server was stopped.
+
+Evidence: outputs/public_platform_v1/verification.json, source_manifest.json, logs,
+authored database/projection, SQL harness, screenshots and runtime archive. deploy/
+README.md contains the single target workflow diagram, commands and remaining gates.
+Initial QueryParams comparison, SQL package-version lookup and export-harness working
+-directory failures are preserved; only the harnesses were corrected. Draft database/
+projection bytes remain beside final artifacts. Tests cover missing-field preservation,
+unresolved parents, lease expiry/stale CAS, failed publication and export exclusions.
+Architecture, decisions, ownership, folder map and root authority were updated without
+moving pinned modules. Exact registry snapshot remains 189,450,082 bytes / SHA e1a6178d;
+unrelated database matches its premerge hash. No source/model/reserved access or
+registry writes occurred.
+
+Status: local foundation VERIFIED; public-release contract IN PROGRESS. Hosted queue/
+vault/collectors, actual Nova qualification/admission, frozen study and reviewed
+activation remain. Supabase project and Nova host/account/partition were requested
+once, with no credentials requested in chat. Next: checkpoint/push this increment,
+then implement and offline-verify private hosted persistence while external connection
+waits for concrete resources and approved finite bounds. Original research history,
+counters and gates remain intact.

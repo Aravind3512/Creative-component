@@ -1,0 +1,159 @@
+# SafeRev public release: implementation and activation
+
+The local authored workflow and read-only interface work. The public service is
+**not deployed**. Hosted operational persistence, collectors and qualified Nova
+inference are still required. Canonical status and progress remain in
+[STATE](../docs/project/STATE.md) and the [worklog](../docs/PROJECT_WORKLOG.md).
+
+## One pipeline, two clocks
+
+Feed collection runs frequently without a GPU. Analysis runs only during a finite
+approved Nova window. The webpage reads the last published result independently of
+both, so lack of GPU access leaves work waiting rather than taking the website down.
+
+```mermaid
+flowchart TD
+    N[NWS weather] --> C[Bounded source collection]
+    I[IPAWS delayed archive] --> C
+    T[MBTA transit] --> C
+    W[Iowa road work] --> C
+    CC[Collection clock: proposed 15 minutes\nIPAWS: 6 hours] -.-> C
+    C --> R[Retain exact raw bytes and source provenance]
+    R --> Q[Validate scope, order and identity\nDeduplicate and queue changed versions]
+    S[Nova clock: proposed 06:00 / 14:00 / 22:00 Chicago] -.-> G{GPU allocated within window?}
+    Q --> G
+    G -->|No| WAIT[Keep queued work\nExpire this allocation window]
+    G -->|Yes and qualified| A[LLM annotation\nRetain raw output before parsing]
+    A --> V[Separate LLM verification\nRetain disagreement and failures]
+    V --> H{Host checks and execution permit pass?}
+    H -->|Yes| D[Atomically record supported core-field changes]
+    H -->|No| F[Preserve previous state\nPublish deferred / rejected / failed status]
+    D --> P[Sanitized public projection]
+    F --> P
+    P --> U[Read-only Streamlit webpage\nOverview · alerts · changes · methods · status]
+```
+
+This is the target flow. Current local controls exercise Q → A → V → H → P → U
+with explicitly AUTHORED examples. They do not call an LLM. C/R, the hosted Q/D
+adapter and real GPU admission have not been connected. NWS operational records
+need the bound CAP body, not only a JSON alert stub. Missing context defers changes;
+CAP cancellation is a lifecycle signal and never an inferred all-clear.
+
+## Review the working local increment
+
+Run from the repository root, choosing **new** artifact paths:
+
+```sh
+.venv/bin/python -m saferev.operations authored-demo \
+  --database /private/tmp/saferev-preview-new.sqlite \
+  --output /private/tmp/saferev-preview-new.json
+SAFEREV_PUBLIC_MODE=preview \
+SAFEREV_PUBLIC_SNAPSHOT=/private/tmp/saferev-preview-new.json \
+  .venv/bin/streamlit run public_app.py --browser.gatherUsageStats false
+```
+
+Eight authored versions cover two versions in each family; the second changes one
+field and preserves the other supplied fields. The warning remains explicit. The
+internal `app.py` entry point remains available separately. The ledger refuses to
+initialize research/foreign databases; no default database is opened by the public UI.
+
+The current worker refuses actual capture material and non-simulation gateways.
+No successful inference, semantic accuracy, benchmark coverage, hosted uptime or
+production readiness follows from the authored control results.
+
+## Build the reviewable public runtime
+
+```sh
+.venv/bin/python -m saferev.operations export-public \
+  --output /private/tmp/saferev-public-export-new
+```
+
+The explicit allowlist exports 16 runtime/configuration files plus a SHA256 manifest.
+It excludes worker/store/publisher, raw captures, queue databases, registry,
+reference answers, project history and credentials. Existing contract/JSON helpers
+retain their original paths/bytes. `research_model.py` is included only because the
+reader reuses its strict JSON parser; public code never instantiates that client.
+Dependencies are pinned directly to the versions used in the macOS environment;
+Linux dependency installation/startup still needs verification.
+
+Use a separately reviewed runtime repository for the hosted app. **Do not connect
+the complete research repository to the host**: Community Cloud copies the repository.
+See [Streamlit file organization](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/file-organization).
+Select `app.py`, Python 3.11+ compatible with the pinned dependencies, and the
+exported `requirements.txt`. The generated `.streamlit/config.toml` provides the
+light theme and disables usage telemetry. The default page has no bundled data.
+
+Set root-level values through Community Cloud's secure settings, never in Git:
+
+```toml
+SAFEREV_PUBLIC_SUPABASE_URL = "https://YOUR_PROJECT.supabase.co"
+SAFEREV_PUBLIC_SUPABASE_KEY = "YOUR_PUBLISHABLE_KEY"
+SAFEREV_PUBLIC_MODE = "live"
+```
+
+Only a publishable/anon key belongs in the web host. Root-level Streamlit secrets
+become environment variables; see [secrets management](https://docs.streamlit.io/develop/concepts/connections/secrets-management).
+The app refuses service-role/secret keys and unqualified analyzed operational data.
+A public key relies on database permissions; it is not a substitute for RLS.
+
+## Prepare Supabase, without pretending the queue is finished
+
+`supabase/001_public_projection.sql` creates only the sanitized public relation and
+an operator-only compare-and-swap publication RPC. It does **not** create the private
+operational queue or raw object vault. Anonymous/authenticated roles get SELECT;
+publication requires service-role access. The advisory lock serializes initial
+publication and an expected prior SHA prevents stale publication overwrites.
+
+The operator API is `saferev.operations.publisher.publish_supabase`. It accepts an
+explicit expected revision (None only for first publish), validates the projection,
+performs one bounded request and requires the exact digest acknowledgment. A lost
+acknowledgment is not retried blindly: inspect the retained public revision first.
+Authored preview publication needs explicit opt-in; live analyzed records need a
+QUALIFIED projection. The service credential stays outside the public export.
+See [Supabase API keys](https://supabase.com/docs/guides/getting-started/api-keys).
+
+Before live use, apply the migration in the selected development project, verify
+public SELECT/operator publication against its real REST API, and confirm anonymous
+write/RPC denial. Local PostgreSQL-WASM testing is not a hosted permission audit.
+Design and test the private hosted queue/object vault next, then connect collectors.
+
+## Prepare Nova and the finite operating campaign
+
+```sh
+.venv/bin/python -m saferev.operations plan-slurm --start 2026-11-29 \
+  --days 7 --account APPROVED_ACCOUNT --partition APPROVED_GPU
+```
+
+This emits **a plan only**, with placeholder resource names; it submits nothing.
+Replace these only after confirming the Nova SSH host, scheduler account/partition,
+approved GPU/model resources and outbound storage access. Inspect the current
+standalone setup tooling under `src/saferev/model_runtime/isu_bundle/`; setup success
+is not model-runtime qualification. Never pull a model automatically.
+
+The proposed limits are 21 jobs, one GPU/job, 30-minute allocation, two-hour start/
+completion window, 20 versions/job and two model calls/version: at most 840 proposed
+operational calls. Submit with UTC scheduler timestamps/TZ=UTC and account for the
+cluster scheduler's configured timezone. Singleton/no-requeue prevent overlapping
+same-user same-name work and automatic replay; durable leases and model reservations
+remain necessary. Verify those scheduler semantics on Nova before submission.
+
+Exact endpoints, source/context selection, UTC windows, total GET/decoded/storage
+budgets, model/runtime/token pins and operational/research budget separation need a
+finite hashed manifest and its one explicit approval. Then freeze the qualification
+procedure, perform the approved bounded qualification, implement/admit the actual
+backend and submit the finite campaign. No renewal or permanent scheduler is created.
+If GPU allocation does not start before its deadline, retain the queued versions and
+record the missed window; do not resample uncertain calls or auto-increase limits.
+
+## Remaining delivery order
+
+1. Implement and verify the private hosted queue/object vault and guarded collectors.
+2. Obtain Nova resource facts, prepare the exact qualification and operating manifests.
+3. Qualify the backend; integrate real annotation, separate verification and host checks.
+4. Run recovery/permission checks on the actual hosts; conduct the frozen five-method
+   study only after its original input/reference/reservation gates pass.
+5. Review the exact runtime repository, projection and permissions; activate the public
+   deployment and finite schedule, then verify the returned URL and real status.
+
+Original research evidence, stopped C2/Q2 attempts and ceilings remain unchanged.
+The November29 target is a new release target, not a reset of the October25 outcome.

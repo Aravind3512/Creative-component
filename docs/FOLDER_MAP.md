@@ -225,3 +225,12 @@ design: docs/REVISION_CHAIN_DESIGN.md. Real-source adapters/admission remain pen
 - [Bundle source/export/check evidence](../outputs/isu_inference_bundle_v1/README.md)
 
 - [Offline scoped outcome scorecard and independent feature plan](../outputs/scoped_outcome_scorecard_v1/README.md)
+
+## November22 public-platform addition
+
+- [Accepted public release contract](project/PUBLIC_RELEASE_PRD_2026-11-22.md)
+- [Implementation, workflow and activation guide](../deploy/README.md)
+- [Public platform verification evidence](../outputs/public_platform_v1/README.md)
+
+Canonical status/worklog paths above remain authoritative; the deployment guide is
+not a second tracker. Raw/research/frozen paths remain unchanged.
