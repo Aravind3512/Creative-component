@@ -23,7 +23,8 @@ in five unchanged builders. Thirty-three representative intake SQL/RPC checks pa
 integration/multi-session races are unrun. New wheel/source package and isolated import/
 UI smoke pass using current macOS dependencies; fresh Linux/dependencies are unrun.
 Evidence: outputs/hosted_intake_v1/ and outputs/local_release_v1/. Git history through
-de4f676 is pushed and remote-verified; latest checkpoint next. No source/model calls,
+818b510963879bb9741d0bd6a652e219cce87ed1 is pushed and remote-verified; its GitHub
+tree matches the complete local source/artifact tree. No source/model calls,
 registry writes, reserved access, deployment or Nova jobs. Original research outcome,
 counters, gates and unrelated local work are preserved. See deploy/NOVA_READINESS.md.
 
@@ -7974,3 +7975,17 @@ was run. Architecture, deployment guide, ownership and navigation updated. Sourc
 fix checkpoint de4f676 was pushed and verified; latest intake/package persistence follows.
 Next: durable hosted execution/catalog and stage persistence, then guarded collectors;
 actual runtime/operating manifests wait for resource facts and finite approval.
+
+
+## November 22 — Local release and intake checkpoint remote-verified
+
+Code/package checkpoint 818b510963879bb9741d0bd6a652e219cce87ed1 was pushed to
+private main. git ls-remote confirms that SHA; GitHub's commit API confirms tree
+7d7238bcf3d90ecdafe5049778c66c6e73d9078c, identical to the local tree. Source manifest
+was rechecked against current runtime files; source archive excludes data/Git/environment
+paths, and the wheel contains the new intake module. Unrelated database SHA still
+matches premerge.json. No raw/readiness files or credentials were staged. Receipt:
+outputs/local_release_v1/github_checkpoint.json. This save records persistence only;
+no unchanged tests were rerun. Next local implementation remains the durable execution/
+catalog and stage ledger, then collectors. Nova/cloud activation remains unrun and
+awaits exact resource facts and separately bounded approvals; do not repeat setup asks.

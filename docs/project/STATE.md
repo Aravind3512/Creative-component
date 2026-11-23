@@ -29,8 +29,10 @@ clean Linux/fresh dependency installation unrun. Existing .venv unchanged. Sourc
 manifest pins pending intake changes alongside base de4f676; same checkpoint retains
 all source/tests/evidence. Minimal public-only export remains separate and unchanged.
 
-Git de4f67645b46ddcc6bdd1191fb82da8f8342a1bc was pushed and remote-verified;
-latest intake/package checkpoint is next. Unrelated database/raw/readiness files remain
+Code/package checkpoint 818b510963879bb9741d0bd6a652e219cce87ed1 was pushed and
+remote-verified; local and GitHub tree both7d7238bcf3d90ecdafe5049778c66c6e73d9078c.
+Receipt: outputs/local_release_v1/github_checkpoint.json. A documentation-only
+persistence receipt checkpoint follows; no implementation/check results changed. Unrelated database/raw/readiness files remain
 untouched. Registry exact snapshot unchanged; original 14 qualification / 0 study,
 16/88/104 ceilings, PARTIAL October 25 outcome and reserved/reference gates remain.
 Next local increment: durable hosted execution/catalog and model-stage persistence,
