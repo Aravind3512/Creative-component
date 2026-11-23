@@ -1,0 +1,12 @@
+E501 Line too long (126 > 100)
+  --> outputs/design_v3/verify_design.py:78:101
+   |
+76 |     ): "b08df1d2a77bb70c3f932329f9134e99e2e7e2828df2cb4bedb2d7d67aa7d4b0",
+77 |     ROOT
+78 |     / "output/pdf/Creative_Component_Design_Draft_V2.pdf": "b08df1d2a77bb70c3f932329f9134e99e2e7e2828df2cb4bedb2d7d67aa7d4b0",
+   |                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+79 | }
+80 | for path, expected_hash in originals.items():
+   |
+
+Found 1 error.

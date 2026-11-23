@@ -1,0 +1,394 @@
+[
+  {
+    "title": "Requirements and Design",
+    "blocks": [
+      [
+        "small",
+        "Draft Version 3 | Team SC CC 1"
+      ],
+      [
+        "topic",
+        "Can Language Models Understand What an Update Actually Changes?"
+      ],
+      [
+        "small",
+        "Aravind Adari and Sai Ujwal<br/>Client: Mobina Kashaniyan | Iowa State University"
+      ],
+      [
+        "h2",
+        "1. Expected product and scope"
+      ],
+      [
+        "p",
+        "A public, read-only research platform that explains what a public-safety update changes, which source-backed facts remain unchanged, and which judgments are uncertain. A large language model (LLM) annotates changes; a separate LLM pass verifies them; application code controls state updates."
+      ],
+      [
+        "p",
+        "The product combines a Streamlit website, durable source and processing history, bounded collection, and GPU-backed batch analysis on Nova. It records source assertions and evidence; it does not issue official emergency advice or dispatch instructions."
+      ],
+      [
+        "h2",
+        "Functional requirements"
+      ],
+      [
+        "table",
+        {
+          "headers": [
+            "ID",
+            "Required behavior"
+          ],
+          "rows": [
+            [
+              "FR1",
+              "Ingest or replay all four source families. Preserve exact raw bytes, identifiers, source links, schema context and collection failures."
+            ],
+            [
+              "FR2",
+              "Resolve updates conservatively within each source. Retain predecessors, scope and ordering; expose missing context and deduplicate unchanged content."
+            ],
+            [
+              "FR3",
+              "Perform LLM annotation and separate LLM verification for admitted core fields. Distinguish changed, supported preserved and deferred judgments."
+            ],
+            [
+              "FR4",
+              "Require host-owned permission, source/scope checks and an exact prior-state match. Commit supported changes atomically; preserve unaffected state."
+            ],
+            [
+              "FR5",
+              "Provide public overview, alert exploration, change details/history, methods/results and processing status, with traceable evidence and uncertainty."
+            ],
+            [
+              "FR6",
+              "Persist leases, model-stage reservations, raw attempts, failures and outcomes. Recover without repeating completed stages or blindly retrying uncertain calls."
+            ],
+            [
+              "FR7",
+              "Compare five declared methods on frozen eligible data. Deliver evaluation results, limitations, an installable package and reproducible operating instructions."
+            ]
+          ],
+          "widths": [
+            40,
+            484
+          ]
+        }
+      ],
+      [
+        "h2",
+        "Quality and boundaries"
+      ],
+      [
+        "p",
+        "Use typed Python contracts, bounded HTTP decoding, versioned schemas and modular source adapters. Separate public reads from operator writes; retain evidence and verify backup/restore. Execution must respect explicit resource, request, byte and call limits."
+      ],
+      [
+        "small",
+        "Initial operational scope is structured core-field revision, not unrestricted text-fact extraction. Cross-source conflict resolution, multilingual processing and production emergency response are excluded. Free web hosting may require idle wake-up; data persistence must not depend on the web process."
+      ]
+    ]
+  },
+  {
+    "title": "2. Architecture and data",
+    "blocks": [
+      [
+        "small",
+        "Separate collection, durable storage, scheduled GPU work and public presentation."
+      ],
+      [
+        "diagram",
+        "architecture"
+      ],
+      [
+        "small",
+        "Target topology. Solid arrows carry data; dashed arrows submit or allocate work. The Nova worker uses outbound HTTPS; Streamlit reads only the published projection."
+      ],
+      [
+        "h2",
+        "Source domains and initial field coverage"
+      ],
+      [
+        "table",
+        {
+          "headers": [
+            "Source",
+            "Core fields and required scope"
+          ],
+          "rows": [
+            [
+              "NWS weather / CAP",
+              "Event, severity, urgency, certainty, effective time and expiry; declared provider, area, references and lifecycle. Require the bound CAP body."
+            ],
+            [
+              "FEMA IPAWS archive / CAP",
+              "The same CAP fields and context. Preserve archive status and publication delay; do not present the archive as a live alert stream."
+            ],
+            [
+              "MBTA / GTFS-Realtime",
+              "Cause, effect and active periods; preserve informed transit entities, service scope and source version identity."
+            ],
+            [
+              "Iowa / WZDx",
+              "Vehicle impact, event status and scheduled start/end; preserve event identity, road names, direction and geometry."
+            ]
+          ],
+          "widths": [
+            137,
+            387
+          ]
+        }
+      ],
+      [
+        "small",
+        "NWS: National Weather Service. FEMA IPAWS: Integrated Public Alert and Warning System. CAP: Common Alerting Protocol. GTFS: General Transit Feed Specification. WZDx: Work Zone Data Exchange."
+      ],
+      [
+        "h2",
+        "Shared record contracts"
+      ],
+      [
+        "p",
+        "<b>Observation:</b> source/version identity, raw hash, core values, scope, lifecycle, predecessors and context blockers. <b>Fact:</b> field/value, entity, geography, affected scope, validity and source evidence. <b>Work item:</b> selected observation, prior-state snapshot, lease and external execution bindings."
+      ],
+      [
+        "p",
+        "<b>Attempt:</b> stage ID, exact input/configuration, raw response, completion evidence and validation outcome. <b>Review:</b> verdict bound to the exact annotation. <b>Transition:</b> before/after state and outcome. Keep source time, collection time, analysis time and fact validity distinct."
+      ]
+    ]
+  },
+  {
+    "title": "3. Processing and recovery",
+    "blocks": [
+      [
+        "small",
+        "Models supply judgments; validated host code owns mutation and publication."
+      ],
+      [
+        "diagram",
+        "processing"
+      ],
+      [
+        "h2",
+        "Decision rules"
+      ],
+      [
+        "p",
+        "Annotation receives admitted source evidence, relevant predecessors and the exact prior state. Verification receives the original evidence and candidate judgments without the annotator's reasoning. Both raw responses are retained before parsing; the verifier verdict binds the annotation hash."
+      ],
+      [
+        "p",
+        "The host checks identity, complete required context, field/value bindings, geography, validity, execution permission and expected prior state. <b>APPLY</b> records a supported change; <b>PRESERVE</b> requires support for a named unchanged fact; <b>DEFER</b> retains uncertainty. Rejection, processing failure and <b>NOT_ASSESSED</b> remain distinct from semantic deferral."
+      ],
+      [
+        "small",
+        "Research operations are ADD, REPLACE, RETRACT and CONFIRM. Retraction requires explicit admitted support. Missing fields, an empty feed, expiry or CAP cancellation never imply the opposite fact or an all-clear. Doing nothing is INACTION, not proof of preservation."
+      ],
+      [
+        "h2",
+        "Failure and recovery behavior"
+      ],
+      [
+        "table",
+        {
+          "headers": [
+            "Condition",
+            "Required response"
+          ],
+          "rows": [
+            [
+              "Duplicate content or replay",
+              "Retain provenance; avoid duplicate inference/application. A genuine later reversion remains a new version."
+            ],
+            [
+              "Missing context or changed scope",
+              "Defer affected judgments; retain prior values. Order by the newest source clock, not arrival order."
+            ],
+            [
+              "Invalid or disputed model output",
+              "Retain the attempt and separate verdict; reject or defer without partial catalog mutation."
+            ],
+            [
+              "Timeout or uncertain completion",
+              "Keep partial bytes and completion uncertainty. Block unsafe redispatch; reconcile before any permitted continuation."
+            ],
+            [
+              "Worker interruption or stale lease",
+              "Reuse validated stages only with identical inputs/configuration. Reject stale owners and expected-state mismatches."
+            ],
+            [
+              "GPU, storage or publishing unavailable",
+              "Keep pending work and the last valid publication. Expose stale/unconfirmed status; never fabricate processed results."
+            ]
+          ],
+          "widths": [
+            166,
+            358
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "title": "4. Public interface and operation",
+    "blocks": [
+      [
+        "small",
+        "A readable public website with a separate private operating boundary."
+      ],
+      [
+        "diagram",
+        "interface"
+      ],
+      [
+        "small",
+        "Conceptual layout. Visitors inspect published observations and judgments; the public interface cannot start jobs, modify facts, reveal raw model attempts or expose operator credentials."
+      ],
+      [
+        "h2",
+        "Public navigation"
+      ],
+      [
+        "table",
+        {
+          "headers": [
+            "View",
+            "Visitor can inspect"
+          ],
+          "rows": [
+            [
+              "Overview",
+              "Source coverage, recent changes, pending work and the last successful publication."
+            ],
+            [
+              "Alert explorer",
+              "Filter/search by source and alert identity; distinguish current feeds from archive observations."
+            ],
+            [
+              "Change details / history",
+              "Before, source-now and recorded values; evidence, scope, lifecycle, separate verification and retained versions."
+            ],
+            [
+              "Methods and results",
+              "Declared methods, eligible evaluation results, denominators, exclusions and limitations; mark unrun work explicitly."
+            ],
+            [
+              "Processing status",
+              "Pending/completed/deferred/rejected/failed work, last successful analysis and unconfirmed or overdue runs."
+            ]
+          ],
+          "widths": [
+            142,
+            382
+          ]
+        }
+      ],
+      [
+        "h2",
+        "Operating design"
+      ],
+      [
+        "p",
+        "Lightweight collectors run independently of GPU work and admit only approved endpoints and bounded captures. Supabase object storage retains content-addressed raw bytes; PostgreSQL retains private queue, stage, catalog and history records. Use leases for ownership and atomic expected-state checks for finalization."
+      ],
+      [
+        "p",
+        "An operator uses institution-approved SSH access to submit a finite schedule to Nova Slurm. Slurm allocates a compute node; the bounded worker starts the qualified open-weight runtime locally, processes admitted work, publishes outcomes and releases the allocation. GPU unavailability leaves work pending. An intake lease alone never authorizes inference."
+      ],
+      [
+        "h2",
+        "Access and qualification"
+      ],
+      [
+        "p",
+        "Streamlit Community Cloud receives only a sanitized runtime export and public read credential. Private storage and publication use separate operator credentials and row-level access policies. Keep the model endpoint inside the allocated node; secrets, protected evaluation data and raw attempts stay outside the public host."
+      ],
+      [
+        "small",
+        "Confirm Nova account/partition, GPU memory, existing model, runtime, network access and storage permissions. Qualify Linux startup, bounded model completion, memory and recovery before real operation. Pin model/settings and enforce finite limits; no automatic model download, hidden fallback or unapproved hosted inference."
+      ]
+    ]
+  },
+  {
+    "title": "5. Intermediate steps and acceptance",
+    "blocks": [
+      [
+        "small",
+        "Implement complete, inspectable increments; verify product behavior and research readiness separately."
+      ],
+      [
+        "table",
+        {
+          "headers": [
+            "Step",
+            "Intermediate deliverable",
+            "Completion evidence"
+          ],
+          "rows": [
+            [
+              "1. Durable execution",
+              "Connect raw vault/intake to hosted stage reservations, catalog and transition history.",
+              "Atomic commit, lease protection, unchanged-input recovery and backup/restore checks."
+            ],
+            [
+              "2. Source integration",
+              "Connect bounded collectors and all four source-specific context/field adapters.",
+              "Raw-byte provenance, duplicate/order tests, missing-context cases and explicit archive labeling."
+            ],
+            [
+              "3. Nova qualification",
+              "Prepare the approved environment, pinned runtime and bounded job submission package.",
+              "Installed-package startup, measured resource fit, completed stages and verified shutdown."
+            ],
+            [
+              "4. Real revision path",
+              "Connect LLM annotation, separate verification and host checks to admitted observations.",
+              "Traceable real outcomes; unsupported, stale, interrupted and uncertain-completion cases preserve state."
+            ],
+            [
+              "5. Public release",
+              "Connect the five views to safe published results; prepare the reviewed hosting export.",
+              "Read-only permission tests, actual-host smoke checks, clear status, source links and publication recovery."
+            ],
+            [
+              "6. Evaluation and handoff",
+              "Freeze eligible comparisons; deliver results, limitations, package and operating instructions.",
+              "Declared denominators, retained failures, protected-data compliance and reproducible artifacts."
+            ]
+          ],
+          "widths": [
+            105,
+            210,
+            209
+          ]
+        }
+      ],
+      [
+        "h2",
+        "Evaluation contract"
+      ],
+      [
+        "p",
+        "Compare <b>preserve-all</b>, <b>metadata-only</b>, <b>direct prompting</b>, <b>structured guarded revision</b> and <b>replace-all in isolated offline evaluation</b>. Keep local update tasks separate from sequential replay."
+      ],
+      [
+        "p",
+        "Retain per-source targets of <b>50 eligible pairs, 10 development groups, 10 reserved groups and 3 sequences of at least 3 versions</b>. Group correlated/mirrored records conservatively. Freeze methods, inputs and runtime before reserved access. Two isolated source-only LLM passes produce silver references; preserve disagreements and exclusions. No human annotation pipeline is required."
+      ],
+      [
+        "p",
+        "Report decision/operation agreement, intended versus applied state, unaffected-fact preservation, unsupported changes, missed required changes, completion/failure rates, latency and observed memory. Disclose denominators and undefined measures. Silver labels, model agreement and passing software tests do not establish independent semantic accuracy."
+      ],
+      [
+        "h2",
+        "Release acceptance and current readiness"
+      ],
+      [
+        "p",
+        "Accept the live product only after a usable URL, all-source admitted processing, separate verification, guarded history, public/private permission checks and restart recovery are demonstrated. Accept research results only with frozen eligible inputs and explicit coverage/reference accounting; incomplete gates remain open."
+      ],
+      [
+        "small",
+        "Local UI, authored workflow, raw-vault/intake preparation and installable packaging have software checks. Hosted execution integration, live collectors, Nova qualification, public deployment and final evaluation remain unfinished. Deliver the application, evaluation/exclusions, configuration manifests, test evidence and reproducible setup/recovery instructions."
+      ]
+    ]
+  }
+]

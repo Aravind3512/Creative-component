@@ -7989,3 +7989,42 @@ outputs/local_release_v1/github_checkpoint.json. This save records persistence o
 no unchanged tests were rerun. Next local implementation remains the durable execution/
 catalog and stage ledger, then collectors. Nova/cloud activation remains unrun and
 awaits exact resource facts and separately bounded approvals; do not repeat setup asks.
+
+
+## November 22 — Standalone requirements and design Draft Version 3
+
+Goal: the user's concise standalone requirements/design PDF, informed by previous
+drafts and current agreed topology, with diagrams/workflows and intermediate steps,
+without timelines or references. Reviewed the original seven-page draft and five-page
+V2; verified authors/client/team SC_CC_1 and their exact bytes. New final artifact:
+output/pdf/Design_SC_CC_1_v2.pdf. Title/content say Draft Version 3 while filename follows
+the explicitly requested v2 suffix. No previous PDF was overwritten or modified.
+
+Five pages: product/scope and seven functional requirements; architecture and four-
+source core fields/data contracts; annotation/verification/host processing and recovery;
+conceptual public interface/access/runtime qualification; six dependency-based steps,
+five-method evaluation and release/research acceptance. Covers Streamlit public reads,
+private Supabase persistence, bounded collectors and Nova Slurm GPU work. Distinguishes
+local authored readiness from unfinished live integration/evaluation. Omits dates,
+clock schedules, delivery durations, external links/citations and source-document
+references from the PDF. No deadline, budget, research target or runtime approval reset.
+
+Authoring: outputs/design_v3/content.json, build_design.py and editable Markdown; native
+vector architecture/process diagrams and UI concept; embedded Arial fonts. Used bundled
+ReportLab, pypdf/pdfplumber and Poppler. The first layout overflowed to eight pages;
+retained that PDF/content/render set under attempt_1. Corrected frame geometry, shortened
+redundant text, diagram sizing and table padding rather than delivering spill pages.
+Initial Ruff import-order and validation-harness line-length findings were fixed;
+retained their reports. No app code changed.
+
+Verification: final five pages, 1,633 words including running headers/footers; 110 authored
+text blocks/table cells reproduced on their correct pages. Bounds, page numbering,
+missing-glyph and absence of external annotations/visible timeline wording pass.
+All final pages visually inspected (page4 raster identical to its inspected rendering);
+no clipping/overlap. Original three draft paths retain their hashes. Final PDF: 79,755 bytes
+SHA 9708ddf25abf3a293213abb56b9ec36667f3dba9d9e5fef42eebb3a67d7acb3d. Evidence:
+outputs/design_v3/verification.json and final page PNGs. Changed-authoring Ruff and diff
+checks apply; application pytest/Mypy not rerun for documentation-only work. No source,
+model, registry, Nova, deployment, credentials or automation changes. Next: save the
+authored artifact/evidence to private GitHub and present for user review. Software
+continuation remains the existing durable execution/catalog/stage-ledger unit.

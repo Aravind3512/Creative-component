@@ -238,3 +238,10 @@ not a second tracker. Raw/research/frozen paths remain unchanged.
 - [Nova purpose and readiness](../deploy/NOVA_READINESS.md): no jobs or setup required for local preview.
 - [Current local runtime package](../outputs/local_release_v1/README.md)
 - [Private intake preparation evidence](../outputs/hosted_intake_v1/README.md)
+
+## Standalone design Draft Version3
+
+- [Requirements and design PDF](../output/pdf/Design_SC_CC_1_v2.pdf): Version3 content,
+  user-requested v2 filename suffix; no timelines or external references.
+- [Authoring and verification](../outputs/design_v3/): editable content, vector-diagram
+  builder, final page renders and retained initial layout attempt.

@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "pages": 5,
+  "words_including_running_furniture": 1633,
+  "page_checks": [
+    {
+      "page": 1,
+      "content_blocks_checked": 27,
+      "words": 351,
+      "text_bounds": "PASS",
+      "vector_paths": 3
+    },
+    {
+      "page": 2,
+      "content_blocks_checked": 17,
+      "words": 314,
+      "text_bounds": "PASS",
+      "vector_paths": 27
+    },
+    {
+      "page": 3,
+      "content_blocks_checked": 17,
+      "words": 298,
+      "text_bounds": "PASS",
+      "vector_paths": 25
+    },
+    {
+      "page": 4,
+      "content_blocks_checked": 19,
+      "words": 276,
+      "text_bounds": "PASS",
+      "vector_paths": 6
+    },
+    {
+      "page": 5,
+      "content_blocks_checked": 30,
+      "words": 394,
+      "text_bounds": "PASS",
+      "vector_paths": 3
+    }
+  ],
+  "no_visible_timelines_dates_or_reference_links": true,
+  "originals_preserved": true,
+  "content_version": 3,
+  "requested_filename_suffix": "v2",
+  "pdf_sha256": "9708ddf25abf3a293213abb56b9ec36667f3dba9d9e5fef42eebb3a67d7acb3d",
+  "pdf_bytes": 79755,
+  "visual_review": "PASS_ALL_FIVE_FINAL_PAGES",
+  "application_checks": "NOT_RUN_DOCUMENTATION_ONLY",
+  "visual_review_detail": "Final pages1/2/3/5 inspected; page4 raster is byte-identical to inspected render. No clipping, overlap, broken glyphs or stranded sections.",
+  "initial_layout_attempt": "Retained in attempt_1: eight-page overflow; corrected frame geometry, condensed content and diagram layout.",
+  "builder_sha256": "e291cda50f0f1a57623da6f022bfaa07c949a748b5c53771bcfa5f365f628de4",
+  "content_sha256": "1e22504985df977edfeed78b5e535a7b9570fa38a563b94c1b65a98f008763ac",
+  "renders": {
+    "page-1.png": "9f507194825a64fa2d3180309f6c24b12e3b82fe024577ccfdfc142f62e0f599",
+    "page-2.png": "4f9cc5c6dd8bdbc912586f4c05e530f81a26bcf211b58307e42306066643a245",
+    "page-3.png": "9f3261786e04cbce03a43999303c0197d28d9b9932d7ff73c43da98bc4b410ee",
+    "page-4.png": "6cb6efac97205774682b82d3086750a21bf811e332b5a210502eee122a90acb3",
+    "page-5.png": "05c2acbc441db277664cc3c5c99adecbf8c7da089e7583441690a34b8f129b03"
+  },
+  "validator_sha256": "a28992bd5a5ccc89198328ca3c65f1577d649aa356704b989fb4e289b0760518"
+}

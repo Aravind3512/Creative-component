@@ -1,3 +1,21 @@
+## November 22 — Standalone requirements/design Draft Version 3 delivered
+
+New artifact: output/pdf/Design_SC_CC_1_v2.pdf. Content is Draft Version 3; the filename
+uses the user's explicit v2 suffix and verified team SC_CC_1. Five standalone pages
+cover requirements, expected public product, source/core-field scope, architecture,
+LLM annotation/separate verification/host checks, recovery, interface, qualification,
+evaluation and dependency-based intermediate steps. No visible dates, schedule tables,
+project timelines, citations or external references. Prior drafts are unchanged.
+
+Editable content/builder, initial layout failure, final renders and verification are
+in outputs/design_v3/. All110textblocks/cells match the correct PDF page, page numbers/
+bounds/glyphs/link checks pass; all five final pages visually checked. PDF: 79,755 bytes,
+SHA 9708ddf25abf3a293213abb56b9ec36667f3dba9d9e5fef42eebb3a67d7acb3d.
+Documentation-only work: no app tests, source/model calls, Nova/cloud activation,
+registry mutation or application changes. GitHub document checkpoint follows.
+Next: user review of this draft; authorized development continuation still starts with
+durable execution/catalog and stage persistence. Original research gates remain open.
+
 ## November 22 — Local platform, intake preparation and package verified
 
 Latest user preference: continue local implementation/development/packaging while

@@ -1,0 +1,110 @@
+{
+  "output": "output/pdf/Design_SC_CC_1_v2.pdf",
+  "sha256": "9708ddf25abf3a293213abb56b9ec36667f3dba9d9e5fef42eebb3a67d7acb3d",
+  "intended_pages": 5,
+  "content_version": 3,
+  "filename_suffix_requested": "v2",
+  "diagrams": [
+    "architecture",
+    "processing",
+    "interface"
+  ],
+  "diagram_text_bounds": [
+    {
+      "kind": "architecture",
+      "title": "Four source families",
+      "available": 26,
+      "text_height": 24.4
+    },
+    {
+      "kind": "architecture",
+      "title": "Operator access",
+      "available": 26,
+      "text_height": 24.4
+    },
+    {
+      "kind": "architecture",
+      "title": "Bounded collectors",
+      "available": 26,
+      "text_height": 24.4
+    },
+    {
+      "kind": "architecture",
+      "title": "Nova Slurm",
+      "available": 26,
+      "text_height": 24.4
+    },
+    {
+      "kind": "architecture",
+      "title": "Supabase - private",
+      "available": 38,
+      "text_height": 36.599999999999994
+    },
+    {
+      "kind": "architecture",
+      "title": "Nova compute worker",
+      "available": 38,
+      "text_height": 36.599999999999994
+    },
+    {
+      "kind": "architecture",
+      "title": "Sanitized public projection",
+      "available": 38,
+      "text_height": 36.599999999999994
+    },
+    {
+      "kind": "architecture",
+      "title": "Streamlit public website",
+      "available": 38,
+      "text_height": 36.599999999999994
+    },
+    {
+      "kind": "processing",
+      "title": "1  Admit source",
+      "available": 38,
+      "text_height": 36.599999999999994
+    },
+    {
+      "kind": "processing",
+      "title": "2  Claim work",
+      "available": 38,
+      "text_height": 36.599999999999994
+    },
+    {
+      "kind": "processing",
+      "title": "3  LLM annotation",
+      "available": 38,
+      "text_height": 36.599999999999994
+    },
+    {
+      "kind": "processing",
+      "title": "4  LLM verification",
+      "available": 38,
+      "text_height": 36.599999999999994
+    },
+    {
+      "kind": "processing",
+      "title": "5  Host validation",
+      "available": 38,
+      "text_height": 36.599999999999994
+    },
+    {
+      "kind": "processing",
+      "title": "6  Atomic commit",
+      "available": 38,
+      "text_height": 36.599999999999994
+    },
+    {
+      "kind": "processing",
+      "title": "Publish supported outcomes",
+      "available": 28,
+      "text_height": 24.4
+    },
+    {
+      "kind": "processing",
+      "title": "Defer, reject or fail explicitly",
+      "available": 28,
+      "text_height": 24.4
+    }
+  ]
+}
