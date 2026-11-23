@@ -8117,3 +8117,50 @@ postgres_initial.txt and scope_guard_before.txt retain six trailing-space diagno
 these original evidence bytes are preserved. Registry snapshot remains189450082bytes,
 SHA e1a6178daa33c0c7ee5ec95607983f7b82f509300fc5378cd7a0acddc425eaa4. Unrelated
 data/saferev.db retains SHA e01f54f83d2cfd2e8a2aaee119a8a27c8be426856a6976ea17f69940d901f2e9.
+
+
+## November 23 — Private source handoff composed; final checks in progress
+
+Ledger checkpoint696131ad5e3bbac35a89470ed7fe6afee6861498 was pushed and git-ls-remote
+verified. New operations/handoff.py composes exact-source revalidation, private upload/
+readback, intake enqueue and leased readback/atomic transfer. No retry, destructive
+cleanup, source fetch, model admission or scheduler was added. New boundary tests and
+all-four-family two-version integration cover the full private path through sanitized
+public JSON using mocked HTTP and actual disposable SQL.105focused tests pass6.70s;
+strict Mypy131files and changed Ruff pass. Initial four test failures were an incorrect
+test call to read_snapshot(preview=...); corrected to its existing signature without
+changing production API, and retained the failed log. Full regression is in progress.
+Next immediate action: finish full checks, refresh the local installable package and
+checkpoint results. Actual capture/cloud/Nova activation and research gates remain open.
+
+
+## November 23 — Handoff and local package increment verified
+
+Goal: connect the prepared private boundaries into one usable source transfer and
+ship a reviewable local runtime while Nova remains excluded. New handoff module and
+boundary tests reject invalid source data before upload and corrupt objects before
+ledger mutation. Extended PostgreSQL integration covers all four families/two versions
+through mocked storage/REST, actual SQL duplicate/lease/transfer, authored two-stage
+controls, guarded catalog and sanitized public JSON. Source acquisition/context and
+finite campaign authority remain separate; no capture/model activation is implied.
+
+Latest checks:105focused passed6.70s; full1,425passed/1skipped/21subtests47.08s;
+strict Mypy131source files, changed Ruff and maintained diff checks pass. Whole Ruff
+remains298findings in the same five unchanged output builders. Initial test-signature
+failure is retained; fixed only the test caller. Evidence: outputs/private_handoff_v1/.
+
+outputs/local_release_v2 retains offline builder/source manifest/wheel/install/smoke
+logs.162runtime/guide files,152package resources match exact bytes. Wheel404700bytes,
+SHA b024e7ab900229944c3cafbf0adbacef26cb697951adde21622bd57a7ca34237. Noneditable
+regular target install, installed paths, eight authored versions and public empty/
+preview/history AppTests pass, with actual HTTP construction forbidden. Uses current
+macOS dependencies; optional PostgreSQL driver remains absent and existing .venv is
+unchanged. No actual wire/TLS/managed gateway/concurrent-session or clean Linux check.
+Older release/PDF artifacts remain intact. Architecture, ownership, deployment guide
+and state updated; no duplicate tracker. No source/model/registry/cloud/Nova activity.
+
+Ledger696131a is remote-verified with matching tree21d394796355c133a1eda0cec31d402e7591cd79;
+receipt in outputs/hosted_ledger_v1/github_checkpoint.json. Next immediate action:
+checkpoint handoff/package, then guarded collector/source-context and finite campaign
+preparation. Actual activation requires concrete resource/endpoint/window/bound approvals;
+research and reserved gates remain open. SSH/Nova/Slurm stay excluded.

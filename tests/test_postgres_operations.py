@@ -441,3 +441,76 @@ def test_captured_material_transfer_never_admits_authored_inference(pg, bridge):
     with pytest.raises(PermissionError, match="qualified"):
         process_item(pg, item, AuthoredControl(), allow_apply=True)
     assert scalar(bridge, "SELECT count(*)::int FROM saferev_ops.op_attempt") == 0
+
+
+@pytest.mark.parametrize("family", FAMILIES)
+def test_private_handoff_to_public_projection_across_two_versions(pg, bridge, family, tmp_path):
+    import httpx
+
+    from saferev.operations.handoff import retain_source, transfer_source
+    from saferev.operations.intake import HostedIntake
+    from saferev.operations.publication import read_snapshot, write_snapshot
+
+    url = "https://abcdefghijklmnopqrst.supabase.co"
+    key = "sb_secret_AUTHORED_TEST"
+    blobs, calls = {}, []
+
+    def handler(request):
+        calls.append((request.method, request.url.path))
+        assert request.url.host == "abcdefghijklmnopqrst.supabase.co"
+        if request.url.path.startswith("/storage/v1/object/"):
+            name = request.url.path.removeprefix("/storage/v1/object/saferev-raw-v1/")
+            if request.method == "POST":
+                assert name not in blobs and request.headers["x-upsert"] == "false"
+                blobs[name] = request.content
+                bridge.execute(
+                    "INSERT INTO storage.objects VALUES (%s,%s,%s::jsonb)",
+                    ("saferev-raw-v1", name, json.dumps({"size": len(request.content)})),
+                )
+                return httpx.Response(200, json={})
+            assert request.method == "GET"
+            return (
+                httpx.Response(200, content=blobs[name]) if name in blobs else httpx.Response(404)
+            )
+        assert request.method == "POST"
+        payload = json.loads(request.content)
+        if request.url.path.endswith("saferev_enqueue_intake_v1"):
+            value = scalar(
+                bridge,
+                "SELECT public.saferev_enqueue_intake_v1(%s::jsonb,%s::jsonb,%s)",
+                (
+                    json.dumps(payload["p_observation"]),
+                    json.dumps(payload["p_blob"]),
+                    payload["p_binding"],
+                ),
+            )
+        else:
+            assert request.url.path.endswith("saferev_claim_intake_v1")
+            value = scalar(
+                bridge, "SELECT public.saferev_claim_intake_v1(%s)", (payload["p_limit"],)
+            )
+        return httpx.Response(200, json=value)
+
+    with httpx.Client(transport=httpx.MockTransport(handler)) as client:
+        intake = HostedIntake(url, key, client=client)
+        for version in (1, 2):
+            observation, raw = authored_source(family, version)
+            retained = retain_source(observation, raw, url, key, client=client)
+            repeated = retain_source(observation, raw, url, key, client=client)
+            assert repeated.intake.duplicate and repeated.intake.id == retained.intake.id
+            claimed = intake.claim(limit=1)[0]
+            receipt = transfer_source(claimed, pg, url, key, client=client)
+            assert receipt.intake_id == retained.intake.id
+            process_item(pg, pg.claim(datetime.now(UTC)), AuthoredControl(), allow_apply=True)
+        assert intake.claim(limit=1) == []
+    assert sum(method == "POST" and path.startswith("/storage/") for method, path in calls) == 2
+    assert scalar(bridge, "SELECT count(*)::int FROM saferev_ops.op_attempt") == 4
+    assert scalar(bridge, "SELECT count(*)::int FROM saferev_ops.op_intake_receipt") == 2
+    snapshot = pg.snapshot(datetime.now(UTC))
+    output = tmp_path / "public.json"
+    write_snapshot(snapshot, output)
+    public = read_snapshot(output)
+    assert public == snapshot
+    assert public.records[0].status == "APPLIED" and len(public.records[0].changed) == 1
+    for forbidden in [key, "server_complete", "lease", "sb_secret_", "raw_sha256"]:
+        assert forbidden not in output.read_text()

@@ -228,3 +228,26 @@ work leaves SSH, Slurm, scheduling and GPU qualification untouched. Local PGlite
 exercise actual SQL semantics; real managed database/TLS/REST/Storage permissions and
 concurrent sessions still require target checks before use. See
 `outputs/hosted_ledger_v1/` and the canonical architecture for exact verification.
+
+## Exact-source handoff APIs
+
+`operations.handoff.retain_source(observation, raw, url, service_key)` reparses the
+selected normalized observation before any storage request, retains/read-verifies its
+private object, then enqueues the exact binding. NWS input must include its CAP XML;
+an active-alert JSON stub cannot substitute. IPAWS input is the selected delayed CAP
+body; retain its original carrier separately under the admitted collector policy.
+GTFS/WZDx inputs retain their complete bounded snapshot with selected native identity.
+A failed enqueue leaves the immutable private object retained; no automatic retry or
+cleanup hides the attempt. Save returned vault/intake receipts as campaign evidence.
+
+After an explicitly bounded `HostedIntake.claim(limit=...)`, pass each lease to
+`operations.handoff.transfer_source(lease, store, url, service_key)`. It read-verifies
+the private bytes and calls the atomic PostgreSQL intake transfer. It does not
+release/reclaim failed work, call an LLM, publish a result or create a schedule.
+The caller's finite campaign must account for storage GET/POST, intake RPC and transfer
+GET requests. Existing policy/source-context checks and finite approval remain required.
+
+The all-four-family integration test exercises two versions each through mocked
+Storage HTTP plus actual disposable PostgreSQL SQL, duplicate enqueue, leased transfer,
+authored annotation/separate verification, guarded catalog and sanitized JSON readback.
+This is offline integration evidence; it does not activate a collector or qualify an LLM.

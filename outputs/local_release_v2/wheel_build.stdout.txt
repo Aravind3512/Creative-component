@@ -1,0 +1,9 @@
+Processing /var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/saferev-local-release-btkf95qf/source
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: saferev
+  Building wheel for saferev (pyproject.toml): started
+  Building wheel for saferev (pyproject.toml): finished with status 'done'
+  Created wheel for saferev: filename=saferev-0.2.0-py3-none-any.whl size=404700 sha256=b024e7ab900229944c3cafbf0adbacef26cb697951adde21622bd57a7ca34237
+  Stored in directory: /private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pip-ephem-wheel-cache-annsyedv/wheels/22/4b/1e/75c817410bb097d277729746a80bdc2e102d8a0621a80bbb8d
+Successfully built saferev

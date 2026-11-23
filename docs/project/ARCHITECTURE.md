@@ -1,5 +1,43 @@
 # Architecture and execution reference
 
+## November 23 — Refreshed local runtime package v2
+
+outputs/local_release_v2 adds the shared database/PostgreSQL backend, handoff and
+migration004 to the earlier runtime packaging.162runtime/guide files and152package
+modules/resources match exact wheel bytes. The optional psycopg extra is declared;
+no driver is imported/installed merely to use the authored/local/public workflow.
+Regular offline target install, installed-module origins, eight authored versions and
+public empty/preview/history AppTests pass with actual HTTP construction forbidden.
+Source_manifest pins the exact source alongside the base696131a checkpoint; this
+package is a runtime export, not a research/context transfer. Existing .venv is unchanged;
+clean Linux/dependency and actual PostgreSQL connections remain unverified. Older
+artifacts retain their bytes. Commands/hashes/limits: outputs/local_release_v2/README.md.
+
+## November 23 — Private source handoff orchestration
+
+operations/handoff.py composes existing boundaries for one admitted source/lease at a
+time. retain_source reparses exact selected bytes before any I/O, calls put_raw for
+create-only upload/exact readback, then HostedIntake.enqueue. It returns the retained
+vault/intake receipts and never deletes an orphan after an enqueue failure. transfer_source
+revalidates a lease, uses read_raw for hash/length-verified bytes and invokes the
+PostgresStore atomic transfer. Neither function claims a batch, retries a call, grants
+model/source authority, publishes a result or schedules work. Credentials stay private.
+
+Source acquisition/context policy and aggregate campaign bounds remain caller gates.
+NWS requires an actual retained CAP body, not its root JSON stub; IPAWS CAP input does
+not replace separately retained carrier provenance. GTFS/WZDx use complete bounded
+snapshot bytes and a unique selected native identity. No new fetch path bypasses
+capture_guard v2; polling/activation integration remains open. Actual capture inference
+continues to be denied. No Nova/SSH/Slurm work is performed.
+
+Tests/test_operational_handoff.py covers validation before requests, bad object denial
+and lost enqueue acknowledgment without automatic retry/deletion. The PostgreSQL test
+now composes two authored versions in each family through mocked Storage/REST transport
+and actual SQL, duplicate detection, atomic transfer, shared authored worker, final
+catalog and sanitized JSON readback. Production network/managed services remain unrun.
+Evidence: outputs/private_handoff_v1/.
+
+
 
 ## November 23 — Shared private execution ledger
 

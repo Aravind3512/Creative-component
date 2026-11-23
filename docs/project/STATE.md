@@ -1,3 +1,31 @@
+## November 23 — Exact-source handoff and refreshed package verified
+
+Private raw/intake/ledger orchestration is now composed in operations/handoff.py:
+reparse before upload, create-only exact readback, enqueue binding, leased object
+readback and atomic retained transfer. No automatic retries/deletion, batch claiming,
+model admission, collector activation or scheduling. All four families/two authored
+versions pass the composed path through catalog and sanitized public JSON. Real
+capture inference remains disabled; SSH/Nova/Slurm remain excluded by the user.
+
+Latest checks:105focused passed6.70s; full1,425passed/1skipped/21subtests47.08s;
+strict Mypy131files and changed Ruff/maintained diff pass. Whole Ruff retains the
+same298pre-existing findings. New offline package outputs/local_release_v2 contains
+162runtime/guide files and152package code/resources with exact wheel byte hashes.
+Wheel404700bytes SHA b024e7ab900229944c3cafbf0adbacef26cb697951adde21622bd57a7ca34237.
+Regular noneditable offline install and public empty/preview/history smoke pass using
+current macOS dependencies; actual HTTP construction forbidden. Existing .venv unchanged.
+Optional PostgreSQL driver is not installed; real wire/TLS/managed services, concurrent
+sessions and clean Linux dependency installation remain unverified. Original release
+artifacts, PDF drafts, budgets/research gates and unrelated user files remain intact.
+
+Ledger checkpoint696131ad5e3bbac35a89470ed7fe6afee6861498 is pushed; GitHub commit/tree
+receipt matches local21d394796355c133a1eda0cec31d402e7591cd79. Receipt/evidence:
+outputs/hosted_ledger_v1/github_checkpoint.json and outputs/private_handoff_v1/.
+Next immediate task: save handoff/package checkpoint, then finite collector/source-
+context integration and campaign preparation. No actual capture without its exact
+approved endpoints/windows/aggregate bounds; no inference without qualified admission.
+The platform is locally reviewable, not deployed. Worklog remains the sole live tracker.
+
 ## November 23 — Shared private execution ledger verified locally
 
 User excludes SSH, Nova Slurm and related integration; series non-Nova implementation
@@ -17,8 +45,8 @@ files and changed Ruff/diff pass. Whole Ruff retains298pre-existing findings in 
 unchanged builders. Actual prepared SQL/shared Python runs in disposable PGlite0.5.17;
 real wire/TLS/Supabase gateways and simultaneous-session behavior are unverified.
 Evidence: outputs/hosted_ledger_v1/. No production dependency installed in .venv.
-Next: checkpoint this usable increment, then connect guarded offline collector/vault/
-intake orchestration and refresh local packaging. Nova transport/qualification remains
+Checkpoint696131a is pushed/verified. The handoff/package increment above now
+connects the raw/intake/ledger boundaries; collector acquisition remains open. Nova transport/qualification remains
 open and excluded. Original14qualification/0study,16/88/104ceilings, PARTIAL October25
 outcome and reserved/reference gates remain unchanged. Unrelated user work preserved.
 

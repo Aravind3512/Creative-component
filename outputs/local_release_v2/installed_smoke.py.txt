@@ -1,0 +1,45 @@
+"""Isolated package path/current macOS dependency smoke; no real source/model calls."""
+import json
+import os
+from pathlib import Path
+import sys
+from datetime import UTC,datetime
+
+installed,source,work=map(Path,sys.argv[1:]);work.mkdir()
+sys.path.insert(0,str(installed))
+import importlib.util
+assert importlib.util.find_spec('psycopg') is None
+import saferev
+assert Path(saferev.__file__).is_relative_to(installed)
+from saferev.operations.demo import run_demo
+from saferev.operations.intake import HostedIntake
+from saferev.operations.handoff import retain_source, transfer_source
+from saferev.operations.postgres import PostgresStore
+from saferev.operations.publication import write_snapshot
+from saferev.operations.vault import BlobRef
+import httpx
+from streamlit.testing.v1 import AppTest
+
+def forbidden(*args,**kwargs):raise AssertionError('No real HTTP client allowed')
+httpx.Client.__init__=forbidden
+store=run_demo(work/'authored.sqlite')
+snapshot=store.snapshot(datetime.now(UTC))
+assert len(snapshot.records)==8 and {r.family for r in snapshot.records}=={'NWS','IPAWS','GTFS','WZDX'}
+assert all(r.material=='AUTHORED' and r.verification=='SUPPORTED' for r in snapshot.records)
+write_snapshot(snapshot,work/'public.json')
+for key in ['SAFEREV_PUBLIC_SNAPSHOT','SAFEREV_PUBLIC_SUPABASE_URL','SAFEREV_PUBLIC_SUPABASE_KEY']:
+ os.environ.pop(key,None)
+app=AppTest.from_file(str(source/'public_app.py'),default_timeout=60).run()
+assert not app.exception and any('No data has been published' in x.value for x in app.info)
+os.environ['SAFEREV_PUBLIC_MODE']='preview';os.environ['SAFEREV_PUBLIC_SNAPSHOT']=str(work/'public.json')
+app=AppTest.from_file(str(source/'public_app.py'),default_timeout=60).run()
+assert not app.exception and app.metric[0].value=='8'
+app.radio(key='public_page').set_value('Change details').run()
+assert not app.exception and len(app.dataframe[1].value)==2
+origins={name:str(Path(module.__file__).relative_to(installed)) for name,module in sys.modules.items()
+         if name.startswith('saferev') and getattr(module,'__file__',None)}
+assert len(origins)>10
+print(json.dumps({'status':'PASS','installed_module_origins':origins,
+ 'authored_versions':8,'real_http_forbidden':True,'empty_and_authored_public_boot':'PASS',
+ 'entity_history':'PASS','hosted_intake_vault_imports':'PASS','private_handoff_postgres_imports':'PASS',
+ 'optional_postgres_driver_installed':False},indent=2))
