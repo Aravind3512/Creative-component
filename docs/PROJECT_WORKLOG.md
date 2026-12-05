@@ -8584,3 +8584,28 @@ inactive. No main branch change, no new automation. Next: connect Supabase, crea
 isolated repository, run migration 001 and verify actual permissions/REST behavior
 on the dedicated project, initialize empty projection once, and verify host
 startup privately before public visibility. No new inference or capture approval.
+
+
+## December 4 — Terminal NWS root-context binding (partial, offline)
+
+Added root_context.py as a read-only proposal-input boundary: rebinds terminal
+CAPTURED/PARTIAL ledger cycle, guard proof digest, external campaign/config/carrier
+pins, NWS stream identity, source endpoint/parameters, cycle time and exact raw
+receipt. Rejects noncompleted cycles, altered evidence and missing/failed context.
+Requires a trusted ledger and quiescent private capture directory. Not a child
+reservation, dispatch permission, decoder audit, or direct child-plan integration.
+
+Initial full guarded-controller fixture failed during import: missing
+google.transit.gtfs_realtime_pb2. Alternative explicitly authored guard proof
+fixture exercises actual local ledger and raw worker with MockTransport only;
+no frozen network calls or source acquisition. 13 new root-context tests and
+27 existing capture-binding tests passed together (40 passed in 1.08s, Linux
+Python 3.13.5). Four existing boundary blob hashes matched current remote.
+Full suite, Ruff, strict Mypy and actual guarded/controller integration remain
+blocked or unverified. No private data, registry or research gates changed.
+Supabase plugin still unavailable in this chat; isolated SafeRev-Public lookup
+returned 404 (absent or inaccessible). No database or public hosting activated.
+Next: compose root-context binding with child proposal, run actual guarded
+authored integration on provisioned environment, prepare independent child
+reservations and exact raw handoff. Account connection/repository creation
+remain immediate deployment blockers. No main branch changes.

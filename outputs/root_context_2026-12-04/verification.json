@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-04",
+  "base": "a68cf0abd688b9da3895e3640aa0643ccb468862",
+  "environment": "Linux Python 3.13.5",
+  "new_tests": 13,
+  "existing_tests": 27,
+  "focused": {
+    "command": "PYTHONPATH=src PYTHONDONTWRITEBYTECODE=1 python -m pytest -p no:cacheprovider -q tests/test_root_context.py tests/test_capture_binding.py",
+    "passed": 40,
+    "seconds": 1.08
+  },
+  "initial_attempt": {
+    "status": "COLLECTION_FAILED",
+    "error": "ModuleNotFoundError: No module named 'google.transit'",
+    "fixture": "run_due with guarded MockTransport"
+  },
+  "passing_fixture": "actual local SQLite ledger and legacy capture worker using MockTransport; explicitly synthetic guard proof",
+  "full_suite": "BLOCKED",
+  "ruff_mypy": "UNAVAILABLE",
+  "source_blobs": [
+    "54478e477d80c9f7794dcf9b6decbeea8a8c1ec9",
+    "2e83bce8d259d145ead4cae965589195cd1d97f2"
+  ],
+  "live_source_calls": 0,
+  "model_calls": 0,
+  "deployed": false
+}
