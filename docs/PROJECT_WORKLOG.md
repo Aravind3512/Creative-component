@@ -8564,3 +8564,23 @@ Next: verify dependencies and full maintained checks on a provisioned Linux
 environment; finish NWS root receipt/child reservation/transfer integration.
 Select isolated public-runtime repository, Supabase project and host before
 activation. Verify actual privileges, startup, read-only behavior and rollback.
+
+
+## December 4 — Empty public activation preparation (offline)
+
+User chose Streamlit Community Cloud, a new dedicated Supabase project, and
+undecided model runtime. Added an operator-only empty projection SQL generator
+and read-only public schema privilege audit. Generator validates a UTC-aware
+timestamp, canonical empty NOT_QUALIFIED/NOT_RUN snapshot, exact digest and
+initial compare-and-swap NULL; it writes a new file only and never connects.
+Three focused tests passed in 0.08s (Python 3.13.5). SQL audit not executed:
+no selected actual database or local PostgreSQL server. Target runtime and full
+suite remain unverified due missing dependencies. No migration, publication,
+collection, model dispatch or hosting occurred. Existing public archive unchanged.
+Proposed isolated SafeRev-Public repository lookup returned 404; GitHub connector
+does not expose repository creation. Supabase connection and Streamlit account
+interaction require user action. Private migrations and all research gates remain
+inactive. No main branch change, no new automation. Next: connect Supabase, create
+isolated repository, run migration 001 and verify actual permissions/REST behavior
+on the dedicated project, initialize empty projection once, and verify host
+startup privately before public visibility. No new inference or capture approval.
