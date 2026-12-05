@@ -8536,3 +8536,31 @@ receipts, separate approval and durable reservations, use the current bounded
 transport, and compose raw retention and pending-queue handoff. Preserve all
 original research budgets, stopped attempts, and completion gates.
 
+
+
+## December 4 — Public export integrity gate (offline, not deployed)
+
+Added operations/public_release.py and 11 authored release-boundary tests.
+Independently rebuilds the existing allowlisted export in a temporary directory,
+compares exact paths, file types and bytes (including the manifest), and rejects
+extra/missing paths, symlinks, altered files and a matching forged manifest.
+Requires a quiescent private staging directory and trusted source checkout.
+No public runtime code, dependency pin, research budget or frozen path changed.
+
+Sandbox Python 3.13.5: combined new and previous focused suites 40 passed in 0.19s.
+Fresh export 16 allowlisted files plus manifest; ZIP 28074 bytes; SHA256
+8b2304c2b160e9b1976f2211c1f3c6590fd9ce508d11448baeb9bbacb641b9dd.
+ZIP CRC, inventory and exact bytes verified. All 12 copied source/entrypoint
+blob hashes checked against the development checkpoint. Manifest SHA256
+9261d08ed12a8b5d609bf8016aec380a2ec60017be756274bdac5a891c75b4d3.
+Candidate ZIP delivered separately in chat, not attached to the full research
+repository. Full checks remain blocked: pinned Streamlit 1.64.0 unavailable
+from sandbox package index; no target installation/UI/host evidence. No
+actual collection, model calls, registry writes, migrations, credentials
+changes or deployment. No new automation. The previous child plan remains
+proposal-only and the December 4 sealed private delivery is unchanged.
+
+Next: verify dependencies and full maintained checks on a provisioned Linux
+environment; finish NWS root receipt/child reservation/transfer integration.
+Select isolated public-runtime repository, Supabase project and host before
+activation. Verify actual privileges, startup, read-only behavior and rollback.

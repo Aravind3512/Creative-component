@@ -375,3 +375,25 @@ v2 capture, receipt binding, batch preparation and an isolated pending queue. NW
 context stays missing; it issues no additional URL. The three unique queued versions
 remain PENDING and op_attempt stays empty. Preview its public.json with the existing
 public app. This demonstrates collection/analysis independence, not an activated feed.
+
+
+### Independently verify the staged public export
+
+From a trusted source checkout, before copying the export into an isolated
+runtime repository (and before any Git metadata or build artifacts are added):
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src .venv/bin/python \
+  -m saferev.operations.public_release /ABSOLUTE/NEW_PUBLIC_EXPORT
+```
+
+This fails on any extra or missing path, symlink, byte mismatch, or forged
+manifest, using a fresh deterministic allowlisted build as the reference.
+Use a quiescent private staging directory. A pass verifies the export only,
+not the source checkout's trust, host installation, database permissions or
+deployment readiness. Never point the host at this full research repository.
+For current provider documentation consult
+[Community Cloud deployment](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy),
+[dependencies](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/app-dependencies),
+[secrets](https://docs.streamlit.io/deploy/concepts/secrets), and
+[Supabase API security](https://supabase.com/docs/guides/api/securing-your-api).
