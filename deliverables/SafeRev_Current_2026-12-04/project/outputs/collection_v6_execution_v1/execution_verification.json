@@ -1,0 +1,23 @@
+{
+  "status": "ACTUAL_CAPTURE_VERIFIED_INTAKE_PREPARED_NOT_RUN",
+  "byte_audit": "PASS_4_RECEIPTS_24_UNCHANGED_FILES",
+  "actual_capture_window_utc": "2026-10-16T06:55:33.155490Z/2026-10-16T06:55:35.099000Z",
+  "http_200": 4,
+  "transport_bytes": 526218,
+  "decoded_bytes": 5452595,
+  "receipt_elapsed_seconds": 1.94351,
+  "snapshot_decompression_exact": true,
+  "new_registry_events": "1 STRUCTURAL ACCESS; no VERSION/LINK/CONTEXT/ASSIGNMENT",
+  "intake_earliest_utc": "2026-10-16T07:25:00Z",
+  "intake_status": "PREPARED_CURRENT_INDEX_RECHECK_REQUIRED",
+  "intake_window_gate": "PASS_EXPECTED_REFUSAL_BEFORE_ATTEMPT_CREATION",
+  "focused_membership_and_count_regressions": "15 passed in 2.52s",
+  "full_suite_plus_count_regressions": "696 passed in 17.52s",
+  "ruff_no_cache": "PASS",
+  "strict_mypy": "57 files PASS",
+  "frozen_pilot_and_saved_reproduction": "PASS earlier in same unit; frozen inputs/code unchanged",
+  "production_frozen_code_or_ui_changes": false,
+  "source_semantic_model_or_claim_calls": 0,
+  "new_coverage_credit": 0,
+  "review": "Coordinator compared parameter-only wrappers to retained verified parents; corrected prior-count helper and all remaining post-audit gates preserved. No independent semantic or Step2 closure review claimed."
+}

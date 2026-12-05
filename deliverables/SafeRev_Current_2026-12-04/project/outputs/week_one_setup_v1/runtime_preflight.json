@@ -1,0 +1,6 @@
+{
+  "historical_server_log": "Earlier timeout task143 stopped; all slots idle at log end",
+  "current_service": "Connection refused on bounded GET /api/tags; no generation dispatched",
+  "sandbox_check": "Initial localhost GET and ps denied by sandbox; escalated GET reached socket and returned connection refused",
+  "model_attempts": 0
+}

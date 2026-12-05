@@ -1,0 +1,34 @@
+{
+  "label_status": "agent-silver-v2 lifecycle-only; no current claim assessed",
+  "candidate_indices": [
+    0,
+    3,
+    4,
+    6,
+    7,
+    8,
+    13
+  ],
+  "run_count": 2,
+  "runs": [
+    {
+      "annotator": "gpt-6-astra-medium-A",
+      "validated_items": 7
+    },
+    {
+      "annotator": "gpt-6-astra-medium-B",
+      "validated_items": 7
+    }
+  ],
+  "limits": [
+    "The source-declared cancellation is not source authentication.",
+    "NOT_ASSESSED does not mean physical conditions resolved or stayed unchanged.",
+    "The v1 seven-way semantic disagreement remains unresolved."
+  ],
+  "input_sha256": {
+    "outputs/CAP_cancellation_audit.json": "1064e2191c1ff610bf5128aa6ebcbe2527defa491f53636cf8b0ee0b72ba4d5f",
+    "outputs/agent_annotations/RUBRIC_v2.md": "1dc03d5b1f8520fe129773f0bb543ed55b724ceaf8dffa2efb9f24113d80861c",
+    "outputs/agent_annotations/v2_cancels_a.json": "cd7cf58bf7d72fb7695854737e35af3875db76938b3926bc9f7009a882995b0d",
+    "outputs/agent_annotations/v2_cancels_b.json": "b0708c6cbf2f8f0861176d1f6d74aba9ec1b31df0af86eced22bca835bdb2fe1"
+  }
+}

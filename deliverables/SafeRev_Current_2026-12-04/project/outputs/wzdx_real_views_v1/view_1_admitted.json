@@ -1,0 +1,49 @@
+{
+  "version": "admitted-feature-view-v1",
+  "proof": {
+    "version": "development-feature-proof-v1",
+    "registry_path": "data/collection_registry_v1/events.jsonl",
+    "registry_sha256": "76fafc5b096a8000194766ce994826e1b48eb06c060fadbf29b03f8597175067",
+    "index_path": "outputs/membership_runs/seq3-intake-v7-sealed-v2/metadata_index.jsonl",
+    "index_sha256": "afab41148f6d57f003d4d96feba1ebacad00962a0052911f76cb207fdd4b4bef",
+    "record_id": "fresh-capture-record:98a821eacbcfa003d8815d95c70c2d5e5ee3cd4cea9e4173d13237dac742ec60",
+    "capture_store": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/collection_v1/seq3-intake-20261014T051154Z",
+    "capture_id": "b2dcf1a021f84027b35668bd45c06206",
+    "config_sha256": "1ef4d4a2e8ec262744ec603f7df7be5b6dd085ea36559556a6efde77a6719fac",
+    "capture_receipt_sha256": "20a79e3aaa6c3a9aea8df6841bc6ada367cbf40fe9bed77963c4d366f125a839",
+    "binding": {
+      "parent_sha256": "2d99105949d12b3a1c08324b4cd4381dc87b51ecf8cabfd9cc4e71f10fe21cce",
+      "feature_index": 37,
+      "feature_sha256": "d294a8b8433ef4458462a8995d36b8ee4e8556e3ffe5e4fb73875f5998d7300b",
+      "event_id": "OpenTMS-Event24619017995",
+      "data_source_id": "IowaDOT-WZDx",
+      "publisher": "Iowa DOT",
+      "source_organization": "Iowa DOT"
+    },
+    "transformation_sha256": "45ebd205c941e484374cc99294095f56e244fbcfc05b3b49cea5ead9cca74703",
+    "admission_sha256": "1af49c52cac4df245ac4dc157e1022d54d1381801491575bc23a7a891628d181"
+  },
+  "view": {
+    "version": "wzdx-feature-view-v1",
+    "binding": {
+      "parent_sha256": "2d99105949d12b3a1c08324b4cd4381dc87b51ecf8cabfd9cc4e71f10fe21cce",
+      "feature_index": 37,
+      "feature_sha256": "d294a8b8433ef4458462a8995d36b8ee4e8556e3ffe5e4fb73875f5998d7300b",
+      "event_id": "OpenTMS-Event24619017995",
+      "data_source_id": "IowaDOT-WZDx",
+      "publisher": "Iowa DOT",
+      "source_organization": "Iowa DOT"
+    },
+    "context_policy": "publisher-version-clock-selected-origin-v1",
+    "transformation_sha256": "45ebd205c941e484374cc99294095f56e244fbcfc05b3b49cea5ead9cca74703",
+    "derived_sha256": "93bc9fb06b975be4254399bae07b257169946930c84ec40411f3296c5c4519c3",
+    "data": "{\"features\":[{\"geometry\":{\"coordinates\":[[-92.695809,41.288789],[-92.695809,41.288789]],\"type\":\"MultiPoint\"},\"id\":\"OpenTMS-Event24619017995\",\"properties\":{\"beginning_accuracy\":\"estimated\",\"beginning_cross_street\":\"92E-178.1\",\"beginning_milepost\":178.1,\"core_details\":{\"data_source_id\":\"IowaDOT-WZDx\",\"description\":\"Between County Road T25 and IA 163 (near Beacon). Road construction. Temporary traffic lights. Height limit in effect. Height limit 15'0\\\". Starting October 19, 2026 at 8:00AM CDT until October 22, 2026 at about 6:00PM CDT. Full schedule below: • October 19, 8:00AM - October 22, 6:00PM Comment: Chariton RCE (800-881-5778) - Mahaska County\",\"direction\":\"eastbound\",\"event_type\":\"work-zone\",\"road_names\":[\"IA-92\"],\"update_date\":\"2026-10-13T22:16:32Z\"},\"end_date\":\"2026-10-22T23:00:00Z\",\"end_date_accuracy\":\"estimated\",\"ending_accuracy\":\"estimated\",\"ending_cross_street\":\"92E-178.1\",\"ending_milepost\":178.1,\"lanes\":[{\"order\":1,\"status\":\"open\",\"type\":\"shoulder\"},{\"order\":2,\"status\":\"open\",\"type\":\"general\"},{\"order\":3,\"status\":\"open\",\"type\":\"shoulder\"}],\"location_method\":\"unknown\",\"restrictions\":[{\"type\":\"reduced-height\",\"unit\":\"centimeters\",\"value\":457.0}],\"start_date\":\"2026-10-19T13:00:00Z\",\"start_date_accuracy\":\"estimated\",\"types_of_work\":[{\"type_name\":\"surface-work\"}],\"vehicle_impact\":\"all-lanes-open\"},\"type\":\"Feature\"}],\"road_event_feed_info\":{\"data_sources\":[{\"data_source_id\":\"IowaDOT-WZDx\",\"organization_name\":\"Iowa DOT\"}],\"publisher\":\"Iowa DOT\",\"update_date\":\"2026-10-14T05:11:36Z\",\"version\":\"4.0\"},\"type\":\"FeatureCollection\"}",
+    "disclosed_features": 1,
+    "admission_status": "NOT_ADMITTED",
+    "execution_authorized": false
+  },
+  "authorization_event_id": "683bbb66-6e38-43ac-ac42-025cf116992b",
+  "delivery_event_id": "27b86826-0b74-4509-99d8-a473e333d854",
+  "admission_status": "REGISTERED_DEVELOPMENT_FEATURE",
+  "execution_authorized": false
+}

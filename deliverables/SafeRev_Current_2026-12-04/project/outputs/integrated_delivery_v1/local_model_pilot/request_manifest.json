@@ -1,0 +1,209 @@
+{
+  "job_id": "b536b06edd7715aa329afc862f4fe1816869f2b4558e8bfba315c7fd508f7674",
+  "configuration": {
+    "provider": "ollama-local",
+    "model": "qwen3:4b",
+    "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "temperature": 0,
+    "num_ctx": 16384,
+    "num_predict": 4096,
+    "timeout_seconds": 90,
+    "max_input_characters": 40000,
+    "retries": 0,
+    "gateway_sha256": "4f63239a02e74815a5c5e0f5c4cf50c5418dbccec5a68e5d105b5cac4ec41f3a"
+  },
+  "packet": {
+    "version": "research-packet-v1",
+    "material_kind": "AUTHORED_FIXTURE",
+    "context": {
+      "relation": "UPDATE",
+      "current_source": {
+        "family": "WZDX",
+        "provider_id": "AUTHORED-FIXTURE",
+        "message_id": "WZDX-authored-event",
+        "version_id": "2",
+        "raw_sha256": "2f302da9275b9e40f826d1676844087b0ce2fddef9bcc92092d5946fd0aa00ca"
+      },
+      "header_only": false,
+      "declared_predecessors": [
+        {
+          "family": "WZDX",
+          "provider_id": "AUTHORED-FIXTURE",
+          "message_id": "WZDX-authored-event",
+          "version_id": "1",
+          "raw_sha256": "2f78ce36d6274eb4ea34e843c9313cc24deb87bb84b64ca1b590980ac459837d",
+          "identity_reason": null
+        }
+      ],
+      "available_direct_predecessors": [
+        {
+          "family": "WZDX",
+          "provider_id": "AUTHORED-FIXTURE",
+          "message_id": "WZDX-authored-event",
+          "version_id": "1",
+          "raw_sha256": "2f78ce36d6274eb4ea34e843c9313cc24deb87bb84b64ca1b590980ac459837d"
+        }
+      ],
+      "missing_direct_predecessors": [],
+      "missing_older_predecessors": [],
+      "older_context_status": "COMPLETE",
+      "context_reason": null
+    },
+    "documents": [
+      {
+        "source": {
+          "family": "WZDX",
+          "provider_id": "AUTHORED-FIXTURE",
+          "message_id": "WZDX-authored-event",
+          "version_id": "1",
+          "raw_sha256": "2f78ce36d6274eb4ea34e843c9313cc24deb87bb84b64ca1b590980ac459837d"
+        },
+        "fields": [
+          {
+            "field_path": "entity",
+            "field_index": 0,
+            "text": "AUTHORED-WZDX-ZONE-A"
+          },
+          {
+            "field_path": "predicate",
+            "field_index": 0,
+            "text": "access_status"
+          },
+          {
+            "field_path": "value",
+            "field_index": 0,
+            "text": "CLOSED"
+          },
+          {
+            "field_path": "id",
+            "field_index": 0,
+            "text": "WZDX-authored-event"
+          },
+          {
+            "field_path": "start_date",
+            "field_index": 0,
+            "text": "2026-10-16T00:00:00Z"
+          },
+          {
+            "field_path": "end_date",
+            "field_index": 0,
+            "text": "2026-10-17T00:00:00Z"
+          }
+        ]
+      },
+      {
+        "source": {
+          "family": "WZDX",
+          "provider_id": "AUTHORED-FIXTURE",
+          "message_id": "WZDX-authored-event",
+          "version_id": "2",
+          "raw_sha256": "2f302da9275b9e40f826d1676844087b0ce2fddef9bcc92092d5946fd0aa00ca"
+        },
+        "fields": [
+          {
+            "field_path": "entity",
+            "field_index": 0,
+            "text": "AUTHORED-WZDX-ZONE-A"
+          },
+          {
+            "field_path": "predicate",
+            "field_index": 0,
+            "text": "access_status"
+          },
+          {
+            "field_path": "value",
+            "field_index": 0,
+            "text": "OPEN"
+          },
+          {
+            "field_path": "id",
+            "field_index": 0,
+            "text": "WZDX-authored-event"
+          },
+          {
+            "field_path": "start_date",
+            "field_index": 0,
+            "text": "2026-10-16T00:00:00Z"
+          },
+          {
+            "field_path": "end_date",
+            "field_index": 0,
+            "text": "2026-10-17T00:00:00Z"
+          }
+        ]
+      }
+    ],
+    "prior_claims": [
+      {
+        "contract_version": "scoped-claim-v1",
+        "claim_id": "authored-WZDX-access",
+        "entity": "AUTHORED-WZDX-ZONE-A",
+        "predicate": "access_status",
+        "value": "CLOSED",
+        "active": true,
+        "geography": {
+          "status": "KNOWN",
+          "identifiers": [
+            {
+              "namespace": "authored-zone",
+              "identifier": "A",
+              "kind": "geography"
+            }
+          ],
+          "description": null,
+          "reason": null
+        },
+        "affected_scope": {
+          "status": "NOT_APPLICABLE",
+          "identifiers": [],
+          "reason": "Authored fixture explicitly applies to the whole zone"
+        },
+        "validity_periods": [
+          {
+            "start": {
+              "status": "KNOWN",
+              "instant": "2026-10-16T00:00:00Z",
+              "reason": null
+            },
+            "end": {
+              "status": "KNOWN",
+              "instant": "2026-10-17T00:00:00Z",
+              "reason": null
+            }
+          }
+        ],
+        "source": {
+          "family": "WZDX",
+          "provider_id": "AUTHORED-FIXTURE",
+          "message_id": "WZDX-authored-event",
+          "version_id": "1",
+          "raw_sha256": "2f78ce36d6274eb4ea34e843c9313cc24deb87bb84b64ca1b590980ac459837d"
+        },
+        "citations": [
+          {
+            "source": {
+              "family": "WZDX",
+              "provider_id": "AUTHORED-FIXTURE",
+              "message_id": "WZDX-authored-event",
+              "version_id": "1",
+              "raw_sha256": "2f78ce36d6274eb4ea34e843c9313cc24deb87bb84b64ca1b590980ac459837d"
+            },
+            "field_path": "value",
+            "field_index": 0,
+            "start": 0,
+            "end": 6,
+            "quote": "CLOSED"
+          }
+        ]
+      }
+    ],
+    "prior_inventory_complete": true,
+    "inventory_reason": null,
+    "admission_receipt": null,
+    "development_proof": null
+  },
+  "maximum_calls": 3,
+  "max_wall_seconds": 240,
+  "retries": 0,
+  "purpose": "DEVELOPMENT_PILOT_AUTHORED_ONLY_NOT_FINAL_EVALUATION"
+}

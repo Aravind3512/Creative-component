@@ -1,0 +1,265 @@
+{
+  "$defs": {
+    "FilePin": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Path",
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "title": "FilePin",
+      "type": "object"
+    },
+    "IndexPin": {
+      "additionalProperties": false,
+      "properties": {
+        "store": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Store",
+          "type": "string"
+        },
+        "attempt_id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Attempt Id",
+          "type": "string"
+        },
+        "config_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Config Sha256",
+          "type": "string"
+        },
+        "body_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Body Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "store",
+        "attempt_id",
+        "config_sha256",
+        "body_sha256"
+      ],
+      "title": "IndexPin",
+      "type": "object"
+    },
+    "UrlEntry": {
+      "additionalProperties": false,
+      "properties": {
+        "url": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Url",
+          "type": "string"
+        },
+        "provenance": {
+          "items": {
+            "minLength": 1,
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Provenance",
+          "type": "array"
+        }
+      },
+      "required": [
+        "url",
+        "provenance"
+      ],
+      "title": "UrlEntry",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": "nws-advertised-cap-body-v1",
+      "title": "Version",
+      "type": "string"
+    },
+    "card_id": {
+      "pattern": "^[A-Za-z0-9_-]{1,64}$",
+      "title": "Card Id",
+      "type": "string"
+    },
+    "capture_store": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Capture Store",
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "PROPOSED",
+        "APPROVED"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "parent_proposal_sha256": {
+      "anyOf": [
+        {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Parent Proposal Sha256"
+    },
+    "index": {
+      "$ref": "#/$defs/IndexPin"
+    },
+    "collection_manifest": {
+      "$ref": "#/$defs/FilePin"
+    },
+    "starts_at": {
+      "format": "date-time",
+      "title": "Starts At",
+      "type": "string"
+    },
+    "ends_at": {
+      "format": "date-time",
+      "title": "Ends At",
+      "type": "string"
+    },
+    "max_requests": {
+      "maximum": 64,
+      "minimum": 1,
+      "title": "Max Requests",
+      "type": "integer"
+    },
+    "max_response_bytes": {
+      "maximum": 5000000,
+      "minimum": 1,
+      "title": "Max Response Bytes",
+      "type": "integer"
+    },
+    "max_total_bytes": {
+      "maximum": 64000000,
+      "minimum": 1,
+      "title": "Max Total Bytes",
+      "type": "integer"
+    },
+    "max_wall_seconds": {
+      "maximum": 180,
+      "minimum": 1,
+      "title": "Max Wall Seconds",
+      "type": "integer"
+    },
+    "timeout_seconds": {
+      "maximum": 20,
+      "minimum": 1,
+      "title": "Timeout Seconds",
+      "type": "integer"
+    },
+    "retries": {
+      "const": 0,
+      "title": "Retries",
+      "type": "integer"
+    },
+    "redirects": {
+      "const": false,
+      "title": "Redirects",
+      "type": "boolean"
+    },
+    "accept": {
+      "const": "application/cap+xml",
+      "title": "Accept",
+      "type": "string"
+    },
+    "accept_encoding": {
+      "const": "identity",
+      "title": "Accept Encoding",
+      "type": "string"
+    },
+    "selection_rule": {
+      "const": "ADVERTISED_CURRENT_AND_REFERENCE_URLS_UTF8_SORT_DEDUP_PREFIX",
+      "title": "Selection Rule",
+      "type": "string"
+    },
+    "selected": {
+      "items": {
+        "$ref": "#/$defs/UrlEntry"
+      },
+      "title": "Selected",
+      "type": "array"
+    },
+    "omitted": {
+      "items": {
+        "$ref": "#/$defs/UrlEntry"
+      },
+      "title": "Omitted",
+      "type": "array"
+    },
+    "rejected_provenance": {
+      "items": {
+        "minLength": 1,
+        "pattern": "\\S",
+        "type": "string"
+      },
+      "title": "Rejected Provenance",
+      "type": "array"
+    },
+    "implementation_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Implementation Sha256",
+      "type": "string"
+    },
+    "model_calls": {
+      "const": 0,
+      "title": "Model Calls",
+      "type": "integer"
+    },
+    "claim_changes": {
+      "const": 0,
+      "title": "Claim Changes",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "version",
+    "card_id",
+    "capture_store",
+    "status",
+    "index",
+    "collection_manifest",
+    "starts_at",
+    "ends_at",
+    "max_requests",
+    "max_response_bytes",
+    "max_total_bytes",
+    "max_wall_seconds",
+    "timeout_seconds",
+    "retries",
+    "redirects",
+    "accept",
+    "accept_encoding",
+    "selection_rule",
+    "selected",
+    "omitted",
+    "rejected_provenance",
+    "implementation_sha256",
+    "model_calls",
+    "claim_changes"
+  ],
+  "title": "NwsBodyCard",
+  "type": "object"
+}

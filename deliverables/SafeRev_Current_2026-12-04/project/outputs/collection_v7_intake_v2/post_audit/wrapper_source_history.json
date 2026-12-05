@@ -1,0 +1,6 @@
+{
+  "executed_wrapper_sha256": "a634d56b51bd18e1d37622c90e21987fce491d258283531c63be900c8410d370",
+  "executed_source_retained": "outputs/collection_v7_intake_v2/post_audit/executed_wrapper_source.txt",
+  "maintained_wrapper_sha256": "76d1904e0c18ecce6233a7a0a6d898e22caeb791b54bcfc6fcea3fcc91bccdaf",
+  "maintenance": "Typed the inspected dynamically loaded auditor interface for strict Mypy; algorithm/paths/session unchanged. Actual audit was not repeated."
+}

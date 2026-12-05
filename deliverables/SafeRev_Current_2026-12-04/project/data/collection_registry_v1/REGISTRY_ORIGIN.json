@@ -1,0 +1,7 @@
+{
+  "created_at": "2026-10-14T05:12:31.161473+00:00",
+  "parent_path": "outputs/group_registry_v1/legacy_exposure_events.jsonl",
+  "parent_sha256": "bcf747b514aacc86fe12ae97761a7d8f32847a9c7e4196efd4d13e66f44d28d1",
+  "reason": "Append-only active runtime continuation; original legacy bootstrap remains unchanged",
+  "canonical_tracker": "docs/PROJECT_WORKLOG.md"
+}

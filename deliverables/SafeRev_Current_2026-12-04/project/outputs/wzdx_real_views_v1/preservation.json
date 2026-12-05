@@ -1,0 +1,15 @@
+{
+  "original_registry_prefix_sha256": "35307d7a0917957a588a468ff2e3c2f9d1734ac962f8aa110f7e1a96af5ed6e3",
+  "original_registry_prefix_bytes": 189441245,
+  "prefix_unchanged": true,
+  "new_events": 9,
+  "new_event_kinds": [
+    "ACCESS",
+    "PROJECTION"
+  ],
+  "only_selected_projection_exposure": true,
+  "no_version_link_assignment_or_context_mutation": true,
+  "reserved_sibling_semantic_delivery": false,
+  "model_calls": 0,
+  "original_raw_capture_changes": false
+}

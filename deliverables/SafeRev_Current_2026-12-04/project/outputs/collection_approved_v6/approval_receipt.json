@@ -1,0 +1,41 @@
+{
+  "status": "EXPLICIT_HUMAN_APPROVAL_RECORDED_CAPTURE_NOT_STARTED",
+  "recorded_at_utc": "2026-10-16T06:42:20.069579+00:00",
+  "human_answer": "Approve this single bounded capture",
+  "proposed_card": {
+    "path": "outputs/collection_proposal_v6/guard_card_proposed.json",
+    "sha256": "4125b3d4b1946d0caaf32c8ccb12df1a653e8d6073223fa52529aa2c2f980cd7"
+  },
+  "approved_card": {
+    "path": "outputs/collection_approved_v6/guard_card_approved.json",
+    "sha256": "d7e8c7e6eeea7c38005628e8c1f4ec1786612e94e3d176c7c755508b2a520366"
+  },
+  "config": {
+    "path": "outputs/collection_approved_v6/capture_config_approved.json",
+    "sha256": "dec3c03ab150367c645c23471b4e553f30033b5867d597b8a21cfe3a0499cc20"
+  },
+  "manifest": {
+    "path": "outputs/collection_approved_v6/collection_manifest_approved.json",
+    "sha256": "bffdbb97faec37fcc42a0a6f63831aaa0b6c426566e229b79a24746af49e6c63"
+  },
+  "window_utc": {
+    "starts_at": "2026-10-16T06:55:00+00:00",
+    "ends_at": "2026-10-16T07:25:00+00:00"
+  },
+  "window_chicago": "October 16, 2026, 1:55\u20132:25 a.m. CDT",
+  "bounds": {
+    "cycles": 1,
+    "dispatch_attempts": 4,
+    "retries": 0,
+    "redirects": false,
+    "wall_seconds": 120,
+    "individual_timeout_seconds": 20,
+    "per_response_transport_bytes": 20000000,
+    "total_transport_bytes": 80000000,
+    "per_response_decoded_bytes": 20000000,
+    "total_decoded_charge_bytes": 80000000
+  },
+  "old_v5_cycle1": "EXPIRED_UNEXECUTED_NOT_RENEWED",
+  "old_v5_cycles2_3": "REMAIN_APPROVED_FOR_ORIGINAL_WINDOWS",
+  "live_capture_has_started": false
+}

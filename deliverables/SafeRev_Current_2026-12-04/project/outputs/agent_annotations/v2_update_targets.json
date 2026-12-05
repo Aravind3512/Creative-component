@@ -1,0 +1,87 @@
+{
+  "protocol_version": "agent-silver-v2-targets-1",
+  "source_audit_sha256": "1064e2191c1ff610bf5128aa6ebcbe2527defa491f53636cf8b0ee0b72ba4d5f",
+  "purpose": "One fixed claim question per Update pair; target selection is not a semantic label.",
+  "targets": [
+    {
+      "candidate_index": 1,
+      "claim_target": {
+        "domain": "flood warning",
+        "entity": "Iowa River at Wapello",
+        "predicate": "headline-stated warning end time",
+        "geography": "Louisa County, Iowa",
+        "valid_time": "as reported at the child alert's issue time"
+      }
+    },
+    {
+      "candidate_index": 2,
+      "claim_target": {
+        "domain": "flood warning",
+        "entity": "English River at Kalona",
+        "predicate": "forecast flood severity",
+        "geography": "Johnson and Washington counties, Iowa",
+        "valid_time": "as reported at the child alert's issue time"
+      }
+    },
+    {
+      "candidate_index": 5,
+      "claim_target": {
+        "domain": "flood warning",
+        "entity": "North Skunk River near Sigourney",
+        "predicate": "headline-stated warning end time",
+        "geography": "Keokuk County, Iowa",
+        "valid_time": "as reported at the child alert's issue time"
+      }
+    },
+    {
+      "candidate_index": 9,
+      "claim_target": {
+        "domain": "flood warning",
+        "entity": "Iowa River at Oakville",
+        "predicate": "headline-stated warning end time",
+        "geography": "Louisa County, Iowa",
+        "valid_time": "as reported at the child alert's issue time"
+      }
+    },
+    {
+      "candidate_index": 10,
+      "claim_target": {
+        "domain": "flood warning",
+        "entity": "Cedar River near Conesville",
+        "predicate": "headline-stated warning end time",
+        "geography": "Louisa and Muscatine counties, Iowa",
+        "valid_time": "as reported at the child alert's issue time"
+      }
+    },
+    {
+      "candidate_index": 11,
+      "claim_target": {
+        "domain": "public-safety search alert",
+        "entity": "subject of the Poestenkill search alert",
+        "predicate": "name suffix in agency message text",
+        "geography": "Poestenkill area, Rensselaer County, New York",
+        "valid_time": "as reported at the child alert's issue time"
+      }
+    },
+    {
+      "candidate_index": 12,
+      "claim_target": {
+        "domain": "flood warning",
+        "entity": "Wapsipinicon River near De Witt 4S",
+        "predicate": "forecast flood severity",
+        "geography": "Clinton and Scott counties, Iowa",
+        "valid_time": "as reported at the child alert's issue time"
+      }
+    },
+    {
+      "candidate_index": 14,
+      "claim_target": {
+        "domain": "flood warning",
+        "entity": "Iowa River near Lone Tree",
+        "predicate": "headline-stated warning end time",
+        "geography": "Johnson, Louisa, and Washington counties, Iowa",
+        "valid_time": "as reported at the child alert's issue time"
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "contract": "legacy Claim/RevisionProposal",
+    "legacy_shape_accepted": true,
+    "lossless_projection": false,
+    "executable_conversion": false,
+    "reason": "Legacy models remain unchanged and independently validated."
+  },
+  {
+    "contract": "ScopedClaim -> legacy Claim",
+    "legacy_shape_accepted": false,
+    "lossless_projection": false,
+    "executable_conversion": false,
+    "reason": "Projection loses geography, sub-entity, time, version and citations."
+  },
+  {
+    "contract": "PRESERVE -> legacy NOOP",
+    "legacy_shape_accepted": false,
+    "lossless_projection": false,
+    "executable_conversion": false,
+    "reason": "NOOP is executor inaction; PRESERVE asserts supported named no-change."
+  },
+  {
+    "contract": "NOT_ASSESSED -> legacy NOOP",
+    "legacy_shape_accepted": false,
+    "lossless_projection": false,
+    "executable_conversion": false,
+    "reason": "Non-assessment has no claim judgment or legacy semantic equivalent."
+  },
+  {
+    "contract": "ADD/REPLACE/RETRACT/CONFIRM -> legacy operations",
+    "legacy_shape_accepted": false,
+    "lossless_projection": false,
+    "executable_conversion": false,
+    "reason": "Names overlap; scope/support/expected snapshots lack lossless mapping."
+  },
+  {
+    "contract": "DEFER -> legacy DEFER",
+    "legacy_shape_accepted": false,
+    "lossless_projection": false,
+    "executable_conversion": false,
+    "reason": "Names overlap; context and provenance cannot be retained by old shape."
+  }
+]

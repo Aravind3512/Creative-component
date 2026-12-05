@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "regression_before": "FAIL_EXPECTED_LAST_ARRIVAL_RESETS_CLOCK",
+  "intermediate_julianday": "FAIL_SUB_MILLISECOND_PRECISION",
+  "focused_passed": 27,
+  "focused_seconds": 0.75,
+  "full_passed": 1359,
+  "full_skipped": 1,
+  "subtests_passed": 21,
+  "full_seconds": 49.46,
+  "mypy_source_files": 127,
+  "changed_ruff": "PASS",
+  "source_requests": 0,
+  "model_calls": 0,
+  "registry_writes": 0
+}

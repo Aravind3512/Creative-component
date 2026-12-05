@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+    <identifier>urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.014.1</identifier>
+    <sender>w-nws.webmaster@noaa.gov</sender>
+    <sent>2026-10-13T17:44:00-08:00</sent>
+    <status>Actual</status>
+    <msgType>Update</msgType>
+    <source>211803 v2.3.0</source>
+    <scope>Public</scope>
+    <code>IPAWSv1.0</code>
+    <references>w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.a896035dcdd51d8e808a9dd7524e070c4f996309.011.1,2026-10-13T12:00:00-08:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.016.1,2026-10-13T15:09:00-08:00</references>
+    <info>
+        <language>en-US</language>
+        <category>Met</category>
+        <event>Small Craft Advisory</event>
+        <responseType>Avoid</responseType>
+        <urgency>Expected</urgency>
+        <severity>Minor</severity>
+        <certainty>Likely</certainty>
+        <eventCode>
+            <valueName>SAME</valueName>
+            <value>NWS</value>
+        </eventCode>
+        <eventCode>
+            <valueName>NationalWeatherService</valueName>
+            <value>SCY</value>
+        </eventCode>
+        <effective>2026-10-13T17:44:00-08:00</effective>
+        <onset>2026-10-15T01:00:00-08:00</onset>
+        <expires>2026-10-14T01:45:00-08:00</expires>
+        <senderName>NWS Juneau AK</senderName>
+        <headline>Small Craft Advisory issued October 13 at 5:44PM AKDT until October 15 at 4:00PM AKDT by NWS Juneau AK</headline>
+        <description>* WHAT...East winds 20 to 30 kt with gusts up to 35 kt expected.
+
+* WHERE...Icy Strait.
+
+* WHEN...From 1 AM to 4 PM AKDT Thursday.
+
+* IMPACTS...Conditions will be hazardous to small craft.
+</description>
+        <instruction>Inexperienced mariners, especially those operating smaller
+vessels, should avoid navigating in hazardous conditions.</instruction>
+        <web>http://www.weather.gov</web>
+        <parameter>
+            <valueName>AWIPSidentifier</valueName>
+            <value>MWWAJK</value>
+        </parameter>
+        <parameter>
+            <valueName>WMOidentifier</valueName>
+            <value>WHAK77 PAJK 140144</value>
+        </parameter>
+        <parameter>
+            <valueName>NWSheadline</valueName>
+            <value>SMALL CRAFT ADVISORY REMAINS IN EFFECT FROM 1 AM TO 4 PM AKDT THURSDAY</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>EAS</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>NWEM</value>
+        </parameter>
+        <parameter>
+            <valueName>VTEC</valueName>
+            <value>/O.CON.PAJK.SC.Y.0328.261015T0900Z-261016T0000Z/</value>
+        </parameter>
+        <parameter>
+            <valueName>eventEndingTime</valueName>
+            <value>2026-10-15T16:00:00-08:00</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>CMAS</value>
+        </parameter>
+        <parameter>
+            <valueName>expiredReferences</valueName>
+            <value>w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.6977c3c617e626ae29ac52f644e1d60bb4e42b3d.011.1,2026-10-13T04:15:00-08:00</value>
+        </parameter>
+        <area>
+            <areaDesc>Icy Strait</areaDesc>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>058021</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>PKZ021</value>
+            </geocode>
+        </area>
+    </info>
+</alert>

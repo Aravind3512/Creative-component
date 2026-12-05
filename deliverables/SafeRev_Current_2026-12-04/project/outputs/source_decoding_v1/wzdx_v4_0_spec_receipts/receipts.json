@@ -1,0 +1,101 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/usdot-jpo-ode/wzdx/v4.0/spec-content/objects/Lane.md",
+    "started": "2026-10-14T00:43:44.965340+00:00",
+    "kind": "VERSIONED_PUBLIC_SPEC_DOCUMENTATION_NOT_FEED_CAPTURE",
+    "http_status": 200,
+    "status": "FETCHED",
+    "path": "outputs/source_decoding_v1/wzdx_v4_0_spec_receipts/objects_Lane.md.raw",
+    "bytes": 1440,
+    "sha256": "701e47f2967fec6d2d58a7619b9276e0a8c36db20756c9682e21cf358ffb0cf9",
+    "finished": "2026-10-14T00:43:45.178650+00:00"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/usdot-jpo-ode/wzdx/v4.0/spec-content/enumerated-types/Direction.md",
+    "started": "2026-10-14T00:43:45.178667+00:00",
+    "kind": "VERSIONED_PUBLIC_SPEC_DOCUMENTATION_NOT_FEED_CAPTURE",
+    "http_status": 200,
+    "status": "FETCHED",
+    "path": "outputs/source_decoding_v1/wzdx_v4_0_spec_receipts/enumerated-types_Direction.md.raw",
+    "bytes": 834,
+    "sha256": "17edec93fe07423b1f05300da6dd19e41f133ad456ff3f87713f363243512b38",
+    "finished": "2026-10-14T00:43:45.321059+00:00"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/usdot-jpo-ode/wzdx/v4.0/spec-content/enumerated-types/SpatialVerification.md",
+    "started": "2026-10-14T00:43:45.321089+00:00",
+    "kind": "VERSIONED_PUBLIC_SPEC_DOCUMENTATION_NOT_FEED_CAPTURE",
+    "http_status": 200,
+    "status": "FETCHED",
+    "path": "outputs/source_decoding_v1/wzdx_v4_0_spec_receipts/enumerated-types_SpatialVerification.md.raw",
+    "bytes": 961,
+    "sha256": "cd72d0104794eb69fc85c8dc21bf96914f9e9e07ce0c5d768e33e20f7ab6c3a8",
+    "finished": "2026-10-14T00:43:45.442191+00:00"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/usdot-jpo-ode/wzdx/v4.0/spec-content/enumerated-types/LocationMethod.md",
+    "started": "2026-10-14T00:43:45.442222+00:00",
+    "kind": "VERSIONED_PUBLIC_SPEC_DOCUMENTATION_NOT_FEED_CAPTURE",
+    "http_status": 200,
+    "status": "FETCHED",
+    "path": "outputs/source_decoding_v1/wzdx_v4_0_spec_receipts/enumerated-types_LocationMethod.md.raw",
+    "bytes": 2597,
+    "sha256": "a403de658c9db239e77e23639c9ffb30c049f1ce18a3404d477e8d8373d913ef",
+    "finished": "2026-10-14T00:43:45.565221+00:00"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/usdot-jpo-ode/wzdx/v4.0/spec-content/objects/FeedDataSource.md",
+    "started": "2026-10-14T00:43:45.565245+00:00",
+    "kind": "VERSIONED_PUBLIC_SPEC_DOCUMENTATION_NOT_FEED_CAPTURE",
+    "http_status": 200,
+    "status": "FETCHED",
+    "path": "outputs/source_decoding_v1/wzdx_v4_0_spec_receipts/objects_FeedDataSource.md.raw",
+    "bytes": 2924,
+    "sha256": "72b2bc78d86119a21f4718f1bdb259a6928f8e2e34f278a40182139571804d03",
+    "finished": "2026-10-14T00:43:45.690079+00:00"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/usdot-jpo-ode/wzdx/v4.0/spec-content/objects/FeedInfo.md",
+    "started": "2026-10-14T00:43:45.690108+00:00",
+    "kind": "VERSIONED_PUBLIC_SPEC_DOCUMENTATION_NOT_FEED_CAPTURE",
+    "http_status": 200,
+    "status": "FETCHED",
+    "path": "outputs/source_decoding_v1/wzdx_v4_0_spec_receipts/objects_FeedInfo.md.raw",
+    "bytes": 2851,
+    "sha256": "d5168a2f85adc87dc3e147e2cf0c369c30bccb3f3b33d57a75a9095446a6b55b",
+    "finished": "2026-10-14T00:43:45.797229+00:00"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/usdot-jpo-ode/wzdx/v4.0/spec-content/objects/Relationship.md",
+    "started": "2026-10-14T00:43:45.797250+00:00",
+    "kind": "VERSIONED_PUBLIC_SPEC_DOCUMENTATION_NOT_FEED_CAPTURE",
+    "http_status": 200,
+    "status": "FETCHED",
+    "path": "outputs/source_decoding_v1/wzdx_v4_0_spec_receipts/objects_Relationship.md.raw",
+    "bytes": 1811,
+    "sha256": "cb5ba65eab172f110a0cfa40efe5b8ef12699cdf40c7acd325ca8f462b39c4e2",
+    "finished": "2026-10-14T00:43:45.938709+00:00"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/usdot-jpo-ode/wzdx/v4.0/spec-content/enumerated-types/LaneStatus.md",
+    "started": "2026-10-14T00:43:45.938726+00:00",
+    "kind": "VERSIONED_PUBLIC_SPEC_DOCUMENTATION_NOT_FEED_CAPTURE",
+    "http_status": 200,
+    "status": "FETCHED",
+    "path": "outputs/source_decoding_v1/wzdx_v4_0_spec_receipts/enumerated-types_LaneStatus.md.raw",
+    "bytes": 817,
+    "sha256": "d4a47357a0ecf162fac60b29480a4b4f1216e0d2fec10a15e4b6e958c105cb78",
+    "finished": "2026-10-14T00:43:46.050970+00:00"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/usdot-jpo-ode/wzdx/v4.0/spec-content/enumerated-types/LaneType.md",
+    "started": "2026-10-14T00:43:46.050986+00:00",
+    "kind": "VERSIONED_PUBLIC_SPEC_DOCUMENTATION_NOT_FEED_CAPTURE",
+    "http_status": 200,
+    "status": "FETCHED",
+    "path": "outputs/source_decoding_v1/wzdx_v4_0_spec_receipts/enumerated-types_LaneType.md.raw",
+    "bytes": 2105,
+    "sha256": "b2c754f8ad815949ecfad165a4ae1b3d77831a5a351f33b91bfe8a9b5100f648",
+    "finished": "2026-10-14T00:43:46.161129+00:00"
+  }
+]

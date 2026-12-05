@@ -1,0 +1,1 @@
+{"case": 2, "operational_pass": true, "host_binding": "ACCEPTED_ASSESSMENT_ONLY", "failure": null, "cumulative_reservations": 12}

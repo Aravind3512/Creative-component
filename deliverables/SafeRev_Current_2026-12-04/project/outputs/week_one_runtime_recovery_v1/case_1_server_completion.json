@@ -1,0 +1,19 @@
+{
+  "version": "operator-observed-completion-v1",
+  "attempt_id": "84454970-f2eb-4479-9543-d6ca74110d8b",
+  "observed_at": "2026-10-19T14:21:43.872750+00:00",
+  "basis": "Owned recovery server cancelled sole request, released slot and reported all idle; no later request dispatched",
+  "log_prefix_bytes": 21795,
+  "log_prefix_sha256": "266c7a28a2f60ca609aa91f18ebdff7e970cf6480a11aee9808a3f6a4a00e7ce",
+  "last_lines": [
+    "slot print_timing: id  0 | task 0 | n_gen =    126, tg =   3.81 t/s, tg_3s =   3.85 t/s",
+    "slot print_timing: id  0 | task 0 | n_gen =    138, tg =   3.82 t/s, tg_3s =   3.96 t/s",
+    "slot print_timing: id  0 | task 0 | n_gen =    150, tg =   3.80 t/s, tg_3s =   3.55 t/s",
+    "slot print_timing: id  0 | task 0 | n_gen =    161, tg =   3.75 t/s, tg_3s =   3.20 t/s",
+    "[GIN] 2026/10/19 - 09:20:34 | 500 |         1m30s |       127.0.0.1 | POST     \"/api/chat\"",
+    "srv          stop: cancel task, id_task = 0",
+    "slot      release: id  0 | task 0 | stop processing: n_tokens = 2091, truncated = 0",
+    "srv  update_slots: all slots are idle"
+  ],
+  "retry_authorized": false
+}

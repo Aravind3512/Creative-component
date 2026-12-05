@@ -1,0 +1,243 @@
+{
+  "version": "authored-scoped-outcome-scorecard-v1",
+  "method": "Expected outcomes",
+  "evidence_kind": "AUTHORED_STRUCTURAL_AGREEMENT",
+  "input_sha256": "a872ae7a8c7091d6ccc717ee02d58a77e4f86d71ca59c28ce579f59ab3c31361",
+  "case_count": 3,
+  "supplied_outcome_count": 3,
+  "status_counts": {
+    "COMPLETED": 3,
+    "REJECTED": 0,
+    "FAILED": 0,
+    "NOT_RUN": 0
+  },
+  "deferral_count": 1,
+  "decision_agreement": {
+    "numerator": 3,
+    "denominator": 3,
+    "value": 1.0
+  },
+  "completed_joint_agreement": {
+    "numerator": 3,
+    "denominator": 3,
+    "value": 1.0
+  },
+  "intended": {
+    "available_cases": {
+      "numerator": 3,
+      "denominator": 3,
+      "value": 1.0
+    },
+    "exact_states": {
+      "numerator": 3,
+      "denominator": 3,
+      "value": 1.0
+    },
+    "achieved_changes": {
+      "numerator": 1,
+      "denominator": 1,
+      "value": 1.0
+    },
+    "preserved_claims": {
+      "numerator": 5,
+      "denominator": 5,
+      "value": 1.0
+    },
+    "unsupported_changes": {
+      "numerator": 0,
+      "denominator": 1,
+      "value": 0.0
+    },
+    "expected_changes_not_measured": 0,
+    "unaffected_claims_not_measured": 0,
+    "unexpected_changes": 0,
+    "wrong_changes": 0,
+    "unavailable_case_ids": []
+  },
+  "recorded": {
+    "available_cases": {
+      "numerator": 3,
+      "denominator": 3,
+      "value": 1.0
+    },
+    "exact_states": {
+      "numerator": 3,
+      "denominator": 3,
+      "value": 1.0
+    },
+    "achieved_changes": {
+      "numerator": 1,
+      "denominator": 1,
+      "value": 1.0
+    },
+    "preserved_claims": {
+      "numerator": 5,
+      "denominator": 5,
+      "value": 1.0
+    },
+    "unsupported_changes": {
+      "numerator": 0,
+      "denominator": 1,
+      "value": 0.0
+    },
+    "expected_changes_not_measured": 0,
+    "unaffected_claims_not_measured": 0,
+    "unexpected_changes": 0,
+    "wrong_changes": 0,
+    "unavailable_case_ids": []
+  },
+  "rows": [
+    {
+      "case_id": "authored-WZDX-1",
+      "title": "Changed value",
+      "status": "COMPLETED",
+      "expected_decision": "APPLY",
+      "recorded_decision": "APPLY",
+      "decision_match": true,
+      "intended": {
+        "exact_match": true,
+        "required_change_ids": [
+          "authored-WZDX-access"
+        ],
+        "achieved_change_ids": [
+          "authored-WZDX-access"
+        ],
+        "missed_change_ids": [],
+        "unaffected_ids": [
+          "authored-WZDX-access-signage"
+        ],
+        "preserved_ids": [
+          "authored-WZDX-access-signage"
+        ],
+        "altered_unaffected_ids": [],
+        "actual_change_ids": [
+          "authored-WZDX-access"
+        ],
+        "unexpected_change_ids": [],
+        "wrong_change_ids": [],
+        "unsupported_change_ids": []
+      },
+      "recorded": {
+        "exact_match": true,
+        "required_change_ids": [
+          "authored-WZDX-access"
+        ],
+        "achieved_change_ids": [
+          "authored-WZDX-access"
+        ],
+        "missed_change_ids": [],
+        "unaffected_ids": [
+          "authored-WZDX-access-signage"
+        ],
+        "preserved_ids": [
+          "authored-WZDX-access-signage"
+        ],
+        "altered_unaffected_ids": [],
+        "actual_change_ids": [
+          "authored-WZDX-access"
+        ],
+        "unexpected_change_ids": [],
+        "wrong_change_ids": [],
+        "unsupported_change_ids": []
+      },
+      "reason": "Developer-authored outcome snapshot; no model or executor ran"
+    },
+    {
+      "case_id": "authored-WZDX-2",
+      "title": "Unchanged update",
+      "status": "COMPLETED",
+      "expected_decision": "PRESERVE",
+      "recorded_decision": "PRESERVE",
+      "decision_match": true,
+      "intended": {
+        "exact_match": true,
+        "required_change_ids": [],
+        "achieved_change_ids": [],
+        "missed_change_ids": [],
+        "unaffected_ids": [
+          "authored-WZDX-access",
+          "authored-WZDX-access-signage"
+        ],
+        "preserved_ids": [
+          "authored-WZDX-access",
+          "authored-WZDX-access-signage"
+        ],
+        "altered_unaffected_ids": [],
+        "actual_change_ids": [],
+        "unexpected_change_ids": [],
+        "wrong_change_ids": [],
+        "unsupported_change_ids": []
+      },
+      "recorded": {
+        "exact_match": true,
+        "required_change_ids": [],
+        "achieved_change_ids": [],
+        "missed_change_ids": [],
+        "unaffected_ids": [
+          "authored-WZDX-access",
+          "authored-WZDX-access-signage"
+        ],
+        "preserved_ids": [
+          "authored-WZDX-access",
+          "authored-WZDX-access-signage"
+        ],
+        "altered_unaffected_ids": [],
+        "actual_change_ids": [],
+        "unexpected_change_ids": [],
+        "wrong_change_ids": [],
+        "unsupported_change_ids": []
+      },
+      "reason": "Developer-authored outcome snapshot; no model or executor ran"
+    },
+    {
+      "case_id": "authored-WZDX-3",
+      "title": "Missing older context",
+      "status": "COMPLETED",
+      "expected_decision": "DEFER",
+      "recorded_decision": "DEFER",
+      "decision_match": true,
+      "intended": {
+        "exact_match": true,
+        "required_change_ids": [],
+        "achieved_change_ids": [],
+        "missed_change_ids": [],
+        "unaffected_ids": [
+          "authored-WZDX-access",
+          "authored-WZDX-access-signage"
+        ],
+        "preserved_ids": [
+          "authored-WZDX-access",
+          "authored-WZDX-access-signage"
+        ],
+        "altered_unaffected_ids": [],
+        "actual_change_ids": [],
+        "unexpected_change_ids": [],
+        "wrong_change_ids": [],
+        "unsupported_change_ids": []
+      },
+      "recorded": {
+        "exact_match": true,
+        "required_change_ids": [],
+        "achieved_change_ids": [],
+        "missed_change_ids": [],
+        "unaffected_ids": [
+          "authored-WZDX-access",
+          "authored-WZDX-access-signage"
+        ],
+        "preserved_ids": [
+          "authored-WZDX-access",
+          "authored-WZDX-access-signage"
+        ],
+        "altered_unaffected_ids": [],
+        "actual_change_ids": [],
+        "unexpected_change_ids": [],
+        "wrong_change_ids": [],
+        "unsupported_change_ids": []
+      },
+      "reason": "Developer-authored outcome snapshot; no model or executor ran"
+    }
+  ],
+  "execution_authorized": false,
+  "model_calls": 0,
+  "real_pair_quota_credit": 0
+}

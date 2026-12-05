@@ -1,0 +1,84 @@
+"""Read-only actual C2 receipt verification; no network or ledger mutation."""
+import hashlib
+import json
+import subprocess
+import time
+from collections import Counter
+from dataclasses import asdict
+from pathlib import Path
+
+import httpx
+
+from saferev.model_runtime.cloud_probe import CloudLedger
+from saferev.model_runtime.cloud_rejection import PINS, load_cloud_rejection
+
+ROOT = Path.cwd()
+OUT = ROOT / "outputs/c2_rejection_inspection_v1"
+DATABASE = ROOT / "outputs/week_one_qualification_v1/research.sqlite"
+ARTIFACTS = ROOT / "outputs/ollama_cloud_c2_connectivity_v1"
+
+def sha(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+def forbidden(*args, **kwargs):
+    raise AssertionError("Offline inspection must not create a client or ledger")
+
+httpx.Client.__init__ = forbidden
+CloudLedger.__init__ = forbidden
+before = sha(DATABASE)
+evidence_before = {name: sha(ARTIFACTS / name) for name in PINS}
+began = time.monotonic()
+receipt = load_cloud_rejection(DATABASE, ARTIFACTS)
+elapsed = time.monotonic() - began
+after = sha(DATABASE)
+assert before == after
+assert evidence_before == {name: sha(ARTIFACTS / name) for name in PINS}
+with (OUT / "actual_receipt.json").open("x") as handle:
+    json.dump(asdict(receipt), handle, sort_keys=True, indent=2)
+    handle.write("\n")
+frozen = ["budget.py", "cloud_probe.py", "context_probe.py"]
+frozen_matches = {}
+for name in frozen:
+    relative = "src/saferev/model_runtime/" + name
+    original = subprocess.run(["git", "show", "HEAD:" + relative],
+                              capture_output=True, check=True).stdout
+    frozen_matches[relative] = hashlib.sha256(original).hexdigest() == sha(ROOT / relative)
+assert all(frozen_matches.values())
+preservation = {
+    "database_sha256_before": before, "database_sha256_after": after,
+    "byte_identical": before == after, "inspection_seconds": elapsed,
+    "new_model_calls": 0, "source_access_or_registry_writes": 0,
+    "clients_and_dispatch_ledgers_forbidden": True,
+    "historical_evidence_sha256": evidence_before,
+    "frozen_dispatcher_and_budget_match_HEAD": frozen_matches,
+    "completion_flag_changed": False, "new_inference_authorized": False,
+}
+with (OUT / "actual_preservation.json").open("x") as handle:
+    json.dump(preservation, handle, sort_keys=True, indent=2)
+    handle.write("\n")
+
+findings = json.loads((OUT / "ruff_findings.json").read_bytes())
+baseline = []
+for filename in sorted({r["filename"] for r in findings}):
+    path = Path(filename)
+    relative = str(path.relative_to(ROOT))
+    original = subprocess.run(["git", "show", "HEAD:" + relative],
+                              capture_output=True, check=True).stdout
+    matches = hashlib.sha256(original).hexdigest() == sha(path)
+    assert matches, relative
+    baseline.append({"path": relative, "sha256": sha(path), "matches_HEAD": matches})
+lint = {
+    "total_findings": len(findings),
+    "codes": dict(Counter(r["code"] for r in findings)),
+    "all_finding_paths_byte_identical_to_HEAD": True,
+    "paths": baseline,
+    "configuration_matches_HEAD": subprocess.run(
+        ["git", "diff", "--exit-code", "HEAD", "--", "pyproject.toml"],
+        capture_output=True).returncode == 0,
+}
+assert lint["configuration_matches_HEAD"]
+with (OUT / "ruff_baseline.json").open("x") as handle:
+    json.dump(lint, handle, sort_keys=True, indent=2)
+    handle.write("\n")
+print(json.dumps({"inspection_seconds": elapsed, "database_unchanged": before == after,
+                  "ruff_preexisting_findings": len(findings), "baseline_paths": baseline}))

@@ -1,0 +1,52 @@
+{
+  "status": "CAP_CHECKPOINT_VERIFIED_STEP2_3_IN_PROGRESS",
+  "date_local": "2026-10-13",
+  "focused_tests": {
+    "passed": 29,
+    "seconds": 0.25
+  },
+  "full_combined_tests": {
+    "passed": 329,
+    "seconds": 6.5
+  },
+  "ruff": "PASS",
+  "strict_mypy": {
+    "status": "PASS",
+    "files": 30
+  },
+  "pilot": "FROZEN_INPUTS_VALID",
+  "legacy_packet_replay": "EXACT",
+  "report_reproduction": "Three byte-identical runs plus fresh in-memory equality",
+  "schemas": "PASS",
+  "initial_failure": {
+    "test": "explicit empty effective incorrectly defaulted",
+    "initial_result": "1 failed, 23 passed",
+    "resolution": "Present-empty distinct from absent; final focused/full suites pass"
+  },
+  "type_findings": "XML event unions narrowed with runtime guards; local names separated",
+  "reference_document": "https://docs.oasis-open.org/emergency/cap/v1.2/CAP-v1.2-os.html",
+  "remaining_gate": [
+    "CAP receipt/carrier binding and body/profile validation",
+    "GTFS policy decoding",
+    "WZDx policy decoding",
+    "full four-source eligibility checks"
+  ],
+  "limits": [
+    "No XSD/profile/authentication or semantic accuracy claim",
+    "No fresh capture, split, model or claim execution",
+    "No UI code or new server check"
+  ],
+  "checked_sha256": {
+    "src/saferev/cap_policy.py": "81c94e81992c9da03fed02cbcab9a7a4509ddf9c3375bbd34fd4efd0ed65f982",
+    "tests/test_cap_policy.py": "71ef88b2581b7694d5751703ea0ce49da59881c80159bc42e91fea5af0a94f52",
+    "outputs/source_decoding_v1/README.md": "917bc3893567356a3bd880adb598dafed9dac6bc972b2aec16e8ed46b1188a4f",
+    "outputs/source_decoding_v1/cap_report.json": "3af718cc7b886fae6c993624bddcff7a13b4fddbe99239fa3c466232b279d851",
+    "outputs/source_decoding_v1/cap_decode_schema.json": "a35516c43633e945dd35c7a62c252e68f73ddd7e947ab1e2e66e52dc0e4bd2b6",
+    "outputs/source_decoding_v1/cap_inspection_schema.json": "1a895a4b514364dbd3192556680de6bed4b859a62870800c3cf1d2434ccd911c"
+  },
+  "post_review_fix": "Unsupported encoding LookupError is retained per input; mixed valid/invalid batch regression passes",
+  "current_navigation": {
+    "status": "PASS",
+    "targets": 83
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "purpose": "Registered development admission; no reserved semantic delivery",
+  "proof": {
+    "registry_path": "data/collection_registry_v1/events.jsonl",
+    "index_path": "outputs/membership_runs/seq3-intake-proposed-20261016T065500Z/metadata_index.jsonl",
+    "index_sha256": "505abab26f88cb712579fa589e4bd432d5565b2006f1a54ce5ec8190f4b522af",
+    "record_ids": [
+      "fresh-capture-record:98a821eacbcfa003d8815d95c70c2d5e5ee3cd4cea9e4173d13237dac742ec60",
+      "fresh-capture-record:a09d7f43fdc1e7ffd5eda89213abb05c8ecfcf090895dd16b7afb6bbce9e54f5"
+    ]
+  },
+  "status": "BLOCKED_BEFORE_SOURCE_DELIVERY",
+  "error_type": "PermissionError",
+  "reason": "Semantic access blocked: reservation/quarantine and method/input-transform freeze gate",
+  "model_calls": 0
+}

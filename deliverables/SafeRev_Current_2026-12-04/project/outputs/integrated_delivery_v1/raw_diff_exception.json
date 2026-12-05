@@ -1,0 +1,13 @@
+{
+  "raw_path": "outputs/integrated_delivery_v1/full_pytest_initial.txt",
+  "sha256": "d21a459777dbf3f900fb7a48bae892c78954b8a66b1dc4372525670c6cf33b2c",
+  "preserved_whitespace_lines": [
+    97,
+    103,
+    110,
+    111,
+    281,
+    282
+  ],
+  "reason": "Original failed pytest stdout retained byte-for-byte under project raw-evidence policy; no source/doc whitespace exception."
+}

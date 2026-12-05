@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "focused": "44 passed in 3.08s",
+  "full_suite": "692 passed in 17.76s",
+  "ruff": "PASS",
+  "strict_mypy_source_files": 54,
+  "strict_mypy_capture_audit": "PASS",
+  "frozen_pilot": "FROZEN_INPUTS_VALID",
+  "saved_in_memory_reproduction": {
+    "packet": true,
+    "replay": true,
+    "legacy_cap": true
+  },
+  "snapshot_exact_decompression_sha256": "c985f4053cfcb8e02b5a221d23516198ee61ea7ae0d87e0356c0cdb2a564d978",
+  "snapshot_exact_raw_bytes": 147730173,
+  "review": "Coordinator inspected byte-layer/receipt bounds, source locks, external pins, decoder EOF behavior and CAS/preservation; no independent semantic review. No source meaning or accuracy measured.",
+  "log_sha256": {
+    "pytest.log": "b7a06cd9fa5e05f5d221e133ebbde8202bb29509fd8948f25af097ce9de1fd60",
+    "capture.log": "92d4b29e7977ea6468b1a68602e92301549d1446c02312797cf12fb3681523a9",
+    "script_mypy.log": "5d4b6d285b77932e3d08212c3b4974d0a803f98ec60408ac6ccf6a063fa6c19e",
+    "audit.log": "9752fcca65d4208279cef2f8ebba225ea2153416a589c1111af477e15d8f930e",
+    "mypy.log": "80244665c7088b2cce8820f63a43e8138804ae2a8a670798bf2704dd2a9a50a9",
+    "ruff.log": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+    "pilot.log": "ed72b5f01c44eeaf714276060af52b06bddd40c2e080a1c1df91f06a7220e948",
+    "focused.log": "f5af591d1e2eba3c3320672260e4d627940d75cbf9ac193f93b8165c7eed0492"
+  }
+}

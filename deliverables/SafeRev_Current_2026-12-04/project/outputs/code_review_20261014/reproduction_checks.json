@@ -1,0 +1,7 @@
+{
+  "packet": true,
+  "replay": true,
+  "legacy_cap": true,
+  "tracked_working_files_unchanged": true,
+  "live_or_model_calls": false
+}

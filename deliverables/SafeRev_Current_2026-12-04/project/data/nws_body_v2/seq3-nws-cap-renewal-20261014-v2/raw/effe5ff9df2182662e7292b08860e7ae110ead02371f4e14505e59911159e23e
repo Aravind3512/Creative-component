@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+    <identifier>urn:oid:2.49.0.1.840.0.02780fe85f65affcb394c515cc8f0a6b5cbbda64.001.1</identifier>
+    <sender>w-nws.webmaster@noaa.gov</sender>
+    <sent>2026-10-13T23:01:00-05:00</sent>
+    <status>Actual</status>
+    <msgType>Alert</msgType>
+    <source>211803 v2.3.0</source>
+    <scope>Public</scope>
+    <code>IPAWSv1.0</code>
+    <info>
+        <language>en-US</language>
+        <category>Met</category>
+        <event>Flash Flood Warning</event>
+        <responseType>Avoid</responseType>
+        <urgency>Immediate</urgency>
+        <severity>Severe</severity>
+        <certainty>Likely</certainty>
+        <eventCode>
+            <valueName>SAME</valueName>
+            <value>FFW</value>
+        </eventCode>
+        <eventCode>
+            <valueName>NationalWeatherService</valueName>
+            <value>FFW</value>
+        </eventCode>
+        <effective>2026-10-13T23:01:00-05:00</effective>
+        <onset>2026-10-13T23:01:00-05:00</onset>
+        <expires>2026-10-14T03:00:00-05:00</expires>
+        <senderName>NWS Midland/Odessa TX</senderName>
+        <headline>Flash Flood Warning issued October 13 at 11:01PM CDT until October 14 at 3:00AM CDT by NWS Midland/Odessa TX</headline>
+        <description>FFWMAF
+
+The National Weather Service in Midland/Odessa has issued a
+
+* Flash Flood Warning for...
+Central Brewster County in southwestern Texas...
+
+* Until 300 AM CDT.
+
+* At 1101 PM CDT, Doppler radar indicated thunderstorms producing
+heavy rain across the warned area. The expected rainfall rate is 1
+to 2 inches in 1 hour. Flash flooding is ongoing or expected to
+begin shortly.
+
+HAZARD...Flash flooding caused by thunderstorms.
+
+SOURCE...Radar indicated.
+
+IMPACT...Flash flooding of small creeks and streams, highways,
+streets and underpasses as well as other poor drainage and
+low-lying areas.
+
+* Some locations that will experience flash flooding include...
+Panther Junction, Persimmon Gap, Marathon, Big Bend National Park,
+U.S. Highway 385, Santiago Peak, Terlingua Ranch Lodge and
+Terlingua Ranch Airport.
+</description>
+        <instruction>Turn around, don't drown when encountering flooded roads. Most flood
+deaths occur in vehicles.
+
+Be especially cautious at night when it is harder to recognize the
+dangers of flooding.
+
+In hilly terrain there are hundreds of low water crossings which are
+potentially dangerous in heavy rain. Do not attempt to cross flooded
+roads. Find an alternate route.</instruction>
+        <web>http://www.weather.gov</web>
+        <parameter>
+            <valueName>AWIPSidentifier</valueName>
+            <value>FFWMAF</value>
+        </parameter>
+        <parameter>
+            <valueName>WMOidentifier</valueName>
+            <value>WGUS54 KMAF 140401</value>
+        </parameter>
+        <parameter>
+            <valueName>flashFloodDetection</valueName>
+            <value>RADAR INDICATED</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>EAS</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>NWEM</value>
+        </parameter>
+        <parameter>
+            <valueName>EAS-ORG</valueName>
+            <value>WXR</value>
+        </parameter>
+        <parameter>
+            <valueName>VTEC</valueName>
+            <value>/O.NEW.KMAF.FF.W.0229.261014T0401Z-261014T0800Z/</value>
+        </parameter>
+        <parameter>
+            <valueName>eventEndingTime</valueName>
+            <value>2026-10-14T03:00:00-05:00</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>CMAS</value>
+        </parameter>
+        <area>
+            <areaDesc>Brewster, TX</areaDesc>
+            <polygon>30.37,-103.01 30.29,-103.01 29.85,-103.0 29.59,-103.1 29.33,-103.14 29.31,-103.43 29.73,-103.41 30.2,-103.38 30.45,-103.35 30.47,-103.18 30.42,-103.09 30.37,-103.01</polygon>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048043</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXC043</value>
+            </geocode>
+        </area>
+    </info>
+</alert>

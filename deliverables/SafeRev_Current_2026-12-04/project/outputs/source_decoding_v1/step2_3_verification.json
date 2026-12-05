@@ -1,0 +1,59 @@
+{
+  "date_local": "2026-10-13",
+  "step": "2.3",
+  "status": "VERIFIED_OFFLINE_POLICY_GATE",
+  "acceptance": {
+    "receipt_and_raw_integrity": "27_BOUNDARY_TESTS",
+    "carrier_and_derived_provenance": "30_BOUNDARY_TESTS",
+    "CAP_full_retention_and_strict_references": "29_BOUNDARY_TESTS",
+    "CAP_scope_geometry_time_fields": "24_BOUNDARY_TESTS",
+    "conditional_IPAWS_context": "6_BOUNDARY_TESTS_UNKNOWN_EXPLICIT",
+    "static_acquisition_context": "15_BOUNDARY_TESTS_AND_APPROVED_SINGLE_REAL_GET",
+    "GTFS_version_selector_period_clock_policy": "19_BOUNDARY_TESTS",
+    "WZDX_v4_0_source_geometry_lane_clock_policy": "22_BOUNDARY_TESTS",
+    "official_offline_schemas": "8_BOUNDARY_TESTS_AND_126_LEGACY_VALID_SYNTAX",
+    "cross_source_eligible_local_pair_gate": "10_BOUNDARY_TESTS_FIXTURES_NOT_QUOTAS"
+  },
+  "full_tests": 490,
+  "full_seconds": 12.16,
+  "ruff": "PASS_NO_CACHE",
+  "mypy": "PASS_STRICT_40_FILES",
+  "pip_check": "NO_BROKEN_REQUIREMENTS",
+  "frozen_and_saved_reproduction": "MATCH",
+  "packaged_schema_assets": "7_HASH_VERIFIED_AND_ISOLATED_INSTALLED_LOCATION_IMPORT",
+  "sources": {
+    "src/saferev/capture_binding.py": "19f0a200d81c2a50b4160758ad9ffb1a709b921809b86eedad5652e2fc4321ee",
+    "src/saferev/cap_carrier.py": "e84883ae6cf8622d367602953f11a416fa2017aa9a45814cbecb18196240ca88",
+    "src/saferev/cap_policy.py": "81c94e81992c9da03fed02cbcab9a7a4509ddf9c3375bbd34fd4efd0ed65f982",
+    "src/saferev/cap_validation.py": "9977b7d9e49ea0812ba6091322757ba2e4551c297d66340819bc547293286ca9",
+    "src/saferev/static_context.py": "30d97f670fe5a17155c651de6d74265c0f4bc62f512a7d3e946fa2372e8fbb7f",
+    "src/saferev/gtfs_policy.py": "87c5d98f44ef2b42182f72badef66a9296cabe738245120bdc39a67370d6950c",
+    "src/saferev/wzdx_policy.py": "bcddd58807a3f185560c0e40411d4d4f8819f24d7a8671aea72d7b28d66eb7cf",
+    "src/saferev/source_schema.py": "d00c184685049033a34c5f13cc93b5397b4ac267aa43c326e9ac7bd51f7194f5",
+    "src/saferev/ipaws_context.py": "3e0543aa0982df47fb3e099e5cbe3cadd2774d7f79565da64c6137e6def5a400",
+    "src/saferev/policy_inventory.py": "ddb538c1de46315efdc35cc329dcb323808b0e1a4b4955028eba08e68fe15306"
+  },
+  "tests": {
+    "tests/test_capture_binding.py": "918211b6bfe8f5e63a39d43b855d9d5ca0da56084f0d76665700c484b69f22f4",
+    "tests/test_cap_carrier.py": "a67e11f400818dbfa158abc8cef40f1e3e83895627c1711d734efd8a06a52222",
+    "tests/test_cap_policy.py": "71ef88b2581b7694d5751703ea0ce49da59881c80159bc42e91fea5af0a94f52",
+    "tests/test_cap_validation.py": "e69fc7b3cc33a5ad1422f3f85b39908b8406b2e3f0a270846eedd60cc52c049e",
+    "tests/test_static_context.py": "6244af6ec64e49d1c20fc96afdc133f125175c2e78a91147f4722c364173ee7b",
+    "tests/test_gtfs_policy.py": "cdce7296d0440b6f9b4c722a405ff9e545c557e5613787c165732675bf9ec97b",
+    "tests/test_wzdx_policy.py": "5921638aa0d69efd415b845f6ccad6998e7c67613e53e1c8ef6683b0904fc727",
+    "tests/test_source_schema.py": "9f39e36bb140c355790251236226da527b61ca4c73288d9011c9b18e0993a765",
+    "tests/test_ipaws_context.py": "e7e6e9ca12f08024b34bffaf09a0985aad5353af4cd3b6ebb066ab001f811c0b",
+    "tests/test_policy_inventory.py": "631fe18d5eff4e95f24ceac5042ddf8414be42a31e71b60a0142d9c7411812f4"
+  },
+  "schema_manifest_sha256": "41b21561b34ddefeff28e38429cda20db84824bfcd54badf07386de928548746",
+  "real_eligible_or_reserved_pairs": 0,
+  "model_calls": 0,
+  "remaining_live_prerequisites": [
+    "2.4 metadata access/group/exposure registry and exact assignment",
+    "NWS index-only captures require separately bounded CAP body acquisition; no endpoint expansion performed",
+    "GTFS acquired static dataset needs fresh realtime version/cohort acceptance",
+    "WZDx tied event clocks/unsupported versions remain quarantine",
+    "Per-source quotas remain unmet",
+    "Reserved silver production blocked by future method/input-transform freeze per user decision"
+  ]
+}

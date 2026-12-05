@@ -1,0 +1,11 @@
+{
+  "parent": "outputs/wzdx_quarantine_diagnostic_v1/diagnose.py",
+  "parent_sha256": "a92db4420aa2363e557e150317dd9efbe7df3a6fbfac37f2368d69889d77f362",
+  "child_sha256": "92ab757d06551239a8939f290778675d3102a7bbd27a55e5f3a24f5c0679e19b",
+  "changes": [
+    "Output folder, five-observation checkpoint, unique session and error description",
+    "Exact local pair cardinality40to71",
+    "Added child-record membership check; all prior guards retained"
+  ],
+  "source_text_or_labels_delivered": false
+}

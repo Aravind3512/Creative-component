@@ -1,0 +1,80 @@
+{
+  "actual_cycle_receipt_elapsed_seconds": 1.456792,
+  "capture_files_preserved": 24,
+  "config_canonical_sha256": "8aea21cae6ae184410ee5494798d1f9bc08077b05acc7498052efaf11c0b51f4",
+  "decoded_bytes": 5622528,
+  "membership_committed": false,
+  "new_pair_credit": 0,
+  "new_structural_access_events": 1,
+  "old_tracked_files_changed": [
+    "docs/PROJECT_WORKLOG.md",
+    "docs/project/STATE.md"
+  ],
+  "registry_after_sha256": "c985f4053cfcb8e02b5a221d23516198ee61ea7ae0d87e0356c0cdb2a564d978",
+  "registry_before_sha256": "76661790d647d3589d3947cfdae5af7455577d97384677712b53d564b6695201",
+  "rows": [
+    {
+      "attempt_id": "085875f9f34b4a2487cd12a3f9eb814a",
+      "capture_completeness": "UNKNOWN",
+      "decoded_bytes": 1376644,
+      "encoding": "gzip",
+      "family": "WZDX",
+      "finished": "2026-10-15T12:43:54.473014+00:00",
+      "http_status": 200,
+      "raw_sha256": "cad807faee40b4711b5eacf0994a9459a04abc7ada02ac35eaab8f0acfc6dcb7",
+      "semantic_inspection": false,
+      "started": "2026-10-15T12:43:54.235237+00:00",
+      "status": "CAPTURED",
+      "transport_bytes": 63779,
+      "transport_sha256": "61713c724dc811d56fbc0b1f75d56b2a3719691541850ddc716e91cb6e60c4a2"
+    },
+    {
+      "attempt_id": "421def5307844d7095756cf1e9d8ac41",
+      "capture_completeness": "UNKNOWN",
+      "decoded_bytes": 333640,
+      "encoding": "gzip",
+      "family": "GTFS_RT",
+      "finished": "2026-10-15T12:43:54.233727+00:00",
+      "http_status": 200,
+      "raw_sha256": "62a57896549c4dceac0227836025a5b77378523f30387b16ae99d2319b644c7b",
+      "semantic_inspection": false,
+      "started": "2026-10-15T12:43:54.001783+00:00",
+      "status": "CAPTURED",
+      "transport_bytes": 96289,
+      "transport_sha256": "b0d98ac62f29a7011a4c57c26eba81358ed8cd9fb36c07353227ce4bcf4fc28e"
+    },
+    {
+      "attempt_id": "c00fd47f90fa4ba2af36f33a75d3b199",
+      "capture_completeness": "UNKNOWN",
+      "decoded_bytes": 2781641,
+      "encoding": "gzip",
+      "family": "NWS",
+      "finished": "2026-10-15T12:43:53.365710+00:00",
+      "http_status": 200,
+      "raw_sha256": "d4eb0afda7a660475dbf1d3191bbd4a60846dac073d70abb310f7ab7c5805793",
+      "semantic_inspection": false,
+      "started": "2026-10-15T12:43:53.016222+00:00",
+      "status": "CAPTURED",
+      "transport_bytes": 187180,
+      "transport_sha256": "5083fd0e42a85402fee765e065b87d98218758b32438b8d63b12b08c6a92d7ec"
+    },
+    {
+      "attempt_id": "cea6ea10ff6549ccb8be40aab1a9ab7d",
+      "capture_completeness": "UNKNOWN",
+      "decoded_bytes": 1130603,
+      "encoding": "gzip",
+      "family": "IPAWS",
+      "finished": "2026-10-15T12:43:54.000649+00:00",
+      "http_status": 200,
+      "raw_sha256": "335cace9e1f231d16cafe3621e67c522fed3ea639059ed4d0e6b5d9c67b3c5d8",
+      "semantic_inspection": false,
+      "started": "2026-10-15T12:43:53.367160+00:00",
+      "status": "CAPTURED",
+      "transport_bytes": 168010,
+      "transport_sha256": "3092376a114adec5d4fa384a35707ca2c8bb522f4b968369481429dfb789d240"
+    }
+  ],
+  "source_meaning_inspected": false,
+  "status": "APPROVED_CAPTURE_BYTES_AND_RECEIPTS_VERIFIED",
+  "transport_bytes": 515258
+}

@@ -1,0 +1,394 @@
+{
+  "version": "operational-public-v1",
+  "generated_at": "2026-11-23T00:29:49.767113Z",
+  "records": [
+    {
+      "job_id": "92f997199bdb5656ffd63f8f65b63a3e0bf164576e735bf216a528224192ecb2",
+      "entity_key": "a53470786a86e0a359466a35aa0712685772bcfcf5916357020d451a0b136e68",
+      "family": "WZDX",
+      "native_id": "AUTHORED-ROAD-1",
+      "lifecycle": "SNAPSHOT",
+      "headline": "AUTHORED ROAD · eastbound",
+      "source_url": "https://iowa-atms.cloud-q-free.com/api/rest/dataprism/wzdx/wzdxfeed",
+      "source_time": "2026-11-22T14:00:00Z",
+      "collected_at": "2026-11-22T14:01:00Z",
+      "analyzed_at": "2026-11-23T00:29:49.764673Z",
+      "archived": false,
+      "material": "AUTHORED",
+      "status": "APPLIED",
+      "scope": {
+        "direction": "eastbound",
+        "road_names": "[\"AUTHORED ROAD\"]",
+        "geometry": "{\"coordinates\":[[-93.0,42.0],[-93.1,42.1]],\"type\":\"LineString\"}"
+      },
+      "source_fields": {
+        "vehicle_impact": "all-lanes-open",
+        "event_status": "active",
+        "start_date": "2026-11-22T12:00:00+00:00",
+        "end_date": "2026-11-24T12:00:00+00:00"
+      },
+      "prior": {
+        "end_date": "2026-11-23T12:00:00+00:00",
+        "event_status": "active",
+        "start_date": "2026-11-22T12:00:00+00:00",
+        "vehicle_impact": "all-lanes-open"
+      },
+      "recorded": {
+        "end_date": "2026-11-24T12:00:00+00:00",
+        "event_status": "active",
+        "start_date": "2026-11-22T12:00:00+00:00",
+        "vehicle_impact": "all-lanes-open"
+      },
+      "changed": [
+        "end_date"
+      ],
+      "preserved": [
+        "event_status",
+        "start_date",
+        "vehicle_impact"
+      ],
+      "deferred": [],
+      "reason": "Authored exact-field control; not a model result or semantic accuracy",
+      "verification": "SUPPORTED",
+      "verification_reason": "Authored software control only; no semantic accuracy claim"
+    },
+    {
+      "job_id": "ad495b9ed35721f886766c7ac0941d853354168753812edb37c832e9bf3b7c4b",
+      "entity_key": "3d240853ae5e04510cd5679484bddb996ae8cbd944b678cd37e8e6b6a90a6c78",
+      "family": "GTFS",
+      "native_id": "AUTHORED-SERVICE-1",
+      "lifecycle": "SNAPSHOT",
+      "headline": "AUTHORED transit example 2",
+      "source_url": "https://cdn.mbta.com/realtime/Alerts.pb",
+      "source_time": "2026-11-22T14:00:00Z",
+      "collected_at": "2026-11-22T14:01:00Z",
+      "analyzed_at": "2026-11-23T00:29:49.750647Z",
+      "archived": false,
+      "material": "AUTHORED",
+      "status": "APPLIED",
+      "scope": {
+        "informed_entity": "[{\"route_id\":\"AUTHORED-ROUTE\",\"stop_id\":\"AUTHORED-STOP\"}]"
+      },
+      "source_fields": {
+        "cause": "CONSTRUCTION",
+        "effect": "MODIFIED_SERVICE",
+        "active_period": "[{\"end\":\"1795435200\",\"start\":\"1795348800\"}]"
+      },
+      "prior": {
+        "active_period": "[{\"end\":\"1795435200\",\"start\":\"1795348800\"}]",
+        "cause": "CONSTRUCTION",
+        "effect": "DETOUR"
+      },
+      "recorded": {
+        "active_period": "[{\"end\":\"1795435200\",\"start\":\"1795348800\"}]",
+        "cause": "CONSTRUCTION",
+        "effect": "MODIFIED_SERVICE"
+      },
+      "changed": [
+        "effect"
+      ],
+      "preserved": [
+        "active_period",
+        "cause"
+      ],
+      "deferred": [],
+      "reason": "Authored exact-field control; not a model result or semantic accuracy",
+      "verification": "SUPPORTED",
+      "verification_reason": "Authored software control only; no semantic accuracy claim"
+    },
+    {
+      "job_id": "e1c10bbb1bce1fe01d1bd7c1c3badad13ddd7963c6cec7dba0a337bf66c7501f",
+      "entity_key": "e22c103547a143939a20bf00f19b65b2a98f545608ad563188170616042eadeb",
+      "family": "IPAWS",
+      "native_id": "AUTHORED-IPAWS-2",
+      "lifecycle": "UPDATE",
+      "headline": "AUTHORED IPAWS example 2",
+      "source_url": "https://www.fema.gov/api/open/v1/IpawsArchivedAlerts",
+      "source_time": "2026-11-22T14:00:00Z",
+      "collected_at": "2026-11-22T14:01:00Z",
+      "analyzed_at": "2026-11-23T00:29:49.737713Z",
+      "archived": true,
+      "material": "AUTHORED",
+      "status": "APPLIED",
+      "scope": {
+        "areas": "[\"<ns0:area xmlns:ns0=\\\"urn:oasis:names:tc:emergency:cap:1.2\\\"><ns0:areaDesc>AUTHORED ZONE A</ns0:areaDesc></ns0:area>\"]"
+      },
+      "source_fields": {
+        "event": "Authored warning",
+        "severity": "Moderate",
+        "urgency": "Immediate",
+        "certainty": "Observed",
+        "effective": "2026-11-22T12:00:00+00:00",
+        "expires": "2026-11-23T12:00:00+00:00"
+      },
+      "prior": {
+        "certainty": "Observed",
+        "effective": "2026-11-22T12:00:00+00:00",
+        "event": "Authored warning",
+        "expires": "2026-11-23T12:00:00+00:00",
+        "severity": "Severe",
+        "urgency": "Immediate"
+      },
+      "recorded": {
+        "certainty": "Observed",
+        "effective": "2026-11-22T12:00:00+00:00",
+        "event": "Authored warning",
+        "expires": "2026-11-23T12:00:00+00:00",
+        "severity": "Moderate",
+        "urgency": "Immediate"
+      },
+      "changed": [
+        "severity"
+      ],
+      "preserved": [
+        "certainty",
+        "effective",
+        "event",
+        "expires",
+        "urgency"
+      ],
+      "deferred": [],
+      "reason": "Authored exact-field control; not a model result or semantic accuracy",
+      "verification": "SUPPORTED",
+      "verification_reason": "Authored software control only; no semantic accuracy claim"
+    },
+    {
+      "job_id": "e068c9bde49b05484de9adf9a067cbcc41fb9bbc91eb0309f1afdff214c6ceb5",
+      "entity_key": "3e71d4e6aba47adacb09088f7e441b53ca01ed0b6a8096d2b5395f93ba06591a",
+      "family": "NWS",
+      "native_id": "AUTHORED-NWS-2",
+      "lifecycle": "UPDATE",
+      "headline": "AUTHORED NWS example 2",
+      "source_url": "https://api.weather.gov/alerts/active",
+      "source_time": "2026-11-22T14:00:00Z",
+      "collected_at": "2026-11-22T14:01:00Z",
+      "analyzed_at": "2026-11-23T00:29:49.720027Z",
+      "archived": false,
+      "material": "AUTHORED",
+      "status": "APPLIED",
+      "scope": {
+        "areas": "[\"<ns0:area xmlns:ns0=\\\"urn:oasis:names:tc:emergency:cap:1.2\\\"><ns0:areaDesc>AUTHORED ZONE A</ns0:areaDesc></ns0:area>\"]"
+      },
+      "source_fields": {
+        "event": "Authored warning",
+        "severity": "Moderate",
+        "urgency": "Immediate",
+        "certainty": "Observed",
+        "effective": "2026-11-22T12:00:00+00:00",
+        "expires": "2026-11-23T12:00:00+00:00"
+      },
+      "prior": {
+        "certainty": "Observed",
+        "effective": "2026-11-22T12:00:00+00:00",
+        "event": "Authored warning",
+        "expires": "2026-11-23T12:00:00+00:00",
+        "severity": "Severe",
+        "urgency": "Immediate"
+      },
+      "recorded": {
+        "certainty": "Observed",
+        "effective": "2026-11-22T12:00:00+00:00",
+        "event": "Authored warning",
+        "expires": "2026-11-23T12:00:00+00:00",
+        "severity": "Moderate",
+        "urgency": "Immediate"
+      },
+      "changed": [
+        "severity"
+      ],
+      "preserved": [
+        "certainty",
+        "effective",
+        "event",
+        "expires",
+        "urgency"
+      ],
+      "deferred": [],
+      "reason": "Authored exact-field control; not a model result or semantic accuracy",
+      "verification": "SUPPORTED",
+      "verification_reason": "Authored software control only; no semantic accuracy claim"
+    },
+    {
+      "job_id": "e2d58ce77efbcddf8453289adf72bc416e3102aa14950d8cffd8a57b739bceb3",
+      "entity_key": "a53470786a86e0a359466a35aa0712685772bcfcf5916357020d451a0b136e68",
+      "family": "WZDX",
+      "native_id": "AUTHORED-ROAD-1",
+      "lifecycle": "SNAPSHOT",
+      "headline": "AUTHORED ROAD · eastbound",
+      "source_url": "https://iowa-atms.cloud-q-free.com/api/rest/dataprism/wzdx/wzdxfeed",
+      "source_time": "2026-11-22T13:00:00Z",
+      "collected_at": "2026-11-22T13:01:00Z",
+      "analyzed_at": "2026-11-23T00:29:49.697402Z",
+      "archived": false,
+      "material": "AUTHORED",
+      "status": "APPLIED",
+      "scope": {
+        "direction": "eastbound",
+        "road_names": "[\"AUTHORED ROAD\"]",
+        "geometry": "{\"coordinates\":[[-93.0,42.0],[-93.1,42.1]],\"type\":\"LineString\"}"
+      },
+      "source_fields": {
+        "vehicle_impact": "all-lanes-open",
+        "event_status": "active",
+        "start_date": "2026-11-22T12:00:00+00:00",
+        "end_date": "2026-11-23T12:00:00+00:00"
+      },
+      "prior": {},
+      "recorded": {
+        "end_date": "2026-11-23T12:00:00+00:00",
+        "event_status": "active",
+        "start_date": "2026-11-22T12:00:00+00:00",
+        "vehicle_impact": "all-lanes-open"
+      },
+      "changed": [
+        "end_date",
+        "event_status",
+        "start_date",
+        "vehicle_impact"
+      ],
+      "preserved": [],
+      "deferred": [],
+      "reason": "Authored exact-field control; not a model result or semantic accuracy",
+      "verification": "SUPPORTED",
+      "verification_reason": "Authored software control only; no semantic accuracy claim"
+    },
+    {
+      "job_id": "34cb09b7399d252253a2695b343cade96d1ae8a9bcfa35127072ae1c367c58e8",
+      "entity_key": "3d240853ae5e04510cd5679484bddb996ae8cbd944b678cd37e8e6b6a90a6c78",
+      "family": "GTFS",
+      "native_id": "AUTHORED-SERVICE-1",
+      "lifecycle": "SNAPSHOT",
+      "headline": "AUTHORED transit example 1",
+      "source_url": "https://cdn.mbta.com/realtime/Alerts.pb",
+      "source_time": "2026-11-22T13:00:00Z",
+      "collected_at": "2026-11-22T13:01:00Z",
+      "analyzed_at": "2026-11-23T00:29:49.685598Z",
+      "archived": false,
+      "material": "AUTHORED",
+      "status": "APPLIED",
+      "scope": {
+        "informed_entity": "[{\"route_id\":\"AUTHORED-ROUTE\",\"stop_id\":\"AUTHORED-STOP\"}]"
+      },
+      "source_fields": {
+        "cause": "CONSTRUCTION",
+        "effect": "DETOUR",
+        "active_period": "[{\"end\":\"1795435200\",\"start\":\"1795348800\"}]"
+      },
+      "prior": {},
+      "recorded": {
+        "active_period": "[{\"end\":\"1795435200\",\"start\":\"1795348800\"}]",
+        "cause": "CONSTRUCTION",
+        "effect": "DETOUR"
+      },
+      "changed": [
+        "active_period",
+        "cause",
+        "effect"
+      ],
+      "preserved": [],
+      "deferred": [],
+      "reason": "Authored exact-field control; not a model result or semantic accuracy",
+      "verification": "SUPPORTED",
+      "verification_reason": "Authored software control only; no semantic accuracy claim"
+    },
+    {
+      "job_id": "7033e0b75d4b7af9bfcec5bbd38aa8de677af6944aa45c089dfa3d6f000a4c37",
+      "entity_key": "e22c103547a143939a20bf00f19b65b2a98f545608ad563188170616042eadeb",
+      "family": "IPAWS",
+      "native_id": "AUTHORED-IPAWS-1",
+      "lifecycle": "ALERT",
+      "headline": "AUTHORED IPAWS example 1",
+      "source_url": "https://www.fema.gov/api/open/v1/IpawsArchivedAlerts",
+      "source_time": "2026-11-22T13:00:00Z",
+      "collected_at": "2026-11-22T13:01:00Z",
+      "analyzed_at": "2026-11-23T00:29:49.673590Z",
+      "archived": true,
+      "material": "AUTHORED",
+      "status": "APPLIED",
+      "scope": {
+        "areas": "[\"<ns0:area xmlns:ns0=\\\"urn:oasis:names:tc:emergency:cap:1.2\\\"><ns0:areaDesc>AUTHORED ZONE A</ns0:areaDesc></ns0:area>\"]"
+      },
+      "source_fields": {
+        "event": "Authored warning",
+        "severity": "Severe",
+        "urgency": "Immediate",
+        "certainty": "Observed",
+        "effective": "2026-11-22T12:00:00+00:00",
+        "expires": "2026-11-23T12:00:00+00:00"
+      },
+      "prior": {},
+      "recorded": {
+        "certainty": "Observed",
+        "effective": "2026-11-22T12:00:00+00:00",
+        "event": "Authored warning",
+        "expires": "2026-11-23T12:00:00+00:00",
+        "severity": "Severe",
+        "urgency": "Immediate"
+      },
+      "changed": [
+        "certainty",
+        "effective",
+        "event",
+        "expires",
+        "severity",
+        "urgency"
+      ],
+      "preserved": [],
+      "deferred": [],
+      "reason": "Authored exact-field control; not a model result or semantic accuracy",
+      "verification": "SUPPORTED",
+      "verification_reason": "Authored software control only; no semantic accuracy claim"
+    },
+    {
+      "job_id": "7604ff4aec716d36f3f502608a26e36b79c2b650f2c8452cbd4c1f33cc3b5b29",
+      "entity_key": "3e71d4e6aba47adacb09088f7e441b53ca01ed0b6a8096d2b5395f93ba06591a",
+      "family": "NWS",
+      "native_id": "AUTHORED-NWS-1",
+      "lifecycle": "ALERT",
+      "headline": "AUTHORED NWS example 1",
+      "source_url": "https://api.weather.gov/alerts/active",
+      "source_time": "2026-11-22T13:00:00Z",
+      "collected_at": "2026-11-22T13:01:00Z",
+      "analyzed_at": "2026-11-23T00:29:49.660781Z",
+      "archived": false,
+      "material": "AUTHORED",
+      "status": "APPLIED",
+      "scope": {
+        "areas": "[\"<ns0:area xmlns:ns0=\\\"urn:oasis:names:tc:emergency:cap:1.2\\\"><ns0:areaDesc>AUTHORED ZONE A</ns0:areaDesc></ns0:area>\"]"
+      },
+      "source_fields": {
+        "event": "Authored warning",
+        "severity": "Severe",
+        "urgency": "Immediate",
+        "certainty": "Observed",
+        "effective": "2026-11-22T12:00:00+00:00",
+        "expires": "2026-11-23T12:00:00+00:00"
+      },
+      "prior": {},
+      "recorded": {
+        "certainty": "Observed",
+        "effective": "2026-11-22T12:00:00+00:00",
+        "event": "Authored warning",
+        "expires": "2026-11-23T12:00:00+00:00",
+        "severity": "Severe",
+        "urgency": "Immediate"
+      },
+      "changed": [
+        "certainty",
+        "effective",
+        "event",
+        "expires",
+        "severity",
+        "urgency"
+      ],
+      "preserved": [],
+      "deferred": [],
+      "reason": "Authored exact-field control; not a model result or semantic accuracy",
+      "verification": "SUPPORTED",
+      "verification_reason": "Authored software control only; no semantic accuracy claim"
+    }
+  ],
+  "total_records": 8,
+  "qualification": "NOT_QUALIFIED",
+  "study_status": "NOT_RUN"
+}

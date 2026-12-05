@@ -1,0 +1,3 @@
+src/saferev/operations/postgres.py:141: error: Incompatible types in assignment (expression has type "Literal[''] | bool | None", variable has type "Literal[False] | str | None")  [assignment]
+src/saferev/operations/postgres.py:149: error: Incompatible types in assignment (expression has type "Literal[''] | bool | None", variable has type "Literal[False] | str | None")  [assignment]
+Found 2 errors in 1 file (checked 130 source files)

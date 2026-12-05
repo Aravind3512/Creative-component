@@ -1,0 +1,12 @@
+E501 Line too long (101 > 100)
+  --> src/saferev/scoped_packet.py:66:101
+   |
+64 |             raise ValueError("Duplicate supplied source document")
+65 |         native = [
+66 |             (doc.source.family, doc.source.provider_id, doc.source.message_id, doc.source.version_id)
+   |                                                                                                     ^
+67 |             for doc in self.documents
+68 |         ]
+   |
+
+Found 1 error.

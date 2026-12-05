@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "actual_transaction": "COMMITTED_AND_POST_AUDIT_PASSED",
+  "original_proof_files": 39,
+  "complete_index_records": 21699,
+  "commit_and_audit_lossless_snapshots_exact": true,
+  "capture_store_all_24_file_hashes_unchanged": true,
+  "intake_preflight_full_suite": "692 passed in 16.80s",
+  "wrappers_ruff": "PASS",
+  "wrappers_strict_mypy": "PASS (2 files)",
+  "limits": "No semantic accuracy, coverage quotas, reference labels or source completeness inferred. Post-auditor reuses typed registry/index models; no independent semantic reviewer."
+}

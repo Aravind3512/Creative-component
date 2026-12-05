@@ -1,0 +1,29 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_____ test_bound_admission_legacy_isolation_two_stages_and_no_application ______
+
+scenario = (<saferev.research_store.ResearchStore object at 0x10ac7f8c0>, PreparedDomainPacket(version='wzdx-prepared-development...e55ba387b685dfe475f547739673d2016511f8d21a22f1db265aaa8e528967a', allow_apply=False, issued_by='LOCAL_USER_WORKFLOW')))
+
+    def test_bound_admission_legacy_isolation_two_stages_and_no_application(scenario):
+        store, prepared, gateway, permit = scenario
+        job = enqueue_domain(store, prepared, permit)
+        assert enqueue_domain(store, prepared, permit) == job
+        assert len(store.jobs()) == 1 and store.artifact(job, "workflow-admission")
+        with pytest.raises(PermissionError, match="externally bound"):
+            store.enqueue(prepared.draft.packet, permit.research_permit)
+        assert run_worker(store, gateway, max_seconds=10) == []
+        assert gateway.calls == []
+        result = run_domain_job(store, job, gateway, max_seconds=10)
+>       assert result.status == "DEFERRED" and result.outcome["intended_decision"] == "APPLY", result.outcome
+E       AssertionError: {'applied': False, 'reason': "InferenceFailure: Native domain mapping failed: 1 validation error for ClaimAssessment
+E         ...nput_type=dict]
+E             For further information visit https://errors.pydantic.dev/2.13/v/value_error", 'simulation': True}
+E       assert ('FAILED' == 'DEFERRED'
+E         
+E         - DEFERRED
+E         + FAILED)
+
+tests/test_domain_workflow.py:107: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_domain_workflow.py::test_bound_admission_legacy_isolation_two_stages_and_no_application
+1 failed in 1.76s

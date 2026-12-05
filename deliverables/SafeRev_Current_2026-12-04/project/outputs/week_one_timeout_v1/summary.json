@@ -1,0 +1,22 @@
+{
+  "status": "FAILED_STOPPED",
+  "completed_cases": 0,
+  "scheduled_cases": 2,
+  "case_1": "FAILED_OUTPUT_LIMIT",
+  "case_2": "NOT_DISPATCHED_PROTOCOL_STOP",
+  "qualification_attempts_consumed": 7,
+  "qualification_cap": 10,
+  "study_attempts": 0,
+  "study_cap": 94,
+  "total_cap": 104,
+  "new_calls_consumed": 1,
+  "utc_case_seconds": 90.385921,
+  "monotonic_case_seconds": 90.394405250001,
+  "raw_response_bytes": 1640,
+  "raw_response_sha256": "1fa43fdf9d5d80354d0cb1fd51073be60eb1b57c216c740421bf512e7e8e37cf",
+  "observed_input_tokens": 1924,
+  "observed_generated_tokens": 256,
+  "backend_completion": "done:true envelope, owned log idle",
+  "study_expansion_allowed": false,
+  "semantic_accuracy": "not established"
+}

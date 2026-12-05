@@ -1,0 +1,39 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+____________ test_late_old_arrival_cannot_reset_source_clock_guard _____________
+
+store = <saferev.operations.store.OperationalStore object at 0x10c27c2f0>
+
+    def test_late_old_arrival_cannot_reset_source_clock_guard(store):
+        # After version2 establishes 14:00, an old 13:20 arrival must not make a
+        # subsequent 13:40 arrival eligible to replace the already newer state.
+        for version in (1, 2):
+            store.ingest(authored_observation("WZDX", version))
+            process_item(store, store.claim(datetime.now(UTC)), AuthoredControl(), allow_apply=True)
+        latest = authored_observation("WZDX", 2)
+        older = latest.model_copy(
+            update={
+                "source_time": latest.source_time - timedelta(minutes=40),
+                "collected_at": latest.collected_at + timedelta(hours=1),
+                "fields": {**latest.fields, "event_status": "planned"},
+            }
+        )
+        store.ingest(older)
+        process_item(store, store.claim(datetime.now(UTC)), AuthoredControl(), allow_apply=True)
+        middle = latest.model_copy(
+            update={
+                "source_time": latest.source_time - timedelta(minutes=20),
+                "collected_at": latest.collected_at + timedelta(hours=1, minutes=5),
+                "fields": {**latest.fields, "event_status": "closed"},
+            }
+        )
+        store.ingest(middle)
+        item = store.claim(datetime.now(UTC))
+>       assert "Out-of-order source clock" in item.blockers
+E       AssertionError: assert 'Out-of-order source clock' in []
+E        +  where [] = WorkItem(job_id='cb879d6988aca891d5066cbffaed761851e930aa1645cb370cbf6d478fce1447', entity_key='a53470786a86e0a359466a...762f091d5db5688b32fb30bd9c9c02e18d7ee855049c7752d7ba8872be', blockers=[], lease='a6516bae-fa0b-4ee3-a778-36cd36cb0e11').blockers
+
+tests/test_operations.py:307: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_operations.py::test_late_old_arrival_cannot_reset_source_clock_guard
+1 failed, 25 deselected in 0.32s

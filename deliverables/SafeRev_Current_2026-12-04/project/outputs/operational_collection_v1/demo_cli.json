@@ -1,0 +1,18 @@
+{
+  "status": "AUTHORED_SOFTWARE_CONTROL",
+  "bundles": [
+    "nws-1/manifest.json",
+    "ipaws-1/manifest.json",
+    "gtfs-1/manifest.json",
+    "wzdx-1/manifest.json",
+    "nws-2/manifest.json",
+    "ipaws-2/manifest.json",
+    "gtfs-2/manifest.json",
+    "wzdx-2/manifest.json"
+  ],
+  "versions": 8,
+  "actual_collection_requests": 0,
+  "actual_model_calls": 0,
+  "deployment": "NOT_ACTIVATED",
+  "public_projection": "public.json"
+}

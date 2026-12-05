@@ -1,0 +1,20 @@
+{
+  "status": "R1_BASELINE_VERIFIED",
+  "candidate_tree": "bc8e7fb087a7d19045b8b739155350c1b94254e0",
+  "source_test_resource_config_files_matched_to_export": 150,
+  "full_pytest": "907 passed in 31.08s",
+  "ruff": "PASS; exact archived-driver E501 exception retained",
+  "mypy": "PASS, 75 source files",
+  "worker_cli_help": "PASS",
+  "ui_coverage": "included in exported full suite; prior focused 10 UI pass is historical",
+  "graph_generation": "2026-10-17T05:02:41Z",
+  "module_ownership_count": 75,
+  "test_support_count": 64,
+  "layout": "UI grouped; core paths retained with explicit ownership/pin constraints",
+  "model_semantics": "UNVERIFIED; no new inference",
+  "benchmark_release": "INCOMPLETE; gates unchanged",
+  "campaigns": "DRAFT_UNQUALIFIED_UNAPPROVED; no execution",
+  "install_scope": "isolated staged-source export using existing venv; not a wheel/new-environment installation",
+  "review": "self-review and checks, not independent semantic review",
+  "initial_equivalence_check_failure": "Initial filesystem traversal included ignored local saferev.egg-info/PKG-INFO absent from Git export; corrected to exact staged source/test/resource/config inventory; installed metadata untouched"
+}

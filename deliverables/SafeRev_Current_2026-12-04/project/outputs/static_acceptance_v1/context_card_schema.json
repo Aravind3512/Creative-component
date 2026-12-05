@@ -1,0 +1,89 @@
+{
+  "$defs": {
+    "FilePin": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Path",
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "title": "FilePin",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": "static-acceptance-v1",
+      "title": "Version",
+      "type": "string"
+    },
+    "acquisition_card": {
+      "$ref": "#/$defs/FilePin"
+    },
+    "acquisition_result": {
+      "$ref": "#/$defs/FilePin"
+    },
+    "static_zip": {
+      "$ref": "#/$defs/FilePin"
+    },
+    "dataset_id": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Dataset Id",
+      "type": "string"
+    },
+    "feed_version": {
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Feed Version",
+      "type": "string"
+    },
+    "realtime_endpoint": {
+      "const": "https://cdn.mbta.com/realtime/Alerts.pb",
+      "title": "Realtime Endpoint",
+      "type": "string"
+    },
+    "valid_from": {
+      "format": "date-time",
+      "title": "Valid From",
+      "type": "string"
+    },
+    "valid_until": {
+      "format": "date-time",
+      "title": "Valid Until",
+      "type": "string"
+    },
+    "rule": {
+      "const": "EXPLICIT_REALTIME_VERSION_MATCH_ONLY",
+      "title": "Rule",
+      "type": "string"
+    }
+  },
+  "required": [
+    "version",
+    "acquisition_card",
+    "acquisition_result",
+    "static_zip",
+    "dataset_id",
+    "feed_version",
+    "realtime_endpoint",
+    "valid_from",
+    "valid_until",
+    "rule"
+  ],
+  "title": "StaticAcceptanceCard",
+  "type": "object"
+}

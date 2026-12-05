@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "gate": "Step 1.6 / SOURCE-01 and SOURCE-02 policy definition only",
+  "reviewer_role": "independent agent review",
+  "review_date_local": "2026-10-12",
+  "policy_path": "outputs/source_policies_v1/README.md",
+  "policy_sha256": "c111cdeafa876fe132dcf2478c7231f867d135947e438a117ae49cc89ad97c10",
+  "scope": "Specification-backed document definitions and sampled saved field/hash bindings. No implementation or execution acceptance.",
+  "findings": [],
+  "resolved_findings": [
+    {
+      "id": "R1",
+      "issue": "Initial WZDx definitions used current main without explicitly branching saved v4.0 semantics.",
+      "resolution": "Final README lines 189-197 explicitly distinguishes saved 4.0 accuracy/relationship/update definitions from current 4.2 verified booleans/related_road_events/confirmation semantics; ordering paragraph also preserves the distinction.",
+      "evidence_urls": [
+        "https://raw.githubusercontent.com/usdot-jpo-ode/wzdx/v4.0/spec-content/objects/WorkZoneRoadEvent.md",
+        "https://raw.githubusercontent.com/usdot-jpo-ode/wzdx/v4.0/spec-content/objects/RoadEventCoreDetails.md",
+        "https://raw.githubusercontent.com/usdot-jpo-ode/wzdx/main/spec-content/objects/WorkZoneRoadEvent.md",
+        "https://raw.githubusercontent.com/usdot-jpo-ode/wzdx/main/spec-content/objects/RoadEventCoreDetails.md"
+      ]
+    },
+    {
+      "id": "R2",
+      "issue": "Initial GTFS new-period definition omitted coexistence precedence and impact-within-communication constraint.",
+      "resolution": "Final README line 176 adds active_period deprecation and ignoring it when either new field is supplied, plus each impact interval fitting within one communication interval without widening.",
+      "evidence_urls": [
+        "https://gtfs.org/documentation/realtime/reference/",
+        "https://gtfs.org/documentation/realtime/examples/migration-active-period/"
+      ]
+    },
+    {
+      "id": "R3",
+      "issue": "Linked GTFS protobuf documentation does not contain the newer period fields documented in reference/migration guide.",
+      "resolution": "Final README line 176 explicitly records discrepancy and names reference/migration guide as new-period authority; preserves binding limitations rather than inferring publisher absence.",
+      "evidence_urls": [
+        "https://gtfs.org/documentation/realtime/proto/",
+        "https://gtfs.org/documentation/realtime/reference/"
+      ]
+    }
+  ],
+  "actual_checks": [
+    "Read AGENTS.md, canonical STATE, Step 1.6 and SOURCE-01/02 requirements, current worklog ending/work prompt, policy README and both example JSON files; read continuity skill. No repository writes.",
+    "Primary CAP 1.2 data dictionary checked originator/identifier/reference tuple, Update/Cancel lifecycle meaning, repeated info overlap, default effective, unknown expiry policy, explicit AllClear and numeric offsets. IPAWS CS01 Tables 1-2 checked required profile code/references/expiry, public Actual tests and effective/onset dissemination behavior; summarized policy matched.",
+    "Primary NWS service change log matched flood-warning reference exception; API page matched active filters and seven-day window. FEMA ArcGIS service matched 24-hour delayed archive description. No live alert collection or predecessor recovery performed.",
+    "Primary GTFS reference/proto checked feed identity/timestamps, FULL_DATASET replacement and unsupported DIFFERENTIAL, is_deleted exclusion for full feeds, selector conjunction/alternatives, omitted TimeRange endpoint semantics and empty-range invalidity. New-period reference/migration precedence and containment verified. Current reference does not label communication_period/impact_period experimental; linked proto omits them.",
+    "Primary WZDx main RoadEventFeature, RoadEventCoreDetails, WorkZoneRoadEvent, FeedDataSource and Creating_a_WZDx_Feed checked identity, geometry/direction/lane scope, timestamps, relationships, current version 4.2, business rules and nonmandatory completed-event retention. v4.0 WorkZoneRoadEvent/CoreDetails/TimeVerification independently compared with current definitions.",
+    "All two cap_examples raw SHA256 values recomputed and every listed XML field matched; NWS has one info block, sampled IPAWS Cancel has zero.",
+    "All six snapshot_examples raw SHA256/header/count bindings and every selected complete entity/feature matched freshly decoded original bytes using installed protobuf MessageToDict or JSON. Three GTFS plus three WZDx files checked; together with CAP, eight unique raw files checked.",
+    "Additional README statements checked: 13 GTFS plus 13 WZDx raw file inventory; 262 GTFS periods and first two gap windows; open-ended period field presence; three listed GTFS disappearances and selected end-time difference; named WZDx disappearance; no related_road_events entries across all 13 saved WZDx files.",
+    "Reread amended policy and bound final SHA256 after amendments. One reviewer script initially used wrong WZDx example metadata key and another filter used wrong family casing; corrected read-only checks passed. No artifact errors were inferred from these script mistakes."
+  ],
+  "limits": [
+    "PASS applies only to definition coverage for Step 1.6, not implemented linking, source authentication, complete ancestry, semantic correctness, accuracy, silver-label quality or real execution authorization.",
+    "Saved content matches establish local bytes/field presence only. Missing intervening captures, publisher stream continuity and incident/revision identity remain unverified. Counterexamples are authored cases, not real benchmark coverage.",
+    "Official web pages are mutable inspected documentation, not archived source-byte snapshots. Not every external link was exhaustively checked; raw FeedInfo/main RelatedRoadEvent and v4.0 Creating_a_WZDx_Feed retrievals failed through browser tool. Relevant claims rely on available primary definitions/business guidance and explicit version caveats.",
+    "No full pytest/Ruff/Mypy/UI smoke rerun: repository application code unchanged and review scope is documentation. No code migration, collection, model invocation, background monitoring, claim mutation, git push/commit, deployment or GitLab action."
+  ],
+  "next_immediate_step": "Coordinator may checkpoint this reviewed definition gate with preservation evidence; Step 1.7 must be a separate authorized run."
+}

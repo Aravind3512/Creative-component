@@ -1,0 +1,25 @@
+{
+  "requests": [
+    {
+      "endpoint": "version",
+      "status": 200,
+      "bytes": 20,
+      "seconds": 0.004023791989311576
+    },
+    {
+      "endpoint": "tags",
+      "status": 200,
+      "bytes": 432,
+      "seconds": 0.0060838329955004156
+    },
+    {
+      "endpoint": "ps",
+      "status": 200,
+      "bytes": 13,
+      "seconds": 0.0011104590084869415
+    }
+  ],
+  "generation_calls": 0,
+  "account_credentials_read": false,
+  "downloads": 0
+}

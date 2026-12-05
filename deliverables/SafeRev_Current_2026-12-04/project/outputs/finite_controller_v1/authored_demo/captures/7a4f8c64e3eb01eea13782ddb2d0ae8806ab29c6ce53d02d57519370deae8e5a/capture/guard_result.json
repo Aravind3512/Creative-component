@@ -1,0 +1,39 @@
+{
+  "status": "BOUNDED_CAPTURE_CYCLE_RETURNED",
+  "outcomes": [
+    {
+      "attempt": "e9c04f5641304817a73b0ba341d1a9a0",
+      "stream": "NWS",
+      "status": "CAPTURED",
+      "received_bytes": 208,
+      "http_status": 200
+    },
+    {
+      "attempt": "976f2b7da9164258806c74f6d49db34e",
+      "stream": "IPAWS",
+      "status": "CAPTURED",
+      "received_bytes": 649,
+      "http_status": 200
+    },
+    {
+      "attempt": "efa82f8cf2704367b8fac45e660d5364",
+      "stream": "GTFS",
+      "status": "CAPTURED",
+      "received_bytes": 124,
+      "http_status": 200
+    },
+    {
+      "attempt": "ed7803a940f84b009130d4280eb7c4b9",
+      "stream": "WZDX",
+      "status": "CAPTURED",
+      "received_bytes": 434,
+      "http_status": 200
+    }
+  ],
+  "dispatch_attempts": 4,
+  "transport_bytes_retained": 1415,
+  "model_calls": 0,
+  "claim_changes": 0,
+  "decoding": "SOURCE_NOT_PARSED",
+  "transport_decoding": "BOUNDED_V2"
+}

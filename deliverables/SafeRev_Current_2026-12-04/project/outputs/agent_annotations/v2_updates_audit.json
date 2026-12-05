@@ -1,0 +1,45 @@
+{
+  "label_status": "agent-silver-v2 targeted pilot; not semantic gold or measured accuracy",
+  "candidate_indices": [
+    1,
+    2,
+    5,
+    9,
+    10,
+    11,
+    12,
+    14
+  ],
+  "missing_direct_predecessor_indices": [
+    2,
+    12
+  ],
+  "runs": [
+    {
+      "annotator": "gpt-6-astra-medium-A",
+      "decision_counts": {
+        "APPLY": 6,
+        "DEFER": 2
+      }
+    },
+    {
+      "annotator": "gpt-6-astra-medium-B",
+      "decision_counts": {
+        "APPLY": 6,
+        "DEFER": 2
+      }
+    }
+  ],
+  "decision_comparison": {
+    "same": 8,
+    "total": 8,
+    "disagreements": []
+  },
+  "input_sha256": {
+    "outputs/CAP_cancellation_audit.json": "1064e2191c1ff610bf5128aa6ebcbe2527defa491f53636cf8b0ee0b72ba4d5f",
+    "outputs/agent_annotations/v2_update_targets.json": "7e9fc2904beeec3fa792dd9556653b0bc5d8ce8b8a11773ec4f51b1461022fde",
+    "outputs/agent_annotations/RUBRIC_v2.md": "1dc03d5b1f8520fe129773f0bb543ed55b724ceaf8dffa2efb9f24113d80861c",
+    "outputs/agent_annotations/v2_updates_a.json": "31bfb74c6541a242861852cef9c3efe5d342e0a0707eb75c56618bd2c5fa81ed",
+    "outputs/agent_annotations/v2_updates_b.json": "a83896e6d09e34cf6b7a20b9d7d09726b60091498630914fe9e58f1a11603832"
+  }
+}

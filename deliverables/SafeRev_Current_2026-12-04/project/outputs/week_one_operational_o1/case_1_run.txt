@@ -1,0 +1,1 @@
+{"case": 1, "operational_pass": true, "host_binding": "REJECTED_NONEXECUTABLE", "failure": null, "cumulative_reservations": 10}

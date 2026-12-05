@@ -1,0 +1,111 @@
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2"><identifier>urn:oid:2.49.0.1.840.0.cb6271f311e10a67de31ce53e87c8b58bfa9f11b.001.1.IPAWS</identifier><sender>w-nws.webmaster@noaa.gov</sender><sent>2026-09-22T18:04:00-07:00</sent><status>Actual</status><msgType>Alert</msgType><source>211803 v2.3.0</source><scope>Public</scope><code>IPAWSv1.0</code><info><language>en-US</language><category>Met</category><event>Flash Flood Warning</event><responseType>Avoid</responseType><urgency>Immediate</urgency><severity>Severe</severity><certainty>Likely</certainty><eventCode><valueName>SAME</valueName><value>FFW</value></eventCode><eventCode><valueName>NationalWeatherService</valueName><value>FFW</value></eventCode><effective>2026-09-22T18:04:00-07:00</effective><onset>2026-09-22T18:04:00-07:00</onset><expires>2026-09-22T21:00:00-07:00</expires><senderName>NWS Flagstaff AZ</senderName><headline>Flash Flood Warning issued September 22 at 6:04PM MST until September 22 at 9:00PM MST by NWS Flagstaff AZ</headline><description>FFWFGZ
+
+The National Weather Service in Flagstaff has issued a
+
+* Flash Flood Warning for...
+Navajo County in north central Arizona...
+
+* Until 900 PM MST /1000 PM MDT/.
+
+* At 604 PM MST /704 PM MDT/, Doppler radar indicated thunderstorms
+producing heavy rain across the warned area, southeast of Indian
+Wells. Between 0.75 and 1.5 inches of rain have fallen. Additional
+rainfall amounts of 0.75 to 1.5 inches are possible in the warned
+area. Flash flooding is ongoing or expected to begin shortly.
+
+HAZARD...Life threatening flash flooding. Thunderstorms producing
+flash flooding.
+
+SOURCE...Radar indicated.
+
+IMPACT...Life threatening flash flooding of creeks and streams,
+normally dry washes, urban areas, highways, streets and
+underpasses.
+
+* Some locations that will experience flash flooding include...
+Twin Buttes.
+
+This includes the following creeks, washes and rivers...
+Pueblo Colorado Wash, Steamboat Wash, Bidahochi Wash and Leroux
+Wash.
+</description><instruction>Flooding of washes and creeks will occur, some dirt roads will become
+muddy and impassable. Paved roads and underpasses could become
+flooded as well.
+
+Be aware of your surroundings and do not drive on flooded roads.
+
+Low water crossings will become dangerous in heavy rain. Do not
+attempt to cross flooded roads. Find an alternate route.</instruction><web>http://www.weather.gov</web><parameter><valueName>AWIPSidentifier</valueName><value>FFWFGZ</value></parameter><parameter><valueName>WMOidentifier</valueName><value>WGUS55 KFGZ 230104</value></parameter><parameter><valueName>flashFloodDetection</valueName><value>RADAR INDICATED</value></parameter><parameter><valueName>flashFloodDamageThreat</valueName><value>CONSIDERABLE</value></parameter><parameter><valueName>BLOCKCHANNEL</valueName><value>EAS</value></parameter><parameter><valueName>BLOCKCHANNEL</valueName><value>NWEM</value></parameter><parameter><valueName>EAS-ORG</valueName><value>WXR</value></parameter><parameter><valueName>VTEC</valueName><value>/O.NEW.KFGZ.FF.W.0179.260923T0104Z-260923T0400Z/</value></parameter><parameter><valueName>eventEndingTime</valueName><value>2026-09-22T21:00:00-07:00</value></parameter><parameter><valueName>WEAHandling</valueName><value>Imminent Threat</value></parameter><parameter><valueName>CMAMtext</valueName><value>NWS: FLASH FLOOD WARNING this area til 9:00 PM MST. Avoid flooded areas.</value></parameter><parameter><valueName>CMAMlongtext</valueName><value>National Weather Service: A FLASH FLOOD WARNING is in effect for this area until 9:00 PM MST. This is a dangerous and life-threatening situation. Do not attempt to travel unless you are fleeing an area subject to flooding or under an evacuation order.</value></parameter><area><areaDesc>Navajo, AZ</areaDesc><polygon>35.35,-110.05 35.43,-109.97 35.45,-109.87 35.43,-109.84 35.38,-109.84 35.27,-109.94 35.21,-110.04 35.17,-110.1 35.17,-110.16 35.2,-110.2 35.26,-110.18 35.29,-110.14 35.31,-110.1 35.31,-110.09 35.35,-110.05</polygon><geocode><valueName>SAME</valueName><value>004017</value></geocode><geocode><valueName>UGC</valueName><value>AZC017</value></geocode></area></info><info><language>es-US</language><category>Met</category><event>Flash Flood Warning</event><responseType>Avoid</responseType><urgency>Immediate</urgency><severity>Severe</severity><certainty>Likely</certainty><eventCode><valueName>SAME</valueName><value>FFW</value></eventCode><eventCode><valueName>NationalWeatherService</valueName><value>FFW</value></eventCode><effective>2026-09-22T18:04:00-07:00</effective><onset>2026-09-22T18:04:00-07:00</onset><expires>2026-09-22T21:00:00-07:00</expires><senderName>NWS Flagstaff AZ</senderName><headline>Flash Flood Warning issued September 22 at 6:04PM MST until September 22 at 9:00PM MST by NWS Flagstaff AZ</headline><description>FFWFGZ
+
+The National Weather Service in Flagstaff has issued a
+
+* Flash Flood Warning for...
+Navajo County in north central Arizona...
+
+* Until 900 PM MST /1000 PM MDT/.
+
+* At 604 PM MST /704 PM MDT/, Doppler radar indicated thunderstorms
+producing heavy rain across the warned area, southeast of Indian
+Wells. Between 0.75 and 1.5 inches of rain have fallen. Additional
+rainfall amounts of 0.75 to 1.5 inches are possible in the warned
+area. Flash flooding is ongoing or expected to begin shortly.
+
+HAZARD...Life threatening flash flooding. Thunderstorms producing
+flash flooding.
+
+SOURCE...Radar indicated.
+
+IMPACT...Life threatening flash flooding of creeks and streams,
+normally dry washes, urban areas, highways, streets and
+underpasses.
+
+* Some locations that will experience flash flooding include...
+Twin Buttes.
+
+This includes the following creeks, washes and rivers...
+Pueblo Colorado Wash, Steamboat Wash, Bidahochi Wash and Leroux
+Wash.
+</description><instruction>Flooding of washes and creeks will occur, some dirt roads will become
+muddy and impassable. Paved roads and underpasses could become
+flooded as well.
+
+Be aware of your surroundings and do not drive on flooded roads.
+
+Low water crossings will become dangerous in heavy rain. Do not
+attempt to cross flooded roads. Find an alternate route.</instruction><web>http://www.weather.gov</web><parameter><valueName>AWIPSidentifier</valueName><value>FFWFGZ</value></parameter><parameter><valueName>WMOidentifier</valueName><value>WGUS55 KFGZ 230104</value></parameter><parameter><valueName>flashFloodDetection</valueName><value>RADAR INDICATED</value></parameter><parameter><valueName>flashFloodDamageThreat</valueName><value>CONSIDERABLE</value></parameter><parameter><valueName>BLOCKCHANNEL</valueName><value>EAS</value></parameter><parameter><valueName>BLOCKCHANNEL</valueName><value>NWEM</value></parameter><parameter><valueName>EAS-ORG</valueName><value>WXR</value></parameter><parameter><valueName>VTEC</valueName><value>/O.NEW.KFGZ.FF.W.0179.260923T0104Z-260923T0400Z/</value></parameter><parameter><valueName>eventEndingTime</valueName><value>2026-09-22T21:00:00-07:00</value></parameter><parameter><valueName>WEAHandling</valueName><value>Imminent Threat</value></parameter><parameter><valueName>CMAMtext</valueName><value>SNM: AVISO DE INUNDACIONES REPENTINAS hasta 9:00 PM MST. Evite areas inundadas.</value></parameter><parameter><valueName>CMAMlongtext</valueName><value>Servicio Nacional de Meteorologia: AVISO DE INUNDACIONES REPENTINAS en efecto para esta area hasta las 9:00 PM MST. Esta es una situacion peligrosa y amenaza la vida. No intente viajar a menos que sea para abandonar un area propensa a inundaciones o bajo una orden de desalojo.</value></parameter><area><areaDesc>Navajo, AZ</areaDesc><polygon>35.35,-110.05 35.43,-109.97 35.45,-109.87 35.43,-109.84 35.38,-109.84 35.27,-109.94 35.21,-110.04 35.17,-110.1 35.17,-110.16 35.2,-110.2 35.26,-110.18 35.29,-110.14 35.31,-110.1 35.31,-110.09 35.35,-110.05</polygon><geocode><valueName>SAME</valueName><value>004017</value></geocode><geocode><valueName>UGC</valueName><value>AZC017</value></geocode></area></info><Signature xmlns="http://www.w3.org/2000/09/xmldsig#" xmlns:ns5="http://gov.fema.ipaws.services/IPAWS_CAPService/" xmlns:ns2="urn:oasis:names:tc:emergency:cap:1.2" xmlns:ns4="http://gov.fema.ipaws.services/capresponse" xmlns:ns3="http://gov.fema.ipaws.services/caprequest"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><DigestValue>opUC/E4wT35I5wwYVINIZykhFI6Zs6WSW1kNcWZYcDA=</DigestValue></Reference></SignedInfo><SignatureValue>jNBDys24er+TpAToUPXF90yudoYRj877ZeyuH+UzkkGrT3ixperUj0SZRB5r5QJhY19baWJshHJk&#13;
+o67lw5X8XiIidE9WK7z92t1QG/iuj7CkNQdTPP3scNyytdmP+M9l4QrVaLS/CBn5VO19Eu0/DNfj&#13;
+nP53N23QEP7q8mFUo5WZsou+/ITtcH8g9OBfwWfH2/As5eN5DzRW+0sshje2q5eEjmIl+2NkZLuN&#13;
+1g87kPNmifdWYg+CCXjXEKHPVpabRLB1m/NSTote6tgLA9LHhKcUqbq0SrLpvkD1e7y541Ob30sO&#13;
+N2qv+7nMwq+tUour2aBiBe2Md2Othbg4mIijmQ==</SignatureValue><KeyInfo><X509Data><X509SubjectName>CN=IPAWSOPEN200032,OU=A01410D0000019A5E4549540014DF2C,OU=Devices IPAWS,OU=National Continuity Programs,O=FEMA IPAWS,C=US</X509SubjectName><X509Certificate>MIIHPzCCBSegAwIBAgIQQAGaXkVJb3yj70Q8FAqMbzANBgkqhkiG9w0BAQsFADBdMQswCQYDVQQG&#13;
+EwJVUzESMBAGA1UEChMJSWRlblRydXN0MSAwHgYDVQQLExdJZGVuVHJ1c3QgR2xvYmFsIENvbW1v&#13;
+bjEYMBYGA1UEAxMPSUdDIERldmljZSBDQSAyMB4XDTI1MTEwNzEyMjMxMFoXDTI4MTEwNjEyMjIx&#13;
+MFowgaUxCzAJBgNVBAYTAlVTMRMwEQYDVQQKEwpGRU1BIElQQVdTMSUwIwYDVQQLExxOYXRpb25h&#13;
+bCBDb250aW51aXR5IFByb2dyYW1zMRYwFAYDVQQLEw1EZXZpY2VzIElQQVdTMSgwJgYDVQQLEx9B&#13;
+MDE0MTBEMDAwMDAxOUE1RTQ1NDk1NDAwMTRERjJDMRgwFgYDVQQDEw9JUEFXU09QRU4yMDAwMzIw&#13;
+ggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQCOdhA5DPitMFp6DUbiQZi/anJ6L9qtPrRz&#13;
+gZksP2aOSve50875b4yi2eMv2caKpF+lxtbmzxdZjRuV55TnCkn7HaaLpi+7nFP4aDB9DDw/Gnop&#13;
+65nNzLvZ7MXpCC3ikJk09iSgwVaw6RGte9X2WyUoPaEmygjv1lsVx+JGohgvPxTtiZhQJyxkxbM5&#13;
+rR2MAC5VjsrZNu3idfvd1B0EEGM1cVU9jpVuyiWK53k+vPuSOH/UWMXezzrBEwjtw1SMVv2/dxKz&#13;
+79gaITMmF6z5QqDFV0cstzmyEZWhyoavCpXW4W+vU+FLO0IgXINzY34IsnFQ/cqGEJ6MtC63uM8f&#13;
+2L7dAgMBAAGjggKwMIICrDAOBgNVHQ8BAf8EBAMCBaAwfQYIKwYBBQUHAQEEcTBvMCkGCCsGAQUF&#13;
+BzABhh1odHRwOi8vaWdjLm9jc3AuaWRlbnRydXN0LmNvbTBCBggrBgEFBQcwAoY2aHR0cDovL3Zh&#13;
+bGlkYXRpb24uaWRlbnRydXN0LmNvbS9jZXJ0cy9pZ2NkZXZpY2VjYTIucDdjMB8GA1UdIwQYMBaA&#13;
+FD+LR65hHetlI5XEOi3tu0jVIykiMIIBQwYDVR0gBIIBOjCCATYwDQYLYIZIAYb5LwBkJQEwggEj&#13;
+BgtghkgBhvkvAGQmATCCARIwSwYIKwYBBQUHAgEWP2h0dHBzOi8vc2VjdXJlLmlkZW50cnVzdC5j&#13;
+b20vY2VydGlmaWNhdGVzL3BvbGljeS9JR0MvaW5kZXguaHRtbDCBwgYIKwYBBQUHAgIwgbUMgbJD&#13;
+ZXJ0aWZpY2F0ZSB1c2UgcmVzdHJpY3RlZCB0byBSZWx5aW5nIFBhcnR5KHMpIGluIGFjY29yZGFu&#13;
+Y2Ugd2l0aCBJR0MtQ1AgKHNlZSBodHRwczovL3NlY3VyZS5pZGVudHJ1c3QuY29tL2NlcnRpZmlj&#13;
+YXRlcy9wb2xpY3kvaWdjL2luZGV4Lmh0bWwpLiBJR0MtQ1BTIGluY29ycG9yYXRlZCBieSByZWZl&#13;
+cmVuY2UuMEUGA1UdHwQ+MDwwOqA4oDaGNGh0dHA6Ly92YWxpZGF0aW9uLmlkZW50cnVzdC5jb20v&#13;
+Y3JsL2lnY2RldmljZWNhMi5jcmwwGgYDVR0RBBMwEYIPSVBBV1NPUEVOMjAwMDMyMB0GA1UdDgQW&#13;
+BBQ8QhNU0KQ6GUEOz5peBrNTppU+fDAxBgNVHSUEKjAoBggrBgEFBQcDAgYIKwYBBQUHAwUGCCsG&#13;
+AQUFBwMGBggrBgEFBQcDBzANBgkqhkiG9w0BAQsFAAOCAgEAXiYe+0catdoGF4nXiIoyywVkVTaG&#13;
+BacaUIjTceAJv35LhC5gwAM+O3OudKQQbMeIzOcjJluFc4vFjmzL/DxLLKk6IVVZQ+MXO8O5UZ6e&#13;
+0hSwQv3mO+9JkCYL7M/GIJwiq6XuEiLS7wESwnHq2tIppZNfpcZcMSlQC+4hoUPJuVNU7QVFtvXe&#13;
+6FaB/zDMTU3pzOuCxn/SNIhBKHVesE8n5soIp5q8U/R/I9vYM52NISzZcYPGUp6Snyd9mVqmxAo+&#13;
+t3pAgsojLOrSBPLQoPoip/KeKCMahrumQuaHi6t3ML6IlCIuOeNnHEaxnUIWGD7kAswOKsqGGjMN&#13;
+JwXw6TeqrddvCg8Nd0SH7mWI/vjOq/ykZs2q6lB3b/5ur7YjGOdT3310R0VhZ8pxuyUTrR6EFlFR&#13;
+PkWhg46BaEiP1GtzmEW7wT0YStf4wvwDR3HkjpzNoBO92+iwhVHPKyl7T4METnDyTAD+aDn/Xtp/&#13;
+pZePlh9uOkCqS7NOm6B4Hjra/iL3BQG2gwcE6XOzbETH6/ibKwMroFDAgqe8AA6xdmcajHBf7/wA&#13;
+maMrAQmgbINPpZWjMo3wf2IccUTVHxLaZj+yQZcWMuX9R2H84eTo/CfqmG1RyxcqO0Nd1BS8i8Ii&#13;
+YnCXXUlXkpl0xFj1R1xiGv8bd4l5AGjorijY2Wnub1m4Y4k=</X509Certificate></X509Data></KeyInfo></Signature></alert>

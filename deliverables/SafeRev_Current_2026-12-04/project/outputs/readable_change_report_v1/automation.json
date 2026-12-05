@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "continue-saferev-goal-first-delivery",
+  "kind": "heartbeat",
+  "name": "Continue SafeRev \u2014 goal-first delivery",
+  "status": "ACTIVE",
+  "rrule": "FREQ=HOURLY;INTERVAL=5",
+  "target_thread_id": "01a1480f-fcef-77b2-997c-6f4c95b54cf1",
+  "created_at": 1792292815079,
+  "updated_at": 1792638272786,
+  "prompt_sha256": "1422b1d7a6d5254b3742eab5977be1bd676381db58a108dea811ed0cfe603852",
+  "prompt_matches_document": true,
+  "notification_preference": "unchanged/absent"
+}

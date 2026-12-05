@@ -1,0 +1,5 @@
+{
+  "status": "PASS",
+  "checks": 17,
+  "scope": "PostgreSQL-WASM representative tables/RLS; actual Supabase Storage gateway NOT_RUN"
+}

@@ -1,0 +1,76 @@
+{
+  "status": "PASS_WITH_EXPLICIT_ENVIRONMENT_LIMITS",
+  "date": "2026-12-04",
+  "timezone": "America/Chicago",
+  "product_status": "IN_PROGRESS_NOT_DEPLOYED_ACTUAL_CAPTURE_INFERENCE_DISABLED",
+  "isolated_project": "/private/tmp/saferev-current-verification-pzn1td9n/project",
+  "pytest_final": {
+    "passed": 1484,
+    "skipped": 41,
+    "subtests_passed": 21,
+    "seconds": 46.85,
+    "exit_code": 0,
+    "scope": "entire maintained tests/ suite from the curated project; PYTHONPATH points only to its src before existing dependencies",
+    "skips": {
+      "optional_postgresql_wasm_dependency_unavailable": 40,
+      "platform_specific": 1
+    }
+  },
+  "pytest_initial": {
+    "passed": 1483,
+    "failed": 1,
+    "skipped": 41,
+    "seconds": 46.09,
+    "reason": "sandbox denied ephemeral localhost socket bind; original failure retained"
+  },
+  "targeted_socket_retry": {
+    "passed": 1,
+    "seconds": 0.07,
+    "temporary_localhost_permission": true
+  },
+  "ruff_current_src_tests_scripts_entrypoints": "PASS",
+  "mypy_source": "PASS_137_FILES",
+  "packaging_helpers_ruff_and_strict_mypy": "PASS",
+  "test_includes_streamlit_apptest": true,
+  "registry": {
+    "raw_sha256": "e1a6178daa33c0c7ee5ec95607983f7b82f509300fc5378cd7a0acddc425eaa4",
+    "raw_bytes": 189450082,
+    "archive_sha256": "4b8a5dab72acc24746da19f582a321f2f06296db324f4508454767fb8fd07994",
+    "archive_bytes": 32647777,
+    "exact_compressed_and_decompressed_integrity": "PASS",
+    "original_registry_write": false
+  },
+  "historical_latest_suite": {
+    "date": "2026-11-23",
+    "passed": 1524,
+    "skipped": 1,
+    "subtests_passed": 21,
+    "not_rerun_with_optional_bridge": true
+  },
+  "whole_original_repository_ruff": "Historical 298 findings in five unchanged builders; current maintained src/tests/scripts/entrypoints pass. No lint exclusions or product edits.",
+  "limits": [
+    "No clean dependency installation or clean Linux check in this task",
+    "No actual PostgreSQL/Supabase/Storage gateway, TLS or concurrent-host verification",
+    "Optional local PostgreSQL-WASM integration skipped; historical SQL evidence retained",
+    "Authored controls are not semantic model accuracy",
+    "Curated handoff excludes superseded large forensic artifacts; original archive preserved",
+    "Week15 draft is unsubmitted and requires contribution/date review"
+  ],
+  "source_model_cloud_or_nova_calls": 0,
+  "deployment": false,
+  "copied_bytes_integrity": "PASS_ALL_COPIED_OBJECTS",
+  "start_page_links": "PASS_23",
+  "wheel_resource_comparison": "PASS_158",
+  "helper_tamper_and_no_overwrite_checks": "PASS",
+  "whole_workspace_ruff": {
+    "findings": 298,
+    "files": 5,
+    "scope": "same unchanged original historical builders; no packaging/copied code errors"
+  },
+  "redundant_static_transport_omitted": {
+    "bytes": 24596791,
+    "same_sha256_as_retained_final_raw": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+    "original_preserved": true
+  },
+  "focused_static_context_tests": "...................................                                      [100%]\n35 passed in 2.02s"
+}

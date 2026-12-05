@@ -1,0 +1,9 @@
+{
+  "original_view_bytes_and_custody_pins_unchanged": true,
+  "binding_and_final_producer_hash_verified": true,
+  "qualification_reservations": 8,
+  "study_attempts": 0,
+  "legacy_proof_not_forged": true,
+  "token_fit": "UNMEASURED",
+  "model_calls": 0
+}

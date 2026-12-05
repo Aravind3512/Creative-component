@@ -1,0 +1,9 @@
+{
+  "current_registry_sha256": "51692d8cfc513ce95f344bf380785ecae5e63062b5223269a5d8ddf4ae91dcbf",
+  "path": "outputs/collection_v4_post_audit_v2/intake_audit.json",
+  "sha256": "d210576fae1c60b2c7c202707a47f3c88514abc6887d592071ab256d5e55c36f",
+  "usage": {
+    "five_hour_used_percent": 14,
+    "weekly_used_percent": 41
+  }
+}

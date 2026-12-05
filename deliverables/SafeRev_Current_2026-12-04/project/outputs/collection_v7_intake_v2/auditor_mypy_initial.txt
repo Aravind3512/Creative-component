@@ -1,0 +1,14 @@
+outputs/collection_v7_intake_v2/post_audit.py:9: error: Skipping analyzing "saferev.checkpoint_registry": module is installed, but missing library stubs or py.typed marker  [import-untyped]
+outputs/collection_v7_intake_v2/post_audit.py:25: error: Module has no attribute "OUT"  [attr-defined]
+outputs/collection_v7_intake_v2/post_audit.py:26: error: Module has no attribute "RUN"  [attr-defined]
+outputs/collection_v7_intake_v2/post_audit.py:27: error: Module has no attribute "CARD"  [attr-defined]
+outputs/collection_v7_intake_v2/post_audit.py:28: error: Module has no attribute "CARD_SHA"  [attr-defined]
+outputs/collection_v7_intake_v2/post_audit.py:29: error: Module has no attribute "INTAKE_SESSION"  [attr-defined]
+outputs/collection_v7_intake_v2/post_audit.py:30: error: Module has no attribute "SESSION"  [attr-defined]
+outputs/collection_v7_intake_v2/post_audit.py:31: error: Module has no attribute "GroupRegistry"  [attr-defined]
+outputs/collection_v7_intake_v2/run_intake.py:7: error: Skipping analyzing "saferev.checkpoint_registry": module is installed, but missing library stubs or py.typed marker  [import-untyped]
+outputs/collection_v7_intake_v2/run_intake.py:7: note: See https://mypy.readthedocs.io/en/stable/running_mypy.html#missing-imports
+outputs/collection_v7_intake_v2/run_intake.py:8: error: Skipping analyzing "saferev.membership": module is installed, but missing library stubs or py.typed marker  [import-untyped]
+outputs/collection_v7_intake_v2/run_intake.py:9: error: Skipping analyzing "saferev.sealed_membership": module is installed, but missing library stubs or py.typed marker  [import-untyped]
+outputs/collection_v7_intake_v2/run_intake.py:10: error: Skipping analyzing "saferev.static_acceptance": module is installed, but missing library stubs or py.typed marker  [import-untyped]
+Found 12 errors in 2 files (checked 2 source files)

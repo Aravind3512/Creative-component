@@ -1,0 +1,28 @@
+{
+  "version": "readable-source-report-ui-v1",
+  "actual_app": true,
+  "verification_and_render_seconds": 65.83189112498076,
+  "comparison_sha256": "bba058a8e93d8c8c9ed32300ab4aa01616f45236b056dc9b84f862ef4390e49d",
+  "report_sha256": "d00002965d3e4c0a251b19d186c98dbd3ee3d78c67d0225cfb8ba8689b9608f5",
+  "report_bytes": 5752,
+  "counts": {
+    "changed_candidates": 2,
+    "preserved_candidates": 1,
+    "deferred": 1
+  },
+  "before_sha256": {
+    "data/collection_registry_v1/events.jsonl": "e1a6178daa33c0c7ee5ec95607983f7b82f509300fc5378cd7a0acddc425eaa4",
+    "outputs/week_one_qualification_v1/research.sqlite": "99f1b24ad7852b24fc4cdd9d6ddde4a7daab1a13d73cbc54bbfb239f9545319e",
+    "outputs/wzdx_domain_workflow_v1/research.sqlite": "64be5c9e3e3505d436ca174fb630202af42941427014c94864affea79fb325f8"
+  },
+  "after_sha256": {
+    "data/collection_registry_v1/events.jsonl": "e1a6178daa33c0c7ee5ec95607983f7b82f509300fc5378cd7a0acddc425eaa4",
+    "outputs/week_one_qualification_v1/research.sqlite": "99f1b24ad7852b24fc4cdd9d6ddde4a7daab1a13d73cbc54bbfb239f9545319e",
+    "outputs/wzdx_domain_workflow_v1/research.sqlite": "64be5c9e3e3505d436ca174fb630202af42941427014c94864affea79fb325f8"
+  },
+  "model_calls": 0,
+  "registry_writes": 0,
+  "execution_authorized": false,
+  "semantic_accuracy": "NOT_EVALUATED",
+  "input_kind": "ADMITTED_SELECTED_REAL_DEVELOPMENT_VIEWS"
+}

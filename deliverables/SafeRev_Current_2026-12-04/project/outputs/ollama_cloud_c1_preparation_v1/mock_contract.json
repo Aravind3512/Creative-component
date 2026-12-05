@@ -1,0 +1,30 @@
+{
+  "version": "c1-mock-contract-evidence-v1",
+  "actual_model_calls": 0,
+  "simulation": true,
+  "qualification_achieved": false,
+  "stages": [
+    {
+      "stage": "compact-propose",
+      "simulation": true,
+      "mock_requests": 1,
+      "request_bytes": 8608,
+      "request_sha256": "42e50c4b234fc1429833c3979ead0de97f3cd9d091e0203bad95eb99823cc2bd",
+      "raw_bytes": 327,
+      "parsed_shape_valid": true
+    },
+    {
+      "stage": "compact-review",
+      "simulation": true,
+      "mock_requests": 1,
+      "request_bytes": 7826,
+      "request_sha256": "19c5a47403d78532ec7656fd201a5e247618ba198b9f75438cf60380459cb4c3",
+      "raw_bytes": 297,
+      "parsed_shape_valid": true
+    }
+  ],
+  "database_before_sha256": "99f1b24ad7852b24fc4cdd9d6ddde4a7daab1a13d73cbc54bbfb239f9545319e",
+  "database_after_sha256": "99f1b24ad7852b24fc4cdd9d6ddde4a7daab1a13d73cbc54bbfb239f9545319e",
+  "live_transport_permitted": false,
+  "new_provider_account_access_tested": false
+}

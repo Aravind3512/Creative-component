@@ -1,0 +1,23 @@
+{
+  "observed_at": "2026-10-20T17:17:33.580098+00:00",
+  "owned_foreground_session_ended": true,
+  "listener_stdout": "",
+  "listener_returncode": 1,
+  "log_sha256": "e13eac5ebb89f6dc9313ecce552544f7101b4b2f533120ef6d9b8aeb37c5d625",
+  "last_lines": [
+    "slot init_sampler: id  0 | task 266 | init sampler, took 0.95 ms, tokens: text = 2669, total = 2669",
+    "slot print_timing: id  0 | task 266 | prompt eval time =   47222.92 ms /  2666 tokens (   17.71 ms per token,    56.46 tokens per second)",
+    "slot print_timing: id  0 | task 266 |        eval time =    7920.66 ms /    47 tokens (  172.19 ms per token,     5.81 tokens per second)",
+    "slot print_timing: id  0 | task 266 |       total time =   55143.58 ms /  2713 tokens",
+    "slot print_timing: id  0 | task 266 |    graphs reused =        292",
+    "slot      release: id  0 | task 266 | stop processing: n_tokens = 2715, truncated = 0",
+    "srv  update_slots: all slots are idle",
+    "[GIN] 2026/10/20 - 12:16:10 | 200 |  55.62321525s |       127.0.0.1 | POST     \"/api/chat\"",
+    "srv    operator(): operator(): cleaning up before exit...",
+    "common_memory_breakdown_print: | memory breakdown [MiB] | total   free    self   model   context   compute    unaccounted |",
+    "common_memory_breakdown_print: |   - MTL0 (Apple M1)    |  5461 = 2432 + (3028 =  2375 +     576 +      76) +           0 |",
+    "common_memory_breakdown_print: |   - Host               |                  318 =   304 +       0 +      14                |"
+  ],
+  "all_calls_done": true,
+  "unresolved_backend_reservations": 0
+}

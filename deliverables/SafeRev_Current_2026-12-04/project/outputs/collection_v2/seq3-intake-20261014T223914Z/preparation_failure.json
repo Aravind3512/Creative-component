@@ -1,0 +1,6 @@
+{
+  "status": "PREPARATION_FAILED_NO_LIVE_DISPATCH",
+  "error_type": "ValidationError",
+  "reason": "Strict Python validation rejects serialized datetime strings; use JSON model validation",
+  "requests": 0
+}

@@ -1,0 +1,1 @@
+{"status": "CURRENT_ADMISSION_REVALIDATED", "model_calls": 0, "registry_writes": 0, "parent_reopens": 0, "elapsed_seconds": 90.82663579100335, "plan_sha256": "e10c6e596d3be70b6b45e5bb6121831b1e912b8412926872bf14159df0bd71d9", "allocation_amended": "16qualification/88study/104total", "actual_reservations": 12}

@@ -1,0 +1,45 @@
+{
+  "version": "closed-cohort-membership-v1",
+  "capture_store": "data/collection_v2/seq3-intake-proposed-20261015T173000Z",
+  "config_sha256": "aee845daeff6513f81df7f62d853b97f0a24d5fb3b6756021120336e1144ac20",
+  "captures_db_sha256": "d983e71a64b9da3dabbde4216518022d7da149f7b4893111af7a955269ed4796",
+  "all_attempt_ids": [
+    "5272a76fccd04419ba9365df3a2889a4",
+    "6dffd45f58524d37a3690f406e9c6d4c",
+    "7854cc2fb990494b9d6fe2699808eb62",
+    "d3965f7f72544f5f9bf6b230d549f1e2"
+  ],
+  "registry_index": {
+    "path": "outputs/membership_runs/seq3-intake-proposed-20261015T123000Z/metadata_index.jsonl",
+    "sha256": "bcc27be3303a135590873d70f7387fba08b6a7a53a7c78c9deeb4cd640cf8f25"
+  },
+  "static_context_card": {
+    "path": "outputs/collection_v4_execution_v1/static_context_card.json",
+    "sha256": "6d4233c8355804a0cedda371957b76123db4e42eef4106a93579f45cc758610c"
+  },
+  "dependency_hashes": {
+    "src/saferev/registry_snapshot.py": "c6f6904ae735036cbe7a9cf934b61d3f46bc8201cc9dc65fb59da7bde66c908f",
+    "src/saferev/bounded_http.py": "c582bbb9b76010f8eecacf884467b2078b764d6494600fe40ebdb1a8d9195cfb",
+    "src/saferev/membership.py": "fe69e2bc27f57ddb1a07b205451824a6acb020302711e3ec2c28d5311cbbb1f0",
+    "src/saferev/group_registry.py": "1fc5e0c4a158459daed76736c3779da241e88bc9a8e55e27ea655c5d40f57390",
+    "src/saferev/mechanical_groups.py": "8bb2545f98076c9beb699fd99d4e0e5ad589522cd5aa607cee3d550e2212eab6",
+    "src/saferev/metadata_index.py": "85fb55389043a0a601fb49c97e89bdd2352c8293bb4a7a5bee6029281080cbbe",
+    "src/saferev/source_acceptance.py": "8cd1418a0cef67a5620ec3f0be9406c21c68962c7b61bb2839cee4857916fef7",
+    "src/saferev/fresh_intake.py": "6117c81d356b2a2aeb2a02118432e48796cbbb546ebf45737e29e37490d0b40c",
+    "src/saferev/static_acceptance.py": "fe34328d468cc48850396c81b8a38c03d553a08e700682cde2a1c5abc1f56bb6",
+    "src/saferev/static_context.py": "3c3d1ef5589a520b3e0ccbc31a99762e184fbce3764ebbf7c02815d640f062e5",
+    "src/saferev/capture_binding.py": "19f0a200d81c2a50b4160758ad9ffb1a709b921809b86eedad5652e2fc4321ee",
+    "src/saferev/capture_worker.py": "ab07c0ec7afac9336d91e3514aaa36d41f7f9be902e149c783f0e2a9817befbd",
+    "src/saferev/cap_carrier.py": "e84883ae6cf8622d367602953f11a416fa2017aa9a45814cbecb18196240ca88",
+    "src/saferev/cap_policy.py": "81c94e81992c9da03fed02cbcab9a7a4509ddf9c3375bbd34fd4efd0ed65f982",
+    "src/saferev/cap_validation.py": "9977b7d9e49ea0812ba6091322757ba2e4551c297d66340819bc547293286ca9",
+    "src/saferev/ipaws_context.py": "3e0543aa0982df47fb3e099e5cbe3cadd2774d7f79565da64c6137e6def5a400",
+    "src/saferev/gtfs_policy.py": "87c5d98f44ef2b42182f72badef66a9296cabe738245120bdc39a67370d6950c",
+    "src/saferev/wzdx_policy.py": "bcddd58807a3f185560c0e40411d4d4f8819f24d7a8671aea72d7b28d66eb7cf",
+    "src/saferev/source_schema.py": "d00c184685049033a34c5f13cc93b5397b4ac267aa43c326e9ac7bd51f7194f5",
+    "src/saferev/specs/manifest.json": "41b21561b34ddefeff28e38429cda20db84824bfcd54badf07386de928548746",
+    "outputs/source_policies_v1/README.md": "c111cdeafa876fe132dcf2478c7231f867d135947e438a117ae49cc89ad97c10",
+    "outputs/evaluation_protocol_v1/protocol.md": "7b95ed701b37349b3a9b26ccf483a40a447c8939d5aea7a1d4504fdf1906ebde"
+  },
+  "gtfs_identity_rule": "dataset_id,zip_sha256,entity_id,content_sha256"
+}

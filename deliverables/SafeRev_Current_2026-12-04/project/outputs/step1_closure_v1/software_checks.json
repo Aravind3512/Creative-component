@@ -1,0 +1,28 @@
+{
+  "date_local": "2026-10-12",
+  "status": "PASS",
+  "pytest": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 .venv/bin/pytest -q -p no:cacheprovider",
+    "passed": 271,
+    "seconds": 6.97,
+    "includes": "Existing Streamlit AppTest coverage"
+  },
+  "ruff": {
+    "command": ".venv/bin/ruff check --no-cache .",
+    "result": "All checks passed"
+  },
+  "mypy": {
+    "command": ".venv/bin/mypy --cache-dir=/dev/null",
+    "result": "Success: no issues found in 27 source files"
+  },
+  "pilot_preflight": {
+    "status": "FROZEN_INPUTS_VALID",
+    "task_bytes": 86959,
+    "task_sha256": "7f22f8838cdb8a07c0aad7f6a8562e5e5e24405ed6bd8b3813285d6e78503b52",
+    "model_called": false,
+    "execution_enabled": false
+  },
+  "proposal_CLI_smoke": "--proposals original raw_response.txt passed, stdout only; exact structural reproduction in separate receipt",
+  "UI_browser": "Not repeated: no UI code/behavior changed; full suite covers existing Streamlit AppTest",
+  "limits": "Offline software checks do not establish live endpoint/model availability, semantics, authentication, independent accuracy or runtime readiness."
+}

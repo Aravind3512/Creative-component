@@ -1,0 +1,11 @@
+{
+  "id": "8009e0362c7c48bda1eb4afd4e5e48a4",
+  "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.003.1",
+  "provenance": [
+    "/features/96/id"
+  ],
+  "started_at": "2026-10-14T21:46:11.952536+00:00",
+  "card_sha256": "1358d3f0ccf7166cff8191b50e66f0430b58afc492b89d35136de09ab849ff20",
+  "parent_index_sha256": "23803af35ff7b0871d3a6de8cdd42b34bd0614266dd53a49bb89f4140540edaf",
+  "transport_reserved_bytes": 5000000
+}

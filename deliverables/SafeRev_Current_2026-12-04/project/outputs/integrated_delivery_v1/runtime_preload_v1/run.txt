@@ -1,0 +1,1 @@
+{"status": "PRELOADED_NO_SOURCE_GENERATION", "response": {"model": "qwen3:4b", "created_at": "2026-10-16T22:53:03.212114Z", "response": "", "done": true, "done_reason": "load"}, "elapsed_seconds": 20.090917333000107, "source_prompts": 0}

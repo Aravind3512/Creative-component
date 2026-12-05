@@ -1,0 +1,23 @@
+{
+  "attempt_id": "af4f0f08486b4058963d6471fe915766",
+  "stream": "gtfs-configured-stream-v1",
+  "request_url": "https://cdn.mbta.com/realtime/Alerts.pb",
+  "started_at": "2026-10-16T06:55:34.614490+00:00",
+  "dispatch_attempted": true,
+  "config_sha256": "ac183aa36a323d34447568224c5553d45084609c652a77071c7599b956a52f20",
+  "http_status": 200,
+  "response_headers": {
+    "content-type": "application/x-protobuf",
+    "content-encoding": "gzip",
+    "etag": "\"c1d325d7b6a32d98769e51dad76afb45\"",
+    "last-modified": "Fri, 16 Oct 2026 06:54:56 GMT",
+    "date": "Fri, 16 Oct 2026 06:55:34 GMT"
+  },
+  "finished_at": "2026-10-16T06:55:34.818962+00:00",
+  "received_bytes": 88902,
+  "sha256": "38509da6dd7f0d39916b9cbeeeb808c5c3d2cb72db37a82f694da2c86da08277",
+  "stream_exhausted": true,
+  "error": null,
+  "byte_layer": "HTTPX_TRANSPORT_BODY_BEFORE_DECODING",
+  "capture_completeness": "UNKNOWN"
+}

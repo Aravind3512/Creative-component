@@ -1,0 +1,84 @@
+{
+  "status": "BOUND_CURRENT_GROUP_GATE_AUDIT",
+  "local_policy_eligible_real_pairs": 4,
+  "group_gate_eligible_real_pairs": 1,
+  "component_status_counts": {
+    "quarantined": 3,
+    "reserved": 1
+  },
+  "pair_exclusion_counts": {
+    "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT": 3
+  },
+  "development_contributing_groups": 0,
+  "reserved_contributing_groups": 1,
+  "qualifying_three_version_sequences": 0,
+  "sequence_reason": "Only two retained fresh snapshots; no three-version observed path possible",
+  "registry_index": {
+    "path": "outputs/membership_runs/seq3-intake-20261014T223936Z/metadata_index.jsonl",
+    "sha256": "319f997eea25d3f769e4345c2f4204d11529aa135447fa0edbf0cc2934103786"
+  },
+  "audited_registry_sha256": "b41dd3a57b131021b2daf56214d0586b8fab527924a793934196e327e0f8ea6f",
+  "rows": [
+    {
+      "pair_id": "real-wzdx-pair:e7134ca9e047edbe2df66663e8d841853730847e35fe646d18d2c1b373a3c314",
+      "parent_record_id": "fresh-capture-record:6f469ef596ca0e304a409117872ba0b4f66092cd39e2cc358b267ba0095c0148",
+      "child_record_id": "fresh-capture-record:5bd7baf8dd8fd147fc323fde9f21b605df2f3f88d61785aeb74791cd65098d57",
+      "relationship": "CHANGED_OBSERVATION",
+      "policy_eligible_local_pair": true,
+      "component": "7b328a1b88313edd6e9c84ff4567b76ad3a80e124977ee35b42c862e7a1fc63b",
+      "component_status": "quarantined",
+      "component_blockers": [
+        "UNRESOLVED_PLAUSIBLE_MIRROR"
+      ],
+      "exclusions": [
+        "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+      ],
+      "eligible_for_current_grouped_pair_coverage": false
+    },
+    {
+      "pair_id": "real-wzdx-pair:5208347042a20e24072abd44b871b31f81b5199a94116180abd9126df4920a7b",
+      "parent_record_id": "fresh-capture-record:f80576d2fdf7af751c253b2e5a7193e6ea9d4d9c13bb4217eb07ee70ab1c0156",
+      "child_record_id": "fresh-capture-record:1c2815e28c654b54c74d888b63d8ee2ce6d870bba03fb9d59460744e02aff493",
+      "relationship": "CHANGED_OBSERVATION",
+      "policy_eligible_local_pair": true,
+      "component": "7b328a1b88313edd6e9c84ff4567b76ad3a80e124977ee35b42c862e7a1fc63b",
+      "component_status": "quarantined",
+      "component_blockers": [
+        "UNRESOLVED_PLAUSIBLE_MIRROR"
+      ],
+      "exclusions": [
+        "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+      ],
+      "eligible_for_current_grouped_pair_coverage": false
+    },
+    {
+      "pair_id": "real-wzdx-pair:068f8d309d7c8b0af36503ea33c06c46445ab104f4eeacb24b842f6df5468953",
+      "parent_record_id": "fresh-capture-record:80e768768986f235f5dc0994ed6d2f99ece48af5e70978c0abfd42aa3a0dff04",
+      "child_record_id": "fresh-capture-record:57222147f526a11c5b4b6e84a1bd671ec89d9af0e2dcd78152bd4dec980c08ec",
+      "relationship": "CHANGED_OBSERVATION",
+      "policy_eligible_local_pair": true,
+      "component": "c093a0c3bd6cdfa267d05730eb62e465bd08fd7007254d89537ea5742bbf5ef6",
+      "component_status": "quarantined",
+      "component_blockers": [
+        "UNRESOLVED_PLAUSIBLE_MIRROR"
+      ],
+      "exclusions": [
+        "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+      ],
+      "eligible_for_current_grouped_pair_coverage": false
+    },
+    {
+      "pair_id": "real-wzdx-pair:4a4d79e1b452013eba51e5da72395fcc9e28d0285100ed1199e4b4b020fe33f4",
+      "parent_record_id": "fresh-capture-record:82799901726509741b3dc1ea3292f9ffb2d9b2ca545c2659bf7b6011f2e63913",
+      "child_record_id": "fresh-capture-record:c1619850b34ca64f5261e4b8500b978c8361086c1a2aacc1ddd5b366dadc2ce8",
+      "relationship": "CHANGED_OBSERVATION",
+      "policy_eligible_local_pair": true,
+      "component": "a28b67cfd5b8c1ced13c4d0ae3359cd15692aba7dd1d0b89178c0d2c10ce273a",
+      "component_status": "reserved",
+      "component_blockers": [],
+      "exclusions": [],
+      "eligible_for_current_grouped_pair_coverage": true
+    }
+  ],
+  "semantic_status": "NOT_ASSESSED; no reference or claim action"
+}

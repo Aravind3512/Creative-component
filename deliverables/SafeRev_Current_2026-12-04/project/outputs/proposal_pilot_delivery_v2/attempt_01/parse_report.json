@@ -1,0 +1,8 @@
+{
+  "status": "VALID_JSON_AND_SCHEMA",
+  "raw_response_sha256": "485697b2b8d430c353bc4d127ce5abbbb5309279b029ef2bd5928d1b20abf63c",
+  "raw_utf8_bytes": 6811,
+  "repairs_performed": false,
+  "duplicate_key_rejection": true,
+  "errors": []
+}

@@ -1,0 +1,58 @@
+{
+  "config_version": "capture-worker-v1",
+  "cohort_id": "84efe112a8a1d12ea5c636fcc7802ce81d63f987d311f70f82ae59db8c436956",
+  "starts_at": "2026-11-23T12:15:00Z",
+  "ends_at": "2026-11-23T12:30:00Z",
+  "feeds": [
+    {
+      "family": "NWS",
+      "publisher": "NWS",
+      "stream_id": "NWS",
+      "endpoint": "https://api.weather.gov/alerts/active",
+      "params": {},
+      "raw_format": "json",
+      "spec_context": "operational root only; source completeness unknown",
+      "static_feed_version": null
+    },
+    {
+      "family": "IPAWS",
+      "publisher": "IPAWS",
+      "stream_id": "IPAWS",
+      "endpoint": "https://www.fema.gov/api/open/v1/IpawsArchivedAlerts",
+      "params": {
+        "$top": "20",
+        "$orderby": "sent desc"
+      },
+      "raw_format": "json",
+      "spec_context": "operational root only; source completeness unknown",
+      "static_feed_version": null
+    },
+    {
+      "family": "GTFS_RT",
+      "publisher": "GTFS",
+      "stream_id": "GTFS",
+      "endpoint": "https://cdn.mbta.com/realtime/Alerts.pb",
+      "params": {},
+      "raw_format": "pb",
+      "spec_context": "operational root only; source completeness unknown",
+      "static_feed_version": null
+    },
+    {
+      "family": "WZDX",
+      "publisher": "WZDX",
+      "stream_id": "WZDX",
+      "endpoint": "https://iowa-atms.cloud-q-free.com/api/rest/dataprism/wzdx/wzdxfeed",
+      "params": {},
+      "raw_format": "json",
+      "spec_context": "operational root only; source completeness unknown",
+      "static_feed_version": null
+    }
+  ],
+  "poll_seconds": 900,
+  "max_backoff_seconds": 900,
+  "timeout_seconds": 20,
+  "max_response_bytes": 10000,
+  "max_total_bytes": 30000,
+  "max_requests": 3,
+  "live_enabled": true
+}

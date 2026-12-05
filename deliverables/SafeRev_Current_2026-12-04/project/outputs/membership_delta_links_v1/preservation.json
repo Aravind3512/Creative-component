@@ -1,0 +1,16 @@
+{
+  "protected_files": 1065,
+  "unchanged": 1058,
+  "intentional_changes": [
+    "data/collection_registry_v1/events.jsonl",
+    "docs/FOLDER_MAP.md",
+    "docs/PROJECT_WORKLOG.md",
+    "docs/project/ARCHITECTURE.md",
+    "docs/project/STATE.md",
+    "src/saferev/membership.py",
+    "tests/test_membership.py"
+  ],
+  "missing": [],
+  "frozen_worker_protocols_existing_captures_and_saved_reports_unchanged": true,
+  "diff_check": "Maintained code/docs PASS;2 whitespace diagnostics from original unified-diff blank context markers retained as valid patch syntax"
+}

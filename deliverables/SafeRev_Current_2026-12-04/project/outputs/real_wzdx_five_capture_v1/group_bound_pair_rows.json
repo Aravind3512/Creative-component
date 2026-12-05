@@ -1,0 +1,775 @@
+[
+  {
+    "child_record_id": "fresh-capture-record:5bd7baf8dd8fd147fc323fde9f21b605df2f3f88d61785aeb74791cd65098d57",
+    "component": "30b60f6faad3f7de2801db63d3f777a474050d2f2cd77efb2d62ba8e98b43cb6",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:2e2941268adda2508a14c45de947c8e6d0c94ee268edcb00aa2d6997564a8340",
+    "parent_record_id": "fresh-capture-record:6f469ef596ca0e304a409117872ba0b4f66092cd39e2cc358b267ba0095c0148"
+  },
+  {
+    "child_record_id": "fresh-capture-record:1c2815e28c654b54c74d888b63d8ee2ce6d870bba03fb9d59460744e02aff493",
+    "component": "30b60f6faad3f7de2801db63d3f777a474050d2f2cd77efb2d62ba8e98b43cb6",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:56c42fca0dd6be9bae3c71c8155784344951cc0365f0b161bee6d7206f37d127",
+    "parent_record_id": "fresh-capture-record:f80576d2fdf7af751c253b2e5a7193e6ea9d4d9c13bb4217eb07ee70ab1c0156"
+  },
+  {
+    "child_record_id": "fresh-capture-record:57222147f526a11c5b4b6e84a1bd671ec89d9af0e2dcd78152bd4dec980c08ec",
+    "component": "79b003aea68846153af148adf3531f00d0075ef810bfe2d348bd3c05979028f2",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:690988e4d920b47a4ffb8cedf95e753c91d4477b91fd109565d7831602f226c0",
+    "parent_record_id": "fresh-capture-record:80e768768986f235f5dc0994ed6d2f99ece48af5e70978c0abfd42aa3a0dff04"
+  },
+  {
+    "child_record_id": "fresh-capture-record:c1619850b34ca64f5261e4b8500b978c8361086c1a2aacc1ddd5b366dadc2ce8",
+    "component": "d92ef95810c724725bd9206be318b2d2078961f4fe6becaa31d3897beb3355b5",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:eacd647d95dabf2fcabc8fe556f9dc37c1543d94706b38993ead1aa0607481c3",
+    "parent_record_id": "fresh-capture-record:82799901726509741b3dc1ea3292f9ffb2d9b2ca545c2659bf7b6011f2e63913"
+  },
+  {
+    "child_record_id": "fresh-capture-record:a09d7f43fdc1e7ffd5eda89213abb05c8ecfcf090895dd16b7afb6bbce9e54f5",
+    "component": "eb1c50e4edade8eb9870c781a5ce2a9f8bd8ed9aee1ad2daa2f1f9079b18b4a8",
+    "component_status": "development",
+    "eligible_current_group_bound_pair": true,
+    "exclusions": [],
+    "pair_id": "real-wzdx-pair-vkeys-v1:7bcbb9c58e81ebd73b5401cbafb1ed5c6cf94f99e707d691d065192f7daed6ac",
+    "parent_record_id": "fresh-capture-record:98a821eacbcfa003d8815d95c70c2d5e5ee3cd4cea9e4173d13237dac742ec60"
+  },
+  {
+    "child_record_id": "fresh-capture-record:32ca7779fdc687b5ad5c74a032548cbc1239c15a2b55292149235ad2dee762c7",
+    "component": "4e424f807fc5f76343a5d6ec822e89b7fc7b3a2475bb988ad2347c777c90c2a4",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:13183810d045ded3e6374f735baa5820912e35be12f5554b0fb0903826ba37c4",
+    "parent_record_id": "fresh-capture-record:868b409afd8440932db6f7032c9eb355762f5bfca2e50ac188e7cc09b8bfa6a7"
+  },
+  {
+    "child_record_id": "fresh-capture-record:56ea8482baea9af53e72dfc9665d9c5670beb90b1be8b40a8d74d65d07af68c2",
+    "component": "7aecf458b8211d4440ea950791289bc08058e2f53e143c594eab422e113464ef",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:62cc6781a14367a2d93f2c13d3c31f1b1518ae7e44821fe7fdd09dde69b07af0",
+    "parent_record_id": "fresh-capture-record:6b88522bd958a7cd88cb89f14ee3eef96582eecf65923619d7a133a57145e06f"
+  },
+  {
+    "child_record_id": "fresh-capture-record:e2c43e4ba953726f89c6f86d015fad891783dd638cdb46ef858f6a6f5fcccd01",
+    "component": "f709c51252bd260bb18153126911fff84b66d62a12760dcdbbfbf1b4a0d424ae",
+    "component_status": "reserved",
+    "eligible_current_group_bound_pair": true,
+    "exclusions": [],
+    "pair_id": "real-wzdx-pair-vkeys-v1:b686477bfda0fac68db39c9ad52e607d82e9598e09da3cd8fe959bbfea0255dc",
+    "parent_record_id": "fresh-capture-record:ab526ae5c8a4fda0759e5472eb25e4dc50668b01b81a2d5dc2d4f6e9a2fb1af8"
+  },
+  {
+    "child_record_id": "fresh-capture-record:2792ad3ef24e45c42541f5ba96e63c88e1b6a46ee1f36f8695b678e42fae4224",
+    "component": "6ffcf1b23450560774d87df18c023f5dd59e1b0d7dd1b334e87258198ab60b74",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:d548c944b1b60f111d0eb1fcf695cfba444b5b7e35c81cbae44a406b14bfbbeb",
+    "parent_record_id": "fresh-capture-record:3a3167b21adb3cd4632aa7dba46eeea8f469cd3f586c014d9ef93dd155956c80"
+  },
+  {
+    "child_record_id": "fresh-capture-record:8d43075b1b2c810e8992e4b5d9d2efbb2bca3f623abf8ac153037ff2d6408bec",
+    "component": "a4401c5647ccd893cbe0f541dba61d7574b032e27b3caf3dc01370812ec3daec",
+    "component_status": "development",
+    "eligible_current_group_bound_pair": true,
+    "exclusions": [],
+    "pair_id": "real-wzdx-pair-vkeys-v1:10e13c71f92d463ffaa2e30f911a892419b140c4a4a3f2d7128163e7caa9a3d9",
+    "parent_record_id": "fresh-capture-record:16c98c5b4238893ca07870b4172db3f2726672fbbeaea3b31ae200d7a8f4a90b"
+  },
+  {
+    "child_record_id": "fresh-capture-record:c32b2b69f65d2a8872dafe029c6fcd3c67748f8ed9f1dfec54bd42ec064abfd9",
+    "component": "5771aef6e9ef6677507150cfbd9ede5c48b7fea13274f591bdaeb4cbf6ae9bc1",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:1e5ff6beac01f8536a743fe6f24290e5be44de4c249aa9ca70c8462592cec858",
+    "parent_record_id": "fresh-capture-record:153ac8a01bda7a023ab5e235cbd4ad6d5b58fd8005a3903de3d847bf0f691117"
+  },
+  {
+    "child_record_id": "fresh-capture-record:81fd2cbd2674e77cf4b9cb3ff660b8157473fc892a155e3eef2c0b943156dffb",
+    "component": "a0b498843308ebd987f196504e8a0abfccdb173ffd93f5b3b7ca4d8cbd3baa2f",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:82150d33a971596b421cf9c4c1d564849e40b809858563aa0006ac8afbb70da2",
+    "parent_record_id": "fresh-capture-record:daffc6142dfdeea24d6fa49d84799d983074d472881bd540373d64ec6d47bdb3"
+  },
+  {
+    "child_record_id": "fresh-capture-record:f5ef09dc49df07be6567690db4bf75996bf017feb4a70f1d2bf2e456c288c62e",
+    "component": "806b6bf8bdd01e185ceba66eeae80d05541b5250c41eea70812f4258351bb32a",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:16ca477cecd67bc4b8ad222e06fb195e33a1d737f9d5f7175431a6e7a3f067e7",
+    "parent_record_id": "fresh-capture-record:50c826060402934dfc12d819bdb2378249cefa1e367be0e4c0b8b7c6dccf91c1"
+  },
+  {
+    "child_record_id": "fresh-capture-record:9e447d99b627941aefd644b4887248c4272792eea14bebbf6f788ce692494af6",
+    "component": "798bae9f783eb8e9736e60d8bddd5b497cfc72ec66ef4295ff7f7feb1533d9f7",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:2684672662d9209a9b6d239f0156c3849b8a18ab6d52b3359c67722affee90b7",
+    "parent_record_id": "fresh-capture-record:90319c33d371401481947070e5a157046292c472a050128fb226445dbd1cfc5c"
+  },
+  {
+    "child_record_id": "fresh-capture-record:b71fcedb674f0da94daac497287c2560d510e449d356e886084d265082e4fed3",
+    "component": "798bae9f783eb8e9736e60d8bddd5b497cfc72ec66ef4295ff7f7feb1533d9f7",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:fde8d233a69bf908d672ec6f03137ee5244b9442a1a66f4ddc35677c17f08b5a",
+    "parent_record_id": "fresh-capture-record:183e7f1feb8336bc59fdceea92a6ec0fa6be7b3e66c5515ad66c099083aa5cce"
+  },
+  {
+    "child_record_id": "fresh-capture-record:36d3fd519f58d4da9e45586dfd0cfe42c1184b16debe7c8ace089de5a65a5f1d",
+    "component": "dfba2669e98b7321fb1416c1ff66f599bbf826d808ff7d5848a025ea931db4de",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:c9f4fc55dafe0f9e0b487518909247709b50bc659073691bc3543f9cfcbf0d0e",
+    "parent_record_id": "fresh-capture-record:0107cca8d19088b11cebeee7b657556417fc0201960c13f16f481bf36112725b"
+  },
+  {
+    "child_record_id": "fresh-capture-record:ff2e1108c5d9d268d0d848b82ee06bfd56a9d58d5320b516c01aa08523c8d415",
+    "component": "2af8503e0da285fb1513706bb1b60c799df09079db404800fe17c851bc15a7d6",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:084b533de81bf55332d08f5dd51441139161846ebfe0cd437faeee189e19d004",
+    "parent_record_id": "fresh-capture-record:018287ffbff642ab85da8904cefe78b422236f69352351a127eace5295008587"
+  },
+  {
+    "child_record_id": "fresh-capture-record:a2dd9e691aebe7889e29f5987d22af0691597b1981b658e1eace7a270078ec72",
+    "component": "0fb6ad05f467c5fe1827dfc61b46e15d125c53b0f76bf65173272b3bd4ab29ba",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:29e30d04a80d8bb76dd7e090f1bcaf5f912bdfb34b949cf802d38c7dfa04ccc5",
+    "parent_record_id": "fresh-capture-record:27ae15d1487b475a5613a1a9bb504a71c35d8ce3c00424e9749220e6cbbe5ef3"
+  },
+  {
+    "child_record_id": "fresh-capture-record:c2476142b402cad1dd3c190e7200f44a174c77c2d10f2d72a309c09f60ef3b78",
+    "component": "1331870b0bf92b2e08b4997186e85ff64b52e97f367b94ae2b8fb39fe13e11f8",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:2d12639c3c7998afb4cf2062f99257125eb21c7b3c6085758813b652522c1193",
+    "parent_record_id": "fresh-capture-record:dfefc7186bce54476001fe68fad271884af3940dfd052b19c21327e79c38182a"
+  },
+  {
+    "child_record_id": "fresh-capture-record:fb991d65dd38aaf51d7db4edc6593403f976fc43f9538fdd2b19ead72d0efdd8",
+    "component": "1331870b0bf92b2e08b4997186e85ff64b52e97f367b94ae2b8fb39fe13e11f8",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:94e056d4bf96f05fcc46031e74dab783d87fe87318c82750146784fc5a033ef2",
+    "parent_record_id": "fresh-capture-record:566680500106619baa57c62f47b1c32761f509f24aff727ffa885e86dd05f44f"
+  },
+  {
+    "child_record_id": "fresh-capture-record:8f6da9229d71001b8ffb7513587169ad136cb636a5fe7672340025605ae4149b",
+    "component": "1331870b0bf92b2e08b4997186e85ff64b52e97f367b94ae2b8fb39fe13e11f8",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:a8138ab0c0fdaa02e598847b4b0cdb0642f23ba55c8443cbfa5cf3a6557ca892",
+    "parent_record_id": "fresh-capture-record:b4b167691cab889cb56890785512de75ce0e19491a1ac45bafe441524ec02755"
+  },
+  {
+    "child_record_id": "fresh-capture-record:04784b2b81c19d8b588fffd19d18130e37df2927214ff8a76e0491bfb9e8cc2a",
+    "component": "1331870b0bf92b2e08b4997186e85ff64b52e97f367b94ae2b8fb39fe13e11f8",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:2341321c3cd1c8cd259635fe34367afb6632d7ebc4d5b27f871117779c6d5964",
+    "parent_record_id": "fresh-capture-record:166bf94bf73772f69b6e0c670c92e6b6b77bf969202c30b3b8bcd234a17612ba"
+  },
+  {
+    "child_record_id": "fresh-capture-record:4427b3973e4cab6c5e1dc1a27a7b2189dc1fc50187212b25f76b32d5bf05ccaf",
+    "component": "1331870b0bf92b2e08b4997186e85ff64b52e97f367b94ae2b8fb39fe13e11f8",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:34620a71497d438d9df2dc0a53c9b83fd2082e6f5bb24b2ef07797495d5ed51a",
+    "parent_record_id": "fresh-capture-record:3d8db3eb0796caf8ea45e7d8309ffe6e4bbdfe16d2fa7e868ce98db3ade6a1dc"
+  },
+  {
+    "child_record_id": "fresh-capture-record:6bf9c8913129e1b2bdbba3c6a6aaa0e639e4b11e1cf65f99b9b83143edf986bc",
+    "component": "1331870b0bf92b2e08b4997186e85ff64b52e97f367b94ae2b8fb39fe13e11f8",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:de2fe5fe83618e177c967b98481613ad5886e1431555a5d0bc4f93deb7c38662",
+    "parent_record_id": "fresh-capture-record:8669a499c5faee5029592d8200c81f399eeda978386ddb2712d59e536cfc1fb4"
+  },
+  {
+    "child_record_id": "fresh-capture-record:85fedaeddb7ac8358f5ee8d363df40144b6e45eb645f347dbe06dc919f909b96",
+    "component": "1331870b0bf92b2e08b4997186e85ff64b52e97f367b94ae2b8fb39fe13e11f8",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:dde4e7ddc4b72e19008eef3997e9cd3d230f7985e02f7fa885e073efaa99b68b",
+    "parent_record_id": "fresh-capture-record:e22eb43a357aa0f1fc1488b5795aefc27a7bc44d185ce5bc0a445c9f664438c5"
+  },
+  {
+    "child_record_id": "fresh-capture-record:1eba6e938179bb0e7896d7cd05c3c0ec988eff6ae2c4fce295a1129c8958a73e",
+    "component": "1331870b0bf92b2e08b4997186e85ff64b52e97f367b94ae2b8fb39fe13e11f8",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:9350b563bf52979b84ca0a1e06213fde19fcb4775bda11c84bd1f9e29a3492d4",
+    "parent_record_id": "fresh-capture-record:56296d55340c20a2c3e319a23457357d5576d8f55542c514293d2311355bb261"
+  },
+  {
+    "child_record_id": "fresh-capture-record:a1d73b650b88c87644aef8b158db017ef44f85c35853975e899bf6d6f1503bda",
+    "component": "1331870b0bf92b2e08b4997186e85ff64b52e97f367b94ae2b8fb39fe13e11f8",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:f7f54d525c048a88f70dd82bc615a55ab476a8da66d6aca9cef7fabdad83a0d6",
+    "parent_record_id": "fresh-capture-record:f8895f2808de41def4e97c182785f6336b1a3ff0ca8d7cd6e0ecd7089a67f57d"
+  },
+  {
+    "child_record_id": "fresh-capture-record:5c7d8ebb6b28e1c611ba5210027248035b7954ec0ebb7f199645bec0d606762b",
+    "component": "1331870b0bf92b2e08b4997186e85ff64b52e97f367b94ae2b8fb39fe13e11f8",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:b2b02f8b761da0c8a86137cb2673074891dc073603c109d90698526c1f554223",
+    "parent_record_id": "fresh-capture-record:d7f373600ce2cffaac4f4c9c06aed10b70cab38c99a6aa54cfe0e8491135bb1b"
+  },
+  {
+    "child_record_id": "fresh-capture-record:f519cd5925e8505112542a05792066d42bc0b24a4804571c1791c2ea61185c93",
+    "component": "a1cacfaf92677f20b6854eccefda3c2981d6df4decf1a4a461eb5e360af5f164",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:d729c02c926d5ecd91bc39ac41be87ce0f83c693bba9e7cf8cf96c7352a15f8b",
+    "parent_record_id": "fresh-capture-record:4e945759fee40a38781a7146474fd3f9348913051f84318cc391983af1880b7e"
+  },
+  {
+    "child_record_id": "fresh-capture-record:4fb5b22df3cc3d02fc7598bd0495720bcfde6729109c397b7ad6df4c7114aad3",
+    "component": "a1cacfaf92677f20b6854eccefda3c2981d6df4decf1a4a461eb5e360af5f164",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:37423c77fa9f5a1968c6f8e1a9216e3aea74674532fe62744ed7bdd09a9a0bdc",
+    "parent_record_id": "fresh-capture-record:6a5be756b667a9dfe731ab9ba2605092a603574b5c1aa0a199967532dd9005df"
+  },
+  {
+    "child_record_id": "fresh-capture-record:183d6b968b6f15363ae48dd68dbd005d13912abb622a6fdab71c878588ab8241",
+    "component": "297655d4ffc8c7da4a3894c7a9acaeb456534c9e2a4d6801868877c28863c400",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:8b2effb6c7c4903b3b69a5c81fab58952248be89ad33a6de6fa7581d7d6261f5",
+    "parent_record_id": "fresh-capture-record:b1ac9172cb0fcf98f01b0bc04a1064c6fc27c913b646f964d5decbb16c14ff5b"
+  },
+  {
+    "child_record_id": "fresh-capture-record:d047da5820636035759c5629ae69fe18f9cd05c7a95236a05e0479562785973a",
+    "component": "297655d4ffc8c7da4a3894c7a9acaeb456534c9e2a4d6801868877c28863c400",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:b322a8d17e3a4ac670afe14f5906da1e1b83f38a1409f1c3d9a423efe6bc6f6e",
+    "parent_record_id": "fresh-capture-record:3ac12f63678c7494c06228012c491e6f88335e7bb0a4557b7ad1a2f72146a2d0"
+  },
+  {
+    "child_record_id": "fresh-capture-record:485da4cc23e42eb466ef6d24348f2a7e7db2ef3993b13d31b28ded789657cc06",
+    "component": "03b3a0cda55667242486eec68425fceeff1549de7f34c31ae1d05d9a3adac9a5",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:9a9b69e9967303651be1599094915bc5befb97ba86f3627a58cc413ffbdb8438",
+    "parent_record_id": "fresh-capture-record:858af04cf012ad619cc8443971e117a5066e75c68ab30f4f10956469e99bb3d0"
+  },
+  {
+    "child_record_id": "fresh-capture-record:e02696c358132bf8a93755f78c583e1928aae6bd25351a7348cbaf6e91616142",
+    "component": "03b3a0cda55667242486eec68425fceeff1549de7f34c31ae1d05d9a3adac9a5",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:10396f684885c84b15d809749ce3a2eaba7b693513d1af59654b3d4e20144c3f",
+    "parent_record_id": "fresh-capture-record:73a8d3763d7a5ccfcdbd09da894574f880697509da784c91b205477f40ba8c4d"
+  },
+  {
+    "child_record_id": "fresh-capture-record:fd1143821b3914799b2bdcbada62ba781b1d492e68646810341fadf707782442",
+    "component": "e55591082b96ecba46d5c8aa8775f75c8a5cb4d0bfa8118334df31aef4b093bd",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:51b6d922a21a2223ebf1b7bffebed02934184ffb679223559d85a5aefd596120",
+    "parent_record_id": "fresh-capture-record:0c74e71095306d894239525e4d3f73b13bb411081c9022254ae8123c6116196e"
+  },
+  {
+    "child_record_id": "fresh-capture-record:f50a1a69f71532c45d95afe2efb514452d500d1a0016dc73e2bcd2e8422b34ab",
+    "component": "fe98d2d4cf6b6052397e7ab70eae506596350f38a4fbb8cf28980dd90346e08d",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:dac3bbf7ee6323bf9d2f562d91c2714d920b2519e3c0029588be4397750c5bd8",
+    "parent_record_id": "fresh-capture-record:921ff193654619a1410f3819be93e3ec0870a804dbcfc7da6c2fd948f98ee013"
+  },
+  {
+    "child_record_id": "fresh-capture-record:9b17984fd6bebb0d0761cd71e0549ab27f4cff287eb306ef8a3e22b89c1b5e03",
+    "component": "fe98d2d4cf6b6052397e7ab70eae506596350f38a4fbb8cf28980dd90346e08d",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:67edf10e42236f419ef5567458833044c64ae4c983cefe04ced14eb37def3283",
+    "parent_record_id": "fresh-capture-record:e35b31d3db340b39fdf1bd04159f05812938dd53127a8e65496fcf5b6a48530c"
+  },
+  {
+    "child_record_id": "fresh-capture-record:f2c5db47790e54814afbb557176e5c090549a7cfca3dd36b7533e483c7608617",
+    "component": "6945bf04e4a17ea712190303a85158a77619889f9edb07ec389684fa4586257b",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:1847b9e6ed79dac7027668f28c4e58604c1610e7f9ab37c04f33007fbb7a0a1d",
+    "parent_record_id": "fresh-capture-record:ce4b02f48f5c2bb73adfba075c1c833402c793d0aa26cb2b73f82f7fbdf7766b"
+  },
+  {
+    "child_record_id": "fresh-capture-record:a5049b7bab628ae650ebc9d228f83c047cc5c8d3462755d3d34addfd3a6e5777",
+    "component": "6945bf04e4a17ea712190303a85158a77619889f9edb07ec389684fa4586257b",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:a92e013575ffc4338852d184016d438827bdbdee3e6773a62539e9a02cf2cc41",
+    "parent_record_id": "fresh-capture-record:f1636ec201c991579f11cd52c748dea61a1e0e56e1e56f4359a8c4328f0f6be8"
+  },
+  {
+    "child_record_id": "fresh-capture-record:8bbf090910f5851bd32194828f7789df6e4ac38ac0235d4dd0448a547b4a2b31",
+    "component": "6945bf04e4a17ea712190303a85158a77619889f9edb07ec389684fa4586257b",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:8ea07192bd3f1361a4bcbf88e075119773f289ec22adaa952d3d0a60db399b22",
+    "parent_record_id": "fresh-capture-record:106b8ce465ea272b7d5d59a81a1a63cc9afdc35d0467f0e3b0525e09e7e57ad5"
+  },
+  {
+    "child_record_id": "fresh-capture-record:7fda43ded12f6905bde31a590a0f11f266d54bdee729934f3ff575acbe8128bd",
+    "component": "6945bf04e4a17ea712190303a85158a77619889f9edb07ec389684fa4586257b",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:33b0e7d0b1fdc0488d92fbae3e82bd5491ce58023592a28266210969313d774f",
+    "parent_record_id": "fresh-capture-record:20e0313473de84e16e8e58c78db7b877cfd015273e035d18b343a046aec03a92"
+  },
+  {
+    "child_record_id": "fresh-capture-record:530b0e173ec93724d8143485a6b4844fa23bf20ea2f8ca2b055a2e665e49130a",
+    "component": "6945bf04e4a17ea712190303a85158a77619889f9edb07ec389684fa4586257b",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:e852113f87108c35df1aff54fa41d311b28542b2a069644d57bd0a600b5521c8",
+    "parent_record_id": "fresh-capture-record:3c7f0140dac460ef65bdd6a933c1057905d02cdc007c0c37d3da9f4ffab7e1b3"
+  },
+  {
+    "child_record_id": "fresh-capture-record:8bc3913ed92c99c840fb9227d4c52817ca92088221349038b6952e1019a962a8",
+    "component": "6945bf04e4a17ea712190303a85158a77619889f9edb07ec389684fa4586257b",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:264053a9f89ba8a07499d1ce92ee0c76f66b864032bcc3d748450de47c40c177",
+    "parent_record_id": "fresh-capture-record:1d0d30f8edf44b751cadd46aea3bda4a07fe821ff2e8196134d40fac02dcf7d0"
+  },
+  {
+    "child_record_id": "fresh-capture-record:a3272eafb237de18e7a80b4b916ccc4b9888d121fba7ee4c5a052102f65896d7",
+    "component": "6945bf04e4a17ea712190303a85158a77619889f9edb07ec389684fa4586257b",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:e2ca931d5d4e3532f1db30021dad7fd95413b040c9732a5b5417ec8172556db1",
+    "parent_record_id": "fresh-capture-record:22539f45f8058ebdff3bc39465fa150ca37063771a8a0a961b067181a9011d21"
+  },
+  {
+    "child_record_id": "fresh-capture-record:438f9b467aaaece7b7c559153f2a30ce36b1cd884d37575c3b1c3b85398492d8",
+    "component": "6945bf04e4a17ea712190303a85158a77619889f9edb07ec389684fa4586257b",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:55afa844f1e76c982d081b1fca1eb4990677f588588820a84a94bcbcb1fe9f14",
+    "parent_record_id": "fresh-capture-record:e8309e8fb4197b8727c54bdc94cbbe6a6f02dcfca7ef575d44898175424eeeea"
+  },
+  {
+    "child_record_id": "fresh-capture-record:71268e05f644fcd8dd229380ec037e565d8e40d3cc6e29c61f0bd66d29a6e403",
+    "component": "8d540ace0abef78381e0673935b01a0191e75be33a23373acf15387dba9f3b6a",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:e3bd18cd580fa753444c3eeea88b9c9f3ea9f0ca4a5c6a800cf0c8d78275496e",
+    "parent_record_id": "fresh-capture-record:6805f2b2221f528b076fa8bbd7175a79c7fa34532d06ec50e6aeb8f4ec6ba7c3"
+  },
+  {
+    "child_record_id": "fresh-capture-record:328da2d038276fc03647c5d476a099cb57e66c4624a394f55c6995778dfa7883",
+    "component": "1331870b0bf92b2e08b4997186e85ff64b52e97f367b94ae2b8fb39fe13e11f8",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:d0877ef79cdcab60597189a8bd76109fdda397a3cdefcb49f816947d56772c4b",
+    "parent_record_id": "fresh-capture-record:c2476142b402cad1dd3c190e7200f44a174c77c2d10f2d72a309c09f60ef3b78"
+  },
+  {
+    "child_record_id": "fresh-capture-record:7acc9277bc4c1f2210151a04b289be00aad1601052aa3249e6287c16e672a0f1",
+    "component": "1331870b0bf92b2e08b4997186e85ff64b52e97f367b94ae2b8fb39fe13e11f8",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:6c9db905f5537800639f3e425c6ca1fe67dc7ecc57aaf18592abfcfabd345268",
+    "parent_record_id": "fresh-capture-record:fb991d65dd38aaf51d7db4edc6593403f976fc43f9538fdd2b19ead72d0efdd8"
+  },
+  {
+    "child_record_id": "fresh-capture-record:b93da665c85e22ba747643fcb81b92fba0703358a7851fd57ed898f2c5a597b7",
+    "component": "1331870b0bf92b2e08b4997186e85ff64b52e97f367b94ae2b8fb39fe13e11f8",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:b3ce98d1663e82e997dc2ead73ad68d765a8fa7329bcd9c325a0bb0d1f1376c1",
+    "parent_record_id": "fresh-capture-record:8f6da9229d71001b8ffb7513587169ad136cb636a5fe7672340025605ae4149b"
+  },
+  {
+    "child_record_id": "fresh-capture-record:55fef508a18687a142c62c2c453f20689f322eae239ea97a4959336a0e159f46",
+    "component": "1331870b0bf92b2e08b4997186e85ff64b52e97f367b94ae2b8fb39fe13e11f8",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:54e07f8e7701a1eff70239dd155b045866506ddcb49067cfbceafde08da39dec",
+    "parent_record_id": "fresh-capture-record:04784b2b81c19d8b588fffd19d18130e37df2927214ff8a76e0491bfb9e8cc2a"
+  },
+  {
+    "child_record_id": "fresh-capture-record:beea5c58d69a4083dfb5f7cd735a4045662c1c534d1b7261ad3fb89bd8f9e54c",
+    "component": "1331870b0bf92b2e08b4997186e85ff64b52e97f367b94ae2b8fb39fe13e11f8",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:605f3020bdfac9bf820ae2c5b8c083a077b7544297a5bd92ab6f0ee1d28e5e9b",
+    "parent_record_id": "fresh-capture-record:4427b3973e4cab6c5e1dc1a27a7b2189dc1fc50187212b25f76b32d5bf05ccaf"
+  },
+  {
+    "child_record_id": "fresh-capture-record:4665e915fa2467a01f8384b608ce1aacffe9d388726de2c1e1a68816669540d4",
+    "component": "1331870b0bf92b2e08b4997186e85ff64b52e97f367b94ae2b8fb39fe13e11f8",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:d883cb4567e739833fdf8803cbf891396a1b103635ce2c04232a6a2b11d4b129",
+    "parent_record_id": "fresh-capture-record:6bf9c8913129e1b2bdbba3c6a6aaa0e639e4b11e1cf65f99b9b83143edf986bc"
+  },
+  {
+    "child_record_id": "fresh-capture-record:868db26a0ce75a5851c93f916ecef1fdc813e2025946896f215cbf5c095b0e7d",
+    "component": "1331870b0bf92b2e08b4997186e85ff64b52e97f367b94ae2b8fb39fe13e11f8",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:b4c700aecc8044b6ead0af59577d25e55e20ba65aff16551e4aedb06516006ab",
+    "parent_record_id": "fresh-capture-record:85fedaeddb7ac8358f5ee8d363df40144b6e45eb645f347dbe06dc919f909b96"
+  },
+  {
+    "child_record_id": "fresh-capture-record:f21dc5adc86e334c9ca392d22ff804e9b9db492b98fc9370b39db4dcbe18df34",
+    "component": "1331870b0bf92b2e08b4997186e85ff64b52e97f367b94ae2b8fb39fe13e11f8",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:2161ba0045be263727342c6730fd9753fce1ba269e8a1e08e9c9f619d1eb71bb",
+    "parent_record_id": "fresh-capture-record:1eba6e938179bb0e7896d7cd05c3c0ec988eff6ae2c4fce295a1129c8958a73e"
+  },
+  {
+    "child_record_id": "fresh-capture-record:871d5ece9abbec19fa18914c247335b073c0b8b7eaaf9d1397775eb1411cf75f",
+    "component": "7ede755c470a0ea964c8a3a31db88a67f2a3c5b0a4e11e90e4f9056ba884591c",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:4606d6faba98d3d388faa2a8c9693f3c5872a5edaaa50166091f0934797db815",
+    "parent_record_id": "fresh-capture-record:803d4ee705a36bf2812f6388b05834c35778c2bf7c8df0a5ff247dad69d24e87"
+  },
+  {
+    "child_record_id": "fresh-capture-record:d312c4402cf627da7aa0639f81a8fd933a621dabe43afe6d5b2c67b62190b802",
+    "component": "831035541ae19cafd493d0eaaa3327a579f21050b7790a55389139f7279f3ac7",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:c25929c9f07258c32a3ad6228f4e1161faf1ff8f2da091671b99a75da6dd6ebf",
+    "parent_record_id": "fresh-capture-record:ad674551ca052d25cc798d148648dcede5c72e569d72ca52c940bd56948c8fcd"
+  },
+  {
+    "child_record_id": "fresh-capture-record:067c5539c491cc7027bf8347345cd54282fe443a9ebd98d8130fc8f16b19667d",
+    "component": "d5dbc04cea0f2b35018680b285a2231c6851ac8626d23263292422539c3bc443",
+    "component_status": "reserved",
+    "eligible_current_group_bound_pair": true,
+    "exclusions": [],
+    "pair_id": "real-wzdx-pair-vkeys-v1:db83a15a3eba8af05fcfe3e9c3c463c4e26febf151dbe8da58315b9de83886d3",
+    "parent_record_id": "fresh-capture-record:8a5c3993a02bb7e0438cf7834dcf1a100c4e3b41f433aa9b613425f773de2636"
+  },
+  {
+    "child_record_id": "fresh-capture-record:fa5f839cc94f2a2c129b40551d63b3c634837d9443d08587c0e1164e158ff883",
+    "component": "6b466a20a72abdc1054dc258a41578f0916c790a0b4e98ba430276656ca81ff1",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:1a04cfc45218bc05c2da863ea3daefd8958375707e7ed2da568861d457e71e34",
+    "parent_record_id": "fresh-capture-record:0e4164157428128d8f505e0bc56109f7dbb68790febbb4d04795f32cc183a56f"
+  },
+  {
+    "child_record_id": "fresh-capture-record:7830b2d1b852b7ecc87b026222e831fed3bcf6db902dbb0f63312cd35e8e6ab1",
+    "component": "6b466a20a72abdc1054dc258a41578f0916c790a0b4e98ba430276656ca81ff1",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:da308678a5d52c2e4286e56b445d553ae8cc93afb464249e1e5d8e30673151e6",
+    "parent_record_id": "fresh-capture-record:f84c2595b8f25f2bdce8c853f8c241c6edf872424c65dc6a3fafcfd64515606d"
+  },
+  {
+    "child_record_id": "fresh-capture-record:3ec843a294a98961cb38c883ee7bbcced779e1e373e07b75e0a4d481c074dea8",
+    "component": "6b466a20a72abdc1054dc258a41578f0916c790a0b4e98ba430276656ca81ff1",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:e053d0f562a998a37a0df0912261310ff78a73798154d81fc6590e443ca312f7",
+    "parent_record_id": "fresh-capture-record:95208f2078e5ce655cc515814714e7410dd98a1348b9769223c626917bc7e2cc"
+  },
+  {
+    "child_record_id": "fresh-capture-record:cfd06b7a6b1cd3446b7e2a8c44e421cbd062163c93f54f43a290badbf44acb2e",
+    "component": "6b466a20a72abdc1054dc258a41578f0916c790a0b4e98ba430276656ca81ff1",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:280946ba4ea23066b0f44d3f421a9fbb840dfcb947b64253d65d12922c448a92",
+    "parent_record_id": "fresh-capture-record:b687587e3d3af89426fe66a49abc93d1b798e26561356e34057871c40749a034"
+  },
+  {
+    "child_record_id": "fresh-capture-record:d6cc4d01eaea87448286865cb555ec3572a855efeb476e0b9233b001c658b351",
+    "component": "6b466a20a72abdc1054dc258a41578f0916c790a0b4e98ba430276656ca81ff1",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:551df06eb488671f19ee286226e513175e07237dd50610d2679c63b802182ae0",
+    "parent_record_id": "fresh-capture-record:379b754e8f607b414bc757375055da2ac44425cce17fc7acf25175ce1518f980"
+  },
+  {
+    "child_record_id": "fresh-capture-record:acad7f4a829cac0ca4d930c783b12ae88577168a0ac235de9baac6b6823c366f",
+    "component": "6b466a20a72abdc1054dc258a41578f0916c790a0b4e98ba430276656ca81ff1",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:0c46abea0737c754a16f4b039c471ca68afefe7926275f50b96fa1308d696e67",
+    "parent_record_id": "fresh-capture-record:26959f0e78d466d251a971fd5825397af12103427e8f3ad19145aa31aa0c2afc"
+  },
+  {
+    "child_record_id": "fresh-capture-record:a04f1ceec770de846ef068f4558835a3206be966c3b1f3cc4089a298bb5c56bf",
+    "component": "6b466a20a72abdc1054dc258a41578f0916c790a0b4e98ba430276656ca81ff1",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:6c79b4eb51dffd31bb543bb0594a6ce6b4646191cd384b6943724de402482268",
+    "parent_record_id": "fresh-capture-record:59526daaea31a3fb5d665cf3ef8639c595476fd3d29d992ad771c8f362a6d391"
+  },
+  {
+    "child_record_id": "fresh-capture-record:17e5fcf5ece158d4538c381877ac2e409497124df18b14c6af83313d82f7c894",
+    "component": "6b466a20a72abdc1054dc258a41578f0916c790a0b4e98ba430276656ca81ff1",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:f5282262abff7fb7d77497d5942f6ec6006beb9fc59cc7c289919579300b4821",
+    "parent_record_id": "fresh-capture-record:640af6cc03d78ed5a14737047fd8d74005c499705fbc5c8f7ed33a2ac081cd87"
+  },
+  {
+    "child_record_id": "fresh-capture-record:b5b23f74177b797323b4f0c71b84b25fa5e94c17d559c85779ad21aaa15f9e11",
+    "component": "6b466a20a72abdc1054dc258a41578f0916c790a0b4e98ba430276656ca81ff1",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:d7709e71c75187340fceb4cba509573224184e8d4c5245a549735055d46690b1",
+    "parent_record_id": "fresh-capture-record:2fc49c54198a9d6ae675407f23f74ab869425c84920994f358522696f915170f"
+  },
+  {
+    "child_record_id": "fresh-capture-record:767d5066b1b9dbe80fc221dec99ee9e3d9c52a457188826fc8960fb339cdcf58",
+    "component": "6b466a20a72abdc1054dc258a41578f0916c790a0b4e98ba430276656ca81ff1",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:ff5b401f7c62f4ba82cb707805267a01fdcc108a4d2e323a32192e0c721379e4",
+    "parent_record_id": "fresh-capture-record:ef59c01ff24f930dbdae680b0958a680394a8af31525a276d2547fa8cd5a99d5"
+  },
+  {
+    "child_record_id": "fresh-capture-record:f30176b884f68bf1b9294785ca167824d0231359a1752f2d7e49d2c18ae05c72",
+    "component": "6b466a20a72abdc1054dc258a41578f0916c790a0b4e98ba430276656ca81ff1",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:ef365b37f9e68def8aa255464fe09e1f1f2874de81986672c0559fd09e08616f",
+    "parent_record_id": "fresh-capture-record:256eec3ab3b18a403277c4893a6d459708db0800afa35ac175fb9cba620b5c3f"
+  },
+  {
+    "child_record_id": "fresh-capture-record:34888164ed9e5baf42e07107b05de504196a3767782a2b403d82004258951788",
+    "component": "6b466a20a72abdc1054dc258a41578f0916c790a0b4e98ba430276656ca81ff1",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:f5edcc5c6ebb27e0c2cbbd6bb6db9fa67f8f809b3ebd427a7666b3c0343f593d",
+    "parent_record_id": "fresh-capture-record:399098784f48572f917e7a46d055ece22e28f2b07890223aa9f758ec21a3ef5f"
+  },
+  {
+    "child_record_id": "fresh-capture-record:a46d9015c14d06b5a01fe1903cfa29c8bd88bdbfe55e52140f63feef8eb5eb4c",
+    "component": "6b466a20a72abdc1054dc258a41578f0916c790a0b4e98ba430276656ca81ff1",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:9a7032efc720e0adec349a4060055599e712ebe2aacdcc322ec8e4fd57375696",
+    "parent_record_id": "fresh-capture-record:8c89672e08acc62b5c5f8a0c0d1205524cad48206f7db02bc60231f33a9c3c8c"
+  },
+  {
+    "child_record_id": "fresh-capture-record:77881e247439d92fa928f8433bd2adf3c3ebfdeb4e2bc488dc8495d052686723",
+    "component": "6b466a20a72abdc1054dc258a41578f0916c790a0b4e98ba430276656ca81ff1",
+    "component_status": "quarantined",
+    "eligible_current_group_bound_pair": false,
+    "exclusions": [
+      "COMPONENT_NOT_POLICY_ELIGIBLE_SPLIT"
+    ],
+    "pair_id": "real-wzdx-pair-vkeys-v1:4ad59f650130b5b11bfa9054b9fd7a79118a23e8f8e080317462c754b1708c03",
+    "parent_record_id": "fresh-capture-record:8ef21b6ea79e669ba6d0a59bb0c2a7c3dea39982f7d49ddea4cc50965740f2b1"
+  }
+]

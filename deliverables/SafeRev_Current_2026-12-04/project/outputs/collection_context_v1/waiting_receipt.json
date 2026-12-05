@@ -1,0 +1,9 @@
+{
+  "status": "WAITING_FOR_APPROVED_WINDOW",
+  "pid": 90372,
+  "card_sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c",
+  "started_at": "2026-10-14T00:32:18.001939+00:00",
+  "starts_at": "2026-10-14T01:00:00+00:00",
+  "max_wait_seconds": 3600,
+  "max_requests": 1
+}

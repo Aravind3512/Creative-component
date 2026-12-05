@@ -1,0 +1,8 @@
+{
+  "id": "continue-saferev-goal-first-delivery",
+  "rrule": "FREQ=HOURLY;INTERVAL=5",
+  "status": "ACTIVE",
+  "target_thread_id": "01a1480f-fcef-77b2-997c-6f4c95b54cf1",
+  "exact_prompt_match": true,
+  "prompt_sha256": "2861d0ba55a7b847059ab93f86e7e44d22bdd9811818057f063a3d6e97ab696e"
+}

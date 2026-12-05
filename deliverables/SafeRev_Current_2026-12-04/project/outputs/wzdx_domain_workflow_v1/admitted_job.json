@@ -1,0 +1,584 @@
+{
+  "job_id": "8708cf414351735bde4b54c06a3f926635827814aa5e8ea9dd4c365288289b12",
+  "catalog_id": "LOCAL_RESEARCH-wzdx-domain-walkthrough-v1",
+  "packet": {
+    "version": "research-packet-v1",
+    "material_kind": "REGISTERED_DEVELOPMENT",
+    "context": {
+      "relation": "OTHER",
+      "current_source": {
+        "family": "WZDX",
+        "provider_id": "Iowa DOT",
+        "message_id": "wzdx-event:7e2dbbbb203a374454092a1071723beae2f8bdf9061ddb16f85a5ba26bd2b817",
+        "version_id": "24d9af018e797d23856df8ae9eebd669047e456b40850da0de50a510c6a9b2dd",
+        "raw_sha256": "e836fdf5577df1e451bad812ccf98be1b22dd486e4fe2e3b7137b7c35cb21a8d"
+      },
+      "header_only": false,
+      "declared_predecessors": [],
+      "available_direct_predecessors": [],
+      "missing_direct_predecessors": [],
+      "missing_older_predecessors": [],
+      "older_context_status": "UNKNOWN",
+      "context_reason": "Source-clock observation ordering does not establish direct ancestry"
+    },
+    "documents": [
+      {
+        "source": {
+          "family": "WZDX",
+          "provider_id": "Iowa DOT",
+          "message_id": "wzdx-event:7e2dbbbb203a374454092a1071723beae2f8bdf9061ddb16f85a5ba26bd2b817",
+          "version_id": "d16f4ecde7f3ca7da40bb6d596564234e04c450ddebd9441d252443b30f652a6",
+          "raw_sha256": "93bc9fb06b975be4254399bae07b257169946930c84ec40411f3296c5c4519c3"
+        },
+        "fields": [
+          {
+            "field_path": "/",
+            "field_index": 0,
+            "text": "{\"features\":[{\"geometry\":{\"coordinates\":[[-92.695809,41.288789],[-92.695809,41.288789]],\"type\":\"MultiPoint\"},\"id\":\"OpenTMS-Event24619017995\",\"properties\":{\"beginning_accuracy\":\"estimated\",\"beginning_cross_street\":\"92E-178.1\",\"beginning_milepost\":178.1,\"core_details\":{\"data_source_id\":\"IowaDOT-WZDx\",\"description\":\"Between County Road T25 and IA 163 (near Beacon). Road construction. Temporary traffic lights. Height limit in effect. Height limit 15'0\\\". Starting October 19, 2026 at 8:00AM CDT until October 22, 2026 at about 6:00PM CDT. Full schedule below: • October 19, 8:00AM - October 22, 6:00PM Comment: Chariton RCE (800-881-5778) - Mahaska County\",\"direction\":\"eastbound\",\"event_type\":\"work-zone\",\"road_names\":[\"IA-92\"],\"update_date\":\"2026-10-13T22:16:32Z\"},\"end_date\":\"2026-10-22T23:00:00Z\",\"end_date_accuracy\":\"estimated\",\"ending_accuracy\":\"estimated\",\"ending_cross_street\":\"92E-178.1\",\"ending_milepost\":178.1,\"lanes\":[{\"order\":1,\"status\":\"open\",\"type\":\"shoulder\"},{\"order\":2,\"status\":\"open\",\"type\":\"general\"},{\"order\":3,\"status\":\"open\",\"type\":\"shoulder\"}],\"location_method\":\"unknown\",\"restrictions\":[{\"type\":\"reduced-height\",\"unit\":\"centimeters\",\"value\":457.0}],\"start_date\":\"2026-10-19T13:00:00Z\",\"start_date_accuracy\":\"estimated\",\"types_of_work\":[{\"type_name\":\"surface-work\"}],\"vehicle_impact\":\"all-lanes-open\"},\"type\":\"Feature\"}],\"road_event_feed_info\":{\"data_sources\":[{\"data_source_id\":\"IowaDOT-WZDx\",\"organization_name\":\"Iowa DOT\"}],\"publisher\":\"Iowa DOT\",\"update_date\":\"2026-10-14T05:11:36Z\",\"version\":\"4.0\"},\"type\":\"FeatureCollection\"}"
+          },
+          {
+            "field_path": "/features/0/id",
+            "field_index": 0,
+            "text": "OpenTMS-Event24619017995"
+          },
+          {
+            "field_path": "/features/0/geometry",
+            "field_index": 0,
+            "text": "{\"coordinates\":[[-92.695809,41.288789],[-92.695809,41.288789]],\"type\":\"MultiPoint\"}"
+          },
+          {
+            "field_path": "/features/0/properties/core_details/road_names",
+            "field_index": 0,
+            "text": "[\"IA-92\"]"
+          },
+          {
+            "field_path": "/features/0/properties/core_details/direction",
+            "field_index": 0,
+            "text": "eastbound"
+          },
+          {
+            "field_path": "/features/0/properties/vehicle_impact",
+            "field_index": 0,
+            "text": "all-lanes-open"
+          },
+          {
+            "field_path": "/features/0/properties/start_date",
+            "field_index": 0,
+            "text": "2026-10-19T13:00:00Z"
+          },
+          {
+            "field_path": "/features/0/properties/end_date",
+            "field_index": 0,
+            "text": "2026-10-22T23:00:00Z"
+          },
+          {
+            "field_path": "/features/0/properties/start_date_accuracy",
+            "field_index": 0,
+            "text": "estimated"
+          },
+          {
+            "field_path": "/features/0/properties/end_date_accuracy",
+            "field_index": 0,
+            "text": "estimated"
+          }
+        ]
+      },
+      {
+        "source": {
+          "family": "WZDX",
+          "provider_id": "Iowa DOT",
+          "message_id": "wzdx-event:7e2dbbbb203a374454092a1071723beae2f8bdf9061ddb16f85a5ba26bd2b817",
+          "version_id": "24d9af018e797d23856df8ae9eebd669047e456b40850da0de50a510c6a9b2dd",
+          "raw_sha256": "e836fdf5577df1e451bad812ccf98be1b22dd486e4fe2e3b7137b7c35cb21a8d"
+        },
+        "fields": [
+          {
+            "field_path": "/",
+            "field_index": 0,
+            "text": "{\"features\":[{\"geometry\":{\"coordinates\":[[-92.695809,41.288789],[-92.695809,41.288789]],\"type\":\"MultiPoint\"},\"id\":\"OpenTMS-Event24619017995\",\"properties\":{\"beginning_accuracy\":\"estimated\",\"beginning_cross_street\":\"92E-178.1\",\"beginning_milepost\":178.1,\"core_details\":{\"data_source_id\":\"IowaDOT-WZDx\",\"description\":\"Between County Road T25 and IA 163 (near Beacon). Road construction work is in progress. Look out for temporary traffic lights. There is a height limit in effect. Height limit 15'0\\\". Until Friday, at about 6:00PM CDT. Full schedule below: • October 14, 8:00AM - October 16, 6:00PM Comment: Chariton RCE (800-881-5778) - Mahaska County\",\"direction\":\"eastbound\",\"event_type\":\"work-zone\",\"road_names\":[\"IA-92\"],\"update_date\":\"2026-10-14T23:22:59Z\"},\"end_date\":\"2026-10-16T23:00:00Z\",\"end_date_accuracy\":\"estimated\",\"ending_accuracy\":\"estimated\",\"ending_cross_street\":\"92E-178.1\",\"ending_milepost\":178.1,\"lanes\":[{\"order\":1,\"status\":\"open\",\"type\":\"shoulder\"},{\"order\":2,\"status\":\"open\",\"type\":\"general\"},{\"order\":3,\"status\":\"open\",\"type\":\"shoulder\"}],\"location_method\":\"unknown\",\"restrictions\":[{\"type\":\"reduced-height\",\"unit\":\"centimeters\",\"value\":457.0}],\"start_date\":\"2026-10-14T13:00:00Z\",\"start_date_accuracy\":\"estimated\",\"types_of_work\":[{\"type_name\":\"surface-work\"}],\"vehicle_impact\":\"all-lanes-open\"},\"type\":\"Feature\"}],\"road_event_feed_info\":{\"data_sources\":[{\"data_source_id\":\"IowaDOT-WZDx\",\"organization_name\":\"Iowa DOT\"}],\"publisher\":\"Iowa DOT\",\"update_date\":\"2026-10-15T12:43:22Z\",\"version\":\"4.0\"},\"type\":\"FeatureCollection\"}"
+          },
+          {
+            "field_path": "/features/0/id",
+            "field_index": 0,
+            "text": "OpenTMS-Event24619017995"
+          },
+          {
+            "field_path": "/features/0/geometry",
+            "field_index": 0,
+            "text": "{\"coordinates\":[[-92.695809,41.288789],[-92.695809,41.288789]],\"type\":\"MultiPoint\"}"
+          },
+          {
+            "field_path": "/features/0/properties/core_details/road_names",
+            "field_index": 0,
+            "text": "[\"IA-92\"]"
+          },
+          {
+            "field_path": "/features/0/properties/core_details/direction",
+            "field_index": 0,
+            "text": "eastbound"
+          },
+          {
+            "field_path": "/features/0/properties/vehicle_impact",
+            "field_index": 0,
+            "text": "all-lanes-open"
+          },
+          {
+            "field_path": "/features/0/properties/start_date",
+            "field_index": 0,
+            "text": "2026-10-14T13:00:00Z"
+          },
+          {
+            "field_path": "/features/0/properties/end_date",
+            "field_index": 0,
+            "text": "2026-10-16T23:00:00Z"
+          },
+          {
+            "field_path": "/features/0/properties/start_date_accuracy",
+            "field_index": 0,
+            "text": "estimated"
+          },
+          {
+            "field_path": "/features/0/properties/end_date_accuracy",
+            "field_index": 0,
+            "text": "estimated"
+          }
+        ]
+      }
+    ],
+    "prior_claims": [
+      {
+        "contract_version": "scoped-claim-v1",
+        "claim_id": "wzdx-claim:1af96d45ad018a99587d6851c2993f01855c5910b2e147f04ecdf9a2ed90eff0",
+        "entity": "wzdx-event:7e2dbbbb203a374454092a1071723beae2f8bdf9061ddb16f85a5ba26bd2b817",
+        "predicate": "vehicle_impact",
+        "value": "all-lanes-open",
+        "active": true,
+        "geography": {
+          "status": "KNOWN",
+          "identifiers": [
+            {
+              "namespace": "wzdx-exact-geojson",
+              "identifier": "13613e7d54b47f48674faee9ae7488afd7b62729d8f97c1f7b146f2c964971e8",
+              "kind": "geography"
+            }
+          ],
+          "description": null,
+          "reason": null
+        },
+        "affected_scope": {
+          "status": "KNOWN",
+          "identifiers": [
+            {
+              "namespace": "wzdx-declared-roads",
+              "identifier": "c0777cbbf93d3be84b6cf3c45ddc52a33fe600737ecdfd2ca284e000d126e9d3",
+              "kind": "road"
+            },
+            {
+              "namespace": "wzdx-declared-direction",
+              "identifier": "eastbound",
+              "kind": "direction"
+            }
+          ],
+          "reason": null
+        },
+        "validity_periods": [
+          {
+            "start": {
+              "status": "UNKNOWN",
+              "instant": null,
+              "reason": "Schedule values do not establish assertion applicability"
+            },
+            "end": {
+              "status": "UNKNOWN",
+              "instant": null,
+              "reason": "No inferred expiration or reopening"
+            }
+          }
+        ],
+        "source": {
+          "family": "WZDX",
+          "provider_id": "Iowa DOT",
+          "message_id": "wzdx-event:7e2dbbbb203a374454092a1071723beae2f8bdf9061ddb16f85a5ba26bd2b817",
+          "version_id": "d16f4ecde7f3ca7da40bb6d596564234e04c450ddebd9441d252443b30f652a6",
+          "raw_sha256": "93bc9fb06b975be4254399bae07b257169946930c84ec40411f3296c5c4519c3"
+        },
+        "citations": [
+          {
+            "source": {
+              "family": "WZDX",
+              "provider_id": "Iowa DOT",
+              "message_id": "wzdx-event:7e2dbbbb203a374454092a1071723beae2f8bdf9061ddb16f85a5ba26bd2b817",
+              "version_id": "d16f4ecde7f3ca7da40bb6d596564234e04c450ddebd9441d252443b30f652a6",
+              "raw_sha256": "93bc9fb06b975be4254399bae07b257169946930c84ec40411f3296c5c4519c3"
+            },
+            "field_path": "/features/0/id",
+            "field_index": 0,
+            "start": 0,
+            "end": 24,
+            "quote": "OpenTMS-Event24619017995"
+          },
+          {
+            "source": {
+              "family": "WZDX",
+              "provider_id": "Iowa DOT",
+              "message_id": "wzdx-event:7e2dbbbb203a374454092a1071723beae2f8bdf9061ddb16f85a5ba26bd2b817",
+              "version_id": "d16f4ecde7f3ca7da40bb6d596564234e04c450ddebd9441d252443b30f652a6",
+              "raw_sha256": "93bc9fb06b975be4254399bae07b257169946930c84ec40411f3296c5c4519c3"
+            },
+            "field_path": "/features/0/geometry",
+            "field_index": 0,
+            "start": 0,
+            "end": 83,
+            "quote": "{\"coordinates\":[[-92.695809,41.288789],[-92.695809,41.288789]],\"type\":\"MultiPoint\"}"
+          },
+          {
+            "source": {
+              "family": "WZDX",
+              "provider_id": "Iowa DOT",
+              "message_id": "wzdx-event:7e2dbbbb203a374454092a1071723beae2f8bdf9061ddb16f85a5ba26bd2b817",
+              "version_id": "d16f4ecde7f3ca7da40bb6d596564234e04c450ddebd9441d252443b30f652a6",
+              "raw_sha256": "93bc9fb06b975be4254399bae07b257169946930c84ec40411f3296c5c4519c3"
+            },
+            "field_path": "/features/0/properties/core_details/road_names",
+            "field_index": 0,
+            "start": 0,
+            "end": 9,
+            "quote": "[\"IA-92\"]"
+          },
+          {
+            "source": {
+              "family": "WZDX",
+              "provider_id": "Iowa DOT",
+              "message_id": "wzdx-event:7e2dbbbb203a374454092a1071723beae2f8bdf9061ddb16f85a5ba26bd2b817",
+              "version_id": "d16f4ecde7f3ca7da40bb6d596564234e04c450ddebd9441d252443b30f652a6",
+              "raw_sha256": "93bc9fb06b975be4254399bae07b257169946930c84ec40411f3296c5c4519c3"
+            },
+            "field_path": "/features/0/properties/core_details/direction",
+            "field_index": 0,
+            "start": 0,
+            "end": 9,
+            "quote": "eastbound"
+          },
+          {
+            "source": {
+              "family": "WZDX",
+              "provider_id": "Iowa DOT",
+              "message_id": "wzdx-event:7e2dbbbb203a374454092a1071723beae2f8bdf9061ddb16f85a5ba26bd2b817",
+              "version_id": "d16f4ecde7f3ca7da40bb6d596564234e04c450ddebd9441d252443b30f652a6",
+              "raw_sha256": "93bc9fb06b975be4254399bae07b257169946930c84ec40411f3296c5c4519c3"
+            },
+            "field_path": "/features/0/properties/vehicle_impact",
+            "field_index": 0,
+            "start": 0,
+            "end": 14,
+            "quote": "all-lanes-open"
+          }
+        ]
+      },
+      {
+        "contract_version": "scoped-claim-v1",
+        "claim_id": "wzdx-claim:54be6ea9f307fd9bc770525288f385ec58f20b6d7be68a0b0cd54befd427b240",
+        "entity": "wzdx-event:7e2dbbbb203a374454092a1071723beae2f8bdf9061ddb16f85a5ba26bd2b817",
+        "predicate": "scheduled_start",
+        "value": "{\"accuracy\":\"estimated\",\"instant\":\"2026-10-19T13:00:00+00:00\"}",
+        "active": true,
+        "geography": {
+          "status": "KNOWN",
+          "identifiers": [
+            {
+              "namespace": "wzdx-exact-geojson",
+              "identifier": "13613e7d54b47f48674faee9ae7488afd7b62729d8f97c1f7b146f2c964971e8",
+              "kind": "geography"
+            }
+          ],
+          "description": null,
+          "reason": null
+        },
+        "affected_scope": {
+          "status": "KNOWN",
+          "identifiers": [
+            {
+              "namespace": "wzdx-declared-roads",
+              "identifier": "c0777cbbf93d3be84b6cf3c45ddc52a33fe600737ecdfd2ca284e000d126e9d3",
+              "kind": "road"
+            },
+            {
+              "namespace": "wzdx-declared-direction",
+              "identifier": "eastbound",
+              "kind": "direction"
+            }
+          ],
+          "reason": null
+        },
+        "validity_periods": [
+          {
+            "start": {
+              "status": "UNKNOWN",
+              "instant": null,
+              "reason": "Schedule values do not establish assertion applicability"
+            },
+            "end": {
+              "status": "UNKNOWN",
+              "instant": null,
+              "reason": "No inferred expiration or reopening"
+            }
+          }
+        ],
+        "source": {
+          "family": "WZDX",
+          "provider_id": "Iowa DOT",
+          "message_id": "wzdx-event:7e2dbbbb203a374454092a1071723beae2f8bdf9061ddb16f85a5ba26bd2b817",
+          "version_id": "d16f4ecde7f3ca7da40bb6d596564234e04c450ddebd9441d252443b30f652a6",
+          "raw_sha256": "93bc9fb06b975be4254399bae07b257169946930c84ec40411f3296c5c4519c3"
+        },
+        "citations": [
+          {
+            "source": {
+              "family": "WZDX",
+              "provider_id": "Iowa DOT",
+              "message_id": "wzdx-event:7e2dbbbb203a374454092a1071723beae2f8bdf9061ddb16f85a5ba26bd2b817",
+              "version_id": "d16f4ecde7f3ca7da40bb6d596564234e04c450ddebd9441d252443b30f652a6",
+              "raw_sha256": "93bc9fb06b975be4254399bae07b257169946930c84ec40411f3296c5c4519c3"
+            },
+            "field_path": "/features/0/id",
+            "field_index": 0,
+            "start": 0,
+            "end": 24,
+            "quote": "OpenTMS-Event24619017995"
+          },
+          {
+            "source": {
+              "family": "WZDX",
+              "provider_id": "Iowa DOT",
+              "message_id": "wzdx-event:7e2dbbbb203a374454092a1071723beae2f8bdf9061ddb16f85a5ba26bd2b817",
+              "version_id": "d16f4ecde7f3ca7da40bb6d596564234e04c450ddebd9441d252443b30f652a6",
+              "raw_sha256": "93bc9fb06b975be4254399bae07b257169946930c84ec40411f3296c5c4519c3"
+            },
+            "field_path": "/features/0/geometry",
+            "field_index": 0,
+            "start": 0,
+            "end": 83,
+            "quote": "{\"coordinates\":[[-92.695809,41.288789],[-92.695809,41.288789]],\"type\":\"MultiPoint\"}"
+          },
+          {
+            "source": {
+              "family": "WZDX",
+              "provider_id": "Iowa DOT",
+              "message_id": "wzdx-event:7e2dbbbb203a374454092a1071723beae2f8bdf9061ddb16f85a5ba26bd2b817",
+              "version_id": "d16f4ecde7f3ca7da40bb6d596564234e04c450ddebd9441d252443b30f652a6",
+              "raw_sha256": "93bc9fb06b975be4254399bae07b257169946930c84ec40411f3296c5c4519c3"
+            },
+            "field_path": "/features/0/properties/core_details/road_names",
+            "field_index": 0,
+            "start": 0,
+            "end": 9,
+            "quote": "[\"IA-92\"]"
+          },
+          {
+            "source": {
+              "family": "WZDX",
+              "provider_id": "Iowa DOT",
+              "message_id": "wzdx-event:7e2dbbbb203a374454092a1071723beae2f8bdf9061ddb16f85a5ba26bd2b817",
+              "version_id": "d16f4ecde7f3ca7da40bb6d596564234e04c450ddebd9441d252443b30f652a6",
+              "raw_sha256": "93bc9fb06b975be4254399bae07b257169946930c84ec40411f3296c5c4519c3"
+            },
+            "field_path": "/features/0/properties/core_details/direction",
+            "field_index": 0,
+            "start": 0,
+            "end": 9,
+            "quote": "eastbound"
+          },
+          {
+            "source": {
+              "family": "WZDX",
+              "provider_id": "Iowa DOT",
+              "message_id": "wzdx-event:7e2dbbbb203a374454092a1071723beae2f8bdf9061ddb16f85a5ba26bd2b817",
+              "version_id": "d16f4ecde7f3ca7da40bb6d596564234e04c450ddebd9441d252443b30f652a6",
+              "raw_sha256": "93bc9fb06b975be4254399bae07b257169946930c84ec40411f3296c5c4519c3"
+            },
+            "field_path": "/features/0/properties/start_date",
+            "field_index": 0,
+            "start": 0,
+            "end": 20,
+            "quote": "2026-10-19T13:00:00Z"
+          },
+          {
+            "source": {
+              "family": "WZDX",
+              "provider_id": "Iowa DOT",
+              "message_id": "wzdx-event:7e2dbbbb203a374454092a1071723beae2f8bdf9061ddb16f85a5ba26bd2b817",
+              "version_id": "d16f4ecde7f3ca7da40bb6d596564234e04c450ddebd9441d252443b30f652a6",
+              "raw_sha256": "93bc9fb06b975be4254399bae07b257169946930c84ec40411f3296c5c4519c3"
+            },
+            "field_path": "/features/0/properties/start_date_accuracy",
+            "field_index": 0,
+            "start": 0,
+            "end": 9,
+            "quote": "estimated"
+          }
+        ]
+      },
+      {
+        "contract_version": "scoped-claim-v1",
+        "claim_id": "wzdx-claim:60dc91b2740fbbdd3d0528e3a1b9958e38bf5f6d809e7cf0ba7c21d2b45517d8",
+        "entity": "wzdx-event:7e2dbbbb203a374454092a1071723beae2f8bdf9061ddb16f85a5ba26bd2b817",
+        "predicate": "scheduled_end",
+        "value": "{\"accuracy\":\"estimated\",\"instant\":\"2026-10-22T23:00:00+00:00\"}",
+        "active": true,
+        "geography": {
+          "status": "KNOWN",
+          "identifiers": [
+            {
+              "namespace": "wzdx-exact-geojson",
+              "identifier": "13613e7d54b47f48674faee9ae7488afd7b62729d8f97c1f7b146f2c964971e8",
+              "kind": "geography"
+            }
+          ],
+          "description": null,
+          "reason": null
+        },
+        "affected_scope": {
+          "status": "KNOWN",
+          "identifiers": [
+            {
+              "namespace": "wzdx-declared-roads",
+              "identifier": "c0777cbbf93d3be84b6cf3c45ddc52a33fe600737ecdfd2ca284e000d126e9d3",
+              "kind": "road"
+            },
+            {
+              "namespace": "wzdx-declared-direction",
+              "identifier": "eastbound",
+              "kind": "direction"
+            }
+          ],
+          "reason": null
+        },
+        "validity_periods": [
+          {
+            "start": {
+              "status": "UNKNOWN",
+              "instant": null,
+              "reason": "Schedule values do not establish assertion applicability"
+            },
+            "end": {
+              "status": "UNKNOWN",
+              "instant": null,
+              "reason": "No inferred expiration or reopening"
+            }
+          }
+        ],
+        "source": {
+          "family": "WZDX",
+          "provider_id": "Iowa DOT",
+          "message_id": "wzdx-event:7e2dbbbb203a374454092a1071723beae2f8bdf9061ddb16f85a5ba26bd2b817",
+          "version_id": "d16f4ecde7f3ca7da40bb6d596564234e04c450ddebd9441d252443b30f652a6",
+          "raw_sha256": "93bc9fb06b975be4254399bae07b257169946930c84ec40411f3296c5c4519c3"
+        },
+        "citations": [
+          {
+            "source": {
+              "family": "WZDX",
+              "provider_id": "Iowa DOT",
+              "message_id": "wzdx-event:7e2dbbbb203a374454092a1071723beae2f8bdf9061ddb16f85a5ba26bd2b817",
+              "version_id": "d16f4ecde7f3ca7da40bb6d596564234e04c450ddebd9441d252443b30f652a6",
+              "raw_sha256": "93bc9fb06b975be4254399bae07b257169946930c84ec40411f3296c5c4519c3"
+            },
+            "field_path": "/features/0/id",
+            "field_index": 0,
+            "start": 0,
+            "end": 24,
+            "quote": "OpenTMS-Event24619017995"
+          },
+          {
+            "source": {
+              "family": "WZDX",
+              "provider_id": "Iowa DOT",
+              "message_id": "wzdx-event:7e2dbbbb203a374454092a1071723beae2f8bdf9061ddb16f85a5ba26bd2b817",
+              "version_id": "d16f4ecde7f3ca7da40bb6d596564234e04c450ddebd9441d252443b30f652a6",
+              "raw_sha256": "93bc9fb06b975be4254399bae07b257169946930c84ec40411f3296c5c4519c3"
+            },
+            "field_path": "/features/0/geometry",
+            "field_index": 0,
+            "start": 0,
+            "end": 83,
+            "quote": "{\"coordinates\":[[-92.695809,41.288789],[-92.695809,41.288789]],\"type\":\"MultiPoint\"}"
+          },
+          {
+            "source": {
+              "family": "WZDX",
+              "provider_id": "Iowa DOT",
+              "message_id": "wzdx-event:7e2dbbbb203a374454092a1071723beae2f8bdf9061ddb16f85a5ba26bd2b817",
+              "version_id": "d16f4ecde7f3ca7da40bb6d596564234e04c450ddebd9441d252443b30f652a6",
+              "raw_sha256": "93bc9fb06b975be4254399bae07b257169946930c84ec40411f3296c5c4519c3"
+            },
+            "field_path": "/features/0/properties/core_details/road_names",
+            "field_index": 0,
+            "start": 0,
+            "end": 9,
+            "quote": "[\"IA-92\"]"
+          },
+          {
+            "source": {
+              "family": "WZDX",
+              "provider_id": "Iowa DOT",
+              "message_id": "wzdx-event:7e2dbbbb203a374454092a1071723beae2f8bdf9061ddb16f85a5ba26bd2b817",
+              "version_id": "d16f4ecde7f3ca7da40bb6d596564234e04c450ddebd9441d252443b30f652a6",
+              "raw_sha256": "93bc9fb06b975be4254399bae07b257169946930c84ec40411f3296c5c4519c3"
+            },
+            "field_path": "/features/0/properties/core_details/direction",
+            "field_index": 0,
+            "start": 0,
+            "end": 9,
+            "quote": "eastbound"
+          },
+          {
+            "source": {
+              "family": "WZDX",
+              "provider_id": "Iowa DOT",
+              "message_id": "wzdx-event:7e2dbbbb203a374454092a1071723beae2f8bdf9061ddb16f85a5ba26bd2b817",
+              "version_id": "d16f4ecde7f3ca7da40bb6d596564234e04c450ddebd9441d252443b30f652a6",
+              "raw_sha256": "93bc9fb06b975be4254399bae07b257169946930c84ec40411f3296c5c4519c3"
+            },
+            "field_path": "/features/0/properties/end_date",
+            "field_index": 0,
+            "start": 0,
+            "end": 20,
+            "quote": "2026-10-22T23:00:00Z"
+          },
+          {
+            "source": {
+              "family": "WZDX",
+              "provider_id": "Iowa DOT",
+              "message_id": "wzdx-event:7e2dbbbb203a374454092a1071723beae2f8bdf9061ddb16f85a5ba26bd2b817",
+              "version_id": "d16f4ecde7f3ca7da40bb6d596564234e04c450ddebd9441d252443b30f652a6",
+              "raw_sha256": "93bc9fb06b975be4254399bae07b257169946930c84ec40411f3296c5c4519c3"
+            },
+            "field_path": "/features/0/properties/end_date_accuracy",
+            "field_index": 0,
+            "start": 0,
+            "end": 9,
+            "quote": "estimated"
+          }
+        ]
+      }
+    ],
+    "prior_inventory_complete": false,
+    "inventory_reason": "Only observed four-predicate inventory; missing: event_status",
+    "admission_receipt": null,
+    "development_proof": null
+  },
+  "permit": {
+    "purpose": "LOCAL_RESEARCH",
+    "catalog_id": "LOCAL_RESEARCH-wzdx-domain-walkthrough-v1",
+    "packet_sha256": "442f9cb5effce372dceb0ceb1fe7328bdcde7ab38f787a4ee4fd68ca2d1c734a",
+    "expected_state_sha256": "02fe8525165cd5e0b2e385b580786790a574327fc7d03a3bf1f1aa172eec69e1",
+    "method": "structured",
+    "implementation_sha256": "f674df304877cfa4de935455fa0d7959ee6f4f0c4df9ee48920e5b573bcc483b",
+    "model_config_sha256": "dd163e12108477bc55d2f81c27fa43617391761a94abc271c29aeb0582e4836e",
+    "allow_apply": false,
+    "issued_by": "LOCAL_USER_WORKFLOW"
+  },
+  "method": "structured",
+  "status": "PENDING",
+  "outcome": {}
+}

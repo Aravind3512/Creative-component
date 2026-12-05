@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "protected_count": 322,
+  "unchanged": 317,
+  "changed": [
+    "docs/PROJECT_REQUIREMENTS.md",
+    "docs/PROJECT_WORKLOG.md",
+    "docs/project/ARCHITECTURE.md",
+    "docs/project/STATE.md",
+    "docs/project/DECISIONS.md"
+  ],
+  "submitted_W6_report_sha256": "f5ca71024a2864e7bd972c920716f9f7f2adb984a4284b0469165b22ba499b37",
+  "submitted_W6_report_matches": true,
+  "historical_W6_manifest_matches": 7,
+  "historical_W6_manifest_entries": 12,
+  "historical_W6_manifest_mismatches": [
+    "app.py",
+    "README.md",
+    "src/saferev/annotations.py",
+    "src/saferev/research_ui.py",
+    "tests/test_annotations.py"
+  ],
+  "failed_check": "Initial closeout incorrectly asserted all historical W6 working-file hashes match. Five legacy differences are not changes made by this run; current snapshot establishes preservation for source/tests/data/outputs. app.py and root README were not edited this run and were already modified in startup Git status.",
+  "meaning": "Only five canonical docs changed in 322-file current snapshot; deliverables additive."
+}

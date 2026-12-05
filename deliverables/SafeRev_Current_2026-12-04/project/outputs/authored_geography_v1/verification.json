@@ -1,0 +1,62 @@
+{
+  "status": "AUTHORED_GEOGRAPHY_IDENTIFIER_SUBSET_VERIFIED_NOT_FULL_METADATA_METHOD",
+  "checked_at_utc": "2026-10-16T15:15:50.641411+00:00",
+  "parent_head": "5a36acf02ec42dc74851038eff1b69ff1c49ae88",
+  "pins": {
+    "src/saferev/authored_geography.py": "506d03a63a9250a84a82caf129c18dbefaee72fa320766e6a05153be124bb874",
+    "tests/test_authored_geography.py": "25efeeaa71073a993b019693618aa6c8fe5f80f77ad98f81b3daafef8fe1d5ef",
+    "outputs/authored_geography_v1/frozen_pilot.txt": "ed72b5f01c44eeaf714276060af52b06bddd40c2e080a1c1df91f06a7220e948",
+    "outputs/authored_geography_v1/ruff_focused.txt": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+    "outputs/authored_geography_v1/focused_initial.txt": "a5609d98cd338735b71d150ea91ebb90caff0f719b7f71cccc57f84509c81632",
+    "outputs/authored_geography_v1/ruff.txt": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+    "outputs/authored_geography_v1/focused_second.txt": "690966242a5d877b373a2b31d0cfbc5a4c9e2c7620ab5690a265cab18c45622b",
+    "outputs/authored_geography_v1/frozen_reproduction.json": "e2689f5f32e66840db27c4f93a14a5590b5556ea074fb4f40e61dfc63a1a2896",
+    "outputs/authored_geography_v1/initial_ruff.txt": "1aac10c1043694f27984724db6eef49e0e6323ea045443e673282d24e61006ed",
+    "outputs/authored_geography_v1/full_pytest.txt": "bda3136d621810db6249dbaedc0f31ef2dde4c747390cd467b472b758d774c43",
+    "outputs/authored_geography_v1/mypy_initial.txt": "61bd8cb9959645a85c4ae3dffd6695b2b000164bf38ab0bdef0fc9ba4a4072b6",
+    "outputs/authored_geography_v1/mapping_schema.json": "85c6231911e39d1aab3a85748ff38898382b7114fd582e8700a2b3ed3f956be4",
+    "outputs/authored_geography_v1/focused_final.txt": "9088ab07d474eed5a9f6f9db9b5634f8730d958cb19e278da9a7f4b89e644dee",
+    "outputs/authored_geography_v1/different_namespaces/AUTHORED_RAW_01.json": "8bb7f455f9597cec440e927df4d1f2deeaa4ce902a38b924adf32e8aef7b9d41",
+    "outputs/authored_geography_v1/different_namespaces/RESULT.json": "ed084a94e903e3b0a80eacee6d48b952d17d7d9507f06ec5e3ca8c1c4e7e9ba8",
+    "outputs/authored_geography_v1/different_namespaces/AUTHORED_RAW_00.json": "6ae075c2072c6e9dd0e688f6db66c268644f3b3abaa1948c2626352e051d9de3",
+    "outputs/authored_geography_v1/different_namespaces/PACKET.json": "ec5906edc0d0c26c270ee20c971a68ef1df1e6ddedb372f5cab7015a22c8f353",
+    "outputs/authored_geography_v1/different_namespaces/MAPPING.json": "91065e1d3c3d4f444136e27b97d3bb84838c96acc58a7cbfa6839f1b7bbadfd0",
+    "outputs/authored_geography_v1/different_namespaces/MANIFEST.json": "37f109f4fdd022b5f0f5847e75b48f0d0c1883b06c21cb7e302f6061bf5837d5",
+    "outputs/authored_geography_v1/same_identifiers/AUTHORED_RAW_01.json": "c72f4cfb46b684690679c46346963e3de5b6b1bfa69fbf2f7a3f102066d96fd8",
+    "outputs/authored_geography_v1/same_identifiers/RESULT.json": "f168fd70c882c16e8c840efce747f123cf78b239ea16f0ff68f4ec69ef61def5",
+    "outputs/authored_geography_v1/same_identifiers/AUTHORED_RAW_00.json": "6ae075c2072c6e9dd0e688f6db66c268644f3b3abaa1948c2626352e051d9de3",
+    "outputs/authored_geography_v1/same_identifiers/PACKET.json": "171cc953ee969f388b90580bd44fb235c6b8a4d5f71a4ec1c48f8bf4ddf4d9fc",
+    "outputs/authored_geography_v1/same_identifiers/MAPPING.json": "4b8934b817fc5e5934913f6de9efc60cbd280561486a3136b28f6b370070f780",
+    "outputs/authored_geography_v1/same_identifiers/MANIFEST.json": "5b8218d51ec3c1b00961eb2fc9c214aa54a0788029fa662af849905edad40703",
+    "outputs/authored_geography_v1/README.md": "1a95647cdd9d41e098518d579a81b7304f98b472fdf36cd88085e0e8ed0f9b88"
+  },
+  "unchanged_dependencies": {
+    "src/saferev/authored_json.py": "807433adde33d6badad370ee8ece79ad86b49fb5428c808a3e1f98478f33aff0",
+    "src/saferev/authored_structure.py": "714bbac14fa23960564931b435b92bb493cab385844c362121e08f1bc0963cae",
+    "src/saferev/scoped_packet.py": "91e3636beda3087f5940b39a133be8b67ebe80019e64088c9b9ae85c8469cf2d",
+    "src/saferev/claim_contract.py": "009eae996f495ef5e8c8560539381a0035f8ddbebcec3a592917970a417f3c73",
+    "outputs/selector_interface_preflight_v1/INTERFACE.md": "e795693389ed08ccb5ec85e2b19138120280e2d7fee8de5eaac33eb398ffc661"
+  },
+  "review": "COORDINATOR_SOFTWARE_REVIEW_ONLY",
+  "checks": {
+    "focused": "196 passed in1.10s;21newgeographycases",
+    "full": "821 passed in19.28s includingcountregressions",
+    "ruff": "PASS no-cache whole repository",
+    "mypy": "PASS strict60sourcefiles",
+    "frozen_pilot": "PASS",
+    "in_memory_reproductions": "PASS all three",
+    "ui": "UNCHANGED"
+  },
+  "initial_failure": "Authored third-parent test fixture shared a mutable identity dictionary across two packet locations; recursive hash propagation visited it twice. Fixed fixture with detached copy; original traceback retained. No real data or production result used the failed fixture.",
+  "source_model_reference_or_claim_calls": 0,
+  "registry_writes": 0,
+  "usage_at_checks": {
+    "five_hour_used_percent": 25,
+    "weekly_used_percent": 62
+  },
+  "limits": [
+    "Only authored exact machine geography identifiers; unknown/absent/invalid/description-only remain unassessed",
+    "Metadata equality/difference is not semantic scope equivalence or supported claim change",
+    "No real/reserved loader, inference, affected-scope/time/value mapping, target matcher, actual execution or complete freeze"
+  ]
+}

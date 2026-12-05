@@ -1,0 +1,163 @@
+{
+  "$defs": {
+    "FeedConfig": {
+      "additionalProperties": false,
+      "properties": {
+        "family": {
+          "enum": [
+            "NWS",
+            "IPAWS",
+            "GTFS_RT",
+            "WZDX"
+          ],
+          "title": "Family",
+          "type": "string"
+        },
+        "publisher": {
+          "minLength": 1,
+          "title": "Publisher",
+          "type": "string"
+        },
+        "stream_id": {
+          "minLength": 1,
+          "title": "Stream Id",
+          "type": "string"
+        },
+        "endpoint": {
+          "title": "Endpoint",
+          "type": "string"
+        },
+        "params": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Params",
+          "type": "object"
+        },
+        "raw_format": {
+          "enum": [
+            "json",
+            "pb"
+          ],
+          "title": "Raw Format",
+          "type": "string"
+        },
+        "spec_context": {
+          "minLength": 1,
+          "title": "Spec Context",
+          "type": "string"
+        },
+        "static_feed_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Static Feed Version"
+        }
+      },
+      "required": [
+        "family",
+        "publisher",
+        "stream_id",
+        "endpoint",
+        "raw_format",
+        "spec_context"
+      ],
+      "title": "FeedConfig",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "config_version": {
+      "const": "capture-worker-v1",
+      "default": "capture-worker-v1",
+      "title": "Config Version",
+      "type": "string"
+    },
+    "cohort_id": {
+      "pattern": "^[a-zA-Z0-9_-]{1,64}$",
+      "title": "Cohort Id",
+      "type": "string"
+    },
+    "starts_at": {
+      "format": "date-time",
+      "title": "Starts At",
+      "type": "string"
+    },
+    "ends_at": {
+      "format": "date-time",
+      "title": "Ends At",
+      "type": "string"
+    },
+    "feeds": {
+      "items": {
+        "$ref": "#/$defs/FeedConfig"
+      },
+      "maxItems": 4,
+      "minItems": 4,
+      "title": "Feeds",
+      "type": "array"
+    },
+    "poll_seconds": {
+      "default": 900,
+      "maximum": 86400,
+      "minimum": 60,
+      "title": "Poll Seconds",
+      "type": "integer"
+    },
+    "max_backoff_seconds": {
+      "default": 3600,
+      "maximum": 86400,
+      "minimum": 60,
+      "title": "Max Backoff Seconds",
+      "type": "integer"
+    },
+    "timeout_seconds": {
+      "default": 20,
+      "maximum": 120,
+      "minimum": 1,
+      "title": "Timeout Seconds",
+      "type": "integer"
+    },
+    "max_response_bytes": {
+      "default": 20000000,
+      "maximum": 20000000,
+      "minimum": 1,
+      "title": "Max Response Bytes",
+      "type": "integer"
+    },
+    "max_total_bytes": {
+      "default": 4000000000,
+      "maximum": 4000000000,
+      "minimum": 1,
+      "title": "Max Total Bytes",
+      "type": "integer"
+    },
+    "max_requests": {
+      "default": 5000,
+      "maximum": 5000,
+      "minimum": 1,
+      "title": "Max Requests",
+      "type": "integer"
+    },
+    "live_enabled": {
+      "default": false,
+      "title": "Live Enabled",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "cohort_id",
+    "starts_at",
+    "ends_at",
+    "feeds"
+  ],
+  "title": "CaptureConfig",
+  "type": "object"
+}

@@ -1,0 +1,323 @@
+{
+  "job": {
+    "job_id": "693088c714b6e0455dae9be98c4e5b2cc74d0ac469c3362b3ba2d612030636aa",
+    "catalog_id": "week-one-qualification-1",
+    "packet": {
+      "version": "research-packet-v1",
+      "material_kind": "AUTHORED_FIXTURE",
+      "context": {
+        "relation": "UPDATE",
+        "current_source": {
+          "family": "NWS",
+          "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+          "message_id": "week-one-qualification-NWS",
+          "version_id": "2",
+          "raw_sha256": "4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce"
+        },
+        "header_only": false,
+        "declared_predecessors": [
+          {
+            "family": "NWS",
+            "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+            "message_id": "week-one-qualification-NWS",
+            "version_id": "1",
+            "raw_sha256": "4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce",
+            "identity_reason": null
+          }
+        ],
+        "available_direct_predecessors": [
+          {
+            "family": "NWS",
+            "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+            "message_id": "week-one-qualification-NWS",
+            "version_id": "1",
+            "raw_sha256": "4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce"
+          }
+        ],
+        "missing_direct_predecessors": [],
+        "missing_older_predecessors": [],
+        "older_context_status": "COMPLETE",
+        "context_reason": null
+      },
+      "documents": [
+        {
+          "source": {
+            "family": "NWS",
+            "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+            "message_id": "week-one-qualification-NWS",
+            "version_id": "1",
+            "raw_sha256": "4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce"
+          },
+          "fields": [
+            {
+              "field_path": "entity",
+              "field_index": 0,
+              "text": "WEEK-ONE-QUALIFICATION-NWS-ZONE-B"
+            },
+            {
+              "field_path": "predicate",
+              "field_index": 0,
+              "text": "advisory_level"
+            },
+            {
+              "field_path": "value",
+              "field_index": 0,
+              "text": "MINOR"
+            },
+            {
+              "field_path": "geography",
+              "field_index": 0,
+              "text": "{\"description\":null,\"identifiers\":[{\"identifier\":\"B\",\"kind\":\"geography\",\"namespace\":\"authored-zone\"}],\"reason\":null,\"status\":\"KNOWN\"}"
+            },
+            {
+              "field_path": "affected_scope",
+              "field_index": 0,
+              "text": "{\"identifiers\":[],\"reason\":\"Authored fixture explicitly applies to the whole zone\",\"status\":\"NOT_APPLICABLE\"}"
+            },
+            {
+              "field_path": "id",
+              "field_index": 0,
+              "text": "week-one-qualification-NWS"
+            },
+            {
+              "field_path": "start_date",
+              "field_index": 0,
+              "text": "2026-10-18T00:00:00Z"
+            },
+            {
+              "field_path": "end_date",
+              "field_index": 0,
+              "text": "2026-10-19T00:00:00Z"
+            }
+          ]
+        },
+        {
+          "source": {
+            "family": "NWS",
+            "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+            "message_id": "week-one-qualification-NWS",
+            "version_id": "2",
+            "raw_sha256": "4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce"
+          },
+          "fields": [
+            {
+              "field_path": "entity",
+              "field_index": 0,
+              "text": "WEEK-ONE-QUALIFICATION-NWS-ZONE-B"
+            },
+            {
+              "field_path": "predicate",
+              "field_index": 0,
+              "text": "advisory_level"
+            },
+            {
+              "field_path": "value",
+              "field_index": 0,
+              "text": "MINOR"
+            },
+            {
+              "field_path": "geography",
+              "field_index": 0,
+              "text": "{\"description\":null,\"identifiers\":[{\"identifier\":\"B\",\"kind\":\"geography\",\"namespace\":\"authored-zone\"}],\"reason\":null,\"status\":\"KNOWN\"}"
+            },
+            {
+              "field_path": "affected_scope",
+              "field_index": 0,
+              "text": "{\"identifiers\":[],\"reason\":\"Authored fixture explicitly applies to the whole zone\",\"status\":\"NOT_APPLICABLE\"}"
+            },
+            {
+              "field_path": "id",
+              "field_index": 0,
+              "text": "week-one-qualification-NWS"
+            },
+            {
+              "field_path": "start_date",
+              "field_index": 0,
+              "text": "2026-10-18T00:00:00Z"
+            },
+            {
+              "field_path": "end_date",
+              "field_index": 0,
+              "text": "2026-10-19T00:00:00Z"
+            }
+          ]
+        }
+      ],
+      "prior_claims": [
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "week-one-qualification-NWS-advisory_level",
+          "entity": "WEEK-ONE-QUALIFICATION-NWS-ZONE-B",
+          "predicate": "advisory_level",
+          "value": "MINOR",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-zone",
+                "identifier": "B",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "NOT_APPLICABLE",
+            "identifiers": [],
+            "reason": "Authored fixture explicitly applies to the whole zone"
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-18T00:00:00Z",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-19T00:00:00Z",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "NWS",
+            "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+            "message_id": "week-one-qualification-NWS",
+            "version_id": "1",
+            "raw_sha256": "4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "NWS",
+                "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+                "message_id": "week-one-qualification-NWS",
+                "version_id": "1",
+                "raw_sha256": "4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce"
+              },
+              "field_path": "value",
+              "field_index": 0,
+              "start": 0,
+              "end": 5,
+              "quote": "MINOR"
+            }
+          ]
+        }
+      ],
+      "prior_inventory_complete": true,
+      "inventory_reason": null,
+      "admission_receipt": null,
+      "development_proof": null
+    },
+    "permit": {
+      "purpose": "LOCAL_RESEARCH",
+      "catalog_id": "week-one-qualification-1",
+      "packet_sha256": "e5bb4a506aeac790f16dfafe9dfb7dd81b16234a0d0633ab1a18fe64a121e40a",
+      "expected_state_sha256": "1950330500a81ca6ffdc03e59e82923c92a7d0f1e24df5f4d4a7227382414edf",
+      "method": "structured",
+      "implementation_sha256": "180b3c34fdc73b74644916e4959369af8f6c9ad7ca2e3c803c5dab7d9fd4f053",
+      "model_config_sha256": "6b783a22064d45b16ebace98d067444393e2104610a51b663623c9652bb97c61",
+      "allow_apply": true,
+      "issued_by": "LOCAL_USER_WORKFLOW"
+    },
+    "method": "structured",
+    "status": "FAILED",
+    "outcome": {
+      "raw_attempts_retained": true,
+      "reason": "InferenceFailure: ReadTimeout: timed out"
+    }
+  },
+  "attempts": [
+    {
+      "id": "6da3c48d-a821-4871-9a01-e10f8f015962",
+      "stage": "compact-propose",
+      "request": "{\"implementation_sha256\":\"180b3c34fdc73b74644916e4959369af8f6c9ad7ca2e3c803c5dab7d9fd4f053\",\"input\":{\"current_extraction\":{\"claims\":[{\"active\":true,\"affected_scope\":{\"identifiers\":[],\"reason\":\"Authored fixture explicitly applies to the whole zone\",\"status\":\"NOT_APPLICABLE\"},\"citations\":[{\"end\":33,\"field_index\":0,\"field_path\":\"entity\",\"quote\":\"WEEK-ONE-QUALIFICATION-NWS-ZONE-B\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"},\"start\":0},{\"end\":14,\"field_index\":0,\"field_path\":\"predicate\",\"quote\":\"advisory_level\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"},\"start\":0},{\"end\":5,\"field_index\":0,\"field_path\":\"value\",\"quote\":\"MINOR\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"},\"start\":0},{\"end\":133,\"field_index\":0,\"field_path\":\"geography\",\"quote\":\"{\\\"description\\\":null,\\\"identifiers\\\":[{\\\"identifier\\\":\\\"B\\\",\\\"kind\\\":\\\"geography\\\",\\\"namespace\\\":\\\"authored-zone\\\"}],\\\"reason\\\":null,\\\"status\\\":\\\"KNOWN\\\"}\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"},\"start\":0},{\"end\":109,\"field_index\":0,\"field_path\":\"affected_scope\",\"quote\":\"{\\\"identifiers\\\":[],\\\"reason\\\":\\\"Authored fixture explicitly applies to the whole zone\\\",\\\"status\\\":\\\"NOT_APPLICABLE\\\"}\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"},\"start\":0},{\"end\":20,\"field_index\":0,\"field_path\":\"start_date\",\"quote\":\"2026-10-18T00:00:00Z\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"},\"start\":0},{\"end\":20,\"field_index\":0,\"field_path\":\"end_date\",\"quote\":\"2026-10-19T00:00:00Z\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"},\"start\":0}],\"claim_id\":\"week-one-qualification-NWS-advisory_level\",\"contract_version\":\"scoped-claim-v1\",\"entity\":\"WEEK-ONE-QUALIFICATION-NWS-ZONE-B\",\"geography\":{\"description\":null,\"identifiers\":[{\"identifier\":\"B\",\"kind\":\"geography\",\"namespace\":\"authored-zone\"}],\"reason\":null,\"status\":\"KNOWN\"},\"predicate\":\"advisory_level\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"},\"validity_periods\":[{\"end\":{\"instant\":\"2026-10-19T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"},\"start\":{\"instant\":\"2026-10-18T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"}}],\"value\":\"MINOR\"}],\"complete\":true,\"reason\":\"Declared authored scalar/JSON fields; no NLP/default scope\"},\"packet\":{\"admission_receipt\":null,\"context\":{\"available_direct_predecessors\":[{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"1\"}],\"context_reason\":null,\"current_source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"},\"declared_predecessors\":[{\"family\":\"NWS\",\"identity_reason\":null,\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"1\"}],\"header_only\":false,\"missing_direct_predecessors\":[],\"missing_older_predecessors\":[],\"older_context_status\":\"COMPLETE\",\"relation\":\"UPDATE\"},\"development_proof\":null,\"documents\":[{\"fields\":[{\"field_index\":0,\"field_path\":\"entity\",\"text\":\"WEEK-ONE-QUALIFICATION-NWS-ZONE-B\"},{\"field_index\":0,\"field_path\":\"predicate\",\"text\":\"advisory_level\"},{\"field_index\":0,\"field_path\":\"value\",\"text\":\"MINOR\"},{\"field_index\":0,\"field_path\":\"geography\",\"text\":\"{\\\"description\\\":null,\\\"identifiers\\\":[{\\\"identifier\\\":\\\"B\\\",\\\"kind\\\":\\\"geography\\\",\\\"namespace\\\":\\\"authored-zone\\\"}],\\\"reason\\\":null,\\\"status\\\":\\\"KNOWN\\\"}\"},{\"field_index\":0,\"field_path\":\"affected_scope\",\"text\":\"{\\\"identifiers\\\":[],\\\"reason\\\":\\\"Authored fixture explicitly applies to the whole zone\\\",\\\"status\\\":\\\"NOT_APPLICABLE\\\"}\"},{\"field_index\":0,\"field_path\":\"id\",\"text\":\"week-one-qualification-NWS\"},{\"field_index\":0,\"field_path\":\"start_date\",\"text\":\"2026-10-18T00:00:00Z\"},{\"field_index\":0,\"field_path\":\"end_date\",\"text\":\"2026-10-19T00:00:00Z\"}],\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"1\"}},{\"fields\":[{\"field_index\":0,\"field_path\":\"entity\",\"text\":\"WEEK-ONE-QUALIFICATION-NWS-ZONE-B\"},{\"field_index\":0,\"field_path\":\"predicate\",\"text\":\"advisory_level\"},{\"field_index\":0,\"field_path\":\"value\",\"text\":\"MINOR\"},{\"field_index\":0,\"field_path\":\"geography\",\"text\":\"{\\\"description\\\":null,\\\"identifiers\\\":[{\\\"identifier\\\":\\\"B\\\",\\\"kind\\\":\\\"geography\\\",\\\"namespace\\\":\\\"authored-zone\\\"}],\\\"reason\\\":null,\\\"status\\\":\\\"KNOWN\\\"}\"},{\"field_index\":0,\"field_path\":\"affected_scope\",\"text\":\"{\\\"identifiers\\\":[],\\\"reason\\\":\\\"Authored fixture explicitly applies to the whole zone\\\",\\\"status\\\":\\\"NOT_APPLICABLE\\\"}\"},{\"field_index\":0,\"field_path\":\"id\",\"text\":\"week-one-qualification-NWS\"},{\"field_index\":0,\"field_path\":\"start_date\",\"text\":\"2026-10-18T00:00:00Z\"},{\"field_index\":0,\"field_path\":\"end_date\",\"text\":\"2026-10-19T00:00:00Z\"}],\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"}}],\"inventory_reason\":null,\"material_kind\":\"AUTHORED_FIXTURE\",\"prior_claims\":[{\"active\":true,\"affected_scope\":{\"identifiers\":[],\"reason\":\"Authored fixture explicitly applies to the whole zone\",\"status\":\"NOT_APPLICABLE\"},\"citations\":[{\"end\":5,\"field_index\":0,\"field_path\":\"value\",\"quote\":\"MINOR\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"1\"},\"start\":0}],\"claim_id\":\"week-one-qualification-NWS-advisory_level\",\"contract_version\":\"scoped-claim-v1\",\"entity\":\"WEEK-ONE-QUALIFICATION-NWS-ZONE-B\",\"geography\":{\"description\":null,\"identifiers\":[{\"identifier\":\"B\",\"kind\":\"geography\",\"namespace\":\"authored-zone\"}],\"reason\":null,\"status\":\"KNOWN\"},\"predicate\":\"advisory_level\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"1\"},\"validity_periods\":[{\"end\":{\"instant\":\"2026-10-19T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"},\"start\":{\"instant\":\"2026-10-18T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"}}],\"value\":\"MINOR\"}],\"prior_inventory_complete\":true,\"version\":\"research-packet-v1\"}},\"model_configuration\":{\"budget_gateway_sha256\":\"a81c83b381f19bc7fa1987eebeaea45ce56c94b160a1c5a13e07e9663e7ae02e\",\"digest\":\"359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7\",\"gateway_sha256\":\"a5273831bdee69d4baba557d1b5dc02c7a33447577228d127c897b7def5c619d\",\"input_encoding\":\"source-identity-table-v1\",\"interface\":\"compact-native-v2\",\"max_input_characters\":20000,\"model\":\"qwen3:4b\",\"num_ctx\":8192,\"num_predict\":768,\"provider\":\"ollama-local\",\"retries\":0,\"temperature\":0,\"timeout_seconds\":90,\"verification_input\":\"candidate-facts-without-annotation-reasoning-v1\",\"week_budget_version\":\"week-one-v1\"},\"schema\":{\"$defs\":{\"NativeOperation\":{\"additionalProperties\":false,\"properties\":{\"candidate_id\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Candidate Id\"},\"operation\":{\"enum\":[\"ADD\",\"REPLACE\",\"RETRACT\",\"CONFIRM\"],\"title\":\"Operation\",\"type\":\"string\"},\"target_id\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Target Id\"}},\"required\":[\"operation\",\"target_id\",\"candidate_id\"],\"title\":\"NativeOperation\",\"type\":\"object\"}},\"additionalProperties\":false,\"properties\":{\"decision\":{\"enum\":[\"APPLY\",\"PRESERVE\",\"DEFER\",\"NOT_ASSESSED\"],\"title\":\"Decision\",\"type\":\"string\"},\"lifecycle\":{\"enum\":[\"NONE\",\"SUPERSEDE_REFERENCED_ALERT\",\"CANCEL_REFERENCED_ALERT\"],\"title\":\"Lifecycle\",\"type\":\"string\"},\"operations\":{\"items\":{\"$ref\":\"#/$defs/NativeOperation\"},\"maxItems\":10,\"title\":\"Operations\",\"type\":\"array\"},\"preserve_ids\":{\"items\":{\"type\":\"string\"},\"maxItems\":10,\"title\":\"Preserve Ids\",\"type\":\"array\"},\"reason\":{\"maxLength\":2000,\"minLength\":1,\"title\":\"Reason\",\"type\":\"string\"},\"reference_indices\":{\"items\":{\"type\":\"integer\"},\"maxItems\":10,\"title\":\"Reference Indices\",\"type\":\"array\"}},\"required\":[\"decision\",\"operations\",\"preserve_ids\",\"lifecycle\",\"reference_indices\",\"reason\"],\"title\":\"NativeAssessment\",\"type\":\"object\"},\"stage\":\"compact-propose\"}",
+      "status": "FAILED",
+      "response_status": null,
+      "failure": "ReadTimeout: timed out",
+      "started_at": "2026-10-18T21:21:33.955406+00:00",
+      "ended_at": "2026-10-18T21:23:05.963624+00:00"
+    }
+  ],
+  "budget_attempts": [
+    {
+      "id": "62f6e55e-41f0-4e0d-9b4e-6790ad4740cd",
+      "phase": "qualification",
+      "case_sha": "e5bb4a506aeac790f16dfafe9dfb7dd81b16234a0d0633ab1a18fe64a121e40a",
+      "method": "structured",
+      "stage": "compact-propose",
+      "request": "{\"input\":{\"current_extraction\":{\"claims\":[{\"active\":true,\"affected_scope\":{\"identifiers\":[],\"reason\":\"Authored fixture explicitly applies to the whole zone\",\"status\":\"NOT_APPLICABLE\"},\"citations\":[{\"end\":33,\"field_index\":0,\"field_path\":\"entity\",\"quote\":\"WEEK-ONE-QUALIFICATION-NWS-ZONE-B\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"},\"start\":0},{\"end\":14,\"field_index\":0,\"field_path\":\"predicate\",\"quote\":\"advisory_level\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"},\"start\":0},{\"end\":5,\"field_index\":0,\"field_path\":\"value\",\"quote\":\"MINOR\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"},\"start\":0},{\"end\":133,\"field_index\":0,\"field_path\":\"geography\",\"quote\":\"{\\\"description\\\":null,\\\"identifiers\\\":[{\\\"identifier\\\":\\\"B\\\",\\\"kind\\\":\\\"geography\\\",\\\"namespace\\\":\\\"authored-zone\\\"}],\\\"reason\\\":null,\\\"status\\\":\\\"KNOWN\\\"}\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"},\"start\":0},{\"end\":109,\"field_index\":0,\"field_path\":\"affected_scope\",\"quote\":\"{\\\"identifiers\\\":[],\\\"reason\\\":\\\"Authored fixture explicitly applies to the whole zone\\\",\\\"status\\\":\\\"NOT_APPLICABLE\\\"}\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"},\"start\":0},{\"end\":20,\"field_index\":0,\"field_path\":\"start_date\",\"quote\":\"2026-10-18T00:00:00Z\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"},\"start\":0},{\"end\":20,\"field_index\":0,\"field_path\":\"end_date\",\"quote\":\"2026-10-19T00:00:00Z\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"},\"start\":0}],\"claim_id\":\"week-one-qualification-NWS-advisory_level\",\"contract_version\":\"scoped-claim-v1\",\"entity\":\"WEEK-ONE-QUALIFICATION-NWS-ZONE-B\",\"geography\":{\"description\":null,\"identifiers\":[{\"identifier\":\"B\",\"kind\":\"geography\",\"namespace\":\"authored-zone\"}],\"reason\":null,\"status\":\"KNOWN\"},\"predicate\":\"advisory_level\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"},\"validity_periods\":[{\"end\":{\"instant\":\"2026-10-19T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"},\"start\":{\"instant\":\"2026-10-18T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"}}],\"value\":\"MINOR\"}],\"complete\":true,\"reason\":\"Declared authored scalar/JSON fields; no NLP/default scope\"},\"packet\":{\"admission_receipt\":null,\"context\":{\"available_direct_predecessors\":[{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"1\"}],\"context_reason\":null,\"current_source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"},\"declared_predecessors\":[{\"family\":\"NWS\",\"identity_reason\":null,\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"1\"}],\"header_only\":false,\"missing_direct_predecessors\":[],\"missing_older_predecessors\":[],\"older_context_status\":\"COMPLETE\",\"relation\":\"UPDATE\"},\"development_proof\":null,\"documents\":[{\"fields\":[{\"field_index\":0,\"field_path\":\"entity\",\"text\":\"WEEK-ONE-QUALIFICATION-NWS-ZONE-B\"},{\"field_index\":0,\"field_path\":\"predicate\",\"text\":\"advisory_level\"},{\"field_index\":0,\"field_path\":\"value\",\"text\":\"MINOR\"},{\"field_index\":0,\"field_path\":\"geography\",\"text\":\"{\\\"description\\\":null,\\\"identifiers\\\":[{\\\"identifier\\\":\\\"B\\\",\\\"kind\\\":\\\"geography\\\",\\\"namespace\\\":\\\"authored-zone\\\"}],\\\"reason\\\":null,\\\"status\\\":\\\"KNOWN\\\"}\"},{\"field_index\":0,\"field_path\":\"affected_scope\",\"text\":\"{\\\"identifiers\\\":[],\\\"reason\\\":\\\"Authored fixture explicitly applies to the whole zone\\\",\\\"status\\\":\\\"NOT_APPLICABLE\\\"}\"},{\"field_index\":0,\"field_path\":\"id\",\"text\":\"week-one-qualification-NWS\"},{\"field_index\":0,\"field_path\":\"start_date\",\"text\":\"2026-10-18T00:00:00Z\"},{\"field_index\":0,\"field_path\":\"end_date\",\"text\":\"2026-10-19T00:00:00Z\"}],\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"1\"}},{\"fields\":[{\"field_index\":0,\"field_path\":\"entity\",\"text\":\"WEEK-ONE-QUALIFICATION-NWS-ZONE-B\"},{\"field_index\":0,\"field_path\":\"predicate\",\"text\":\"advisory_level\"},{\"field_index\":0,\"field_path\":\"value\",\"text\":\"MINOR\"},{\"field_index\":0,\"field_path\":\"geography\",\"text\":\"{\\\"description\\\":null,\\\"identifiers\\\":[{\\\"identifier\\\":\\\"B\\\",\\\"kind\\\":\\\"geography\\\",\\\"namespace\\\":\\\"authored-zone\\\"}],\\\"reason\\\":null,\\\"status\\\":\\\"KNOWN\\\"}\"},{\"field_index\":0,\"field_path\":\"affected_scope\",\"text\":\"{\\\"identifiers\\\":[],\\\"reason\\\":\\\"Authored fixture explicitly applies to the whole zone\\\",\\\"status\\\":\\\"NOT_APPLICABLE\\\"}\"},{\"field_index\":0,\"field_path\":\"id\",\"text\":\"week-one-qualification-NWS\"},{\"field_index\":0,\"field_path\":\"start_date\",\"text\":\"2026-10-18T00:00:00Z\"},{\"field_index\":0,\"field_path\":\"end_date\",\"text\":\"2026-10-19T00:00:00Z\"}],\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"}}],\"inventory_reason\":null,\"material_kind\":\"AUTHORED_FIXTURE\",\"prior_claims\":[{\"active\":true,\"affected_scope\":{\"identifiers\":[],\"reason\":\"Authored fixture explicitly applies to the whole zone\",\"status\":\"NOT_APPLICABLE\"},\"citations\":[{\"end\":5,\"field_index\":0,\"field_path\":\"value\",\"quote\":\"MINOR\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"1\"},\"start\":0}],\"claim_id\":\"week-one-qualification-NWS-advisory_level\",\"contract_version\":\"scoped-claim-v1\",\"entity\":\"WEEK-ONE-QUALIFICATION-NWS-ZONE-B\",\"geography\":{\"description\":null,\"identifiers\":[{\"identifier\":\"B\",\"kind\":\"geography\",\"namespace\":\"authored-zone\"}],\"reason\":null,\"status\":\"KNOWN\"},\"predicate\":\"advisory_level\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"1\"},\"validity_periods\":[{\"end\":{\"instant\":\"2026-10-19T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"},\"start\":{\"instant\":\"2026-10-18T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"}}],\"value\":\"MINOR\"}],\"prior_inventory_complete\":true,\"version\":\"research-packet-v1\"}},\"schema\":{\"$defs\":{\"NativeOperation\":{\"additionalProperties\":false,\"properties\":{\"candidate_id\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Candidate Id\"},\"operation\":{\"enum\":[\"ADD\",\"REPLACE\",\"RETRACT\",\"CONFIRM\"],\"title\":\"Operation\",\"type\":\"string\"},\"target_id\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Target Id\"}},\"required\":[\"operation\",\"target_id\",\"candidate_id\"],\"title\":\"NativeOperation\",\"type\":\"object\"}},\"additionalProperties\":false,\"properties\":{\"decision\":{\"enum\":[\"APPLY\",\"PRESERVE\",\"DEFER\",\"NOT_ASSESSED\"],\"title\":\"Decision\",\"type\":\"string\"},\"lifecycle\":{\"enum\":[\"NONE\",\"SUPERSEDE_REFERENCED_ALERT\",\"CANCEL_REFERENCED_ALERT\"],\"title\":\"Lifecycle\",\"type\":\"string\"},\"operations\":{\"items\":{\"$ref\":\"#/$defs/NativeOperation\"},\"maxItems\":10,\"title\":\"Operations\",\"type\":\"array\"},\"preserve_ids\":{\"items\":{\"type\":\"string\"},\"maxItems\":10,\"title\":\"Preserve Ids\",\"type\":\"array\"},\"reason\":{\"maxLength\":2000,\"minLength\":1,\"title\":\"Reason\",\"type\":\"string\"},\"reference_indices\":{\"items\":{\"type\":\"integer\"},\"maxItems\":10,\"title\":\"Reference Indices\",\"type\":\"array\"}},\"required\":[\"decision\",\"operations\",\"preserve_ids\",\"lifecycle\",\"reference_indices\",\"reason\"],\"title\":\"NativeAssessment\",\"type\":\"object\"},\"stage\":\"compact-propose\"}",
+      "started_at": "2026-10-18T21:21:33.958323+00:00",
+      "server_complete": 0,
+      "finished_at": "2026-10-18T21:23:05.862379+00:00",
+      "result": "{\"elapsed_seconds\":91.60625158299808,\"error\":\"ReadTimeout: timed out\",\"metrics\":{},\"raw_bytes\":0,\"raw_sha256\":\"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\"}"
+    }
+  ],
+  "catalog": [
+    {
+      "contract_version": "scoped-claim-v1",
+      "claim_id": "week-one-qualification-NWS-advisory_level",
+      "entity": "WEEK-ONE-QUALIFICATION-NWS-ZONE-B",
+      "predicate": "advisory_level",
+      "value": "MINOR",
+      "active": true,
+      "geography": {
+        "status": "KNOWN",
+        "identifiers": [
+          {
+            "namespace": "authored-zone",
+            "identifier": "B",
+            "kind": "geography"
+          }
+        ],
+        "description": null,
+        "reason": null
+      },
+      "affected_scope": {
+        "status": "NOT_APPLICABLE",
+        "identifiers": [],
+        "reason": "Authored fixture explicitly applies to the whole zone"
+      },
+      "validity_periods": [
+        {
+          "start": {
+            "status": "KNOWN",
+            "instant": "2026-10-18T00:00:00Z",
+            "reason": null
+          },
+          "end": {
+            "status": "KNOWN",
+            "instant": "2026-10-19T00:00:00Z",
+            "reason": null
+          }
+        }
+      ],
+      "source": {
+        "family": "NWS",
+        "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+        "message_id": "week-one-qualification-NWS",
+        "version_id": "1",
+        "raw_sha256": "4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce"
+      },
+      "citations": [
+        {
+          "source": {
+            "family": "NWS",
+            "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+            "message_id": "week-one-qualification-NWS",
+            "version_id": "1",
+            "raw_sha256": "4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce"
+          },
+          "field_path": "value",
+          "field_index": 0,
+          "start": 0,
+          "end": 5,
+          "quote": "MINOR"
+        }
+      ]
+    }
+  ]
+}

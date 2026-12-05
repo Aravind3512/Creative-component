@@ -1,0 +1,5 @@
+{
+  "development_packet": true,
+  "decision_replay": true,
+  "cap_audit": true
+}

@@ -1,0 +1,95 @@
+{
+  "reviewed_commit": "f2e09553ed1b1cd3e65ffde872e5d992bac1338f",
+  "baseline_checks": {
+    "pytest": {
+      "command": [
+        ".venv/bin/pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "tests",
+        "outputs/existing_capture_audit_v1/test_audit.py"
+      ],
+      "exit_code": 0,
+      "seconds": 21.091
+    },
+    "ruff": {
+      "command": [
+        ".venv/bin/ruff",
+        "check",
+        "--no-cache",
+        "."
+      ],
+      "exit_code": 0,
+      "seconds": 0.278
+    },
+    "mypy": {
+      "command": [
+        ".venv/bin/mypy",
+        "--cache-dir=/dev/null",
+        "--strict",
+        "src",
+        "outputs/existing_capture_audit_v1/audit.py",
+        "outputs/collection_context_v1/acquire_approved_once.py",
+        "outputs/group_registry_v1/bootstrap.py",
+        "scripts/restore_research_data.py"
+      ],
+      "exit_code": 0,
+      "seconds": 9.061
+    },
+    "pilot": {
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "saferev.pilot_protocol"
+      ],
+      "exit_code": 0,
+      "seconds": 1.326
+    },
+    "dependencies": {
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "exit_code": 0,
+      "seconds": 1.381
+    }
+  },
+  "pytest_summary": "618 passed in18.99s",
+  "strict_mypy_files": 51,
+  "independent_parent_reproductions": {
+    "registry_race": {
+      "transaction_status": "MEMBERSHIP_COMMITTED_NO_SEMANTIC_ACCESS",
+      "new_assignment_keys": 1,
+      "fresh_component_status": "reserved",
+      "concurrent_exposed_component_status": "development",
+      "exposed_copy_joined": false,
+      "next_index_error": "Metadata index does not exactly cover current registry versions"
+    },
+    "compression": {
+      "compressed_input_bytes": 1972,
+      "configured_decoded_response_limit": 100,
+      "largest_decoder_allocation_observed": 2000000,
+      "expansion_final_status": "FAILED",
+      "truncated_gzip_final_status": "CAPTURED",
+      "truncated_gzip_capture_usable": true,
+      "truncated_gzip_binding_issues": [],
+      "truncated_gzip_capture_issues": []
+    }
+  },
+  "implementation_edits": false,
+  "live_capture_requests": 0,
+  "application_model_calls": 0,
+  "silver_reference_calls": 0,
+  "new_repro_artifacts_ruff": "PASS whole repository after formatting",
+  "scope": "Review-only; independently reproduced synthetic defects, not source semantic validation or proof of actual corpus contamination",
+  "review_status": "COMPLETED_BOUNDED_ASTRA_MEDIUM_REVIEW",
+  "report_sha256": "095b9bc1ef16879f201b47bedf81ff393567cc64ab2cb6547caac97b97bbea6c",
+  "open_findings": {
+    "P1": 2,
+    "P2": 1
+  },
+  "exhaustive_or_bug_free_claim": false
+}

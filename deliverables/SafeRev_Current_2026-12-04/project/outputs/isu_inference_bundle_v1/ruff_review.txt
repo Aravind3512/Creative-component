@@ -1,0 +1,33 @@
+E501 Line too long (120 > 100)
+   --> src/saferev/model_runtime/isu_bundle/server.py:282:101
+    |
+280 |     if 'rw' not in fields[5].split(','): continue
+281 |     if any(target==p or p in target.parents for p in allowed): continue
+282 |     if filesystem=='tmpfs' and target in (home,pathlib.Path('/tmp'),pathlib.Path('/run'),pathlib.Path('/dev')): continue
+    |                                                                                                     ^^^^^^^^^^^^^^^^^^^^
+283 |     if filesystem in ('proc','devpts','tmpfs') and (str(target).startswith('/dev/') or str(target).startswith('/proc/')): continue
+284 |     raise AssertionError('Unexpected writable mount: '+str(target))
+    |
+
+E501 Line too long (130 > 100)
+   --> src/saferev/model_runtime/isu_bundle/server.py:283:101
+    |
+281 |     if any(target==p or p in target.parents for p in allowed): continue
+282 |     if filesystem=='tmpfs' and target in (home,pathlib.Path('/tmp'),pathlib.Path('/run'),pathlib.Path('/dev')): continue
+283 |     if filesystem in ('proc','devpts','tmpfs') and (str(target).startswith('/dev/') or str(target).startswith('/proc/')): continue
+    |                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+284 |     raise AssertionError('Unexpected writable mount: '+str(target))
+285 | (home/'.ollama'/name).write_text(name)
+    |
+
+E501 Line too long (102 > 100)
+   --> src/saferev/model_runtime/isu_bundle/server.py:633:101
+    |
+631 |     )
+632 |     if lifecycle["disposition"] != "WINDOW_ENDED":
+633 |         raise RuntimeError("Server exited early or hit log limit; retained lifecycle/log explains it")
+    |                                                                                                     ^^
+634 |     return lifecycle
+    |
+
+Found 3 errors.

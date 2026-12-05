@@ -1,0 +1,19 @@
+F......................                                                  [100%]
+=================================== FAILURES ===================================
+_____ test_real_exact_roundtrip_reduces_full_candidate_below_character_cap _____
+
+    def test_real_exact_roundtrip_reduces_full_candidate_below_character_cap():
+        annotation, verification = real_payloads()
+        assert len(canonical(compact_sources(annotation)).decode()) == 18319
+>       assert len(canonical(compact_sources(verification)).decode()) == 28842
+E       assert 30690 == 28842
+E        +  where 30690 = len('{"encoding":"source-identity-table-v1","payload":{"assessment":{"decision":"APPLY","lifecycle":"NONE","operations":[{...7169946930c84ec40411f3296c5c4519c3","version_id":"d16f4ecde7f3ca7da40bb6d596564234e04c450ddebd9441d252443b30f652a6"}]}')
+E        +    where '{"encoding":"source-identity-table-v1","payload":{"assessment":{"decision":"APPLY","lifecycle":"NONE","operations":[{...7169946930c84ec40411f3296c5c4519c3","version_id":"d16f4ecde7f3ca7da40bb6d596564234e04c450ddebd9441d252443b30f652a6"}]}' = <built-in method decode of bytes object at 0x963ec4000>()
+E        +      where <built-in method decode of bytes object at 0x963ec4000> = b'{"encoding":"source-identity-table-v1","payload":{"assessment":{"decision":"APPLY","lifecycle":"NONE","operations":[...7169946930c84ec40411f3296c5c4519c3","version_id":"d16f4ecde7f3ca7da40bb6d596564234e04c450ddebd9441d252443b30f652a6"}]}'.decode
+E        +        where b'{"encoding":"source-identity-table-v1","payload":{"assessment":{"decision":"APPLY","lifecycle":"NONE","operations":[...7169946930c84ec40411f3296c5c4519c3","version_id":"d16f4ecde7f3ca7da40bb6d596564234e04c450ddebd9441d252443b30f652a6"}]}' = canonical({'encoding': 'source-identity-table-v1', 'sources': [{'family': 'WZDX', 'provider_id': 'Iowa DOT', 'message_id': 'wzdx...f9061ddb16f85a5ba26bd2b817', 'predicate': 'scheduled_end', ...}, ...}], 'preserve_ids': [], 'lifecycle': 'NONE', ...}}})
+E        +          where {'encoding': 'source-identity-table-v1', 'sources': [{'family': 'WZDX', 'provider_id': 'Iowa DOT', 'message_id': 'wzdx...f9061ddb16f85a5ba26bd2b817', 'predicate': 'scheduled_end', ...}, ...}], 'preserve_ids': [], 'lifecycle': 'NONE', ...}}} = compact_sources({'packet': {'version': 'research-packet-v1', 'material_kind': 'REGISTERED_DEVELOPMENT', 'context': {'relation': 'OTHER...df9061ddb16f85a5ba26bd2b817', 'predicate': 'scheduled_end', ...}, ...}], 'preserve_ids': [], 'lifecycle': 'NONE', ...}})
+
+tests/test_study_input.py:54: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_study_input.py::test_real_exact_roundtrip_reduces_full_candidate_below_character_cap
+1 failed, 22 passed in 0.24s

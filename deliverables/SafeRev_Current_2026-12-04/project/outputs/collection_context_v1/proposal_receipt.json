@@ -1,0 +1,9 @@
+{
+  "date_local": "2026-10-13",
+  "user_instruction": "Prepare a proposed acquisition card",
+  "card_sha256": "9a1df2aa78a7c95f345d6cc67cb32ff290e84b9a4197c2eb640c064a5cd50bce",
+  "status": "PROPOSED_NOT_EXECUTED",
+  "live_requests": 0,
+  "model_calls": 0,
+  "fresh_raw_accesses": 0
+}

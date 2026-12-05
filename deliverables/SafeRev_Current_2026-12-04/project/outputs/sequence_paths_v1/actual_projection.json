@@ -1,0 +1,17 @@
+{
+  "status": "ACTUAL_BOUND_GRAPH_PROJECTION",
+  "input_group_bound_successor_edges": 1,
+  "selected_structural_paths": 0,
+  "real_three_version_sequences": 0,
+  "reason": "Current registered/gated graph has one edge only; do not manufacture a third version",
+  "source": "WZDX",
+  "input_proofs": {
+    "outputs/real_wzdx_pair_audit_v1/group_gate_audit.json": "378103587561229a4a58526e5b87bd24e8d3a8353a167ba1c2bfba1ce8ca711c",
+    "outputs/membership_runs/seq3-intake-20261014T223936Z/metadata_index.jsonl": "319f997eea25d3f769e4345c2f4204d11529aa135447fa0edbf0cc2934103786"
+  },
+  "registry_audit_snapshot_sha256": "346e46b1efbdb003dda08de911d0bc6e6685b4362612a5eda020211592af6526",
+  "selection_code_sha256": "b10b2835744e7ad00f025e6e0f5ef9e41bc3cfe9958f0e411acb4469504658f0",
+  "raw_source_text_interpreted": false,
+  "new_network_model_claim_calls": 0,
+  "sequence_quota_eligibility_not_established_by_algorithm_alone": true
+}

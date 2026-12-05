@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+    <identifier>urn:oid:2.49.0.1.840.0.87a430b5aa1e7332ef521d4276d15af0797353d6.001.1</identifier>
+    <sender>w-nws.webmaster@noaa.gov</sender>
+    <sent>2026-10-16T17:51:00-05:00</sent>
+    <status>Actual</status>
+    <msgType>Update</msgType>
+    <source>211803 v2.3.0</source>
+    <scope>Public</scope>
+    <code>IPAWSv1.0</code>
+    <references>w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.7bd229de2edcea0712f0364c4e58e7a4306bb14b.001.1,2026-10-16T02:15:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.027af167b82546c6bca300e87ddb224bfb163ead.001.2,2026-10-15T22:49:00-05:00</references>
+    <info>
+        <language>en-US</language>
+        <category>Met</category>
+        <event>Red Flag Warning</event>
+        <responseType>Prepare</responseType>
+        <urgency>Expected</urgency>
+        <severity>Severe</severity>
+        <certainty>Likely</certainty>
+        <eventCode>
+            <valueName>SAME</valueName>
+            <value>NWS</value>
+        </eventCode>
+        <eventCode>
+            <valueName>NationalWeatherService</valueName>
+            <value>FWW</value>
+        </eventCode>
+        <effective>2026-10-16T17:51:00-05:00</effective>
+        <onset>2026-10-16T17:51:00-05:00</onset>
+        <expires>2026-10-17T07:00:00-05:00</expires>
+        <senderName>NWS Brownsville TX</senderName>
+        <headline>Red Flag Warning issued October 16 at 5:51PM CDT until October 17 at 7:00AM CDT by NWS Brownsville TX</headline>
+        <description>...STRONG NORTHERLY WINDS TODAY AND TONIGHT WILL INCREASE
+WILDFIRE THREAT...
+
+.A strong cold front will push south through Deep South Texas and
+the Rio Grande Valley today, with a secondary surge of strong
+northerly winds arriving late this evening through late Saturday
+morning. Relative humidity values are expected to drop this
+afternoon with little to no recovery into Saturday morning. Any
+wildfire that can develop will behave dangerously with erratic
+growth and spread due to strong winds and lower humidity. A Red
+Flag Warning remains in effect.
+
+* WINDS...North 15 to 25 mph with gusts up to 45 mph.
+
+* RELATIVE HUMIDITY...As low as 24 percent.
+
+* IMPACTS...Any fire that can develop will behave dangerously
+with erratic growth and spread.
+</description>
+        <instruction>A Red Flag Warning means that critical fire weather conditions
+are either occurring now, or will shortly. A combination of
+strong winds, low relative humidity, and warm temperatures can
+contribute to extreme fire behavior.</instruction>
+        <web>http://www.weather.gov</web>
+        <parameter>
+            <valueName>AWIPSidentifier</valueName>
+            <value>RFWBRO</value>
+        </parameter>
+        <parameter>
+            <valueName>WMOidentifier</valueName>
+            <value>WWUS84 KBRO 162251</value>
+        </parameter>
+        <parameter>
+            <valueName>NWSheadline</valueName>
+            <value>RED FLAG WARNING REMAINS IN EFFECT UNTIL 7 AM CDT SATURDAY FOR BREEZY WINDS AND LOW RELATIVE HUMIDITY FOR INLAND PORTIONS OF DEEP SOUTH TEXAS AND THE RIO GRANDE VALLEY</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>EAS</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>NWEM</value>
+        </parameter>
+        <parameter>
+            <valueName>VTEC</valueName>
+            <value>/O.CON.KBRO.FW.W.0006.000000T0000Z-261017T1200Z/</value>
+        </parameter>
+        <parameter>
+            <valueName>eventEndingTime</valueName>
+            <value>2026-10-17T07:00:00-05:00</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>CMAS</value>
+        </parameter>
+        <area>
+            <areaDesc>Zapata; Jim Hogg; Brooks; Inland Kenedy; Starr; Southern Hidalgo; Inland Willacy; Inland Cameron; Northern Hidalgo</areaDesc>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048505</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048247</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048047</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048261</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048427</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048215</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048489</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048061</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ248</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ249</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ250</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ251</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ252</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ253</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ254</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ255</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXZ353</value>
+            </geocode>
+        </area>
+    </info>
+</alert>

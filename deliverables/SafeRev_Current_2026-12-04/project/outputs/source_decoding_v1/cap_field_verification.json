@@ -1,0 +1,17 @@
+{
+  "date_local": "2026-10-13",
+  "status": "CHECKPOINT_VERIFIED_SUBSTEP_OPEN",
+  "focused_cap_tests": 24,
+  "focused_static_tests": 15,
+  "combined_full_tests": 425,
+  "combined_seconds": 9.2,
+  "ruff": "PASS_NO_CACHE",
+  "strict_mypy": "PASS_35_FILES",
+  "legacy_xml_files": 113,
+  "unsupported_foreign_namespace_issues": 65,
+  "eligible_pairs": 0,
+  "saved_and_frozen_reproduction": "MATCH",
+  "fresh_semantic_accesses": 0,
+  "model_calls": 0,
+  "limits": "Field checks, not full XSD/profile or signature certification"
+}

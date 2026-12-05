@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-10-14T05:59:19.375796+00:00",
+  "step": "2.5",
+  "status": "WORKER_VERIFIED_PROPOSAL_REQUIRES_NEW_ENDPOINT_APPROVAL",
+  "focused_tests": 8,
+  "full_tests": 611,
+  "full_seconds": 16.57,
+  "ruff": "PASS_NO_CACHE",
+  "mypy": "PASS_STRICT_50_FILES",
+  "selected_urls": 64,
+  "omitted_urls": 397,
+  "body_requests_made": 0,
+  "model_calls": 0,
+  "eligible_pair_credit": 0,
+  "proposal_sha256": "3fca31de2a28ab058ad49d38b621bd03aebde8a80a3ea4c44263fec1937e2ce1",
+  "files": {
+    "src/saferev/nws_body.py": "a68d3c3be87fd410b1581d2be79c431095d4e2529b0428fcf66febed91fa6158",
+    "tests/test_nws_body.py": "cb3c825cc99e375627ac4394b5f6f5235e0e89312e0af037f4d85585cafb9d4f",
+    "outputs/nws_body_capture_v1/README.md": "06d24b1af3d17ef0be74f532c2e78058cd0c174bcc37cdf26699ef61d5f9c782",
+    "outputs/nws_body_capture_v1/collection_manifest_proposed.json": "ca8a3bc1f30ee97ad18060071e9f17a76baae1cb07ee894ae14474b093cf911c",
+    "outputs/nws_body_capture_v1/nws_body_card_proposed.json": "3fca31de2a28ab058ad49d38b621bd03aebde8a80a3ea4c44263fec1937e2ce1",
+    "outputs/nws_body_capture_v1/nws_body_card_schema.json": "cd91e46eac269f0b4e0d9f67b52c5d57e5183cda4cccd585565aee85bc267dcc",
+    "outputs/nws_body_capture_v1/proposal_pins.json": "0fcae50a5056c54588ec04da62a52026676c8649f3925735b283816b01df4e2a"
+  }
+}

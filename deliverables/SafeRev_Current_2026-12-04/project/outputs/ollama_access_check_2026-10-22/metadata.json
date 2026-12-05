@@ -1,0 +1,31 @@
+{
+  "version": "ollama-read-only-access-check-v1",
+  "recorded_at": "2026-10-22T05:15:44.796467+00:00",
+  "requested_by_user": true,
+  "endpoint": "http://127.0.0.1:11434",
+  "observed_version": "0.35.0",
+  "observed_models": [
+    {
+      "name": "qwen3:4b",
+      "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+      "size_bytes": 2497293931
+    }
+  ],
+  "observed_running_models": [],
+  "codex_configured_model": "gemma4:31b:cloud",
+  "codex_provider_details_present": false,
+  "project_runtime": "hardcoded local qwen3:4b",
+  "read_only_requests": [
+    "GET /api/version",
+    "GET /api/tags",
+    "GET /api/ps"
+  ],
+  "sandbox_initial_result": "loopback denied; explicit read-only sandbox escalation succeeded",
+  "cloud_generation_or_authentication_tested": false,
+  "inference_calls": 0,
+  "downloads": 0,
+  "existing_user_server_stopped": false,
+  "project_attempt_count_unchanged": true,
+  "limitation": "Codex cloud model configuration is not proof that SafeRev can call it or that project inference has been authorized.",
+  "credential_values_inspected_or_recorded": false
+}

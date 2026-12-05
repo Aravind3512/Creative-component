@@ -1,0 +1,50 @@
+{
+  "nws_missing_parent_inputs.json": {
+    "sha256": "55d11e67d4a4556be7813d1f65649796b7767be2b5be7bf910d2caf00d28836b",
+    "origin": "outputs/authored_cap_chain_v1/nws_missing_parent_inputs.json"
+  },
+  "ipaws_declared_update_cancel_inputs.json": {
+    "sha256": "c28bb93f9809372da5243c17d4132aeff45bfdeb12bfbe1b10f4f9bba32a0705",
+    "origin": "outputs/authored_cap_chain_v1/ipaws_declared_update_cancel_inputs.json"
+  },
+  "nws_declared_update_cancel_inputs.json": {
+    "sha256": "ce53e4369a0696dabb74143c12dcaef01c4629fc96ff6be95ff49db31ca233cb",
+    "origin": "outputs/authored_cap_chain_v1/nws_declared_update_cancel_inputs.json"
+  },
+  "nws_conflicting_parent_inputs.json": {
+    "sha256": "71fd062c2e5df410029de87eca96e0d2c4deaae440fbf0b55f08aae9af812b27",
+    "origin": "outputs/authored_cap_chain_v1/nws_conflicting_parent_inputs.json"
+  },
+  "ipaws_conflicting_parent_inputs.json": {
+    "sha256": "3dd0c7c3552416f97617f1bb395f6add37eb1177f5b7f6260aa71d2369a2d90e",
+    "origin": "outputs/authored_cap_chain_v1/ipaws_conflicting_parent_inputs.json"
+  },
+  "ipaws_missing_parent_inputs.json": {
+    "sha256": "477b0e219e04629b277951cf2e363dd94fbea890ab1751d1f0bd0f98adb4285d",
+    "origin": "outputs/authored_cap_chain_v1/ipaws_missing_parent_inputs.json"
+  },
+  "gtfs-change-input.json": {
+    "sha256": "54156dcac7ed19496d34c6cd311bef232a33a4285c68fdd1016ea959d75bf290",
+    "origin": "outputs/authored_snapshot_chains_v1/gtfs-change-input.json"
+  },
+  "wzdx-clock-only-input.json": {
+    "sha256": "48be03ff294f8b005272e8070e3feffb2d09e840b5e88e87f6974202284d324a",
+    "origin": "outputs/authored_snapshot_chains_v1/wzdx-clock-only-input.json"
+  },
+  "wzdx-missing-context-input.json": {
+    "sha256": "9edbc45aa7d9bc558f00c835ccb0f7ce855d0295df4d540a8ed2d5d3b05fd5d1",
+    "origin": "outputs/authored_snapshot_chains_v1/wzdx-missing-context-input.json"
+  },
+  "wzdx-change-input.json": {
+    "sha256": "db398d110add382f38412452ceb90c00eceec6d40ee3433e2f1259bb872523b1",
+    "origin": "outputs/authored_snapshot_chains_v1/wzdx-change-input.json"
+  },
+  "gtfs-missing-context-input.json": {
+    "sha256": "4a2a5763e69a3e787ed0822f29758838bc494e53d838f3e2e9a2dcd75f8e7550",
+    "origin": "outputs/authored_snapshot_chains_v1/gtfs-missing-context-input.json"
+  },
+  "gtfs-repeat-input.json": {
+    "sha256": "b978585d2fc8e82c1c7e22725961bae95c54099b010bfde5615039ad2f621306",
+    "origin": "outputs/authored_snapshot_chains_v1/gtfs-repeat-input.json"
+  }
+}

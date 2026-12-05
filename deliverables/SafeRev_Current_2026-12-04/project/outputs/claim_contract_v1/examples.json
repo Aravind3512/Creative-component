@@ -1,0 +1,2614 @@
+{
+  "authored_synthetic": true,
+  "semantic_support": "NOT_VERIFIED",
+  "execution_authorized": false,
+  "claims": {
+    "road": {
+      "contract_version": "scoped-claim-v1",
+      "claim_id": "road-a",
+      "entity": "Road A",
+      "predicate": "access_status",
+      "value": "CLOSED",
+      "active": true,
+      "geography": {
+        "status": "KNOWN",
+        "identifiers": [
+          {
+            "namespace": "authored-map",
+            "identifier": "area-a",
+            "kind": "geography"
+          }
+        ],
+        "description": "Authored Area A",
+        "reason": null
+      },
+      "affected_scope": {
+        "status": "KNOWN",
+        "identifiers": [
+          {
+            "namespace": "authored-road",
+            "identifier": "road-a",
+            "kind": "road"
+          },
+          {
+            "namespace": "authored-road",
+            "identifier": "lane-1",
+            "kind": "lane"
+          },
+          {
+            "namespace": "authored-road",
+            "identifier": "northbound",
+            "kind": "direction"
+          }
+        ],
+        "reason": null
+      },
+      "validity_periods": [
+        {
+          "start": {
+            "status": "KNOWN",
+            "instant": "2026-10-12T09:00:00-05:00",
+            "reason": null
+          },
+          "end": {
+            "status": "KNOWN",
+            "instant": "2026-10-12T10:00:00-05:00",
+            "reason": null
+          }
+        },
+        {
+          "start": {
+            "status": "KNOWN",
+            "instant": "2026-10-13T09:00:00-05:00",
+            "reason": null
+          },
+          "end": {
+            "status": "KNOWN",
+            "instant": "2026-10-13T10:00:00-05:00",
+            "reason": null
+          }
+        }
+      ],
+      "source": {
+        "family": "WZDX",
+        "provider_id": "synthetic-provider",
+        "message_id": "synthetic-new",
+        "version_id": "1",
+        "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "citations": [
+        {
+          "source": {
+            "family": "WZDX",
+            "provider_id": "synthetic-provider",
+            "message_id": "synthetic-new",
+            "version_id": "1",
+            "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "field_path": "status",
+          "field_index": 0,
+          "start": 0,
+          "end": 6,
+          "quote": "Closed"
+        }
+      ]
+    },
+    "unknown": {
+      "contract_version": "scoped-claim-v1",
+      "claim_id": "unknown-scope",
+      "entity": "Road A",
+      "predicate": "access_status",
+      "value": "CLOSED",
+      "active": true,
+      "geography": {
+        "status": "UNKNOWN",
+        "identifiers": [],
+        "description": null,
+        "reason": "Source does not state geography"
+      },
+      "affected_scope": {
+        "status": "UNKNOWN",
+        "identifiers": [],
+        "reason": "Source does not identify lane or direction"
+      },
+      "validity_periods": [
+        {
+          "start": {
+            "status": "UNKNOWN",
+            "instant": null,
+            "reason": "Start omitted"
+          },
+          "end": {
+            "status": "UNKNOWN",
+            "instant": null,
+            "reason": "End omitted"
+          }
+        }
+      ],
+      "source": {
+        "family": "WZDX",
+        "provider_id": "synthetic-provider",
+        "message_id": "synthetic-new",
+        "version_id": "1",
+        "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "citations": [
+        {
+          "source": {
+            "family": "WZDX",
+            "provider_id": "synthetic-provider",
+            "message_id": "synthetic-new",
+            "version_id": "1",
+            "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "field_path": "status",
+          "field_index": 0,
+          "start": 0,
+          "end": 6,
+          "quote": "Closed"
+        }
+      ]
+    },
+    "transit": {
+      "contract_version": "scoped-claim-v1",
+      "claim_id": "transit-trip",
+      "entity": "Authored Trip A",
+      "predicate": "access_status",
+      "value": "CLOSED",
+      "active": true,
+      "geography": {
+        "status": "KNOWN",
+        "identifiers": [
+          {
+            "namespace": "authored-map",
+            "identifier": "area-a",
+            "kind": "geography"
+          }
+        ],
+        "description": "Authored Area A",
+        "reason": null
+      },
+      "affected_scope": {
+        "status": "KNOWN",
+        "identifiers": [
+          {
+            "namespace": "authored-gtfs",
+            "identifier": "trip-a",
+            "kind": "trip"
+          },
+          {
+            "namespace": "authored-gtfs",
+            "identifier": "stop-a",
+            "kind": "stop"
+          }
+        ],
+        "reason": null
+      },
+      "validity_periods": [
+        {
+          "start": {
+            "status": "KNOWN",
+            "instant": "2026-10-12T09:00:00-05:00",
+            "reason": null
+          },
+          "end": {
+            "status": "KNOWN",
+            "instant": "2026-10-12T10:00:00-05:00",
+            "reason": null
+          }
+        },
+        {
+          "start": {
+            "status": "KNOWN",
+            "instant": "2026-10-13T09:00:00-05:00",
+            "reason": null
+          },
+          "end": {
+            "status": "KNOWN",
+            "instant": "2026-10-13T10:00:00-05:00",
+            "reason": null
+          }
+        }
+      ],
+      "source": {
+        "family": "GTFS_RT",
+        "provider_id": "synthetic-provider",
+        "message_id": "synthetic-new",
+        "version_id": "1",
+        "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "citations": [
+        {
+          "source": {
+            "family": "GTFS_RT",
+            "provider_id": "synthetic-provider",
+            "message_id": "synthetic-new",
+            "version_id": "1",
+            "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "field_path": "status",
+          "field_index": 0,
+          "start": 0,
+          "end": 6,
+          "quote": "Closed"
+        }
+      ]
+    }
+  },
+  "assessments": {
+    "add": {
+      "contract_version": "claim-assessment-v1",
+      "decision": "APPLY",
+      "context": {
+        "relation": "NEW_ALERT",
+        "current_source": {
+          "family": "WZDX",
+          "provider_id": "synthetic-provider",
+          "message_id": "synthetic-new",
+          "version_id": "1",
+          "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "header_only": false,
+        "declared_predecessors": [],
+        "available_direct_predecessors": [],
+        "missing_direct_predecessors": [],
+        "missing_older_predecessors": [],
+        "older_context_status": "COMPLETE",
+        "context_reason": null
+      },
+      "lifecycle": {
+        "action": "NONE",
+        "referenced_sources": [],
+        "reason": "Authored example has no lifecycle judgment"
+      },
+      "operations": [
+        {
+          "operation": "ADD",
+          "expected_claim": null,
+          "proposed_claim": {
+            "contract_version": "scoped-claim-v1",
+            "claim_id": "road-a",
+            "entity": "Road A",
+            "predicate": "access_status",
+            "value": "CLOSED",
+            "active": true,
+            "geography": {
+              "status": "KNOWN",
+              "identifiers": [
+                {
+                  "namespace": "authored-map",
+                  "identifier": "area-a",
+                  "kind": "geography"
+                }
+              ],
+              "description": "Authored Area A",
+              "reason": null
+            },
+            "affected_scope": {
+              "status": "KNOWN",
+              "identifiers": [
+                {
+                  "namespace": "authored-road",
+                  "identifier": "road-a",
+                  "kind": "road"
+                },
+                {
+                  "namespace": "authored-road",
+                  "identifier": "lane-1",
+                  "kind": "lane"
+                },
+                {
+                  "namespace": "authored-road",
+                  "identifier": "northbound",
+                  "kind": "direction"
+                }
+              ],
+              "reason": null
+            },
+            "validity_periods": [
+              {
+                "start": {
+                  "status": "KNOWN",
+                  "instant": "2026-10-12T09:00:00-05:00",
+                  "reason": null
+                },
+                "end": {
+                  "status": "KNOWN",
+                  "instant": "2026-10-12T10:00:00-05:00",
+                  "reason": null
+                }
+              },
+              {
+                "start": {
+                  "status": "KNOWN",
+                  "instant": "2026-10-13T09:00:00-05:00",
+                  "reason": null
+                },
+                "end": {
+                  "status": "KNOWN",
+                  "instant": "2026-10-13T10:00:00-05:00",
+                  "reason": null
+                }
+              }
+            ],
+            "source": {
+              "family": "WZDX",
+              "provider_id": "synthetic-provider",
+              "message_id": "synthetic-new",
+              "version_id": "1",
+              "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "citations": [
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "synthetic-provider",
+                  "message_id": "synthetic-new",
+                  "version_id": "1",
+                  "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                },
+                "field_path": "status",
+                "field_index": 0,
+                "start": 0,
+                "end": 6,
+                "quote": "Closed"
+              }
+            ]
+          },
+          "support": {
+            "statement": "Authored closure assertion",
+            "citations": [
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "synthetic-provider",
+                  "message_id": "synthetic-new",
+                  "version_id": "1",
+                  "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                },
+                "field_path": "status",
+                "field_index": 0,
+                "start": 0,
+                "end": 6,
+                "quote": "Closed"
+              }
+            ],
+            "semantic_status": "NOT_EVALUATED"
+          }
+        }
+      ],
+      "no_change_evidence": [],
+      "reason": "Authored structural example only; semantic support not evaluated",
+      "execution_authorized": false
+    },
+    "replace": {
+      "contract_version": "claim-assessment-v1",
+      "decision": "APPLY",
+      "context": {
+        "relation": "UPDATE",
+        "current_source": {
+          "family": "WZDX",
+          "provider_id": "synthetic-provider",
+          "message_id": "synthetic-new",
+          "version_id": "1",
+          "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "header_only": false,
+        "declared_predecessors": [
+          {
+            "family": "WZDX",
+            "provider_id": "synthetic-provider",
+            "message_id": "synthetic-old",
+            "version_id": "1",
+            "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "identity_reason": null
+          }
+        ],
+        "available_direct_predecessors": [
+          {
+            "family": "WZDX",
+            "provider_id": "synthetic-provider",
+            "message_id": "synthetic-old",
+            "version_id": "1",
+            "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ],
+        "missing_direct_predecessors": [],
+        "missing_older_predecessors": [],
+        "older_context_status": "COMPLETE",
+        "context_reason": null
+      },
+      "lifecycle": {
+        "action": "NONE",
+        "referenced_sources": [],
+        "reason": "Authored example has no lifecycle judgment"
+      },
+      "operations": [
+        {
+          "operation": "REPLACE",
+          "expected_claim": {
+            "contract_version": "scoped-claim-v1",
+            "claim_id": "road-a",
+            "entity": "Road A",
+            "predicate": "access_status",
+            "value": "CLOSED",
+            "active": true,
+            "geography": {
+              "status": "KNOWN",
+              "identifiers": [
+                {
+                  "namespace": "authored-map",
+                  "identifier": "area-a",
+                  "kind": "geography"
+                }
+              ],
+              "description": "Authored Area A",
+              "reason": null
+            },
+            "affected_scope": {
+              "status": "KNOWN",
+              "identifiers": [
+                {
+                  "namespace": "authored-road",
+                  "identifier": "road-a",
+                  "kind": "road"
+                },
+                {
+                  "namespace": "authored-road",
+                  "identifier": "lane-1",
+                  "kind": "lane"
+                },
+                {
+                  "namespace": "authored-road",
+                  "identifier": "northbound",
+                  "kind": "direction"
+                }
+              ],
+              "reason": null
+            },
+            "validity_periods": [
+              {
+                "start": {
+                  "status": "KNOWN",
+                  "instant": "2026-10-12T09:00:00-05:00",
+                  "reason": null
+                },
+                "end": {
+                  "status": "KNOWN",
+                  "instant": "2026-10-12T10:00:00-05:00",
+                  "reason": null
+                }
+              },
+              {
+                "start": {
+                  "status": "KNOWN",
+                  "instant": "2026-10-13T09:00:00-05:00",
+                  "reason": null
+                },
+                "end": {
+                  "status": "KNOWN",
+                  "instant": "2026-10-13T10:00:00-05:00",
+                  "reason": null
+                }
+              }
+            ],
+            "source": {
+              "family": "WZDX",
+              "provider_id": "synthetic-provider",
+              "message_id": "synthetic-old",
+              "version_id": "1",
+              "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "citations": [
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "synthetic-provider",
+                  "message_id": "synthetic-old",
+                  "version_id": "1",
+                  "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                },
+                "field_path": "status",
+                "field_index": 0,
+                "start": 0,
+                "end": 6,
+                "quote": "Closed"
+              }
+            ]
+          },
+          "proposed_claim": {
+            "contract_version": "scoped-claim-v1",
+            "claim_id": "road-a",
+            "entity": "Road A",
+            "predicate": "access_status",
+            "value": "OPEN",
+            "active": true,
+            "geography": {
+              "status": "KNOWN",
+              "identifiers": [
+                {
+                  "namespace": "authored-map",
+                  "identifier": "area-a",
+                  "kind": "geography"
+                }
+              ],
+              "description": "Authored Area A",
+              "reason": null
+            },
+            "affected_scope": {
+              "status": "KNOWN",
+              "identifiers": [
+                {
+                  "namespace": "authored-road",
+                  "identifier": "road-a",
+                  "kind": "road"
+                },
+                {
+                  "namespace": "authored-road",
+                  "identifier": "lane-1",
+                  "kind": "lane"
+                },
+                {
+                  "namespace": "authored-road",
+                  "identifier": "northbound",
+                  "kind": "direction"
+                }
+              ],
+              "reason": null
+            },
+            "validity_periods": [
+              {
+                "start": {
+                  "status": "KNOWN",
+                  "instant": "2026-10-12T09:00:00-05:00",
+                  "reason": null
+                },
+                "end": {
+                  "status": "KNOWN",
+                  "instant": "2026-10-12T10:00:00-05:00",
+                  "reason": null
+                }
+              },
+              {
+                "start": {
+                  "status": "KNOWN",
+                  "instant": "2026-10-13T09:00:00-05:00",
+                  "reason": null
+                },
+                "end": {
+                  "status": "KNOWN",
+                  "instant": "2026-10-13T10:00:00-05:00",
+                  "reason": null
+                }
+              }
+            ],
+            "source": {
+              "family": "WZDX",
+              "provider_id": "synthetic-provider",
+              "message_id": "synthetic-new",
+              "version_id": "1",
+              "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "citations": [
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "synthetic-provider",
+                  "message_id": "synthetic-new",
+                  "version_id": "1",
+                  "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                },
+                "field_path": "status",
+                "field_index": 0,
+                "start": 0,
+                "end": 6,
+                "quote": "Closed"
+              }
+            ]
+          },
+          "support": {
+            "statement": "Authored closure assertion",
+            "citations": [
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "synthetic-provider",
+                  "message_id": "synthetic-new",
+                  "version_id": "1",
+                  "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                },
+                "field_path": "status",
+                "field_index": 0,
+                "start": 0,
+                "end": 6,
+                "quote": "Closed"
+              }
+            ],
+            "semantic_status": "NOT_EVALUATED"
+          }
+        }
+      ],
+      "no_change_evidence": [],
+      "reason": "Authored structural example only; semantic support not evaluated",
+      "execution_authorized": false
+    },
+    "retract": {
+      "contract_version": "claim-assessment-v1",
+      "decision": "APPLY",
+      "context": {
+        "relation": "UPDATE",
+        "current_source": {
+          "family": "WZDX",
+          "provider_id": "synthetic-provider",
+          "message_id": "synthetic-new",
+          "version_id": "1",
+          "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "header_only": false,
+        "declared_predecessors": [
+          {
+            "family": "WZDX",
+            "provider_id": "synthetic-provider",
+            "message_id": "synthetic-old",
+            "version_id": "1",
+            "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "identity_reason": null
+          }
+        ],
+        "available_direct_predecessors": [
+          {
+            "family": "WZDX",
+            "provider_id": "synthetic-provider",
+            "message_id": "synthetic-old",
+            "version_id": "1",
+            "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ],
+        "missing_direct_predecessors": [],
+        "missing_older_predecessors": [],
+        "older_context_status": "COMPLETE",
+        "context_reason": null
+      },
+      "lifecycle": {
+        "action": "NONE",
+        "referenced_sources": [],
+        "reason": "Authored example has no lifecycle judgment"
+      },
+      "operations": [
+        {
+          "operation": "RETRACT",
+          "expected_claim": {
+            "contract_version": "scoped-claim-v1",
+            "claim_id": "road-a",
+            "entity": "Road A",
+            "predicate": "access_status",
+            "value": "CLOSED",
+            "active": true,
+            "geography": {
+              "status": "KNOWN",
+              "identifiers": [
+                {
+                  "namespace": "authored-map",
+                  "identifier": "area-a",
+                  "kind": "geography"
+                }
+              ],
+              "description": "Authored Area A",
+              "reason": null
+            },
+            "affected_scope": {
+              "status": "KNOWN",
+              "identifiers": [
+                {
+                  "namespace": "authored-road",
+                  "identifier": "road-a",
+                  "kind": "road"
+                },
+                {
+                  "namespace": "authored-road",
+                  "identifier": "lane-1",
+                  "kind": "lane"
+                },
+                {
+                  "namespace": "authored-road",
+                  "identifier": "northbound",
+                  "kind": "direction"
+                }
+              ],
+              "reason": null
+            },
+            "validity_periods": [
+              {
+                "start": {
+                  "status": "KNOWN",
+                  "instant": "2026-10-12T09:00:00-05:00",
+                  "reason": null
+                },
+                "end": {
+                  "status": "KNOWN",
+                  "instant": "2026-10-12T10:00:00-05:00",
+                  "reason": null
+                }
+              },
+              {
+                "start": {
+                  "status": "KNOWN",
+                  "instant": "2026-10-13T09:00:00-05:00",
+                  "reason": null
+                },
+                "end": {
+                  "status": "KNOWN",
+                  "instant": "2026-10-13T10:00:00-05:00",
+                  "reason": null
+                }
+              }
+            ],
+            "source": {
+              "family": "WZDX",
+              "provider_id": "synthetic-provider",
+              "message_id": "synthetic-old",
+              "version_id": "1",
+              "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "citations": [
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "synthetic-provider",
+                  "message_id": "synthetic-old",
+                  "version_id": "1",
+                  "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                },
+                "field_path": "status",
+                "field_index": 0,
+                "start": 0,
+                "end": 6,
+                "quote": "Closed"
+              }
+            ]
+          },
+          "proposed_claim": null,
+          "support": {
+            "statement": "Authored closure assertion",
+            "citations": [
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "synthetic-provider",
+                  "message_id": "synthetic-new",
+                  "version_id": "1",
+                  "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                },
+                "field_path": "status",
+                "field_index": 0,
+                "start": 0,
+                "end": 6,
+                "quote": "Closed"
+              }
+            ],
+            "semantic_status": "NOT_EVALUATED"
+          }
+        }
+      ],
+      "no_change_evidence": [],
+      "reason": "Authored structural example only; semantic support not evaluated",
+      "execution_authorized": false
+    },
+    "confirm": {
+      "contract_version": "claim-assessment-v1",
+      "decision": "APPLY",
+      "context": {
+        "relation": "UPDATE",
+        "current_source": {
+          "family": "WZDX",
+          "provider_id": "synthetic-provider",
+          "message_id": "synthetic-new",
+          "version_id": "1",
+          "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "header_only": false,
+        "declared_predecessors": [
+          {
+            "family": "WZDX",
+            "provider_id": "synthetic-provider",
+            "message_id": "synthetic-old",
+            "version_id": "1",
+            "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "identity_reason": null
+          }
+        ],
+        "available_direct_predecessors": [
+          {
+            "family": "WZDX",
+            "provider_id": "synthetic-provider",
+            "message_id": "synthetic-old",
+            "version_id": "1",
+            "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ],
+        "missing_direct_predecessors": [],
+        "missing_older_predecessors": [],
+        "older_context_status": "COMPLETE",
+        "context_reason": null
+      },
+      "lifecycle": {
+        "action": "NONE",
+        "referenced_sources": [],
+        "reason": "Authored example has no lifecycle judgment"
+      },
+      "operations": [
+        {
+          "operation": "CONFIRM",
+          "expected_claim": {
+            "contract_version": "scoped-claim-v1",
+            "claim_id": "road-a",
+            "entity": "Road A",
+            "predicate": "access_status",
+            "value": "CLOSED",
+            "active": true,
+            "geography": {
+              "status": "KNOWN",
+              "identifiers": [
+                {
+                  "namespace": "authored-map",
+                  "identifier": "area-a",
+                  "kind": "geography"
+                }
+              ],
+              "description": "Authored Area A",
+              "reason": null
+            },
+            "affected_scope": {
+              "status": "KNOWN",
+              "identifiers": [
+                {
+                  "namespace": "authored-road",
+                  "identifier": "road-a",
+                  "kind": "road"
+                },
+                {
+                  "namespace": "authored-road",
+                  "identifier": "lane-1",
+                  "kind": "lane"
+                },
+                {
+                  "namespace": "authored-road",
+                  "identifier": "northbound",
+                  "kind": "direction"
+                }
+              ],
+              "reason": null
+            },
+            "validity_periods": [
+              {
+                "start": {
+                  "status": "KNOWN",
+                  "instant": "2026-10-12T09:00:00-05:00",
+                  "reason": null
+                },
+                "end": {
+                  "status": "KNOWN",
+                  "instant": "2026-10-12T10:00:00-05:00",
+                  "reason": null
+                }
+              },
+              {
+                "start": {
+                  "status": "KNOWN",
+                  "instant": "2026-10-13T09:00:00-05:00",
+                  "reason": null
+                },
+                "end": {
+                  "status": "KNOWN",
+                  "instant": "2026-10-13T10:00:00-05:00",
+                  "reason": null
+                }
+              }
+            ],
+            "source": {
+              "family": "WZDX",
+              "provider_id": "synthetic-provider",
+              "message_id": "synthetic-old",
+              "version_id": "1",
+              "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "citations": [
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "synthetic-provider",
+                  "message_id": "synthetic-old",
+                  "version_id": "1",
+                  "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                },
+                "field_path": "status",
+                "field_index": 0,
+                "start": 0,
+                "end": 6,
+                "quote": "Closed"
+              }
+            ]
+          },
+          "proposed_claim": null,
+          "support": {
+            "statement": "Authored closure assertion",
+            "citations": [
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "synthetic-provider",
+                  "message_id": "synthetic-new",
+                  "version_id": "1",
+                  "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                },
+                "field_path": "status",
+                "field_index": 0,
+                "start": 0,
+                "end": 6,
+                "quote": "Closed"
+              }
+            ],
+            "semantic_status": "NOT_EVALUATED"
+          }
+        }
+      ],
+      "no_change_evidence": [],
+      "reason": "Authored structural example only; semantic support not evaluated",
+      "execution_authorized": false
+    },
+    "preserve": {
+      "contract_version": "claim-assessment-v1",
+      "decision": "PRESERVE",
+      "context": {
+        "relation": "UPDATE",
+        "current_source": {
+          "family": "WZDX",
+          "provider_id": "synthetic-provider",
+          "message_id": "synthetic-new",
+          "version_id": "1",
+          "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "header_only": false,
+        "declared_predecessors": [
+          {
+            "family": "WZDX",
+            "provider_id": "synthetic-provider",
+            "message_id": "synthetic-old",
+            "version_id": "1",
+            "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "identity_reason": null
+          }
+        ],
+        "available_direct_predecessors": [
+          {
+            "family": "WZDX",
+            "provider_id": "synthetic-provider",
+            "message_id": "synthetic-old",
+            "version_id": "1",
+            "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ],
+        "missing_direct_predecessors": [],
+        "missing_older_predecessors": [],
+        "older_context_status": "COMPLETE",
+        "context_reason": null
+      },
+      "lifecycle": {
+        "action": "NONE",
+        "referenced_sources": [],
+        "reason": "Authored example has no lifecycle judgment"
+      },
+      "operations": [],
+      "no_change_evidence": [
+        {
+          "expected_claim": {
+            "contract_version": "scoped-claim-v1",
+            "claim_id": "road-a",
+            "entity": "Road A",
+            "predicate": "access_status",
+            "value": "CLOSED",
+            "active": true,
+            "geography": {
+              "status": "KNOWN",
+              "identifiers": [
+                {
+                  "namespace": "authored-map",
+                  "identifier": "area-a",
+                  "kind": "geography"
+                }
+              ],
+              "description": "Authored Area A",
+              "reason": null
+            },
+            "affected_scope": {
+              "status": "KNOWN",
+              "identifiers": [
+                {
+                  "namespace": "authored-road",
+                  "identifier": "road-a",
+                  "kind": "road"
+                },
+                {
+                  "namespace": "authored-road",
+                  "identifier": "lane-1",
+                  "kind": "lane"
+                },
+                {
+                  "namespace": "authored-road",
+                  "identifier": "northbound",
+                  "kind": "direction"
+                }
+              ],
+              "reason": null
+            },
+            "validity_periods": [
+              {
+                "start": {
+                  "status": "KNOWN",
+                  "instant": "2026-10-12T09:00:00-05:00",
+                  "reason": null
+                },
+                "end": {
+                  "status": "KNOWN",
+                  "instant": "2026-10-12T10:00:00-05:00",
+                  "reason": null
+                }
+              },
+              {
+                "start": {
+                  "status": "KNOWN",
+                  "instant": "2026-10-13T09:00:00-05:00",
+                  "reason": null
+                },
+                "end": {
+                  "status": "KNOWN",
+                  "instant": "2026-10-13T10:00:00-05:00",
+                  "reason": null
+                }
+              }
+            ],
+            "source": {
+              "family": "WZDX",
+              "provider_id": "synthetic-provider",
+              "message_id": "synthetic-old",
+              "version_id": "1",
+              "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "citations": [
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "synthetic-provider",
+                  "message_id": "synthetic-old",
+                  "version_id": "1",
+                  "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                },
+                "field_path": "status",
+                "field_index": 0,
+                "start": 0,
+                "end": 6,
+                "quote": "Closed"
+              }
+            ]
+          },
+          "support": {
+            "statement": "Authored explicit unchanged claim support",
+            "citations": [
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "synthetic-provider",
+                  "message_id": "synthetic-new",
+                  "version_id": "1",
+                  "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+                },
+                "field_path": "status",
+                "field_index": 0,
+                "start": 0,
+                "end": 6,
+                "quote": "Closed"
+              }
+            ],
+            "semantic_status": "NOT_EVALUATED"
+          }
+        }
+      ],
+      "reason": "Authored structural example only; semantic support not evaluated",
+      "execution_authorized": false
+    },
+    "defer": {
+      "contract_version": "claim-assessment-v1",
+      "decision": "DEFER",
+      "context": {
+        "relation": "UPDATE",
+        "current_source": {
+          "family": "WZDX",
+          "provider_id": "synthetic-provider",
+          "message_id": "synthetic-new",
+          "version_id": "1",
+          "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "header_only": false,
+        "declared_predecessors": [
+          {
+            "family": "WZDX",
+            "provider_id": "synthetic-provider",
+            "message_id": "synthetic-old",
+            "version_id": "1",
+            "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "identity_reason": null
+          }
+        ],
+        "available_direct_predecessors": [
+          {
+            "family": "WZDX",
+            "provider_id": "synthetic-provider",
+            "message_id": "synthetic-old",
+            "version_id": "1",
+            "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ],
+        "missing_direct_predecessors": [],
+        "missing_older_predecessors": [],
+        "older_context_status": "COMPLETE",
+        "context_reason": null
+      },
+      "lifecycle": {
+        "action": "NONE",
+        "referenced_sources": [],
+        "reason": "Authored example has no lifecycle judgment"
+      },
+      "operations": [],
+      "no_change_evidence": [],
+      "reason": "Authored structural example only; semantic support not evaluated",
+      "execution_authorized": false
+    },
+    "not_assessed": {
+      "contract_version": "claim-assessment-v1",
+      "decision": "NOT_ASSESSED",
+      "context": {
+        "relation": "UPDATE",
+        "current_source": {
+          "family": "WZDX",
+          "provider_id": "synthetic-provider",
+          "message_id": "synthetic-new",
+          "version_id": "1",
+          "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "header_only": false,
+        "declared_predecessors": [
+          {
+            "family": "WZDX",
+            "provider_id": "synthetic-provider",
+            "message_id": "synthetic-old",
+            "version_id": "1",
+            "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "identity_reason": null
+          }
+        ],
+        "available_direct_predecessors": [
+          {
+            "family": "WZDX",
+            "provider_id": "synthetic-provider",
+            "message_id": "synthetic-old",
+            "version_id": "1",
+            "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ],
+        "missing_direct_predecessors": [],
+        "missing_older_predecessors": [],
+        "older_context_status": "COMPLETE",
+        "context_reason": null
+      },
+      "lifecycle": {
+        "action": "NONE",
+        "referenced_sources": [],
+        "reason": "Authored example has no lifecycle judgment"
+      },
+      "operations": [],
+      "no_change_evidence": [],
+      "reason": "Authored structural example only; semantic support not evaluated",
+      "execution_authorized": false
+    },
+    "header_only_cancel": {
+      "contract_version": "claim-assessment-v1",
+      "decision": "NOT_ASSESSED",
+      "context": {
+        "relation": "CANCEL",
+        "current_source": {
+          "family": "WZDX",
+          "provider_id": "synthetic-provider",
+          "message_id": "synthetic-new",
+          "version_id": "1",
+          "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "header_only": true,
+        "declared_predecessors": [
+          {
+            "family": "WZDX",
+            "provider_id": "synthetic-provider",
+            "message_id": "synthetic-old",
+            "version_id": "1",
+            "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "identity_reason": null
+          }
+        ],
+        "available_direct_predecessors": [
+          {
+            "family": "WZDX",
+            "provider_id": "synthetic-provider",
+            "message_id": "synthetic-old",
+            "version_id": "1",
+            "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ],
+        "missing_direct_predecessors": [],
+        "missing_older_predecessors": [],
+        "older_context_status": "COMPLETE",
+        "context_reason": null
+      },
+      "lifecycle": {
+        "action": "CANCEL_REFERENCED_ALERT",
+        "referenced_sources": [
+          {
+            "family": "WZDX",
+            "provider_id": "synthetic-provider",
+            "message_id": "synthetic-old",
+            "version_id": "1",
+            "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "identity_reason": null
+          }
+        ],
+        "reason": "Source-declared cancellation, incident facts not assessed"
+      },
+      "operations": [],
+      "no_change_evidence": [],
+      "reason": "Authored structural example only; semantic support not evaluated",
+      "execution_authorized": false
+    }
+  },
+  "catalog_examples": {
+    "new": {
+      "candidate": {
+        "contract_version": "scoped-claim-v1",
+        "claim_id": "different-entity",
+        "entity": "Road B",
+        "predicate": "access_status",
+        "value": "CLOSED",
+        "active": true,
+        "geography": {
+          "status": "KNOWN",
+          "identifiers": [
+            {
+              "namespace": "authored-map",
+              "identifier": "area-a",
+              "kind": "geography"
+            }
+          ],
+          "description": "Authored Area A",
+          "reason": null
+        },
+        "affected_scope": {
+          "status": "KNOWN",
+          "identifiers": [
+            {
+              "namespace": "authored-road",
+              "identifier": "road-a",
+              "kind": "road"
+            },
+            {
+              "namespace": "authored-road",
+              "identifier": "lane-1",
+              "kind": "lane"
+            },
+            {
+              "namespace": "authored-road",
+              "identifier": "northbound",
+              "kind": "direction"
+            }
+          ],
+          "reason": null
+        },
+        "validity_periods": [
+          {
+            "start": {
+              "status": "KNOWN",
+              "instant": "2026-10-12T09:00:00-05:00",
+              "reason": null
+            },
+            "end": {
+              "status": "KNOWN",
+              "instant": "2026-10-12T10:00:00-05:00",
+              "reason": null
+            }
+          },
+          {
+            "start": {
+              "status": "KNOWN",
+              "instant": "2026-10-13T09:00:00-05:00",
+              "reason": null
+            },
+            "end": {
+              "status": "KNOWN",
+              "instant": "2026-10-13T10:00:00-05:00",
+              "reason": null
+            }
+          }
+        ],
+        "source": {
+          "family": "WZDX",
+          "provider_id": "synthetic-provider",
+          "message_id": "synthetic-new",
+          "version_id": "1",
+          "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "citations": [
+          {
+            "source": {
+              "family": "WZDX",
+              "provider_id": "synthetic-provider",
+              "message_id": "synthetic-new",
+              "version_id": "1",
+              "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "field_path": "status",
+            "field_index": 0,
+            "start": 0,
+            "end": 6,
+            "quote": "Closed"
+          }
+        ]
+      },
+      "catalog": [
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "road-a",
+          "entity": "Road A",
+          "predicate": "access_status",
+          "value": "CLOSED",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-map",
+                "identifier": "area-a",
+                "kind": "geography"
+              }
+            ],
+            "description": "Authored Area A",
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-road",
+                "identifier": "road-a",
+                "kind": "road"
+              },
+              {
+                "namespace": "authored-road",
+                "identifier": "lane-1",
+                "kind": "lane"
+              },
+              {
+                "namespace": "authored-road",
+                "identifier": "northbound",
+                "kind": "direction"
+              }
+            ],
+            "reason": null
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-12T09:00:00-05:00",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-12T10:00:00-05:00",
+                "reason": null
+              }
+            },
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-13T09:00:00-05:00",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-13T10:00:00-05:00",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "synthetic-provider",
+            "message_id": "synthetic-new",
+            "version_id": "1",
+            "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "synthetic-provider",
+                "message_id": "synthetic-new",
+                "version_id": "1",
+                "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+              },
+              "field_path": "status",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "Closed"
+            }
+          ]
+        }
+      ],
+      "diagnostics": [
+        {
+          "candidate_id": "different-entity",
+          "existing_id": null,
+          "kind": "NEW_CANDIDATE",
+          "disposition": "STRUCTURAL_CANDIDATE_ONLY",
+          "reason": "No structural match; semantic aliases/duplicates remain unassessed.",
+          "execution_authorized": false
+        }
+      ]
+    },
+    "exact_duplicate": {
+      "candidate": {
+        "contract_version": "scoped-claim-v1",
+        "claim_id": "road-a",
+        "entity": "Road A",
+        "predicate": "access_status",
+        "value": "CLOSED",
+        "active": true,
+        "geography": {
+          "status": "KNOWN",
+          "identifiers": [
+            {
+              "namespace": "authored-map",
+              "identifier": "area-a",
+              "kind": "geography"
+            }
+          ],
+          "description": "Authored Area A",
+          "reason": null
+        },
+        "affected_scope": {
+          "status": "KNOWN",
+          "identifiers": [
+            {
+              "namespace": "authored-road",
+              "identifier": "road-a",
+              "kind": "road"
+            },
+            {
+              "namespace": "authored-road",
+              "identifier": "lane-1",
+              "kind": "lane"
+            },
+            {
+              "namespace": "authored-road",
+              "identifier": "northbound",
+              "kind": "direction"
+            }
+          ],
+          "reason": null
+        },
+        "validity_periods": [
+          {
+            "start": {
+              "status": "KNOWN",
+              "instant": "2026-10-12T09:00:00-05:00",
+              "reason": null
+            },
+            "end": {
+              "status": "KNOWN",
+              "instant": "2026-10-12T10:00:00-05:00",
+              "reason": null
+            }
+          },
+          {
+            "start": {
+              "status": "KNOWN",
+              "instant": "2026-10-13T09:00:00-05:00",
+              "reason": null
+            },
+            "end": {
+              "status": "KNOWN",
+              "instant": "2026-10-13T10:00:00-05:00",
+              "reason": null
+            }
+          }
+        ],
+        "source": {
+          "family": "WZDX",
+          "provider_id": "synthetic-provider",
+          "message_id": "synthetic-new",
+          "version_id": "1",
+          "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "citations": [
+          {
+            "source": {
+              "family": "WZDX",
+              "provider_id": "synthetic-provider",
+              "message_id": "synthetic-new",
+              "version_id": "1",
+              "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "field_path": "status",
+            "field_index": 0,
+            "start": 0,
+            "end": 6,
+            "quote": "Closed"
+          }
+        ]
+      },
+      "catalog": [
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "road-a",
+          "entity": "Road A",
+          "predicate": "access_status",
+          "value": "CLOSED",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-map",
+                "identifier": "area-a",
+                "kind": "geography"
+              }
+            ],
+            "description": "Authored Area A",
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-road",
+                "identifier": "road-a",
+                "kind": "road"
+              },
+              {
+                "namespace": "authored-road",
+                "identifier": "lane-1",
+                "kind": "lane"
+              },
+              {
+                "namespace": "authored-road",
+                "identifier": "northbound",
+                "kind": "direction"
+              }
+            ],
+            "reason": null
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-12T09:00:00-05:00",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-12T10:00:00-05:00",
+                "reason": null
+              }
+            },
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-13T09:00:00-05:00",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-13T10:00:00-05:00",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "synthetic-provider",
+            "message_id": "synthetic-new",
+            "version_id": "1",
+            "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "synthetic-provider",
+                "message_id": "synthetic-new",
+                "version_id": "1",
+                "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+              },
+              "field_path": "status",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "Closed"
+            }
+          ]
+        }
+      ],
+      "diagnostics": [
+        {
+          "candidate_id": "road-a",
+          "existing_id": "road-a",
+          "kind": "EXACT_DUPLICATE",
+          "disposition": "ALREADY_PRESENT",
+          "reason": "Identical validated record is present; no new claim or merge.",
+          "execution_authorized": false
+        }
+      ]
+    },
+    "id_conflict": {
+      "candidate": {
+        "contract_version": "scoped-claim-v1",
+        "claim_id": "road-a",
+        "entity": "Road A",
+        "predicate": "access_status",
+        "value": "OPEN",
+        "active": true,
+        "geography": {
+          "status": "KNOWN",
+          "identifiers": [
+            {
+              "namespace": "authored-map",
+              "identifier": "area-a",
+              "kind": "geography"
+            }
+          ],
+          "description": "Authored Area A",
+          "reason": null
+        },
+        "affected_scope": {
+          "status": "KNOWN",
+          "identifiers": [
+            {
+              "namespace": "authored-road",
+              "identifier": "road-a",
+              "kind": "road"
+            },
+            {
+              "namespace": "authored-road",
+              "identifier": "lane-1",
+              "kind": "lane"
+            },
+            {
+              "namespace": "authored-road",
+              "identifier": "northbound",
+              "kind": "direction"
+            }
+          ],
+          "reason": null
+        },
+        "validity_periods": [
+          {
+            "start": {
+              "status": "KNOWN",
+              "instant": "2026-10-12T09:00:00-05:00",
+              "reason": null
+            },
+            "end": {
+              "status": "KNOWN",
+              "instant": "2026-10-12T10:00:00-05:00",
+              "reason": null
+            }
+          },
+          {
+            "start": {
+              "status": "KNOWN",
+              "instant": "2026-10-13T09:00:00-05:00",
+              "reason": null
+            },
+            "end": {
+              "status": "KNOWN",
+              "instant": "2026-10-13T10:00:00-05:00",
+              "reason": null
+            }
+          }
+        ],
+        "source": {
+          "family": "WZDX",
+          "provider_id": "synthetic-provider",
+          "message_id": "synthetic-new",
+          "version_id": "1",
+          "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "citations": [
+          {
+            "source": {
+              "family": "WZDX",
+              "provider_id": "synthetic-provider",
+              "message_id": "synthetic-new",
+              "version_id": "1",
+              "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "field_path": "status",
+            "field_index": 0,
+            "start": 0,
+            "end": 6,
+            "quote": "Closed"
+          }
+        ]
+      },
+      "catalog": [
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "road-a",
+          "entity": "Road A",
+          "predicate": "access_status",
+          "value": "CLOSED",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-map",
+                "identifier": "area-a",
+                "kind": "geography"
+              }
+            ],
+            "description": "Authored Area A",
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-road",
+                "identifier": "road-a",
+                "kind": "road"
+              },
+              {
+                "namespace": "authored-road",
+                "identifier": "lane-1",
+                "kind": "lane"
+              },
+              {
+                "namespace": "authored-road",
+                "identifier": "northbound",
+                "kind": "direction"
+              }
+            ],
+            "reason": null
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-12T09:00:00-05:00",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-12T10:00:00-05:00",
+                "reason": null
+              }
+            },
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-13T09:00:00-05:00",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-13T10:00:00-05:00",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "synthetic-provider",
+            "message_id": "synthetic-new",
+            "version_id": "1",
+            "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "synthetic-provider",
+                "message_id": "synthetic-new",
+                "version_id": "1",
+                "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+              },
+              "field_path": "status",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "Closed"
+            }
+          ]
+        }
+      ],
+      "diagnostics": [
+        {
+          "candidate_id": "road-a",
+          "existing_id": "road-a",
+          "kind": "ID_CONFLICT",
+          "disposition": "DEFER_REQUIRED",
+          "reason": "Claim ID is occupied by a different snapshot; use explicit targeted review.",
+          "execution_authorized": false
+        }
+      ]
+    },
+    "structural_duplicate": {
+      "candidate": {
+        "contract_version": "scoped-claim-v1",
+        "claim_id": "other-id",
+        "entity": "Road A",
+        "predicate": "access_status",
+        "value": "CLOSED",
+        "active": true,
+        "geography": {
+          "status": "KNOWN",
+          "identifiers": [
+            {
+              "namespace": "authored-map",
+              "identifier": "area-a",
+              "kind": "geography"
+            }
+          ],
+          "description": "Authored Area A",
+          "reason": null
+        },
+        "affected_scope": {
+          "status": "KNOWN",
+          "identifiers": [
+            {
+              "namespace": "authored-road",
+              "identifier": "road-a",
+              "kind": "road"
+            },
+            {
+              "namespace": "authored-road",
+              "identifier": "lane-1",
+              "kind": "lane"
+            },
+            {
+              "namespace": "authored-road",
+              "identifier": "northbound",
+              "kind": "direction"
+            }
+          ],
+          "reason": null
+        },
+        "validity_periods": [
+          {
+            "start": {
+              "status": "KNOWN",
+              "instant": "2026-10-12T09:00:00-05:00",
+              "reason": null
+            },
+            "end": {
+              "status": "KNOWN",
+              "instant": "2026-10-12T10:00:00-05:00",
+              "reason": null
+            }
+          },
+          {
+            "start": {
+              "status": "KNOWN",
+              "instant": "2026-10-13T09:00:00-05:00",
+              "reason": null
+            },
+            "end": {
+              "status": "KNOWN",
+              "instant": "2026-10-13T10:00:00-05:00",
+              "reason": null
+            }
+          }
+        ],
+        "source": {
+          "family": "WZDX",
+          "provider_id": "synthetic-provider",
+          "message_id": "other-source",
+          "version_id": "1",
+          "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "citations": [
+          {
+            "source": {
+              "family": "WZDX",
+              "provider_id": "synthetic-provider",
+              "message_id": "other-source",
+              "version_id": "1",
+              "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "field_path": "status",
+            "field_index": 0,
+            "start": 0,
+            "end": 6,
+            "quote": "Closed"
+          }
+        ]
+      },
+      "catalog": [
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "road-a",
+          "entity": "Road A",
+          "predicate": "access_status",
+          "value": "CLOSED",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-map",
+                "identifier": "area-a",
+                "kind": "geography"
+              }
+            ],
+            "description": "Authored Area A",
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-road",
+                "identifier": "road-a",
+                "kind": "road"
+              },
+              {
+                "namespace": "authored-road",
+                "identifier": "lane-1",
+                "kind": "lane"
+              },
+              {
+                "namespace": "authored-road",
+                "identifier": "northbound",
+                "kind": "direction"
+              }
+            ],
+            "reason": null
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-12T09:00:00-05:00",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-12T10:00:00-05:00",
+                "reason": null
+              }
+            },
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-13T09:00:00-05:00",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-13T10:00:00-05:00",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "synthetic-provider",
+            "message_id": "synthetic-new",
+            "version_id": "1",
+            "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "synthetic-provider",
+                "message_id": "synthetic-new",
+                "version_id": "1",
+                "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+              },
+              "field_path": "status",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "Closed"
+            }
+          ]
+        }
+      ],
+      "diagnostics": [
+        {
+          "candidate_id": "other-id",
+          "existing_id": "road-a",
+          "kind": "DUPLICATE_CANDIDATE",
+          "disposition": "REVIEW_REQUIRED",
+          "reason": "Same structural content has different ID/provenance; identity is unresolved.",
+          "execution_authorized": false
+        }
+      ]
+    },
+    "overlap_conflict": {
+      "candidate": {
+        "contract_version": "scoped-claim-v1",
+        "claim_id": "other-id",
+        "entity": "Road A",
+        "predicate": "access_status",
+        "value": "OPEN",
+        "active": true,
+        "geography": {
+          "status": "KNOWN",
+          "identifiers": [
+            {
+              "namespace": "authored-map",
+              "identifier": "area-a",
+              "kind": "geography"
+            }
+          ],
+          "description": "Authored Area A",
+          "reason": null
+        },
+        "affected_scope": {
+          "status": "KNOWN",
+          "identifiers": [
+            {
+              "namespace": "authored-road",
+              "identifier": "road-a",
+              "kind": "road"
+            },
+            {
+              "namespace": "authored-road",
+              "identifier": "lane-1",
+              "kind": "lane"
+            },
+            {
+              "namespace": "authored-road",
+              "identifier": "northbound",
+              "kind": "direction"
+            }
+          ],
+          "reason": null
+        },
+        "validity_periods": [
+          {
+            "start": {
+              "status": "KNOWN",
+              "instant": "2026-10-12T09:00:00-05:00",
+              "reason": null
+            },
+            "end": {
+              "status": "KNOWN",
+              "instant": "2026-10-12T10:00:00-05:00",
+              "reason": null
+            }
+          },
+          {
+            "start": {
+              "status": "KNOWN",
+              "instant": "2026-10-13T09:00:00-05:00",
+              "reason": null
+            },
+            "end": {
+              "status": "KNOWN",
+              "instant": "2026-10-13T10:00:00-05:00",
+              "reason": null
+            }
+          }
+        ],
+        "source": {
+          "family": "WZDX",
+          "provider_id": "synthetic-provider",
+          "message_id": "other-source",
+          "version_id": "1",
+          "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "citations": [
+          {
+            "source": {
+              "family": "WZDX",
+              "provider_id": "synthetic-provider",
+              "message_id": "other-source",
+              "version_id": "1",
+              "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "field_path": "status",
+            "field_index": 0,
+            "start": 0,
+            "end": 6,
+            "quote": "Closed"
+          }
+        ]
+      },
+      "catalog": [
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "road-a",
+          "entity": "Road A",
+          "predicate": "access_status",
+          "value": "CLOSED",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-map",
+                "identifier": "area-a",
+                "kind": "geography"
+              }
+            ],
+            "description": "Authored Area A",
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-road",
+                "identifier": "road-a",
+                "kind": "road"
+              },
+              {
+                "namespace": "authored-road",
+                "identifier": "lane-1",
+                "kind": "lane"
+              },
+              {
+                "namespace": "authored-road",
+                "identifier": "northbound",
+                "kind": "direction"
+              }
+            ],
+            "reason": null
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-12T09:00:00-05:00",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-12T10:00:00-05:00",
+                "reason": null
+              }
+            },
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-13T09:00:00-05:00",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-13T10:00:00-05:00",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "synthetic-provider",
+            "message_id": "synthetic-new",
+            "version_id": "1",
+            "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "synthetic-provider",
+                "message_id": "synthetic-new",
+                "version_id": "1",
+                "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+              },
+              "field_path": "status",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "Closed"
+            }
+          ]
+        }
+      ],
+      "diagnostics": [
+        {
+          "candidate_id": "other-id",
+          "existing_id": "road-a",
+          "kind": "OVERLAPPING_VALUE_CONFLICT",
+          "disposition": "DEFER_REQUIRED",
+          "reason": "Active values differ within identical scope and known overlapping periods.",
+          "execution_authorized": false
+        }
+      ]
+    },
+    "unknown_scope": {
+      "candidate": {
+        "contract_version": "scoped-claim-v1",
+        "claim_id": "unknown-scope",
+        "entity": "Road A",
+        "predicate": "access_status",
+        "value": "CLOSED",
+        "active": true,
+        "geography": {
+          "status": "UNKNOWN",
+          "identifiers": [],
+          "description": null,
+          "reason": "Source does not state geography"
+        },
+        "affected_scope": {
+          "status": "UNKNOWN",
+          "identifiers": [],
+          "reason": "Source does not identify lane or direction"
+        },
+        "validity_periods": [
+          {
+            "start": {
+              "status": "UNKNOWN",
+              "instant": null,
+              "reason": "Start omitted"
+            },
+            "end": {
+              "status": "UNKNOWN",
+              "instant": null,
+              "reason": "End omitted"
+            }
+          }
+        ],
+        "source": {
+          "family": "WZDX",
+          "provider_id": "synthetic-provider",
+          "message_id": "synthetic-new",
+          "version_id": "1",
+          "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "citations": [
+          {
+            "source": {
+              "family": "WZDX",
+              "provider_id": "synthetic-provider",
+              "message_id": "synthetic-new",
+              "version_id": "1",
+              "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "field_path": "status",
+            "field_index": 0,
+            "start": 0,
+            "end": 6,
+            "quote": "Closed"
+          }
+        ]
+      },
+      "catalog": [
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "road-a",
+          "entity": "Road A",
+          "predicate": "access_status",
+          "value": "CLOSED",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-map",
+                "identifier": "area-a",
+                "kind": "geography"
+              }
+            ],
+            "description": "Authored Area A",
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-road",
+                "identifier": "road-a",
+                "kind": "road"
+              },
+              {
+                "namespace": "authored-road",
+                "identifier": "lane-1",
+                "kind": "lane"
+              },
+              {
+                "namespace": "authored-road",
+                "identifier": "northbound",
+                "kind": "direction"
+              }
+            ],
+            "reason": null
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-12T09:00:00-05:00",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-12T10:00:00-05:00",
+                "reason": null
+              }
+            },
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-13T09:00:00-05:00",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-13T10:00:00-05:00",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "synthetic-provider",
+            "message_id": "synthetic-new",
+            "version_id": "1",
+            "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "synthetic-provider",
+                "message_id": "synthetic-new",
+                "version_id": "1",
+                "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+              },
+              "field_path": "status",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "Closed"
+            }
+          ]
+        }
+      ],
+      "diagnostics": [
+        {
+          "candidate_id": "unknown-scope",
+          "existing_id": "road-a",
+          "kind": "SEMANTIC_DUPLICATE_AMBIGUITY",
+          "disposition": "REVIEW_REQUIRED",
+          "reason": "Scope/time/value relationship is not resolved by structural comparison; unknown scope is not global and unknown time is not all-time.",
+          "execution_authorized": false
+        }
+      ]
+    }
+  },
+  "invalid_examples": [
+    {
+      "description": "Unsupported version is retained as rejected input",
+      "contract": "ScopedClaim",
+      "input": {
+        "contract_version": "scoped-claim-v99",
+        "claim_id": "road-a",
+        "entity": "Road A",
+        "predicate": "access_status",
+        "value": "CLOSED",
+        "active": true,
+        "geography": {
+          "status": "KNOWN",
+          "identifiers": [
+            {
+              "namespace": "authored-map",
+              "identifier": "area-a",
+              "kind": "geography"
+            }
+          ],
+          "description": "Authored Area A",
+          "reason": null
+        },
+        "affected_scope": {
+          "status": "KNOWN",
+          "identifiers": [
+            {
+              "namespace": "authored-road",
+              "identifier": "road-a",
+              "kind": "road"
+            },
+            {
+              "namespace": "authored-road",
+              "identifier": "lane-1",
+              "kind": "lane"
+            },
+            {
+              "namespace": "authored-road",
+              "identifier": "northbound",
+              "kind": "direction"
+            }
+          ],
+          "reason": null
+        },
+        "validity_periods": [
+          {
+            "start": {
+              "status": "KNOWN",
+              "instant": "2026-10-12T09:00:00-05:00",
+              "reason": null
+            },
+            "end": {
+              "status": "KNOWN",
+              "instant": "2026-10-12T10:00:00-05:00",
+              "reason": null
+            }
+          },
+          {
+            "start": {
+              "status": "KNOWN",
+              "instant": "2026-10-13T09:00:00-05:00",
+              "reason": null
+            },
+            "end": {
+              "status": "KNOWN",
+              "instant": "2026-10-13T10:00:00-05:00",
+              "reason": null
+            }
+          }
+        ],
+        "source": {
+          "family": "WZDX",
+          "provider_id": "synthetic-provider",
+          "message_id": "synthetic-new",
+          "version_id": "1",
+          "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "citations": [
+          {
+            "source": {
+              "family": "WZDX",
+              "provider_id": "synthetic-provider",
+              "message_id": "synthetic-new",
+              "version_id": "1",
+              "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "field_path": "status",
+            "field_index": 0,
+            "start": 0,
+            "end": 6,
+            "quote": "Closed"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Missing geography cannot be guessed",
+      "contract": "ScopedClaim",
+      "input": {
+        "contract_version": "scoped-claim-v1",
+        "claim_id": "road-a",
+        "entity": "Road A",
+        "predicate": "access_status",
+        "value": "CLOSED",
+        "active": true,
+        "affected_scope": {
+          "status": "KNOWN",
+          "identifiers": [
+            {
+              "namespace": "authored-road",
+              "identifier": "road-a",
+              "kind": "road"
+            },
+            {
+              "namespace": "authored-road",
+              "identifier": "lane-1",
+              "kind": "lane"
+            },
+            {
+              "namespace": "authored-road",
+              "identifier": "northbound",
+              "kind": "direction"
+            }
+          ],
+          "reason": null
+        },
+        "validity_periods": [
+          {
+            "start": {
+              "status": "KNOWN",
+              "instant": "2026-10-12T09:00:00-05:00",
+              "reason": null
+            },
+            "end": {
+              "status": "KNOWN",
+              "instant": "2026-10-12T10:00:00-05:00",
+              "reason": null
+            }
+          },
+          {
+            "start": {
+              "status": "KNOWN",
+              "instant": "2026-10-13T09:00:00-05:00",
+              "reason": null
+            },
+            "end": {
+              "status": "KNOWN",
+              "instant": "2026-10-13T10:00:00-05:00",
+              "reason": null
+            }
+          }
+        ],
+        "source": {
+          "family": "WZDX",
+          "provider_id": "synthetic-provider",
+          "message_id": "synthetic-new",
+          "version_id": "1",
+          "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "citations": [
+          {
+            "source": {
+              "family": "WZDX",
+              "provider_id": "synthetic-provider",
+              "message_id": "synthetic-new",
+              "version_id": "1",
+              "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "field_path": "status",
+            "field_index": 0,
+            "start": 0,
+            "end": 6,
+            "quote": "Closed"
+          }
+        ]
+      }
+    },
+    {
+      "description": "Executor NOOP is not a claim assessment decision",
+      "contract": "ClaimAssessment",
+      "input": {
+        "contract_version": "claim-assessment-v1",
+        "decision": "NOOP",
+        "context": {
+          "relation": "NEW_ALERT",
+          "current_source": {
+            "family": "WZDX",
+            "provider_id": "synthetic-provider",
+            "message_id": "synthetic-new",
+            "version_id": "1",
+            "raw_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "header_only": false,
+          "declared_predecessors": [],
+          "available_direct_predecessors": [],
+          "missing_direct_predecessors": [],
+          "missing_older_predecessors": [],
+          "older_context_status": "COMPLETE",
+          "context_reason": null
+        },
+        "lifecycle": {
+          "action": "NONE",
+          "referenced_sources": [],
+          "reason": "Authored example has no lifecycle judgment"
+        },
+        "operations": [],
+        "no_change_evidence": [],
+        "reason": "Authored structural example only; semantic support not evaluated",
+        "execution_authorized": false
+      }
+    }
+  ]
+}

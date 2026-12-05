@@ -1,0 +1,13 @@
+{
+  "status": "COMPLETED_AND_POST_IMPORT_AUDIT_PASSED",
+  "tool_session": 92748,
+  "run_folder": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1",
+  "card_sha256": "ad280cdd02acfba7a057c298409ee5ea405730e063af0375978dcaa4df2fa3c3",
+  "log": "outputs/nws_cohort_execution_v1/import.log",
+  "completed_attempts_at_checkpoint": 64,
+  "single_use": "Do not retry or duplicate; inspect retained receipts and ledger before recovery",
+  "next": "Persist exact ledger snapshot and evidence; source-context/coverage gates remain open",
+  "result_published_at_utc": "2026-10-15T06:21:35.567841+00:00",
+  "start_to_result_publication_seconds": 3894.041,
+  "metric_limit": "Wall clock to result-file publication, not CPU or endpoint latency"
+}

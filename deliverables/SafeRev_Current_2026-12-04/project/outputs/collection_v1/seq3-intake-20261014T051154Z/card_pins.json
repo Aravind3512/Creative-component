@@ -1,0 +1,8 @@
+{
+  "files": {
+    "outputs/collection_v1/seq3-intake-20261014T051154Z/guard_card.json": "fed125a073c35fd2d6ce68fbad6f94f80c02114b876bc4818baeb2d1e9350d18",
+    "outputs/collection_v1/seq3-intake-20261014T051154Z/static_context_card.json": "693bc2e07bcdb336651677e60aba1f3679bc5e1bda15127adcc7d65a01ad1c8f",
+    "outputs/collection_v1/seq3-intake-20261014T051154Z/capture_config.json": "1ef4d4a2e8ec262744ec603f7df7be5b6dd085ea36559556a6efde77a6719fac",
+    "outputs/collection_v1/seq3-intake-20261014T051154Z/collection_manifest.json": "cb72958a6bd80dda8627796ef711dae4eb560ccd1a2fe785ce797d18b2944721"
+  }
+}

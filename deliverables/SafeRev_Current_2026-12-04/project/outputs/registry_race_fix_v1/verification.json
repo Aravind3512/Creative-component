@@ -1,0 +1,39 @@
+{
+  "version": "registry-race-amendment-v1",
+  "parent_commit": "404a516fccb390075a998f3920cb0dab171e39f1",
+  "status": "P1_REGISTRY_RACE_FIXED_OFFLINE",
+  "changed_content": {
+    "src/saferev/group_registry.py": {
+      "before": "cd44f20d5bffb903ed108615c2e12743a83b3a3e18d120785d154994532eb7f4",
+      "after": "64a591ebbcdff574d3718fab14171608e123271fdbcfdd48858a2ee8d76427f8"
+    },
+    "src/saferev/membership.py": {
+      "before": "e25813c9bf6a98d1ba9183046cd04579cdd02dccc81ac7335eb6f45c4d0923d4",
+      "after": "7ecae5ef5318fbdefd23d4cd36dd2a5f59bf56f2f2d74d7035b60833f00e4548"
+    },
+    "tests/test_membership.py": {
+      "before": "e0de17e7c5a412e71ee7e2055f42d167fc5c3bb26fdb34fefae126e8a7871372",
+      "after": "7db83b7c5ac6668de8e8afc8fed6fb1f55946c6ce148cc2b8605c6f7622b08e4"
+    }
+  },
+  "frozen_v1_encoding_salt_domain_source_unchanged": true,
+  "focused_tests": "36 passed in2.78s",
+  "full_tests": "621 passed in15.73s",
+  "strict_mypy": "PASS51 files",
+  "ruff": "PASS_NO_CACHE",
+  "pilot": "FROZEN_INPUTS_VALID",
+  "new_regressions": 3,
+  "live_requests": 0,
+  "actual_registry_mutations": 0,
+  "eligible_pair_credit": 0,
+  "limits": [
+    "Two compression findings remain open; four-root live collection stays on hold",
+    "Optimistic transaction aborts on intervening ACCESS writes too; caller must resume explicitly with a current complete index",
+    "Returned digest/counters/index describe the commit snapshot; later writers make it stale and load_registered_index rejects stale coverage",
+    "No existing capture/index/registry/classification repaired or rewritten",
+    "No independent Astra re-review of this correction was invoked; local code review and synthetic regressions only"
+  ],
+  "fixture_context": "New regressions reuse existing development fixtures including exposed WZDx bytes; mocks/temp stores and authored concurrent metadata, no fresh inputs or quota data",
+  "patch_sha256": "5e6338d83ee9841730c0b3a757ca5ca1fc0aa76d9dfebb3c869bb2f2588198ff",
+  "patch_format": "git diff --unified=0; use --unidiff-zero when applying after verifying parent/source pins"
+}

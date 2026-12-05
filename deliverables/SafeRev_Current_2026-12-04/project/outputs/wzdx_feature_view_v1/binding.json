@@ -1,0 +1,9 @@
+{
+  "parent_sha256": "da3de04d74bb29dde18830955a71a1b820943255186a233f00135b418315ab39",
+  "feature_index": 0,
+  "feature_sha256": "5b0523c7f1567b7a9b0a89bfa116b14414e80473b26c81502b8d17e48e26f147",
+  "event_id": "event",
+  "data_source_id": "source",
+  "publisher": "fixture publisher",
+  "source_organization": "fixture organization"
+}

@@ -1,0 +1,45 @@
+........................................................................ [  5%]
+........................................................................ [ 11%]
+........................................................................ [ 17%]
+........................................................................ [ 23%]
+........................................................................ [ 29%]
+........................................................................ [ 35%]
+........................................................................ [ 41%]
+........................................................................ [ 47%]
+................................................s....... [ 51%]
+................................................................... [ 57%]
+........................................................................ [ 63%]
+........................................................................ [ 69%]
+F....................................................................... [ 74%]
+........................................................................ [ 80%]
+........................................................................ [ 86%]
+........................................................................ [ 92%]
+........................................................................ [ 98%]
+..................                                                       [100%]
+=================================== FAILURES ===================================
+__________ test_actual_failure_is_read_only_metadata_with_no_dispatch __________
+
+saved = (PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-84/test_actual_fail...b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-84/test_actual_failure_is_read_on0/outputs/week_one_context_q2'))
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x11b2a2040>
+
+    def test_actual_failure_is_read_only_metadata_with_no_dispatch(saved, monkeypatch):
+        database, folder = saved
+        before = database.read_bytes()
+        paths_before = sorted(p.name for p in database.parent.iterdir())
+    
+        def forbidden(*args, **kwargs):
+            raise AssertionError("Inspection cannot dispatch, renew admission or create a ledger")
+    
+        from saferev.model_runtime.context_probe import ContextLedger
+        monkeypatch.setattr(context_input, "dispatch", forbidden)
+        monkeypatch.setattr(ContextLedger, "__init__", forbidden)
+        monkeypatch.setattr("saferev.source_views.pair.certify_development_pair", forbidden)
+        value = load_q2_failure(database, folder)
+>       assert value.qualification_attempts == 13 and value.study_attempts == 0
+E       AssertionError: assert (14 == 13)
+E        +  where 14 = Q2Failure(manifest_sha256='749a6945da5c78c478e13fae650f844213c191f052f6484d6293a868e2480e09', experiment_sha256='e10c6...7fc7d03a3bf1f1aa172eec69e1', backend_receipt_sha256='187802a6a962ab0ec3fb6366f9f69c413f0767647ee3f3e9df46a8f7878baf2d').qualification_attempts
+
+tests/test_q2_failure_inspection.py:51: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_q2_failure_inspection.py::test_actual_failure_is_read_only_metadata_with_no_dispatch
+1 failed, 1219 passed, 1 skipped, 21 subtests passed in 37.97s

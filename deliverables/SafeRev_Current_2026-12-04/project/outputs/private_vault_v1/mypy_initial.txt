@@ -1,0 +1,2 @@
+src/saferev/operations/vault.py:23: error: Incompatible types in assignment (expression has type "str", variable has type "Literal['saferev-raw-v1']")  [assignment]
+Found 1 error in 1 file (checked 127 source files)

@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "date_local": "2026-10-13",
+  "focused_tests": {
+    "passed": 9,
+    "seconds": 0.23
+  },
+  "combined_tests": {
+    "passed": 280,
+    "seconds": 5.96
+  },
+  "ruff": "PASS",
+  "mypy": {
+    "status": "PASS",
+    "source_files": 28
+  },
+  "pilot": "FROZEN_INPUTS_VALID",
+  "deterministic_report": "Two final runs byte-identical",
+  "legacy_CAP_reproduction": "PASS",
+  "initial_static_findings": [
+    "zip strict flag",
+    "line lengths",
+    "object-to-int type",
+    "include project source for type resolution",
+    "test nested contexts"
+  ],
+  "resolution": "All fixed in additive artifact; final checks pass",
+  "limits": [
+    "No fresh capture or eligibility certification",
+    "No UI change or server recheck",
+    "No independent semantic accuracy"
+  ],
+  "artifact_sha256": {
+    "README.md": "1a2d5369b35585fde5c245d5dde8532c68ab7ae18c02da3d6b7a69e09b0c4562",
+    "audit.json": "16d61367c0824bc1148724e62d20f5d4a7a30561e2ea4735dc86c2c5b83c0653",
+    "audit.py": "a2ce9eeca912166054cc5217ca525aadee869e86ebc48274ea486cb5c5df88e0",
+    "audit_initial.json": "d0a202456fb246d1f44d85c8a4b7535cd5adb8244bef392144b532c666adf8b2",
+    "preservation.json": "b35faec7fcfc8a8e16734dc000b0670660ffc35a6479d2d1c48cbd28b14161ea",
+    "test_audit.py": "f9614c4083ff6b879306b7501db2a4581fe6036d6e48d175f271db27d03d8304"
+  }
+}

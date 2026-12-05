@@ -1,0 +1,1 @@
+Initial integrity run stopped at its start-page link check: manifest/verification.json had not yet been authored. No copied object hash failure was reported. Finalization must create the receipt and repeat the full integrity check.

@@ -1,0 +1,16 @@
+{
+  "command": "PYTHONDONTWRITEBYTECODE=1 .venv/bin/pytest -q -p no:cacheprovider tests/test_scoped_scorecard.py tests/test_scoped_scorecard_ui.py tests/test_change_inspection_ui.py",
+  "passed": 40,
+  "seconds": 7.81,
+  "full_pytest_passed": 1264,
+  "full_pytest_skipped": 1,
+  "full_subtests_passed": 21,
+  "full_seconds": 40.25,
+  "ruff": "PASSED",
+  "strict_mypy": "PASSED_112_SOURCE_FILES",
+  "model_calls": 0,
+  "source_collection_or_registry_access": false,
+  "isolated_ui_and_full_app_smoke": "PASSED",
+  "prior_ui_worker_session": "MISSING_ON_RECOVERY; REVALIDATED_BY_PARENT",
+  "historical_active_hours": "UNKNOWN"
+}

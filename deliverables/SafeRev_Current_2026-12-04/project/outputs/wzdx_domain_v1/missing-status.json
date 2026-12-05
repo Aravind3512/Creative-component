@@ -1,0 +1,2297 @@
+{
+  "material_kind": "AUTHORED_ONLY_NOT_STUDY_CASE",
+  "inputs": [
+    {
+      "view": {
+        "version": "wzdx-feature-view-v1",
+        "binding": {
+          "parent_sha256": "e4c5f07fad67dfb214e1c8f429a34b844790b02e3950df5e10c9afe9b42c8492",
+          "feature_index": 0,
+          "feature_sha256": "5b0523c7f1567b7a9b0a89bfa116b14414e80473b26c81502b8d17e48e26f147",
+          "event_id": "event",
+          "data_source_id": "source",
+          "publisher": "fixture publisher",
+          "source_organization": "fixture organization"
+        },
+        "context_policy": "publisher-version-clock-selected-origin-v1",
+        "transformation_sha256": "45ebd205c941e484374cc99294095f56e244fbcfc05b3b49cea5ead9cca74703",
+        "derived_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52",
+        "data": "{\"features\":[{\"geometry\":{\"coordinates\":[[0,0],[1,1]],\"type\":\"MultiPoint\"},\"id\":\"event\",\"properties\":{\"beginning_accuracy\":\"estimated\",\"core_details\":{\"data_source_id\":\"source\",\"description\":\"fixture\",\"direction\":\"eastbound\",\"event_type\":\"work-zone\",\"relationship\":{\"parents\":[\"related-not-predecessor\"]},\"road_names\":[\"road\"],\"update_date\":\"2026-10-13T00:00:00Z\"},\"end_date\":\"2026-10-15T00:00:00Z\",\"end_date_accuracy\":\"estimated\",\"ending_accuracy\":\"estimated\",\"lanes\":[{\"order\":1,\"status\":\"closed\",\"type\":\"general\"}],\"location_method\":\"unknown\",\"start_date\":\"2026-10-14T00:00:00Z\",\"start_date_accuracy\":\"estimated\",\"vehicle_impact\":\"some-lanes-closed\"},\"type\":\"Feature\"}],\"road_event_feed_info\":{\"data_sources\":[{\"data_source_id\":\"source\",\"organization_name\":\"fixture organization\"}],\"publisher\":\"fixture publisher\",\"update_date\":\"2026-10-13T03:00:00Z\",\"version\":\"4.0\"},\"type\":\"FeatureCollection\"}",
+        "disclosed_features": 1,
+        "admission_status": "NOT_ADMITTED",
+        "execution_authorized": false
+      },
+      "context": {
+        "publisher": "fixture publisher",
+        "stream_id": "AUTHORED-WZDX-DOMAIN",
+        "endpoint": "https://example.org/offline-wzdx",
+        "raw_path": "derived-view:23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52",
+        "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52",
+        "capture_id": "AUTHORED-4",
+        "retrieved_at": "2026-10-13T04:00:00Z",
+        "receipt_bound": true,
+        "truncated": false,
+        "response_status": 200
+      }
+    },
+    {
+      "view": {
+        "version": "wzdx-feature-view-v1",
+        "binding": {
+          "parent_sha256": "6a003ae13768053ab6504c53b4942897b2f30bd007326f4b3830474502d7e8fd",
+          "feature_index": 0,
+          "feature_sha256": "dd0ec04f537e073369253da0459de02aca9fe9976a174508f82a1444e2a7273c",
+          "event_id": "event",
+          "data_source_id": "source",
+          "publisher": "fixture publisher",
+          "source_organization": "fixture organization"
+        },
+        "context_policy": "publisher-version-clock-selected-origin-v1",
+        "transformation_sha256": "45ebd205c941e484374cc99294095f56e244fbcfc05b3b49cea5ead9cca74703",
+        "derived_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e",
+        "data": "{\"features\":[{\"geometry\":{\"coordinates\":[[0,0],[1,1]],\"type\":\"MultiPoint\"},\"id\":\"event\",\"properties\":{\"beginning_accuracy\":\"estimated\",\"core_details\":{\"data_source_id\":\"source\",\"description\":\"fixture\",\"direction\":\"eastbound\",\"event_type\":\"work-zone\",\"relationship\":{\"parents\":[\"related-not-predecessor\"]},\"road_names\":[\"road\"],\"update_date\":\"2026-10-13T01:00:00Z\"},\"end_date\":\"2026-10-15T00:00:00Z\",\"end_date_accuracy\":\"estimated\",\"ending_accuracy\":\"estimated\",\"lanes\":[{\"order\":1,\"status\":\"closed\",\"type\":\"general\"}],\"location_method\":\"unknown\",\"start_date\":\"2026-10-14T00:00:00Z\",\"start_date_accuracy\":\"estimated\",\"vehicle_impact\":\"some-lanes-closed\"},\"type\":\"Feature\"}],\"road_event_feed_info\":{\"data_sources\":[{\"data_source_id\":\"source\",\"organization_name\":\"fixture organization\"}],\"publisher\":\"fixture publisher\",\"update_date\":\"2026-10-13T03:00:00Z\",\"version\":\"4.0\"},\"type\":\"FeatureCollection\"}",
+        "disclosed_features": 1,
+        "admission_status": "NOT_ADMITTED",
+        "execution_authorized": false
+      },
+      "context": {
+        "publisher": "fixture publisher",
+        "stream_id": "AUTHORED-WZDX-DOMAIN",
+        "endpoint": "https://example.org/offline-wzdx",
+        "raw_path": "derived-view:323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e",
+        "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e",
+        "capture_id": "AUTHORED-5",
+        "retrieved_at": "2026-10-13T05:00:00Z",
+        "receipt_bound": true,
+        "truncated": false,
+        "response_status": 200
+      }
+    }
+  ],
+  "comparison": {
+    "version": "wzdx-domain-comparison-v1",
+    "observations": [
+      {
+        "version": "wzdx-four-predicate-domain-v1",
+        "source_document": {
+          "source": {
+            "family": "WZDX",
+            "provider_id": "fixture publisher",
+            "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+            "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+            "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+          },
+          "fields": [
+            {
+              "field_path": "/",
+              "field_index": 0,
+              "text": "{\"features\":[{\"geometry\":{\"coordinates\":[[0,0],[1,1]],\"type\":\"MultiPoint\"},\"id\":\"event\",\"properties\":{\"beginning_accuracy\":\"estimated\",\"core_details\":{\"data_source_id\":\"source\",\"description\":\"fixture\",\"direction\":\"eastbound\",\"event_type\":\"work-zone\",\"relationship\":{\"parents\":[\"related-not-predecessor\"]},\"road_names\":[\"road\"],\"update_date\":\"2026-10-13T00:00:00Z\"},\"end_date\":\"2026-10-15T00:00:00Z\",\"end_date_accuracy\":\"estimated\",\"ending_accuracy\":\"estimated\",\"lanes\":[{\"order\":1,\"status\":\"closed\",\"type\":\"general\"}],\"location_method\":\"unknown\",\"start_date\":\"2026-10-14T00:00:00Z\",\"start_date_accuracy\":\"estimated\",\"vehicle_impact\":\"some-lanes-closed\"},\"type\":\"Feature\"}],\"road_event_feed_info\":{\"data_sources\":[{\"data_source_id\":\"source\",\"organization_name\":\"fixture organization\"}],\"publisher\":\"fixture publisher\",\"update_date\":\"2026-10-13T03:00:00Z\",\"version\":\"4.0\"},\"type\":\"FeatureCollection\"}"
+            },
+            {
+              "field_path": "/features/0/id",
+              "field_index": 0,
+              "text": "event"
+            },
+            {
+              "field_path": "/features/0/geometry",
+              "field_index": 0,
+              "text": "{\"coordinates\":[[0,0],[1,1]],\"type\":\"MultiPoint\"}"
+            },
+            {
+              "field_path": "/features/0/properties/core_details/road_names",
+              "field_index": 0,
+              "text": "[\"road\"]"
+            },
+            {
+              "field_path": "/features/0/properties/core_details/direction",
+              "field_index": 0,
+              "text": "eastbound"
+            },
+            {
+              "field_path": "/features/0/properties/vehicle_impact",
+              "field_index": 0,
+              "text": "some-lanes-closed"
+            },
+            {
+              "field_path": "/features/0/properties/start_date",
+              "field_index": 0,
+              "text": "2026-10-14T00:00:00Z"
+            },
+            {
+              "field_path": "/features/0/properties/end_date",
+              "field_index": 0,
+              "text": "2026-10-15T00:00:00Z"
+            },
+            {
+              "field_path": "/features/0/properties/start_date_accuracy",
+              "field_index": 0,
+              "text": "estimated"
+            },
+            {
+              "field_path": "/features/0/properties/end_date_accuracy",
+              "field_index": 0,
+              "text": "estimated"
+            }
+          ]
+        },
+        "source_view_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52",
+        "parent_capture_sha256": "e4c5f07fad67dfb214e1c8f429a34b844790b02e3950df5e10c9afe9b42c8492",
+        "mapping_sha256": "238c18b66ebf5c0ab3a9455d985d37a7ed1f60e2f5843b267d173f1bc8ff270c",
+        "claims": [
+          {
+            "contract_version": "scoped-claim-v1",
+            "claim_id": "wzdx-claim:84ce4155040c81688bd1128e21b5f5f0f7a86f6ba1a3c2b8acfafdcd44cd3839",
+            "entity": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+            "predicate": "vehicle_impact",
+            "value": "some-lanes-closed",
+            "active": true,
+            "geography": {
+              "status": "KNOWN",
+              "identifiers": [
+                {
+                  "namespace": "wzdx-exact-geojson",
+                  "identifier": "e789e38a9bc9340d4c0bd26ed79a06473fef8129285b2de90b7e28348b5428c7",
+                  "kind": "geography"
+                }
+              ],
+              "description": null,
+              "reason": null
+            },
+            "affected_scope": {
+              "status": "KNOWN",
+              "identifiers": [
+                {
+                  "namespace": "wzdx-declared-roads",
+                  "identifier": "81f8b9362294ccc6965714f88a3c95ca135bee3b7d1b86dbbe2f5804da61f2b6",
+                  "kind": "road"
+                },
+                {
+                  "namespace": "wzdx-declared-direction",
+                  "identifier": "eastbound",
+                  "kind": "direction"
+                }
+              ],
+              "reason": null
+            },
+            "validity_periods": [
+              {
+                "start": {
+                  "status": "UNKNOWN",
+                  "instant": null,
+                  "reason": "Schedule values do not establish assertion applicability"
+                },
+                "end": {
+                  "status": "UNKNOWN",
+                  "instant": null,
+                  "reason": "No inferred expiration or reopening"
+                }
+              }
+            ],
+            "source": {
+              "family": "WZDX",
+              "provider_id": "fixture publisher",
+              "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+              "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+              "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+            },
+            "citations": [
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                  "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+                },
+                "field_path": "/features/0/id",
+                "field_index": 0,
+                "start": 0,
+                "end": 5,
+                "quote": "event"
+              },
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                  "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+                },
+                "field_path": "/features/0/geometry",
+                "field_index": 0,
+                "start": 0,
+                "end": 49,
+                "quote": "{\"coordinates\":[[0,0],[1,1]],\"type\":\"MultiPoint\"}"
+              },
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                  "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+                },
+                "field_path": "/features/0/properties/core_details/road_names",
+                "field_index": 0,
+                "start": 0,
+                "end": 8,
+                "quote": "[\"road\"]"
+              },
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                  "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+                },
+                "field_path": "/features/0/properties/core_details/direction",
+                "field_index": 0,
+                "start": 0,
+                "end": 9,
+                "quote": "eastbound"
+              },
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                  "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+                },
+                "field_path": "/features/0/properties/vehicle_impact",
+                "field_index": 0,
+                "start": 0,
+                "end": 17,
+                "quote": "some-lanes-closed"
+              }
+            ]
+          },
+          {
+            "contract_version": "scoped-claim-v1",
+            "claim_id": "wzdx-claim:c3eaab34a425a24eb5ccb8b590706989806267b422477e00b56b51d82b22f77e",
+            "entity": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+            "predicate": "scheduled_start",
+            "value": "{\"accuracy\":\"estimated\",\"instant\":\"2026-10-14T00:00:00+00:00\"}",
+            "active": true,
+            "geography": {
+              "status": "KNOWN",
+              "identifiers": [
+                {
+                  "namespace": "wzdx-exact-geojson",
+                  "identifier": "e789e38a9bc9340d4c0bd26ed79a06473fef8129285b2de90b7e28348b5428c7",
+                  "kind": "geography"
+                }
+              ],
+              "description": null,
+              "reason": null
+            },
+            "affected_scope": {
+              "status": "KNOWN",
+              "identifiers": [
+                {
+                  "namespace": "wzdx-declared-roads",
+                  "identifier": "81f8b9362294ccc6965714f88a3c95ca135bee3b7d1b86dbbe2f5804da61f2b6",
+                  "kind": "road"
+                },
+                {
+                  "namespace": "wzdx-declared-direction",
+                  "identifier": "eastbound",
+                  "kind": "direction"
+                }
+              ],
+              "reason": null
+            },
+            "validity_periods": [
+              {
+                "start": {
+                  "status": "UNKNOWN",
+                  "instant": null,
+                  "reason": "Schedule values do not establish assertion applicability"
+                },
+                "end": {
+                  "status": "UNKNOWN",
+                  "instant": null,
+                  "reason": "No inferred expiration or reopening"
+                }
+              }
+            ],
+            "source": {
+              "family": "WZDX",
+              "provider_id": "fixture publisher",
+              "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+              "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+              "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+            },
+            "citations": [
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                  "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+                },
+                "field_path": "/features/0/id",
+                "field_index": 0,
+                "start": 0,
+                "end": 5,
+                "quote": "event"
+              },
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                  "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+                },
+                "field_path": "/features/0/geometry",
+                "field_index": 0,
+                "start": 0,
+                "end": 49,
+                "quote": "{\"coordinates\":[[0,0],[1,1]],\"type\":\"MultiPoint\"}"
+              },
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                  "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+                },
+                "field_path": "/features/0/properties/core_details/road_names",
+                "field_index": 0,
+                "start": 0,
+                "end": 8,
+                "quote": "[\"road\"]"
+              },
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                  "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+                },
+                "field_path": "/features/0/properties/core_details/direction",
+                "field_index": 0,
+                "start": 0,
+                "end": 9,
+                "quote": "eastbound"
+              },
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                  "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+                },
+                "field_path": "/features/0/properties/start_date",
+                "field_index": 0,
+                "start": 0,
+                "end": 20,
+                "quote": "2026-10-14T00:00:00Z"
+              },
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                  "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+                },
+                "field_path": "/features/0/properties/start_date_accuracy",
+                "field_index": 0,
+                "start": 0,
+                "end": 9,
+                "quote": "estimated"
+              }
+            ]
+          },
+          {
+            "contract_version": "scoped-claim-v1",
+            "claim_id": "wzdx-claim:127413a30d068e1949ac301603b5944e36313fe20f4372a58d9d7712b16653f4",
+            "entity": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+            "predicate": "scheduled_end",
+            "value": "{\"accuracy\":\"estimated\",\"instant\":\"2026-10-15T00:00:00+00:00\"}",
+            "active": true,
+            "geography": {
+              "status": "KNOWN",
+              "identifiers": [
+                {
+                  "namespace": "wzdx-exact-geojson",
+                  "identifier": "e789e38a9bc9340d4c0bd26ed79a06473fef8129285b2de90b7e28348b5428c7",
+                  "kind": "geography"
+                }
+              ],
+              "description": null,
+              "reason": null
+            },
+            "affected_scope": {
+              "status": "KNOWN",
+              "identifiers": [
+                {
+                  "namespace": "wzdx-declared-roads",
+                  "identifier": "81f8b9362294ccc6965714f88a3c95ca135bee3b7d1b86dbbe2f5804da61f2b6",
+                  "kind": "road"
+                },
+                {
+                  "namespace": "wzdx-declared-direction",
+                  "identifier": "eastbound",
+                  "kind": "direction"
+                }
+              ],
+              "reason": null
+            },
+            "validity_periods": [
+              {
+                "start": {
+                  "status": "UNKNOWN",
+                  "instant": null,
+                  "reason": "Schedule values do not establish assertion applicability"
+                },
+                "end": {
+                  "status": "UNKNOWN",
+                  "instant": null,
+                  "reason": "No inferred expiration or reopening"
+                }
+              }
+            ],
+            "source": {
+              "family": "WZDX",
+              "provider_id": "fixture publisher",
+              "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+              "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+              "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+            },
+            "citations": [
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                  "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+                },
+                "field_path": "/features/0/id",
+                "field_index": 0,
+                "start": 0,
+                "end": 5,
+                "quote": "event"
+              },
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                  "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+                },
+                "field_path": "/features/0/geometry",
+                "field_index": 0,
+                "start": 0,
+                "end": 49,
+                "quote": "{\"coordinates\":[[0,0],[1,1]],\"type\":\"MultiPoint\"}"
+              },
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                  "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+                },
+                "field_path": "/features/0/properties/core_details/road_names",
+                "field_index": 0,
+                "start": 0,
+                "end": 8,
+                "quote": "[\"road\"]"
+              },
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                  "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+                },
+                "field_path": "/features/0/properties/core_details/direction",
+                "field_index": 0,
+                "start": 0,
+                "end": 9,
+                "quote": "eastbound"
+              },
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                  "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+                },
+                "field_path": "/features/0/properties/end_date",
+                "field_index": 0,
+                "start": 0,
+                "end": 20,
+                "quote": "2026-10-15T00:00:00Z"
+              },
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                  "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+                },
+                "field_path": "/features/0/properties/end_date_accuracy",
+                "field_index": 0,
+                "start": 0,
+                "end": 9,
+                "quote": "estimated"
+              }
+            ]
+          }
+        ],
+        "deferred": {
+          "event_status": "Field is absent, unknown or unsupported; no inference from other fields"
+        },
+        "event_updated": "2026-10-13T00:00:00Z",
+        "issues": [],
+        "inventory_scope": "FOUR_PREDICATES_ONLY",
+        "assertion_applicability": "UNKNOWN",
+        "execution_authorized": false
+      },
+      {
+        "version": "wzdx-four-predicate-domain-v1",
+        "source_document": {
+          "source": {
+            "family": "WZDX",
+            "provider_id": "fixture publisher",
+            "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+            "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+            "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+          },
+          "fields": [
+            {
+              "field_path": "/",
+              "field_index": 0,
+              "text": "{\"features\":[{\"geometry\":{\"coordinates\":[[0,0],[1,1]],\"type\":\"MultiPoint\"},\"id\":\"event\",\"properties\":{\"beginning_accuracy\":\"estimated\",\"core_details\":{\"data_source_id\":\"source\",\"description\":\"fixture\",\"direction\":\"eastbound\",\"event_type\":\"work-zone\",\"relationship\":{\"parents\":[\"related-not-predecessor\"]},\"road_names\":[\"road\"],\"update_date\":\"2026-10-13T01:00:00Z\"},\"end_date\":\"2026-10-15T00:00:00Z\",\"end_date_accuracy\":\"estimated\",\"ending_accuracy\":\"estimated\",\"lanes\":[{\"order\":1,\"status\":\"closed\",\"type\":\"general\"}],\"location_method\":\"unknown\",\"start_date\":\"2026-10-14T00:00:00Z\",\"start_date_accuracy\":\"estimated\",\"vehicle_impact\":\"some-lanes-closed\"},\"type\":\"Feature\"}],\"road_event_feed_info\":{\"data_sources\":[{\"data_source_id\":\"source\",\"organization_name\":\"fixture organization\"}],\"publisher\":\"fixture publisher\",\"update_date\":\"2026-10-13T03:00:00Z\",\"version\":\"4.0\"},\"type\":\"FeatureCollection\"}"
+            },
+            {
+              "field_path": "/features/0/id",
+              "field_index": 0,
+              "text": "event"
+            },
+            {
+              "field_path": "/features/0/geometry",
+              "field_index": 0,
+              "text": "{\"coordinates\":[[0,0],[1,1]],\"type\":\"MultiPoint\"}"
+            },
+            {
+              "field_path": "/features/0/properties/core_details/road_names",
+              "field_index": 0,
+              "text": "[\"road\"]"
+            },
+            {
+              "field_path": "/features/0/properties/core_details/direction",
+              "field_index": 0,
+              "text": "eastbound"
+            },
+            {
+              "field_path": "/features/0/properties/vehicle_impact",
+              "field_index": 0,
+              "text": "some-lanes-closed"
+            },
+            {
+              "field_path": "/features/0/properties/start_date",
+              "field_index": 0,
+              "text": "2026-10-14T00:00:00Z"
+            },
+            {
+              "field_path": "/features/0/properties/end_date",
+              "field_index": 0,
+              "text": "2026-10-15T00:00:00Z"
+            },
+            {
+              "field_path": "/features/0/properties/start_date_accuracy",
+              "field_index": 0,
+              "text": "estimated"
+            },
+            {
+              "field_path": "/features/0/properties/end_date_accuracy",
+              "field_index": 0,
+              "text": "estimated"
+            }
+          ]
+        },
+        "source_view_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e",
+        "parent_capture_sha256": "6a003ae13768053ab6504c53b4942897b2f30bd007326f4b3830474502d7e8fd",
+        "mapping_sha256": "238c18b66ebf5c0ab3a9455d985d37a7ed1f60e2f5843b267d173f1bc8ff270c",
+        "claims": [
+          {
+            "contract_version": "scoped-claim-v1",
+            "claim_id": "wzdx-claim:84ce4155040c81688bd1128e21b5f5f0f7a86f6ba1a3c2b8acfafdcd44cd3839",
+            "entity": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+            "predicate": "vehicle_impact",
+            "value": "some-lanes-closed",
+            "active": true,
+            "geography": {
+              "status": "KNOWN",
+              "identifiers": [
+                {
+                  "namespace": "wzdx-exact-geojson",
+                  "identifier": "e789e38a9bc9340d4c0bd26ed79a06473fef8129285b2de90b7e28348b5428c7",
+                  "kind": "geography"
+                }
+              ],
+              "description": null,
+              "reason": null
+            },
+            "affected_scope": {
+              "status": "KNOWN",
+              "identifiers": [
+                {
+                  "namespace": "wzdx-declared-roads",
+                  "identifier": "81f8b9362294ccc6965714f88a3c95ca135bee3b7d1b86dbbe2f5804da61f2b6",
+                  "kind": "road"
+                },
+                {
+                  "namespace": "wzdx-declared-direction",
+                  "identifier": "eastbound",
+                  "kind": "direction"
+                }
+              ],
+              "reason": null
+            },
+            "validity_periods": [
+              {
+                "start": {
+                  "status": "UNKNOWN",
+                  "instant": null,
+                  "reason": "Schedule values do not establish assertion applicability"
+                },
+                "end": {
+                  "status": "UNKNOWN",
+                  "instant": null,
+                  "reason": "No inferred expiration or reopening"
+                }
+              }
+            ],
+            "source": {
+              "family": "WZDX",
+              "provider_id": "fixture publisher",
+              "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+              "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+              "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+            },
+            "citations": [
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                  "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+                },
+                "field_path": "/features/0/id",
+                "field_index": 0,
+                "start": 0,
+                "end": 5,
+                "quote": "event"
+              },
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                  "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+                },
+                "field_path": "/features/0/geometry",
+                "field_index": 0,
+                "start": 0,
+                "end": 49,
+                "quote": "{\"coordinates\":[[0,0],[1,1]],\"type\":\"MultiPoint\"}"
+              },
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                  "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+                },
+                "field_path": "/features/0/properties/core_details/road_names",
+                "field_index": 0,
+                "start": 0,
+                "end": 8,
+                "quote": "[\"road\"]"
+              },
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                  "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+                },
+                "field_path": "/features/0/properties/core_details/direction",
+                "field_index": 0,
+                "start": 0,
+                "end": 9,
+                "quote": "eastbound"
+              },
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                  "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+                },
+                "field_path": "/features/0/properties/vehicle_impact",
+                "field_index": 0,
+                "start": 0,
+                "end": 17,
+                "quote": "some-lanes-closed"
+              }
+            ]
+          },
+          {
+            "contract_version": "scoped-claim-v1",
+            "claim_id": "wzdx-claim:c3eaab34a425a24eb5ccb8b590706989806267b422477e00b56b51d82b22f77e",
+            "entity": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+            "predicate": "scheduled_start",
+            "value": "{\"accuracy\":\"estimated\",\"instant\":\"2026-10-14T00:00:00+00:00\"}",
+            "active": true,
+            "geography": {
+              "status": "KNOWN",
+              "identifiers": [
+                {
+                  "namespace": "wzdx-exact-geojson",
+                  "identifier": "e789e38a9bc9340d4c0bd26ed79a06473fef8129285b2de90b7e28348b5428c7",
+                  "kind": "geography"
+                }
+              ],
+              "description": null,
+              "reason": null
+            },
+            "affected_scope": {
+              "status": "KNOWN",
+              "identifiers": [
+                {
+                  "namespace": "wzdx-declared-roads",
+                  "identifier": "81f8b9362294ccc6965714f88a3c95ca135bee3b7d1b86dbbe2f5804da61f2b6",
+                  "kind": "road"
+                },
+                {
+                  "namespace": "wzdx-declared-direction",
+                  "identifier": "eastbound",
+                  "kind": "direction"
+                }
+              ],
+              "reason": null
+            },
+            "validity_periods": [
+              {
+                "start": {
+                  "status": "UNKNOWN",
+                  "instant": null,
+                  "reason": "Schedule values do not establish assertion applicability"
+                },
+                "end": {
+                  "status": "UNKNOWN",
+                  "instant": null,
+                  "reason": "No inferred expiration or reopening"
+                }
+              }
+            ],
+            "source": {
+              "family": "WZDX",
+              "provider_id": "fixture publisher",
+              "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+              "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+              "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+            },
+            "citations": [
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                  "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+                },
+                "field_path": "/features/0/id",
+                "field_index": 0,
+                "start": 0,
+                "end": 5,
+                "quote": "event"
+              },
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                  "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+                },
+                "field_path": "/features/0/geometry",
+                "field_index": 0,
+                "start": 0,
+                "end": 49,
+                "quote": "{\"coordinates\":[[0,0],[1,1]],\"type\":\"MultiPoint\"}"
+              },
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                  "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+                },
+                "field_path": "/features/0/properties/core_details/road_names",
+                "field_index": 0,
+                "start": 0,
+                "end": 8,
+                "quote": "[\"road\"]"
+              },
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                  "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+                },
+                "field_path": "/features/0/properties/core_details/direction",
+                "field_index": 0,
+                "start": 0,
+                "end": 9,
+                "quote": "eastbound"
+              },
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                  "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+                },
+                "field_path": "/features/0/properties/start_date",
+                "field_index": 0,
+                "start": 0,
+                "end": 20,
+                "quote": "2026-10-14T00:00:00Z"
+              },
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                  "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+                },
+                "field_path": "/features/0/properties/start_date_accuracy",
+                "field_index": 0,
+                "start": 0,
+                "end": 9,
+                "quote": "estimated"
+              }
+            ]
+          },
+          {
+            "contract_version": "scoped-claim-v1",
+            "claim_id": "wzdx-claim:127413a30d068e1949ac301603b5944e36313fe20f4372a58d9d7712b16653f4",
+            "entity": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+            "predicate": "scheduled_end",
+            "value": "{\"accuracy\":\"estimated\",\"instant\":\"2026-10-15T00:00:00+00:00\"}",
+            "active": true,
+            "geography": {
+              "status": "KNOWN",
+              "identifiers": [
+                {
+                  "namespace": "wzdx-exact-geojson",
+                  "identifier": "e789e38a9bc9340d4c0bd26ed79a06473fef8129285b2de90b7e28348b5428c7",
+                  "kind": "geography"
+                }
+              ],
+              "description": null,
+              "reason": null
+            },
+            "affected_scope": {
+              "status": "KNOWN",
+              "identifiers": [
+                {
+                  "namespace": "wzdx-declared-roads",
+                  "identifier": "81f8b9362294ccc6965714f88a3c95ca135bee3b7d1b86dbbe2f5804da61f2b6",
+                  "kind": "road"
+                },
+                {
+                  "namespace": "wzdx-declared-direction",
+                  "identifier": "eastbound",
+                  "kind": "direction"
+                }
+              ],
+              "reason": null
+            },
+            "validity_periods": [
+              {
+                "start": {
+                  "status": "UNKNOWN",
+                  "instant": null,
+                  "reason": "Schedule values do not establish assertion applicability"
+                },
+                "end": {
+                  "status": "UNKNOWN",
+                  "instant": null,
+                  "reason": "No inferred expiration or reopening"
+                }
+              }
+            ],
+            "source": {
+              "family": "WZDX",
+              "provider_id": "fixture publisher",
+              "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+              "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+              "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+            },
+            "citations": [
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                  "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+                },
+                "field_path": "/features/0/id",
+                "field_index": 0,
+                "start": 0,
+                "end": 5,
+                "quote": "event"
+              },
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                  "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+                },
+                "field_path": "/features/0/geometry",
+                "field_index": 0,
+                "start": 0,
+                "end": 49,
+                "quote": "{\"coordinates\":[[0,0],[1,1]],\"type\":\"MultiPoint\"}"
+              },
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                  "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+                },
+                "field_path": "/features/0/properties/core_details/road_names",
+                "field_index": 0,
+                "start": 0,
+                "end": 8,
+                "quote": "[\"road\"]"
+              },
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                  "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+                },
+                "field_path": "/features/0/properties/core_details/direction",
+                "field_index": 0,
+                "start": 0,
+                "end": 9,
+                "quote": "eastbound"
+              },
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                  "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+                },
+                "field_path": "/features/0/properties/end_date",
+                "field_index": 0,
+                "start": 0,
+                "end": 20,
+                "quote": "2026-10-15T00:00:00Z"
+              },
+              {
+                "source": {
+                  "family": "WZDX",
+                  "provider_id": "fixture publisher",
+                  "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                  "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                  "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+                },
+                "field_path": "/features/0/properties/end_date_accuracy",
+                "field_index": 0,
+                "start": 0,
+                "end": 9,
+                "quote": "estimated"
+              }
+            ]
+          }
+        ],
+        "deferred": {
+          "event_status": "Field is absent, unknown or unsupported; no inference from other fields"
+        },
+        "event_updated": "2026-10-13T01:00:00Z",
+        "issues": [],
+        "inventory_scope": "FOUR_PREDICATES_ONLY",
+        "assertion_applicability": "UNKNOWN",
+        "execution_authorized": false
+      }
+    ],
+    "policy": {
+      "snapshots": [
+        {
+          "context": {
+            "publisher": "fixture publisher",
+            "stream_id": "AUTHORED-WZDX-DOMAIN",
+            "endpoint": "https://example.org/offline-wzdx",
+            "raw_path": "derived-view:23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52",
+            "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52",
+            "capture_id": "AUTHORED-4",
+            "retrieved_at": "2026-10-13T04:00:00Z",
+            "receipt_bound": true,
+            "truncated": false,
+            "response_status": 200
+          },
+          "observed_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52",
+          "raw_envelope": {
+            "features": [
+              {
+                "geometry": {
+                  "coordinates": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "type": "MultiPoint"
+                },
+                "id": "event",
+                "properties": {
+                  "beginning_accuracy": "estimated",
+                  "core_details": {
+                    "data_source_id": "source",
+                    "description": "fixture",
+                    "direction": "eastbound",
+                    "event_type": "work-zone",
+                    "relationship": {
+                      "parents": [
+                        "related-not-predecessor"
+                      ]
+                    },
+                    "road_names": [
+                      "road"
+                    ],
+                    "update_date": "2026-10-13T00:00:00Z"
+                  },
+                  "end_date": "2026-10-15T00:00:00Z",
+                  "end_date_accuracy": "estimated",
+                  "ending_accuracy": "estimated",
+                  "lanes": [
+                    {
+                      "order": 1,
+                      "status": "closed",
+                      "type": "general"
+                    }
+                  ],
+                  "location_method": "unknown",
+                  "start_date": "2026-10-14T00:00:00Z",
+                  "start_date_accuracy": "estimated",
+                  "vehicle_impact": "some-lanes-closed"
+                },
+                "type": "Feature"
+              }
+            ],
+            "road_event_feed_info": {
+              "data_sources": [
+                {
+                  "data_source_id": "source",
+                  "organization_name": "fixture organization"
+                }
+              ],
+              "publisher": "fixture publisher",
+              "update_date": "2026-10-13T03:00:00Z",
+              "version": "4.0"
+            },
+            "type": "FeatureCollection"
+          },
+          "declared_version": "4.0",
+          "feed_generated": "2026-10-13T03:00:00Z",
+          "features": [
+            {
+              "path": "/features/0",
+              "event_id": "event",
+              "data_source_id": "source",
+              "source_organization": "fixture organization",
+              "raw_feature": {
+                "geometry": {
+                  "coordinates": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "type": "MultiPoint"
+                },
+                "id": "event",
+                "properties": {
+                  "beginning_accuracy": "estimated",
+                  "core_details": {
+                    "data_source_id": "source",
+                    "description": "fixture",
+                    "direction": "eastbound",
+                    "event_type": "work-zone",
+                    "relationship": {
+                      "parents": [
+                        "related-not-predecessor"
+                      ]
+                    },
+                    "road_names": [
+                      "road"
+                    ],
+                    "update_date": "2026-10-13T00:00:00Z"
+                  },
+                  "end_date": "2026-10-15T00:00:00Z",
+                  "end_date_accuracy": "estimated",
+                  "ending_accuracy": "estimated",
+                  "lanes": [
+                    {
+                      "order": 1,
+                      "status": "closed",
+                      "type": "general"
+                    }
+                  ],
+                  "location_method": "unknown",
+                  "start_date": "2026-10-14T00:00:00Z",
+                  "start_date_accuracy": "estimated",
+                  "vehicle_impact": "some-lanes-closed"
+                },
+                "type": "Feature"
+              },
+              "content_sha256": "5b0523c7f1567b7a9b0a89bfa116b14414e80473b26c81502b8d17e48e26f147",
+              "semantic_content_sha256": "2acecef624631936c0a0844c39ad469e1f8bbb763882b6971e417770a323b65f",
+              "event_update": "2026-10-13T00:00:00Z",
+              "event_creation": null,
+              "event_start": "2026-10-14T00:00:00Z",
+              "event_end": "2026-10-15T00:00:00Z",
+              "source_update": null,
+              "issues": [],
+              "scope": {
+                "road_names": [
+                  "road"
+                ],
+                "direction": "eastbound",
+                "geometry": {
+                  "coordinates": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "type": "MultiPoint"
+                },
+                "lanes": [
+                  {
+                    "order": 1,
+                    "status": "closed",
+                    "type": "general"
+                  }
+                ],
+                "vehicle_impact": "some-lanes-closed"
+              },
+              "lane_coverage": "NOT_INDEPENDENTLY_VERIFIED",
+              "lifecycle": "NOT_ASSESSED"
+            }
+          ],
+          "issues": [],
+          "context_gaps": []
+        },
+        {
+          "context": {
+            "publisher": "fixture publisher",
+            "stream_id": "AUTHORED-WZDX-DOMAIN",
+            "endpoint": "https://example.org/offline-wzdx",
+            "raw_path": "derived-view:323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e",
+            "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e",
+            "capture_id": "AUTHORED-5",
+            "retrieved_at": "2026-10-13T05:00:00Z",
+            "receipt_bound": true,
+            "truncated": false,
+            "response_status": 200
+          },
+          "observed_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e",
+          "raw_envelope": {
+            "features": [
+              {
+                "geometry": {
+                  "coordinates": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "type": "MultiPoint"
+                },
+                "id": "event",
+                "properties": {
+                  "beginning_accuracy": "estimated",
+                  "core_details": {
+                    "data_source_id": "source",
+                    "description": "fixture",
+                    "direction": "eastbound",
+                    "event_type": "work-zone",
+                    "relationship": {
+                      "parents": [
+                        "related-not-predecessor"
+                      ]
+                    },
+                    "road_names": [
+                      "road"
+                    ],
+                    "update_date": "2026-10-13T01:00:00Z"
+                  },
+                  "end_date": "2026-10-15T00:00:00Z",
+                  "end_date_accuracy": "estimated",
+                  "ending_accuracy": "estimated",
+                  "lanes": [
+                    {
+                      "order": 1,
+                      "status": "closed",
+                      "type": "general"
+                    }
+                  ],
+                  "location_method": "unknown",
+                  "start_date": "2026-10-14T00:00:00Z",
+                  "start_date_accuracy": "estimated",
+                  "vehicle_impact": "some-lanes-closed"
+                },
+                "type": "Feature"
+              }
+            ],
+            "road_event_feed_info": {
+              "data_sources": [
+                {
+                  "data_source_id": "source",
+                  "organization_name": "fixture organization"
+                }
+              ],
+              "publisher": "fixture publisher",
+              "update_date": "2026-10-13T03:00:00Z",
+              "version": "4.0"
+            },
+            "type": "FeatureCollection"
+          },
+          "declared_version": "4.0",
+          "feed_generated": "2026-10-13T03:00:00Z",
+          "features": [
+            {
+              "path": "/features/0",
+              "event_id": "event",
+              "data_source_id": "source",
+              "source_organization": "fixture organization",
+              "raw_feature": {
+                "geometry": {
+                  "coordinates": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "type": "MultiPoint"
+                },
+                "id": "event",
+                "properties": {
+                  "beginning_accuracy": "estimated",
+                  "core_details": {
+                    "data_source_id": "source",
+                    "description": "fixture",
+                    "direction": "eastbound",
+                    "event_type": "work-zone",
+                    "relationship": {
+                      "parents": [
+                        "related-not-predecessor"
+                      ]
+                    },
+                    "road_names": [
+                      "road"
+                    ],
+                    "update_date": "2026-10-13T01:00:00Z"
+                  },
+                  "end_date": "2026-10-15T00:00:00Z",
+                  "end_date_accuracy": "estimated",
+                  "ending_accuracy": "estimated",
+                  "lanes": [
+                    {
+                      "order": 1,
+                      "status": "closed",
+                      "type": "general"
+                    }
+                  ],
+                  "location_method": "unknown",
+                  "start_date": "2026-10-14T00:00:00Z",
+                  "start_date_accuracy": "estimated",
+                  "vehicle_impact": "some-lanes-closed"
+                },
+                "type": "Feature"
+              },
+              "content_sha256": "dd0ec04f537e073369253da0459de02aca9fe9976a174508f82a1444e2a7273c",
+              "semantic_content_sha256": "2acecef624631936c0a0844c39ad469e1f8bbb763882b6971e417770a323b65f",
+              "event_update": "2026-10-13T01:00:00Z",
+              "event_creation": null,
+              "event_start": "2026-10-14T00:00:00Z",
+              "event_end": "2026-10-15T00:00:00Z",
+              "source_update": null,
+              "issues": [],
+              "scope": {
+                "road_names": [
+                  "road"
+                ],
+                "direction": "eastbound",
+                "geometry": {
+                  "coordinates": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "type": "MultiPoint"
+                },
+                "lanes": [
+                  {
+                    "order": 1,
+                    "status": "closed",
+                    "type": "general"
+                  }
+                ],
+                "vehicle_impact": "some-lanes-closed"
+              },
+              "lane_coverage": "NOT_INDEPENDENTLY_VERIFIED",
+              "lifecycle": "NOT_ASSESSED"
+            }
+          ],
+          "issues": [],
+          "context_gaps": []
+        }
+      ],
+      "candidates": [
+        {
+          "namespace": "[\"fixture publisher\",\"AUTHORED-WZDX-DOMAIN\",\"https://example.org/offline-wzdx\",\"4.0\"]|[\"fixture organization\",\"source\",\"event\"]",
+          "event_id": "event",
+          "parent_snapshot": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52",
+          "child_snapshot": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e",
+          "parent_feature": "5b0523c7f1567b7a9b0a89bfa116b14414e80473b26c81502b8d17e48e26f147",
+          "child_feature": "dd0ec04f537e073369253da0459de02aca9fe9976a174508f82a1444e2a7273c",
+          "disposition": "CLOCK_ONLY_OBSERVATION",
+          "source_order_eligible": false,
+          "issues": [],
+          "authenticated_lineage": false,
+          "semantic_status": "NOT_ASSESSED"
+        }
+      ],
+      "benchmark_eligibility": "NOT_ASSESSED"
+    },
+    "ordering": "CLOCK_ONLY_OBSERVATION",
+    "rows": [
+      {
+        "predicate": "vehicle_impact",
+        "prior": {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "wzdx-claim:84ce4155040c81688bd1128e21b5f5f0f7a86f6ba1a3c2b8acfafdcd44cd3839",
+          "entity": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+          "predicate": "vehicle_impact",
+          "value": "some-lanes-closed",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "wzdx-exact-geojson",
+                "identifier": "e789e38a9bc9340d4c0bd26ed79a06473fef8129285b2de90b7e28348b5428c7",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "wzdx-declared-roads",
+                "identifier": "81f8b9362294ccc6965714f88a3c95ca135bee3b7d1b86dbbe2f5804da61f2b6",
+                "kind": "road"
+              },
+              {
+                "namespace": "wzdx-declared-direction",
+                "identifier": "eastbound",
+                "kind": "direction"
+              }
+            ],
+            "reason": null
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "UNKNOWN",
+                "instant": null,
+                "reason": "Schedule values do not establish assertion applicability"
+              },
+              "end": {
+                "status": "UNKNOWN",
+                "instant": null,
+                "reason": "No inferred expiration or reopening"
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "fixture publisher",
+            "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+            "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+            "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+              },
+              "field_path": "/features/0/id",
+              "field_index": 0,
+              "start": 0,
+              "end": 5,
+              "quote": "event"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+              },
+              "field_path": "/features/0/geometry",
+              "field_index": 0,
+              "start": 0,
+              "end": 49,
+              "quote": "{\"coordinates\":[[0,0],[1,1]],\"type\":\"MultiPoint\"}"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+              },
+              "field_path": "/features/0/properties/core_details/road_names",
+              "field_index": 0,
+              "start": 0,
+              "end": 8,
+              "quote": "[\"road\"]"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+              },
+              "field_path": "/features/0/properties/core_details/direction",
+              "field_index": 0,
+              "start": 0,
+              "end": 9,
+              "quote": "eastbound"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+              },
+              "field_path": "/features/0/properties/vehicle_impact",
+              "field_index": 0,
+              "start": 0,
+              "end": 17,
+              "quote": "some-lanes-closed"
+            }
+          ]
+        },
+        "current": {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "wzdx-claim:84ce4155040c81688bd1128e21b5f5f0f7a86f6ba1a3c2b8acfafdcd44cd3839",
+          "entity": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+          "predicate": "vehicle_impact",
+          "value": "some-lanes-closed",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "wzdx-exact-geojson",
+                "identifier": "e789e38a9bc9340d4c0bd26ed79a06473fef8129285b2de90b7e28348b5428c7",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "wzdx-declared-roads",
+                "identifier": "81f8b9362294ccc6965714f88a3c95ca135bee3b7d1b86dbbe2f5804da61f2b6",
+                "kind": "road"
+              },
+              {
+                "namespace": "wzdx-declared-direction",
+                "identifier": "eastbound",
+                "kind": "direction"
+              }
+            ],
+            "reason": null
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "UNKNOWN",
+                "instant": null,
+                "reason": "Schedule values do not establish assertion applicability"
+              },
+              "end": {
+                "status": "UNKNOWN",
+                "instant": null,
+                "reason": "No inferred expiration or reopening"
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "fixture publisher",
+            "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+            "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+            "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+              },
+              "field_path": "/features/0/id",
+              "field_index": 0,
+              "start": 0,
+              "end": 5,
+              "quote": "event"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+              },
+              "field_path": "/features/0/geometry",
+              "field_index": 0,
+              "start": 0,
+              "end": 49,
+              "quote": "{\"coordinates\":[[0,0],[1,1]],\"type\":\"MultiPoint\"}"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+              },
+              "field_path": "/features/0/properties/core_details/road_names",
+              "field_index": 0,
+              "start": 0,
+              "end": 8,
+              "quote": "[\"road\"]"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+              },
+              "field_path": "/features/0/properties/core_details/direction",
+              "field_index": 0,
+              "start": 0,
+              "end": 9,
+              "quote": "eastbound"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+              },
+              "field_path": "/features/0/properties/vehicle_impact",
+              "field_index": 0,
+              "start": 0,
+              "end": 17,
+              "quote": "some-lanes-closed"
+            }
+          ]
+        },
+        "status": "PRESERVED_CANDIDATE",
+        "reason": "Bound field values compared; semantic judgment/applicability remain unresolved"
+      },
+      {
+        "predicate": "event_status",
+        "prior": null,
+        "current": null,
+        "status": "DEFERRED",
+        "reason": "Field is absent, unknown or unsupported; no inference from other fields"
+      },
+      {
+        "predicate": "scheduled_start",
+        "prior": {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "wzdx-claim:c3eaab34a425a24eb5ccb8b590706989806267b422477e00b56b51d82b22f77e",
+          "entity": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+          "predicate": "scheduled_start",
+          "value": "{\"accuracy\":\"estimated\",\"instant\":\"2026-10-14T00:00:00+00:00\"}",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "wzdx-exact-geojson",
+                "identifier": "e789e38a9bc9340d4c0bd26ed79a06473fef8129285b2de90b7e28348b5428c7",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "wzdx-declared-roads",
+                "identifier": "81f8b9362294ccc6965714f88a3c95ca135bee3b7d1b86dbbe2f5804da61f2b6",
+                "kind": "road"
+              },
+              {
+                "namespace": "wzdx-declared-direction",
+                "identifier": "eastbound",
+                "kind": "direction"
+              }
+            ],
+            "reason": null
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "UNKNOWN",
+                "instant": null,
+                "reason": "Schedule values do not establish assertion applicability"
+              },
+              "end": {
+                "status": "UNKNOWN",
+                "instant": null,
+                "reason": "No inferred expiration or reopening"
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "fixture publisher",
+            "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+            "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+            "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+              },
+              "field_path": "/features/0/id",
+              "field_index": 0,
+              "start": 0,
+              "end": 5,
+              "quote": "event"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+              },
+              "field_path": "/features/0/geometry",
+              "field_index": 0,
+              "start": 0,
+              "end": 49,
+              "quote": "{\"coordinates\":[[0,0],[1,1]],\"type\":\"MultiPoint\"}"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+              },
+              "field_path": "/features/0/properties/core_details/road_names",
+              "field_index": 0,
+              "start": 0,
+              "end": 8,
+              "quote": "[\"road\"]"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+              },
+              "field_path": "/features/0/properties/core_details/direction",
+              "field_index": 0,
+              "start": 0,
+              "end": 9,
+              "quote": "eastbound"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+              },
+              "field_path": "/features/0/properties/start_date",
+              "field_index": 0,
+              "start": 0,
+              "end": 20,
+              "quote": "2026-10-14T00:00:00Z"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+              },
+              "field_path": "/features/0/properties/start_date_accuracy",
+              "field_index": 0,
+              "start": 0,
+              "end": 9,
+              "quote": "estimated"
+            }
+          ]
+        },
+        "current": {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "wzdx-claim:c3eaab34a425a24eb5ccb8b590706989806267b422477e00b56b51d82b22f77e",
+          "entity": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+          "predicate": "scheduled_start",
+          "value": "{\"accuracy\":\"estimated\",\"instant\":\"2026-10-14T00:00:00+00:00\"}",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "wzdx-exact-geojson",
+                "identifier": "e789e38a9bc9340d4c0bd26ed79a06473fef8129285b2de90b7e28348b5428c7",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "wzdx-declared-roads",
+                "identifier": "81f8b9362294ccc6965714f88a3c95ca135bee3b7d1b86dbbe2f5804da61f2b6",
+                "kind": "road"
+              },
+              {
+                "namespace": "wzdx-declared-direction",
+                "identifier": "eastbound",
+                "kind": "direction"
+              }
+            ],
+            "reason": null
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "UNKNOWN",
+                "instant": null,
+                "reason": "Schedule values do not establish assertion applicability"
+              },
+              "end": {
+                "status": "UNKNOWN",
+                "instant": null,
+                "reason": "No inferred expiration or reopening"
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "fixture publisher",
+            "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+            "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+            "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+              },
+              "field_path": "/features/0/id",
+              "field_index": 0,
+              "start": 0,
+              "end": 5,
+              "quote": "event"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+              },
+              "field_path": "/features/0/geometry",
+              "field_index": 0,
+              "start": 0,
+              "end": 49,
+              "quote": "{\"coordinates\":[[0,0],[1,1]],\"type\":\"MultiPoint\"}"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+              },
+              "field_path": "/features/0/properties/core_details/road_names",
+              "field_index": 0,
+              "start": 0,
+              "end": 8,
+              "quote": "[\"road\"]"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+              },
+              "field_path": "/features/0/properties/core_details/direction",
+              "field_index": 0,
+              "start": 0,
+              "end": 9,
+              "quote": "eastbound"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+              },
+              "field_path": "/features/0/properties/start_date",
+              "field_index": 0,
+              "start": 0,
+              "end": 20,
+              "quote": "2026-10-14T00:00:00Z"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+              },
+              "field_path": "/features/0/properties/start_date_accuracy",
+              "field_index": 0,
+              "start": 0,
+              "end": 9,
+              "quote": "estimated"
+            }
+          ]
+        },
+        "status": "PRESERVED_CANDIDATE",
+        "reason": "Bound field values compared; semantic judgment/applicability remain unresolved"
+      },
+      {
+        "predicate": "scheduled_end",
+        "prior": {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "wzdx-claim:127413a30d068e1949ac301603b5944e36313fe20f4372a58d9d7712b16653f4",
+          "entity": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+          "predicate": "scheduled_end",
+          "value": "{\"accuracy\":\"estimated\",\"instant\":\"2026-10-15T00:00:00+00:00\"}",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "wzdx-exact-geojson",
+                "identifier": "e789e38a9bc9340d4c0bd26ed79a06473fef8129285b2de90b7e28348b5428c7",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "wzdx-declared-roads",
+                "identifier": "81f8b9362294ccc6965714f88a3c95ca135bee3b7d1b86dbbe2f5804da61f2b6",
+                "kind": "road"
+              },
+              {
+                "namespace": "wzdx-declared-direction",
+                "identifier": "eastbound",
+                "kind": "direction"
+              }
+            ],
+            "reason": null
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "UNKNOWN",
+                "instant": null,
+                "reason": "Schedule values do not establish assertion applicability"
+              },
+              "end": {
+                "status": "UNKNOWN",
+                "instant": null,
+                "reason": "No inferred expiration or reopening"
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "fixture publisher",
+            "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+            "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+            "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+              },
+              "field_path": "/features/0/id",
+              "field_index": 0,
+              "start": 0,
+              "end": 5,
+              "quote": "event"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+              },
+              "field_path": "/features/0/geometry",
+              "field_index": 0,
+              "start": 0,
+              "end": 49,
+              "quote": "{\"coordinates\":[[0,0],[1,1]],\"type\":\"MultiPoint\"}"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+              },
+              "field_path": "/features/0/properties/core_details/road_names",
+              "field_index": 0,
+              "start": 0,
+              "end": 8,
+              "quote": "[\"road\"]"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+              },
+              "field_path": "/features/0/properties/core_details/direction",
+              "field_index": 0,
+              "start": 0,
+              "end": 9,
+              "quote": "eastbound"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+              },
+              "field_path": "/features/0/properties/end_date",
+              "field_index": 0,
+              "start": 0,
+              "end": 20,
+              "quote": "2026-10-15T00:00:00Z"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "f4725d0a672d9f4f3d23f9804bac66cebb734ddb321c193a2bd42d1f72fa9608",
+                "raw_sha256": "23e78847d01cca4ebc4d39d38330e8fe816e28aeda7f86fdcd3f78b239c3ad52"
+              },
+              "field_path": "/features/0/properties/end_date_accuracy",
+              "field_index": 0,
+              "start": 0,
+              "end": 9,
+              "quote": "estimated"
+            }
+          ]
+        },
+        "current": {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "wzdx-claim:127413a30d068e1949ac301603b5944e36313fe20f4372a58d9d7712b16653f4",
+          "entity": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+          "predicate": "scheduled_end",
+          "value": "{\"accuracy\":\"estimated\",\"instant\":\"2026-10-15T00:00:00+00:00\"}",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "wzdx-exact-geojson",
+                "identifier": "e789e38a9bc9340d4c0bd26ed79a06473fef8129285b2de90b7e28348b5428c7",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "wzdx-declared-roads",
+                "identifier": "81f8b9362294ccc6965714f88a3c95ca135bee3b7d1b86dbbe2f5804da61f2b6",
+                "kind": "road"
+              },
+              {
+                "namespace": "wzdx-declared-direction",
+                "identifier": "eastbound",
+                "kind": "direction"
+              }
+            ],
+            "reason": null
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "UNKNOWN",
+                "instant": null,
+                "reason": "Schedule values do not establish assertion applicability"
+              },
+              "end": {
+                "status": "UNKNOWN",
+                "instant": null,
+                "reason": "No inferred expiration or reopening"
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "fixture publisher",
+            "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+            "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+            "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+              },
+              "field_path": "/features/0/id",
+              "field_index": 0,
+              "start": 0,
+              "end": 5,
+              "quote": "event"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+              },
+              "field_path": "/features/0/geometry",
+              "field_index": 0,
+              "start": 0,
+              "end": 49,
+              "quote": "{\"coordinates\":[[0,0],[1,1]],\"type\":\"MultiPoint\"}"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+              },
+              "field_path": "/features/0/properties/core_details/road_names",
+              "field_index": 0,
+              "start": 0,
+              "end": 8,
+              "quote": "[\"road\"]"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+              },
+              "field_path": "/features/0/properties/core_details/direction",
+              "field_index": 0,
+              "start": 0,
+              "end": 9,
+              "quote": "eastbound"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+              },
+              "field_path": "/features/0/properties/end_date",
+              "field_index": 0,
+              "start": 0,
+              "end": 20,
+              "quote": "2026-10-15T00:00:00Z"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "fixture publisher",
+                "message_id": "wzdx-event:e88a49fe8397c750d15e8eb22ee53577186740c4025394888241bd5c44d3d80a",
+                "version_id": "6905caf8870ae5999ba85fda2696801a2d38d284851fdfd08514fce5a1edb0d8",
+                "raw_sha256": "323c45fe3c0beff2d955ad02938485bb447eca3c9364bd3a7ab4239d2a94ab1e"
+              },
+              "field_path": "/features/0/properties/end_date_accuracy",
+              "field_index": 0,
+              "start": 0,
+              "end": 9,
+              "quote": "estimated"
+            }
+          ]
+        },
+        "status": "PRESERVED_CANDIDATE",
+        "reason": "Bound field values compared; semantic judgment/applicability remain unresolved"
+      }
+    ],
+    "policy_input_scope": "SELECTED_FEATURE_DERIVATIONS",
+    "older_context_status": "UNKNOWN",
+    "intermediate_observations": "UNKNOWN",
+    "semantic_status": "NOT_EVALUATED",
+    "execution_authorized": false,
+    "real_pair_quota_credit": 0
+  }
+}

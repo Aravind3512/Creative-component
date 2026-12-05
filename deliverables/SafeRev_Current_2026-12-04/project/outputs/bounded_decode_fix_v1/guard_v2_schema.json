@@ -1,0 +1,104 @@
+{
+  "$defs": {
+    "FilePin": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Path",
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "title": "FilePin",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": "guarded-four-source-cycle-v2",
+      "title": "Version",
+      "type": "string"
+    },
+    "capture_config": {
+      "$ref": "#/$defs/FilePin"
+    },
+    "collection_manifest": {
+      "$ref": "#/$defs/FilePin"
+    },
+    "implementation_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Implementation Sha256",
+      "type": "string"
+    },
+    "decoder_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Decoder Sha256",
+      "type": "string"
+    },
+    "max_wall_seconds": {
+      "maximum": 120,
+      "minimum": 1,
+      "title": "Max Wall Seconds",
+      "type": "integer"
+    },
+    "max_transport_response_bytes": {
+      "maximum": 20000000,
+      "minimum": 1,
+      "title": "Max Transport Response Bytes",
+      "type": "integer"
+    },
+    "max_transport_total_bytes": {
+      "maximum": 80000000,
+      "minimum": 1,
+      "title": "Max Transport Total Bytes",
+      "type": "integer"
+    },
+    "max_dispatch_attempts": {
+      "const": 4,
+      "title": "Max Dispatch Attempts",
+      "type": "integer"
+    },
+    "retries": {
+      "const": 0,
+      "title": "Retries",
+      "type": "integer"
+    },
+    "redirects": {
+      "const": false,
+      "title": "Redirects",
+      "type": "boolean"
+    },
+    "model_calls": {
+      "const": 0,
+      "title": "Model Calls",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "version",
+    "capture_config",
+    "collection_manifest",
+    "implementation_sha256",
+    "decoder_sha256",
+    "max_wall_seconds",
+    "max_transport_response_bytes",
+    "max_transport_total_bytes",
+    "max_dispatch_attempts",
+    "retries",
+    "redirects",
+    "model_calls"
+  ],
+  "title": "GuardCard",
+  "type": "object"
+}

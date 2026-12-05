@@ -1,0 +1,56 @@
+.......................E                                                 [100%]
+==================================== ERRORS ====================================
+_ ERROR at teardown of test_raw_revalidation_preserves_authored_source_contract[WZDX] _
+
+    @pytest.fixture(scope="module")
+    def bridge():
+        prefix = os.environ.get("SAFEREV_PGLITE_PREFIX", "")
+        if not prefix or not shutil.which("node"):
+            pytest.skip("Set SAFEREV_PGLITE_PREFIX for disposable PostgreSQL integration")
+        instance = Bridge()
+        yield instance
+>       instance.close()
+
+tests/test_postgres_operations.py:108: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_postgres_operations.py:97: in close
+    self.process.wait(timeout=10)
+/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py:1278: in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Popen: returncode: None args: ['node', '/Users/aravindadari/Documents/Codex...>
+timeout = 10
+
+    def _wait(self, timeout):
+        """Internal implementation of wait() on POSIX."""
+        if self.returncode is not None:
+            return self.returncode
+    
+        if timeout is not None:
+            endtime = _time() + timeout
+            # Enter a busy loop if we have a timeout.  This busy loop was
+            # cribbed from Lib/threading.py in Thread.wait() at r71065.
+            delay = 0.0005 # 500 us -> initial delay of 1 ms
+            while True:
+                if self._waitpid_lock.acquire(False):
+                    try:
+                        if self.returncode is not None:
+                            break  # Another thread waited.
+                        (pid, sts) = self._try_wait(os.WNOHANG)
+                        assert pid == self.pid or pid == 0
+                        if pid == self.pid:
+                            self._handle_exitstatus(sts)
+                            break
+                    finally:
+                        self._waitpid_lock.release()
+                remaining = self._remaining_time(endtime)
+                if remaining <= 0:
+>                   raise TimeoutExpired(self.args, timeout)
+E                   subprocess.TimeoutExpired: Command '['node', '/Users/aravindadari/Documents/Codex/2026-09-20/i-a/tests/operational_postgres_bridge.mjs']' timed out after 10 seconds
+
+/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py:2075: TimeoutExpired
+=========================== short test summary info ============================
+ERROR tests/test_postgres_operations.py::test_raw_revalidation_preserves_authored_source_contract[WZDX]
+23 passed, 1 error in 13.02s

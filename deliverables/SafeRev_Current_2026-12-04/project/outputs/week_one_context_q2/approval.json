@@ -1,0 +1,12 @@
+{
+  "authority": "DIRECT_USER_REPLY_IN_EXISTING_CHAT",
+  "answer": "Approve bounded Q2 experiment (recommended)",
+  "recorded_at": "2026-10-20T18:18:11.877173+00:00",
+  "proposal_sha256": "5917409f6ddc7126b71f34d5f5752726b1cb5bb681809cc7f43d04f69bea9743",
+  "maximum_new_calls": 4,
+  "caps": {
+    "qualification": 16,
+    "study": 88,
+    "total": 104
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "parent_controller": {
+    "path": "outputs/real_wzdx_three_capture_v1/inventory.py",
+    "sha256": "88540dec47ca828be7959303ae6651ba2a5c4aa652d155be576bfa9b2ef96af9"
+  },
+  "new_controller": {
+    "path": "outputs/real_wzdx_four_capture_v1/inventory.py",
+    "sha256": "930c8f454cd33d49d4b330f78b18927eb9733cc3adcd5900f7ceb29122e4d1ab"
+  },
+  "changes": "Add fourth externally pinned capture tuple/database; bind current fourth intake audit; separate output/session; whole inventory capture count 4. Same receipt/identity/policy/current-group/version-key/sequence gates.",
+  "source_policy_semantics_or_frozen_module_changes": false,
+  "source_access_before_completed_intake_and_postaudit": false,
+  "source_graph_context": {
+    "path": "outputs/real_wzdx_three_capture_v1/source_graph_checks.json",
+    "sha256": "16ee9f49c45cef8cafc26e6efed697747cfb09025b2a25d9a53a5b9f70d96503",
+    "scope": "Inherited source graph generation and exact source review, not a fresh graph run. Current 22 dependency hashes independently rechecked unchanged."
+  }
+}

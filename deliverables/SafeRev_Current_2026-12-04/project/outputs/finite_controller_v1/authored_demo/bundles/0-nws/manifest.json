@@ -1,0 +1,32 @@
+{
+  "version": "operational-feed-bundle-v1",
+  "family": "NWS",
+  "endpoint": "https://api.weather.gov/alerts/active",
+  "collected_at": "2026-11-23T12:00:00Z",
+  "material": "AUTHORED",
+  "carrier": {
+    "bucket": "saferev-raw-v1",
+    "sha256": "0db4fad56a653bdc2a2abe4d2c7cb8be0bc4b07468a168ccdfa84bd8d6e8b71d",
+    "size": 208
+  },
+  "supplied_bodies": [],
+  "selection_limit": 20,
+  "envelope_records": 1,
+  "candidate_records": 1,
+  "omitted_records": 0,
+  "rows": [
+    {
+      "selector": "/features/0",
+      "status": "CONTEXT_REQUIRED",
+      "transform": "ADVERTISED_CAP_BODY",
+      "source_url": "https://api.weather.gov/alerts/AUTHORED-NWS-1",
+      "raw": null,
+      "observation": null,
+      "issue": "ADVERTISED_CAP_BODY_REQUIRED"
+    }
+  ],
+  "issues": [],
+  "interpretation": "SOURCE_PROJECTION_ONLY",
+  "model_calls": 0,
+  "execution_authorized": false
+}

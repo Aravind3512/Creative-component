@@ -1,0 +1,52 @@
+{
+  "status": "VERIFIED_READ_ONLY_SIMULATION_HISTORY_UI",
+  "started_at": "2026-10-20T05:37:47.495286+00:00",
+  "ended_at": "2026-10-20T05:38:48.106356+00:00",
+  "source_gate_seconds": 60.18674849999661,
+  "history_inspection_seconds": 0.42508933300268836,
+  "stages": [
+    {
+      "Stage": "compact-propose",
+      "Status": "VALIDATED",
+      "Raw bytes retained": 223,
+      "Failure recorded": "No"
+    },
+    {
+      "Stage": "compact-review",
+      "Status": "VALIDATED",
+      "Raw bytes retained": 199,
+      "Failure recorded": "No"
+    }
+  ],
+  "catalog_rows": [
+    {
+      "Predicate": "vehicle_impact",
+      "Before": "all-lanes-open",
+      "After": "all-lanes-open"
+    },
+    {
+      "Predicate": "scheduled_start",
+      "Before": "{\"accuracy\":\"estimated\",\"instant\":\"2026-10-19T13:00:00+00:00\"}",
+      "After": "{\"accuracy\":\"estimated\",\"instant\":\"2026-10-19T13:00:00+00:00\"}"
+    },
+    {
+      "Predicate": "scheduled_end",
+      "Before": "{\"accuracy\":\"estimated\",\"instant\":\"2026-10-22T23:00:00+00:00\"}",
+      "After": "{\"accuracy\":\"estimated\",\"instant\":\"2026-10-22T23:00:00+00:00\"}"
+    }
+  ],
+  "before_sha256": {
+    "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/wzdx_domain_workflow_v1/research.sqlite": "64be5c9e3e3505d436ca174fb630202af42941427014c94864affea79fb325f8",
+    "data/collection_registry_v1/events.jsonl": "e1a6178daa33c0c7ee5ec95607983f7b82f509300fc5378cd7a0acddc425eaa4"
+  },
+  "after_sha256": {
+    "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/wzdx_domain_workflow_v1/research.sqlite": "64be5c9e3e3505d436ca174fb630202af42941427014c94864affea79fb325f8",
+    "data/collection_registry_v1/events.jsonl": "e1a6178daa33c0c7ee5ec95607983f7b82f509300fc5378cd7a0acddc425eaa4"
+  },
+  "simulation": true,
+  "actual_model_calls": 0,
+  "original_parent_reopens": 0,
+  "execution_authorized": false,
+  "pair_eligibility": "NOT_ESTABLISHED",
+  "semantic_accuracy": "NOT_MEASURED"
+}

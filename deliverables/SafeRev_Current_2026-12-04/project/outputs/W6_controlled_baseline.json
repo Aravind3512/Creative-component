@@ -1,0 +1,60 @@
+{
+  "baseline": "Preserve all (NOOP for every case)",
+  "dataset": "SafeRev W6 controlled examples v1; not real-world or model evaluation",
+  "case_count": 6,
+  "accepted_count": 6,
+  "decision_correct_count": 1,
+  "state_correct_count": 2,
+  "preservation_correct_count": 9,
+  "preservation_total": 9,
+  "unsupported_mutation_count": 0,
+  "mutation_count": 0,
+  "decision_accuracy": 0.16666666666666666,
+  "state_accuracy": 0.3333333333333333,
+  "preservation_recall": 1.0,
+  "unsupported_mutation_rate": null,
+  "results": [
+    {
+      "case_id": "partial",
+      "expected_decision": "APPLY",
+      "predicted_decision": "NOOP",
+      "decision_correct": false,
+      "state_correct": false
+    },
+    {
+      "case_id": "unrelated",
+      "expected_decision": "NOOP",
+      "predicted_decision": "NOOP",
+      "decision_correct": true,
+      "state_correct": true
+    },
+    {
+      "case_id": "ambiguous",
+      "expected_decision": "DEFER",
+      "predicted_decision": "NOOP",
+      "decision_correct": false,
+      "state_correct": true
+    },
+    {
+      "case_id": "extension",
+      "expected_decision": "APPLY",
+      "predicted_decision": "NOOP",
+      "decision_correct": false,
+      "state_correct": false
+    },
+    {
+      "case_id": "retract",
+      "expected_decision": "APPLY",
+      "predicted_decision": "NOOP",
+      "decision_correct": false,
+      "state_correct": false
+    },
+    {
+      "case_id": "addition",
+      "expected_decision": "APPLY",
+      "predicted_decision": "NOOP",
+      "decision_correct": false,
+      "state_correct": false
+    }
+  ]
+}

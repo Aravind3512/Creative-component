@@ -1,0 +1,54 @@
+{
+  "status": "BOUND_REAL_CAPTURE_LOCAL_POLICY_INVENTORY_ONLY",
+  "captures": 2,
+  "capture_receipts": [
+    {
+      "store": "data/collection_v1/seq3-intake-20261014T051154Z",
+      "attempt_id": "b2dcf1a021f84027b35668bd45c06206",
+      "config_sha256": "1ef4d4a2e8ec262744ec603f7df7be5b6dd085ea36559556a6efde77a6719fac",
+      "raw_path": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/collection_v1/seq3-intake-20261014T051154Z/raw/2d99105949d12b3a1c08324b4cd4381dc87b51ecf8cabfd9cc4e71f10fe21cce",
+      "sha256": "2d99105949d12b3a1c08324b4cd4381dc87b51ecf8cabfd9cc4e71f10fe21cce",
+      "finished": "2026-10-14T05:12:08.528304+00:00"
+    },
+    {
+      "store": "data/collection_v2/seq3-intake-20261014T223936Z",
+      "attempt_id": "a18414fa80a24ea981229ec3f836a3b9",
+      "config_sha256": "5def070ced150cb3a7687ddb17319f297d96dae3f27e74a28984b525cf07e60a",
+      "raw_path": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/collection_v2/seq3-intake-20261014T223936Z/raw/af20702f5467970ca71878425a12480d9a807c3922683942554ad6fc00843a00",
+      "sha256": "af20702f5467970ca71878425a12480d9a807c3922683942554ad6fc00843a00",
+      "finished": "2026-10-14T22:39:54.155496+00:00"
+    }
+  ],
+  "snapshot_hashes": [
+    "2d99105949d12b3a1c08324b4cd4381dc87b51ecf8cabfd9cc4e71f10fe21cce",
+    "af20702f5467970ca71878425a12480d9a807c3922683942554ad6fc00843a00"
+  ],
+  "snapshot_issue_counts": [
+    0,
+    0
+  ],
+  "snapshot_context_gap_counts": [
+    0,
+    0
+  ],
+  "candidate_dispositions": {
+    "REPEAT": 682,
+    "CLOCK_CONTENT_CONFLICT": 312,
+    "CHANGED_OBSERVATION": 4,
+    "CLOCK_ONLY_OBSERVATION": 13
+  },
+  "policy_eligible_local_pairs": 4,
+  "pair_exclusion_reason_counts": {
+    "REPEAT": 682,
+    "TIED_EVENT_CLOCK_DIFFERENT_CONTENT": 312,
+    "CLOCK_CONTENT_CONFLICT": 312,
+    "CLOCK_ONLY_OBSERVATION": 13
+  },
+  "benchmark_pair_quota_credit": 0,
+  "quota_limits": "Local-policy eligibility is not current complete grouping/split/deduplicated pair/sequence coverage; no silver references or claim changes",
+  "source_meaning_inspected": false,
+  "model_calls": 0,
+  "new_network_requests": 0,
+  "provenance": "Typed receipt binding plus retained transport hashes and current bounded redecoding; observations ordered by retrieval, pair eligibility requires event clocks/content per frozen policy",
+  "completeness": "UNKNOWN; no absent/unobserved versions or authentic lineage inferred"
+}

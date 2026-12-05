@@ -1,0 +1,138 @@
+{
+  "$defs": {
+    "StaticScope": {
+      "additionalProperties": false,
+      "properties": {
+        "dataset_id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Dataset Id",
+          "type": "string"
+        },
+        "feed_version": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Feed Version",
+          "type": "string"
+        },
+        "zip_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Zip Sha256",
+          "type": "string"
+        },
+        "context_receipt_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Context Receipt Sha256",
+          "type": "string"
+        },
+        "realtime_endpoint": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Realtime Endpoint",
+          "type": "string"
+        },
+        "valid_from": {
+          "format": "date-time",
+          "title": "Valid From",
+          "type": "string"
+        },
+        "valid_until": {
+          "format": "date-time",
+          "title": "Valid Until",
+          "type": "string"
+        },
+        "proof": {
+          "enum": [
+            "PUBLISHER_DECLARED_LINKAGE",
+            "REALTIME_VERSION_MATCH"
+          ],
+          "title": "Proof",
+          "type": "string"
+        }
+      },
+      "required": [
+        "dataset_id",
+        "feed_version",
+        "zip_sha256",
+        "context_receipt_sha256",
+        "realtime_endpoint",
+        "valid_from",
+        "valid_until",
+        "proof"
+      ],
+      "title": "StaticScope",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "status": {
+      "default": "BLOCKED",
+      "enum": [
+        "BLOCKED",
+        "COMPATIBLE_EXPLICIT_VERSION"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "context_card_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Context Card Sha256",
+      "type": "string"
+    },
+    "material_hashes": {
+      "additionalProperties": {
+        "pattern": "^[0-9a-f]{64}$",
+        "type": "string"
+      },
+      "title": "Material Hashes",
+      "type": "object"
+    },
+    "attempt_id": {
+      "title": "Attempt Id",
+      "type": "string"
+    },
+    "issues": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Issues",
+      "type": "array"
+    },
+    "scope": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/StaticScope"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "metadata_members_verified": {
+      "default": 0,
+      "title": "Metadata Members Verified",
+      "type": "integer"
+    },
+    "benchmark_eligibility": {
+      "const": "NOT_ASSESSED",
+      "default": "NOT_ASSESSED",
+      "title": "Benchmark Eligibility",
+      "type": "string"
+    },
+    "automatic_assignment": {
+      "const": false,
+      "default": false,
+      "title": "Automatic Assignment",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "context_card_sha256",
+    "material_hashes",
+    "attempt_id"
+  ],
+  "title": "StaticAcceptance",
+  "type": "object"
+}

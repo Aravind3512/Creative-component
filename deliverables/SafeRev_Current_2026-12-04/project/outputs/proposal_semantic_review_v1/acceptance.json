@@ -1,0 +1,42 @@
+{
+  "local_date": "2026-10-12",
+  "step": "1.4",
+  "gate": "PILOT-03",
+  "reviewer": "/root/semantic_review_1_4",
+  "requested_model": "gpt-6.1-sol",
+  "requested_reasoning_effort": "medium",
+  "fork_turns": "none",
+  "raw_review_sha256": "2f55187e2c87910c796c16fb75272c6dc31e7e4737e1a66bb17838636685900c",
+  "raw_review_bytes": 46926,
+  "targets": [
+    1,
+    5,
+    9,
+    10,
+    14
+  ],
+  "judgments": [
+    "SUPPORTED_LOCAL_CHANGE",
+    "SUPPORTED_LOCAL_CHANGE",
+    "SUPPORTED_LOCAL_CHANGE",
+    "SUPPORTED_LOCAL_CHANGE",
+    "SUPPORTED_LOCAL_CHANGE"
+  ],
+  "citation_count": 80,
+  "all_citations_source_present": true,
+  "counterexamples": 3,
+  "authored_counterexamples_not_real_predictions": true,
+  "focused_tests": "45 passed in 0.88 s",
+  "pilot_preflight": "FROZEN_INPUTS_VALID",
+  "protected_snapshot_files": 306,
+  "before_save_unchanged": true,
+  "human_gold": false,
+  "independent_accuracy": null,
+  "execution_authorized": false,
+  "eligibility": "REAL_EXECUTION_NOT_AUTHORIZED",
+  "limits": [
+    "Same model family may share errors; new context is not human gold.",
+    "Prior development exposure, unverified proposer isolation, missing older ancestry retained.",
+    "Citation presence validates source binding, not semantic correctness."
+  ]
+}

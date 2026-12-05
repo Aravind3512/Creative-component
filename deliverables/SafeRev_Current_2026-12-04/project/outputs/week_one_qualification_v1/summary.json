@@ -1,0 +1,121 @@
+{
+  "version": "week-one-qualification-result-v1",
+  "cases_scheduled": 4,
+  "cases_terminal": 4,
+  "cases_with_valid_annotation_and_verification": 1,
+  "cases_with_both_calls_within_90_utc_seconds": 0,
+  "qualification_gate": "FAIL_DO_NOT_EXPAND_STUDY",
+  "reservation_count": 5,
+  "qualification_limit": 8,
+  "study_reservations": 0,
+  "total_limit": 104,
+  "confirmed_completed_model_responses": 2,
+  "observed_prompt_tokens": 4318,
+  "observed_generated_tokens": 303,
+  "failed_call_token_usage": "UNKNOWN",
+  "monotonic_gateway_seconds_sum": 414.28568633400425,
+  "timing_caveat": "UTC elapsed, gateway monotonic time and server component durations disagree across availability/suspend gaps; concurrent source checks also confound performance. Do not infer throughput, warm-model qualification or elapsed-calendar bounds.",
+  "verification_index_check": {
+    "encoded_source_table_type": "list",
+    "length": 2,
+    "valid_indices": [
+      0,
+      1
+    ],
+    "index_zero_used": true,
+    "finding": "Case3 verification alleged index0 absent and indices1/2 present; retained transformed input contradicts that specific allegation. This is a checkable representation error, not independent semantic accuracy."
+  },
+  "attempts": [
+    {
+      "attempt_id": "62f6e55e-41f0-4e0d-9b4e-6790ad4740cd",
+      "stage": "compact-propose",
+      "server_complete": true,
+      "utc_elapsed_seconds": 91.904056,
+      "elapsed_seconds": 91.60625158299808,
+      "error": "ReadTimeout: timed out",
+      "metrics": {},
+      "raw_bytes": 0,
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "attempt_id": "fd5ea8d5-3d5b-4366-a17f-a8e5c6f8b92d",
+      "stage": "compact-propose",
+      "server_complete": true,
+      "utc_elapsed_seconds": 355.736441,
+      "elapsed_seconds": 90.39936112500436,
+      "error": "ReadTimeout: timed out",
+      "metrics": {},
+      "raw_bytes": 0,
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "attempt_id": "df91095a-c324-43d8-970e-f0681ffbb785",
+      "stage": "compact-propose",
+      "server_complete": true,
+      "utc_elapsed_seconds": 521.992559,
+      "elapsed_seconds": 76.04193966700404,
+      "error": null,
+      "metrics": {
+        "done_reason": "stop",
+        "eval_count": 153,
+        "eval_duration": 441210084000,
+        "load_duration": 10420151667,
+        "prompt_eval_count": 1910,
+        "prompt_eval_duration": 62202315000,
+        "total_duration": 75479160625
+      },
+      "raw_bytes": 960,
+      "raw_sha256": "aa378063ede3ac724f20b49575d6258d62a66baf737b2988ad5e9adf42529914"
+    },
+    {
+      "attempt_id": "e4c46c86-1bad-44c1-882f-4a303be97d84",
+      "stage": "compact-review",
+      "server_complete": true,
+      "utc_elapsed_seconds": 1041.612242,
+      "elapsed_seconds": 65.55989154199779,
+      "error": null,
+      "metrics": {
+        "done_reason": "stop",
+        "eval_count": 150,
+        "eval_duration": 73773202000,
+        "load_duration": 16386625,
+        "prompt_eval_count": 2408,
+        "prompt_eval_duration": 967168134000,
+        "total_duration": 65309258584
+      },
+      "raw_bytes": 977,
+      "raw_sha256": "a4f2559eb62207e4ac10b0ed56ed75047501a94e4af939a1e7a9171cf3885677"
+    },
+    {
+      "attempt_id": "60607772-8967-4153-9530-4e797a575071",
+      "stage": "compact-propose",
+      "server_complete": false,
+      "utc_elapsed_seconds": 90.824057,
+      "elapsed_seconds": 90.678242417,
+      "error": "ReadTimeout: timed out",
+      "metrics": {},
+      "raw_bytes": 0,
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "693088c714b6e0455dae9be98c4e5b2cc74d0ac469c3362b3ba2d612030636aa",
+      "status": "FAILED"
+    },
+    {
+      "id": "af77e7f768abdd7962cb761b73c56e3540b0c35daf0b8154aa99c5f2ea9b5e27",
+      "status": "FAILED"
+    },
+    {
+      "id": "b12c88d480638a0f5a7dc831d5ae159491032727a7b3be031ea4bccc1060b24b",
+      "status": "REJECTED"
+    },
+    {
+      "id": "5d31ef2988cbd059075cd762add390a7ec9909fb2f94db4a89a8501b03e5d236",
+      "status": "FAILED"
+    }
+  ],
+  "last_request_completion": "Unresolved: no fresh case4 server log; no listener/log holder found during later lsof check. Do not reuse prior idle proof or silently unblock.",
+  "overall_project_complete": false
+}

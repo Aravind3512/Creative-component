@@ -1,0 +1,18 @@
+{
+  "README.md": "1333b05ba7df70923d8b0617b7635ae0f10b3113909c90eca8c6cb3c2ae13214",
+  "focused.txt": "1faf342e9b55e597d36f45cd51ef0dc56b99e477d3f2ba1ce6e45ec8ba30717d",
+  "focused_initial.txt": "62a3e851952ec980fcb62caf4f79b4a5d57636971613914fa5ba28938b86537e",
+  "focused_review.txt": "a62fccfdd411d8c880298b5c7a7beae61e45758c04e2aee753adf553429878c9",
+  "focused_review_complete.txt": "b2e4488c0a7aa82c5fe54660f7457f80b2bb9c554700ecbc0b2ee8909223017f",
+  "mypy.txt": "e82a76bfc0eb45231afea17b5228a00a04ed2e11d057f838437ba67a912b5bd8",
+  "mypy_initial.txt": "0806cca546e003dc77a6079d17a76771940485075a8674804cbc0a323b32f2a3",
+  "mypy_review.txt": "e82a76bfc0eb45231afea17b5228a00a04ed2e11d057f838437ba67a912b5bd8",
+  "preservation.json": "5b02e3f24f1a86c254b74034a3620d4474323a4ccee0f289e89ece2eaebf86cd",
+  "protocol_proposal.json": "5f61fedf12654fbb3266b21432fffdfebc97b67a18bcafc5026374601ae10b64",
+  "pytest.txt": "94b11647ba5a4def8ce3788d9bd4144f1aee2e5d3e17faf5672b7a974fcb25d5",
+  "pytest_review.txt": "ad716bcdcdc0515bf00c8950602fbbd3cc93361868d91541193801c8b0a04c55",
+  "registry_snapshot.json": "4e42d1acc13f316f225beb2377a6a2a17c870418e02e1f2842a627d73cadad9a",
+  "registry_snapshot_checkpoint.json": "4e42d1acc13f316f225beb2377a6a2a17c870418e02e1f2842a627d73cadad9a",
+  "ruff.txt": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+  "ruff_review.txt": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+}

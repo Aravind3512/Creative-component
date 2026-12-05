@@ -1,0 +1,7 @@
+{
+  "status": "PASS_EXPECTED_CLOSED_WINDOW_REFUSAL_BEFORE_ATTEMPT_CREATION",
+  "returncode": 1,
+  "no_intake_run_or_start_receipt_created": true,
+  "registry_unchanged": "e83bf4448d9e9824db4751c362e2f0cd1a1bcc4c58efefa2a99862fbf70353e2",
+  "note": "Intentional early-window boundary smoke only; no actual membership attempt consumed. The saved error log is preserved."
+}

@@ -1,0 +1,12 @@
+{
+  "authority": "DIRECT_USER_REPLY_IN_EXISTING_CHAT",
+  "answer": "Approve O1 assessment-only experiment (recommended)",
+  "recorded_at": "2026-10-20T17:09:53.840039+00:00",
+  "proposal_sha256": "26da4fd32721b9225a7c5649a957dcf93ccf3c34652c6fb555e272650d5075fb",
+  "maximum_new_calls": 4,
+  "cumulative_caps": {
+    "qualification": 12,
+    "study": 92,
+    "total": 104
+  }
+}

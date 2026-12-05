@@ -1,0 +1,13 @@
+{
+  "status": "OFFLINE_CONTRACT_SIZE_PREFLIGHT_ONLY",
+  "sizes_characters": {
+    "annotation": 18319,
+    "O1_shaped_full_candidate_verification": 28842,
+    "without_duplicate_extraction_verification": 22935
+  },
+  "character_cap": 20000,
+  "token_fit_4096": "UNMEASURED",
+  "model_calls": 0,
+  "candidate_is_authored_shape_not_model_judgment": true,
+  "no_runtime_or_input_contract_changed": true
+}

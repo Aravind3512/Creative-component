@@ -1,0 +1,189 @@
+SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+   --> src/saferev/model_runtime/isu_bundle/selftest.py:148:9
+    |
+147 |       def test_other_os_cannot_claim_runtime_ready(self) -> None:
+148 | /         with mock.patch.object(server.platform,'system',return_value='Darwin'):
+149 | |             with self.assertRaisesRegex(RuntimeError,'Linux'):
+    | |______________________________________________________________^
+150 |                   server.doctor(self.layout)
+    |
+help: Combine `with` statements
+
+E702 Multiple statements on one line (semicolon)
+   --> src/saferev/model_runtime/isu_bundle/selftest.py:154:40
+    |
+152 |     def test_busy_port_is_not_taken_or_killed(self) -> None:
+153 |         with socket.socket() as owner:
+154 |             owner.bind(('127.0.0.1',0)); owner.listen()
+    |                                        ^
+155 |             port = owner.getsockname()[1]
+156 |             with self.assertRaises(OSError):
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> src/saferev/model_runtime/isu_bundle/selftest.py:161:34
+    |
+160 |     def test_safe_archive_preserves_binary_and_internal_link(self) -> None:
+161 |         stage = self.base/'stage'; stage.mkdir()
+    |                                  ^
+162 |         stream = archive([('bin/ollama',b'fake',tarfile.REGTYPE,''),
+163 |                           ('lib/model',b'data',tarfile.REGTYPE,''),
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> src/saferev/model_runtime/isu_bundle/selftest.py:176:46
+    |
+174 |                    ('large',b'abc',tarfile.REGTYPE,'')]
+175 |         for index,item in enumerate(attacks):
+176 |             stage=self.base/f'attack-{index}';stage.mkdir()
+    |                                              ^
+177 |             with self.subTest(item=item),self.assertRaises(ValueError):
+178 |                 server.extract_stream(archive([item]),stage,max_bytes=2)
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> src/saferev/model_runtime/isu_bundle/selftest.py:179:36
+    |
+177 |             with self.subTest(item=item),self.assertRaises(ValueError):
+178 |                 server.extract_stream(archive([item]),stage,max_bytes=2)
+179 |         stage=self.base/'duplicate';stage.mkdir()
+    |                                    ^
+180 |         with self.assertRaises(FileExistsError):
+181 |             server.extract_stream(archive([('same',b'a',tarfile.REGTYPE,''),
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> src/saferev/model_runtime/isu_bundle/selftest.py:188:38
+    |
+186 |         directory=self.layout.path('runtime/ollama-0.35.0')
+187 |         (directory/'bin').mkdir(parents=True)
+188 |         binary=directory/'bin/ollama';binary.write_bytes(b'FAKE');binary.chmod(0o700)
+    |                                      ^
+189 |         receipt={'version':server.RUNTIME_VERSION,'archive_sha256':server.ASSET_SHA,
+190 |                  'files':server.tree_hashes(directory)}
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> src/saferev/model_runtime/isu_bundle/selftest.py:188:66
+    |
+186 |         directory=self.layout.path('runtime/ollama-0.35.0')
+187 |         (directory/'bin').mkdir(parents=True)
+188 |         binary=directory/'bin/ollama';binary.write_bytes(b'FAKE');binary.chmod(0o700)
+    |                                                                  ^
+189 |         receipt={'version':server.RUNTIME_VERSION,'archive_sha256':server.ASSET_SHA,
+190 |                  'files':server.tree_hashes(directory)}
+    |
+
+E701 Multiple statements on one line (colon)
+   --> src/saferev/model_runtime/isu_bundle/selftest.py:202:43
+    |
+200 |         self.assertEqual(result['downloads'],0)
+201 |         binary.write_bytes(b'CHANGED')
+202 |         with self.assertRaises(ValueError):server.runtime(self.layout)
+    |                                           ^
+203 |
+204 |     def test_partial_download_is_retained_without_retry(self) -> None:
+    |
+
+SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+   --> src/saferev/model_runtime/isu_bundle/selftest.py:207:9
+    |
+205 |           partial=self.layout.path('runtime/downloads/ollama-0.35.0.partial')
+206 |           partial.write_bytes(b'INTERRUPTED')
+207 | /         with mock.patch.object(server,'doctor',return_value={}), \
+208 | |              mock.patch.object(server,'download_archive',side_effect=AssertionError('no repeat')):
+209 | |             with self.assertRaisesRegex(ValueError,'partial retained'):
+    | |_______________________________________________________________________^
+210 |                   server.install(self.layout,self.layout.output('install'))
+211 |           self.assertEqual(partial.read_bytes(),b'INTERRUPTED')
+    |
+help: Combine `with` statements
+
+SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+   --> src/saferev/model_runtime/isu_bundle/selftest.py:216:9
+    |
+214 |           cached=self.layout.path('runtime/downloads/ollama-0.35.0.tar.zst')
+215 |           cached.write_bytes(b'BAD')
+216 | /         with mock.patch.object(server,'doctor',return_value={}), \
+217 | |              mock.patch.object(server,'download_archive',side_effect=AssertionError('no network')):
+218 | |             with self.assertRaisesRegex(ValueError,'Cached archive differs'):
+    | |_____________________________________________________________________________^
+219 |                   server.install(self.layout,self.layout.output('install'))
+220 |           self.assertEqual(cached.read_bytes(),b'BAD')
+    |
+help: Combine `with` statements
+
+E702 Multiple statements on one line (semicolon)
+   --> src/saferev/model_runtime/isu_bundle/selftest.py:227:31
+    |
+225 |             def getheader(self,key): return None
+226 |             def read(self,n): return b'oversized'
+227 |         connection=mock.Mock();connection.getresponse.return_value=Response()
+    |                               ^
+228 |         with mock.patch.object(server.http.client,'HTTPSConnection',return_value=connection), \
+229 |              mock.patch.object(server,'ASSET_BYTES',2):
+    |
+
+SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+   --> src/saferev/model_runtime/isu_bundle/selftest.py:228:9
+    |
+226 |               def read(self,n): return b'oversized'
+227 |           connection=mock.Mock();connection.getresponse.return_value=Response()
+228 | /         with mock.patch.object(server.http.client,'HTTPSConnection',return_value=connection), \
+229 | |              mock.patch.object(server,'ASSET_BYTES',2):
+230 | |             with self.assertRaisesRegex(ValueError,'byte bound'):
+    | |_________________________________________________________________^
+231 |                   server.download_archive(self.base/'partial',self.layout.output('install'))
+232 |           self.assertEqual((self.base/'partial').read_bytes(),b'')
+    |
+help: Combine `with` statements
+
+SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+   --> src/saferev/model_runtime/isu_bundle/selftest.py:234:9
+    |
+232 |           self.assertEqual((self.base/'partial').read_bytes(),b'')
+233 |           self.assertEqual(connection.request.call_count,1)
+234 | /         with mock.patch.object(server,'ASSET_URL','http://unapproved.test/asset'):
+235 | |             with self.assertRaisesRegex(ValueError,'approved HTTPS'):
+    | |_____________________________________________________________________^
+236 |                   server.download_archive(self.base/'otherpartial',self.layout.output('install'))
+    |
+help: Combine `with` statements
+
+E501 Line too long (121 > 100)
+   --> src/saferev/model_runtime/isu_bundle/selftest.py:264:101
+    |
+262 |         out=self.layout.output('limits')
+263 |         config={**server.DEFAULTS,'cpu_threads':1}
+264 |         program='import os,resource;print(len(os.sched_getaffinity(0)));print(resource.getrlimit(resource.RLIMIT_AS)[0])'
+    |                                                                                                     ^^^^^^^^^^^^^^^^^^^^^
+265 |         result=server.watch_process([sys.executable,'-B','-c',program],out,config,
+266 |                                     server.safe_environment(self.layout))
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> src/saferev/model_runtime/isu_bundle/selftest.py:280:36
+    |
+278 |     args=parser.parse_args()
+279 |     os.umask(0o077)
+280 |     layout=server.Layout(args.root);layout.verify()
+    |                                    ^
+281 |     global TEST_PARENT
+282 |     TEST_PARENT=layout.path('volume/tmp')
+    |
+
+E701 Multiple statements on one line (colon)
+   --> src/saferev/model_runtime/isu_bundle/selftest.py:293:34
+    |
+291 |     }))
+292 |     print(output)
+293 |     if not result.wasSuccessful():raise SystemExit(1)
+    |                                  ^
+
+E701 Multiple statements on one line (colon)
+   --> src/saferev/model_runtime/isu_bundle/selftest.py:296:24
+    |
+296 | if __name__=='__main__':main()
+    |                        ^
+
+Found 19 errors (2 fixed, 17 remaining).

@@ -1,0 +1,24 @@
+[
+  {
+    "url": "https://docs.oasis-open.org/emergency/cap/v1.2/CAP-v1.2.xsd",
+    "started_at": "2026-10-14T00:49:55.142279+00:00",
+    "kind": "PUBLIC_SCHEMA_DOCUMENTATION_NOT_FEED",
+    "http_status": 200,
+    "status": "FETCHED",
+    "path": "outputs/source_decoding_v1/schema_source_receipts/CAP-v1.2.xsd",
+    "bytes": 10098,
+    "sha256": "b7798ef25868b068c97b268bda02d067c7d4ba9373adc5638bf37105804ee723",
+    "finished_at": "2026-10-14T00:49:55.440419+00:00"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/usdot-jpo-ode/wzdx/v4.0/README.md",
+    "started_at": "2026-10-14T00:49:55.440445+00:00",
+    "kind": "PUBLIC_SCHEMA_DOCUMENTATION_NOT_FEED",
+    "http_status": 200,
+    "status": "FETCHED",
+    "path": "outputs/source_decoding_v1/schema_source_receipts/USDOT-v4.0-README.md",
+    "bytes": 18769,
+    "sha256": "35654fe5aceae9769fcdadd512023b083bd3e35f649bd03e7cd0d6bfcfc146a7",
+    "finished_at": "2026-10-14T00:49:55.624647+00:00"
+  }
+]

@@ -1,0 +1,3 @@
+src/saferev/operations/store.py:221: error: Incompatible types in assignment (expression has type "Row | None", variable has type "Row")  [assignment]
+src/saferev/operations/store.py:486: error: Value of type "Row | None" is not indexable  [index]
+Found 2 errors in 1 file (checked 3 source files)

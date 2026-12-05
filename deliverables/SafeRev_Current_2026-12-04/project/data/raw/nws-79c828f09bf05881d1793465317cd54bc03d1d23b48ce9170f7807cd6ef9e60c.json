@@ -1,0 +1,517 @@
+{
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "@vocab": "https://api.weather.gov/ontology#"
+        }
+    ],
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e6e34faacb5e71642cecc2411f93304586f99a8.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -104.46,
+                            29.51
+                        ],
+                        [
+                            -104.37,
+                            29.63
+                        ],
+                        [
+                            -104.3,
+                            29.61
+                        ],
+                        [
+                            -104.35,
+                            29.45
+                        ],
+                        [
+                            -104.43,
+                            29.49
+                        ],
+                        [
+                            -104.46,
+                            29.51
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e6e34faacb5e71642cecc2411f93304586f99a8.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.8e6e34faacb5e71642cecc2411f93304586f99a8.001.1",
+                "areaDesc": "Presidio, TX",
+                "geocode": {
+                    "SAME": [
+                        "048377"
+                    ],
+                    "UGC": [
+                        "TXC377"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/TXC377"
+                ],
+                "references": [],
+                "sent": "2026-10-27T10:02:00-05:00",
+                "effective": "2026-10-27T10:02:00-05:00",
+                "onset": "2026-10-27T10:02:00-05:00",
+                "expires": "2026-10-27T15:00:00-05:00",
+                "ends": "2026-10-27T15:00:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Observed",
+                "urgency": "Immediate",
+                "event": "Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Midland/Odessa TX",
+                "headline": "Flood Warning issued October 27 at 10:02AM CDT until October 27 at 3:00PM CDT by NWS Midland/Odessa TX",
+                "description": "...The Flood Warning continues for the following rivers in Texas...\n\nRio Grande at Rio Grande at Presidio Vehicle Bridge affecting\nPresidio County.\n\nFor the Rio Grande...including Rio Grande above Rio Conchos near\nPresidio,  Texas, Test Forecast Point A, Rio Grande at Presidio\nVehicle Bridge, Rio Grande below Rio Conchos near Presidio,  Texas,\nRio Grande near Castolon,  Texas, Rio Grande at Johnson Ranch near\nCastolon,  Texas, Rio Grande at Rio Grande Village,  BBNP,  Texas,\nRio Grande near Dryden,  Texas, Terlingua Creek near Terlingua,\nTexas...Minor flooding is forecast.\n\n* WHAT...Major flooding is occurring and minor flooding is forecast.\n\n* WHERE...Rio Grande at Rio Grande at Presidio Vehicle Bridge.\n\n* WHEN...Until this afternoon.\n\n* IMPACTS...At 12.0 feet, the river reaches bankfull, after which the\nflood plain between the levees begins to flood.  No damage is\nexpected. At 15.5 feet, the river reaches minor flood stage, and\nflooding between the levees occurs.  No damage to structures is\nexpected. At 20.0 feet, the river reaches moderate flood stage,\ninundating the plain between the levees.  Erosion of the levees is\nlikely.  Water may seep through the levees, flooding adjacent\nfarmland. At 22.9 feet, the river reaches major flood stage.  While\nwater remains between the levees at Presidio, areas downstream may\nexperience significant flooding.  FM 170 downstream of Presidio\nwill flood in low spots.  Farmland along the river will be\ninundated. At 25.0 feet, the river remains between the levees at\nPresidio, although continued flows at this level could cause damage\nto the levees.  FM 170 downstream will likely be flooded and\nimpassable in spots.  Farmland around the river will continue to\ninundate. At 25.8 feet, the river reaches record stage for the\nperiod of record (1978).  A higher stage was reached in 1932, but\nthe exact stage is unknown.  FM 170 will be flooded downstream of\nPresidio.  Farmland around the river will remain inundated. At 28.2\nfeet, the river reaches record stage for the period of record\n(1978).  A higher stage was reached in 1932, but the exact stage is\nunknown.  FM 170 remains flooded downstream of Presidio.  Farmland\nadjacent to the river remains inundated. At 30.0 feet, The top of\nthe levee is reached, and water will begin to overtop the levees.\nMajor flooding of Presidio and surrounding farmland is likely.\n\n* ADDITIONAL DETAILS...\n- At 3:30 PM CDT Monday the stage was 42.1 feet (12.8 meters).\n- Bankfull stage is 12.0 feet (3.7 meters).\n- Recent Activity...The maximum river stage in the 24 hours ending\nat 3:30 PM CDT Monday was 42.1 feet (12.8 meters).\n- Forecast...The river is expected to fall below flood stage early\nthis morning and continue falling to 4.1 feet (1.2 meters)\nSaturday evening.\n- Flood stage is 15.5 feet (4.7 meters).\n- Flood History...This crest compares to a previous crest of 28.2\nfeet (8.6 meters) on 09/16/2008.\n- http://www.weather.gov/safety/flood",
+                "instruction": "Motorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued this afternoon at 300 PM CDT.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FLSMAF"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS84 KMAF 271502"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WARNING REMAINS IN EFFECT UNTIL THIS AFTERNOON"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KMAF.FL.W.0013.000000T0000Z-261027T2000Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-10-27T15:00:00-05:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.986c15e6cae87b0579653e64ed1272e760db9594.001.1,2026-10-26T21:31:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FLS"
+                    ],
+                    "NationalWeatherService": [
+                        "FLW"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c76137d2f3c14d380299ccafcf265c1c9352b7ea.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c76137d2f3c14d380299ccafcf265c1c9352b7ea.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.c76137d2f3c14d380299ccafcf265c1c9352b7ea.001.1",
+                "areaDesc": "Kenedy Island; Willacy Island; Cameron Island",
+                "geocode": {
+                    "SAME": [
+                        "048261",
+                        "048489",
+                        "048061"
+                    ],
+                    "UGC": [
+                        "TXZ451",
+                        "TXZ454",
+                        "TXZ455"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/TXZ451",
+                    "https://api.weather.gov/zones/forecast/TXZ454",
+                    "https://api.weather.gov/zones/forecast/TXZ455"
+                ],
+                "references": [],
+                "sent": "2026-10-27T02:15:00-05:00",
+                "effective": "2026-10-27T02:15:00-05:00",
+                "onset": "2026-10-27T07:00:00-05:00",
+                "expires": "2026-10-27T19:00:00-05:00",
+                "ends": "2026-10-27T19:00:00-05:00",
+                "status": "Actual",
+                "messageType": "Alert",
+                "category": "Met",
+                "severity": "Moderate",
+                "certainty": "Likely",
+                "urgency": "Expected",
+                "event": "Rip Current Statement",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Brownsville TX",
+                "headline": "Rip Current Statement issued October 27 at 2:15AM CDT until October 27 at 7:00PM CDT by NWS Brownsville TX",
+                "description": "* WHAT...For the Coastal Flood Advisory, minor coastal flooding.\nFor the High Rip Current Risk, dangerous rip currents expected.\n\n* WHERE...Kenedy Island, Willacy Island and Cameron Island\nCounties.\n\n* WHEN...For the Coastal Flood Advisory, until 4 AM CDT\nWednesday. For the High Rip Current Risk, from 7 AM CDT this\nmorning through this evening.\n\n* IMPACTS...Nuisance flooding is expected, with water reaching\nor pushing into the dunes on South Padre Island. Vehicles,\nexcept those with four wheel drive and high wheel bases, will\nbe unable to be driven on the beach. This includes locations\nnorth of Public Beach Access #3. Minor to moderate beach\nerosion is expected. Rip currents can sweep even the best\nswimmers away from shore into deeper water.",
+                "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nSwim near a lifeguard. If caught in a rip current, relax and\nfloat. Don't swim against the current. If able, swim in a\ndirection following the shoreline. If unable to escape, face the\nshore and call or wave for help.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "CFWBRO"
+                    ],
+                    "WMOidentifier": [
+                        "WHUS44 KBRO 270715"
+                    ],
+                    "NWSheadline": [
+                        "COASTAL FLOOD ADVISORY REMAINS IN EFFECT UNTIL 4 AM CDT WEDNESDAY... ...HIGH RIP CURRENT RISK IN EFFECT FROM 7 AM CDT THIS MORNING THROUGH THIS EVENING"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "VTEC": [
+                        "/O.NEW.KBRO.RP.S.0023.261027T1200Z-261028T0000Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-10-27T19:00:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "NWS"
+                    ],
+                    "NationalWeatherService": [
+                        "RPS"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c76137d2f3c14d380299ccafcf265c1c9352b7ea.001.2",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c76137d2f3c14d380299ccafcf265c1c9352b7ea.001.2",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.c76137d2f3c14d380299ccafcf265c1c9352b7ea.001.2",
+                "areaDesc": "Kenedy Island; Willacy Island; Cameron Island",
+                "geocode": {
+                    "SAME": [
+                        "048261",
+                        "048489",
+                        "048061"
+                    ],
+                    "UGC": [
+                        "TXZ451",
+                        "TXZ454",
+                        "TXZ455"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/TXZ451",
+                    "https://api.weather.gov/zones/forecast/TXZ454",
+                    "https://api.weather.gov/zones/forecast/TXZ455"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.17fcbf4a3c3beb0f4da688c76cfc2fb58b138b3e.001.2",
+                        "identifier": "urn:oid:2.49.0.1.840.0.17fcbf4a3c3beb0f4da688c76cfc2fb58b138b3e.001.2",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-10-26T21:10:00-05:00"
+                    }
+                ],
+                "sent": "2026-10-27T02:15:00-05:00",
+                "effective": "2026-10-27T02:15:00-05:00",
+                "onset": "2026-10-27T02:15:00-05:00",
+                "expires": "2026-10-27T19:00:00-05:00",
+                "ends": "2026-10-28T04:00:00-05:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Minor",
+                "certainty": "Likely",
+                "urgency": "Expected",
+                "event": "Coastal Flood Advisory",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Brownsville TX",
+                "headline": "Coastal Flood Advisory issued October 27 at 2:15AM CDT until October 28 at 4:00AM CDT by NWS Brownsville TX",
+                "description": "* WHAT...For the Coastal Flood Advisory, minor coastal flooding.\nFor the High Rip Current Risk, dangerous rip currents expected.\n\n* WHERE...Kenedy Island, Willacy Island and Cameron Island\nCounties.\n\n* WHEN...For the Coastal Flood Advisory, until 4 AM CDT\nWednesday. For the High Rip Current Risk, from 7 AM CDT this\nmorning through this evening.\n\n* IMPACTS...Nuisance flooding is expected, with water reaching\nor pushing into the dunes on South Padre Island. Vehicles,\nexcept those with four wheel drive and high wheel bases, will\nbe unable to be driven on the beach. This includes locations\nnorth of Public Beach Access #3. Minor to moderate beach\nerosion is expected. Rip currents can sweep even the best\nswimmers away from shore into deeper water.",
+                "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.\n\nSwim near a lifeguard. If caught in a rip current, relax and\nfloat. Don't swim against the current. If able, swim in a\ndirection following the shoreline. If unable to escape, face the\nshore and call or wave for help.",
+                "response": "Monitor",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "CFWBRO"
+                    ],
+                    "WMOidentifier": [
+                        "WHUS44 KBRO 270715"
+                    ],
+                    "NWSheadline": [
+                        "COASTAL FLOOD ADVISORY REMAINS IN EFFECT UNTIL 4 AM CDT WEDNESDAY... ...HIGH RIP CURRENT RISK IN EFFECT FROM 7 AM CDT THIS MORNING THROUGH THIS EVENING"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KBRO.CF.Y.0004.000000T0000Z-261028T0900Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-10-28T04:00:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "NWS"
+                    ],
+                    "NationalWeatherService": [
+                        "CFY"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.55d9f23b71725a43387bca2387a9ab5a753551f0.001.1",
+            "type": "Feature",
+            "geometry": null,
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.55d9f23b71725a43387bca2387a9ab5a753551f0.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.55d9f23b71725a43387bca2387a9ab5a753551f0.001.1",
+                "areaDesc": "Aransas Islands; Kleberg Islands; Nueces Islands; Calhoun Islands",
+                "geocode": {
+                    "SAME": [
+                        "048007",
+                        "048273",
+                        "048355",
+                        "048057"
+                    ],
+                    "UGC": [
+                        "TXZ345",
+                        "TXZ442",
+                        "TXZ443",
+                        "TXZ447"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/forecast/TXZ345",
+                    "https://api.weather.gov/zones/forecast/TXZ442",
+                    "https://api.weather.gov/zones/forecast/TXZ443",
+                    "https://api.weather.gov/zones/forecast/TXZ447"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ba9b3bb02fc5c63dd7a6af155436cf1a6b10dc31.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.ba9b3bb02fc5c63dd7a6af155436cf1a6b10dc31.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-10-26T13:12:00-05:00"
+                    }
+                ],
+                "sent": "2026-10-27T02:10:00-05:00",
+                "effective": "2026-10-27T02:10:00-05:00",
+                "onset": "2026-10-27T02:10:00-05:00",
+                "expires": "2026-10-27T16:00:00-05:00",
+                "ends": "2026-10-28T04:00:00-05:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Minor",
+                "certainty": "Likely",
+                "urgency": "Expected",
+                "event": "Coastal Flood Advisory",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Corpus Christi TX",
+                "headline": "Coastal Flood Advisory issued October 27 at 2:10AM CDT until October 28 at 4:00AM CDT by NWS Corpus Christi TX",
+                "description": "* WHAT...Minor coastal flooding expected.\n\n* WHERE...Aransas Islands, Kleberg Islands, Nueces Islands and\nCalhoun Islands Counties.\n\n* WHEN...During High Tide through 3 AM Tonight, then again 3 PM\nTuesday through 4 AM CDT Wednesday.\n\n* IMPACTS...Flooding of lots, parks, and roads with only\nisolated road closures expected.",
+                "instruction": "If travel is required, allow extra time as some roads may be\nclosed. Do not drive around barricades or through water of\nunknown depth. Take the necessary actions to protect flood-prone\nproperty.",
+                "response": "Monitor",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "CFWCRP"
+                    ],
+                    "WMOidentifier": [
+                        "WHUS44 KCRP 270710"
+                    ],
+                    "NWSheadline": [
+                        "COASTAL FLOOD ADVISORY REMAINS IN EFFECT UNTIL 4 AM CDT WEDNESDAY"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "VTEC": [
+                        "/O.CON.KCRP.CF.Y.0023.000000T0000Z-261028T0900Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-10-28T04:00:00-05:00"
+                    ],
+                    "expiredReferences": [
+                        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.18530d4803940b35126f86d1471ab7ec6a26b568.001.1,2026-10-26T08:14:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.b7784fd38a6f0ea2bd4681cda84670a641623be5.001.1,2026-10-26T00:13:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "NWS"
+                    ],
+                    "NationalWeatherService": [
+                        "CFY"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.83ff35d5c2ef2f7e6cda3c1d1889b187612f1906.001.1",
+            "type": "Feature",
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -104.35,
+                            29.45
+                        ],
+                        [
+                            -104.3,
+                            29.61
+                        ],
+                        [
+                            -104.25,
+                            29.59
+                        ],
+                        [
+                            -103.94,
+                            29.37
+                        ],
+                        [
+                            -103.58,
+                            29.23
+                        ],
+                        [
+                            -103.66,
+                            29.09
+                        ],
+                        [
+                            -104.01,
+                            29.23
+                        ],
+                        [
+                            -104.35,
+                            29.45
+                        ]
+                    ]
+                ]
+            },
+            "properties": {
+                "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.83ff35d5c2ef2f7e6cda3c1d1889b187612f1906.001.1",
+                "@type": "wx:Alert",
+                "id": "urn:oid:2.49.0.1.840.0.83ff35d5c2ef2f7e6cda3c1d1889b187612f1906.001.1",
+                "areaDesc": "Presidio, TX",
+                "geocode": {
+                    "SAME": [
+                        "048377"
+                    ],
+                    "UGC": [
+                        "TXC377"
+                    ]
+                },
+                "affectedZones": [
+                    "https://api.weather.gov/zones/county/TXC377"
+                ],
+                "references": [
+                    {
+                        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3cf1308af8a80ada6939e070ba168fef87a9bb9a.001.1",
+                        "identifier": "urn:oid:2.49.0.1.840.0.3cf1308af8a80ada6939e070ba168fef87a9bb9a.001.1",
+                        "sender": "w-nws.webmaster@noaa.gov",
+                        "sent": "2026-10-26T13:59:00-05:00"
+                    }
+                ],
+                "sent": "2026-10-26T21:20:00-05:00",
+                "effective": "2026-10-26T21:20:00-05:00",
+                "onset": "2026-10-26T21:20:00-05:00",
+                "expires": "2026-10-27T09:30:00-05:00",
+                "ends": "2026-10-27T17:00:00-05:00",
+                "status": "Actual",
+                "messageType": "Update",
+                "category": "Met",
+                "severity": "Severe",
+                "certainty": "Observed",
+                "urgency": "Immediate",
+                "event": "Flood Warning",
+                "sender": "w-nws.webmaster@noaa.gov",
+                "senderName": "NWS Midland/Odessa TX",
+                "headline": "Flood Warning issued October 26 at 9:20PM CDT until October 27 at 5:00PM CDT by NWS Midland/Odessa TX",
+                "description": "...The Flood Warning is extended for the following rivers in Texas...\n\nRio Grande below Rio Grande below Rio Conchos near Presidio, Texas\naffecting Presidio County.\n\nFor the Rio Grande...including Rio Grande above Rio Conchos near\nPresidio,  Texas, Test Forecast Point A, Rio Grande at Presidio\nVehicle Bridge, Rio Grande below Rio Conchos near Presidio,  Texas,\nRio Grande near Castolon,  Texas, Rio Grande at Johnson Ranch near\nCastolon,  Texas, Rio Grande at Rio Grande Village,  BBNP,  Texas,\nRio Grande near Dryden,  Texas, Terlingua Creek near Terlingua,\nTexas...Minor flooding is forecast.\n\n* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Rio Grande below Rio Grande below Rio Conchos near\nPresidio, Texas.\n\n* WHEN...Until Tuesday afternoon.\n\n* IMPACTS...At 11.0 feet, minor flooding continues along the river.\nIrrigation pumps may need to be removed.  No threats to residences\nor other structures are known to occur. At 9.0 feet, the river\nreaches minor flood stage, and low lying areas begin to flood.\n\n* ADDITIONAL DETAILS...\n- At 9:15 PM CDT Monday the stage was 9.6 feet (2.9 meters).\n- Bankfull stage is 8.0 feet (2.4 meters).\n- Recent Activity...The maximum river stage in the 24 hours ending\nat 9:15 PM CDT Monday was 9.7 feet (3.0 meters).\n- Forecast...The river is expected to rise to a crest of 9.7 feet\n(3.0 meters) late this evening. It will then fall below flood\nstage late tonight.\n- Flood stage is 9.0 feet (2.7 meters).\n- Flood History...This crest compares to a previous crest of 9.7\nfeet (3.0 meters) on 07/23/2017.\n- http://www.weather.gov/safety/flood",
+                "instruction": "Caution is urged when walking near riverbanks.\n\nStay tuned to further developments by listening to your local radio,\ntelevision, or NOAA Weather Radio for further information.\n\nPlease report observed flooding to local emergency services or law\nenforcement and request they pass this information to the National\nWeather Service when you can do so safely.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued Tuesday morning at 930 AM CDT.",
+                "response": "Avoid",
+                "note": null,
+                "parameters": {
+                    "AWIPSidentifier": [
+                        "FLSMAF"
+                    ],
+                    "WMOidentifier": [
+                        "WGUS84 KMAF 270220"
+                    ],
+                    "NWSheadline": [
+                        "FLOOD WARNING NOW IN EFFECT UNTIL TUESDAY AFTERNOON"
+                    ],
+                    "BLOCKCHANNEL": [
+                        "EAS",
+                        "NWEM",
+                        "CMAS"
+                    ],
+                    "EAS-ORG": [
+                        "WXR"
+                    ],
+                    "VTEC": [
+                        "/O.EXT.KMAF.FL.W.0012.000000T0000Z-261027T2200Z/"
+                    ],
+                    "eventEndingTime": [
+                        "2026-10-27T17:00:00-05:00"
+                    ]
+                },
+                "scope": "Public",
+                "code": "IPAWSv1.0",
+                "language": "en-US",
+                "web": "http://www.weather.gov",
+                "eventCode": {
+                    "SAME": [
+                        "FLS"
+                    ],
+                    "NationalWeatherService": [
+                        "FLW"
+                    ]
+                }
+            }
+        }
+    ],
+    "title": "Current watches, warnings, and advisories for Texas",
+    "updated": "2026-10-27T15:55:07+00:00"
+}

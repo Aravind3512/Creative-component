@@ -1,0 +1,32 @@
+[
+  {
+    "data_base64": "eyJ0eXBlIjogIkZlYXR1cmVDb2xsZWN0aW9uIiwgInJvYWRfZXZlbnRfZmVlZF9pbmZvIjogeyJwdWJsaXNoZXIiOiAiZml4dHVyZSBwdWJsaXNoZXIiLCAidmVyc2lvbiI6ICI0LjAiLCAidXBkYXRlX2RhdGUiOiAiMjAyNi0xMC0xM1QwMzowMDowMFoiLCAiZGF0YV9zb3VyY2VzIjogW3siZGF0YV9zb3VyY2VfaWQiOiAic291cmNlIiwgIm9yZ2FuaXphdGlvbl9uYW1lIjogImZpeHR1cmUgb3JnYW5pemF0aW9uIn1dfSwgImZlYXR1cmVzIjogW3siaWQiOiAiZXZlbnQiLCAidHlwZSI6ICJGZWF0dXJlIiwgImdlb21ldHJ5IjogeyJ0eXBlIjogIk11bHRpUG9pbnQiLCAiY29vcmRpbmF0ZXMiOiBbWzAsIDBdLCBbMSwgMV1dfSwgInByb3BlcnRpZXMiOiB7ImNvcmVfZGV0YWlscyI6IHsiZXZlbnRfdHlwZSI6ICJ3b3JrLXpvbmUiLCAiZGF0YV9zb3VyY2VfaWQiOiAic291cmNlIiwgInJvYWRfbmFtZXMiOiBbInJvYWQiXSwgImRpcmVjdGlvbiI6ICJlYXN0Ym91bmQiLCAiZGVzY3JpcHRpb24iOiAiZml4dHVyZSIsICJ1cGRhdGVfZGF0ZSI6ICIyMDI2LTEwLTEzVDAwOjAwOjAwWiIsICJyZWxhdGlvbnNoaXAiOiB7InBhcmVudHMiOiBbInJlbGF0ZWQtbm90LXByZWRlY2Vzc29yIl19fSwgInN0YXJ0X2RhdGUiOiAiMjAyNi0xMC0xNFQwMDowMDowMFoiLCAiZW5kX2RhdGUiOiAiMjAyNi0xMC0xNVQwMDowMDowMFoiLCAic3RhcnRfZGF0ZV9hY2N1cmFjeSI6ICJlc3RpbWF0ZWQiLCAiZW5kX2RhdGVfYWNjdXJhY3kiOiAiZXN0aW1hdGVkIiwgImJlZ2lubmluZ19hY2N1cmFjeSI6ICJlc3RpbWF0ZWQiLCAiZW5kaW5nX2FjY3VyYWN5IjogImVzdGltYXRlZCIsICJsb2NhdGlvbl9tZXRob2QiOiAidW5rbm93biIsICJ2ZWhpY2xlX2ltcGFjdCI6ICJzb21lLWxhbmVzLWNsb3NlZCIsICJsYW5lcyI6IFt7Im9yZGVyIjogMSwgInR5cGUiOiAiZ2VuZXJhbCIsICJzdGF0dXMiOiAiY2xvc2VkIn1dfX1dfQ==",
+    "context": {
+      "publisher": "fixture publisher",
+      "stream_id": "AUTHORED-WZDX",
+      "endpoint": "https://example.org/feed",
+      "raw_path": "fixture.json",
+      "raw_sha256": "e4c5f07fad67dfb214e1c8f429a34b844790b02e3950df5e10c9afe9b42c8492",
+      "capture_id": "fixture capture",
+      "retrieved_at": "2026-10-13T04:00:00Z",
+      "receipt_bound": true,
+      "truncated": false,
+      "response_status": 200
+    }
+  },
+  {
+    "data_base64": "eyJ0eXBlIjogIkZlYXR1cmVDb2xsZWN0aW9uIiwgInJvYWRfZXZlbnRfZmVlZF9pbmZvIjogeyJwdWJsaXNoZXIiOiAiZml4dHVyZSBwdWJsaXNoZXIiLCAidmVyc2lvbiI6ICI0LjAiLCAidXBkYXRlX2RhdGUiOiAiMjAyNi0xMC0xM1QwMzowMDowMFoiLCAiZGF0YV9zb3VyY2VzIjogW3siZGF0YV9zb3VyY2VfaWQiOiAic291cmNlIiwgIm9yZ2FuaXphdGlvbl9uYW1lIjogImZpeHR1cmUgb3JnYW5pemF0aW9uIn1dfSwgImZlYXR1cmVzIjogW3siaWQiOiAiZXZlbnQiLCAidHlwZSI6ICJGZWF0dXJlIiwgImdlb21ldHJ5IjogeyJ0eXBlIjogIk11bHRpUG9pbnQiLCAiY29vcmRpbmF0ZXMiOiBbWzAsIDBdLCBbMSwgMV1dfSwgInByb3BlcnRpZXMiOiB7ImNvcmVfZGV0YWlscyI6IHsiZXZlbnRfdHlwZSI6ICJ3b3JrLXpvbmUiLCAiZGF0YV9zb3VyY2VfaWQiOiAic291cmNlIiwgInJvYWRfbmFtZXMiOiBbInJvYWQiXSwgImRpcmVjdGlvbiI6ICJlYXN0Ym91bmQiLCAiZGVzY3JpcHRpb24iOiAiZml4dHVyZSIsICJ1cGRhdGVfZGF0ZSI6ICIyMDI2LTEwLTEzVDAxOjAwOjAwWiIsICJyZWxhdGlvbnNoaXAiOiB7InBhcmVudHMiOiBbInJlbGF0ZWQtbm90LXByZWRlY2Vzc29yIl19fSwgInN0YXJ0X2RhdGUiOiAiMjAyNi0xMC0xNFQwMDowMDowMFoiLCAiZW5kX2RhdGUiOiAiMjAyNi0xMC0xNVQwMDowMDowMFoiLCAic3RhcnRfZGF0ZV9hY2N1cmFjeSI6ICJlc3RpbWF0ZWQiLCAiZW5kX2RhdGVfYWNjdXJhY3kiOiAiZXN0aW1hdGVkIiwgImJlZ2lubmluZ19hY2N1cmFjeSI6ICJlc3RpbWF0ZWQiLCAiZW5kaW5nX2FjY3VyYWN5IjogImVzdGltYXRlZCIsICJsb2NhdGlvbl9tZXRob2QiOiAidW5rbm93biIsICJ2ZWhpY2xlX2ltcGFjdCI6ICJzb21lLWxhbmVzLWNsb3NlZCIsICJsYW5lcyI6IFt7Im9yZGVyIjogMSwgInR5cGUiOiAiZ2VuZXJhbCIsICJzdGF0dXMiOiAiY2xvc2VkIn1dfX1dfQ==",
+    "context": {
+      "publisher": "fixture publisher",
+      "stream_id": "AUTHORED-WZDX",
+      "endpoint": "https://example.org/feed",
+      "raw_path": "fixture.json",
+      "raw_sha256": "6a003ae13768053ab6504c53b4942897b2f30bd007326f4b3830474502d7e8fd",
+      "capture_id": "fixture capture",
+      "retrieved_at": "2026-10-13T04:00:00Z",
+      "receipt_bound": true,
+      "truncated": false,
+      "response_status": 200
+    }
+  }
+]

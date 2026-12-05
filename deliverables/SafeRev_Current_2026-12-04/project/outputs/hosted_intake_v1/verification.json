@@ -1,0 +1,24 @@
+{
+  "status": "PASS_OFFLINE_PREPARATION",
+  "focused": {
+    "passed": 83,
+    "seconds": 5.25
+  },
+  "full": {
+    "passed": 1375,
+    "skipped": 1,
+    "subtests": 21,
+    "seconds": 47.67
+  },
+  "mypy_source_files": 128,
+  "changed_ruff": "PASS",
+  "whole_ruff_baseline_findings": 298,
+  "sql_rpc_checks": 33,
+  "actual_supabase": "NOT_RUN",
+  "multi_session_races": "NOT_RUN",
+  "execution_ledger": "NOT_IMPLEMENTED",
+  "model_authority": false,
+  "source_requests": 0,
+  "model_calls": 0,
+  "registry_writes": 0
+}

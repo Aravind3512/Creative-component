@@ -1,0 +1,27 @@
+{
+  "body_capture_completeness": {
+    "UNKNOWN": 64
+  },
+  "current_index_records": 19768,
+  "current_index_sha256": "f521990ad49a672fd52f8a20c0d6450c7c798161a6ebe7759fd0df3a04b85bff",
+  "explicit_context_key_matches": 0,
+  "fresh_source_body_decoding": false,
+  "index_verdict": "Previous full verification inherited only after exact prefix/index checks",
+  "json_metadata_files": 71,
+  "limit": "Only the named 73 acquisition metadata files, not all repository content; key absence is not universal proof absence; headers are not channel evidence",
+  "new_context_resolutions": 0,
+  "new_live_model_calls": 0,
+  "new_quota_credit": 0,
+  "omitted_advertised_body_urls": 397,
+  "pinned_candidate_files": 73,
+  "protected_tracked_files_unchanged": 1311,
+  "registry_after_sha256": "968650322ec2144a5460776fb9b2ab3b5016f8dc24a8c05ebc213939bd42924d",
+  "registry_before_sha256": "2bd4e0b8b61f715ff1e8d289e590e4c41c14618f51aaee2ccfe1a4534d892096",
+  "registry_prefix_bytes": 147709392,
+  "request_cap": 64,
+  "root_capture_databases_read_only": 2,
+  "selected_body_urls": 64,
+  "selection_rule": "ADVERTISED_CURRENT_AND_REFERENCE_URLS_UTF8_SORT_DEDUP_PREFIX",
+  "status": "RETAINED_ACQUISITION_METADATA_INVENTORIED_NO_CONTEXT_PROOF_ESTABLISHED",
+  "structural_access_events": 2
+}

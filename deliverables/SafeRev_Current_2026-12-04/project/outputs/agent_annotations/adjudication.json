@@ -1,0 +1,904 @@
+{
+  "adjudicator": "gpt-6-astra-medium",
+  "protocol_version": "agent-silver-adjudication-v1",
+  "review_type": "agent-only read-only adjudication",
+  "input_sha256": {
+    "outputs/agent_annotations/annotator_a.json": "c98b020f6f8563d62f94a7d59ba644f8f3d60cfc6ea639db9cf7ebc3c7d2d5ce",
+    "outputs/agent_annotations/annotator_b.json": "af1e1813c59ec0db618adbd41af554385627afc1e85f1c7f4edd765a0283021e",
+    "outputs/CAP_cancellation_audit.json": "1064e2191c1ff610bf5128aa6ebcbe2527defa491f53636cf8b0ee0b72ba4d5f"
+  },
+  "scope": "All 15 raw-CAP candidate pairs. Semantic labels are annotation recommendations; no runtime replay or application-state mutations were performed.",
+  "disagreement_assessment": {
+    "conclusion": "The seven disagreements reflect an underspecified decision target and PRESERVE meaning more than contrary readings of CAP. Both annotators explicitly separate alert cancellation from physical resolution. A emphasizes historical retention; B emphasizes insufficient current-condition evidence. The schema allows those concepts to be conflated.",
+    "structural_result": "All 15 candidate parent tuples match an exact child reference. Seven child records are header-only Cancel; eight are Update.",
+    "semantic_result": "Keep eight shared Update labels. The seven Cancel label disputes remain UNRESOLVED/DEFER under the requested uncertainty rule; this does not defer recognition of the source-declared cancellation.",
+    "limitations": "No concrete prior Claim state or versioned PRESERVE-to-NOOP adapter was supplied. Structural matching does not verify signatures or external truth. No formal agent-silver-v1 definition file was found in the inspected repository; both annotation rationales invoke a missing-direct-parent rule."
+  },
+  "shared_evidence": [
+    {
+      "file": "src/saferev/annotations.py",
+      "symbol": "AnnotationDecision; AnnotationDraft; create_annotation",
+      "finding": "PRESERVE is an accepted annotation literal without an operational definition or replay adapter; drafts validate provenance, not semantic correctness."
+    },
+    {
+      "file": "src/saferev/ollama_client.py",
+      "symbol": "SYSTEM_PROMPT",
+      "finding": "NOOP means understood and no mutation required; DEFER means mutation may be needed but evidence is insufficient."
+    },
+    {
+      "file": "src/saferev/state.py",
+      "symbol": "apply_revision; _apply_operation",
+      "finding": "NOOP and DEFER both return copied state; RETRACT changes active to false and REPLACE changes a claim value. Equal state effects do not make the decision labels equivalent."
+    },
+    {
+      "file": "tests/test_annotations.py",
+      "symbol": "test_cancellation_draft_accepts_exact_declared_reference",
+      "finding": "CANCELS/APPLY scoped to Referenced alert is accepted as a draft; this is not evidence that every incident claim should be retracted or replaced."
+    },
+    {
+      "url": "https://docs.oasis-open.org/emergency/cap/v1.2/CAP-v1.2.html",
+      "section": "3.2.1 msgType and references; 3.2.2 info",
+      "finding": "CAP defines cancellation of referenced messages and permits optional info. The specification does not establish road reopening, person recovery, or test completion from an absent body."
+    }
+  ],
+  "schema_recommendation": {
+    "id": "separate-lifecycle-claim-history-v1",
+    "fields": {
+      "structural_relation": "Record RESOLVED_REFERENCE and CANCEL/UPDATE from the full parent tuple and child msgType; do not imply authentication.",
+      "lifecycle_action": "Record CANCEL_REFERENCED_ALERT or UPDATE_REFERENCED_ALERT separately from incident facts.",
+      "decision_target": "Require domain, entity, predicate, temporal scope, and target claim identifiers before interpreting APPLY/PRESERVE/DEFER.",
+      "claim_state_decision": "APPLY requires explicit supported semantic deltas. Define PRESERVE as positively established no claim mutation required; use DEFER when the necessary current claim decision is unknown.",
+      "history_policy": "Keep immutable source history independently of both decision and lifecycle action. Historical retention must not mean continuing to advertise a cancelled alert as active.",
+      "context_completeness": "Store missing direct child references separately from older ancestors; do not claim full-chain completeness from a pair.",
+      "evidence": "Allow exact quotes from CAP header fields, body fields and WEA parameter values, plus explicit field-absence observations."
+    },
+    "mapping": "Do not silently map annotation PRESERVE to replay NOOP. Specify and version that mapping after decision_target is defined; DEFER must remain uncertainty, not a synonym for preservation.",
+    "resolution_rule": "Header-only CANCEL resolves alert lifecycle. Its effects on specific incident claims remain DEFER unless the selected predicate has sufficient evidence. Retaining historical source claims is an independent policy."
+  },
+  "items": [
+    {
+      "candidate_index": 0,
+      "parent_message_id": "GADOT-a5deab50-cfeb-4245-a657-abab834de531",
+      "child_message_id": "GADOT-154ef8d5-5888-4a57-8183-000655e9abef",
+      "agreed_structural_relation": {
+        "link_verdict": "RESOLVED_REFERENCE",
+        "lifecycle_relation": "CANCEL",
+        "declared_reference": "helpalerts@ilogcorp.com,GADOT-a5deab50-cfeb-4245-a657-abab834de531,2026-09-20T18:54:07-04:00"
+      },
+      "semantic_decision": "DEFER",
+      "status": "UNRESOLVED",
+      "semantic_change": null,
+      "rationale": "The full reference resolves the declared alert cancellation. The parent describes a scheduled I-285 closure; neither its scheduled end nor this header establishes actual reopening. A and B agree on the absence of a supported physical-outcome delta. PRESERVE can mean retain the historical claim, while DEFER can mean current claim status is unknown; the current annotation contract does not disambiguate these targets. Preserve the source history and recognize the cancellation, but do not force a semantic consensus: UNRESOLVED/DEFER.",
+      "evidence_references": [
+        {
+          "file": "data/raw/ipaws-e3c1fa66d0271140b03305e34ceb52641f2b9b3a771c66446baa13961ad6eca6.xml",
+          "field": "alert/(sender,identifier,sent)",
+          "value": "helpalerts@ilogcorp.com,GADOT-a5deab50-cfeb-4245-a657-abab834de531,2026-09-20T18:54:07-04:00"
+        },
+        {
+          "file": "data/raw/ipaws-51b19e8b54f6e85659bd6d9f5cc28a777a99533e07104870985faea6665cc913.xml",
+          "field": "alert/references",
+          "quote": "helpalerts@ilogcorp.com,GADOT-a5deab50-cfeb-4245-a657-abab834de531,2026-09-20T18:54:07-04:00"
+        },
+        {
+          "file": "data/raw/ipaws-51b19e8b54f6e85659bd6d9f5cc28a777a99533e07104870985faea6665cc913.xml",
+          "field": "alert/msgType",
+          "quote": "Cancel"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_a.json",
+          "json_pointer": "/items/0"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_b.json",
+          "json_pointer": "/items/0"
+        },
+        {
+          "file": "data/raw/ipaws-51b19e8b54f6e85659bd6d9f5cc28a777a99533e07104870985faea6665cc913.xml",
+          "field": "alert/info",
+          "observation": "Element absent; count=0"
+        }
+      ],
+      "missing_direct_references": [],
+      "schema_recommendation": {
+        "shared_recommendation_id": "separate-lifecycle-claim-history-v1",
+        "application": "Separate source-declared lifecycle cancellation from current incident claims and immutable history; require a decision target before settling PRESERVE versus DEFER."
+      }
+    },
+    {
+      "candidate_index": 1,
+      "parent_message_id": "urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.002.1",
+      "child_message_id": "urn:oid:2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.002.1",
+      "agreed_structural_relation": {
+        "link_verdict": "RESOLVED_REFERENCE",
+        "lifecycle_relation": "UPDATE",
+        "declared_reference": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.002.1,2026-09-21T20:54:00-05:00"
+      },
+      "semantic_decision": "APPLY",
+      "status": "AGREED",
+      "semantic_change": "Warning end extended from September 25 at 13:00 CDT to September 26 at 09:00 CDT; observed stage rises from 22.3 to 23.2 feet and the 23.8-foot crest is forecast for Tuesday night rather than Wednesday morning.",
+      "rationale": "Both annotators agree, and the raw paired fields support this bounded change: Warning end extended from September 25 at 13:00 CDT to September 26 at 09:00 CDT; observed stage rises from 22.3 to 23.2 feet and the 23.8-foot crest is forecast for Tuesday night rather than Wednesday morning. This is a source-reported pairwise delta, not a claim that earlier observations were false or that the entire historical chain is complete.",
+      "evidence_references": [
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.002.1-fb39521ce5ee.xml",
+          "field": "alert/(sender,identifier,sent)",
+          "value": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.002.1,2026-09-21T20:54:00-05:00"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.002.1-ed85fd3434d1.xml",
+          "field": "alert/references",
+          "quote": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.002.1,2026-09-21T20:54:00-05:00"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.002.1-ed85fd3434d1.xml",
+          "field": "alert/msgType",
+          "quote": "Update"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_a.json",
+          "json_pointer": "/items/1"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_b.json",
+          "json_pointer": "/items/1"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.002.1-fb39521ce5ee.xml",
+          "field": "alert/info/headline",
+          "quote": "Flood Warning issued September 21 at 8:54PM CDT until September 25 at 1:00PM CDT by NWS Quad Cities IA IL"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.002.1-fb39521ce5ee.xml",
+          "field": "alert/info/description",
+          "quote": "* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Iowa River at Wapello.\n\n* WHEN...Until Friday afternoon.\n\n* IMPACTS...At 25.0 feet, Widespread flooding of agricultural land.\nNumerous secondary roads are under water.\n\n* ADDITIONAL DETAILS...\n- At 8:00 PM CDT Monday the stage was 22.3 feet.\n- Forecast...The river is expected to rise to a crest of 23.8 feet\nWednesday morning. It will then fall below flood stage early\nFriday morning.\n- Flood stage is 21.0 feet.\n"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.002.1-ed85fd3434d1.xml",
+          "field": "alert/info/headline",
+          "quote": "Flood Warning issued September 22 at 10:38AM CDT until September 26 at 9:00AM CDT by NWS Quad Cities IA IL"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.002.1-ed85fd3434d1.xml",
+          "field": "alert/info/description",
+          "quote": "* WHAT...Minor flooding is occurring.\n\n* WHERE...Iowa River at Wapello.\n\n* WHEN...Until Saturday morning.\n\n* IMPACTS...At 25.0 feet, Widespread flooding of agricultural land.\nNumerous secondary roads are under water.\n\n* ADDITIONAL DETAILS...\n- At 9:00 AM CDT Tuesday the stage was 23.2 feet.\n- Forecast...The river is expected to rise to a crest of 23.8 feet\ntonight. It will then fall below flood stage early Saturday\nmorning.\n- Flood stage is 21.0 feet.\n"
+        }
+      ],
+      "missing_direct_references": [],
+      "schema_recommendation": {
+        "shared_recommendation_id": "separate-lifecycle-claim-history-v1",
+        "application": "Attach deltas to their exact source field and scope, and make missing-direct-parent policy explicit."
+      }
+    },
+    {
+      "candidate_index": 2,
+      "parent_message_id": "urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.005.1",
+      "child_message_id": "urn:oid:2.49.0.1.840.0.1e26f400c7e39a056bdba8a8692077a3131f0938.001.1",
+      "agreed_structural_relation": {
+        "link_verdict": "RESOLVED_REFERENCE",
+        "lifecycle_relation": "UPDATE",
+        "declared_reference": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.005.1,2026-09-21T20:54:00-05:00"
+      },
+      "semantic_decision": "DEFER",
+      "status": "AGREED",
+      "semantic_change": null,
+      "rationale": "Both annotators defer because the child has another directly referenced parent absent from the saved XML. That absence is independently confirmed. The visible pair contains supported changes, but retain DEFER under their stated conservative missing-direct-parent rule; CAP itself does not require this policy. This is agreement on deferral, not resolution of the missing context.",
+      "evidence_references": [
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.005.1-ba22722d5d62.xml",
+          "field": "alert/(sender,identifier,sent)",
+          "value": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.005.1,2026-09-21T20:54:00-05:00"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.1e26f400c7e39a056bdba8a8692077a3131f0938.001.1-33ec862c7ccd.xml",
+          "field": "alert/references",
+          "quote": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.62b0e63d88e6832b5ac68059af81f9b2d8260e54.001.1,2026-09-21T09:46:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.005.1,2026-09-21T20:54:00-05:00"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.1e26f400c7e39a056bdba8a8692077a3131f0938.001.1-33ec862c7ccd.xml",
+          "field": "alert/msgType",
+          "quote": "Update"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_a.json",
+          "json_pointer": "/items/2"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_b.json",
+          "json_pointer": "/items/2"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.005.1-ba22722d5d62.xml",
+          "field": "alert/info/description",
+          "quote": "Moderate flooding is occurring.\n\n* WHERE...English River at Kalona.\n\n* WHEN...Until Tuesday afternoon.\n\n* IMPACTS...At 17.0 feet, Water begins going over several county\nroads, including 13th St, Kiwi Ave, Orange Ave and Poplar Ave.\n\n* ADDITIONAL DETAILS...\n- At 8:00 PM CDT Monday the stage was 16.8 feet.\n- Forecast...The river is expected to fall below flood stage\ntomorrow morning and continue falling to 6.6 feet Monday,\nSeptember 28.\n- Flood stage is 14.0 feet.\n"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.1e26f400c7e39a056bdba8a8692077a3131f0938.001.1-33ec862c7ccd.xml",
+          "field": "alert/info/description",
+          "quote": "...Forecast flooding changed from Minor to Moderate severity and\nincreased in duration for the following rivers in Iowa...\n\nEnglish River at Kalona affecting Johnson and Washington Counties.\n\n* WHAT...Moderate flooding is occurring.\n\n* WHERE...English River at Kalona.\n\n* WHEN...Until Wednesday afternoon.\n\n* IMPACTS...At 17.0 feet, Water begins going over several county\nroads, including 13th St, Kiwi Ave, Orange Ave and Poplar Ave.\n\n* ADDITIONAL DETAILS...\n- At 8:00 AM CDT Tuesday the stage was 16.5 feet.\n- Forecast...The river is expected to rise to a crest of 16.6 feet\nthis afternoon. It will then fall below flood stage late tomorrow\nmorning.\n- Flood stage is 14.0 feet.\n"
+        }
+      ],
+      "missing_direct_references": [
+        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.62b0e63d88e6832b5ac68059af81f9b2d8260e54.001.1,2026-09-21T09:46:00-05:00"
+      ],
+      "schema_recommendation": {
+        "shared_recommendation_id": "separate-lifecycle-claim-history-v1",
+        "application": "Attach deltas to their exact source field and scope, and make missing-direct-parent policy explicit."
+      }
+    },
+    {
+      "candidate_index": 3,
+      "parent_message_id": "TXDOT-6cf9908a-3e26-4306-b46d-6ee31c9800bf",
+      "child_message_id": "TXDOT-59cd2ba5-31c8-4734-a353-0a16b4d3cf41",
+      "agreed_structural_relation": {
+        "link_verdict": "RESOLVED_REFERENCE",
+        "lifecycle_relation": "CANCEL",
+        "declared_reference": "helpalerts@ilogcorp.com,TXDOT-6cf9908a-3e26-4306-b46d-6ee31c9800bf,2026-09-20T21:29:35-05:00"
+      },
+      "semantic_decision": "DEFER",
+      "status": "UNRESOLVED",
+      "semantic_change": null,
+      "rationale": "The full reference resolves the declared alert cancellation. The parent describes a crash and alternate-route advice; the child does not establish clearance or restored traffic. A and B agree on the absence of a supported physical-outcome delta. PRESERVE can mean retain the historical claim, while DEFER can mean current claim status is unknown; the current annotation contract does not disambiguate these targets. Preserve the source history and recognize the cancellation, but do not force a semantic consensus: UNRESOLVED/DEFER.",
+      "evidence_references": [
+        {
+          "file": "data/raw/ipaws-53c273226c0d267cc8409916823886c390db7ecd3cedeeabf178a4a57faa17d2.xml",
+          "field": "alert/(sender,identifier,sent)",
+          "value": "helpalerts@ilogcorp.com,TXDOT-6cf9908a-3e26-4306-b46d-6ee31c9800bf,2026-09-20T21:29:35-05:00"
+        },
+        {
+          "file": "data/raw/ipaws-42d9b2664361e509c51bb4e2a474e51589465584ce06badcad721fa857811371.xml",
+          "field": "alert/references",
+          "quote": "helpalerts@ilogcorp.com,TXDOT-6cf9908a-3e26-4306-b46d-6ee31c9800bf,2026-09-20T21:29:35-05:00"
+        },
+        {
+          "file": "data/raw/ipaws-42d9b2664361e509c51bb4e2a474e51589465584ce06badcad721fa857811371.xml",
+          "field": "alert/msgType",
+          "quote": "Cancel"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_a.json",
+          "json_pointer": "/items/3"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_b.json",
+          "json_pointer": "/items/3"
+        },
+        {
+          "file": "data/raw/ipaws-42d9b2664361e509c51bb4e2a474e51589465584ce06badcad721fa857811371.xml",
+          "field": "alert/info",
+          "observation": "Element absent; count=0"
+        }
+      ],
+      "missing_direct_references": [],
+      "schema_recommendation": {
+        "shared_recommendation_id": "separate-lifecycle-claim-history-v1",
+        "application": "Separate source-declared lifecycle cancellation from current incident claims and immutable history; require a decision target before settling PRESERVE versus DEFER."
+      }
+    },
+    {
+      "candidate_index": 4,
+      "parent_message_id": "GADOT-9375d954-0287-4d03-80b7-c4b4a71b95f4",
+      "child_message_id": "GADOT-5f2be23a-785c-4471-91d7-1169bc6f4ffa",
+      "agreed_structural_relation": {
+        "link_verdict": "RESOLVED_REFERENCE",
+        "lifecycle_relation": "CANCEL",
+        "declared_reference": "helpalerts@ilogcorp.com,GADOT-9375d954-0287-4d03-80b7-c4b4a71b95f4,2026-09-19T19:48:37-04:00"
+      },
+      "semantic_decision": "DEFER",
+      "status": "UNRESOLVED",
+      "semantic_change": null,
+      "rationale": "The full reference resolves the declared alert cancellation. The parent describes a scheduled I-285 closure; neither its scheduled end nor this header establishes actual reopening. A and B agree on the absence of a supported physical-outcome delta. PRESERVE can mean retain the historical claim, while DEFER can mean current claim status is unknown; the current annotation contract does not disambiguate these targets. Preserve the source history and recognize the cancellation, but do not force a semantic consensus: UNRESOLVED/DEFER.",
+      "evidence_references": [
+        {
+          "file": "data/raw/ipaws-4e86d272638d9583bbb2589b503ee865df4ae8bd3e86047825941ab63c39d10f.xml",
+          "field": "alert/(sender,identifier,sent)",
+          "value": "helpalerts@ilogcorp.com,GADOT-9375d954-0287-4d03-80b7-c4b4a71b95f4,2026-09-19T19:48:37-04:00"
+        },
+        {
+          "file": "data/raw/ipaws-bbebe474b24e32dbff4e63f4301606121b7c6d8489002a24d9209570ca695c6f.xml",
+          "field": "alert/references",
+          "quote": "helpalerts@ilogcorp.com,GADOT-9375d954-0287-4d03-80b7-c4b4a71b95f4,2026-09-19T19:48:37-04:00"
+        },
+        {
+          "file": "data/raw/ipaws-bbebe474b24e32dbff4e63f4301606121b7c6d8489002a24d9209570ca695c6f.xml",
+          "field": "alert/msgType",
+          "quote": "Cancel"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_a.json",
+          "json_pointer": "/items/4"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_b.json",
+          "json_pointer": "/items/4"
+        },
+        {
+          "file": "data/raw/ipaws-bbebe474b24e32dbff4e63f4301606121b7c6d8489002a24d9209570ca695c6f.xml",
+          "field": "alert/info",
+          "observation": "Element absent; count=0"
+        }
+      ],
+      "missing_direct_references": [],
+      "schema_recommendation": {
+        "shared_recommendation_id": "separate-lifecycle-claim-history-v1",
+        "application": "Separate source-declared lifecycle cancellation from current incident claims and immutable history; require a decision target before settling PRESERVE versus DEFER."
+      }
+    },
+    {
+      "candidate_index": 5,
+      "parent_message_id": "urn:oid:2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.001.1",
+      "child_message_id": "urn:oid:2.49.0.1.840.0.7a882f60e11a848dd6f7766e2de6b1c4614252a6.001.1",
+      "agreed_structural_relation": {
+        "link_verdict": "RESOLVED_REFERENCE",
+        "lifecycle_relation": "UPDATE",
+        "declared_reference": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.001.1,2026-09-21T20:35:00-05:00"
+      },
+      "semantic_decision": "APPLY",
+      "status": "AGREED",
+      "semantic_change": "Warning end extended from September 22 at 16:00 CDT to September 23 at 04:05 CDT; observed stage declines from 17.0 to 16.9 feet and below-flood-stage forecast moves from Tuesday morning to Tuesday evening.",
+      "rationale": "Both annotators agree, and the raw paired fields support this bounded change: Warning end extended from September 22 at 16:00 CDT to September 23 at 04:05 CDT; observed stage declines from 17.0 to 16.9 feet and below-flood-stage forecast moves from Tuesday morning to Tuesday evening. This is a source-reported pairwise delta, not a claim that earlier observations were false or that the entire historical chain is complete.",
+      "evidence_references": [
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.001.1-5a4e367d1267.xml",
+          "field": "alert/(sender,identifier,sent)",
+          "value": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.001.1,2026-09-21T20:35:00-05:00"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.7a882f60e11a848dd6f7766e2de6b1c4614252a6.001.1-20e485c59a92.xml",
+          "field": "alert/references",
+          "quote": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.001.1,2026-09-21T20:35:00-05:00"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.7a882f60e11a848dd6f7766e2de6b1c4614252a6.001.1-20e485c59a92.xml",
+          "field": "alert/msgType",
+          "quote": "Update"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_a.json",
+          "json_pointer": "/items/5"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_b.json",
+          "json_pointer": "/items/5"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.001.1-5a4e367d1267.xml",
+          "field": "alert/info/headline",
+          "quote": "Flood Warning issued September 21 at 8:35PM CDT until September 22 at 4:00PM CDT by NWS Quad Cities IA IL"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.001.1-5a4e367d1267.xml",
+          "field": "alert/info/description",
+          "quote": "* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...North Skunk River near Sigourney.\n\n* WHEN...Until Tuesday afternoon.\n\n* IMPACTS...At 16.0 feet, Water affects agricultural land, some\ncounty roads, and farm houses.\n\n* ADDITIONAL DETAILS...\n- At 7:30 PM CDT Monday the stage was 17.0 feet.\n- Forecast...The river is expected to fall below flood stage\ntomorrow morning and continue falling to 7.0 feet Monday,\nSeptember 28.\n- Flood stage is 16.0 feet.\n"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.7a882f60e11a848dd6f7766e2de6b1c4614252a6.001.1-20e485c59a92.xml",
+          "field": "alert/info/headline",
+          "quote": "Flood Warning issued September 22 at 10:29AM CDT until September 23 at 4:05AM CDT by NWS Quad Cities IA IL"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.7a882f60e11a848dd6f7766e2de6b1c4614252a6.001.1-20e485c59a92.xml",
+          "field": "alert/info/description",
+          "quote": "* WHAT...Minor flooding is occurring.\n\n* WHERE...North Skunk River near Sigourney.\n\n* WHEN...Until late tonight.\n\n* IMPACTS...At 16.0 feet, Water affects agricultural land, some\ncounty roads, and farm houses.\n\n* ADDITIONAL DETAILS...\n- At 9:30 AM CDT Tuesday the stage was 16.9 feet.\n- Forecast...The river is expected to fall below flood stage this\nevening and continue falling to 7.0 feet Tuesday, September 29.\n- Flood stage is 16.0 feet.\n"
+        }
+      ],
+      "missing_direct_references": [],
+      "schema_recommendation": {
+        "shared_recommendation_id": "separate-lifecycle-claim-history-v1",
+        "application": "Attach deltas to their exact source field and scope, and make missing-direct-parent policy explicit."
+      }
+    },
+    {
+      "candidate_index": 6,
+      "parent_message_id": "GADOT-15f6e030-ad29-42cb-a3ef-6caf578eeb5c",
+      "child_message_id": "GADOT-28473bab-6a2e-4e9e-af5a-158daf799dd6",
+      "agreed_structural_relation": {
+        "link_verdict": "RESOLVED_REFERENCE",
+        "lifecycle_relation": "CANCEL",
+        "declared_reference": "helpalerts@ilogcorp.com,GADOT-15f6e030-ad29-42cb-a3ef-6caf578eeb5c,2026-09-20T18:53:22-04:00"
+      },
+      "semantic_decision": "DEFER",
+      "status": "UNRESOLVED",
+      "semantic_change": null,
+      "rationale": "The full reference resolves the declared alert cancellation. The parent describes a scheduled I-285 closure; neither its scheduled end nor this header establishes actual reopening. A and B agree on the absence of a supported physical-outcome delta. PRESERVE can mean retain the historical claim, while DEFER can mean current claim status is unknown; the current annotation contract does not disambiguate these targets. Preserve the source history and recognize the cancellation, but do not force a semantic consensus: UNRESOLVED/DEFER.",
+      "evidence_references": [
+        {
+          "file": "data/raw/ipaws-c46e345c920d5ce67dd10f17584fe70d3d814a18dd59d43d1527bca06e7bd720.xml",
+          "field": "alert/(sender,identifier,sent)",
+          "value": "helpalerts@ilogcorp.com,GADOT-15f6e030-ad29-42cb-a3ef-6caf578eeb5c,2026-09-20T18:53:22-04:00"
+        },
+        {
+          "file": "data/raw/ipaws-7d5482b670fcc7cbcedfc5dff5a9d918baa3e9b2ce9f31fb03c4f8d1fff9ed5c.xml",
+          "field": "alert/references",
+          "quote": "helpalerts@ilogcorp.com,GADOT-15f6e030-ad29-42cb-a3ef-6caf578eeb5c,2026-09-20T18:53:22-04:00"
+        },
+        {
+          "file": "data/raw/ipaws-7d5482b670fcc7cbcedfc5dff5a9d918baa3e9b2ce9f31fb03c4f8d1fff9ed5c.xml",
+          "field": "alert/msgType",
+          "quote": "Cancel"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_a.json",
+          "json_pointer": "/items/6"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_b.json",
+          "json_pointer": "/items/6"
+        },
+        {
+          "file": "data/raw/ipaws-7d5482b670fcc7cbcedfc5dff5a9d918baa3e9b2ce9f31fb03c4f8d1fff9ed5c.xml",
+          "field": "alert/info",
+          "observation": "Element absent; count=0"
+        }
+      ],
+      "missing_direct_references": [],
+      "schema_recommendation": {
+        "shared_recommendation_id": "separate-lifecycle-claim-history-v1",
+        "application": "Separate source-declared lifecycle cancellation from current incident claims and immutable history; require a decision target before settling PRESERVE versus DEFER."
+      }
+    },
+    {
+      "candidate_index": 7,
+      "parent_message_id": "GADOT-50b9af8c-09c6-4db8-ae78-4459caab93fa",
+      "child_message_id": "GADOT-8e8ff60b-bb3d-4502-ae13-9b65176cd15f",
+      "agreed_structural_relation": {
+        "link_verdict": "RESOLVED_REFERENCE",
+        "lifecycle_relation": "CANCEL",
+        "declared_reference": "helpalerts@ilogcorp.com,GADOT-50b9af8c-09c6-4db8-ae78-4459caab93fa,2026-09-20T18:56:10-04:00"
+      },
+      "semantic_decision": "DEFER",
+      "status": "UNRESOLVED",
+      "semantic_change": null,
+      "rationale": "The full reference resolves the declared alert cancellation. The parent describes a scheduled I-285 closure; neither its scheduled end nor this header establishes actual reopening. A and B agree on the absence of a supported physical-outcome delta. PRESERVE can mean retain the historical claim, while DEFER can mean current claim status is unknown; the current annotation contract does not disambiguate these targets. Preserve the source history and recognize the cancellation, but do not force a semantic consensus: UNRESOLVED/DEFER.",
+      "evidence_references": [
+        {
+          "file": "data/raw/ipaws-963d369e6e5f1ad6348600055d5499b56e73a9b30df754bc2e0b5ceb2a5a5f01.xml",
+          "field": "alert/(sender,identifier,sent)",
+          "value": "helpalerts@ilogcorp.com,GADOT-50b9af8c-09c6-4db8-ae78-4459caab93fa,2026-09-20T18:56:10-04:00"
+        },
+        {
+          "file": "data/raw/ipaws-86b4dd970c5f32e87a0c6a9956f2de62ddd5b0e624b2e590b9ed2c250923ac1a.xml",
+          "field": "alert/references",
+          "quote": "helpalerts@ilogcorp.com,GADOT-50b9af8c-09c6-4db8-ae78-4459caab93fa,2026-09-20T18:56:10-04:00"
+        },
+        {
+          "file": "data/raw/ipaws-86b4dd970c5f32e87a0c6a9956f2de62ddd5b0e624b2e590b9ed2c250923ac1a.xml",
+          "field": "alert/msgType",
+          "quote": "Cancel"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_a.json",
+          "json_pointer": "/items/7"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_b.json",
+          "json_pointer": "/items/7"
+        },
+        {
+          "file": "data/raw/ipaws-86b4dd970c5f32e87a0c6a9956f2de62ddd5b0e624b2e590b9ed2c250923ac1a.xml",
+          "field": "alert/info",
+          "observation": "Element absent; count=0"
+        }
+      ],
+      "missing_direct_references": [],
+      "schema_recommendation": {
+        "shared_recommendation_id": "separate-lifecycle-claim-history-v1",
+        "application": "Separate source-declared lifecycle cancellation from current incident claims and immutable history; require a decision target before settling PRESERVE versus DEFER."
+      }
+    },
+    {
+      "candidate_index": 8,
+      "parent_message_id": "17899825750001398092064",
+      "child_message_id": "17899932840003936651010",
+      "agreed_structural_relation": {
+        "link_verdict": "RESOLVED_REFERENCE",
+        "lifecycle_relation": "CANCEL",
+        "declared_reference": "OHHamiltonCounty,17899825750001398092064,2026-09-21T05:22:55-04:00"
+      },
+      "semantic_decision": "DEFER",
+      "status": "UNRESOLVED",
+      "semantic_change": null,
+      "rationale": "The full reference resolves the declared alert cancellation. The parent WEA parameters describe a missing adult despite empty description text; the child does not establish recovery or safety. A and B agree on the absence of a supported physical-outcome delta. PRESERVE can mean retain the historical claim, while DEFER can mean current claim status is unknown; the current annotation contract does not disambiguate these targets. Preserve the source history and recognize the cancellation, but do not force a semantic consensus: UNRESOLVED/DEFER.",
+      "evidence_references": [
+        {
+          "file": "data/raw/ipaws-fffb3eb05a10367ab9e52d549da7d7611463e9b3dc1ce5670c126d9a1c12f83f.xml",
+          "field": "alert/(sender,identifier,sent)",
+          "value": "OHHamiltonCounty,17899825750001398092064,2026-09-21T05:22:55-04:00"
+        },
+        {
+          "file": "data/raw/ipaws-5e72428b3a832838b2094c3a20fd67ddd77c816934434abb23b46c679c1eb6b0.xml",
+          "field": "alert/references",
+          "quote": "OHHamiltonCounty,17899825750001398092064,2026-09-21T05:22:55-04:00"
+        },
+        {
+          "file": "data/raw/ipaws-5e72428b3a832838b2094c3a20fd67ddd77c816934434abb23b46c679c1eb6b0.xml",
+          "field": "alert/msgType",
+          "quote": "Cancel"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_a.json",
+          "json_pointer": "/items/8"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_b.json",
+          "json_pointer": "/items/8"
+        },
+        {
+          "file": "data/raw/ipaws-5e72428b3a832838b2094c3a20fd67ddd77c816934434abb23b46c679c1eb6b0.xml",
+          "field": "alert/info",
+          "observation": "Element absent; count=0"
+        }
+      ],
+      "missing_direct_references": [],
+      "schema_recommendation": {
+        "shared_recommendation_id": "separate-lifecycle-claim-history-v1",
+        "application": "Separate source-declared lifecycle cancellation from current incident claims and immutable history; require a decision target before settling PRESERVE versus DEFER."
+      }
+    },
+    {
+      "candidate_index": 9,
+      "parent_message_id": "urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.001.1",
+      "child_message_id": "urn:oid:2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.001.1",
+      "agreed_structural_relation": {
+        "link_verdict": "RESOLVED_REFERENCE",
+        "lifecycle_relation": "UPDATE",
+        "declared_reference": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.001.1,2026-09-21T20:54:00-05:00"
+      },
+      "semantic_decision": "APPLY",
+      "status": "AGREED",
+      "semantic_change": "Warning end extended from September 25 at 11:00 CDT to September 26 at 03:00 CDT; observed stage rises from 11.3 to 11.4 feet, forecast crest decreases from 13.2 to 13.0 feet, and below-flood-stage timing moves to Friday evening.",
+      "rationale": "Both annotators agree, and the raw paired fields support this bounded change: Warning end extended from September 25 at 11:00 CDT to September 26 at 03:00 CDT; observed stage rises from 11.3 to 11.4 feet, forecast crest decreases from 13.2 to 13.0 feet, and below-flood-stage timing moves to Friday evening. This is a source-reported pairwise delta, not a claim that earlier observations were false or that the entire historical chain is complete.",
+      "evidence_references": [
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.001.1-0dc31a81d470.xml",
+          "field": "alert/(sender,identifier,sent)",
+          "value": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.001.1,2026-09-21T20:54:00-05:00"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.001.1-df087cdeb48e.xml",
+          "field": "alert/references",
+          "quote": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.001.1,2026-09-21T20:54:00-05:00"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.001.1-df087cdeb48e.xml",
+          "field": "alert/msgType",
+          "quote": "Update"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_a.json",
+          "json_pointer": "/items/9"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_b.json",
+          "json_pointer": "/items/9"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.001.1-0dc31a81d470.xml",
+          "field": "alert/info/headline",
+          "quote": "Flood Warning issued September 21 at 8:54PM CDT until September 25 at 11:00AM CDT by NWS Quad Cities IA IL"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.001.1-0dc31a81d470.xml",
+          "field": "alert/info/description",
+          "quote": "* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Iowa River at Oakville.\n\n* WHEN...Until Friday morning.\n\n* IMPACTS...At 12.0 feet, Flooding of agricultural land is ongoing.\nSeveral county roads are under water and closed.\n\n* ADDITIONAL DETAILS...\n- At 8:00 PM CDT Monday the stage was 11.3 feet.\n- Forecast...The river is expected to rise to a crest of 13.2 feet\nWednesday morning. It will then fall below flood stage early\nFriday morning.\n- Flood stage is 11.0 feet.\n"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.001.1-df087cdeb48e.xml",
+          "field": "alert/info/headline",
+          "quote": "Flood Warning issued September 22 at 10:38AM CDT until September 26 at 3:00AM CDT by NWS Quad Cities IA IL"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.001.1-df087cdeb48e.xml",
+          "field": "alert/info/description",
+          "quote": "* WHAT...Minor flooding is occurring.\n\n* WHERE...Iowa River at Oakville.\n\n* WHEN...Until late Friday night.\n\n* IMPACTS...At 12.0 feet, Flooding of agricultural land is ongoing.\nSeveral county roads are under water and closed.\n\n* ADDITIONAL DETAILS...\n- At 9:00 AM CDT Tuesday the stage was 11.4 feet.\n- Forecast...The river is expected to rise to a crest of 13.0 feet\ntomorrow morning. It will then fall below flood stage Friday\nevening.\n- Flood stage is 11.0 feet.\n"
+        }
+      ],
+      "missing_direct_references": [],
+      "schema_recommendation": {
+        "shared_recommendation_id": "separate-lifecycle-claim-history-v1",
+        "application": "Attach deltas to their exact source field and scope, and make missing-direct-parent policy explicit."
+      }
+    },
+    {
+      "candidate_index": 10,
+      "parent_message_id": "urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.003.1",
+      "child_message_id": "urn:oid:2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.003.1",
+      "agreed_structural_relation": {
+        "link_verdict": "RESOLVED_REFERENCE",
+        "lifecycle_relation": "UPDATE",
+        "declared_reference": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.003.1,2026-09-21T20:54:00-05:00"
+      },
+      "semantic_decision": "APPLY",
+      "status": "AGREED",
+      "semantic_change": "Warning end extended from September 24 at 09:00 CDT to 18:00 CDT; observed stage declines from 14.6 to 14.5 feet and a projected 14.7-foot crest is replaced by a statement that the river is currently cresting.",
+      "rationale": "Both annotators agree, and the raw paired fields support this bounded change: Warning end extended from September 24 at 09:00 CDT to 18:00 CDT; observed stage declines from 14.6 to 14.5 feet and a projected 14.7-foot crest is replaced by a statement that the river is currently cresting. This is a source-reported pairwise delta, not a claim that earlier observations were false or that the entire historical chain is complete.",
+      "evidence_references": [
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.003.1-62f74ca7e8aa.xml",
+          "field": "alert/(sender,identifier,sent)",
+          "value": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.003.1,2026-09-21T20:54:00-05:00"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.003.1-5c1fe9843a81.xml",
+          "field": "alert/references",
+          "quote": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.003.1,2026-09-21T20:54:00-05:00"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.003.1-5c1fe9843a81.xml",
+          "field": "alert/msgType",
+          "quote": "Update"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_a.json",
+          "json_pointer": "/items/10"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_b.json",
+          "json_pointer": "/items/10"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.003.1-62f74ca7e8aa.xml",
+          "field": "alert/info/headline",
+          "quote": "Flood Warning issued September 21 at 8:54PM CDT until September 24 at 9:00AM CDT by NWS Quad Cities IA IL"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.003.1-62f74ca7e8aa.xml",
+          "field": "alert/info/description",
+          "quote": "* WHAT...Minor flooding is occurring and minor flooding is forecast.\n\n* WHERE...Cedar River near Conesville.\n\n* WHEN...Until Thursday morning.\n\n* IMPACTS...At 14.5 feet, Water affects residences along Iowa Highway\n22. Water affects Hoot Owl Jct and Elder Avenue south of Iowa\nHighway 22.\n\n* ADDITIONAL DETAILS...\n- At 8:00 PM CDT Monday the stage was 14.6 feet.\n- Forecast...The river is expected to rise to a crest of 14.7 feet\njust after midnight tonight. It will then fall below flood stage\nearly Thursday morning.\n- Flood stage is 13.0 feet.\n"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.003.1-5c1fe9843a81.xml",
+          "field": "alert/info/headline",
+          "quote": "Flood Warning issued September 22 at 10:38AM CDT until September 24 at 6:00PM CDT by NWS Quad Cities IA IL"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.003.1-5c1fe9843a81.xml",
+          "field": "alert/info/description",
+          "quote": "* WHAT...Minor flooding is occurring.\n\n* WHERE...Cedar River near Conesville.\n\n* WHEN...Until Thursday evening.\n\n* IMPACTS...At 14.5 feet, Water affects residences along Iowa Highway\n22. Water affects Hoot Owl Jct and Elder Avenue south of Iowa\nHighway 22.\n\n* ADDITIONAL DETAILS...\n- At 9:00 AM CDT Tuesday the stage was 14.5 feet.\n- Forecast...The river is currently cresting and will begin to\ngradually fall this afternoon. It is expected to fall below flood\nstage on Thursday.\n- Flood stage is 13.0 feet.\n"
+        }
+      ],
+      "missing_direct_references": [],
+      "schema_recommendation": {
+        "shared_recommendation_id": "separate-lifecycle-claim-history-v1",
+        "application": "Attach deltas to their exact source field and scope, and make missing-direct-parent policy explicit."
+      }
+    },
+    {
+      "candidate_index": 11,
+      "parent_message_id": "2737682484565259",
+      "child_message_id": "2737682484565265",
+      "agreed_structural_relation": {
+        "link_verdict": "RESOLVED_REFERENCE",
+        "lifecycle_relation": "UPDATE",
+        "declared_reference": "200068_NYS_DHSES_NYS_DHSES,2737682484565259,2026-09-23T15:54:00-04:00"
+      },
+      "semantic_decision": "APPLY",
+      "status": "AGREED",
+      "semantic_change": "The subject name suffix is corrected from III to IV in both WEA text variants; the search and protective instructions remain.",
+      "rationale": "Both annotators agree, and the raw paired fields support this bounded change: The subject name suffix is corrected from III to IV in both WEA text variants; the search and protective instructions remain. This is a source-reported pairwise delta, not a claim that earlier observations were false or that the entire historical chain is complete.",
+      "evidence_references": [
+        {
+          "file": "data/raw/ipaws-73b63253ed45ef00f4a1843cf1d1553c9a05643985df77836db8efa5101fcab5.xml",
+          "field": "alert/(sender,identifier,sent)",
+          "value": "200068_NYS_DHSES_NYS_DHSES,2737682484565259,2026-09-23T15:54:00-04:00"
+        },
+        {
+          "file": "data/raw/ipaws-22974f031328146b0f6323e39d0a786fbd5417af94ece0d8beea9cb504d4163c.xml",
+          "field": "alert/references",
+          "quote": "200068_NYS_DHSES_NYS_DHSES,2737682484565259,2026-09-23T15:54:00-04:00"
+        },
+        {
+          "file": "data/raw/ipaws-22974f031328146b0f6323e39d0a786fbd5417af94ece0d8beea9cb504d4163c.xml",
+          "field": "alert/msgType",
+          "quote": "Update"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_a.json",
+          "json_pointer": "/items/11"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_b.json",
+          "json_pointer": "/items/11"
+        },
+        {
+          "file": "data/raw/ipaws-73b63253ed45ef00f4a1843cf1d1553c9a05643985df77836db8efa5101fcab5.xml",
+          "field": "alert/info/parameter[CMAMtext]/value",
+          "quote": "Cooper III"
+        },
+        {
+          "file": "data/raw/ipaws-73b63253ed45ef00f4a1843cf1d1553c9a05643985df77836db8efa5101fcab5.xml",
+          "field": "alert/info/parameter[CMAMlongtext]/value",
+          "quote": "Cooper III"
+        },
+        {
+          "file": "data/raw/ipaws-22974f031328146b0f6323e39d0a786fbd5417af94ece0d8beea9cb504d4163c.xml",
+          "field": "alert/info/parameter[CMAMtext]/value",
+          "quote": "Cooper IV"
+        },
+        {
+          "file": "data/raw/ipaws-22974f031328146b0f6323e39d0a786fbd5417af94ece0d8beea9cb504d4163c.xml",
+          "field": "alert/info/parameter[CMAMlongtext]/value",
+          "quote": "Cooper IV"
+        },
+        {
+          "file": "data/raw/ipaws-22974f031328146b0f6323e39d0a786fbd5417af94ece0d8beea9cb504d4163c.xml",
+          "field": "alert/info/headline",
+          "quote": "Search for armed male in Poestenkill 09/23/2026"
+        }
+      ],
+      "missing_direct_references": [],
+      "schema_recommendation": {
+        "shared_recommendation_id": "separate-lifecycle-claim-history-v1",
+        "application": "Attach deltas to their exact source field and scope, and make missing-direct-parent policy explicit."
+      }
+    },
+    {
+      "candidate_index": 12,
+      "parent_message_id": "urn:oid:2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.002.1",
+      "child_message_id": "urn:oid:2.49.0.1.840.0.ea8fdec7f6d6c27827f4ccc86bd622edc090feca.001.1",
+      "agreed_structural_relation": {
+        "link_verdict": "RESOLVED_REFERENCE",
+        "lifecycle_relation": "UPDATE",
+        "declared_reference": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.002.1,2026-09-21T20:35:00-05:00"
+      },
+      "semantic_decision": "DEFER",
+      "status": "AGREED",
+      "semantic_change": null,
+      "rationale": "Both annotators defer because the child has another directly referenced parent absent from the saved XML. That absence is independently confirmed. The visible pair contains supported changes, but retain DEFER under their stated conservative missing-direct-parent rule; CAP itself does not require this policy. This is agreement on deferral, not resolution of the missing context.",
+      "evidence_references": [
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.002.1-0a3a4d0e9433.xml",
+          "field": "alert/(sender,identifier,sent)",
+          "value": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.002.1,2026-09-21T20:35:00-05:00"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.ea8fdec7f6d6c27827f4ccc86bd622edc090feca.001.1-9114959b5106.xml",
+          "field": "alert/references",
+          "quote": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.71acef68e750c8547dad09860588c21c7c3f0f6f.001.1,2026-09-21T11:15:00-05:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.002.1,2026-09-21T20:35:00-05:00"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.ea8fdec7f6d6c27827f4ccc86bd622edc090feca.001.1-9114959b5106.xml",
+          "field": "alert/msgType",
+          "quote": "Update"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_a.json",
+          "json_pointer": "/items/12"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_b.json",
+          "json_pointer": "/items/12"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.002.1-0a3a4d0e9433.xml",
+          "field": "alert/info/description",
+          "quote": "Major flooding is occurring and major flooding is forecast.\n\n* WHERE...Wapsipinicon River near De Witt 4S.\n\n* WHEN...Until further notice.\n\n* IMPACTS...At 13.0 feet, Water affects many residences along the\nriver.\n\n* ADDITIONAL DETAILS...\n- At 7:30 PM CDT Monday the stage was 12.6 feet.\n- Forecast...The river is expected to rise to a crest of 13.0 feet\nWednesday evening.\n- Flood stage is 11.0 feet.\n"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.ea8fdec7f6d6c27827f4ccc86bd622edc090feca.001.1-9114959b5106.xml",
+          "field": "alert/info/description",
+          "quote": "...The Flood Warning continues for the following rivers in Iowa...\n\nWapsipinicon River near De Witt 4S affecting Scott and Clinton\nCounties.\n\n* WHAT...Major flooding is occurring and major flooding is forecast.\n\n* WHERE...Wapsipinicon River near De Witt 4S.\n\n* WHEN...Until further notice.\n\n* IMPACTS...At 13.0 feet, Water affects many residences along the\nriver.\n\n* ADDITIONAL DETAILS...\n- At 9:30 AM CDT Tuesday the stage was 13.1 feet.\n- Forecast...The river is expected to rise to a crest of 13.2 feet\nthis evening.\n- Flood stage is 11.0 feet.\n"
+        }
+      ],
+      "missing_direct_references": [
+        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.71acef68e750c8547dad09860588c21c7c3f0f6f.001.1,2026-09-21T11:15:00-05:00"
+      ],
+      "schema_recommendation": {
+        "shared_recommendation_id": "separate-lifecycle-claim-history-v1",
+        "application": "Attach deltas to their exact source field and scope, and make missing-direct-parent policy explicit."
+      }
+    },
+    {
+      "candidate_index": 13,
+      "parent_message_id": "17899946040001398012308",
+      "child_message_id": "17899953940003936791010",
+      "agreed_structural_relation": {
+        "link_verdict": "RESOLVED_REFERENCE",
+        "lifecycle_relation": "CANCEL",
+        "declared_reference": "MOGasconadeCountyEmergencyManagementAgency,17899946040001398012308,2026-09-21T07:43:24-05:00"
+      },
+      "semantic_decision": "DEFER",
+      "status": "UNRESOLVED",
+      "semantic_change": null,
+      "rationale": "The full reference resolves the declared alert cancellation. The parent has two info blocks with test text, although its CAP status is Actual. The child cancels that message without stating test completion; no real emergency or outcome should be inferred. A and B agree on the absence of a supported physical-outcome delta. PRESERVE can mean retain the historical claim, while DEFER can mean current claim status is unknown; the current annotation contract does not disambiguate these targets. Preserve the source history and recognize the cancellation, but do not force a semantic consensus: UNRESOLVED/DEFER.",
+      "evidence_references": [
+        {
+          "file": "data/raw/ipaws-a08b8b8e8b044ed076efee0c1b45250415b83e2803e0a77d25d272b01d378bcf.xml",
+          "field": "alert/(sender,identifier,sent)",
+          "value": "MOGasconadeCountyEmergencyManagementAgency,17899946040001398012308,2026-09-21T07:43:24-05:00"
+        },
+        {
+          "file": "data/raw/ipaws-ebbf87e94713eb1c713de2b0c6be36b457e7842afdee89aaf249b3cd4b775b04.xml",
+          "field": "alert/references",
+          "quote": "MOGasconadeCountyEmergencyManagementAgency,17899946040001398012308,2026-09-21T07:43:24-05:00"
+        },
+        {
+          "file": "data/raw/ipaws-ebbf87e94713eb1c713de2b0c6be36b457e7842afdee89aaf249b3cd4b775b04.xml",
+          "field": "alert/msgType",
+          "quote": "Cancel"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_a.json",
+          "json_pointer": "/items/13"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_b.json",
+          "json_pointer": "/items/13"
+        },
+        {
+          "file": "data/raw/ipaws-ebbf87e94713eb1c713de2b0c6be36b457e7842afdee89aaf249b3cd4b775b04.xml",
+          "field": "alert/info",
+          "observation": "Element absent; count=0"
+        }
+      ],
+      "missing_direct_references": [],
+      "schema_recommendation": {
+        "shared_recommendation_id": "separate-lifecycle-claim-history-v1",
+        "application": "Separate source-declared lifecycle cancellation from current incident claims and immutable history; require a decision target before settling PRESERVE versus DEFER."
+      }
+    },
+    {
+      "candidate_index": 14,
+      "parent_message_id": "urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.004.1",
+      "child_message_id": "urn:oid:2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.004.1",
+      "agreed_structural_relation": {
+        "link_verdict": "RESOLVED_REFERENCE",
+        "lifecycle_relation": "UPDATE",
+        "declared_reference": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.004.1,2026-09-21T20:54:00-05:00"
+      },
+      "semantic_decision": "APPLY",
+      "status": "AGREED",
+      "semantic_change": "Warning end extended from September 23 at 15:00 CDT to September 24 at 15:00 CDT; minor flooding changes from forecast to occurring, observed stage rises from 16.0 to 16.4 feet, and forecast crest changes from 17.5 feet Tuesday afternoon to 17.0 feet Wednesday morning. Impact wording now concerns the 16.0-foot threshold and River Junction Access Park closure.",
+      "rationale": "Both annotators agree, and the raw paired fields support this bounded change: Warning end extended from September 23 at 15:00 CDT to September 24 at 15:00 CDT; minor flooding changes from forecast to occurring, observed stage rises from 16.0 to 16.4 feet, and forecast crest changes from 17.5 feet Tuesday afternoon to 17.0 feet Wednesday morning. Impact wording now concerns the 16.0-foot threshold and River Junction Access Park closure. This is a source-reported pairwise delta, not a claim that earlier observations were false or that the entire historical chain is complete.",
+      "evidence_references": [
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.004.1-ee27be4bcaca.xml",
+          "field": "alert/(sender,identifier,sent)",
+          "value": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.004.1,2026-09-21T20:54:00-05:00"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.004.1-145d6ee357c9.xml",
+          "field": "alert/references",
+          "quote": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.004.1,2026-09-21T20:54:00-05:00"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.004.1-145d6ee357c9.xml",
+          "field": "alert/msgType",
+          "quote": "Update"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_a.json",
+          "json_pointer": "/items/14"
+        },
+        {
+          "file": "outputs/agent_annotations/annotator_b.json",
+          "json_pointer": "/items/14"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.004.1-ee27be4bcaca.xml",
+          "field": "alert/info/headline",
+          "quote": "Flood Warning issued September 21 at 8:54PM CDT until September 23 at 3:00PM CDT by NWS Quad Cities IA IL"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.004.1-ee27be4bcaca.xml",
+          "field": "alert/info/description",
+          "quote": "* WHAT...Minor flooding is forecast.\n\n* WHERE...Iowa River near Lone Tree.\n\n* WHEN...Until Wednesday afternoon.\n\n* IMPACTS...At 18.0 feet, Sand Road closes south of 520th Street to\nthe Highway 22 intersection.\n\n* ADDITIONAL DETAILS...\n- At 8:00 PM CDT Monday the stage was 16.0 feet.\n- Forecast...The river is expected to rise to a crest of 17.5 feet\nearly tomorrow afternoon. It will then fall below flood stage\nWednesday morning.\n- Flood stage is 16.0 feet.\n"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.004.1-145d6ee357c9.xml",
+          "field": "alert/info/headline",
+          "quote": "Flood Warning issued September 22 at 10:38AM CDT until September 24 at 3:00PM CDT by NWS Quad Cities IA IL"
+        },
+        {
+          "file": "data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.004.1-145d6ee357c9.xml",
+          "field": "alert/info/description",
+          "quote": "* WHAT...Minor flooding is occurring.\n\n* WHERE...Iowa River near Lone Tree.\n\n* WHEN...Until Thursday afternoon.\n\n* IMPACTS...At 16.0 feet, Flood waters affect parts of Lola Lane and\nY Avenue. River Junction Access Park is closed.\n\n* ADDITIONAL DETAILS...\n- At 10:00 AM CDT Tuesday the stage was 16.4 feet.\n- Forecast...The river is expected to rise to a crest of 17.0 feet\ntomorrow morning. It will then fall below flood stage Thursday\nmorning.\n- Flood stage is 16.0 feet.\n"
+        }
+      ],
+      "missing_direct_references": [],
+      "schema_recommendation": {
+        "shared_recommendation_id": "separate-lifecycle-claim-history-v1",
+        "application": "Attach deltas to their exact source field and scope, and make missing-direct-parent policy explicit."
+      }
+    }
+  ]
+}

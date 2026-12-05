@@ -1,0 +1,13 @@
+{
+  "protected_files": 665,
+  "unchanged": 660,
+  "intentional_context_edits": [
+    "docs/FOLDER_MAP.md",
+    "docs/PROJECT_WORKLOG.md",
+    "docs/project/ARCHITECTURE.md",
+    "docs/project/STATE.md",
+    "outputs/nws_body_capture_v2/README.md"
+  ],
+  "missing": [],
+  "all_preexisting_code_tests_data_cards_raw_receipts_and_frozen_inputs_unchanged": true
+}

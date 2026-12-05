@@ -1,0 +1,84 @@
+F..F.F.........................................................          [100%]
+=================================== FAILURES ===================================
+_____ test_bound_admission_legacy_isolation_two_stages_and_no_application ______
+
+scenario = (<saferev.research_store.ResearchStore object at 0x108cb3b60>, PreparedDomainPacket(version='wzdx-prepared-development...1adccbb6fedc04170039b05618648a896b3312ffbc378099c58870e379109cf', allow_apply=False, issued_by='LOCAL_USER_WORKFLOW')))
+
+    def test_bound_admission_legacy_isolation_two_stages_and_no_application(scenario):
+        store, prepared, gateway, permit = scenario
+        job = enqueue_domain(store, prepared, permit)
+        assert enqueue_domain(store, prepared, permit) == job
+        assert len(store.jobs()) == 1 and store.artifact(job, "workflow-admission")
+        with pytest.raises(PermissionError, match="externally bound"):
+            store.enqueue(prepared.draft.packet, permit.research_permit)
+        assert run_worker(store, gateway, max_seconds=10) == []
+        assert gateway.calls == []
+        result = run_domain_job(store, job, gateway, max_seconds=10)
+>       assert result.status == "DEFERRED" and result.outcome["intended_decision"] == "APPLY"
+E       AssertionError: assert ('FAILED' == 'DEFERRED'
+E         
+E         - DEFERRED
+E         + FAILED)
+
+tests/test_domain_workflow.py:107: AssertionError
+___________ test_restart_after_validated_annotation_uses_saved_stage ___________
+
+scenario = (<saferev.research_store.ResearchStore object at 0x108ed0fc0>, PreparedDomainPacket(version='wzdx-prepared-development...1adccbb6fedc04170039b05618648a896b3312ffbc378099c58870e379109cf', allow_apply=False, issued_by='LOCAL_USER_WORKFLOW')))
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x108e10af0>
+
+    def test_restart_after_validated_annotation_uses_saved_stage(scenario, monkeypatch):
+        store, prepared, gateway, permit = scenario
+        job = enqueue_domain(store, prepared, permit)
+        save = store.save_artifact
+    
+        def crash_after_annotation(job_id, stage, value):
+            save(job_id, stage, value)
+            if stage == "propose":
+                raise KeyboardInterrupt("synthetic crash after saved annotation")
+    
+        monkeypatch.setattr(store, "save_artifact", crash_after_annotation)
+>       with pytest.raises(KeyboardInterrupt):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE KeyboardInterrupt
+
+tests/test_domain_workflow.py:166: Failed
+_____________ test_queued_changes_reject_before_any_stage[custody] _____________
+
+scenario = (<saferev.research_store.ResearchStore object at 0x108e12470>, PreparedDomainPacket(version='wzdx-prepared-development...1adccbb6fedc04170039b05618648a896b3312ffbc378099c58870e379109cf', allow_apply=False, issued_by='LOCAL_USER_WORKFLOW')))
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x108f92c50>
+corruption = 'custody'
+
+    @pytest.mark.parametrize("corruption", ["custody", "config", "receipt"])
+    def test_queued_changes_reject_before_any_stage(scenario, monkeypatch, corruption):
+        store, prepared, gateway, permit = scenario
+        job = enqueue_domain(store, prepared, permit)
+        if corruption == "custody":
+    
+            def denied(value):
+                raise PermissionError("custody revoked")
+    
+            monkeypatch.setattr("saferev.source_views.workflow.verify_prepared_packet", denied)
+        elif corruption == "config":
+            gateway.verdict = "UNSUPPORTED"
+        else:
+            value = store.artifact(job, "workflow-admission")
+            value["purpose"] = "TAMPERED"
+            with store._db() as db:
+                # Even recomputing the artifact checksum cannot replace its job-identity binding.
+                db.execute(
+                    "UPDATE research_artifact SET payload=?,sha256=? WHERE job_id=? AND stage=?",
+                    (canonical(value).decode(), digest(value), job, "workflow-admission"),
+                )
+        result = run_domain_job(store, job, gateway, max_seconds=10)
+>       assert result.status == "REJECTED" and not gateway.calls and not store.attempts(job)
+E       AssertionError: assert ('FAILED' == 'REJECTED'
+E         
+E         - REJECTED
+E         + FAILED)
+
+tests/test_domain_workflow.py:218: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_domain_workflow.py::test_bound_admission_legacy_isolation_two_stages_and_no_application
+FAILED tests/test_domain_workflow.py::test_restart_after_validated_annotation_uses_saved_stage
+FAILED tests/test_domain_workflow.py::test_queued_changes_reject_before_any_stage[custody]
+3 failed, 60 passed in 6.51s

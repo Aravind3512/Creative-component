@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/current_delivery_2026-12-04/build_delivery.py", line 350, in <module>
+    main()
+    ~~~~^^
+  File "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/current_delivery_2026-12-04/build_delivery.py", line 117, in main
+    raise FileExistsError(f"Refusing to overwrite delivery: {DEST}")
+FileExistsError: Refusing to overwrite delivery: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/deliverables/SafeRev_Current_2026-12-04

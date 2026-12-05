@@ -1,0 +1,17 @@
+{
+  "date_local": "2026-10-13",
+  "scope": "Step 2.3 receipt binding checkpoint only",
+  "previous_files_verified": 379,
+  "changed_previous_files": [],
+  "saved_packet_replay_cap_report": "EXACT_MATCH",
+  "evaluation_freeze": "MATCH",
+  "capture_worker_freeze": "MATCH",
+  "new_source_hashes": {
+    "src/saferev/capture_binding.py": "19f0a200d81c2a50b4160758ad9ffb1a709b921809b86eedad5652e2fc4321ee",
+    "tests/test_capture_binding.py": "918211b6bfe8f5e63a39d43b855d9d5ca0da56084f0d76665700c484b69f22f4"
+  },
+  "fresh_intake_accesses": 0,
+  "live_requests": 0,
+  "model_calls": 0,
+  "step_2_3_status": "IN_PROGRESS"
+}

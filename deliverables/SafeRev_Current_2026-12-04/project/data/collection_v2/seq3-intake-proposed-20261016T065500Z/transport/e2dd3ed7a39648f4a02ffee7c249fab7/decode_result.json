@@ -1,0 +1,8 @@
+{
+  "encoding": "gzip",
+  "decoded_bytes": 1051308,
+  "output_limit": 20000000,
+  "status": "ENCODING_COMPLETE",
+  "error_type": null,
+  "transport_headers_preserved_in": "result.json"
+}

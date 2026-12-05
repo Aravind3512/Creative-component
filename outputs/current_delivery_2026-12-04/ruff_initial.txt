@@ -1,0 +1,144 @@
+E501 Line too long (102 > 100)
+  --> outputs/current_delivery_2026-12-04/build_delivery.py:21:101
+   |
+19 |     "design_v2": "Superseded design; Version 3 final content is included",
+20 |     "design_v3": "Final PDF/editable text selected separately; render/build intermediates omitted",
+21 |     "presentations": "Only final Demo 2 PPTX/PDF/notes and final progress report selected separately",
+   |                                                                                                     ^^
+22 |     "project_summary_20261016": "Dated inventory superseded by current handoff inventory",
+23 |     "project_progress_2026-10-24": "Final report PDF selected separately; authoring intermediates omitted",
+   |
+
+E501 Line too long (107 > 100)
+  --> outputs/current_delivery_2026-12-04/build_delivery.py:23:101
+   |
+21 |     "presentations": "Only final Demo 2 PPTX/PDF/notes and final progress report selected separately",
+22 |     "project_summary_20261016": "Dated inventory superseded by current handoff inventory",
+23 |     "project_progress_2026-10-24": "Final report PDF selected separately; authoring intermediates omitted",
+   |                                                                                                     ^^^^^^^
+24 |     "local_release_v1": "Superseded by verified local_release_v5",
+25 |     "local_release_v2": "Superseded by verified local_release_v5",
+   |
+
+E501 Line too long (107 > 100)
+  --> outputs/current_delivery_2026-12-04/build_delivery.py:28:101
+   |
+26 |     "local_release_v3": "Superseded pre-fix release candidate",
+27 |     "local_release_v4": "Superseded by verified local_release_v5",
+28 |     "local_release_v5": "Current wheel/pins/receipt selected separately; duplicate source archive omitted",
+   |                                                                                                     ^^^^^^^
+29 |     "wheel_reproduction_v1": "Earlier package/install artifacts; current package selected separately",
+30 |     "nws_cohort_runs": "Superseded derived cohort index; latest complete metadata index included",
+   |
+
+E501 Line too long (102 > 100)
+  --> outputs/current_delivery_2026-12-04/build_delivery.py:29:101
+   |
+27 |     "local_release_v4": "Superseded by verified local_release_v5",
+28 |     "local_release_v5": "Current wheel/pins/receipt selected separately; duplicate source archive omitted",
+29 |     "wheel_reproduction_v1": "Earlier package/install artifacts; current package selected separately",
+   |                                                                                                     ^^
+30 |     "nws_cohort_runs": "Superseded derived cohort index; latest complete metadata index included",
+31 |     "restructure_r1_v1": "Superseded layout verification; final baseline remains included",
+   |
+
+E501 Line too long (102 > 100)
+  --> outputs/current_delivery_2026-12-04/build_delivery.py:33:101
+   |
+31 |     "restructure_r1_v1": "Superseded layout verification; final baseline remains included",
+32 |     "restructure_r1_ui_v2": "Superseded layout verification; final baseline remains included",
+33 |     "collection_campaign_v8_proposed": "Unapproved historical campaign proposal; grants no authority",
+   |                                                                                                     ^^
+34 |     "collection_campaign_v9_proposed": "Unapproved historical campaign proposal; grants no authority",
+35 | }
+   |
+
+E501 Line too long (102 > 100)
+  --> outputs/current_delivery_2026-12-04/build_delivery.py:34:101
+   |
+32 |     "restructure_r1_ui_v2": "Superseded layout verification; final baseline remains included",
+33 |     "collection_campaign_v8_proposed": "Unapproved historical campaign proposal; grants no authority",
+34 |     "collection_campaign_v9_proposed": "Unapproved historical campaign proposal; grants no authority",
+   |                                                                                                     ^^
+35 | }
+36 | LARGE_DERIVED = {
+   |
+
+E501 Line too long (108 > 100)
+  --> outputs/current_delivery_2026-12-04/build_delivery.py:84:101
+   |
+82 |         }
+83 |         if rel not in keep:
+84 |             return "Earlier registry snapshot or redundant uncompressed ledger; current archive is complete"
+   |                                                                                                     ^^^^^^^^
+85 |     if rel == "data/research_sources.zip":
+86 |         return "Duplicate archive of source objects; raw files and source manifest included"
+   |
+
+E501 Line too long (117 > 100)
+  --> outputs/current_delivery_2026-12-04/build_delivery.py:93:101
+   |
+91 |             return "Earlier complete derived index; current sealed-v2 index included"
+92 |         if rel in LARGE_DERIVED:
+93 |             return "Superseded large derived inventory; complete current registry/index and latest coverage retained"
+   |                                                                                                     ^^^^^^^^^^^^^^^^^
+94 |         if "workspace" in parts or "install-target" in parts:
+95 |             return (
+   |
+
+E501 Line too long (117 > 100)
+   --> outputs/current_delivery_2026-12-04/build_delivery.py:157:101
+    |
+155 |     documents = {
+156 |         "../LLMUPEQT3.pdf": ("kickoff/LLMUPEQT3.pdf", "Original client kickoff specification"),
+157 |         "../Research and Execution Blueprint_ Can Language Models Understand What an Update Actually Changes_.pdf": (
+    |                                                                                                     ^^^^^^^^^^^^^^^^^
+158 |             "research/Research and Execution Blueprint_ Can Language Models Understand What an Update Actually Changes_.pdf",
+159 |             "Distinct research background; historical planning, not current implementation status",
+    |
+
+E501 Line too long (125 > 100)
+   --> outputs/current_delivery_2026-12-04/build_delivery.py:158:101
+    |
+156 |         "../LLMUPEQT3.pdf": ("kickoff/LLMUPEQT3.pdf", "Original client kickoff specification"),
+157 |         "../Research and Execution Blueprint_ Can Language Models Understand What an Update Actually Changes_.pdf": (
+158 |             "research/Research and Execution Blueprint_ Can Language Models Understand What an Update Actually Changes_.pdf",
+    |                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^
+159 |             "Distinct research background; historical planning, not current implementation status",
+160 |         ),
+    |
+
+E501 Line too long (101 > 100)
+   --> outputs/current_delivery_2026-12-04/build_delivery.py:210:101
+    |
+208 |                     "source": "../" + path.name,
+209 |                     "bytes": path.stat().st_size,
+210 |                     "reason": "Superseded workflow/deck export, old checkout archive or OS metadata",
+    |                                                                                                     ^
+211 |                 }
+212 |             )
+    |
+
+E501 Line too long (101 > 100)
+   --> outputs/current_delivery_2026-12-04/build_delivery.py:220:101
+    |
+218 |                         "source": "../" + str(path.relative_to(ROOT.parent)),
+219 |                         "bytes": path.stat().st_size,
+220 |                         "reason": "Superseded design or duplicate PDF of included editable template",
+    |                                                                                                     ^
+221 |                     }
+222 |                 )
+    |
+
+E501 Line too long (107 > 100)
+   --> outputs/current_delivery_2026-12-04/build_delivery.py:315:101
+    |
+313 |             "registry_integrity": "PASS_EXACT_COMPRESSED_AND_DECOMPRESSED_BYTES",
+314 |             "missing_literal_file_dependencies": missing,
+315 |             "protected_material": "Copied/hashed as opaque bytes; no semantic inspection or new admission",
+    |                                                                                                     ^^^^^^^
+316 |             "not_a_full_forensic_archive": True,
+317 |             "excluded_top_level_groups": [
+    |
+
+Found 13 errors.

@@ -1,0 +1,26 @@
+{
+  "candidate_tree": "bc8e7fb087a7d19045b8b739155350c1b94254e0",
+  "temporary_export": "/tmp/saferev-r1-candidate-tbcmmhi7",
+  "python_environment": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/.venv",
+  "source_import": "/tmp/saferev-r1-candidate-tbcmmhi7/src/saferev/research_native.py",
+  "source_is_candidate_not_editable_checkout": true,
+  "scope": "exact staged files, isolated working directory and source imports; existing environment reused, not a wheel installation",
+  "results": {
+    "pytest": {
+      "exit_code": 0,
+      "wall_seconds": 32.4
+    },
+    "ruff": {
+      "exit_code": 0,
+      "wall_seconds": 0.13
+    },
+    "mypy": {
+      "exit_code": 0,
+      "wall_seconds": 7.21
+    },
+    "worker_help": {
+      "exit_code": 0,
+      "wall_seconds": 0.44
+    }
+  }
+}

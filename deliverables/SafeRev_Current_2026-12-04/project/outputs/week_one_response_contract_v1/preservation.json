@@ -1,0 +1,15 @@
+{
+  "research_artifact": true,
+  "research_attempt": true,
+  "research_catalog": true,
+  "research_chunk": true,
+  "research_control": true,
+  "research_job": true,
+  "research_transition": true,
+  "week_attempt": true,
+  "week_budget": true,
+  "week_completion_receipt": true,
+  "week_phase": true,
+  "week_recovery": true,
+  "week_timeout": true
+}

@@ -1,0 +1,128 @@
+{
+  "all_old_tables_and_attempt_prefix_unchanged": true,
+  "tables": [
+    {
+      "table": "research_artifact",
+      "original_rows": 12,
+      "current_rows": 12,
+      "original_prefix_sha256": "370e4e6792199de5af6d4facebf346c3325316a6a5264e1c5d1ca62e7de2fc2e",
+      "unchanged": true
+    },
+    {
+      "table": "research_attempt",
+      "original_rows": 8,
+      "current_rows": 8,
+      "original_prefix_sha256": "816c2ab5a202254f0e841ceb79324730dde030927d5708cde5bb9fbb1fa92819",
+      "unchanged": true
+    },
+    {
+      "table": "research_catalog",
+      "original_rows": 10,
+      "current_rows": 10,
+      "original_prefix_sha256": "1a0be201f1d0a4fa51205cc626cc80e76a725510371a3d6716cf25aa23f85a3f",
+      "unchanged": true
+    },
+    {
+      "table": "research_chunk",
+      "original_rows": 4,
+      "current_rows": 4,
+      "original_prefix_sha256": "e9672b1d3e09f8689f8ef29daf2c113a0288e66c74ed491fd651c7ffb278d53c",
+      "unchanged": true
+    },
+    {
+      "table": "research_control",
+      "original_rows": 1,
+      "current_rows": 1,
+      "original_prefix_sha256": "465d674ce6bae7911e62c34c8ec4790981ae2eb73f9db75b8f8fe54a2d2c25a1",
+      "unchanged": true
+    },
+    {
+      "table": "research_job",
+      "original_rows": 7,
+      "current_rows": 7,
+      "original_prefix_sha256": "1d3508937b3de6d18c80e81da21e55e923297611968266930f86fc1398426810",
+      "unchanged": true
+    },
+    {
+      "table": "research_transition",
+      "original_rows": 7,
+      "current_rows": 7,
+      "original_prefix_sha256": "d54ce22188fe33bb77137b85863e3f44cab939eb276b122673253ee0f8a82377",
+      "unchanged": true
+    },
+    {
+      "table": "week_attempt",
+      "original_rows": 12,
+      "current_rows": 13,
+      "original_prefix_sha256": "44c1a3fd82aaae30482de1234f62459a07f3a09cf902207315d5e340e7af164d",
+      "unchanged": true
+    },
+    {
+      "table": "week_budget",
+      "original_rows": 1,
+      "current_rows": 1,
+      "original_prefix_sha256": "0724df69c1f65139216d68602e89e4cf40c37a22f6409e12e0b980080bc428d1",
+      "unchanged": true
+    },
+    {
+      "table": "week_completion_receipt",
+      "original_rows": 4,
+      "current_rows": 4,
+      "original_prefix_sha256": "706acf36cff0534dca66cda267b536d8555446366fa47c6ded667479a93c7c24",
+      "unchanged": true
+    },
+    {
+      "table": "week_operational",
+      "original_rows": 1,
+      "current_rows": 1,
+      "original_prefix_sha256": "cf72328baee6aa07051465f14c7136eabceb0eb88bc52c0de0af429c1e917e47",
+      "unchanged": true
+    },
+    {
+      "table": "week_phase",
+      "original_rows": 1,
+      "current_rows": 1,
+      "original_prefix_sha256": "d37400aec7d9af5348dd8715e39b482b808318fbcb8297cb61a37e201fc8fdcc",
+      "unchanged": true
+    },
+    {
+      "table": "week_probe_case",
+      "original_rows": 2,
+      "current_rows": 2,
+      "original_prefix_sha256": "6b293883faed5c5a6b549addd9d6c66143069d55eeeae53725990048884780f8",
+      "unchanged": true
+    },
+    {
+      "table": "week_probe_raw",
+      "original_rows": 4,
+      "current_rows": 4,
+      "original_prefix_sha256": "17a91246394dcb12ddb88af08aa66497c1aadb1dd7bc91928a40dc9355164f47",
+      "unchanged": true
+    },
+    {
+      "table": "week_recovery",
+      "original_rows": 1,
+      "current_rows": 1,
+      "original_prefix_sha256": "60692fe85bd541e7ff599998a6cd767bcb4a321f82aa3e68963fb1381463f2de",
+      "unchanged": true
+    },
+    {
+      "table": "week_response_contract",
+      "original_rows": 1,
+      "current_rows": 1,
+      "original_prefix_sha256": "4c6d6233af7c3527b5bbbf642d2d16137fd43163ace5709b63a25b3079c984dc",
+      "unchanged": true
+    },
+    {
+      "table": "week_timeout",
+      "original_rows": 1,
+      "current_rows": 1,
+      "original_prefix_sha256": "ce422e41464ee67b235206981b4ac0d643f44a3961da641b3f70272a0bdf0ffa",
+      "unchanged": true
+    }
+  ],
+  "new_qualification_rows": 1,
+  "old_attempts": 12,
+  "actual_attempts": 13,
+  "unresolved_backend": 0
+}

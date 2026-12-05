@@ -1,0 +1,15 @@
+{
+  "protected_files": 1030,
+  "unchanged": 1025,
+  "intentional_context_edits_and_metadata_access_ledger": [
+    "data/collection_registry_v1/events.jsonl",
+    "docs/FOLDER_MAP.md",
+    "docs/PROJECT_WORKLOG.md",
+    "docs/project/ARCHITECTURE.md",
+    "docs/project/STATE.md"
+  ],
+  "missing": [],
+  "all_preexisting_code_tests_raw_cards_capture_receipts_protocols_and_reports_unchanged": true,
+  "current_v2_card_dependency_index_pins_match": true,
+  "actual_import_executed": false
+}

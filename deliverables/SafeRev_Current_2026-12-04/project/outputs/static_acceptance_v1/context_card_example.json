@@ -1,0 +1,21 @@
+{
+  "version": "static-acceptance-v1",
+  "acquisition_card": {
+    "path": "outputs/collection_context_v1/static_context_acquisition_card_approved.json",
+    "sha256": "8c6249557f131fbcde3c720dd51b2fc60a60a6a542b02368d6439ce0d0c1663c"
+  },
+  "acquisition_result": {
+    "path": "data/static_context_v1/mbta-static-context-approved-v1/result.json",
+    "sha256": "b822e5092befca50420f64a1c53427963e5f18c08bc69755d9e4f378b428b5d3"
+  },
+  "static_zip": {
+    "path": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/static_context_v1/mbta-static-context-approved-v1/raw/0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb",
+    "sha256": "0e3f94392f9611e5f0247c45b8d7db4268c4fd88ae421abedf3496b058b627cb"
+  },
+  "dataset_id": "mbta-ma-us",
+  "feed_version": "Fall 2026, 2026-10-09T17:16:18+00:00, version D",
+  "realtime_endpoint": "https://cdn.mbta.com/realtime/Alerts.pb",
+  "valid_from": "2026-10-14T06:00:00Z",
+  "valid_until": "2026-10-15T06:00:00Z",
+  "rule": "EXPLICIT_REALTIME_VERSION_MATCH_ONLY"
+}

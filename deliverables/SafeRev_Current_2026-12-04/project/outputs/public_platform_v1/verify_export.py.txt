@@ -1,0 +1,30 @@
+"""Run from export root in a fresh process with PYTHONPATH=src, no network."""
+import importlib.util
+import json
+import os
+from pathlib import Path
+
+from streamlit.testing.v1 import AppTest
+import saferev
+
+root = Path.cwd().resolve()
+assert Path(saferev.__file__).resolve().is_relative_to(root / 'src')
+for module in ['saferev.operations.store','saferev.operations.worker',
+               'saferev.operations.publisher','saferev.research_store']:
+    assert importlib.util.find_spec(module) is None, module
+for key in ['SAFEREV_PUBLIC_SNAPSHOT','SAFEREV_PUBLIC_SUPABASE_URL',
+            'SAFEREV_PUBLIC_SUPABASE_KEY']:
+    os.environ.pop(key, None)
+app = AppTest.from_file(str(root/'app.py'), default_timeout=60).run()
+assert not app.exception
+assert any('No data has been published' in item.value for item in app.info)
+# Explicit fixture remains OUTSIDE the export, used only for this authored smoke.
+os.environ['SAFEREV_PUBLIC_MODE'] = 'preview'
+os.environ['SAFEREV_PUBLIC_SNAPSHOT'] = str(root.parent/'public_snapshot_final.json')
+app = AppTest.from_file(str(root/'app.py'), default_timeout=60).run()
+assert not app.exception and any('AUTHORED SOFTWARE PREVIEW' in item.value for item in app.warning)
+app.radio(key='public_page').set_value('Change details').run()
+assert not app.exception and len(app.dataframe[1].value) == 2
+print(json.dumps({'status':'PASS','import':str(saferev.__file__),
+ 'empty_public_boot':True,'authored_preview':True,'entity_history':True,
+ 'forbidden_modules_absent':True,'hosted_linux':'NOT_RUN'}, indent=2))

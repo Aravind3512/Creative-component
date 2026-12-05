@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+    <identifier>urn:oid:2.49.0.1.840.0.8e6e34faacb5e71642cecc2411f93304586f99a8.001.1</identifier>
+    <sender>w-nws.webmaster@noaa.gov</sender>
+    <sent>2026-10-27T10:02:00-05:00</sent>
+    <status>Actual</status>
+    <msgType>Alert</msgType>
+    <source>211803 v2.3.0</source>
+    <scope>Public</scope>
+    <code>IPAWSv1.0</code>
+    <info>
+        <language>en-US</language>
+        <category>Met</category>
+        <event>Flood Warning</event>
+        <responseType>Avoid</responseType>
+        <urgency>Immediate</urgency>
+        <severity>Severe</severity>
+        <certainty>Observed</certainty>
+        <eventCode>
+            <valueName>SAME</valueName>
+            <value>FLS</value>
+        </eventCode>
+        <eventCode>
+            <valueName>NationalWeatherService</valueName>
+            <value>FLW</value>
+        </eventCode>
+        <effective>2026-10-27T10:02:00-05:00</effective>
+        <onset>2026-10-27T10:02:00-05:00</onset>
+        <expires>2026-10-27T15:00:00-05:00</expires>
+        <senderName>NWS Midland/Odessa TX</senderName>
+        <headline>Flood Warning issued October 27 at 10:02AM CDT until October 27 at 3:00PM CDT by NWS Midland/Odessa TX</headline>
+        <description>...The Flood Warning continues for the following rivers in Texas...
+
+Rio Grande at Rio Grande at Presidio Vehicle Bridge affecting
+Presidio County.
+
+For the Rio Grande...including Rio Grande above Rio Conchos near
+Presidio,  Texas, Test Forecast Point A, Rio Grande at Presidio
+Vehicle Bridge, Rio Grande below Rio Conchos near Presidio,  Texas,
+Rio Grande near Castolon,  Texas, Rio Grande at Johnson Ranch near
+Castolon,  Texas, Rio Grande at Rio Grande Village,  BBNP,  Texas,
+Rio Grande near Dryden,  Texas, Terlingua Creek near Terlingua,
+Texas...Minor flooding is forecast.
+
+* WHAT...Major flooding is occurring and minor flooding is forecast.
+
+* WHERE...Rio Grande at Rio Grande at Presidio Vehicle Bridge.
+
+* WHEN...Until this afternoon.
+
+* IMPACTS...At 12.0 feet, the river reaches bankfull, after which the
+flood plain between the levees begins to flood.  No damage is
+expected. At 15.5 feet, the river reaches minor flood stage, and
+flooding between the levees occurs.  No damage to structures is
+expected. At 20.0 feet, the river reaches moderate flood stage,
+inundating the plain between the levees.  Erosion of the levees is
+likely.  Water may seep through the levees, flooding adjacent
+farmland. At 22.9 feet, the river reaches major flood stage.  While
+water remains between the levees at Presidio, areas downstream may
+experience significant flooding.  FM 170 downstream of Presidio
+will flood in low spots.  Farmland along the river will be
+inundated. At 25.0 feet, the river remains between the levees at
+Presidio, although continued flows at this level could cause damage
+to the levees.  FM 170 downstream will likely be flooded and
+impassable in spots.  Farmland around the river will continue to
+inundate. At 25.8 feet, the river reaches record stage for the
+period of record (1978).  A higher stage was reached in 1932, but
+the exact stage is unknown.  FM 170 will be flooded downstream of
+Presidio.  Farmland around the river will remain inundated. At 28.2
+feet, the river reaches record stage for the period of record
+(1978).  A higher stage was reached in 1932, but the exact stage is
+unknown.  FM 170 remains flooded downstream of Presidio.  Farmland
+adjacent to the river remains inundated. At 30.0 feet, The top of
+the levee is reached, and water will begin to overtop the levees.
+Major flooding of Presidio and surrounding farmland is likely.
+
+* ADDITIONAL DETAILS...
+- At 3:30 PM CDT Monday the stage was 42.1 feet (12.8 meters).
+- Bankfull stage is 12.0 feet (3.7 meters).
+- Recent Activity...The maximum river stage in the 24 hours ending
+at 3:30 PM CDT Monday was 42.1 feet (12.8 meters).
+- Forecast...The river is expected to fall below flood stage early
+this morning and continue falling to 4.1 feet (1.2 meters)
+Saturday evening.
+- Flood stage is 15.5 feet (4.7 meters).
+- Flood History...This crest compares to a previous crest of 28.2
+feet (8.6 meters) on 09/16/2008.
+- http://www.weather.gov/safety/flood
+</description>
+        <instruction>
+
+Motorists should not attempt to drive around barricades or drive cars
+through flooded areas.
+
+Caution is urged when walking near riverbanks.
+
+Additional information is available at www.weather.gov.
+
+The next statement will be issued this afternoon at 300 PM CDT.</instruction>
+        <web>http://www.weather.gov</web>
+        <parameter>
+            <valueName>AWIPSidentifier</valueName>
+            <value>FLSMAF</value>
+        </parameter>
+        <parameter>
+            <valueName>WMOidentifier</valueName>
+            <value>WGUS84 KMAF 271502</value>
+        </parameter>
+        <parameter>
+            <valueName>NWSheadline</valueName>
+            <value>FLOOD WARNING REMAINS IN EFFECT UNTIL THIS AFTERNOON</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>EAS</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>NWEM</value>
+        </parameter>
+        <parameter>
+            <valueName>EAS-ORG</valueName>
+            <value>WXR</value>
+        </parameter>
+        <parameter>
+            <valueName>VTEC</valueName>
+            <value>/O.CON.KMAF.FL.W.0013.000000T0000Z-261027T2000Z/</value>
+        </parameter>
+        <parameter>
+            <valueName>eventEndingTime</valueName>
+            <value>2026-10-27T15:00:00-05:00</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>CMAS</value>
+        </parameter>
+        <parameter>
+            <valueName>expiredReferences</valueName>
+            <value>w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.986c15e6cae87b0579653e64ed1272e760db9594.001.1,2026-10-26T21:31:00-05:00</value>
+        </parameter>
+        <area>
+            <areaDesc>Presidio, TX</areaDesc>
+            <polygon>29.51,-104.46 29.63,-104.37 29.61,-104.3 29.45,-104.35 29.49,-104.43 29.51,-104.46</polygon>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048377</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXC377</value>
+            </geocode>
+        </area>
+    </info>
+</alert>

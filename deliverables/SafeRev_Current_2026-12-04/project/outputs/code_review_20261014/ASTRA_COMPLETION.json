@@ -1,0 +1,18 @@
+{
+  "status": "COMPLETED_BOUNDED_REVIEW",
+  "model_requested": "gpt-6-astra",
+  "reasoning_effort_requested": "medium",
+  "snapshot": "f2e09553ed1b1cd3e65ffde872e5d992bac1338f",
+  "report": "outputs/code_review_20261014/ASTRA_REVIEW.md",
+  "report_sha256": "095b9bc1ef16879f201b47bedf81ff393567cc64ab2cb6547caac97b97bbea6c",
+  "findings": {
+    "P1": 2,
+    "P2": 1
+  },
+  "prior_interruption_preserved": "outputs/code_review_20261014/ASTRA_RAW_RETURNS.json",
+  "implementation_modified": false,
+  "fresh_semantic_access": false,
+  "live_or_model_calls": false,
+  "exhaustive_review_claimed": false,
+  "reviewer_reproduction_script_ruff": "PASS"
+}

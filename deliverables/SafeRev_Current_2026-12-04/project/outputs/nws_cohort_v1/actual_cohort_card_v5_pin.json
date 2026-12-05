@@ -1,0 +1,12 @@
+{
+  "status": "PREPARED_NOT_EXECUTED",
+  "card_path": "outputs/nws_cohort_v1/actual_cohort_card_v5.json",
+  "card_sha256": "ad280cdd02acfba7a057c298409ee5ea405730e063af0375978dcaa4df2fa3c3",
+  "not_before_utc": "2026-10-15T00:00:00Z",
+  "single_use_run_folder": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1",
+  "supersedes": "outputs/nws_cohort_v1/actual_cohort_card_v4.json",
+  "superseded_reason": "Typed CAP policy gaps preserved separately as pending context; hard unsupported/identity/clock failures remain protected; assessment implementation changed",
+  "all_attempts": 64,
+  "new_live_capture_authorized": false,
+  "automatic_readiness_promotion": false
+}

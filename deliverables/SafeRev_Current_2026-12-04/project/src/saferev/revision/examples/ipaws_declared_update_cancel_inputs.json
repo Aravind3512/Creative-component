@@ -1,0 +1,50 @@
+[
+  {
+    "data": "<alert xmlns=\"urn:oasis:names:tc:emergency:cap:1.2\"><identifier>a</identifier><sender>issuer</sender><sent>2026-10-18T01:00:00-00:00</sent><status>Actual</status><msgType>Alert</msgType><scope>Public</scope><references></references><info><event>fixture</event></info></alert>",
+    "context": {
+      "family": "IPAWS",
+      "carrier": "authored protocol fixture",
+      "stream_id": "AUTHORED-CAP",
+      "raw_path": "authored.xml",
+      "raw_sha256": "da4ef315839f0f568dd1e71f234c4be89951efb0d16a2e445e644dc72382d245",
+      "capture_id": null,
+      "retrieved_at": null,
+      "endpoint": null,
+      "response_status": null,
+      "truncated": null,
+      "stream_bound_to_capture": false
+    }
+  },
+  {
+    "data": "<alert xmlns=\"urn:oasis:names:tc:emergency:cap:1.2\"><identifier>b</identifier><sender>issuer</sender><sent>2026-10-18T02:00:00-00:00</sent><status>Actual</status><msgType>Update</msgType><scope>Public</scope><references>issuer,a,2026-10-18T01:00:00-00:00</references><info><event>fixture</event></info></alert>",
+    "context": {
+      "family": "IPAWS",
+      "carrier": "authored protocol fixture",
+      "stream_id": "AUTHORED-CAP",
+      "raw_path": "authored.xml",
+      "raw_sha256": "6a7cd5e535ac01a4d6fc00b3f6083392e9188a168e0ebfb15ff1710a3b69e16b",
+      "capture_id": null,
+      "retrieved_at": null,
+      "endpoint": null,
+      "response_status": null,
+      "truncated": null,
+      "stream_bound_to_capture": false
+    }
+  },
+  {
+    "data": "<alert xmlns=\"urn:oasis:names:tc:emergency:cap:1.2\"><identifier>c</identifier><sender>issuer</sender><sent>2026-10-18T03:00:00-00:00</sent><status>Actual</status><msgType>Cancel</msgType><scope>Public</scope><references>issuer,b,2026-10-18T02:00:00-00:00</references></alert>",
+    "context": {
+      "family": "IPAWS",
+      "carrier": "authored protocol fixture",
+      "stream_id": "AUTHORED-CAP",
+      "raw_path": "authored.xml",
+      "raw_sha256": "852ab9622371f1bba7693558ebec565a07732dababf552f15b4d78b70f8b4b1a",
+      "capture_id": null,
+      "retrieved_at": null,
+      "endpoint": null,
+      "response_status": null,
+      "truncated": null,
+      "stream_bound_to_capture": false
+    }
+  }
+]

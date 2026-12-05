@@ -1,0 +1,39 @@
+{
+  "prompt_matches": true,
+  "prompt_sha256": "65a11a1635c428f255724670b3d30478b62aa3e5c4601fc1495d5d16e7ef0aa0",
+  "id": {
+    "before": "continue-saferev-goal-first-delivery",
+    "after": "continue-saferev-goal-first-delivery",
+    "preserved": true
+  },
+  "kind": {
+    "before": "heartbeat",
+    "after": "heartbeat",
+    "preserved": true
+  },
+  "name": {
+    "before": "Continue SafeRev \u2014 goal-first delivery",
+    "after": "Continue SafeRev \u2014 goal-first delivery",
+    "preserved": true
+  },
+  "rrule": {
+    "before": "FREQ=HOURLY;INTERVAL=5",
+    "after": "FREQ=HOURLY;INTERVAL=5",
+    "preserved": true
+  },
+  "status": {
+    "before": "PAUSED",
+    "after": "PAUSED",
+    "preserved": true
+  },
+  "target_thread_id": {
+    "before": "01a1480f-fcef-77b2-997c-6f4c95b54cf1",
+    "after": "01a1480f-fcef-77b2-997c-6f4c95b54cf1",
+    "preserved": true
+  },
+  "notification_policy": {
+    "before": null,
+    "after": null,
+    "preserved": true
+  }
+}

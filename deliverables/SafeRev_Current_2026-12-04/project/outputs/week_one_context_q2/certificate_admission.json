@@ -1,0 +1,93 @@
+{
+  "version": "wzdx-bounded-development-pair-v1",
+  "prepared_sha256": "26a1965fc05e146f26bbb4dc9452534f39105cc0ab81801299f74ef91c314565",
+  "registry_sha256": "e1a6178daa33c0c7ee5ec95607983f7b82f509300fc5378cd7a0acddc425eaa4",
+  "index_sha256": "afab41148f6d57f003d4d96feba1ebacad00962a0052911f76cb207fdd4b4bef",
+  "component_sha256": "4cc4d20b14e82495fe89c9e55e9207f2244ea342ba9ed389900f593def3228b3",
+  "policy_sha256": "a06999a63e0c6c74915211cd56f86c7cd94e2468a10702b22df7c78b2cbd04d8",
+  "implementation_sha256": "fc8d69759d1affa56ae46ea13753a3a09490087a129284794a7d39bf3952c93a",
+  "protocol_sha256": "7b95ed701b37349b3a9b26ccf483a40a447c8939d5aea7a1d4504fdf1906ebde",
+  "source_view_sha256": [
+    "93bc9fb06b975be4254399bae07b257169946930c84ec40411f3296c5c4519c3",
+    "e836fdf5577df1e451bad812ccf98be1b22dd486e4fe2e3b7137b7c35cb21a8d"
+  ],
+  "ordered_observations": [
+    {
+      "record_id": "fresh-capture-record:98a821eacbcfa003d8815d95c70c2d5e5ee3cd4cea9e4173d13237dac742ec60",
+      "feature_sha256": "d294a8b8433ef4458462a8995d36b8ee4e8556e3ffe5e4fb73875f5998d7300b",
+      "parent_sha256": "2d99105949d12b3a1c08324b4cd4381dc87b51ecf8cabfd9cc4e71f10fe21cce",
+      "capture_id": "b2dcf1a021f84027b35668bd45c06206",
+      "finished": "2026-10-14T05:12:08.528304Z",
+      "receipt_sha256": "20a79e3aaa6c3a9aea8df6841bc6ada367cbf40fe9bed77963c4d366f125a839",
+      "database_sha256": "979d31cde2ec7f4a39b9e291b41ec7fcc7c30ce0f982c8548e582fe37d8130a6",
+      "endpoint": "https://iowa-atms.cloud-q-free.com/api/rest/dataprism/wzdx/wzdxfeed",
+      "stream": "wzdx-configured-stream-v1"
+    },
+    {
+      "record_id": "fresh-capture-record:57075f67493d9056706bfd60a3ea27f7549998e5c24a5f4293181f44e1c774dd",
+      "feature_sha256": "d294a8b8433ef4458462a8995d36b8ee4e8556e3ffe5e4fb73875f5998d7300b",
+      "parent_sha256": "af20702f5467970ca71878425a12480d9a807c3922683942554ad6fc00843a00",
+      "capture_id": "a18414fa80a24ea981229ec3f836a3b9",
+      "finished": "2026-10-14T22:39:54.155496Z",
+      "receipt_sha256": "53ed034b621da7a378393102e1ec6c794ab7a8d14311df1bacb6ad2dbdc742fe",
+      "database_sha256": "47b8241b78efee155e471b0177b0a61cc2d14a2e631348ddf654cec752ad4029",
+      "endpoint": "https://iowa-atms.cloud-q-free.com/api/rest/dataprism/wzdx/wzdxfeed",
+      "stream": "wzdx-configured-stream-v1"
+    },
+    {
+      "record_id": "fresh-capture-record:a09d7f43fdc1e7ffd5eda89213abb05c8ecfcf090895dd16b7afb6bbce9e54f5",
+      "feature_sha256": "b42ae9534f4d1ba466e5e299c395675dbb5edfba74f4d66d7610a87d8c8f01c4",
+      "parent_sha256": "cad807faee40b4711b5eacf0994a9459a04abc7ada02ac35eaab8f0acfc6dcb7",
+      "capture_id": "085875f9f34b4a2487cd12a3f9eb814a",
+      "finished": "2026-10-15T12:43:54.473014Z",
+      "receipt_sha256": "98ab1d1998476469fc8151ed43e4dce4aad331acc252a4703335edf20c3de299",
+      "database_sha256": "d85f569dab7857894f64789b99185d6bdc66fc35068e4287fdad8312df63c8ed",
+      "endpoint": "https://iowa-atms.cloud-q-free.com/api/rest/dataprism/wzdx/wzdxfeed",
+      "stream": "wzdx-configured-stream-v1"
+    },
+    {
+      "record_id": "fresh-capture-record:ef894f0a95cea5b9e4e9e2ffb7ae09f77afc480ab19734eccbdfc03272a44ef8",
+      "feature_sha256": "b42ae9534f4d1ba466e5e299c395675dbb5edfba74f4d66d7610a87d8c8f01c4",
+      "parent_sha256": "8f4f2e8e9fb0543de69cbbb272a2e6d6a87b3eb99bb9af3c064719a6549fd2e6",
+      "capture_id": "d3965f7f72544f5f9bf6b230d549f1e2",
+      "finished": "2026-10-15T17:39:58.862628Z",
+      "receipt_sha256": "fd57824fd9d42198702b67320794ae8d7837e1ef951e9be0cf6f735869f6df50",
+      "database_sha256": "d983e71a64b9da3dabbde4216518022d7da149f7b4893111af7a955269ed4796",
+      "endpoint": "https://iowa-atms.cloud-q-free.com/api/rest/dataprism/wzdx/wzdxfeed",
+      "stream": "wzdx-configured-stream-v1"
+    },
+    {
+      "record_id": "fresh-capture-record:988907d5879b1ecf736dd62dc6c6df8b60e9f6f2e1cdbda81022950625c3c498",
+      "feature_sha256": "b42ae9534f4d1ba466e5e299c395675dbb5edfba74f4d66d7610a87d8c8f01c4",
+      "parent_sha256": "e88859170408abc548ab7f5d67236152c0020a37010da65afa92713051f48903",
+      "capture_id": "2206223e267e48da92ee6cfba076af1a",
+      "finished": "2026-10-16T06:55:35.099000Z",
+      "receipt_sha256": "c5afe242a25434f34e29736d99dba77820ff1e2d555e0379dd0b3ac5877336eb",
+      "database_sha256": "bbda203ed76aaa5b114949821e63f5846f5a91db57202bdff42d5b9031947559",
+      "endpoint": "https://iowa-atms.cloud-q-free.com/api/rest/dataprism/wzdx/wzdxfeed",
+      "stream": "wzdx-configured-stream-v1"
+    },
+    {
+      "record_id": "fresh-capture-record:fef7c939fffb1dab5270cf6949e0d3108421578af494b509c18345327510408f",
+      "feature_sha256": "b42ae9534f4d1ba466e5e299c395675dbb5edfba74f4d66d7610a87d8c8f01c4",
+      "parent_sha256": "1b8942b65466cd058bdeefa68ee4eeba8c92629f6238d60f3587843338f5cf64",
+      "capture_id": "2007c918e69a4d238ab886fa679d1931",
+      "finished": "2026-10-16T22:02:42.842636Z",
+      "receipt_sha256": "304528ca3285073bea8de6c10a39d0a5e69f75f99d7e87d6964d3d0e3af03930",
+      "database_sha256": "3ded4ebe53b6ef809dca0f55b72e39cd655f56204495c3588e0f442b0ed1eb16",
+      "endpoint": "https://iowa-atms.cloud-q-free.com/api/rest/dataprism/wzdx/wzdxfeed",
+      "stream": "wzdx-configured-stream-v1"
+    }
+  ],
+  "distinct_feature_sha256": [
+    "d294a8b8433ef4458462a8995d36b8ee4e8556e3ffe5e4fb73875f5998d7300b",
+    "b42ae9534f4d1ba466e5e299c395675dbb5edfba74f4d66d7610a87d8c8f01c4"
+  ],
+  "eligible_for_bounded_development_assessment": true,
+  "older_ancestry": "UNKNOWN",
+  "authenticated_lineage": false,
+  "semantic_accuracy": "NOT_MEASURED",
+  "original_benchmark_quota_credit": 0,
+  "model_dispatch_authorized": false,
+  "execution_authorized": false
+}

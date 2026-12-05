@@ -1,0 +1,20 @@
+{
+  "checked_at_utc": "2026-10-16T22:02:23.282424+00:00",
+  "head": "c768c5ed43b2b6bcd51718ca40f46d9ebe9c33a0",
+  "card": {
+    "path": "outputs/collection_approved_v7/guard_card_approved.json",
+    "sha256": "45b83bb46db75e7a41ff9c6e069d495f4f4854e5b9eb214a55627556094c8f9e"
+  },
+  "store": "data/collection_v2/seq3-intake-proposed-20261016T152000Z",
+  "store_absent": true,
+  "implementation_and_decoder_pins_match": true,
+  "within_approved_window": true,
+  "old_tracked_changes": [],
+  "regular_file_baseline_count": 1961,
+  "symlink_baseline_count": 0,
+  "usage_before_dispatch": {
+    "five_hour_used_percent": 2,
+    "weekly_used_percent": 64
+  },
+  "capture_started": false
+}

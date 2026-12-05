@@ -1,0 +1,452 @@
+{
+  "$defs": {
+    "GtfsCandidate": {
+      "additionalProperties": false,
+      "properties": {
+        "namespace": {
+          "title": "Namespace",
+          "type": "string"
+        },
+        "entity_id": {
+          "title": "Entity Id",
+          "type": "string"
+        },
+        "parent_snapshot": {
+          "title": "Parent Snapshot",
+          "type": "string"
+        },
+        "child_snapshot": {
+          "title": "Child Snapshot",
+          "type": "string"
+        },
+        "parent_content": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Parent Content"
+        },
+        "child_content": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Child Content"
+        },
+        "kind": {
+          "enum": [
+            "CHANGED_OBSERVATION",
+            "REPEAT",
+            "ABSENT_FROM_BOUND_FEED",
+            "CLOCK_CONFLICT",
+            "STALE_OBSERVATION"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "source_order_eligible": {
+          "default": false,
+          "title": "Source Order Eligible",
+          "type": "boolean"
+        },
+        "issues": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Issues",
+          "type": "array"
+        },
+        "semantic_status": {
+          "const": "NOT_ASSESSED",
+          "default": "NOT_ASSESSED",
+          "title": "Semantic Status",
+          "type": "string"
+        },
+        "removal_reason": {
+          "const": "UNKNOWN",
+          "default": "UNKNOWN",
+          "title": "Removal Reason",
+          "type": "string"
+        },
+        "authenticated_lineage": {
+          "const": false,
+          "default": false,
+          "title": "Authenticated Lineage",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "namespace",
+        "entity_id",
+        "parent_snapshot",
+        "child_snapshot",
+        "kind"
+      ],
+      "title": "GtfsCandidate",
+      "type": "object"
+    },
+    "GtfsContext": {
+      "additionalProperties": false,
+      "properties": {
+        "publisher": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Publisher",
+          "type": "string"
+        },
+        "stream_id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Stream Id",
+          "type": "string"
+        },
+        "endpoint": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Endpoint",
+          "type": "string"
+        },
+        "raw_path": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Raw Path",
+          "type": "string"
+        },
+        "raw_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Raw Sha256",
+          "type": "string"
+        },
+        "capture_id": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Capture Id"
+        },
+        "retrieved_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Retrieved At"
+        },
+        "receipt_bound": {
+          "default": false,
+          "title": "Receipt Bound",
+          "type": "boolean"
+        },
+        "truncated": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Truncated"
+        },
+        "response_status": {
+          "anyOf": [
+            {
+              "maximum": 599,
+              "minimum": 100,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Response Status"
+        },
+        "static": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/StaticScope"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "publisher",
+        "stream_id",
+        "endpoint",
+        "raw_path",
+        "raw_sha256"
+      ],
+      "title": "GtfsContext",
+      "type": "object"
+    },
+    "GtfsEntity": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "entity_id": {
+          "title": "Entity Id",
+          "type": "string"
+        },
+        "retained_fields": {
+          "additionalProperties": true,
+          "title": "Retained Fields",
+          "type": "object"
+        },
+        "content_sha256": {
+          "title": "Content Sha256",
+          "type": "string"
+        },
+        "alert": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Alert"
+        },
+        "issues": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Issues",
+          "type": "array"
+        },
+        "ignored_display_period_issues": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Ignored Display Period Issues",
+          "type": "array"
+        },
+        "period_basis": {
+          "enum": [
+            "DISPLAY_ONLY",
+            "COMMUNICATION_IMPACT",
+            "WHILE_PRESENT",
+            "NOT_ALERT"
+          ],
+          "title": "Period Basis",
+          "type": "string"
+        },
+        "selector_semantics": {
+          "const": "OR_OF_COMPLETE_CONJUNCTIONS",
+          "default": "OR_OF_COMPLETE_CONJUNCTIONS",
+          "title": "Selector Semantics",
+          "type": "string"
+        },
+        "service_restored": {
+          "const": "NOT_ASSESSED",
+          "default": "NOT_ASSESSED",
+          "title": "Service Restored",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "entity_id",
+        "retained_fields",
+        "content_sha256",
+        "alert",
+        "period_basis"
+      ],
+      "title": "GtfsEntity",
+      "type": "object"
+    },
+    "GtfsSnapshot": {
+      "additionalProperties": false,
+      "properties": {
+        "context": {
+          "$ref": "#/$defs/GtfsContext"
+        },
+        "observed_sha256": {
+          "title": "Observed Sha256",
+          "type": "string"
+        },
+        "source_timestamp": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Timestamp"
+        },
+        "retained_header": {
+          "additionalProperties": true,
+          "title": "Retained Header",
+          "type": "object"
+        },
+        "entities": {
+          "items": {
+            "$ref": "#/$defs/GtfsEntity"
+          },
+          "title": "Entities",
+          "type": "array"
+        },
+        "issues": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Issues",
+          "type": "array"
+        },
+        "context_gaps": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Context Gaps",
+          "type": "array"
+        },
+        "complete_bound_feed": {
+          "default": false,
+          "title": "Complete Bound Feed",
+          "type": "boolean"
+        },
+        "known_period_fields": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Known Period Fields",
+          "type": "array"
+        }
+      },
+      "required": [
+        "context",
+        "observed_sha256"
+      ],
+      "title": "GtfsSnapshot",
+      "type": "object"
+    },
+    "StaticScope": {
+      "additionalProperties": false,
+      "properties": {
+        "dataset_id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Dataset Id",
+          "type": "string"
+        },
+        "feed_version": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Feed Version",
+          "type": "string"
+        },
+        "zip_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Zip Sha256",
+          "type": "string"
+        },
+        "context_receipt_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Context Receipt Sha256",
+          "type": "string"
+        },
+        "realtime_endpoint": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Realtime Endpoint",
+          "type": "string"
+        },
+        "valid_from": {
+          "format": "date-time",
+          "title": "Valid From",
+          "type": "string"
+        },
+        "valid_until": {
+          "format": "date-time",
+          "title": "Valid Until",
+          "type": "string"
+        },
+        "proof": {
+          "enum": [
+            "PUBLISHER_DECLARED_LINKAGE",
+            "REALTIME_VERSION_MATCH"
+          ],
+          "title": "Proof",
+          "type": "string"
+        }
+      },
+      "required": [
+        "dataset_id",
+        "feed_version",
+        "zip_sha256",
+        "context_receipt_sha256",
+        "realtime_endpoint",
+        "valid_from",
+        "valid_until",
+        "proof"
+      ],
+      "title": "StaticScope",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "snapshots": {
+      "items": {
+        "$ref": "#/$defs/GtfsSnapshot"
+      },
+      "title": "Snapshots",
+      "type": "array"
+    },
+    "candidates": {
+      "items": {
+        "$ref": "#/$defs/GtfsCandidate"
+      },
+      "title": "Candidates",
+      "type": "array"
+    },
+    "benchmark_eligibility": {
+      "const": "NOT_ASSESSED",
+      "default": "NOT_ASSESSED",
+      "title": "Benchmark Eligibility",
+      "type": "string"
+    }
+  },
+  "required": [
+    "snapshots",
+    "candidates"
+  ],
+  "title": "GtfsInspection",
+  "type": "object"
+}

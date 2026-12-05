@@ -1,0 +1,2809 @@
+{
+  "version": "nws-advertised-cap-body-v1",
+  "card_id": "seq3-nws-cap-renewal-20261014-v2",
+  "capture_store": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/nws_body_v2/seq3-nws-cap-renewal-20261014-v2",
+  "status": "PROPOSED",
+  "parent_proposal_sha256": null,
+  "index": {
+    "store": "data/collection_v1/seq3-intake-20261014T051154Z",
+    "attempt_id": "7eee50faad7944ed9ae1cdfe71fee858",
+    "config_sha256": "1ef4d4a2e8ec262744ec603f7df7be5b6dd085ea36559556a6efde77a6719fac",
+    "body_sha256": "23803af35ff7b0871d3a6de8cdd42b34bd0614266dd53a49bb89f4140540edaf"
+  },
+  "collection_manifest": {
+    "path": "outputs/nws_body_capture_v2/collection_manifest_proposed.json",
+    "sha256": "ceb42f35aa2e50b2c4983c3cd4cf538368309bf440c1af8d59854d3831c7ed6b"
+  },
+  "starts_at": "2026-10-14T20:00:00Z",
+  "ends_at": "2026-10-15T00:00:00Z",
+  "max_requests": 64,
+  "max_response_bytes": 5000000,
+  "max_total_bytes": 64000000,
+  "max_wall_seconds": 180,
+  "timeout_seconds": 20,
+  "retries": 0,
+  "redirects": false,
+  "accept": "application/cap+xml",
+  "accept_encoding": "identity",
+  "selection_rule": "ADVERTISED_CURRENT_AND_REFERENCE_URLS_UTF8_SORT_DEDUP_PREFIX",
+  "selected": [
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0-KEEPALIVE-4097",
+      "provenance": [
+        "/features/3/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.02780fe85f65affcb394c515cc8f0a6b5cbbda64.001.1",
+      "provenance": [
+        "/features/7/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.04657f344162e73e196443b6d34908436bd8bff6.001.1",
+      "provenance": [
+        "/features/41/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.062920a737f1339d13ad28a126651570ad2d8b06.006.1",
+      "provenance": [
+        "/features/155/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.062920a737f1339d13ad28a126651570ad2d8b06.007.1",
+      "provenance": [
+        "/features/157/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.062920a737f1339d13ad28a126651570ad2d8b06.010.1",
+      "provenance": [
+        "/features/156/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.062920a737f1339d13ad28a126651570ad2d8b06.014.1",
+      "provenance": [
+        "/features/158/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.062920a737f1339d13ad28a126651570ad2d8b06.017.1",
+      "provenance": [
+        "/features/159/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.062920a737f1339d13ad28a126651570ad2d8b06.019.1",
+      "provenance": [
+        "/features/160/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.06ee7dc1ce210286912573178c40ec10327d6b70.001.1",
+      "provenance": [
+        "/features/19/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.08765b066bea08b7f6da457a865a16f8477513ff.001.1",
+      "provenance": [
+        "/features/233/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.08765b066bea08b7f6da457a865a16f8477513ff.002.1",
+      "provenance": [
+        "/features/232/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.09ecfd3d1219bbd797ed42b2beb017676c16b464.001.1",
+      "provenance": [
+        "/features/194/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.09ecfd3d1219bbd797ed42b2beb017676c16b464.002.1",
+      "provenance": [
+        "/features/193/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0ddca9777f0071d8ae4833bb867e0d47bd4ef26d.007.1",
+      "provenance": [
+        "/features/269/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0ddca9777f0071d8ae4833bb867e0d47bd4ef26d.010.1",
+      "provenance": [
+        "/features/271/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0ddca9777f0071d8ae4833bb867e0d47bd4ef26d.019.1",
+      "provenance": [
+        "/features/270/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.0dfbc26a13abbc6d5a460490b531f28ac716139d.001.1",
+      "provenance": [
+        "/features/11/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.131bc9690277476af4689c34f97c3220e7f39576.001.1",
+      "provenance": [
+        "/features/221/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.131bc9690277476af4689c34f97c3220e7f39576.002.1",
+      "provenance": [
+        "/features/222/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.13952120eba61e9b4d894aabc60e155175332c4a.001.1",
+      "provenance": [
+        "/features/33/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.164ec712c639893e0132d257006c99c99aa61b30.001.1",
+      "provenance": [
+        "/features/112/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.164ec712c639893e0132d257006c99c99aa61b30.002.1",
+      "provenance": [
+        "/features/113/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.001.2",
+      "provenance": [
+        "/features/77/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.001.3",
+      "provenance": [
+        "/features/61/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.001.4",
+      "provenance": [
+        "/features/95/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.002.1",
+      "provenance": [
+        "/features/76/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.002.2",
+      "provenance": [
+        "/features/84/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.002.3",
+      "provenance": [
+        "/features/62/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.002.4",
+      "provenance": [
+        "/features/75/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.002.5",
+      "provenance": [
+        "/features/60/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.003.1",
+      "provenance": [
+        "/features/96/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.003.2",
+      "provenance": [
+        "/features/85/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.003.3",
+      "provenance": [
+        "/features/67/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.003.4",
+      "provenance": [
+        "/features/68/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.004.1",
+      "provenance": [
+        "/features/86/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.004.2",
+      "provenance": [
+        "/features/89/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.004.3",
+      "provenance": [
+        "/features/64/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.005.1",
+      "provenance": [
+        "/features/63/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.005.2",
+      "provenance": [
+        "/features/72/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.005.3",
+      "provenance": [
+        "/features/79/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.006.1",
+      "provenance": [
+        "/features/83/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.006.2",
+      "provenance": [
+        "/features/91/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.006.3",
+      "provenance": [
+        "/features/78/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.007.1",
+      "provenance": [
+        "/features/71/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.007.2",
+      "provenance": [
+        "/features/92/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.007.3",
+      "provenance": [
+        "/features/82/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.008.1",
+      "provenance": [
+        "/features/65/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.008.2",
+      "provenance": [
+        "/features/90/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.008.3",
+      "provenance": [
+        "/features/70/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.009.1",
+      "provenance": [
+        "/features/74/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.009.2",
+      "provenance": [
+        "/features/73/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.009.3",
+      "provenance": [
+        "/features/88/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.010.1",
+      "provenance": [
+        "/features/87/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.010.2",
+      "provenance": [
+        "/features/94/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.011.1",
+      "provenance": [
+        "/features/80/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.011.2",
+      "provenance": [
+        "/features/69/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.012.1",
+      "provenance": [
+        "/features/66/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.012.2",
+      "provenance": [
+        "/features/93/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.013.1",
+      "provenance": [
+        "/features/81/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.014.1",
+      "provenance": [
+        "/features/101/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.015.1",
+      "provenance": [
+        "/features/98/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.016.1",
+      "provenance": [
+        "/features/102/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.017.1",
+      "provenance": [
+        "/features/99/id"
+      ]
+    }
+  ],
+  "omitted": [
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.018.1",
+      "provenance": [
+        "/features/97/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.019.1",
+      "provenance": [
+        "/features/100/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1cc682bf69443d001657392fb9f23d1b2a46bd3b.001.1",
+      "provenance": [
+        "/features/225/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1cc682bf69443d001657392fb9f23d1b2a46bd3b.002.1",
+      "provenance": [
+        "/features/224/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.23508bb8327f20900089f335d7b8e7edb76ab9a9.001.2",
+      "provenance": [
+        "/features/227/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.28f7c717e113b2f93a42fa7737e76322f3fbe8cf.001.1",
+      "provenance": [
+        "/features/187/properties/references/2/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.28f7c717e113b2f93a42fa7737e76322f3fbe8cf.002.1",
+      "provenance": [
+        "/features/187/properties/references/3/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.294b13e4da1c03a7c756867da373f03d8875add0.001.1",
+      "provenance": [
+        "/features/219/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2a8193d5f0b678b05058a304fe4fa7a88254ffc2.001.1",
+      "provenance": [
+        "/features/28/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2a8193d5f0b678b05058a304fe4fa7a88254ffc2.002.1",
+      "provenance": [
+        "/features/27/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2a8c31a227fb1565a755e6cf326018ecb9804069.001.1",
+      "provenance": [
+        "/features/194/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2a8c31a227fb1565a755e6cf326018ecb9804069.002.1",
+      "provenance": [
+        "/features/193/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2a8f79757e2c58a52dddfbf41e4f8f89517eb83b.001.1",
+      "provenance": [
+        "/features/186/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2a9643b2f934a0b973eec03ab24a90c84add39b2.001.1",
+      "provenance": [
+        "/features/14/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2a9643b2f934a0b973eec03ab24a90c84add39b2.002.1",
+      "provenance": [
+        "/features/15/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.2e4bd8f82f0872defd151ad7dbc134cc906c1e41.001.1",
+      "provenance": [
+        "/features/203/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.301a4903a01d57d0eb28e580c14244984960d01d.001.1",
+      "provenance": [
+        "/features/111/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.30c73ac21b4c893cbb6ebdff4f28390091f5fdf1.001.1",
+      "provenance": [
+        "/features/59/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.30c73ac21b4c893cbb6ebdff4f28390091f5fdf1.002.1",
+      "provenance": [
+        "/features/57/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.30c73ac21b4c893cbb6ebdff4f28390091f5fdf1.003.1",
+      "provenance": [
+        "/features/58/properties/references/2/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.31031cc3fc05241e5dd8765cedc5ae14f6d712d9.001.1",
+      "provenance": [
+        "/features/10/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.369fa33acdbb6c517fb406e2e145fb5779500d6a.001.1",
+      "provenance": [
+        "/features/107/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.36f0b9869957f32abc2217b1c762444658b56b34.001.1",
+      "provenance": [
+        "/features/46/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.36f0b9869957f32abc2217b1c762444658b56b34.002.1",
+      "provenance": [
+        "/features/47/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.372aca759990fe9541fdc8eb60f23c3f100255e2.002.1",
+      "provenance": [
+        "/features/169/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.372aca759990fe9541fdc8eb60f23c3f100255e2.003.1",
+      "provenance": [
+        "/features/180/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.372aca759990fe9541fdc8eb60f23c3f100255e2.004.1",
+      "provenance": [
+        "/features/177/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.372aca759990fe9541fdc8eb60f23c3f100255e2.005.1",
+      "provenance": [
+        "/features/178/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.372aca759990fe9541fdc8eb60f23c3f100255e2.006.1",
+      "provenance": [
+        "/features/167/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.372aca759990fe9541fdc8eb60f23c3f100255e2.009.1",
+      "provenance": [
+        "/features/176/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.372aca759990fe9541fdc8eb60f23c3f100255e2.010.1",
+      "provenance": [
+        "/features/175/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.372aca759990fe9541fdc8eb60f23c3f100255e2.015.1",
+      "provenance": [
+        "/features/181/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.372aca759990fe9541fdc8eb60f23c3f100255e2.016.1",
+      "provenance": [
+        "/features/182/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.372aca759990fe9541fdc8eb60f23c3f100255e2.017.1",
+      "provenance": [
+        "/features/171/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.372aca759990fe9541fdc8eb60f23c3f100255e2.018.1",
+      "provenance": [
+        "/features/170/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.372aca759990fe9541fdc8eb60f23c3f100255e2.019.1",
+      "provenance": [
+        "/features/172/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.372aca759990fe9541fdc8eb60f23c3f100255e2.020.1",
+      "provenance": [
+        "/features/179/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.372aca759990fe9541fdc8eb60f23c3f100255e2.021.1",
+      "provenance": [
+        "/features/173/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.372aca759990fe9541fdc8eb60f23c3f100255e2.022.1",
+      "provenance": [
+        "/features/168/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.372aca759990fe9541fdc8eb60f23c3f100255e2.023.1",
+      "provenance": [
+        "/features/174/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.372aca759990fe9541fdc8eb60f23c3f100255e2.024.1",
+      "provenance": [
+        "/features/183/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.372aca759990fe9541fdc8eb60f23c3f100255e2.025.1",
+      "provenance": [
+        "/features/184/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3bbb3938ef5cd787b6ac709fa93c58d35085dc3d.001.1",
+      "provenance": [
+        "/features/224/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.408ec409382cd2e416897a1478935d0a8321fcde.001.2",
+      "provenance": [
+        "/features/216/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.408ec409382cd2e416897a1478935d0a8321fcde.002.1",
+      "provenance": [
+        "/features/218/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.408ec409382cd2e416897a1478935d0a8321fcde.003.1",
+      "provenance": [
+        "/features/217/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.413e98ff71354a2dea32b30c7d8745d8648d4e90.001.2",
+      "provenance": [
+        "/features/106/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.42717a0e73d2f22e1383763bd0060fd379101b1e.001.1",
+      "provenance": [
+        "/features/27/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.428dcb0cb66bc10da8b40d747dfe0e14c1d232a5.001.1",
+      "provenance": [
+        "/features/4/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.428dcb0cb66bc10da8b40d747dfe0e14c1d232a5.002.1",
+      "provenance": [
+        "/features/5/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.429d1620c8c0b42cdc9019b21efa3a50545c189a.001.1",
+      "provenance": [
+        "/features/44/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.49a570ea5534d6c7a0c34febaf061fefa9f8903e.001.1",
+      "provenance": [
+        "/features/30/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4b402a68abd00918352d639bc80053001a14bd2a.001.1",
+      "provenance": [
+        "/features/201/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.4f375478f31ae97ed68c76cf17140ab160ed1782.001.1",
+      "provenance": [
+        "/features/199/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.512a60459e9aa500539b6642cc4efd67990007fc.001.1",
+      "provenance": [
+        "/features/200/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.515a4d7892c659226e3e699848776a063c9c1887.001.1",
+      "provenance": [
+        "/features/110/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.52b722abfb7ac377d90ad07d7ef6e48da3d94144.001.1",
+      "provenance": [
+        "/features/202/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.52f33aeb35a2509300aa8574a2d25b9bed0b847a.001.1",
+      "provenance": [
+        "/features/2/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.54d9354029d50743053437aefa4169ecfe6eb5a1.001.1",
+      "provenance": [
+        "/features/48/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.54d9354029d50743053437aefa4169ecfe6eb5a1.002.1",
+      "provenance": [
+        "/features/49/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5756e1dea16eee6767839fdb95f031f35e142dbf.001.1",
+      "provenance": [
+        "/features/191/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5756e1dea16eee6767839fdb95f031f35e142dbf.002.1",
+      "provenance": [
+        "/features/190/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5756e1dea16eee6767839fdb95f031f35e142dbf.003.1",
+      "provenance": [
+        "/features/189/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5ac539fbf2f119017495a7f64cfeb21e744be486.001.1",
+      "provenance": [
+        "/features/40/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5e0f734b744f7668fb4ce4d3d32ee298e08b13af.012.1",
+      "provenance": [
+        "/features/274/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5fefdd872e7a3c49a4346e8b444ff2e2312eb6c7.001.1",
+      "provenance": [
+        "/features/118/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.608ead2e3c35b962727310e1375ac77410237dd0.001.1",
+      "provenance": [
+        "/features/15/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.61033eb2150a832a29fc317c0cd7cbd8d8c8a46b.001.1",
+      "provenance": [
+        "/features/116/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.61033eb2150a832a29fc317c0cd7cbd8d8c8a46b.002.1",
+      "provenance": [
+        "/features/117/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.61033eb2150a832a29fc317c0cd7cbd8d8c8a46b.003.1",
+      "provenance": [
+        "/features/115/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.001.3",
+      "provenance": [
+        "/features/77/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.001.5",
+      "provenance": [
+        "/features/61/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.001.6",
+      "provenance": [
+        "/features/95/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.002.2",
+      "provenance": [
+        "/features/96/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.002.3",
+      "provenance": [
+        "/features/85/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.002.4",
+      "provenance": [
+        "/features/67/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.002.5",
+      "provenance": [
+        "/features/68/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.003.1",
+      "provenance": [
+        "/features/63/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.003.3",
+      "provenance": [
+        "/features/72/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.003.4",
+      "provenance": [
+        "/features/79/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.004.2",
+      "provenance": [
+        "/features/80/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.004.3",
+      "provenance": [
+        "/features/69/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.005.2",
+      "provenance": [
+        "/features/66/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.005.3",
+      "provenance": [
+        "/features/93/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.006.1",
+      "provenance": [
+        "/features/76/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.006.2",
+      "provenance": [
+        "/features/84/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.006.3",
+      "provenance": [
+        "/features/62/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.006.4",
+      "provenance": [
+        "/features/75/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.006.5",
+      "provenance": [
+        "/features/60/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.007.1",
+      "provenance": [
+        "/features/83/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.007.2",
+      "provenance": [
+        "/features/91/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.007.3",
+      "provenance": [
+        "/features/78/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.008.1",
+      "provenance": [
+        "/features/86/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.008.2",
+      "provenance": [
+        "/features/89/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.008.3",
+      "provenance": [
+        "/features/64/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.009.1",
+      "provenance": [
+        "/features/74/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.009.2",
+      "provenance": [
+        "/features/73/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.009.3",
+      "provenance": [
+        "/features/88/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.010.1",
+      "provenance": [
+        "/features/71/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.010.2",
+      "provenance": [
+        "/features/92/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.010.3",
+      "provenance": [
+        "/features/82/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.011.1",
+      "provenance": [
+        "/features/65/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.011.2",
+      "provenance": [
+        "/features/90/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.011.3",
+      "provenance": [
+        "/features/70/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.012.1",
+      "provenance": [
+        "/features/87/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.012.2",
+      "provenance": [
+        "/features/94/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.013.1",
+      "provenance": [
+        "/features/102/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.014.1",
+      "provenance": [
+        "/features/99/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.015.1",
+      "provenance": [
+        "/features/81/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.016.1",
+      "provenance": [
+        "/features/101/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.017.1",
+      "provenance": [
+        "/features/98/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.018.1",
+      "provenance": [
+        "/features/97/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.019.1",
+      "provenance": [
+        "/features/99/properties/references/2/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.020.1",
+      "provenance": [
+        "/features/100/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6647e45c107c9d72e5b04add0d9cd7a504e88c39.001.1",
+      "provenance": [
+        "/features/201/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.69f2a38383896eb700a42a2eb620778f49331d76.001.1",
+      "provenance": [
+        "/features/49/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.69f2a38383896eb700a42a2eb620778f49331d76.002.1",
+      "provenance": [
+        "/features/48/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6aefdcedbc5a3585e5495f067d5a88fc47a4f2ed.001.1",
+      "provenance": [
+        "/features/34/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6b7b825b7a6352b91b463d5c3ec10d38820484fc.001.1",
+      "provenance": [
+        "/features/38/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6b7b825b7a6352b91b463d5c3ec10d38820484fc.002.1",
+      "provenance": [
+        "/features/39/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6ba80f422e16ac0722fc45561934b5554639b17d.001.1",
+      "provenance": [
+        "/features/29/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6c78c16df1eb23a79bb77bfd69b6149bff8057a2.002.1",
+      "provenance": [
+        "/features/197/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6c78c16df1eb23a79bb77bfd69b6149bff8057a2.003.1",
+      "provenance": [
+        "/features/198/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6e558aea5306499d17a7e33a4700d62353d1accf.002.1",
+      "provenance": [
+        "/features/166/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6e558aea5306499d17a7e33a4700d62353d1accf.003.1",
+      "provenance": [
+        "/features/165/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.70903b56cdf0c79153fc5e7a28f4f0d28f926ef0.001.1",
+      "provenance": [
+        "/features/235/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.70903b56cdf0c79153fc5e7a28f4f0d28f926ef0.002.1",
+      "provenance": [
+        "/features/234/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.70f7468aefeb7e39a6fcf5a97d48a59cfe7a8682.001.1",
+      "provenance": [
+        "/features/37/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7121961d0e2f5377cef9985384357279399a8d6f.001.1",
+      "provenance": [
+        "/features/44/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7142704ef99fb8cf9400c2ae2b3119703f47207f.001.1",
+      "provenance": [
+        "/features/1/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.718ed1bc814e98c49b3d4af9ceb3065ab2fbefeb.001.1",
+      "provenance": [
+        "/features/16/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7374cb4e75b6119f05b7d827e0a4bdc6f319ae54.001.1",
+      "provenance": [
+        "/features/192/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7414d44ef8a33988ac09b31b44c38b584c49a611.001.1",
+      "provenance": [
+        "/features/114/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.75693be162eb55277d2d6c8e7a2833d55782c9aa.001.1",
+      "provenance": [
+        "/features/272/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.75693be162eb55277d2d6c8e7a2833d55782c9aa.006.1",
+      "provenance": [
+        "/features/273/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.77790504170834393df0301efa14c494a0b93981.001.1",
+      "provenance": [
+        "/features/1/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.79430e0c9b12b9c3f003bb4317f1ef387bbdd1db.001.1",
+      "provenance": [
+        "/features/208/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.79430e0c9b12b9c3f003bb4317f1ef387bbdd1db.002.1",
+      "provenance": [
+        "/features/209/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7f08d3fa3959319a9f023ef0ad1d7625ca506071.001.1",
+      "provenance": [
+        "/features/118/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7f0c7b3cace6625c72dae20f8febb6c14e8338d1.001.1",
+      "provenance": [
+        "/features/162/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7f0c7b3cace6625c72dae20f8febb6c14e8338d1.002.1",
+      "provenance": [
+        "/features/161/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7f0c7b3cace6625c72dae20f8febb6c14e8338d1.006.1",
+      "provenance": [
+        "/features/164/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7f0c7b3cace6625c72dae20f8febb6c14e8338d1.007.1",
+      "provenance": [
+        "/features/163/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.86810f4b73e97bac74712fd915fe3628a601ad58.001.1",
+      "provenance": [
+        "/features/54/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.86810f4b73e97bac74712fd915fe3628a601ad58.002.1",
+      "provenance": [
+        "/features/53/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.86810f4b73e97bac74712fd915fe3628a601ad58.003.1",
+      "provenance": [
+        "/features/52/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.86810f4b73e97bac74712fd915fe3628a601ad58.004.1",
+      "provenance": [
+        "/features/55/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.86d84a7930815429f60004546193eff4845e923d.002.1",
+      "provenance": [
+        "/features/192/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.86e5ca154ce010d13141ad4199d0f6fac1291abb.001.1",
+      "provenance": [
+        "/features/103/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8a368c9d42ef1e1b52e1e249676078ee2bb68528.001.1",
+      "provenance": [
+        "/features/215/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8a368c9d42ef1e1b52e1e249676078ee2bb68528.001.2",
+      "provenance": [
+        "/features/213/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8a368c9d42ef1e1b52e1e249676078ee2bb68528.002.1",
+      "provenance": [
+        "/features/212/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8a368c9d42ef1e1b52e1e249676078ee2bb68528.003.1",
+      "provenance": [
+        "/features/214/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8a368c9d42ef1e1b52e1e249676078ee2bb68528.004.1",
+      "provenance": [
+        "/features/211/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8b94c7ad69604590a75e91c6abc9cc06e14e2722.001.1",
+      "provenance": [
+        "/features/230/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e15595ac38991a25d6cbdd3951d992decef60b7.001.1",
+      "provenance": [
+        "/features/307/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.002.1",
+      "provenance": [
+        "/features/132/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.003.1",
+      "provenance": [
+        "/features/138/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.004.1",
+      "provenance": [
+        "/features/146/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.005.1",
+      "provenance": [
+        "/features/127/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.006.1",
+      "provenance": [
+        "/features/125/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.007.1",
+      "provenance": [
+        "/features/122/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.008.1",
+      "provenance": [
+        "/features/124/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.009.1",
+      "provenance": [
+        "/features/126/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.010.1",
+      "provenance": [
+        "/features/121/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.011.1",
+      "provenance": [
+        "/features/120/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.012.1",
+      "provenance": [
+        "/features/123/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.013.1",
+      "provenance": [
+        "/features/119/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.014.1",
+      "provenance": [
+        "/features/141/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.015.1",
+      "provenance": [
+        "/features/137/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.016.1",
+      "provenance": [
+        "/features/128/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.017.1",
+      "provenance": [
+        "/features/131/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.018.1",
+      "provenance": [
+        "/features/151/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.019.1",
+      "provenance": [
+        "/features/149/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.020.1",
+      "provenance": [
+        "/features/144/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.021.1",
+      "provenance": [
+        "/features/133/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.022.1",
+      "provenance": [
+        "/features/148/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.023.1",
+      "provenance": [
+        "/features/129/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.024.1",
+      "provenance": [
+        "/features/154/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.025.1",
+      "provenance": [
+        "/features/153/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.026.1",
+      "provenance": [
+        "/features/136/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.027.1",
+      "provenance": [
+        "/features/134/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.028.1",
+      "provenance": [
+        "/features/142/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.029.1",
+      "provenance": [
+        "/features/150/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.030.1",
+      "provenance": [
+        "/features/147/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.031.1",
+      "provenance": [
+        "/features/130/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.032.1",
+      "provenance": [
+        "/features/135/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.033.1",
+      "provenance": [
+        "/features/143/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.034.1",
+      "provenance": [
+        "/features/140/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.035.1",
+      "provenance": [
+        "/features/145/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.036.1",
+      "provenance": [
+        "/features/139/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e467ef3f2d5f673091e5d9123eed185db8a27b6.037.1",
+      "provenance": [
+        "/features/152/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.8e84aa47d179e9f5ba10ee36dc4eda5ddafc6e1a.001.1",
+      "provenance": [
+        "/features/17/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.90c8b4a39229c8960698acd5bcbeafcb4015786f.001.1",
+      "provenance": [
+        "/features/200/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9450a7899d0658981a65fc97e4b915b31eb9bf7d.001.1",
+      "provenance": [
+        "/features/109/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9450a7899d0658981a65fc97e4b915b31eb9bf7d.002.1",
+      "provenance": [
+        "/features/108/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9452fdfdf25aa30d9c3b5fc48864e39d347e3879.001.1",
+      "provenance": [
+        "/features/105/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9452fdfdf25aa30d9c3b5fc48864e39d347e3879.002.1",
+      "provenance": [
+        "/features/104/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.94c39ebf9df775340f8e5a6920199270a526f143.001.1",
+      "provenance": [
+        "/features/292/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.96fba19696ffb6f1879646aa387e13a0fa4b07dc.002.1",
+      "provenance": [
+        "/features/291/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.96fba19696ffb6f1879646aa387e13a0fa4b07dc.003.1",
+      "provenance": [
+        "/features/290/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9bbe987a3f2bc9745311d5a224438adc80fc59de.001.1",
+      "provenance": [
+        "/features/109/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9bbe987a3f2bc9745311d5a224438adc80fc59de.002.1",
+      "provenance": [
+        "/features/108/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.9c8f1d1daf898f2c6d14dc32a1df4f59e1698bc2.001.1",
+      "provenance": [
+        "/features/25/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a3cee75efc007065429422b5219dddd83b526771.002.1",
+      "provenance": [
+        "/features/58/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a3de434c6cd0848eda97aadae2faea73c939cef2.001.1",
+      "provenance": [
+        "/features/105/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a3de434c6cd0848eda97aadae2faea73c939cef2.002.1",
+      "provenance": [
+        "/features/104/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a43cc6868cb552933b5ac01ef29d2a456ca69546.001.1",
+      "provenance": [
+        "/features/58/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a47f670670a978aab65472724fccb73532023f1b.001.1",
+      "provenance": [
+        "/features/9/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a541c5fa08ef052124086c57038dfaefd9cd2e09.001.2",
+      "provenance": [
+        "/features/18/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a5e852ef9698fa56eca85fe7f2191732c1e9f89b.001.1",
+      "provenance": [
+        "/features/113/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a6a94330e68403876cacf9a9d67d18686a5d55b7.002.1",
+      "provenance": [
+        "/features/289/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a6a94330e68403876cacf9a9d67d18686a5d55b7.003.1",
+      "provenance": [
+        "/features/275/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a6a94330e68403876cacf9a9d67d18686a5d55b7.004.1",
+      "provenance": [
+        "/features/285/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a6a94330e68403876cacf9a9d67d18686a5d55b7.005.1",
+      "provenance": [
+        "/features/277/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a6a94330e68403876cacf9a9d67d18686a5d55b7.006.1",
+      "provenance": [
+        "/features/281/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a6a94330e68403876cacf9a9d67d18686a5d55b7.015.1",
+      "provenance": [
+        "/features/284/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a6a94330e68403876cacf9a9d67d18686a5d55b7.016.1",
+      "provenance": [
+        "/features/276/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a6a94330e68403876cacf9a9d67d18686a5d55b7.017.1",
+      "provenance": [
+        "/features/287/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a6a94330e68403876cacf9a9d67d18686a5d55b7.018.1",
+      "provenance": [
+        "/features/286/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a6a94330e68403876cacf9a9d67d18686a5d55b7.019.1",
+      "provenance": [
+        "/features/282/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a6a94330e68403876cacf9a9d67d18686a5d55b7.020.1",
+      "provenance": [
+        "/features/279/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a6a94330e68403876cacf9a9d67d18686a5d55b7.021.1",
+      "provenance": [
+        "/features/283/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a6a94330e68403876cacf9a9d67d18686a5d55b7.022.1",
+      "provenance": [
+        "/features/280/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a6a94330e68403876cacf9a9d67d18686a5d55b7.023.1",
+      "provenance": [
+        "/features/278/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a6a94330e68403876cacf9a9d67d18686a5d55b7.024.1",
+      "provenance": [
+        "/features/288/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a765d3398509331f953d27f49d7d499407ca1c98.001.1",
+      "provenance": [
+        "/features/41/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a7a2eae6e7bfd087d9e26c93e77b1be6857c76a5.001.1",
+      "provenance": [
+        "/features/19/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a896035dcdd51d8e808a9dd7524e070c4f996309.001.4",
+      "provenance": [
+        "/features/77/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a896035dcdd51d8e808a9dd7524e070c4f996309.001.5",
+      "provenance": [
+        "/features/61/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a896035dcdd51d8e808a9dd7524e070c4f996309.001.6",
+      "provenance": [
+        "/features/95/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a896035dcdd51d8e808a9dd7524e070c4f996309.002.2",
+      "provenance": [
+        "/features/72/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a896035dcdd51d8e808a9dd7524e070c4f996309.002.3",
+      "provenance": [
+        "/features/79/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a896035dcdd51d8e808a9dd7524e070c4f996309.003.2",
+      "provenance": [
+        "/features/66/properties/references/0/@id",
+        "/features/80/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a896035dcdd51d8e808a9dd7524e070c4f996309.003.3",
+      "provenance": [
+        "/features/69/properties/references/0/@id",
+        "/features/93/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a896035dcdd51d8e808a9dd7524e070c4f996309.004.1",
+      "provenance": [
+        "/features/71/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a896035dcdd51d8e808a9dd7524e070c4f996309.004.2",
+      "provenance": [
+        "/features/92/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a896035dcdd51d8e808a9dd7524e070c4f996309.004.3",
+      "provenance": [
+        "/features/82/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a896035dcdd51d8e808a9dd7524e070c4f996309.005.1",
+      "provenance": [
+        "/features/76/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a896035dcdd51d8e808a9dd7524e070c4f996309.005.2",
+      "provenance": [
+        "/features/75/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a896035dcdd51d8e808a9dd7524e070c4f996309.005.3",
+      "provenance": [
+        "/features/60/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a896035dcdd51d8e808a9dd7524e070c4f996309.006.1",
+      "provenance": [
+        "/features/65/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a896035dcdd51d8e808a9dd7524e070c4f996309.006.2",
+      "provenance": [
+        "/features/90/properties/references/0/@id",
+        "/features/96/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a896035dcdd51d8e808a9dd7524e070c4f996309.006.3",
+      "provenance": [
+        "/features/68/properties/references/0/@id",
+        "/features/70/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a896035dcdd51d8e808a9dd7524e070c4f996309.007.1",
+      "provenance": [
+        "/features/74/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a896035dcdd51d8e808a9dd7524e070c4f996309.007.2",
+      "provenance": [
+        "/features/73/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a896035dcdd51d8e808a9dd7524e070c4f996309.007.3",
+      "provenance": [
+        "/features/88/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a896035dcdd51d8e808a9dd7524e070c4f996309.008.1",
+      "provenance": [
+        "/features/87/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a896035dcdd51d8e808a9dd7524e070c4f996309.008.2",
+      "provenance": [
+        "/features/94/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a896035dcdd51d8e808a9dd7524e070c4f996309.009.1",
+      "provenance": [
+        "/features/81/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a896035dcdd51d8e808a9dd7524e070c4f996309.010.1",
+      "provenance": [
+        "/features/78/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a896035dcdd51d8e808a9dd7524e070c4f996309.011.1",
+      "provenance": [
+        "/features/101/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a896035dcdd51d8e808a9dd7524e070c4f996309.012.1",
+      "provenance": [
+        "/features/64/properties/references/0/@id",
+        "/features/99/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a896035dcdd51d8e808a9dd7524e070c4f996309.013.1",
+      "provenance": [
+        "/features/98/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a896035dcdd51d8e808a9dd7524e070c4f996309.014.1",
+      "provenance": [
+        "/features/97/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a896035dcdd51d8e808a9dd7524e070c4f996309.015.1",
+      "provenance": [
+        "/features/100/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a95f4a93f561f9d82ede840eb3b5b4dbe4e7df7b.001.1",
+      "provenance": [
+        "/features/106/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.a9ba3efde11507c2414febc612c01feff810c718.001.1",
+      "provenance": [
+        "/features/16/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aa1953655a69c9d2c7998d6c968bcbc9efdc4554.001.1",
+      "provenance": [
+        "/features/12/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.aac965e749255993a3a0425022f37abdc68dd42b.001.1",
+      "provenance": [
+        "/features/232/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.acb5dfc8f7023d785f51f94a9c593a446acd166a.001.1",
+      "provenance": [
+        "/features/223/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.acb5dfc8f7023d785f51f94a9c593a446acd166a.001.2",
+      "provenance": [
+        "/features/116/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.acb5dfc8f7023d785f51f94a9c593a446acd166a.002.1",
+      "provenance": [
+        "/features/116/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.acb5dfc8f7023d785f51f94a9c593a446acd166a.003.1",
+      "provenance": [
+        "/features/117/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.acb5dfc8f7023d785f51f94a9c593a446acd166a.004.1",
+      "provenance": [
+        "/features/115/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ad454169caed90d114c91fe747c873625bc96ecb.001.1",
+      "provenance": [
+        "/features/31/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b275105220c0cc95538a6f21422f9da112bd4a72.001.1",
+      "provenance": [
+        "/features/220/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b2a7209d31297c3f71b327abaecc0d2a205090f5.001.1",
+      "provenance": [
+        "/features/202/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b749867ad56ac0c9a2944ef631f4466d13aa2c0b.001.1",
+      "provenance": [
+        "/features/195/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bafc6b505f67b7ce8800dbd6b0f64c7a68a032f6.001.1",
+      "provenance": [
+        "/features/207/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bafc6b505f67b7ce8800dbd6b0f64c7a68a032f6.002.1",
+      "provenance": [
+        "/features/205/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bafc6b505f67b7ce8800dbd6b0f64c7a68a032f6.003.1",
+      "provenance": [
+        "/features/206/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bafc6b505f67b7ce8800dbd6b0f64c7a68a032f6.004.1",
+      "provenance": [
+        "/features/204/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bb09fb8d98d304279242407599c26d160bbf0ddd.001.1",
+      "provenance": [
+        "/features/50/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bc30555d3ba5ec4949874d85047961c20f8fcf4a.002.1",
+      "provenance": [
+        "/features/226/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bc30555d3ba5ec4949874d85047961c20f8fcf4a.003.1",
+      "provenance": [
+        "/features/227/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bc91784e870015cd7460441fdae5cc89e511d3c4.001.1",
+      "provenance": [
+        "/features/26/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bedcc7ed1eb5c6b1ee0f4dd2ecf3ef793ce00810.001.1",
+      "provenance": [
+        "/features/26/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.bf52437258aa9fcd48d72b4af81128ad282a0055.001.1",
+      "provenance": [
+        "/features/18/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c0c98e98b1a4a2757bdecfc84b4a5a5b086552d7.001.1",
+      "provenance": [
+        "/features/7/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c15fc8e96c6fd84f9d60dd6545f64b6b61c044e8.001.2",
+      "provenance": [
+        "/features/229/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c15fc8e96c6fd84f9d60dd6545f64b6b61c044e8.002.1",
+      "provenance": [
+        "/features/230/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c2f237643f9830256cce367afe0e39c336727474.001.1",
+      "provenance": [
+        "/features/21/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c2f237643f9830256cce367afe0e39c336727474.002.1",
+      "provenance": [
+        "/features/20/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c2f237643f9830256cce367afe0e39c336727474.003.1",
+      "provenance": [
+        "/features/24/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c2f237643f9830256cce367afe0e39c336727474.004.1",
+      "provenance": [
+        "/features/22/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c2f237643f9830256cce367afe0e39c336727474.005.1",
+      "provenance": [
+        "/features/23/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c4c645f0881f0aed2228e0f2ff77ec8005a6773c.001.1",
+      "provenance": [
+        "/features/0/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c65ee2d87928ffc6df2ba64cbf41cdca4d589e9e.001.1",
+      "provenance": [
+        "/features/33/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7a5bfe25f75e744994e55bbb0f07d0955cd5d32.001.1",
+      "provenance": [
+        "/features/6/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.002.1",
+      "provenance": [
+        "/features/260/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.003.1",
+      "provenance": [
+        "/features/237/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.004.1",
+      "provenance": [
+        "/features/236/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.005.1",
+      "provenance": [
+        "/features/249/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.006.1",
+      "provenance": [
+        "/features/243/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.007.1",
+      "provenance": [
+        "/features/238/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.008.1",
+      "provenance": [
+        "/features/255/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.009.1",
+      "provenance": [
+        "/features/268/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.010.1",
+      "provenance": [
+        "/features/261/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.011.1",
+      "provenance": [
+        "/features/240/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.012.1",
+      "provenance": [
+        "/features/262/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.013.1",
+      "provenance": [
+        "/features/265/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.014.1",
+      "provenance": [
+        "/features/254/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.015.1",
+      "provenance": [
+        "/features/242/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.016.1",
+      "provenance": [
+        "/features/246/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.017.1",
+      "provenance": [
+        "/features/264/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.018.1",
+      "provenance": [
+        "/features/263/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.019.1",
+      "provenance": [
+        "/features/259/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.020.1",
+      "provenance": [
+        "/features/251/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.021.1",
+      "provenance": [
+        "/features/244/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.022.1",
+      "provenance": [
+        "/features/252/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.023.1",
+      "provenance": [
+        "/features/256/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.024.1",
+      "provenance": [
+        "/features/245/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.025.1",
+      "provenance": [
+        "/features/258/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.026.1",
+      "provenance": [
+        "/features/248/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.027.1",
+      "provenance": [
+        "/features/257/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.028.1",
+      "provenance": [
+        "/features/247/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.030.1",
+      "provenance": [
+        "/features/239/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.031.1",
+      "provenance": [
+        "/features/250/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.032.1",
+      "provenance": [
+        "/features/253/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.033.1",
+      "provenance": [
+        "/features/241/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.035.1",
+      "provenance": [
+        "/features/266/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c7bc4714afe5a2c8531117f5d682794eddf9445c.037.1",
+      "provenance": [
+        "/features/267/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cacb082fe46e65e21cf29078d2437d1e542052ac.001.1",
+      "provenance": [
+        "/features/103/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cb587d40e03269ed6e2b4a56d57dfd82e49308d4.001.1",
+      "provenance": [
+        "/features/43/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cbef9c3026a986f547de13fa1d0e9490f56eee77.002.1",
+      "provenance": [
+        "/features/302/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cbef9c3026a986f547de13fa1d0e9490f56eee77.003.1",
+      "provenance": [
+        "/features/297/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cbef9c3026a986f547de13fa1d0e9490f56eee77.004.1",
+      "provenance": [
+        "/features/293/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cbef9c3026a986f547de13fa1d0e9490f56eee77.005.1",
+      "provenance": [
+        "/features/306/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cbef9c3026a986f547de13fa1d0e9490f56eee77.007.2",
+      "provenance": [
+        "/features/298/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cbef9c3026a986f547de13fa1d0e9490f56eee77.019.2",
+      "provenance": [
+        "/features/304/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cbef9c3026a986f547de13fa1d0e9490f56eee77.022.1",
+      "provenance": [
+        "/features/295/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cbef9c3026a986f547de13fa1d0e9490f56eee77.023.1",
+      "provenance": [
+        "/features/301/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cbef9c3026a986f547de13fa1d0e9490f56eee77.024.1",
+      "provenance": [
+        "/features/294/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cbef9c3026a986f547de13fa1d0e9490f56eee77.025.1",
+      "provenance": [
+        "/features/299/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cbef9c3026a986f547de13fa1d0e9490f56eee77.026.1",
+      "provenance": [
+        "/features/300/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cbef9c3026a986f547de13fa1d0e9490f56eee77.027.1",
+      "provenance": [
+        "/features/296/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cbef9c3026a986f547de13fa1d0e9490f56eee77.028.1",
+      "provenance": [
+        "/features/303/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cbef9c3026a986f547de13fa1d0e9490f56eee77.037.1",
+      "provenance": [
+        "/features/305/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cd4fcc2e324c1ea02757f8b08d9168ece24dc4ea.001.1",
+      "provenance": [
+        "/features/38/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cd4fcc2e324c1ea02757f8b08d9168ece24dc4ea.002.1",
+      "provenance": [
+        "/features/39/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cd53f7c516bb9a47ee51f72b5da42491bbee14e5.001.1",
+      "provenance": [
+        "/features/10/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cf8aa8bf231a11051ed758eea435dc1b1e048ab4.001.2",
+      "provenance": [
+        "/features/205/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cf8aa8bf231a11051ed758eea435dc1b1e048ab4.002.1",
+      "provenance": [
+        "/features/206/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cf8aa8bf231a11051ed758eea435dc1b1e048ab4.003.1",
+      "provenance": [
+        "/features/204/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d05a50a5feb457ab3c67d5f34ce47209ada09f81.001.1",
+      "provenance": [
+        "/features/45/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d1b58fdf26b0c576154b5fa98458ff6c126a28c2.001.1",
+      "provenance": [
+        "/features/11/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d309b9a97c5c9e6a7780815e8dc584e7f4a80c58.001.1",
+      "provenance": [
+        "/features/231/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d47cdebda3287d88c0454b971f967c390c12df6f.001.1",
+      "provenance": [
+        "/features/58/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d47cdebda3287d88c0454b971f967c390c12df6f.002.1",
+      "provenance": [
+        "/features/59/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d47cdebda3287d88c0454b971f967c390c12df6f.003.1",
+      "provenance": [
+        "/features/57/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d7548e098b8e2166c0aee1fa4c77a2e177acd1ff.013.1",
+      "provenance": [
+        "/features/188/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d7644b38a9cd245f0a9eb34d57b97a36b3983615.001.2",
+      "provenance": [
+        "/features/191/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d7644b38a9cd245f0a9eb34d57b97a36b3983615.002.2",
+      "provenance": [
+        "/features/190/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d7644b38a9cd245f0a9eb34d57b97a36b3983615.003.1",
+      "provenance": [
+        "/features/189/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d9fd0225d7dd28ca131cdeda8894d4087b91d7d0.001.1",
+      "provenance": [
+        "/features/187/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.da3a64adaff188a3a9bec4442efb4fd5f00e2513.001.1",
+      "provenance": [
+        "/features/234/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.da3e3a35861c5a51e1591a1419e8436ddcd1b7f7.001.1",
+      "provenance": [
+        "/features/213/properties/references/0/@id",
+        "/features/214/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.dbf15fc2f34130a8b33fb3b0133b465dde1a322f.001.1",
+      "provenance": [
+        "/features/185/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.df7931da45034ac916b18a942834dcef1311864e.001.1",
+      "provenance": [
+        "/features/210/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e06c782c819ab804c095fcf5ea4b2921fee7e8af.001.1",
+      "provenance": [
+        "/features/195/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e26a2fa57ba6c2ef46fe56792db8f482b645bb81.001.1",
+      "provenance": [
+        "/features/46/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e26a2fa57ba6c2ef46fe56792db8f482b645bb81.002.1",
+      "provenance": [
+        "/features/47/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e2db588726f48371a2e2e52be5685b952fd10992.001.1",
+      "provenance": [
+        "/features/35/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e38b6024e0aa368c9e77289abc701a2f2e0a1b63.001.1",
+      "provenance": [
+        "/features/8/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e5d3ff94783e4b177bdbaaf35c65668cebd8aa9f.001.1",
+      "provenance": [
+        "/features/228/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e61a41ba7e99232c439cc686c30cd9ddc3eebf95.001.1",
+      "provenance": [
+        "/features/218/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e61a41ba7e99232c439cc686c30cd9ddc3eebf95.002.1",
+      "provenance": [
+        "/features/217/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e61a41ba7e99232c439cc686c30cd9ddc3eebf95.003.1",
+      "provenance": [
+        "/features/216/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e6b2569386c045c59c504282d8b531e5072177b2.001.1",
+      "provenance": [
+        "/features/110/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eb785efe2567ec1934e6ef3b909ca3beaca06abf.001.1",
+      "provenance": [
+        "/features/21/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eb785efe2567ec1934e6ef3b909ca3beaca06abf.002.1",
+      "provenance": [
+        "/features/20/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eb785efe2567ec1934e6ef3b909ca3beaca06abf.003.1",
+      "provenance": [
+        "/features/24/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eb785efe2567ec1934e6ef3b909ca3beaca06abf.004.1",
+      "provenance": [
+        "/features/22/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eb785efe2567ec1934e6ef3b909ca3beaca06abf.005.1",
+      "provenance": [
+        "/features/23/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ec9c0a7994cbb1b10e6e4173e25deb670a2eff2d.001.2",
+      "provenance": [
+        "/features/216/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ec9c0a7994cbb1b10e6e4173e25deb670a2eff2d.002.1",
+      "provenance": [
+        "/features/218/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ec9c0a7994cbb1b10e6e4173e25deb670a2eff2d.003.1",
+      "provenance": [
+        "/features/217/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.ee51771b7f39fc3642f77d6af490a05ead92ef09.001.1",
+      "provenance": [
+        "/features/222/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.eed8193a1b86257107952ef70f438f08166dfb1e.001.1",
+      "provenance": [
+        "/features/196/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f018a89abe840b691eb9d21d1eddd37b7d933276.001.1",
+      "provenance": [
+        "/features/13/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f1d50a371f9b1c7a201ed93a2bb70a0d621d2965.001.1",
+      "provenance": [
+        "/features/42/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f3181b0e8a5a2c3b042e0aa663aaaa8d1a5d37a4.001.1",
+      "provenance": [
+        "/features/191/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f3181b0e8a5a2c3b042e0aa663aaaa8d1a5d37a4.002.1",
+      "provenance": [
+        "/features/190/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f3181b0e8a5a2c3b042e0aa663aaaa8d1a5d37a4.003.1",
+      "provenance": [
+        "/features/189/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f452f6e841ffe9f0e3498bdd1a7ec382ace6c704.002.1",
+      "provenance": [
+        "/features/56/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f5c5cf370671b33f5e2e24b265a7aded06d953ad.001.1",
+      "provenance": [
+        "/features/186/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f77ad659c9c86a7ca5295e854ec61faa5137234f.001.1",
+      "provenance": [
+        "/features/51/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f7b27c8e48625c8f78a9581da90b9ed299041d3e.001.1",
+      "provenance": [
+        "/features/5/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f803fea8df469b64695c02e596e3bb39dfeb198a.001.2",
+      "provenance": [
+        "/features/187/properties/references/0/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f803fea8df469b64695c02e596e3bb39dfeb198a.002.2",
+      "provenance": [
+        "/features/187/properties/references/1/@id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.f8602cb920bb0068bb7079dfbb131f6c801596ec.001.1",
+      "provenance": [
+        "/features/56/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fa51a9cdec34014b8f8fb93f46061f178e9c006a.001.1",
+      "provenance": [
+        "/features/114/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fbaf80fe414094b1b3c16a9f69b458e49dbcdf31.001.1",
+      "provenance": [
+        "/features/32/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fd5a0ca4d988d48146020a7fe475e9e4516f8381.001.1",
+      "provenance": [
+        "/features/198/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fd5a0ca4d988d48146020a7fe475e9e4516f8381.002.1",
+      "provenance": [
+        "/features/197/id"
+      ]
+    },
+    {
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.fe312a5c2c1716b412730bf16c075cca8b331e0e.001.1",
+      "provenance": [
+        "/features/36/id"
+      ]
+    }
+  ],
+  "rejected_provenance": [],
+  "implementation_sha256": "a68d3c3be87fd410b1581d2be79c431095d4e2529b0428fcf66febed91fa6158",
+  "model_calls": 0,
+  "claim_changes": 0
+}

@@ -1,0 +1,19 @@
+F401 [*] `sqlite3` imported but unused
+ --> src/saferev/model_runtime/operational_probe.py:5:8
+  |
+3 | import fcntl
+4 | import hashlib
+5 | import sqlite3
+  |        ^^^^^^^
+6 | import time
+7 | from datetime import UTC, datetime
+  |
+help: Remove unused import: `sqlite3`
+  |
+4 | import hashlib
+  - import sqlite3
+5 | import time
+  |
+
+Found 1 error.
+[*] 1 fixable with the `--fix` option.

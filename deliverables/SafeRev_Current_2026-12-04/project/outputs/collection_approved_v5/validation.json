@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "three_existing_CaptureConfig_and_GuardCard_schemas": true,
+  "all_parent_pins_unchanged": true,
+  "only_config_change_live_enabled_true": true,
+  "guard_decoder_hashes_current": true,
+  "all_windows_future_at_check": true,
+  "all_stores_absent": true,
+  "batch_maxima_preserved": true,
+  "live_guard_worker_model_network_calls": 0,
+  "tests_rerun_for_JSON_only_change": false
+}

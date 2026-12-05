@@ -1,0 +1,95 @@
+{
+  "status": "THREE_BYTE_AUDITORS_PREPARED_NO_CAPTURE",
+  "prepared_at_utc": "2026-10-16T03:00:35.990273+00:00",
+  "parent_auditor": {
+    "path": "outputs/collection_v4_execution_v1/verify_capture.py",
+    "sha256": "6606298498ddc2f61366f74eab3099931cca0b0c976e20911ef4ba2fdd3facf9"
+  },
+  "approval_receipt": {
+    "path": "outputs/collection_approved_v5/approval_receipt.json",
+    "sha256": "d9c10be2558a987b39b755b2149efdb20f3d95d944673cb352d402d3b61f22f5"
+  },
+  "cycles": [
+    {
+      "cycle": 1,
+      "approved_card": {
+        "path": "outputs/collection_approved_v5/cycle_01/guard_card_approved.json",
+        "sha256": "5c5de79f3b1bd488c43391db2297a0f9c6d9a6736b7daf90dccf337b32f5c6f7"
+      },
+      "approved_config": {
+        "path": "outputs/collection_approved_v5/cycle_01/capture_config_approved.json",
+        "sha256": "7bbd2e78bd21787d89b7758b6530dd8bcd091680dce764fd34a7722d671ced14"
+      },
+      "approved_manifest": {
+        "path": "outputs/collection_approved_v5/cycle_01/collection_manifest_approved.json",
+        "sha256": "c9cd5988053e9094cd3f458ba5b001c8dcafa44faf31f88e3e73148c2bda9a2b"
+      },
+      "window_utc": {
+        "starts_at": "2026-10-16T03:30:00+00:00",
+        "ends_at": "2026-10-16T04:00:00+00:00"
+      },
+      "fresh_raw_store": "data/collection_v2/seq3-intake-proposed-20261016T033000Z",
+      "audit_script": {
+        "path": "outputs/collection_v5_execution_v1/cycle_01/verify_capture.py",
+        "sha256": "0f4186e2a05c93aacff303f34a8c24cfa30224f26199803beae409c4c98250e0"
+      },
+      "status": "AUDITOR_PREPARED_CAPTURE_NOT_STARTED"
+    },
+    {
+      "cycle": 2,
+      "approved_card": {
+        "path": "outputs/collection_approved_v5/cycle_02/guard_card_approved.json",
+        "sha256": "37b3feb95a8a3853d5fd1fb106581c53d219abe30613f87318816352bcbcc3c2"
+      },
+      "approved_config": {
+        "path": "outputs/collection_approved_v5/cycle_02/capture_config_approved.json",
+        "sha256": "e75daef790839609713005f28308437bfa3937d412de07a02e4947cb99e9571a"
+      },
+      "approved_manifest": {
+        "path": "outputs/collection_approved_v5/cycle_02/collection_manifest_approved.json",
+        "sha256": "3516ee30d40a5c32204066c6aa0232c7e16951bbbe357b056a1b291056ae1b4a"
+      },
+      "window_utc": {
+        "starts_at": "2026-10-16T08:30:00+00:00",
+        "ends_at": "2026-10-16T09:00:00+00:00"
+      },
+      "fresh_raw_store": "data/collection_v2/seq3-intake-proposed-20261016T083000Z",
+      "audit_script": {
+        "path": "outputs/collection_v5_execution_v1/cycle_02/verify_capture.py",
+        "sha256": "a37c08d37de64293e9fc08d0ed8f90faf816df6b754daa35138f289b399ef496"
+      },
+      "status": "AUDITOR_PREPARED_CAPTURE_NOT_STARTED"
+    },
+    {
+      "cycle": 3,
+      "approved_card": {
+        "path": "outputs/collection_approved_v5/cycle_03/guard_card_approved.json",
+        "sha256": "64e4fa4fd0911639af07b2e8b8b34fa6b63b3c0c7e4e64b36a70937e7a258cbe"
+      },
+      "approved_config": {
+        "path": "outputs/collection_approved_v5/cycle_03/capture_config_approved.json",
+        "sha256": "6516f8102dd859805fcdc169e32e3339a630b498ef34749343a61507b4a28ecf"
+      },
+      "approved_manifest": {
+        "path": "outputs/collection_approved_v5/cycle_03/collection_manifest_approved.json",
+        "sha256": "9555d47ebc2e04c416078778600ee41af04fe50e5bbe32766fd19d8f4c39b1e8"
+      },
+      "window_utc": {
+        "starts_at": "2026-10-16T13:30:00+00:00",
+        "ends_at": "2026-10-16T14:00:00+00:00"
+      },
+      "fresh_raw_store": "data/collection_v2/seq3-intake-proposed-20261016T133000Z",
+      "audit_script": {
+        "path": "outputs/collection_v5_execution_v1/cycle_03/verify_capture.py",
+        "sha256": "20d78adc5e72af7e4c2772d3d72ac9d73506e6bbf97c2321404924ce3d391a30"
+      },
+      "status": "AUDITOR_PREPARED_CAPTURE_NOT_STARTED"
+    }
+  ],
+  "changes": "Only output/store/card/hash/session constants adapted from prior verified byte auditor; same receipt/decoder/EOF/window/resource/preservation gates. No membership/cardinality/source-policy change.",
+  "current_usage": {
+    "five_hour_used_percent": 41,
+    "weekly_used_percent": 45
+  },
+  "capture_worker_live_model_or_network_calls": 0
+}

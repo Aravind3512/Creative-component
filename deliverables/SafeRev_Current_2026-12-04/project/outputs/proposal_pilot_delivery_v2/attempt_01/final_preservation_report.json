@@ -1,0 +1,14 @@
+{
+  "snapshot_files": 290,
+  "unchanged_files": 285,
+  "changed_files": [
+    "docs/PROJECT_REQUIREMENTS.md",
+    "docs/PROJECT_WORKLOG.md",
+    "docs/project/ARCHITECTURE.md",
+    "docs/project/DECISIONS.md",
+    "docs/project/STATE.md"
+  ],
+  "cleanup_hashes_matched": 263,
+  "frozen_task_bootstrap_valid": true,
+  "no_original_source_annotation_db_output_mutation": true
+}

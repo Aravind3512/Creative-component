@@ -1,0 +1,35 @@
+{
+  "focused": "80 passed in 2.32s",
+  "frozen_pilot": "FROZEN_INPUTS_VALID",
+  "full_suite": "692 passed in 17.79s",
+  "initial_diagnostics": "Three E501 diagnostics in a draft were fixed before execution; Ruff and strict Mypy passed before this single actual run. No source/protocol failure, retry or suppressed diagnostic.",
+  "preservation": {
+    "all_delta_events_structural_access_only": true,
+    "all_other_tracked_bytes_unchanged": true,
+    "archive_sha256": "a6d678da0905d74d10992efbb7a9b21d2066bebf87e86c8125064ba088661870",
+    "changed_tracked_files": [
+      "data/collection_registry_v1/REGISTRY_SNAPSHOT.json",
+      "docs/PROJECT_WORKLOG.md",
+      "docs/project/STATE.md"
+    ],
+    "delta_event_count": 2,
+    "exact_snapshot_raw_bytes": 153297242,
+    "exact_snapshot_raw_sha256": "ce4e608d1415241afdf4b87f4237c5cee6477cf7cfa2a44b3b9452d741d7c8e0",
+    "group_bound_pair_accounting_consistent": true,
+    "ledger_prefix_bytes": 153293237,
+    "ledger_prefix_sha256": "b65ffc3977158a9231547da5fbf699bd10595db0931f037d9348ed9475de71c1",
+    "new_membership_or_readiness_events": 0,
+    "proof_material_hashes_unchanged": true,
+    "tracked_files_checked": 1442
+  },
+  "review": "Coordinator reviewed receipt pins, adjacent changed-observation rules, exact namespace/feature/metadata binding, frozen version-key deduplication, current group/exposure gates and sequence selection. Source policy reproduced twice in memory. No independent semantic review or accuracy measurement; no source-bearing report delivered.",
+  "ruff_no_cache": "PASS",
+  "saved_in_memory_reproduction": {
+    "legacy_cap": true,
+    "packet": true,
+    "replay": true
+  },
+  "status": "PASS",
+  "strict_mypy_evidence_controller": "PASS",
+  "strict_mypy_project_source_files": 54
+}

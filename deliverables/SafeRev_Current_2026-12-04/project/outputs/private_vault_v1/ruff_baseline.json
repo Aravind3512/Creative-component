@@ -1,0 +1,17 @@
+{
+  "findings": 298,
+  "files": {
+    "outputs/presentations/build/export_pdf.py": 1,
+    "outputs/presentations/build/prepare_content.py": 6,
+    "outputs/presentations/build/revise_content.py": 94,
+    "outputs/presentations/build/verify_delivery.py": 4,
+    "outputs/project_progress_2026-10-24/build_report.py": 193
+  },
+  "unchanged_from_checkpoint": {
+    "outputs/presentations/build/export_pdf.py": true,
+    "outputs/presentations/build/prepare_content.py": true,
+    "outputs/presentations/build/revise_content.py": true,
+    "outputs/presentations/build/verify_delivery.py": true,
+    "outputs/project_progress_2026-10-24/build_report.py": true
+  }
+}

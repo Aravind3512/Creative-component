@@ -1,0 +1,245 @@
+{
+  "method": "Fixed assignment of entire heuristic leakage-review groups. Candidate pairs are source-declared links, not verified complete chains; agent labels are silver.",
+  "summary": {
+    "development": {
+      "review_group_count": 3,
+      "candidate_pair_count": 9,
+      "by_source": {
+        "IPAWS": 2,
+        "NWS": 7
+      },
+      "by_child_message_type": {
+        "Cancel": 2,
+        "Update": 7
+      },
+      "by_context_status": {
+        "declared_ancestry_present_in_snapshot": 2,
+        "missing_direct_predecessor": 2,
+        "missing_older_ancestor": 5
+      }
+    },
+    "test": {
+      "review_group_count": 3,
+      "candidate_pair_count": 6,
+      "by_source": {
+        "IPAWS": 6
+      },
+      "by_child_message_type": {
+        "Cancel": 5,
+        "Update": 1
+      },
+      "by_context_status": {
+        "declared_ancestry_present_in_snapshot": 6
+      }
+    }
+  },
+  "group_assignments": {
+    "review-0d0c237ce67b": "test",
+    "review-5ba04c5bd24f": "development",
+    "review-6da55bffeb37": "development",
+    "review-77774043a9e6": "development",
+    "review-7aac30e17259": "test",
+    "review-d766b229b1e0": "test"
+  },
+  "candidate_pairs": [
+    {
+      "candidate_index": 0,
+      "review_group_id": "review-d766b229b1e0",
+      "split": "test",
+      "source": "IPAWS",
+      "child_message_type": "Cancel",
+      "parent_message_id": "GADOT-a5deab50-cfeb-4245-a657-abab834de531",
+      "child_message_id": "GADOT-154ef8d5-5888-4a57-8183-000655e9abef",
+      "parent_fingerprint": "09f29585ba94a5d82ecd4b601a1b57cb7d04593bb7dc6ef9a4e4459a7c4d4ab4",
+      "child_fingerprint": "2d0dd0265597602711e40337698df9cb9974fc2508f3bd0b58a0ec481d7f42ab",
+      "declared_ancestor_closure_present": true,
+      "context_status": "declared_ancestry_present_in_snapshot"
+    },
+    {
+      "candidate_index": 1,
+      "review_group_id": "review-6da55bffeb37",
+      "split": "development",
+      "source": "NWS",
+      "child_message_type": "Update",
+      "parent_message_id": "urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.002.1",
+      "child_message_id": "urn:oid:2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.002.1",
+      "parent_fingerprint": "1c932ec875cb7d917d3f32513b88ce90150e8ba761829c8b8ce39de56ea26b01",
+      "child_fingerprint": "4322e3fe5c620bd6313dfecaa32dca0a3c27bf83997d4f7be89ac640695bed3b",
+      "declared_ancestor_closure_present": false,
+      "context_status": "missing_older_ancestor"
+    },
+    {
+      "candidate_index": 2,
+      "review_group_id": "review-6da55bffeb37",
+      "split": "development",
+      "source": "NWS",
+      "child_message_type": "Update",
+      "parent_message_id": "urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.005.1",
+      "child_message_id": "urn:oid:2.49.0.1.840.0.1e26f400c7e39a056bdba8a8692077a3131f0938.001.1",
+      "parent_fingerprint": "2a7b3b833081dd887541e3df6458c8ef76800df2b1879f836eb94262cbac5a6f",
+      "child_fingerprint": "7bfcc2353535ff0d7d135ac581bf3b4bc595c79c131c9351baffc0061460768b",
+      "declared_ancestor_closure_present": false,
+      "context_status": "missing_direct_predecessor"
+    },
+    {
+      "candidate_index": 3,
+      "review_group_id": "review-0d0c237ce67b",
+      "split": "test",
+      "source": "IPAWS",
+      "child_message_type": "Cancel",
+      "parent_message_id": "TXDOT-6cf9908a-3e26-4306-b46d-6ee31c9800bf",
+      "child_message_id": "TXDOT-59cd2ba5-31c8-4734-a353-0a16b4d3cf41",
+      "parent_fingerprint": "3f346e415a604522ff94442669d044d2125feb4e447a6875a0bba8e2d9a6f5f5",
+      "child_fingerprint": "6f6fdc821eb6bd0efad6c3fa9dbbc9f0d06514d2bdcb9715eea64e9c21cec405",
+      "declared_ancestor_closure_present": true,
+      "context_status": "declared_ancestry_present_in_snapshot"
+    },
+    {
+      "candidate_index": 4,
+      "review_group_id": "review-d766b229b1e0",
+      "split": "test",
+      "source": "IPAWS",
+      "child_message_type": "Cancel",
+      "parent_message_id": "GADOT-9375d954-0287-4d03-80b7-c4b4a71b95f4",
+      "child_message_id": "GADOT-5f2be23a-785c-4471-91d7-1169bc6f4ffa",
+      "parent_fingerprint": "5a3d06b1248730c97da1a6671df1cce80e724fb7da5333fefe747f11bfa1647d",
+      "child_fingerprint": "031343388c8e40c238e517baa6c363492a6df8d733e177c822f2d8d7293c0d51",
+      "declared_ancestor_closure_present": true,
+      "context_status": "declared_ancestry_present_in_snapshot"
+    },
+    {
+      "candidate_index": 5,
+      "review_group_id": "review-6da55bffeb37",
+      "split": "development",
+      "source": "NWS",
+      "child_message_type": "Update",
+      "parent_message_id": "urn:oid:2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.001.1",
+      "child_message_id": "urn:oid:2.49.0.1.840.0.7a882f60e11a848dd6f7766e2de6b1c4614252a6.001.1",
+      "parent_fingerprint": "6511ca206d2fbef9b4a0d03b17e5db4f4d9ccd7f7e961493804effb3e5875123",
+      "child_fingerprint": "36c5088d2ebfd746fb2d670736f8e8e16c72297edb149ef78cf438294c4a20bc",
+      "declared_ancestor_closure_present": false,
+      "context_status": "missing_older_ancestor"
+    },
+    {
+      "candidate_index": 6,
+      "review_group_id": "review-d766b229b1e0",
+      "split": "test",
+      "source": "IPAWS",
+      "child_message_type": "Cancel",
+      "parent_message_id": "GADOT-15f6e030-ad29-42cb-a3ef-6caf578eeb5c",
+      "child_message_id": "GADOT-28473bab-6a2e-4e9e-af5a-158daf799dd6",
+      "parent_fingerprint": "9cac261a0e3e9e89bb7b9e40c319e09678340f666ff0d437039abf950633e077",
+      "child_fingerprint": "0427e46cc19085849abab7d2373e1ad628fb07f92cea804d67fc7b917a92ebd2",
+      "declared_ancestor_closure_present": true,
+      "context_status": "declared_ancestry_present_in_snapshot"
+    },
+    {
+      "candidate_index": 7,
+      "review_group_id": "review-d766b229b1e0",
+      "split": "test",
+      "source": "IPAWS",
+      "child_message_type": "Cancel",
+      "parent_message_id": "GADOT-50b9af8c-09c6-4db8-ae78-4459caab93fa",
+      "child_message_id": "GADOT-8e8ff60b-bb3d-4502-ae13-9b65176cd15f",
+      "parent_fingerprint": "9db20640b14ed94e17d6685f0ea7ffc0b72ee4cf21b058ff9ced9392b5eea111",
+      "child_fingerprint": "b30ca7af8b28ab6131e26298434f106c66deaa2bb8616b0a584a631b47f54735",
+      "declared_ancestor_closure_present": true,
+      "context_status": "declared_ancestry_present_in_snapshot"
+    },
+    {
+      "candidate_index": 8,
+      "review_group_id": "review-5ba04c5bd24f",
+      "split": "development",
+      "source": "IPAWS",
+      "child_message_type": "Cancel",
+      "parent_message_id": "17899825750001398092064",
+      "child_message_id": "17899932840003936651010",
+      "parent_fingerprint": "a57492a63f8a790ee00115b3515ee50bbaaf78c2c38923fc247889603b7768eb",
+      "child_fingerprint": "52a79da3f2246eb3be305889990c0c4dc12330ac1e8bfa5a0197c070b8b77dd5",
+      "declared_ancestor_closure_present": true,
+      "context_status": "declared_ancestry_present_in_snapshot"
+    },
+    {
+      "candidate_index": 9,
+      "review_group_id": "review-6da55bffeb37",
+      "split": "development",
+      "source": "NWS",
+      "child_message_type": "Update",
+      "parent_message_id": "urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.001.1",
+      "child_message_id": "urn:oid:2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.001.1",
+      "parent_fingerprint": "a875b59b4395ecc79474a171e5559d14c181dc2e5c4d107b759a1f4c79bf7513",
+      "child_fingerprint": "6a0767c1429cc92bd11a561c91ca1e8777890a3be3f56472152663d0959eed3f",
+      "declared_ancestor_closure_present": false,
+      "context_status": "missing_older_ancestor"
+    },
+    {
+      "candidate_index": 10,
+      "review_group_id": "review-6da55bffeb37",
+      "split": "development",
+      "source": "NWS",
+      "child_message_type": "Update",
+      "parent_message_id": "urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.003.1",
+      "child_message_id": "urn:oid:2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.003.1",
+      "parent_fingerprint": "ab0da20f2b935fb36238a55674a330d16588aae80338cbfe0cb8745630eb8332",
+      "child_fingerprint": "caf24d14fabe4b7a573351a82455d9ca162e31318a17fa4b96b1a6b48e0aebc4",
+      "declared_ancestor_closure_present": false,
+      "context_status": "missing_older_ancestor"
+    },
+    {
+      "candidate_index": 11,
+      "review_group_id": "review-7aac30e17259",
+      "split": "test",
+      "source": "IPAWS",
+      "child_message_type": "Update",
+      "parent_message_id": "2737682484565259",
+      "child_message_id": "2737682484565265",
+      "parent_fingerprint": "b8860f5953237c8273f50ddebd6b0fcf6fe4150c8f5cc45a1cfe882faf4bece2",
+      "child_fingerprint": "396a16924e7a348ebb59b30e4a3d5cdc6270a4e81e872c6eb12ab8849088c927",
+      "declared_ancestor_closure_present": true,
+      "context_status": "declared_ancestry_present_in_snapshot"
+    },
+    {
+      "candidate_index": 12,
+      "review_group_id": "review-6da55bffeb37",
+      "split": "development",
+      "source": "NWS",
+      "child_message_type": "Update",
+      "parent_message_id": "urn:oid:2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.002.1",
+      "child_message_id": "urn:oid:2.49.0.1.840.0.ea8fdec7f6d6c27827f4ccc86bd622edc090feca.001.1",
+      "parent_fingerprint": "c47a41594b7cb84d79179167c763802de38a663836fe18d6b0832d0b28848e6f",
+      "child_fingerprint": "05d3ac6ec91acdb2fa4ef268c222ba28f0d0371f3898166b88a50cee5b86c02c",
+      "declared_ancestor_closure_present": false,
+      "context_status": "missing_direct_predecessor"
+    },
+    {
+      "candidate_index": 13,
+      "review_group_id": "review-77774043a9e6",
+      "split": "development",
+      "source": "IPAWS",
+      "child_message_type": "Cancel",
+      "parent_message_id": "17899946040001398012308",
+      "child_message_id": "17899953940003936791010",
+      "parent_fingerprint": "ed65ddcede9f875db12c5c2530a737b183aa4c11249d9a273306f1601e0b350a",
+      "child_fingerprint": "b1cce416c90dcffc459c916ae81b661bb413dcecb3a43551fb15354574a3847f",
+      "declared_ancestor_closure_present": true,
+      "context_status": "declared_ancestry_present_in_snapshot"
+    },
+    {
+      "candidate_index": 14,
+      "review_group_id": "review-6da55bffeb37",
+      "split": "development",
+      "source": "NWS",
+      "child_message_type": "Update",
+      "parent_message_id": "urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.004.1",
+      "child_message_id": "urn:oid:2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.004.1",
+      "parent_fingerprint": "fd7a7a507e4e84126df6940957957cc1c17e79348cf36a4ad8615cfab6dfd563",
+      "child_fingerprint": "4f15cdaae88bc13936393ff199d9adff99cb33078ab8cc7850884fd17d535fda",
+      "declared_ancestor_closure_present": false,
+      "context_status": "missing_older_ancestor"
+    }
+  ],
+  "source_manifest_sha256": "a36f217c8945fb399943e6a4b23703ab7fc22210c872792d32f47e10ebf48a57",
+  "policy_sha256": "baa047c6c0c8a50c60a69cdfedb02694c1474cd5cf0a83f17d81c1eda5bde323",
+  "policy_unit": "heuristic leakage-review group; event identity not verified",
+  "selection_rationale": "Keep all seven incomplete-context NWS pairs together for development diagnostics; hold out the four GDOT pairs together with one other Cancel and the one IPAWS Update. Keep the test-like headline at candidate 13 and the headline-absent Cancel at candidate 8 in development. This assignment was chosen from source and context metadata, not annotation outcomes."
+}

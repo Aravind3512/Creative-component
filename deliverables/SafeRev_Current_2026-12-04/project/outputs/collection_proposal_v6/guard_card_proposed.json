@@ -1,0 +1,20 @@
+{
+  "version": "guarded-four-source-cycle-v2",
+  "capture_config": {
+    "path": "outputs/collection_proposal_v6/capture_config_proposed.json",
+    "sha256": "a866d1bdbc9aff3450d40c35c972b43bcde280f710e0eb319c96c804b08b2fe6"
+  },
+  "collection_manifest": {
+    "path": "outputs/collection_proposal_v6/collection_manifest_proposed.json",
+    "sha256": "1546be28a01bac645b1d2d58dd8bda03586249b07ac318ba33bd3f3372e4d097"
+  },
+  "implementation_sha256": "8c8fbc9d69e09cc43ce2ad6b258ac6c459766c406ab7f1541b6697436f4191c2",
+  "decoder_sha256": "c582bbb9b76010f8eecacf884467b2078b764d6494600fe40ebdb1a8d9195cfb",
+  "max_wall_seconds": 120,
+  "max_transport_response_bytes": 20000000,
+  "max_transport_total_bytes": 80000000,
+  "max_dispatch_attempts": 4,
+  "retries": 0,
+  "redirects": false,
+  "model_calls": 0
+}

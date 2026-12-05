@@ -1,0 +1,17 @@
+{
+  "observed_at": "2026-10-20T17:14:22.699376+00:00",
+  "basis": "Both done:true responses retained and owned server released verification slot/all slots idle",
+  "log_prefix_bytes": 25380,
+  "log_prefix_sha256": "a80af32be347963f5a7b4a8caf0e10c4775ea643c55a4898b3471feaf894c5f6",
+  "last_lines": [
+    "slot init_sampler: id  0 | task 100 | init sampler, took 1.06 ms, tokens: text = 2657, total = 2657",
+    "slot print_timing: id  0 | task 100 | prompt eval time =   40327.95 ms /  2654 tokens (   15.20 ms per token,    65.81 tokens per second)",
+    "slot print_timing: id  0 | task 100 |        eval time =    7920.36 ms /    49 tokens (  165.01 ms per token,     6.06 tokens per second)",
+    "slot print_timing: id  0 | task 100 |       total time =   48248.31 ms /  2703 tokens",
+    "slot print_timing: id  0 | task 100 |    graphs reused =        142",
+    "slot      release: id  0 | task 100 | stop processing: n_tokens = 2705, truncated = 0",
+    "srv  update_slots: all slots are idle",
+    "[GIN] 2026/10/20 - 12:14:02 | 200 | 48.543799166s |       127.0.0.1 | POST     \"/api/chat\""
+  ],
+  "new_model_calls": 0
+}

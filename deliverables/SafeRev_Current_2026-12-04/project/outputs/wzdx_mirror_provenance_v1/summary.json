@@ -1,0 +1,32 @@
+{
+  "edge_evidence_code_occurrences": {
+    "AT_LEAST_ONE_UNKNOWN_SCOPE": 1047,
+    "BOTH_NATIVE_IDENTITY_FIELDS_PRESENT": 1267,
+    "EXACT_STRUCTURAL_SCOPE_CLUE": 1119,
+    "NATIVE_VERSION_KEY_CLUE": 148,
+    "PROTECTED_IDENTITY_CLOCK_CONFLICT_EDGE": 148,
+    "SAME_COMPLETE_NAMESPACE_FIELDS": 220,
+    "SHARED_METADATA_COPY_KEY_PRESENT": 216,
+    "UNRESOLVED_MIRROR_EDGE": 1267
+  },
+  "endpoint_exposure_counts": {
+    "SEMANTIC": 328,
+    "STRUCTURAL": 170
+  },
+  "endpoint_origin_counts": {
+    "EXPOSED_LEGACY": 328,
+    "REAL_PUBLIC_CAPTURE": 170
+  },
+  "endpoint_records": 498,
+  "identity_resolutions_or_new_credit": 0,
+  "limits": "Metadata identity/scope/copy clues and raw presence are not a reviewed proof resolving mirrors or protected identity/clock disagreement.",
+  "raw_bytes_hashed": 23954991,
+  "raw_file_count": 17,
+  "raw_proof_counts": {
+    "EXACT_RETAINED_RAW_HASH": 17
+  },
+  "registry_sha256": "c3a6a54f1cc9d1f2d4940510ae5095b357d91fb73e61e449e1aa1d6a5a72d3b9",
+  "source_semantics_delivered": false,
+  "status": "BOUNDED_MIRROR_METADATA_AND_RAW_PRESENCE_VERIFIED",
+  "target_components": 21
+}

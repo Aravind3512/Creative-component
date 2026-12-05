@@ -1,0 +1,76 @@
+{
+  "card_id": "mbta-static-context-proposed-v1",
+  "status": "PROPOSED_REQUIRES_APPROVAL",
+  "live_enabled": false,
+  "purpose": "Static context metadata for GTFS_RT only; no collection quotas or semantic labels",
+  "parent_capture_worker_freeze_sha256": "85b4ae1663cefd08cb9652cf6039b42d9d15258641d6d483b7ed3662bf6f551f",
+  "parent_collection_manifest_sha256": "290f3bb9a85bb5a5ac6072048fd71170378d4142b6d80e2f348e1fc4831635d0",
+  "proposed_window_utc": {
+    "starts_at": "2026-10-14T01:00:00Z",
+    "ends_at": "2026-10-14T03:00:00Z",
+    "expired_window_behavior": "STOP; require a newly hashed window amendment, never extend silently"
+  },
+  "publisher": "MBTA",
+  "static_endpoint": "https://cdn.mbta.com/MBTA_GTFS.zip",
+  "realtime_endpoint_context": "https://cdn.mbta.com/realtime/Alerts.pb",
+  "requests": {
+    "method": "GET",
+    "max_requests": 1,
+    "retries": 0,
+    "redirects": false,
+    "credentials": false,
+    "timeout_seconds": 60,
+    "max_response_bytes": 128000000,
+    "max_total_bytes": 128000000,
+    "max_elapsed_seconds": 180
+  },
+  "archive_bounds": {
+    "max_members": 256,
+    "max_member_uncompressed_bytes": 256000000,
+    "max_total_uncompressed_bytes": 512000000,
+    "extract_to_disk": false,
+    "reject_duplicate_names": true,
+    "reject_encrypted_members": true,
+    "reject_absolute_parent_or_symlink_paths": true,
+    "retain_original_zip_intact": true
+  },
+  "allowed_metadata": [
+    "ZIP member paths/sizes/hashes/integrity",
+    "feed_info.txt fields and original bytes",
+    "linked_datasets.txt public Alerts.pb linkage and original bytes; do not retain credentials in reports",
+    "CSV field-name inventories only for other tables"
+  ],
+  "context_binding_requirements": [
+    "Retain URL/request/UTC receipt/status/headers/partial/error/hash/bytes/card digest",
+    "Bind static ZIP hash, feed_id, feed_version and date range from feed_info.txt; unknown remains quarantine",
+    "Validate publisher-declared linked_datasets.txt service_alerts URL against exact realtime endpoint",
+    "Match a realtime header feed_version if supported/present; mismatches quarantine",
+    "If realtime lacks a version, retain declared linkage and acquisition window with explicit contemporaneous-context limitation; no historical backfill or authenticated match claim",
+    "Do not replace legacy or previous cohort static contexts; new context creates a new scoped generation",
+    "No eligible/reserved pairing until context acceptance and four-source policy/grouping gates pass"
+  ],
+  "metadata_access_logging": {
+    "required": true,
+    "destination": "additive acquisition receipt/exposure record",
+    "fields": [
+      "card_digest",
+      "UTC",
+      "role",
+      "raw_hash",
+      "accessed_fields",
+      "metadata_only",
+      "context_decision",
+      "unresolved_reasons"
+    ]
+  },
+  "stop_behavior": [
+    "Stop on bounds/window, failed HTTP, invalid archive, absent/ambiguous feed metadata or linkage",
+    "Retain partial body and every failure; do not retry or find another endpoint",
+    "No feed worker start, model call, source claim mutation or hidden endpoint expansion"
+  ],
+  "approved_public_documentation": "https://github.com/mbta/gtfs-documentation/blob/master/reference/gtfs.md",
+  "hosted_spending": false,
+  "signup_or_credentials": false,
+  "actual_acquisition_performed": false,
+  "amendment_rule": "Preserve this proposal; activation requires additive approved card with parent hash, reason and explicit valid UTC window"
+}

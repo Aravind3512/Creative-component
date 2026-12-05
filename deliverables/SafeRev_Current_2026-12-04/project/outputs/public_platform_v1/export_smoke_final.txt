@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "import": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/public_platform_v1/public_runtime/src/saferev/__init__.py",
+  "empty_public_boot": true,
+  "authored_preview": true,
+  "entity_history": true,
+  "forbidden_modules_absent": true,
+  "hosted_linux": "NOT_RUN"
+}

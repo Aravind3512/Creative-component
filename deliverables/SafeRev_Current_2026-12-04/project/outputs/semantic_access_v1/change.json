@@ -1,0 +1,6 @@
+{
+  "path": "src/saferev/group_registry.py",
+  "parent_sha256": "b2af4b2a125585edcc3af63c5844d3303e7171ae7137d7510ef2970800479be0",
+  "new_sha256": "cd44f20d5bffb903ed108615c2e12743a83b3a3e18d120785d154994532eb7f4",
+  "reason": "Before any semantic delivery, deny development requests for aggregate paths/fragments or copies whose bytes include protected records. Assignment and grouping unchanged."
+}

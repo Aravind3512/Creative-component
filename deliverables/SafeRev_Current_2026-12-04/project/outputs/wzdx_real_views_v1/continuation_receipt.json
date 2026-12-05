@@ -1,0 +1,12 @@
+{
+  "verified_at": "2026-10-19T19:46:18.537861+00:00",
+  "automation_id": "continue-saferev-goal-first-delivery",
+  "rrule": "FREQ=HOURLY;INTERVAL=5",
+  "status": "ACTIVE",
+  "target_thread_id": "01a1480f-fcef-77b2-997c-6f4c95b54cf1",
+  "notification_policy": null,
+  "exact_saved_prompt_match": true,
+  "prompt_sha256": "7aa252e4788e32d1f63a71b8512077b2cd8d83d08d5f094a32057025db1031ee",
+  "terminal_model_protocols_preserved": true,
+  "reuse_admitted_views": true
+}

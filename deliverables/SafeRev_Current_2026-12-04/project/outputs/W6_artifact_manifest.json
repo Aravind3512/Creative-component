@@ -1,0 +1,14 @@
+{
+  "app.py": "1aa87474f0738c2e110f95ac69e31642d7792742c2c1dff499361fd16cf37c6a",
+  "pyproject.toml": "b09890247fe0d0879f5d40059943b5d9a6e5529dbb2719339d9fe2ff1ed49ced",
+  "README.md": "2a8f645f7cb29db4bc6403b75352870e318550f8beb3eef061e7d78e9e0ccd13",
+  "src/saferev/chains.py": "3e2737898194b2795671fa33effe49537aca2b3547ae780815b09fbdc6f88f68",
+  "src/saferev/annotations.py": "6ad4295ff97b8daa57ba750cb09bff5bdd41f2950a9b16dcbc55bda84d180804",
+  "src/saferev/benchmark.py": "471844deeb8f774367560369aeeed31a674649d4287257de422ef24ad6165977",
+  "src/saferev/research_ui.py": "1d445c0e0c376ffdb914eb9476f8c63e43e962b87c6fbce7449778db2ea8ce17",
+  "tests/test_chains.py": "cf2f5c0d05943c3dbf4d81c8be51fff0abbf020e38a4f950e9bffcd694daf80f",
+  "tests/test_annotations.py": "fc85ab04f82bb1b7a7163d503a77aec97ae2909c066c49ed10a8ea0f29cc1003",
+  "tests/test_benchmark.py": "5f630e2007ebf58d3c839d7cf29941b23edaf9568f1af801d87d0117bedf5181",
+  "tests/test_research_ui.py": "f8b4508155eff3b898c8d6ee3f41fba5a06407bd5a3d55f8b7d3cfeedd86cc71",
+  "outputs/SafeRev_W6_Biweekly_Project_Progress_Update.docx": "f5ca71024a2864e7bd972c920716f9f7f2adb984a4284b0469165b22ba499b37"
+}

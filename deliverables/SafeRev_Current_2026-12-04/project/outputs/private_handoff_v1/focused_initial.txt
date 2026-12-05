@@ -1,0 +1,319 @@
+......................................FFFF                               [100%]
+=================================== FAILURES ===================================
+______ test_private_handoff_to_public_projection_across_two_versions[NWS] ______
+
+pg = <saferev.operations.postgres.PostgresStore object at 0x108ccec60>
+bridge = <test_postgres_operations.Bridge object at 0x108c74ec0>, family = 'NWS'
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-28/test_private_handoff_to_public0')
+
+    @pytest.mark.parametrize("family", FAMILIES)
+    def test_private_handoff_to_public_projection_across_two_versions(pg, bridge, family, tmp_path):
+        import httpx
+    
+        from saferev.operations.handoff import retain_source, transfer_source
+        from saferev.operations.intake import HostedIntake
+        from saferev.operations.publication import read_snapshot, write_snapshot
+    
+        url = "https://abcdefghijklmnopqrst.supabase.co"
+        key = "sb_secret_AUTHORED_TEST"
+        blobs, calls = {}, []
+    
+        def handler(request):
+            calls.append((request.method, request.url.path))
+            assert request.url.host == "abcdefghijklmnopqrst.supabase.co"
+            if request.url.path.startswith("/storage/v1/object/"):
+                name = request.url.path.removeprefix("/storage/v1/object/saferev-raw-v1/")
+                if request.method == "POST":
+                    assert name not in blobs and request.headers["x-upsert"] == "false"
+                    blobs[name] = request.content
+                    bridge.execute(
+                        "INSERT INTO storage.objects VALUES (%s,%s,%s::jsonb)",
+                        ("saferev-raw-v1", name, json.dumps({"size": len(request.content)})),
+                    )
+                    return httpx.Response(200, json={})
+                assert request.method == "GET"
+                return (
+                    httpx.Response(200, content=blobs[name]) if name in blobs else httpx.Response(404)
+                )
+            assert request.method == "POST"
+            payload = json.loads(request.content)
+            if request.url.path.endswith("saferev_enqueue_intake_v1"):
+                value = scalar(
+                    bridge,
+                    "SELECT public.saferev_enqueue_intake_v1(%s::jsonb,%s::jsonb,%s)",
+                    (
+                        json.dumps(payload["p_observation"]),
+                        json.dumps(payload["p_blob"]),
+                        payload["p_binding"],
+                    ),
+                )
+            else:
+                assert request.url.path.endswith("saferev_claim_intake_v1")
+                value = scalar(
+                    bridge, "SELECT public.saferev_claim_intake_v1(%s)", (payload["p_limit"],)
+                )
+            return httpx.Response(200, json=value)
+    
+        with httpx.Client(transport=httpx.MockTransport(handler)) as client:
+            intake = HostedIntake(url, key, client=client)
+            for version in (1, 2):
+                observation, raw = authored_source(family, version)
+                retained = retain_source(observation, raw, url, key, client=client)
+                repeated = retain_source(observation, raw, url, key, client=client)
+                assert repeated.intake.duplicate and repeated.intake.id == retained.intake.id
+                claimed = intake.claim(limit=1)[0]
+                receipt = transfer_source(claimed, pg, url, key, client=client)
+                assert receipt.intake_id == retained.intake.id
+                process_item(pg, pg.claim(datetime.now(UTC)), AuthoredControl(), allow_apply=True)
+            assert intake.claim(limit=1) == []
+        assert sum(method == "POST" and path.startswith("/storage/") for method, path in calls) == 2
+        assert scalar(bridge, "SELECT count(*)::int FROM saferev_ops.op_attempt") == 4
+        assert scalar(bridge, "SELECT count(*)::int FROM saferev_ops.op_intake_receipt") == 2
+        snapshot = pg.snapshot(datetime.now(UTC))
+        output = tmp_path / "public.json"
+        write_snapshot(snapshot, output)
+>       public = read_snapshot(output, preview=True)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: read_snapshot() got an unexpected keyword argument 'preview'
+
+tests/test_postgres_operations.py:512: TypeError
+_____ test_private_handoff_to_public_projection_across_two_versions[IPAWS] _____
+
+pg = <saferev.operations.postgres.PostgresStore object at 0x108ff3f70>
+bridge = <test_postgres_operations.Bridge object at 0x108c74ec0>
+family = 'IPAWS'
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-28/test_private_handoff_to_public1')
+
+    @pytest.mark.parametrize("family", FAMILIES)
+    def test_private_handoff_to_public_projection_across_two_versions(pg, bridge, family, tmp_path):
+        import httpx
+    
+        from saferev.operations.handoff import retain_source, transfer_source
+        from saferev.operations.intake import HostedIntake
+        from saferev.operations.publication import read_snapshot, write_snapshot
+    
+        url = "https://abcdefghijklmnopqrst.supabase.co"
+        key = "sb_secret_AUTHORED_TEST"
+        blobs, calls = {}, []
+    
+        def handler(request):
+            calls.append((request.method, request.url.path))
+            assert request.url.host == "abcdefghijklmnopqrst.supabase.co"
+            if request.url.path.startswith("/storage/v1/object/"):
+                name = request.url.path.removeprefix("/storage/v1/object/saferev-raw-v1/")
+                if request.method == "POST":
+                    assert name not in blobs and request.headers["x-upsert"] == "false"
+                    blobs[name] = request.content
+                    bridge.execute(
+                        "INSERT INTO storage.objects VALUES (%s,%s,%s::jsonb)",
+                        ("saferev-raw-v1", name, json.dumps({"size": len(request.content)})),
+                    )
+                    return httpx.Response(200, json={})
+                assert request.method == "GET"
+                return (
+                    httpx.Response(200, content=blobs[name]) if name in blobs else httpx.Response(404)
+                )
+            assert request.method == "POST"
+            payload = json.loads(request.content)
+            if request.url.path.endswith("saferev_enqueue_intake_v1"):
+                value = scalar(
+                    bridge,
+                    "SELECT public.saferev_enqueue_intake_v1(%s::jsonb,%s::jsonb,%s)",
+                    (
+                        json.dumps(payload["p_observation"]),
+                        json.dumps(payload["p_blob"]),
+                        payload["p_binding"],
+                    ),
+                )
+            else:
+                assert request.url.path.endswith("saferev_claim_intake_v1")
+                value = scalar(
+                    bridge, "SELECT public.saferev_claim_intake_v1(%s)", (payload["p_limit"],)
+                )
+            return httpx.Response(200, json=value)
+    
+        with httpx.Client(transport=httpx.MockTransport(handler)) as client:
+            intake = HostedIntake(url, key, client=client)
+            for version in (1, 2):
+                observation, raw = authored_source(family, version)
+                retained = retain_source(observation, raw, url, key, client=client)
+                repeated = retain_source(observation, raw, url, key, client=client)
+                assert repeated.intake.duplicate and repeated.intake.id == retained.intake.id
+                claimed = intake.claim(limit=1)[0]
+                receipt = transfer_source(claimed, pg, url, key, client=client)
+                assert receipt.intake_id == retained.intake.id
+                process_item(pg, pg.claim(datetime.now(UTC)), AuthoredControl(), allow_apply=True)
+            assert intake.claim(limit=1) == []
+        assert sum(method == "POST" and path.startswith("/storage/") for method, path in calls) == 2
+        assert scalar(bridge, "SELECT count(*)::int FROM saferev_ops.op_attempt") == 4
+        assert scalar(bridge, "SELECT count(*)::int FROM saferev_ops.op_intake_receipt") == 2
+        snapshot = pg.snapshot(datetime.now(UTC))
+        output = tmp_path / "public.json"
+        write_snapshot(snapshot, output)
+>       public = read_snapshot(output, preview=True)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: read_snapshot() got an unexpected keyword argument 'preview'
+
+tests/test_postgres_operations.py:512: TypeError
+_____ test_private_handoff_to_public_projection_across_two_versions[GTFS] ______
+
+pg = <saferev.operations.postgres.PostgresStore object at 0x108f39e50>
+bridge = <test_postgres_operations.Bridge object at 0x108c74ec0>
+family = 'GTFS'
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-28/test_private_handoff_to_public2')
+
+    @pytest.mark.parametrize("family", FAMILIES)
+    def test_private_handoff_to_public_projection_across_two_versions(pg, bridge, family, tmp_path):
+        import httpx
+    
+        from saferev.operations.handoff import retain_source, transfer_source
+        from saferev.operations.intake import HostedIntake
+        from saferev.operations.publication import read_snapshot, write_snapshot
+    
+        url = "https://abcdefghijklmnopqrst.supabase.co"
+        key = "sb_secret_AUTHORED_TEST"
+        blobs, calls = {}, []
+    
+        def handler(request):
+            calls.append((request.method, request.url.path))
+            assert request.url.host == "abcdefghijklmnopqrst.supabase.co"
+            if request.url.path.startswith("/storage/v1/object/"):
+                name = request.url.path.removeprefix("/storage/v1/object/saferev-raw-v1/")
+                if request.method == "POST":
+                    assert name not in blobs and request.headers["x-upsert"] == "false"
+                    blobs[name] = request.content
+                    bridge.execute(
+                        "INSERT INTO storage.objects VALUES (%s,%s,%s::jsonb)",
+                        ("saferev-raw-v1", name, json.dumps({"size": len(request.content)})),
+                    )
+                    return httpx.Response(200, json={})
+                assert request.method == "GET"
+                return (
+                    httpx.Response(200, content=blobs[name]) if name in blobs else httpx.Response(404)
+                )
+            assert request.method == "POST"
+            payload = json.loads(request.content)
+            if request.url.path.endswith("saferev_enqueue_intake_v1"):
+                value = scalar(
+                    bridge,
+                    "SELECT public.saferev_enqueue_intake_v1(%s::jsonb,%s::jsonb,%s)",
+                    (
+                        json.dumps(payload["p_observation"]),
+                        json.dumps(payload["p_blob"]),
+                        payload["p_binding"],
+                    ),
+                )
+            else:
+                assert request.url.path.endswith("saferev_claim_intake_v1")
+                value = scalar(
+                    bridge, "SELECT public.saferev_claim_intake_v1(%s)", (payload["p_limit"],)
+                )
+            return httpx.Response(200, json=value)
+    
+        with httpx.Client(transport=httpx.MockTransport(handler)) as client:
+            intake = HostedIntake(url, key, client=client)
+            for version in (1, 2):
+                observation, raw = authored_source(family, version)
+                retained = retain_source(observation, raw, url, key, client=client)
+                repeated = retain_source(observation, raw, url, key, client=client)
+                assert repeated.intake.duplicate and repeated.intake.id == retained.intake.id
+                claimed = intake.claim(limit=1)[0]
+                receipt = transfer_source(claimed, pg, url, key, client=client)
+                assert receipt.intake_id == retained.intake.id
+                process_item(pg, pg.claim(datetime.now(UTC)), AuthoredControl(), allow_apply=True)
+            assert intake.claim(limit=1) == []
+        assert sum(method == "POST" and path.startswith("/storage/") for method, path in calls) == 2
+        assert scalar(bridge, "SELECT count(*)::int FROM saferev_ops.op_attempt") == 4
+        assert scalar(bridge, "SELECT count(*)::int FROM saferev_ops.op_intake_receipt") == 2
+        snapshot = pg.snapshot(datetime.now(UTC))
+        output = tmp_path / "public.json"
+        write_snapshot(snapshot, output)
+>       public = read_snapshot(output, preview=True)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: read_snapshot() got an unexpected keyword argument 'preview'
+
+tests/test_postgres_operations.py:512: TypeError
+_____ test_private_handoff_to_public_projection_across_two_versions[WZDX] ______
+
+pg = <saferev.operations.postgres.PostgresStore object at 0x108f63890>
+bridge = <test_postgres_operations.Bridge object at 0x108c74ec0>
+family = 'WZDX'
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-28/test_private_handoff_to_public3')
+
+    @pytest.mark.parametrize("family", FAMILIES)
+    def test_private_handoff_to_public_projection_across_two_versions(pg, bridge, family, tmp_path):
+        import httpx
+    
+        from saferev.operations.handoff import retain_source, transfer_source
+        from saferev.operations.intake import HostedIntake
+        from saferev.operations.publication import read_snapshot, write_snapshot
+    
+        url = "https://abcdefghijklmnopqrst.supabase.co"
+        key = "sb_secret_AUTHORED_TEST"
+        blobs, calls = {}, []
+    
+        def handler(request):
+            calls.append((request.method, request.url.path))
+            assert request.url.host == "abcdefghijklmnopqrst.supabase.co"
+            if request.url.path.startswith("/storage/v1/object/"):
+                name = request.url.path.removeprefix("/storage/v1/object/saferev-raw-v1/")
+                if request.method == "POST":
+                    assert name not in blobs and request.headers["x-upsert"] == "false"
+                    blobs[name] = request.content
+                    bridge.execute(
+                        "INSERT INTO storage.objects VALUES (%s,%s,%s::jsonb)",
+                        ("saferev-raw-v1", name, json.dumps({"size": len(request.content)})),
+                    )
+                    return httpx.Response(200, json={})
+                assert request.method == "GET"
+                return (
+                    httpx.Response(200, content=blobs[name]) if name in blobs else httpx.Response(404)
+                )
+            assert request.method == "POST"
+            payload = json.loads(request.content)
+            if request.url.path.endswith("saferev_enqueue_intake_v1"):
+                value = scalar(
+                    bridge,
+                    "SELECT public.saferev_enqueue_intake_v1(%s::jsonb,%s::jsonb,%s)",
+                    (
+                        json.dumps(payload["p_observation"]),
+                        json.dumps(payload["p_blob"]),
+                        payload["p_binding"],
+                    ),
+                )
+            else:
+                assert request.url.path.endswith("saferev_claim_intake_v1")
+                value = scalar(
+                    bridge, "SELECT public.saferev_claim_intake_v1(%s)", (payload["p_limit"],)
+                )
+            return httpx.Response(200, json=value)
+    
+        with httpx.Client(transport=httpx.MockTransport(handler)) as client:
+            intake = HostedIntake(url, key, client=client)
+            for version in (1, 2):
+                observation, raw = authored_source(family, version)
+                retained = retain_source(observation, raw, url, key, client=client)
+                repeated = retain_source(observation, raw, url, key, client=client)
+                assert repeated.intake.duplicate and repeated.intake.id == retained.intake.id
+                claimed = intake.claim(limit=1)[0]
+                receipt = transfer_source(claimed, pg, url, key, client=client)
+                assert receipt.intake_id == retained.intake.id
+                process_item(pg, pg.claim(datetime.now(UTC)), AuthoredControl(), allow_apply=True)
+            assert intake.claim(limit=1) == []
+        assert sum(method == "POST" and path.startswith("/storage/") for method, path in calls) == 2
+        assert scalar(bridge, "SELECT count(*)::int FROM saferev_ops.op_attempt") == 4
+        assert scalar(bridge, "SELECT count(*)::int FROM saferev_ops.op_intake_receipt") == 2
+        snapshot = pg.snapshot(datetime.now(UTC))
+        output = tmp_path / "public.json"
+        write_snapshot(snapshot, output)
+>       public = read_snapshot(output, preview=True)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: read_snapshot() got an unexpected keyword argument 'preview'
+
+tests/test_postgres_operations.py:512: TypeError
+=========================== short test summary info ============================
+FAILED tests/test_postgres_operations.py::test_private_handoff_to_public_projection_across_two_versions[NWS]
+FAILED tests/test_postgres_operations.py::test_private_handoff_to_public_projection_across_two_versions[IPAWS]
+FAILED tests/test_postgres_operations.py::test_private_handoff_to_public_projection_across_two_versions[GTFS]
+FAILED tests/test_postgres_operations.py::test_private_handoff_to_public_projection_across_two_versions[WZDX]
+4 failed, 38 passed in 4.53s

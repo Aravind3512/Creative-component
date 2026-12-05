@@ -1,0 +1,15 @@
+{
+  "policy_version": 1,
+  "source_manifest_sha256": "a36f217c8945fb399943e6a4b23703ab7fc22210c872792d32f47e10ebf48a57",
+  "unit": "heuristic leakage-review group; event identity not verified",
+  "purpose": "Exploratory silver-label development/test split with no group crossing",
+  "group_assignments": {
+    "review-0d0c237ce67b": "test",
+    "review-5ba04c5bd24f": "development",
+    "review-6da55bffeb37": "development",
+    "review-77774043a9e6": "development",
+    "review-7aac30e17259": "test",
+    "review-d766b229b1e0": "test"
+  },
+  "selection_rationale": "Keep all seven incomplete-context NWS pairs together for development diagnostics; hold out the four GDOT pairs together with one other Cancel and the one IPAWS Update. Keep the test-like headline at candidate 13 and the headline-absent Cancel at candidate 8 in development. This assignment was chosen from source and context metadata, not annotation outcomes."
+}

@@ -1,0 +1,4 @@
+{
+  "status": "DRAFT_PARAMETER_NAME_ASSERTION_FAILED_BEFORE_SCRIPT_WRITE",
+  "detail": "Approval/config/manifest/card saved intact; parent session literal differed from assumed name. Preserved approved bytes; resumed derivation using exact parent literal. No capture, baseline or audit started."
+}

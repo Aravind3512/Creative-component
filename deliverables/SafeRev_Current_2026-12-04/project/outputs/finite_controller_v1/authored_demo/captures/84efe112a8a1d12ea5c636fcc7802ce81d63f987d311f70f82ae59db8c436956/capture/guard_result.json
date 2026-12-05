@@ -1,0 +1,31 @@
+{
+  "status": "BOUNDED_FAST_ROOT_CYCLE_RETURNED",
+  "outcomes": [
+    {
+      "attempt": "5b0da7e335504e9b8c860a1575f26d7f",
+      "stream": "NWS",
+      "status": "CAPTURED",
+      "received_bytes": 208,
+      "http_status": 200
+    },
+    {
+      "attempt": "dcf25e4b93d849a79d86050dcebd66b8",
+      "stream": "GTFS",
+      "status": "CAPTURED",
+      "received_bytes": 124,
+      "http_status": 200
+    },
+    {
+      "attempt": "1c2c3387c586486795ae0d6ee8fd7ef3",
+      "stream": "WZDX",
+      "status": "CAPTURED",
+      "received_bytes": 434,
+      "http_status": 200
+    }
+  ],
+  "dispatch_attempts": 3,
+  "transport_bytes_retained": 766,
+  "model_calls": 0,
+  "transport_decoding": "BOUNDED_V2",
+  "decoding": "SOURCE_NOT_PARSED"
+}

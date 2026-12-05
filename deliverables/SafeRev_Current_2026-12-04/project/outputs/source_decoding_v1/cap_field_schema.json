@@ -1,0 +1,522 @@
+{
+  "$defs": {
+    "CapCaptureContext": {
+      "additionalProperties": false,
+      "properties": {
+        "family": {
+          "enum": [
+            "NWS",
+            "IPAWS"
+          ],
+          "title": "Family",
+          "type": "string"
+        },
+        "carrier": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Carrier",
+          "type": "string"
+        },
+        "stream_id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Stream Id",
+          "type": "string"
+        },
+        "raw_path": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Raw Path",
+          "type": "string"
+        },
+        "raw_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Raw Sha256",
+          "type": "string"
+        },
+        "capture_id": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Capture Id"
+        },
+        "retrieved_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Retrieved At"
+        },
+        "endpoint": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Endpoint"
+        },
+        "response_status": {
+          "anyOf": [
+            {
+              "maximum": 599,
+              "minimum": 100,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Response Status"
+        },
+        "truncated": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Truncated"
+        },
+        "stream_bound_to_capture": {
+          "default": false,
+          "title": "Stream Bound To Capture",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "family",
+        "carrier",
+        "stream_id",
+        "raw_path",
+        "raw_sha256"
+      ],
+      "title": "CapCaptureContext",
+      "type": "object"
+    },
+    "CapDecode": {
+      "additionalProperties": false,
+      "properties": {
+        "context": {
+          "$ref": "#/$defs/CapCaptureContext"
+        },
+        "observed_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Observed Sha256",
+          "type": "string"
+        },
+        "record": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CapRecord"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "retained_nodes_on_failure": {
+          "items": {
+            "$ref": "#/$defs/XmlNode"
+          },
+          "title": "Retained Nodes On Failure",
+          "type": "array"
+        },
+        "failures": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Failures",
+          "type": "array"
+        }
+      },
+      "required": [
+        "context",
+        "observed_sha256",
+        "record"
+      ],
+      "title": "CapDecode",
+      "type": "object"
+    },
+    "CapInfo": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Path",
+          "type": "string"
+        },
+        "language_lexical": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Language Lexical"
+        },
+        "language": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Language",
+          "type": "string"
+        },
+        "language_defaulted": {
+          "title": "Language Defaulted",
+          "type": "boolean"
+        },
+        "effective": {
+          "$ref": "#/$defs/CapTime"
+        },
+        "onset": {
+          "$ref": "#/$defs/CapTime"
+        },
+        "expires": {
+          "$ref": "#/$defs/CapTime"
+        },
+        "area_paths": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Area Paths",
+          "type": "array"
+        },
+        "response_types": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Response Types",
+          "type": "array"
+        }
+      },
+      "required": [
+        "path",
+        "language_lexical",
+        "language",
+        "language_defaulted",
+        "effective",
+        "onset",
+        "expires",
+        "area_paths",
+        "response_types"
+      ],
+      "title": "CapInfo",
+      "type": "object"
+    },
+    "CapRecord": {
+      "additionalProperties": false,
+      "properties": {
+        "context": {
+          "$ref": "#/$defs/CapCaptureContext"
+        },
+        "version_key": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Version Key",
+          "type": "string"
+        },
+        "identifier": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Identifier",
+          "type": "string"
+        },
+        "sender": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Sender",
+          "type": "string"
+        },
+        "sent": {
+          "$ref": "#/$defs/CapTime"
+        },
+        "status": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Status",
+          "type": "string"
+        },
+        "message_type": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Message Type",
+          "type": "string"
+        },
+        "scope": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Scope",
+          "type": "string"
+        },
+        "reference_tokens": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Reference Tokens",
+          "type": "array"
+        },
+        "profile_codes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Profile Codes",
+          "type": "array"
+        },
+        "infos": {
+          "items": {
+            "$ref": "#/$defs/CapInfo"
+          },
+          "title": "Infos",
+          "type": "array"
+        },
+        "nodes": {
+          "items": {
+            "$ref": "#/$defs/XmlNode"
+          },
+          "title": "Nodes",
+          "type": "array"
+        },
+        "diagnostics": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Diagnostics",
+          "type": "array"
+        },
+        "semantic_status": {
+          "const": "NOT_ASSESSED",
+          "default": "NOT_ASSESSED",
+          "title": "Semantic Status",
+          "type": "string"
+        },
+        "authenticity": {
+          "const": "NOT_AUTHENTICATED",
+          "default": "NOT_AUTHENTICATED",
+          "title": "Authenticity",
+          "type": "string"
+        },
+        "execution_enabled": {
+          "const": false,
+          "default": false,
+          "title": "Execution Enabled",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "context",
+        "version_key",
+        "identifier",
+        "sender",
+        "sent",
+        "status",
+        "message_type",
+        "scope",
+        "reference_tokens",
+        "profile_codes",
+        "infos",
+        "nodes",
+        "diagnostics"
+      ],
+      "title": "CapRecord",
+      "type": "object"
+    },
+    "CapTime": {
+      "additionalProperties": false,
+      "properties": {
+        "lexical": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Lexical"
+        },
+        "utc": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Utc"
+        },
+        "origin": {
+          "enum": [
+            "EXPLICIT",
+            "SPEC_DEFAULT_SENT",
+            "UNKNOWN",
+            "INVALID"
+          ],
+          "title": "Origin",
+          "type": "string"
+        },
+        "cap_time_conformant": {
+          "default": false,
+          "title": "Cap Time Conformant",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "lexical",
+        "utc",
+        "origin"
+      ],
+      "title": "CapTime",
+      "type": "object"
+    },
+    "FieldIssue": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "reason"
+      ],
+      "title": "FieldIssue",
+      "type": "object"
+    },
+    "XmlNode": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Path",
+          "type": "string"
+        },
+        "tag": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Tag",
+          "type": "string"
+        },
+        "attributes": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "title": "Attributes",
+          "type": "object"
+        },
+        "text": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Text"
+        },
+        "tail": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Tail"
+        }
+      },
+      "required": [
+        "path",
+        "tag",
+        "attributes",
+        "text",
+        "tail"
+      ],
+      "title": "XmlNode",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "decoded": {
+      "$ref": "#/$defs/CapDecode"
+    },
+    "issues": {
+      "items": {
+        "$ref": "#/$defs/FieldIssue"
+      },
+      "title": "Issues",
+      "type": "array"
+    },
+    "policy_gaps": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Policy Gaps",
+      "type": "array"
+    },
+    "declared_ipaws": {
+      "default": false,
+      "title": "Declared Ipaws",
+      "type": "boolean"
+    },
+    "xsd_conformance": {
+      "const": "NOT_CERTIFIED",
+      "default": "NOT_CERTIFIED",
+      "title": "Xsd Conformance",
+      "type": "string"
+    },
+    "authentication": {
+      "const": "NOT_AUTHENTICATED",
+      "default": "NOT_AUTHENTICATED",
+      "title": "Authentication",
+      "type": "string"
+    },
+    "benchmark_eligibility": {
+      "const": "NOT_ASSESSED",
+      "default": "NOT_ASSESSED",
+      "title": "Benchmark Eligibility",
+      "type": "string"
+    }
+  },
+  "required": [
+    "decoded"
+  ],
+  "title": "CapFieldValidation",
+  "type": "object"
+}

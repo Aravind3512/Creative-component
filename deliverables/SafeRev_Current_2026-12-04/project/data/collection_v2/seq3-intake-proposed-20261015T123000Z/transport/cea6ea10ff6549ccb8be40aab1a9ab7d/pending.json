@@ -1,0 +1,8 @@
+{
+  "attempt_id": "cea6ea10ff6549ccb8be40aab1a9ab7d",
+  "stream": "ipaws-configured-stream-v1",
+  "request_url": "https://www.fema.gov/api/open/v1/IpawsArchivedAlerts?%24top=100&%24orderby=sent+desc",
+  "started_at": "2026-10-15T12:43:53.369628+00:00",
+  "dispatch_attempted": true,
+  "config_sha256": "8aea21cae6ae184410ee5494798d1f9bc08077b05acc7498052efaf11c0b51f4"
+}

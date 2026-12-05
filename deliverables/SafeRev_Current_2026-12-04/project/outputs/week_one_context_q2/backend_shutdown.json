@@ -1,0 +1,14 @@
+{
+  "version": "q2-external-backend-abort-resolution-v1",
+  "observed_at": "2026-10-20T18:32:31.299299+00:00",
+  "attempt_id": "991c4e9a-4080-4a72-ad1d-483cc4b75c38",
+  "basis": "Owned foreground Ollama session87603 exited0 after SIGINT; lsof11434/57650/18081 had no listeners and escalated pgrep found no llama-server or ollama serve process",
+  "work_ended_by_owned_shutdown": true,
+  "valid_model_response": false,
+  "raw_response_bytes": 0,
+  "completed_annotation": false,
+  "new_inference_calls": 0,
+  "failure_unchanged": "ReadTimeout",
+  "server_log_sha256": "21b16ec52f0078055288d6723d7a863925acc93a0d03e6a53e427cc6993af6b1",
+  "server_log_bytes": 23544
+}

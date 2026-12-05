@@ -1,0 +1,13 @@
+{
+  "status": "ACTUAL_TERMINAL_FAILURE_RESUMED_WITHOUT_REEXECUTION",
+  "elapsed_seconds": 0.23379916700650938,
+  "database_sha256_before": "99f1b24ad7852b24fc4cdd9d6ddde4a7daab1a13d73cbc54bbfb239f9545319e",
+  "database_sha256_after": "99f1b24ad7852b24fc4cdd9d6ddde4a7daab1a13d73cbc54bbfb239f9545319e",
+  "byte_identical": true,
+  "new_model_calls": 0,
+  "new_tokenizer_calls": 0,
+  "new_registry_writes": 0,
+  "attempts": 13,
+  "case_rows": 1,
+  "returned_failure_unchanged": true
+}

@@ -1,0 +1,739 @@
+{
+  "job": {
+    "job_id": "b12c88d480638a0f5a7dc831d5ae159491032727a7b3be031ea4bccc1060b24b",
+    "catalog_id": "week-one-qualification-3",
+    "packet": {
+      "version": "research-packet-v1",
+      "material_kind": "AUTHORED_FIXTURE",
+      "context": {
+        "relation": "UPDATE",
+        "current_source": {
+          "family": "GTFS_RT",
+          "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+          "message_id": "week-one-qualification-GTFS_RT",
+          "version_id": "2",
+          "raw_sha256": "3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba"
+        },
+        "header_only": false,
+        "declared_predecessors": [
+          {
+            "family": "GTFS_RT",
+            "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+            "message_id": "week-one-qualification-GTFS_RT",
+            "version_id": "1",
+            "raw_sha256": "4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395",
+            "identity_reason": null
+          }
+        ],
+        "available_direct_predecessors": [
+          {
+            "family": "GTFS_RT",
+            "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+            "message_id": "week-one-qualification-GTFS_RT",
+            "version_id": "1",
+            "raw_sha256": "4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395"
+          }
+        ],
+        "missing_direct_predecessors": [],
+        "missing_older_predecessors": [],
+        "older_context_status": "COMPLETE",
+        "context_reason": null
+      },
+      "documents": [
+        {
+          "source": {
+            "family": "GTFS_RT",
+            "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+            "message_id": "week-one-qualification-GTFS_RT",
+            "version_id": "1",
+            "raw_sha256": "4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395"
+          },
+          "fields": [
+            {
+              "field_path": "entity",
+              "field_index": 0,
+              "text": "WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B"
+            },
+            {
+              "field_path": "predicate",
+              "field_index": 0,
+              "text": "service_status"
+            },
+            {
+              "field_path": "value",
+              "field_index": 0,
+              "text": "NORMAL"
+            },
+            {
+              "field_path": "geography",
+              "field_index": 0,
+              "text": "{\"description\":null,\"identifiers\":[{\"identifier\":\"B\",\"kind\":\"geography\",\"namespace\":\"authored-zone\"}],\"reason\":null,\"status\":\"KNOWN\"}"
+            },
+            {
+              "field_path": "affected_scope",
+              "field_index": 0,
+              "text": "{\"identifiers\":[],\"reason\":\"Authored fixture explicitly applies to the whole zone\",\"status\":\"NOT_APPLICABLE\"}"
+            },
+            {
+              "field_path": "id",
+              "field_index": 0,
+              "text": "week-one-qualification-GTFS_RT"
+            },
+            {
+              "field_path": "start_date",
+              "field_index": 0,
+              "text": "2026-10-18T00:00:00Z"
+            },
+            {
+              "field_path": "end_date",
+              "field_index": 0,
+              "text": "2026-10-19T00:00:00Z"
+            }
+          ]
+        },
+        {
+          "source": {
+            "family": "GTFS_RT",
+            "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+            "message_id": "week-one-qualification-GTFS_RT",
+            "version_id": "2",
+            "raw_sha256": "3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba"
+          },
+          "fields": [
+            {
+              "field_path": "entity",
+              "field_index": 0,
+              "text": "WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B"
+            },
+            {
+              "field_path": "predicate",
+              "field_index": 0,
+              "text": "service_status"
+            },
+            {
+              "field_path": "value",
+              "field_index": 0,
+              "text": "REDUCED"
+            },
+            {
+              "field_path": "geography",
+              "field_index": 0,
+              "text": "{\"description\":null,\"identifiers\":[{\"identifier\":\"B\",\"kind\":\"geography\",\"namespace\":\"authored-zone\"}],\"reason\":null,\"status\":\"KNOWN\"}"
+            },
+            {
+              "field_path": "affected_scope",
+              "field_index": 0,
+              "text": "{\"identifiers\":[],\"reason\":\"Authored fixture explicitly applies to the whole zone\",\"status\":\"NOT_APPLICABLE\"}"
+            },
+            {
+              "field_path": "id",
+              "field_index": 0,
+              "text": "week-one-qualification-GTFS_RT"
+            },
+            {
+              "field_path": "start_date",
+              "field_index": 0,
+              "text": "2026-10-18T00:00:00Z"
+            },
+            {
+              "field_path": "end_date",
+              "field_index": 0,
+              "text": "2026-10-19T00:00:00Z"
+            }
+          ]
+        }
+      ],
+      "prior_claims": [
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "week-one-qualification-GTFS_RT-service_status",
+          "entity": "WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B",
+          "predicate": "service_status",
+          "value": "NORMAL",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-zone",
+                "identifier": "B",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "NOT_APPLICABLE",
+            "identifiers": [],
+            "reason": "Authored fixture explicitly applies to the whole zone"
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-18T00:00:00Z",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-19T00:00:00Z",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "GTFS_RT",
+            "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+            "message_id": "week-one-qualification-GTFS_RT",
+            "version_id": "1",
+            "raw_sha256": "4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "GTFS_RT",
+                "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+                "message_id": "week-one-qualification-GTFS_RT",
+                "version_id": "1",
+                "raw_sha256": "4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395"
+              },
+              "field_path": "value",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "NORMAL"
+            }
+          ]
+        }
+      ],
+      "prior_inventory_complete": true,
+      "inventory_reason": null,
+      "admission_receipt": null,
+      "development_proof": null
+    },
+    "permit": {
+      "purpose": "LOCAL_RESEARCH",
+      "catalog_id": "week-one-qualification-3",
+      "packet_sha256": "ab6e761a6c4c2e78c34c55ad4c997db1937ac6617905a19647f4d850fb0f8263",
+      "expected_state_sha256": "7c7605c52cb09dc99913c7148dad240bf0318008437b527eded567ef6afde79f",
+      "method": "structured",
+      "implementation_sha256": "180b3c34fdc73b74644916e4959369af8f6c9ad7ca2e3c803c5dab7d9fd4f053",
+      "model_config_sha256": "6b783a22064d45b16ebace98d067444393e2104610a51b663623c9652bb97c61",
+      "allow_apply": true,
+      "issued_by": "LOCAL_USER_WORKFLOW"
+    },
+    "method": "structured",
+    "status": "REJECTED",
+    "outcome": {
+      "assessment": {
+        "context": {
+          "available_direct_predecessors": [
+            {
+              "family": "GTFS_RT",
+              "message_id": "week-one-qualification-GTFS_RT",
+              "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+              "raw_sha256": "4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395",
+              "version_id": "1"
+            }
+          ],
+          "context_reason": null,
+          "current_source": {
+            "family": "GTFS_RT",
+            "message_id": "week-one-qualification-GTFS_RT",
+            "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+            "raw_sha256": "3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba",
+            "version_id": "2"
+          },
+          "declared_predecessors": [
+            {
+              "family": "GTFS_RT",
+              "identity_reason": null,
+              "message_id": "week-one-qualification-GTFS_RT",
+              "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+              "raw_sha256": "4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395",
+              "version_id": "1"
+            }
+          ],
+          "header_only": false,
+          "missing_direct_predecessors": [],
+          "missing_older_predecessors": [],
+          "older_context_status": "COMPLETE",
+          "relation": "UPDATE"
+        },
+        "contract_version": "claim-assessment-v1",
+        "decision": "APPLY",
+        "execution_authorized": false,
+        "lifecycle": {
+          "action": "NONE",
+          "reason": "The current extraction shows a change from 'NORMAL' to 'REDUCED' in the service_status value for the same entity and geography, with identical validity periods and scope. The prior claim (from source $source:1) is being updated to the new value (from source $source:0).",
+          "referenced_sources": []
+        },
+        "no_change_evidence": [],
+        "operations": [
+          {
+            "expected_claim": {
+              "active": true,
+              "affected_scope": {
+                "identifiers": [],
+                "reason": "Authored fixture explicitly applies to the whole zone",
+                "status": "NOT_APPLICABLE"
+              },
+              "citations": [
+                {
+                  "end": 6,
+                  "field_index": 0,
+                  "field_path": "value",
+                  "quote": "NORMAL",
+                  "source": {
+                    "family": "GTFS_RT",
+                    "message_id": "week-one-qualification-GTFS_RT",
+                    "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+                    "raw_sha256": "4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395",
+                    "version_id": "1"
+                  },
+                  "start": 0
+                }
+              ],
+              "claim_id": "week-one-qualification-GTFS_RT-service_status",
+              "contract_version": "scoped-claim-v1",
+              "entity": "WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B",
+              "geography": {
+                "description": null,
+                "identifiers": [
+                  {
+                    "identifier": "B",
+                    "kind": "geography",
+                    "namespace": "authored-zone"
+                  }
+                ],
+                "reason": null,
+                "status": "KNOWN"
+              },
+              "predicate": "service_status",
+              "source": {
+                "family": "GTFS_RT",
+                "message_id": "week-one-qualification-GTFS_RT",
+                "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+                "raw_sha256": "4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395",
+                "version_id": "1"
+              },
+              "validity_periods": [
+                {
+                  "end": {
+                    "instant": "2026-10-19T00:00:00Z",
+                    "reason": null,
+                    "status": "KNOWN"
+                  },
+                  "start": {
+                    "instant": "2026-10-18T00:00:00Z",
+                    "reason": null,
+                    "status": "KNOWN"
+                  }
+                }
+              ],
+              "value": "NORMAL"
+            },
+            "operation": "REPLACE",
+            "proposed_claim": {
+              "active": true,
+              "affected_scope": {
+                "identifiers": [],
+                "reason": "Authored fixture explicitly applies to the whole zone",
+                "status": "NOT_APPLICABLE"
+              },
+              "citations": [
+                {
+                  "end": 37,
+                  "field_index": 0,
+                  "field_path": "entity",
+                  "quote": "WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B",
+                  "source": {
+                    "family": "GTFS_RT",
+                    "message_id": "week-one-qualification-GTFS_RT",
+                    "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+                    "raw_sha256": "3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba",
+                    "version_id": "2"
+                  },
+                  "start": 0
+                },
+                {
+                  "end": 14,
+                  "field_index": 0,
+                  "field_path": "predicate",
+                  "quote": "service_status",
+                  "source": {
+                    "family": "GTFS_RT",
+                    "message_id": "week-one-qualification-GTFS_RT",
+                    "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+                    "raw_sha256": "3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba",
+                    "version_id": "2"
+                  },
+                  "start": 0
+                },
+                {
+                  "end": 7,
+                  "field_index": 0,
+                  "field_path": "value",
+                  "quote": "REDUCED",
+                  "source": {
+                    "family": "GTFS_RT",
+                    "message_id": "week-one-qualification-GTFS_RT",
+                    "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+                    "raw_sha256": "3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba",
+                    "version_id": "2"
+                  },
+                  "start": 0
+                },
+                {
+                  "end": 133,
+                  "field_index": 0,
+                  "field_path": "geography",
+                  "quote": "{\"description\":null,\"identifiers\":[{\"identifier\":\"B\",\"kind\":\"geography\",\"namespace\":\"authored-zone\"}],\"reason\":null,\"status\":\"KNOWN\"}",
+                  "source": {
+                    "family": "GTFS_RT",
+                    "message_id": "week-one-qualification-GTFS_RT",
+                    "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+                    "raw_sha256": "3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba",
+                    "version_id": "2"
+                  },
+                  "start": 0
+                },
+                {
+                  "end": 109,
+                  "field_index": 0,
+                  "field_path": "affected_scope",
+                  "quote": "{\"identifiers\":[],\"reason\":\"Authored fixture explicitly applies to the whole zone\",\"status\":\"NOT_APPLICABLE\"}",
+                  "source": {
+                    "family": "GTFS_RT",
+                    "message_id": "week-one-qualification-GTFS_RT",
+                    "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+                    "raw_sha256": "3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba",
+                    "version_id": "2"
+                  },
+                  "start": 0
+                },
+                {
+                  "end": 20,
+                  "field_index": 0,
+                  "field_path": "start_date",
+                  "quote": "2026-10-18T00:00:00Z",
+                  "source": {
+                    "family": "GTFS_RT",
+                    "message_id": "week-one-qualification-GTFS_RT",
+                    "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+                    "raw_sha256": "3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba",
+                    "version_id": "2"
+                  },
+                  "start": 0
+                },
+                {
+                  "end": 20,
+                  "field_index": 0,
+                  "field_path": "end_date",
+                  "quote": "2026-10-19T00:00:00Z",
+                  "source": {
+                    "family": "GTFS_RT",
+                    "message_id": "week-one-qualification-GTFS_RT",
+                    "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+                    "raw_sha256": "3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba",
+                    "version_id": "2"
+                  },
+                  "start": 0
+                }
+              ],
+              "claim_id": "week-one-qualification-GTFS_RT-service_status",
+              "contract_version": "scoped-claim-v1",
+              "entity": "WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B",
+              "geography": {
+                "description": null,
+                "identifiers": [
+                  {
+                    "identifier": "B",
+                    "kind": "geography",
+                    "namespace": "authored-zone"
+                  }
+                ],
+                "reason": null,
+                "status": "KNOWN"
+              },
+              "predicate": "service_status",
+              "source": {
+                "family": "GTFS_RT",
+                "message_id": "week-one-qualification-GTFS_RT",
+                "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+                "raw_sha256": "3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba",
+                "version_id": "2"
+              },
+              "validity_periods": [
+                {
+                  "end": {
+                    "instant": "2026-10-19T00:00:00Z",
+                    "reason": null,
+                    "status": "KNOWN"
+                  },
+                  "start": {
+                    "instant": "2026-10-18T00:00:00Z",
+                    "reason": null,
+                    "status": "KNOWN"
+                  }
+                }
+              ],
+              "value": "REDUCED"
+            },
+            "support": {
+              "citations": [
+                {
+                  "end": 37,
+                  "field_index": 0,
+                  "field_path": "entity",
+                  "quote": "WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B",
+                  "source": {
+                    "family": "GTFS_RT",
+                    "message_id": "week-one-qualification-GTFS_RT",
+                    "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+                    "raw_sha256": "3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba",
+                    "version_id": "2"
+                  },
+                  "start": 0
+                },
+                {
+                  "end": 14,
+                  "field_index": 0,
+                  "field_path": "predicate",
+                  "quote": "service_status",
+                  "source": {
+                    "family": "GTFS_RT",
+                    "message_id": "week-one-qualification-GTFS_RT",
+                    "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+                    "raw_sha256": "3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba",
+                    "version_id": "2"
+                  },
+                  "start": 0
+                },
+                {
+                  "end": 7,
+                  "field_index": 0,
+                  "field_path": "value",
+                  "quote": "REDUCED",
+                  "source": {
+                    "family": "GTFS_RT",
+                    "message_id": "week-one-qualification-GTFS_RT",
+                    "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+                    "raw_sha256": "3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba",
+                    "version_id": "2"
+                  },
+                  "start": 0
+                },
+                {
+                  "end": 133,
+                  "field_index": 0,
+                  "field_path": "geography",
+                  "quote": "{\"description\":null,\"identifiers\":[{\"identifier\":\"B\",\"kind\":\"geography\",\"namespace\":\"authored-zone\"}],\"reason\":null,\"status\":\"KNOWN\"}",
+                  "source": {
+                    "family": "GTFS_RT",
+                    "message_id": "week-one-qualification-GTFS_RT",
+                    "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+                    "raw_sha256": "3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba",
+                    "version_id": "2"
+                  },
+                  "start": 0
+                },
+                {
+                  "end": 109,
+                  "field_index": 0,
+                  "field_path": "affected_scope",
+                  "quote": "{\"identifiers\":[],\"reason\":\"Authored fixture explicitly applies to the whole zone\",\"status\":\"NOT_APPLICABLE\"}",
+                  "source": {
+                    "family": "GTFS_RT",
+                    "message_id": "week-one-qualification-GTFS_RT",
+                    "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+                    "raw_sha256": "3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba",
+                    "version_id": "2"
+                  },
+                  "start": 0
+                },
+                {
+                  "end": 20,
+                  "field_index": 0,
+                  "field_path": "start_date",
+                  "quote": "2026-10-18T00:00:00Z",
+                  "source": {
+                    "family": "GTFS_RT",
+                    "message_id": "week-one-qualification-GTFS_RT",
+                    "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+                    "raw_sha256": "3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba",
+                    "version_id": "2"
+                  },
+                  "start": 0
+                },
+                {
+                  "end": 20,
+                  "field_index": 0,
+                  "field_path": "end_date",
+                  "quote": "2026-10-19T00:00:00Z",
+                  "source": {
+                    "family": "GTFS_RT",
+                    "message_id": "week-one-qualification-GTFS_RT",
+                    "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+                    "raw_sha256": "3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba",
+                    "version_id": "2"
+                  },
+                  "start": 0
+                }
+              ],
+              "semantic_status": "NOT_EVALUATED",
+              "statement": "The current extraction shows a change from 'NORMAL' to 'REDUCED' in the service_status value for the same entity and geography, with identical validity periods and scope. The prior claim (from source $source:1) is being updated to the new value (from source $source:0)."
+            }
+          }
+        ],
+        "reason": "The current extraction shows a change from 'NORMAL' to 'REDUCED' in the service_status value for the same entity and geography, with identical validity periods and scope. The prior claim (from source $source:1) is being updated to the new value (from source $source:0)."
+      },
+      "decision": "APPLY",
+      "reason": "The candidate assessment claims to be supported by source $source:0, but the source table shows that source $source:0 is not a valid source index. The source table only contains two sources: $source:1 and $source:2. The assessment references $source:0 as a source, which does not exist in the provided sources table. This is a clear mismatch in source indices, making the claim unsupported.",
+      "review": {
+        "assessment_sha256": "fcc3849e71928c834120e8dc8b06b470ea494cf7f0f4a13f69231fbc15550891",
+        "limitations": "The source indices in the assessment must exactly match the indices in the sources table. The assessment uses $source:0, but the sources table only has $source:1 and $source:2.",
+        "reason": "The candidate assessment claims to be supported by source $source:0, but the source table shows that source $source:0 is not a valid source index. The source table only contains two sources: $source:1 and $source:2. The assessment references $source:0 as a source, which does not exist in the provided sources table. This is a clear mismatch in source indices, making the claim unsupported.",
+        "verdict": "UNSUPPORTED"
+      },
+      "semantic_accuracy": "NOT_MEASURED"
+    }
+  },
+  "attempts": [
+    {
+      "id": "e45d951c-be1e-4951-9b57-a5b3ecc257db",
+      "stage": "compact-propose",
+      "request": "{\"implementation_sha256\":\"180b3c34fdc73b74644916e4959369af8f6c9ad7ca2e3c803c5dab7d9fd4f053\",\"input\":{\"current_extraction\":{\"claims\":[{\"active\":true,\"affected_scope\":{\"identifiers\":[],\"reason\":\"Authored fixture explicitly applies to the whole zone\",\"status\":\"NOT_APPLICABLE\"},\"citations\":[{\"end\":37,\"field_index\":0,\"field_path\":\"entity\",\"quote\":\"WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":14,\"field_index\":0,\"field_path\":\"predicate\",\"quote\":\"service_status\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":7,\"field_index\":0,\"field_path\":\"value\",\"quote\":\"REDUCED\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":133,\"field_index\":0,\"field_path\":\"geography\",\"quote\":\"{\\\"description\\\":null,\\\"identifiers\\\":[{\\\"identifier\\\":\\\"B\\\",\\\"kind\\\":\\\"geography\\\",\\\"namespace\\\":\\\"authored-zone\\\"}],\\\"reason\\\":null,\\\"status\\\":\\\"KNOWN\\\"}\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":109,\"field_index\":0,\"field_path\":\"affected_scope\",\"quote\":\"{\\\"identifiers\\\":[],\\\"reason\\\":\\\"Authored fixture explicitly applies to the whole zone\\\",\\\"status\\\":\\\"NOT_APPLICABLE\\\"}\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":20,\"field_index\":0,\"field_path\":\"start_date\",\"quote\":\"2026-10-18T00:00:00Z\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":20,\"field_index\":0,\"field_path\":\"end_date\",\"quote\":\"2026-10-19T00:00:00Z\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0}],\"claim_id\":\"week-one-qualification-GTFS_RT-service_status\",\"contract_version\":\"scoped-claim-v1\",\"entity\":\"WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B\",\"geography\":{\"description\":null,\"identifiers\":[{\"identifier\":\"B\",\"kind\":\"geography\",\"namespace\":\"authored-zone\"}],\"reason\":null,\"status\":\"KNOWN\"},\"predicate\":\"service_status\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"validity_periods\":[{\"end\":{\"instant\":\"2026-10-19T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"},\"start\":{\"instant\":\"2026-10-18T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"}}],\"value\":\"REDUCED\"}],\"complete\":true,\"reason\":\"Declared authored scalar/JSON fields; no NLP/default scope\"},\"packet\":{\"admission_receipt\":null,\"context\":{\"available_direct_predecessors\":[{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395\",\"version_id\":\"1\"}],\"context_reason\":null,\"current_source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"declared_predecessors\":[{\"family\":\"GTFS_RT\",\"identity_reason\":null,\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395\",\"version_id\":\"1\"}],\"header_only\":false,\"missing_direct_predecessors\":[],\"missing_older_predecessors\":[],\"older_context_status\":\"COMPLETE\",\"relation\":\"UPDATE\"},\"development_proof\":null,\"documents\":[{\"fields\":[{\"field_index\":0,\"field_path\":\"entity\",\"text\":\"WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B\"},{\"field_index\":0,\"field_path\":\"predicate\",\"text\":\"service_status\"},{\"field_index\":0,\"field_path\":\"value\",\"text\":\"NORMAL\"},{\"field_index\":0,\"field_path\":\"geography\",\"text\":\"{\\\"description\\\":null,\\\"identifiers\\\":[{\\\"identifier\\\":\\\"B\\\",\\\"kind\\\":\\\"geography\\\",\\\"namespace\\\":\\\"authored-zone\\\"}],\\\"reason\\\":null,\\\"status\\\":\\\"KNOWN\\\"}\"},{\"field_index\":0,\"field_path\":\"affected_scope\",\"text\":\"{\\\"identifiers\\\":[],\\\"reason\\\":\\\"Authored fixture explicitly applies to the whole zone\\\",\\\"status\\\":\\\"NOT_APPLICABLE\\\"}\"},{\"field_index\":0,\"field_path\":\"id\",\"text\":\"week-one-qualification-GTFS_RT\"},{\"field_index\":0,\"field_path\":\"start_date\",\"text\":\"2026-10-18T00:00:00Z\"},{\"field_index\":0,\"field_path\":\"end_date\",\"text\":\"2026-10-19T00:00:00Z\"}],\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395\",\"version_id\":\"1\"}},{\"fields\":[{\"field_index\":0,\"field_path\":\"entity\",\"text\":\"WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B\"},{\"field_index\":0,\"field_path\":\"predicate\",\"text\":\"service_status\"},{\"field_index\":0,\"field_path\":\"value\",\"text\":\"REDUCED\"},{\"field_index\":0,\"field_path\":\"geography\",\"text\":\"{\\\"description\\\":null,\\\"identifiers\\\":[{\\\"identifier\\\":\\\"B\\\",\\\"kind\\\":\\\"geography\\\",\\\"namespace\\\":\\\"authored-zone\\\"}],\\\"reason\\\":null,\\\"status\\\":\\\"KNOWN\\\"}\"},{\"field_index\":0,\"field_path\":\"affected_scope\",\"text\":\"{\\\"identifiers\\\":[],\\\"reason\\\":\\\"Authored fixture explicitly applies to the whole zone\\\",\\\"status\\\":\\\"NOT_APPLICABLE\\\"}\"},{\"field_index\":0,\"field_path\":\"id\",\"text\":\"week-one-qualification-GTFS_RT\"},{\"field_index\":0,\"field_path\":\"start_date\",\"text\":\"2026-10-18T00:00:00Z\"},{\"field_index\":0,\"field_path\":\"end_date\",\"text\":\"2026-10-19T00:00:00Z\"}],\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"}}],\"inventory_reason\":null,\"material_kind\":\"AUTHORED_FIXTURE\",\"prior_claims\":[{\"active\":true,\"affected_scope\":{\"identifiers\":[],\"reason\":\"Authored fixture explicitly applies to the whole zone\",\"status\":\"NOT_APPLICABLE\"},\"citations\":[{\"end\":6,\"field_index\":0,\"field_path\":\"value\",\"quote\":\"NORMAL\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395\",\"version_id\":\"1\"},\"start\":0}],\"claim_id\":\"week-one-qualification-GTFS_RT-service_status\",\"contract_version\":\"scoped-claim-v1\",\"entity\":\"WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B\",\"geography\":{\"description\":null,\"identifiers\":[{\"identifier\":\"B\",\"kind\":\"geography\",\"namespace\":\"authored-zone\"}],\"reason\":null,\"status\":\"KNOWN\"},\"predicate\":\"service_status\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395\",\"version_id\":\"1\"},\"validity_periods\":[{\"end\":{\"instant\":\"2026-10-19T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"},\"start\":{\"instant\":\"2026-10-18T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"}}],\"value\":\"NORMAL\"}],\"prior_inventory_complete\":true,\"version\":\"research-packet-v1\"}},\"model_configuration\":{\"budget_gateway_sha256\":\"a81c83b381f19bc7fa1987eebeaea45ce56c94b160a1c5a13e07e9663e7ae02e\",\"digest\":\"359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7\",\"gateway_sha256\":\"a5273831bdee69d4baba557d1b5dc02c7a33447577228d127c897b7def5c619d\",\"input_encoding\":\"source-identity-table-v1\",\"interface\":\"compact-native-v2\",\"max_input_characters\":20000,\"model\":\"qwen3:4b\",\"num_ctx\":8192,\"num_predict\":768,\"provider\":\"ollama-local\",\"retries\":0,\"temperature\":0,\"timeout_seconds\":90,\"verification_input\":\"candidate-facts-without-annotation-reasoning-v1\",\"week_budget_version\":\"week-one-v1\"},\"schema\":{\"$defs\":{\"NativeOperation\":{\"additionalProperties\":false,\"properties\":{\"candidate_id\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Candidate Id\"},\"operation\":{\"enum\":[\"ADD\",\"REPLACE\",\"RETRACT\",\"CONFIRM\"],\"title\":\"Operation\",\"type\":\"string\"},\"target_id\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Target Id\"}},\"required\":[\"operation\",\"target_id\",\"candidate_id\"],\"title\":\"NativeOperation\",\"type\":\"object\"}},\"additionalProperties\":false,\"properties\":{\"decision\":{\"enum\":[\"APPLY\",\"PRESERVE\",\"DEFER\",\"NOT_ASSESSED\"],\"title\":\"Decision\",\"type\":\"string\"},\"lifecycle\":{\"enum\":[\"NONE\",\"SUPERSEDE_REFERENCED_ALERT\",\"CANCEL_REFERENCED_ALERT\"],\"title\":\"Lifecycle\",\"type\":\"string\"},\"operations\":{\"items\":{\"$ref\":\"#/$defs/NativeOperation\"},\"maxItems\":10,\"title\":\"Operations\",\"type\":\"array\"},\"preserve_ids\":{\"items\":{\"type\":\"string\"},\"maxItems\":10,\"title\":\"Preserve Ids\",\"type\":\"array\"},\"reason\":{\"maxLength\":2000,\"minLength\":1,\"title\":\"Reason\",\"type\":\"string\"},\"reference_indices\":{\"items\":{\"type\":\"integer\"},\"maxItems\":10,\"title\":\"Reference Indices\",\"type\":\"array\"}},\"required\":[\"decision\",\"operations\",\"preserve_ids\",\"lifecycle\",\"reference_indices\",\"reason\"],\"title\":\"NativeAssessment\",\"type\":\"object\"},\"stage\":\"compact-propose\"}",
+      "status": "VALIDATED",
+      "response_status": null,
+      "failure": null,
+      "started_at": "2026-10-18T23:56:39.857810+00:00",
+      "ended_at": "2026-10-19T00:05:21.880261+00:00"
+    },
+    {
+      "id": "dbe8485f-04ab-478c-a5d4-4f3feb1d42c4",
+      "stage": "compact-review",
+      "request": "{\"implementation_sha256\":\"180b3c34fdc73b74644916e4959369af8f6c9ad7ca2e3c803c5dab7d9fd4f053\",\"input\":{\"assessment\":{\"context\":{\"available_direct_predecessors\":[{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395\",\"version_id\":\"1\"}],\"context_reason\":null,\"current_source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"declared_predecessors\":[{\"family\":\"GTFS_RT\",\"identity_reason\":null,\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395\",\"version_id\":\"1\"}],\"header_only\":false,\"missing_direct_predecessors\":[],\"missing_older_predecessors\":[],\"older_context_status\":\"COMPLETE\",\"relation\":\"UPDATE\"},\"contract_version\":\"claim-assessment-v1\",\"decision\":\"APPLY\",\"execution_authorized\":false,\"lifecycle\":{\"action\":\"NONE\",\"reason\":\"The current extraction shows a change from 'NORMAL' to 'REDUCED' in the service_status value for the same entity and geography, with identical validity periods and scope. The prior claim (from source $source:1) is being updated to the new value (from source $source:0).\",\"referenced_sources\":[]},\"no_change_evidence\":[],\"operations\":[{\"expected_claim\":{\"active\":true,\"affected_scope\":{\"identifiers\":[],\"reason\":\"Authored fixture explicitly applies to the whole zone\",\"status\":\"NOT_APPLICABLE\"},\"citations\":[{\"end\":6,\"field_index\":0,\"field_path\":\"value\",\"quote\":\"NORMAL\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395\",\"version_id\":\"1\"},\"start\":0}],\"claim_id\":\"week-one-qualification-GTFS_RT-service_status\",\"contract_version\":\"scoped-claim-v1\",\"entity\":\"WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B\",\"geography\":{\"description\":null,\"identifiers\":[{\"identifier\":\"B\",\"kind\":\"geography\",\"namespace\":\"authored-zone\"}],\"reason\":null,\"status\":\"KNOWN\"},\"predicate\":\"service_status\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395\",\"version_id\":\"1\"},\"validity_periods\":[{\"end\":{\"instant\":\"2026-10-19T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"},\"start\":{\"instant\":\"2026-10-18T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"}}],\"value\":\"NORMAL\"},\"operation\":\"REPLACE\",\"proposed_claim\":{\"active\":true,\"affected_scope\":{\"identifiers\":[],\"reason\":\"Authored fixture explicitly applies to the whole zone\",\"status\":\"NOT_APPLICABLE\"},\"citations\":[{\"end\":37,\"field_index\":0,\"field_path\":\"entity\",\"quote\":\"WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":14,\"field_index\":0,\"field_path\":\"predicate\",\"quote\":\"service_status\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":7,\"field_index\":0,\"field_path\":\"value\",\"quote\":\"REDUCED\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":133,\"field_index\":0,\"field_path\":\"geography\",\"quote\":\"{\\\"description\\\":null,\\\"identifiers\\\":[{\\\"identifier\\\":\\\"B\\\",\\\"kind\\\":\\\"geography\\\",\\\"namespace\\\":\\\"authored-zone\\\"}],\\\"reason\\\":null,\\\"status\\\":\\\"KNOWN\\\"}\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":109,\"field_index\":0,\"field_path\":\"affected_scope\",\"quote\":\"{\\\"identifiers\\\":[],\\\"reason\\\":\\\"Authored fixture explicitly applies to the whole zone\\\",\\\"status\\\":\\\"NOT_APPLICABLE\\\"}\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":20,\"field_index\":0,\"field_path\":\"start_date\",\"quote\":\"2026-10-18T00:00:00Z\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":20,\"field_index\":0,\"field_path\":\"end_date\",\"quote\":\"2026-10-19T00:00:00Z\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0}],\"claim_id\":\"week-one-qualification-GTFS_RT-service_status\",\"contract_version\":\"scoped-claim-v1\",\"entity\":\"WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B\",\"geography\":{\"description\":null,\"identifiers\":[{\"identifier\":\"B\",\"kind\":\"geography\",\"namespace\":\"authored-zone\"}],\"reason\":null,\"status\":\"KNOWN\"},\"predicate\":\"service_status\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"validity_periods\":[{\"end\":{\"instant\":\"2026-10-19T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"},\"start\":{\"instant\":\"2026-10-18T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"}}],\"value\":\"REDUCED\"},\"support\":{\"citations\":[{\"end\":37,\"field_index\":0,\"field_path\":\"entity\",\"quote\":\"WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":14,\"field_index\":0,\"field_path\":\"predicate\",\"quote\":\"service_status\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":7,\"field_index\":0,\"field_path\":\"value\",\"quote\":\"REDUCED\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":133,\"field_index\":0,\"field_path\":\"geography\",\"quote\":\"{\\\"description\\\":null,\\\"identifiers\\\":[{\\\"identifier\\\":\\\"B\\\",\\\"kind\\\":\\\"geography\\\",\\\"namespace\\\":\\\"authored-zone\\\"}],\\\"reason\\\":null,\\\"status\\\":\\\"KNOWN\\\"}\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":109,\"field_index\":0,\"field_path\":\"affected_scope\",\"quote\":\"{\\\"identifiers\\\":[],\\\"reason\\\":\\\"Authored fixture explicitly applies to the whole zone\\\",\\\"status\\\":\\\"NOT_APPLICABLE\\\"}\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":20,\"field_index\":0,\"field_path\":\"start_date\",\"quote\":\"2026-10-18T00:00:00Z\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":20,\"field_index\":0,\"field_path\":\"end_date\",\"quote\":\"2026-10-19T00:00:00Z\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0}],\"semantic_status\":\"NOT_EVALUATED\",\"statement\":\"The current extraction shows a change from 'NORMAL' to 'REDUCED' in the service_status value for the same entity and geography, with identical validity periods and scope. The prior claim (from source $source:1) is being updated to the new value (from source $source:0).\"}}],\"reason\":\"The current extraction shows a change from 'NORMAL' to 'REDUCED' in the service_status value for the same entity and geography, with identical validity periods and scope. The prior claim (from source $source:1) is being updated to the new value (from source $source:0).\"},\"packet\":{\"admission_receipt\":null,\"context\":{\"available_direct_predecessors\":[{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395\",\"version_id\":\"1\"}],\"context_reason\":null,\"current_source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"declared_predecessors\":[{\"family\":\"GTFS_RT\",\"identity_reason\":null,\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395\",\"version_id\":\"1\"}],\"header_only\":false,\"missing_direct_predecessors\":[],\"missing_older_predecessors\":[],\"older_context_status\":\"COMPLETE\",\"relation\":\"UPDATE\"},\"development_proof\":null,\"documents\":[{\"fields\":[{\"field_index\":0,\"field_path\":\"entity\",\"text\":\"WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B\"},{\"field_index\":0,\"field_path\":\"predicate\",\"text\":\"service_status\"},{\"field_index\":0,\"field_path\":\"value\",\"text\":\"NORMAL\"},{\"field_index\":0,\"field_path\":\"geography\",\"text\":\"{\\\"description\\\":null,\\\"identifiers\\\":[{\\\"identifier\\\":\\\"B\\\",\\\"kind\\\":\\\"geography\\\",\\\"namespace\\\":\\\"authored-zone\\\"}],\\\"reason\\\":null,\\\"status\\\":\\\"KNOWN\\\"}\"},{\"field_index\":0,\"field_path\":\"affected_scope\",\"text\":\"{\\\"identifiers\\\":[],\\\"reason\\\":\\\"Authored fixture explicitly applies to the whole zone\\\",\\\"status\\\":\\\"NOT_APPLICABLE\\\"}\"},{\"field_index\":0,\"field_path\":\"id\",\"text\":\"week-one-qualification-GTFS_RT\"},{\"field_index\":0,\"field_path\":\"start_date\",\"text\":\"2026-10-18T00:00:00Z\"},{\"field_index\":0,\"field_path\":\"end_date\",\"text\":\"2026-10-19T00:00:00Z\"}],\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395\",\"version_id\":\"1\"}},{\"fields\":[{\"field_index\":0,\"field_path\":\"entity\",\"text\":\"WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B\"},{\"field_index\":0,\"field_path\":\"predicate\",\"text\":\"service_status\"},{\"field_index\":0,\"field_path\":\"value\",\"text\":\"REDUCED\"},{\"field_index\":0,\"field_path\":\"geography\",\"text\":\"{\\\"description\\\":null,\\\"identifiers\\\":[{\\\"identifier\\\":\\\"B\\\",\\\"kind\\\":\\\"geography\\\",\\\"namespace\\\":\\\"authored-zone\\\"}],\\\"reason\\\":null,\\\"status\\\":\\\"KNOWN\\\"}\"},{\"field_index\":0,\"field_path\":\"affected_scope\",\"text\":\"{\\\"identifiers\\\":[],\\\"reason\\\":\\\"Authored fixture explicitly applies to the whole zone\\\",\\\"status\\\":\\\"NOT_APPLICABLE\\\"}\"},{\"field_index\":0,\"field_path\":\"id\",\"text\":\"week-one-qualification-GTFS_RT\"},{\"field_index\":0,\"field_path\":\"start_date\",\"text\":\"2026-10-18T00:00:00Z\"},{\"field_index\":0,\"field_path\":\"end_date\",\"text\":\"2026-10-19T00:00:00Z\"}],\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"}}],\"inventory_reason\":null,\"material_kind\":\"AUTHORED_FIXTURE\",\"prior_claims\":[{\"active\":true,\"affected_scope\":{\"identifiers\":[],\"reason\":\"Authored fixture explicitly applies to the whole zone\",\"status\":\"NOT_APPLICABLE\"},\"citations\":[{\"end\":6,\"field_index\":0,\"field_path\":\"value\",\"quote\":\"NORMAL\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395\",\"version_id\":\"1\"},\"start\":0}],\"claim_id\":\"week-one-qualification-GTFS_RT-service_status\",\"contract_version\":\"scoped-claim-v1\",\"entity\":\"WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B\",\"geography\":{\"description\":null,\"identifiers\":[{\"identifier\":\"B\",\"kind\":\"geography\",\"namespace\":\"authored-zone\"}],\"reason\":null,\"status\":\"KNOWN\"},\"predicate\":\"service_status\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395\",\"version_id\":\"1\"},\"validity_periods\":[{\"end\":{\"instant\":\"2026-10-19T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"},\"start\":{\"instant\":\"2026-10-18T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"}}],\"value\":\"NORMAL\"}],\"prior_inventory_complete\":true,\"version\":\"research-packet-v1\"}},\"model_configuration\":{\"budget_gateway_sha256\":\"a81c83b381f19bc7fa1987eebeaea45ce56c94b160a1c5a13e07e9663e7ae02e\",\"digest\":\"359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7\",\"gateway_sha256\":\"a5273831bdee69d4baba557d1b5dc02c7a33447577228d127c897b7def5c619d\",\"input_encoding\":\"source-identity-table-v1\",\"interface\":\"compact-native-v2\",\"max_input_characters\":20000,\"model\":\"qwen3:4b\",\"num_ctx\":8192,\"num_predict\":768,\"provider\":\"ollama-local\",\"retries\":0,\"temperature\":0,\"timeout_seconds\":90,\"verification_input\":\"candidate-facts-without-annotation-reasoning-v1\",\"week_budget_version\":\"week-one-v1\"},\"schema\":{\"additionalProperties\":false,\"properties\":{\"limitations\":{\"maxLength\":2000,\"minLength\":1,\"title\":\"Limitations\",\"type\":\"string\"},\"reason\":{\"maxLength\":2000,\"minLength\":1,\"title\":\"Reason\",\"type\":\"string\"},\"verdict\":{\"enum\":[\"SUPPORTED\",\"UNSUPPORTED\",\"UNCERTAIN\"],\"title\":\"Verdict\",\"type\":\"string\"}},\"required\":[\"verdict\",\"reason\",\"limitations\"],\"title\":\"NativeReview\",\"type\":\"object\"},\"stage\":\"compact-review\"}",
+      "status": "VALIDATED",
+      "response_status": null,
+      "failure": null,
+      "started_at": "2026-10-19T00:05:21.911624+00:00",
+      "ended_at": "2026-10-19T00:22:43.558249+00:00"
+    }
+  ],
+  "budget_attempts": [
+    {
+      "id": "62f6e55e-41f0-4e0d-9b4e-6790ad4740cd",
+      "phase": "qualification",
+      "case_sha": "e5bb4a506aeac790f16dfafe9dfb7dd81b16234a0d0633ab1a18fe64a121e40a",
+      "method": "structured",
+      "stage": "compact-propose",
+      "request": "{\"input\":{\"current_extraction\":{\"claims\":[{\"active\":true,\"affected_scope\":{\"identifiers\":[],\"reason\":\"Authored fixture explicitly applies to the whole zone\",\"status\":\"NOT_APPLICABLE\"},\"citations\":[{\"end\":33,\"field_index\":0,\"field_path\":\"entity\",\"quote\":\"WEEK-ONE-QUALIFICATION-NWS-ZONE-B\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"},\"start\":0},{\"end\":14,\"field_index\":0,\"field_path\":\"predicate\",\"quote\":\"advisory_level\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"},\"start\":0},{\"end\":5,\"field_index\":0,\"field_path\":\"value\",\"quote\":\"MINOR\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"},\"start\":0},{\"end\":133,\"field_index\":0,\"field_path\":\"geography\",\"quote\":\"{\\\"description\\\":null,\\\"identifiers\\\":[{\\\"identifier\\\":\\\"B\\\",\\\"kind\\\":\\\"geography\\\",\\\"namespace\\\":\\\"authored-zone\\\"}],\\\"reason\\\":null,\\\"status\\\":\\\"KNOWN\\\"}\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"},\"start\":0},{\"end\":109,\"field_index\":0,\"field_path\":\"affected_scope\",\"quote\":\"{\\\"identifiers\\\":[],\\\"reason\\\":\\\"Authored fixture explicitly applies to the whole zone\\\",\\\"status\\\":\\\"NOT_APPLICABLE\\\"}\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"},\"start\":0},{\"end\":20,\"field_index\":0,\"field_path\":\"start_date\",\"quote\":\"2026-10-18T00:00:00Z\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"},\"start\":0},{\"end\":20,\"field_index\":0,\"field_path\":\"end_date\",\"quote\":\"2026-10-19T00:00:00Z\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"},\"start\":0}],\"claim_id\":\"week-one-qualification-NWS-advisory_level\",\"contract_version\":\"scoped-claim-v1\",\"entity\":\"WEEK-ONE-QUALIFICATION-NWS-ZONE-B\",\"geography\":{\"description\":null,\"identifiers\":[{\"identifier\":\"B\",\"kind\":\"geography\",\"namespace\":\"authored-zone\"}],\"reason\":null,\"status\":\"KNOWN\"},\"predicate\":\"advisory_level\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"},\"validity_periods\":[{\"end\":{\"instant\":\"2026-10-19T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"},\"start\":{\"instant\":\"2026-10-18T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"}}],\"value\":\"MINOR\"}],\"complete\":true,\"reason\":\"Declared authored scalar/JSON fields; no NLP/default scope\"},\"packet\":{\"admission_receipt\":null,\"context\":{\"available_direct_predecessors\":[{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"1\"}],\"context_reason\":null,\"current_source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"},\"declared_predecessors\":[{\"family\":\"NWS\",\"identity_reason\":null,\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"1\"}],\"header_only\":false,\"missing_direct_predecessors\":[],\"missing_older_predecessors\":[],\"older_context_status\":\"COMPLETE\",\"relation\":\"UPDATE\"},\"development_proof\":null,\"documents\":[{\"fields\":[{\"field_index\":0,\"field_path\":\"entity\",\"text\":\"WEEK-ONE-QUALIFICATION-NWS-ZONE-B\"},{\"field_index\":0,\"field_path\":\"predicate\",\"text\":\"advisory_level\"},{\"field_index\":0,\"field_path\":\"value\",\"text\":\"MINOR\"},{\"field_index\":0,\"field_path\":\"geography\",\"text\":\"{\\\"description\\\":null,\\\"identifiers\\\":[{\\\"identifier\\\":\\\"B\\\",\\\"kind\\\":\\\"geography\\\",\\\"namespace\\\":\\\"authored-zone\\\"}],\\\"reason\\\":null,\\\"status\\\":\\\"KNOWN\\\"}\"},{\"field_index\":0,\"field_path\":\"affected_scope\",\"text\":\"{\\\"identifiers\\\":[],\\\"reason\\\":\\\"Authored fixture explicitly applies to the whole zone\\\",\\\"status\\\":\\\"NOT_APPLICABLE\\\"}\"},{\"field_index\":0,\"field_path\":\"id\",\"text\":\"week-one-qualification-NWS\"},{\"field_index\":0,\"field_path\":\"start_date\",\"text\":\"2026-10-18T00:00:00Z\"},{\"field_index\":0,\"field_path\":\"end_date\",\"text\":\"2026-10-19T00:00:00Z\"}],\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"1\"}},{\"fields\":[{\"field_index\":0,\"field_path\":\"entity\",\"text\":\"WEEK-ONE-QUALIFICATION-NWS-ZONE-B\"},{\"field_index\":0,\"field_path\":\"predicate\",\"text\":\"advisory_level\"},{\"field_index\":0,\"field_path\":\"value\",\"text\":\"MINOR\"},{\"field_index\":0,\"field_path\":\"geography\",\"text\":\"{\\\"description\\\":null,\\\"identifiers\\\":[{\\\"identifier\\\":\\\"B\\\",\\\"kind\\\":\\\"geography\\\",\\\"namespace\\\":\\\"authored-zone\\\"}],\\\"reason\\\":null,\\\"status\\\":\\\"KNOWN\\\"}\"},{\"field_index\":0,\"field_path\":\"affected_scope\",\"text\":\"{\\\"identifiers\\\":[],\\\"reason\\\":\\\"Authored fixture explicitly applies to the whole zone\\\",\\\"status\\\":\\\"NOT_APPLICABLE\\\"}\"},{\"field_index\":0,\"field_path\":\"id\",\"text\":\"week-one-qualification-NWS\"},{\"field_index\":0,\"field_path\":\"start_date\",\"text\":\"2026-10-18T00:00:00Z\"},{\"field_index\":0,\"field_path\":\"end_date\",\"text\":\"2026-10-19T00:00:00Z\"}],\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"2\"}}],\"inventory_reason\":null,\"material_kind\":\"AUTHORED_FIXTURE\",\"prior_claims\":[{\"active\":true,\"affected_scope\":{\"identifiers\":[],\"reason\":\"Authored fixture explicitly applies to the whole zone\",\"status\":\"NOT_APPLICABLE\"},\"citations\":[{\"end\":5,\"field_index\":0,\"field_path\":\"value\",\"quote\":\"MINOR\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"1\"},\"start\":0}],\"claim_id\":\"week-one-qualification-NWS-advisory_level\",\"contract_version\":\"scoped-claim-v1\",\"entity\":\"WEEK-ONE-QUALIFICATION-NWS-ZONE-B\",\"geography\":{\"description\":null,\"identifiers\":[{\"identifier\":\"B\",\"kind\":\"geography\",\"namespace\":\"authored-zone\"}],\"reason\":null,\"status\":\"KNOWN\"},\"predicate\":\"advisory_level\",\"source\":{\"family\":\"NWS\",\"message_id\":\"week-one-qualification-NWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4915b5aac523412950ea36760326b509103e0d40f9361d4222aa3239f7a814ce\",\"version_id\":\"1\"},\"validity_periods\":[{\"end\":{\"instant\":\"2026-10-19T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"},\"start\":{\"instant\":\"2026-10-18T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"}}],\"value\":\"MINOR\"}],\"prior_inventory_complete\":true,\"version\":\"research-packet-v1\"}},\"schema\":{\"$defs\":{\"NativeOperation\":{\"additionalProperties\":false,\"properties\":{\"candidate_id\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Candidate Id\"},\"operation\":{\"enum\":[\"ADD\",\"REPLACE\",\"RETRACT\",\"CONFIRM\"],\"title\":\"Operation\",\"type\":\"string\"},\"target_id\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Target Id\"}},\"required\":[\"operation\",\"target_id\",\"candidate_id\"],\"title\":\"NativeOperation\",\"type\":\"object\"}},\"additionalProperties\":false,\"properties\":{\"decision\":{\"enum\":[\"APPLY\",\"PRESERVE\",\"DEFER\",\"NOT_ASSESSED\"],\"title\":\"Decision\",\"type\":\"string\"},\"lifecycle\":{\"enum\":[\"NONE\",\"SUPERSEDE_REFERENCED_ALERT\",\"CANCEL_REFERENCED_ALERT\"],\"title\":\"Lifecycle\",\"type\":\"string\"},\"operations\":{\"items\":{\"$ref\":\"#/$defs/NativeOperation\"},\"maxItems\":10,\"title\":\"Operations\",\"type\":\"array\"},\"preserve_ids\":{\"items\":{\"type\":\"string\"},\"maxItems\":10,\"title\":\"Preserve Ids\",\"type\":\"array\"},\"reason\":{\"maxLength\":2000,\"minLength\":1,\"title\":\"Reason\",\"type\":\"string\"},\"reference_indices\":{\"items\":{\"type\":\"integer\"},\"maxItems\":10,\"title\":\"Reference Indices\",\"type\":\"array\"}},\"required\":[\"decision\",\"operations\",\"preserve_ids\",\"lifecycle\",\"reference_indices\",\"reason\"],\"title\":\"NativeAssessment\",\"type\":\"object\"},\"stage\":\"compact-propose\"}",
+      "started_at": "2026-10-18T21:21:33.958323+00:00",
+      "server_complete": 1,
+      "finished_at": "2026-10-18T21:23:05.862379+00:00",
+      "result": "{\"elapsed_seconds\":91.60625158299808,\"error\":\"ReadTimeout: timed out\",\"metrics\":{},\"raw_bytes\":0,\"raw_sha256\":\"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\"}"
+    },
+    {
+      "id": "fd5ea8d5-3d5b-4366-a17f-a8e5c6f8b92d",
+      "phase": "qualification",
+      "case_sha": "7ec5d40def6fdf1de08e4ec66283cb3a3146b6932f3d4adf81f681702dc5b128",
+      "method": "structured",
+      "stage": "compact-propose",
+      "request": "{\"input\":{\"current_extraction\":{\"claims\":[{\"active\":true,\"affected_scope\":{\"identifiers\":[],\"reason\":\"Authored fixture explicitly applies to the whole zone\",\"status\":\"NOT_APPLICABLE\"},\"citations\":[{\"end\":35,\"field_index\":0,\"field_path\":\"entity\",\"quote\":\"WEEK-ONE-QUALIFICATION-IPAWS-ZONE-B\",\"source\":{\"family\":\"IPAWS\",\"message_id\":\"week-one-qualification-IPAWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"6ce842a705da47969ffc6f5404eb10d3f6579801ae72829bffe25c0c05f450e5\",\"version_id\":\"2\"},\"start\":0},{\"end\":20,\"field_index\":0,\"field_path\":\"predicate\",\"quote\":\"response_instruction\",\"source\":{\"family\":\"IPAWS\",\"message_id\":\"week-one-qualification-IPAWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"6ce842a705da47969ffc6f5404eb10d3f6579801ae72829bffe25c0c05f450e5\",\"version_id\":\"2\"},\"start\":0},{\"end\":8,\"field_index\":0,\"field_path\":\"value\",\"quote\":\"EVACUATE\",\"source\":{\"family\":\"IPAWS\",\"message_id\":\"week-one-qualification-IPAWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"6ce842a705da47969ffc6f5404eb10d3f6579801ae72829bffe25c0c05f450e5\",\"version_id\":\"2\"},\"start\":0},{\"end\":133,\"field_index\":0,\"field_path\":\"geography\",\"quote\":\"{\\\"description\\\":null,\\\"identifiers\\\":[{\\\"identifier\\\":\\\"B\\\",\\\"kind\\\":\\\"geography\\\",\\\"namespace\\\":\\\"authored-zone\\\"}],\\\"reason\\\":null,\\\"status\\\":\\\"KNOWN\\\"}\",\"source\":{\"family\":\"IPAWS\",\"message_id\":\"week-one-qualification-IPAWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"6ce842a705da47969ffc6f5404eb10d3f6579801ae72829bffe25c0c05f450e5\",\"version_id\":\"2\"},\"start\":0},{\"end\":109,\"field_index\":0,\"field_path\":\"affected_scope\",\"quote\":\"{\\\"identifiers\\\":[],\\\"reason\\\":\\\"Authored fixture explicitly applies to the whole zone\\\",\\\"status\\\":\\\"NOT_APPLICABLE\\\"}\",\"source\":{\"family\":\"IPAWS\",\"message_id\":\"week-one-qualification-IPAWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"6ce842a705da47969ffc6f5404eb10d3f6579801ae72829bffe25c0c05f450e5\",\"version_id\":\"2\"},\"start\":0},{\"end\":20,\"field_index\":0,\"field_path\":\"start_date\",\"quote\":\"2026-10-18T00:00:00Z\",\"source\":{\"family\":\"IPAWS\",\"message_id\":\"week-one-qualification-IPAWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"6ce842a705da47969ffc6f5404eb10d3f6579801ae72829bffe25c0c05f450e5\",\"version_id\":\"2\"},\"start\":0},{\"end\":20,\"field_index\":0,\"field_path\":\"end_date\",\"quote\":\"2026-10-19T00:00:00Z\",\"source\":{\"family\":\"IPAWS\",\"message_id\":\"week-one-qualification-IPAWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"6ce842a705da47969ffc6f5404eb10d3f6579801ae72829bffe25c0c05f450e5\",\"version_id\":\"2\"},\"start\":0}],\"claim_id\":\"week-one-qualification-IPAWS-response_instruction\",\"contract_version\":\"scoped-claim-v1\",\"entity\":\"WEEK-ONE-QUALIFICATION-IPAWS-ZONE-B\",\"geography\":{\"description\":null,\"identifiers\":[{\"identifier\":\"B\",\"kind\":\"geography\",\"namespace\":\"authored-zone\"}],\"reason\":null,\"status\":\"KNOWN\"},\"predicate\":\"response_instruction\",\"source\":{\"family\":\"IPAWS\",\"message_id\":\"week-one-qualification-IPAWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"6ce842a705da47969ffc6f5404eb10d3f6579801ae72829bffe25c0c05f450e5\",\"version_id\":\"2\"},\"validity_periods\":[{\"end\":{\"instant\":\"2026-10-19T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"},\"start\":{\"instant\":\"2026-10-18T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"}}],\"value\":\"EVACUATE\"}],\"complete\":true,\"reason\":\"Declared authored scalar/JSON fields; no NLP/default scope\"},\"packet\":{\"admission_receipt\":null,\"context\":{\"available_direct_predecessors\":[{\"family\":\"IPAWS\",\"message_id\":\"week-one-qualification-IPAWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"d4eb09b71c9de70773cc226d2dd6cf484395a0e5ae8d4e221ff07b5e07922e00\",\"version_id\":\"1\"}],\"context_reason\":null,\"current_source\":{\"family\":\"IPAWS\",\"message_id\":\"week-one-qualification-IPAWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"6ce842a705da47969ffc6f5404eb10d3f6579801ae72829bffe25c0c05f450e5\",\"version_id\":\"2\"},\"declared_predecessors\":[{\"family\":\"IPAWS\",\"identity_reason\":null,\"message_id\":\"week-one-qualification-IPAWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"d4eb09b71c9de70773cc226d2dd6cf484395a0e5ae8d4e221ff07b5e07922e00\",\"version_id\":\"1\"}],\"header_only\":false,\"missing_direct_predecessors\":[],\"missing_older_predecessors\":[],\"older_context_status\":\"COMPLETE\",\"relation\":\"UPDATE\"},\"development_proof\":null,\"documents\":[{\"fields\":[{\"field_index\":0,\"field_path\":\"entity\",\"text\":\"WEEK-ONE-QUALIFICATION-IPAWS-ZONE-B\"},{\"field_index\":0,\"field_path\":\"predicate\",\"text\":\"response_instruction\"},{\"field_index\":0,\"field_path\":\"value\",\"text\":\"SHELTER\"},{\"field_index\":0,\"field_path\":\"geography\",\"text\":\"{\\\"description\\\":null,\\\"identifiers\\\":[{\\\"identifier\\\":\\\"B\\\",\\\"kind\\\":\\\"geography\\\",\\\"namespace\\\":\\\"authored-zone\\\"}],\\\"reason\\\":null,\\\"status\\\":\\\"KNOWN\\\"}\"},{\"field_index\":0,\"field_path\":\"affected_scope\",\"text\":\"{\\\"identifiers\\\":[],\\\"reason\\\":\\\"Authored fixture explicitly applies to the whole zone\\\",\\\"status\\\":\\\"NOT_APPLICABLE\\\"}\"},{\"field_index\":0,\"field_path\":\"id\",\"text\":\"week-one-qualification-IPAWS\"},{\"field_index\":0,\"field_path\":\"start_date\",\"text\":\"2026-10-18T00:00:00Z\"},{\"field_index\":0,\"field_path\":\"end_date\",\"text\":\"2026-10-19T00:00:00Z\"}],\"source\":{\"family\":\"IPAWS\",\"message_id\":\"week-one-qualification-IPAWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"d4eb09b71c9de70773cc226d2dd6cf484395a0e5ae8d4e221ff07b5e07922e00\",\"version_id\":\"1\"}},{\"fields\":[{\"field_index\":0,\"field_path\":\"entity\",\"text\":\"WEEK-ONE-QUALIFICATION-IPAWS-ZONE-B\"},{\"field_index\":0,\"field_path\":\"predicate\",\"text\":\"response_instruction\"},{\"field_index\":0,\"field_path\":\"value\",\"text\":\"EVACUATE\"},{\"field_index\":0,\"field_path\":\"geography\",\"text\":\"{\\\"description\\\":null,\\\"identifiers\\\":[{\\\"identifier\\\":\\\"B\\\",\\\"kind\\\":\\\"geography\\\",\\\"namespace\\\":\\\"authored-zone\\\"}],\\\"reason\\\":null,\\\"status\\\":\\\"KNOWN\\\"}\"},{\"field_index\":0,\"field_path\":\"affected_scope\",\"text\":\"{\\\"identifiers\\\":[],\\\"reason\\\":\\\"Authored fixture explicitly applies to the whole zone\\\",\\\"status\\\":\\\"NOT_APPLICABLE\\\"}\"},{\"field_index\":0,\"field_path\":\"id\",\"text\":\"week-one-qualification-IPAWS\"},{\"field_index\":0,\"field_path\":\"start_date\",\"text\":\"2026-10-18T00:00:00Z\"},{\"field_index\":0,\"field_path\":\"end_date\",\"text\":\"2026-10-19T00:00:00Z\"}],\"source\":{\"family\":\"IPAWS\",\"message_id\":\"week-one-qualification-IPAWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"6ce842a705da47969ffc6f5404eb10d3f6579801ae72829bffe25c0c05f450e5\",\"version_id\":\"2\"}}],\"inventory_reason\":null,\"material_kind\":\"AUTHORED_FIXTURE\",\"prior_claims\":[{\"active\":true,\"affected_scope\":{\"identifiers\":[],\"reason\":\"Authored fixture explicitly applies to the whole zone\",\"status\":\"NOT_APPLICABLE\"},\"citations\":[{\"end\":7,\"field_index\":0,\"field_path\":\"value\",\"quote\":\"SHELTER\",\"source\":{\"family\":\"IPAWS\",\"message_id\":\"week-one-qualification-IPAWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"d4eb09b71c9de70773cc226d2dd6cf484395a0e5ae8d4e221ff07b5e07922e00\",\"version_id\":\"1\"},\"start\":0}],\"claim_id\":\"week-one-qualification-IPAWS-response_instruction\",\"contract_version\":\"scoped-claim-v1\",\"entity\":\"WEEK-ONE-QUALIFICATION-IPAWS-ZONE-B\",\"geography\":{\"description\":null,\"identifiers\":[{\"identifier\":\"B\",\"kind\":\"geography\",\"namespace\":\"authored-zone\"}],\"reason\":null,\"status\":\"KNOWN\"},\"predicate\":\"response_instruction\",\"source\":{\"family\":\"IPAWS\",\"message_id\":\"week-one-qualification-IPAWS\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"d4eb09b71c9de70773cc226d2dd6cf484395a0e5ae8d4e221ff07b5e07922e00\",\"version_id\":\"1\"},\"validity_periods\":[{\"end\":{\"instant\":\"2026-10-19T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"},\"start\":{\"instant\":\"2026-10-18T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"}}],\"value\":\"SHELTER\"}],\"prior_inventory_complete\":true,\"version\":\"research-packet-v1\"}},\"schema\":{\"$defs\":{\"NativeOperation\":{\"additionalProperties\":false,\"properties\":{\"candidate_id\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Candidate Id\"},\"operation\":{\"enum\":[\"ADD\",\"REPLACE\",\"RETRACT\",\"CONFIRM\"],\"title\":\"Operation\",\"type\":\"string\"},\"target_id\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Target Id\"}},\"required\":[\"operation\",\"target_id\",\"candidate_id\"],\"title\":\"NativeOperation\",\"type\":\"object\"}},\"additionalProperties\":false,\"properties\":{\"decision\":{\"enum\":[\"APPLY\",\"PRESERVE\",\"DEFER\",\"NOT_ASSESSED\"],\"title\":\"Decision\",\"type\":\"string\"},\"lifecycle\":{\"enum\":[\"NONE\",\"SUPERSEDE_REFERENCED_ALERT\",\"CANCEL_REFERENCED_ALERT\"],\"title\":\"Lifecycle\",\"type\":\"string\"},\"operations\":{\"items\":{\"$ref\":\"#/$defs/NativeOperation\"},\"maxItems\":10,\"title\":\"Operations\",\"type\":\"array\"},\"preserve_ids\":{\"items\":{\"type\":\"string\"},\"maxItems\":10,\"title\":\"Preserve Ids\",\"type\":\"array\"},\"reason\":{\"maxLength\":2000,\"minLength\":1,\"title\":\"Reason\",\"type\":\"string\"},\"reference_indices\":{\"items\":{\"type\":\"integer\"},\"maxItems\":10,\"title\":\"Reference Indices\",\"type\":\"array\"}},\"required\":[\"decision\",\"operations\",\"preserve_ids\",\"lifecycle\",\"reference_indices\",\"reason\"],\"title\":\"NativeAssessment\",\"type\":\"object\"},\"stage\":\"compact-propose\"}",
+      "started_at": "2026-10-18T22:20:34.758865+00:00",
+      "server_complete": 1,
+      "finished_at": "2026-10-18T22:26:30.495306+00:00",
+      "result": "{\"elapsed_seconds\":90.39936112500436,\"error\":\"ReadTimeout: timed out\",\"metrics\":{},\"raw_bytes\":0,\"raw_sha256\":\"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\"}"
+    },
+    {
+      "id": "df91095a-c324-43d8-970e-f0681ffbb785",
+      "phase": "qualification",
+      "case_sha": "ab6e761a6c4c2e78c34c55ad4c997db1937ac6617905a19647f4d850fb0f8263",
+      "method": "structured",
+      "stage": "compact-propose",
+      "request": "{\"input\":{\"current_extraction\":{\"claims\":[{\"active\":true,\"affected_scope\":{\"identifiers\":[],\"reason\":\"Authored fixture explicitly applies to the whole zone\",\"status\":\"NOT_APPLICABLE\"},\"citations\":[{\"end\":37,\"field_index\":0,\"field_path\":\"entity\",\"quote\":\"WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":14,\"field_index\":0,\"field_path\":\"predicate\",\"quote\":\"service_status\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":7,\"field_index\":0,\"field_path\":\"value\",\"quote\":\"REDUCED\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":133,\"field_index\":0,\"field_path\":\"geography\",\"quote\":\"{\\\"description\\\":null,\\\"identifiers\\\":[{\\\"identifier\\\":\\\"B\\\",\\\"kind\\\":\\\"geography\\\",\\\"namespace\\\":\\\"authored-zone\\\"}],\\\"reason\\\":null,\\\"status\\\":\\\"KNOWN\\\"}\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":109,\"field_index\":0,\"field_path\":\"affected_scope\",\"quote\":\"{\\\"identifiers\\\":[],\\\"reason\\\":\\\"Authored fixture explicitly applies to the whole zone\\\",\\\"status\\\":\\\"NOT_APPLICABLE\\\"}\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":20,\"field_index\":0,\"field_path\":\"start_date\",\"quote\":\"2026-10-18T00:00:00Z\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":20,\"field_index\":0,\"field_path\":\"end_date\",\"quote\":\"2026-10-19T00:00:00Z\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0}],\"claim_id\":\"week-one-qualification-GTFS_RT-service_status\",\"contract_version\":\"scoped-claim-v1\",\"entity\":\"WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B\",\"geography\":{\"description\":null,\"identifiers\":[{\"identifier\":\"B\",\"kind\":\"geography\",\"namespace\":\"authored-zone\"}],\"reason\":null,\"status\":\"KNOWN\"},\"predicate\":\"service_status\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"validity_periods\":[{\"end\":{\"instant\":\"2026-10-19T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"},\"start\":{\"instant\":\"2026-10-18T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"}}],\"value\":\"REDUCED\"}],\"complete\":true,\"reason\":\"Declared authored scalar/JSON fields; no NLP/default scope\"},\"packet\":{\"admission_receipt\":null,\"context\":{\"available_direct_predecessors\":[{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395\",\"version_id\":\"1\"}],\"context_reason\":null,\"current_source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"declared_predecessors\":[{\"family\":\"GTFS_RT\",\"identity_reason\":null,\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395\",\"version_id\":\"1\"}],\"header_only\":false,\"missing_direct_predecessors\":[],\"missing_older_predecessors\":[],\"older_context_status\":\"COMPLETE\",\"relation\":\"UPDATE\"},\"development_proof\":null,\"documents\":[{\"fields\":[{\"field_index\":0,\"field_path\":\"entity\",\"text\":\"WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B\"},{\"field_index\":0,\"field_path\":\"predicate\",\"text\":\"service_status\"},{\"field_index\":0,\"field_path\":\"value\",\"text\":\"NORMAL\"},{\"field_index\":0,\"field_path\":\"geography\",\"text\":\"{\\\"description\\\":null,\\\"identifiers\\\":[{\\\"identifier\\\":\\\"B\\\",\\\"kind\\\":\\\"geography\\\",\\\"namespace\\\":\\\"authored-zone\\\"}],\\\"reason\\\":null,\\\"status\\\":\\\"KNOWN\\\"}\"},{\"field_index\":0,\"field_path\":\"affected_scope\",\"text\":\"{\\\"identifiers\\\":[],\\\"reason\\\":\\\"Authored fixture explicitly applies to the whole zone\\\",\\\"status\\\":\\\"NOT_APPLICABLE\\\"}\"},{\"field_index\":0,\"field_path\":\"id\",\"text\":\"week-one-qualification-GTFS_RT\"},{\"field_index\":0,\"field_path\":\"start_date\",\"text\":\"2026-10-18T00:00:00Z\"},{\"field_index\":0,\"field_path\":\"end_date\",\"text\":\"2026-10-19T00:00:00Z\"}],\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395\",\"version_id\":\"1\"}},{\"fields\":[{\"field_index\":0,\"field_path\":\"entity\",\"text\":\"WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B\"},{\"field_index\":0,\"field_path\":\"predicate\",\"text\":\"service_status\"},{\"field_index\":0,\"field_path\":\"value\",\"text\":\"REDUCED\"},{\"field_index\":0,\"field_path\":\"geography\",\"text\":\"{\\\"description\\\":null,\\\"identifiers\\\":[{\\\"identifier\\\":\\\"B\\\",\\\"kind\\\":\\\"geography\\\",\\\"namespace\\\":\\\"authored-zone\\\"}],\\\"reason\\\":null,\\\"status\\\":\\\"KNOWN\\\"}\"},{\"field_index\":0,\"field_path\":\"affected_scope\",\"text\":\"{\\\"identifiers\\\":[],\\\"reason\\\":\\\"Authored fixture explicitly applies to the whole zone\\\",\\\"status\\\":\\\"NOT_APPLICABLE\\\"}\"},{\"field_index\":0,\"field_path\":\"id\",\"text\":\"week-one-qualification-GTFS_RT\"},{\"field_index\":0,\"field_path\":\"start_date\",\"text\":\"2026-10-18T00:00:00Z\"},{\"field_index\":0,\"field_path\":\"end_date\",\"text\":\"2026-10-19T00:00:00Z\"}],\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"}}],\"inventory_reason\":null,\"material_kind\":\"AUTHORED_FIXTURE\",\"prior_claims\":[{\"active\":true,\"affected_scope\":{\"identifiers\":[],\"reason\":\"Authored fixture explicitly applies to the whole zone\",\"status\":\"NOT_APPLICABLE\"},\"citations\":[{\"end\":6,\"field_index\":0,\"field_path\":\"value\",\"quote\":\"NORMAL\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395\",\"version_id\":\"1\"},\"start\":0}],\"claim_id\":\"week-one-qualification-GTFS_RT-service_status\",\"contract_version\":\"scoped-claim-v1\",\"entity\":\"WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B\",\"geography\":{\"description\":null,\"identifiers\":[{\"identifier\":\"B\",\"kind\":\"geography\",\"namespace\":\"authored-zone\"}],\"reason\":null,\"status\":\"KNOWN\"},\"predicate\":\"service_status\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395\",\"version_id\":\"1\"},\"validity_periods\":[{\"end\":{\"instant\":\"2026-10-19T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"},\"start\":{\"instant\":\"2026-10-18T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"}}],\"value\":\"NORMAL\"}],\"prior_inventory_complete\":true,\"version\":\"research-packet-v1\"}},\"schema\":{\"$defs\":{\"NativeOperation\":{\"additionalProperties\":false,\"properties\":{\"candidate_id\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Candidate Id\"},\"operation\":{\"enum\":[\"ADD\",\"REPLACE\",\"RETRACT\",\"CONFIRM\"],\"title\":\"Operation\",\"type\":\"string\"},\"target_id\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"title\":\"Target Id\"}},\"required\":[\"operation\",\"target_id\",\"candidate_id\"],\"title\":\"NativeOperation\",\"type\":\"object\"}},\"additionalProperties\":false,\"properties\":{\"decision\":{\"enum\":[\"APPLY\",\"PRESERVE\",\"DEFER\",\"NOT_ASSESSED\"],\"title\":\"Decision\",\"type\":\"string\"},\"lifecycle\":{\"enum\":[\"NONE\",\"SUPERSEDE_REFERENCED_ALERT\",\"CANCEL_REFERENCED_ALERT\"],\"title\":\"Lifecycle\",\"type\":\"string\"},\"operations\":{\"items\":{\"$ref\":\"#/$defs/NativeOperation\"},\"maxItems\":10,\"title\":\"Operations\",\"type\":\"array\"},\"preserve_ids\":{\"items\":{\"type\":\"string\"},\"maxItems\":10,\"title\":\"Preserve Ids\",\"type\":\"array\"},\"reason\":{\"maxLength\":2000,\"minLength\":1,\"title\":\"Reason\",\"type\":\"string\"},\"reference_indices\":{\"items\":{\"type\":\"integer\"},\"maxItems\":10,\"title\":\"Reference Indices\",\"type\":\"array\"}},\"required\":[\"decision\",\"operations\",\"preserve_ids\",\"lifecycle\",\"reference_indices\",\"reason\"],\"title\":\"NativeAssessment\",\"type\":\"object\"},\"stage\":\"compact-propose\"}",
+      "started_at": "2026-10-18T23:56:39.859868+00:00",
+      "server_complete": 1,
+      "finished_at": "2026-10-19T00:05:21.852427+00:00",
+      "result": "{\"elapsed_seconds\":76.04193966700404,\"error\":null,\"metrics\":{\"done_reason\":\"stop\",\"eval_count\":153,\"eval_duration\":441210084000,\"load_duration\":10420151667,\"prompt_eval_count\":1910,\"prompt_eval_duration\":62202315000,\"total_duration\":75479160625},\"raw_bytes\":960,\"raw_sha256\":\"aa378063ede3ac724f20b49575d6258d62a66baf737b2988ad5e9adf42529914\"}"
+    },
+    {
+      "id": "e4c46c86-1bad-44c1-882f-4a303be97d84",
+      "phase": "qualification",
+      "case_sha": "ab6e761a6c4c2e78c34c55ad4c997db1937ac6617905a19647f4d850fb0f8263",
+      "method": "structured",
+      "stage": "compact-review",
+      "request": "{\"input\":{\"assessment\":{\"decision\":\"APPLY\",\"lifecycle\":{\"action\":\"NONE\",\"referenced_sources\":[]},\"no_change_evidence\":[],\"operations\":[{\"citations\":[{\"end\":37,\"field_index\":0,\"field_path\":\"entity\",\"quote\":\"WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":14,\"field_index\":0,\"field_path\":\"predicate\",\"quote\":\"service_status\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":7,\"field_index\":0,\"field_path\":\"value\",\"quote\":\"REDUCED\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":133,\"field_index\":0,\"field_path\":\"geography\",\"quote\":\"{\\\"description\\\":null,\\\"identifiers\\\":[{\\\"identifier\\\":\\\"B\\\",\\\"kind\\\":\\\"geography\\\",\\\"namespace\\\":\\\"authored-zone\\\"}],\\\"reason\\\":null,\\\"status\\\":\\\"KNOWN\\\"}\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":109,\"field_index\":0,\"field_path\":\"affected_scope\",\"quote\":\"{\\\"identifiers\\\":[],\\\"reason\\\":\\\"Authored fixture explicitly applies to the whole zone\\\",\\\"status\\\":\\\"NOT_APPLICABLE\\\"}\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":20,\"field_index\":0,\"field_path\":\"start_date\",\"quote\":\"2026-10-18T00:00:00Z\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":20,\"field_index\":0,\"field_path\":\"end_date\",\"quote\":\"2026-10-19T00:00:00Z\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0}],\"expected_claim\":{\"active\":true,\"affected_scope\":{\"identifiers\":[],\"reason\":\"Authored fixture explicitly applies to the whole zone\",\"status\":\"NOT_APPLICABLE\"},\"citations\":[{\"end\":6,\"field_index\":0,\"field_path\":\"value\",\"quote\":\"NORMAL\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395\",\"version_id\":\"1\"},\"start\":0}],\"claim_id\":\"week-one-qualification-GTFS_RT-service_status\",\"contract_version\":\"scoped-claim-v1\",\"entity\":\"WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B\",\"geography\":{\"description\":null,\"identifiers\":[{\"identifier\":\"B\",\"kind\":\"geography\",\"namespace\":\"authored-zone\"}],\"reason\":null,\"status\":\"KNOWN\"},\"predicate\":\"service_status\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395\",\"version_id\":\"1\"},\"validity_periods\":[{\"end\":{\"instant\":\"2026-10-19T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"},\"start\":{\"instant\":\"2026-10-18T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"}}],\"value\":\"NORMAL\"},\"operation\":\"REPLACE\",\"proposed_claim\":{\"active\":true,\"affected_scope\":{\"identifiers\":[],\"reason\":\"Authored fixture explicitly applies to the whole zone\",\"status\":\"NOT_APPLICABLE\"},\"citations\":[{\"end\":37,\"field_index\":0,\"field_path\":\"entity\",\"quote\":\"WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":14,\"field_index\":0,\"field_path\":\"predicate\",\"quote\":\"service_status\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":7,\"field_index\":0,\"field_path\":\"value\",\"quote\":\"REDUCED\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":133,\"field_index\":0,\"field_path\":\"geography\",\"quote\":\"{\\\"description\\\":null,\\\"identifiers\\\":[{\\\"identifier\\\":\\\"B\\\",\\\"kind\\\":\\\"geography\\\",\\\"namespace\\\":\\\"authored-zone\\\"}],\\\"reason\\\":null,\\\"status\\\":\\\"KNOWN\\\"}\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":109,\"field_index\":0,\"field_path\":\"affected_scope\",\"quote\":\"{\\\"identifiers\\\":[],\\\"reason\\\":\\\"Authored fixture explicitly applies to the whole zone\\\",\\\"status\\\":\\\"NOT_APPLICABLE\\\"}\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":20,\"field_index\":0,\"field_path\":\"start_date\",\"quote\":\"2026-10-18T00:00:00Z\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0},{\"end\":20,\"field_index\":0,\"field_path\":\"end_date\",\"quote\":\"2026-10-19T00:00:00Z\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"start\":0}],\"claim_id\":\"week-one-qualification-GTFS_RT-service_status\",\"contract_version\":\"scoped-claim-v1\",\"entity\":\"WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B\",\"geography\":{\"description\":null,\"identifiers\":[{\"identifier\":\"B\",\"kind\":\"geography\",\"namespace\":\"authored-zone\"}],\"reason\":null,\"status\":\"KNOWN\"},\"predicate\":\"service_status\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"validity_periods\":[{\"end\":{\"instant\":\"2026-10-19T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"},\"start\":{\"instant\":\"2026-10-18T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"}}],\"value\":\"REDUCED\"}}]},\"packet\":{\"admission_receipt\":null,\"context\":{\"available_direct_predecessors\":[{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395\",\"version_id\":\"1\"}],\"context_reason\":null,\"current_source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"},\"declared_predecessors\":[{\"family\":\"GTFS_RT\",\"identity_reason\":null,\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395\",\"version_id\":\"1\"}],\"header_only\":false,\"missing_direct_predecessors\":[],\"missing_older_predecessors\":[],\"older_context_status\":\"COMPLETE\",\"relation\":\"UPDATE\"},\"development_proof\":null,\"documents\":[{\"fields\":[{\"field_index\":0,\"field_path\":\"entity\",\"text\":\"WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B\"},{\"field_index\":0,\"field_path\":\"predicate\",\"text\":\"service_status\"},{\"field_index\":0,\"field_path\":\"value\",\"text\":\"NORMAL\"},{\"field_index\":0,\"field_path\":\"geography\",\"text\":\"{\\\"description\\\":null,\\\"identifiers\\\":[{\\\"identifier\\\":\\\"B\\\",\\\"kind\\\":\\\"geography\\\",\\\"namespace\\\":\\\"authored-zone\\\"}],\\\"reason\\\":null,\\\"status\\\":\\\"KNOWN\\\"}\"},{\"field_index\":0,\"field_path\":\"affected_scope\",\"text\":\"{\\\"identifiers\\\":[],\\\"reason\\\":\\\"Authored fixture explicitly applies to the whole zone\\\",\\\"status\\\":\\\"NOT_APPLICABLE\\\"}\"},{\"field_index\":0,\"field_path\":\"id\",\"text\":\"week-one-qualification-GTFS_RT\"},{\"field_index\":0,\"field_path\":\"start_date\",\"text\":\"2026-10-18T00:00:00Z\"},{\"field_index\":0,\"field_path\":\"end_date\",\"text\":\"2026-10-19T00:00:00Z\"}],\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395\",\"version_id\":\"1\"}},{\"fields\":[{\"field_index\":0,\"field_path\":\"entity\",\"text\":\"WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B\"},{\"field_index\":0,\"field_path\":\"predicate\",\"text\":\"service_status\"},{\"field_index\":0,\"field_path\":\"value\",\"text\":\"REDUCED\"},{\"field_index\":0,\"field_path\":\"geography\",\"text\":\"{\\\"description\\\":null,\\\"identifiers\\\":[{\\\"identifier\\\":\\\"B\\\",\\\"kind\\\":\\\"geography\\\",\\\"namespace\\\":\\\"authored-zone\\\"}],\\\"reason\\\":null,\\\"status\\\":\\\"KNOWN\\\"}\"},{\"field_index\":0,\"field_path\":\"affected_scope\",\"text\":\"{\\\"identifiers\\\":[],\\\"reason\\\":\\\"Authored fixture explicitly applies to the whole zone\\\",\\\"status\\\":\\\"NOT_APPLICABLE\\\"}\"},{\"field_index\":0,\"field_path\":\"id\",\"text\":\"week-one-qualification-GTFS_RT\"},{\"field_index\":0,\"field_path\":\"start_date\",\"text\":\"2026-10-18T00:00:00Z\"},{\"field_index\":0,\"field_path\":\"end_date\",\"text\":\"2026-10-19T00:00:00Z\"}],\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"3a1424fbdebb3d3135c290e22245ae1a861b4773d2f007e8b4577887108157ba\",\"version_id\":\"2\"}}],\"inventory_reason\":null,\"material_kind\":\"AUTHORED_FIXTURE\",\"prior_claims\":[{\"active\":true,\"affected_scope\":{\"identifiers\":[],\"reason\":\"Authored fixture explicitly applies to the whole zone\",\"status\":\"NOT_APPLICABLE\"},\"citations\":[{\"end\":6,\"field_index\":0,\"field_path\":\"value\",\"quote\":\"NORMAL\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395\",\"version_id\":\"1\"},\"start\":0}],\"claim_id\":\"week-one-qualification-GTFS_RT-service_status\",\"contract_version\":\"scoped-claim-v1\",\"entity\":\"WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B\",\"geography\":{\"description\":null,\"identifiers\":[{\"identifier\":\"B\",\"kind\":\"geography\",\"namespace\":\"authored-zone\"}],\"reason\":null,\"status\":\"KNOWN\"},\"predicate\":\"service_status\",\"source\":{\"family\":\"GTFS_RT\",\"message_id\":\"week-one-qualification-GTFS_RT\",\"provider_id\":\"AUTHORED-WEEK-ONE-QUALIFICATION\",\"raw_sha256\":\"4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395\",\"version_id\":\"1\"},\"validity_periods\":[{\"end\":{\"instant\":\"2026-10-19T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"},\"start\":{\"instant\":\"2026-10-18T00:00:00Z\",\"reason\":null,\"status\":\"KNOWN\"}}],\"value\":\"NORMAL\"}],\"prior_inventory_complete\":true,\"version\":\"research-packet-v1\"}},\"schema\":{\"additionalProperties\":false,\"properties\":{\"limitations\":{\"maxLength\":2000,\"minLength\":1,\"title\":\"Limitations\",\"type\":\"string\"},\"reason\":{\"maxLength\":2000,\"minLength\":1,\"title\":\"Reason\",\"type\":\"string\"},\"verdict\":{\"enum\":[\"SUPPORTED\",\"UNSUPPORTED\",\"UNCERTAIN\"],\"title\":\"Verdict\",\"type\":\"string\"}},\"required\":[\"verdict\",\"reason\",\"limitations\"],\"title\":\"NativeReview\",\"type\":\"object\"},\"stage\":\"compact-review\"}",
+      "started_at": "2026-10-19T00:05:21.916282+00:00",
+      "server_complete": 1,
+      "finished_at": "2026-10-19T00:22:43.528524+00:00",
+      "result": "{\"elapsed_seconds\":65.55989154199779,\"error\":null,\"metrics\":{\"done_reason\":\"stop\",\"eval_count\":150,\"eval_duration\":73773202000,\"load_duration\":16386625,\"prompt_eval_count\":2408,\"prompt_eval_duration\":967168134000,\"total_duration\":65309258584},\"raw_bytes\":977,\"raw_sha256\":\"a4f2559eb62207e4ac10b0ed56ed75047501a94e4af939a1e7a9171cf3885677\"}"
+    }
+  ],
+  "catalog": [
+    {
+      "contract_version": "scoped-claim-v1",
+      "claim_id": "week-one-qualification-GTFS_RT-service_status",
+      "entity": "WEEK-ONE-QUALIFICATION-GTFS_RT-ZONE-B",
+      "predicate": "service_status",
+      "value": "NORMAL",
+      "active": true,
+      "geography": {
+        "status": "KNOWN",
+        "identifiers": [
+          {
+            "namespace": "authored-zone",
+            "identifier": "B",
+            "kind": "geography"
+          }
+        ],
+        "description": null,
+        "reason": null
+      },
+      "affected_scope": {
+        "status": "NOT_APPLICABLE",
+        "identifiers": [],
+        "reason": "Authored fixture explicitly applies to the whole zone"
+      },
+      "validity_periods": [
+        {
+          "start": {
+            "status": "KNOWN",
+            "instant": "2026-10-18T00:00:00Z",
+            "reason": null
+          },
+          "end": {
+            "status": "KNOWN",
+            "instant": "2026-10-19T00:00:00Z",
+            "reason": null
+          }
+        }
+      ],
+      "source": {
+        "family": "GTFS_RT",
+        "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+        "message_id": "week-one-qualification-GTFS_RT",
+        "version_id": "1",
+        "raw_sha256": "4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395"
+      },
+      "citations": [
+        {
+          "source": {
+            "family": "GTFS_RT",
+            "provider_id": "AUTHORED-WEEK-ONE-QUALIFICATION",
+            "message_id": "week-one-qualification-GTFS_RT",
+            "version_id": "1",
+            "raw_sha256": "4c7deae8885806ac79d2a19e683ee1de9790d8c13c9424aa8b2966068613c395"
+          },
+          "field_path": "value",
+          "field_index": 0,
+          "start": 0,
+          "end": 6,
+          "quote": "NORMAL"
+        }
+      ]
+    }
+  ]
+}

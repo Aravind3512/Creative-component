@@ -1,0 +1,42 @@
+{
+  "version": "isu-user-reported-diagnostics-v2",
+  "received_date_local": "2026-10-22",
+  "remote_clock_text": "01:17:50; date/timezone not established",
+  "verification": "USER_PASTED_OUTPUT_NOT_REMOTELY_VERIFIED",
+  "physical_sockets": 2,
+  "cores_per_socket": 10,
+  "threads_per_core": 2,
+  "physical_cores": 20,
+  "logical_cpus": 40,
+  "avx2_reported": true,
+  "display_device": "Matrox G200eR2 [102b:0534]",
+  "compute_gpu": "NONE_SHOWN_IN_PASTED_PCI_OR_DEVICE_OUTPUT; CPU_ONLY_PLANNING",
+  "found_commands": [
+    "curl",
+    "tar",
+    "zstd",
+    "timeout",
+    "taskset",
+    "lspci"
+  ],
+  "not_found_on_path": [
+    "ollama",
+    "nvidia-smi",
+    "srun",
+    "sbatch",
+    "qsub",
+    "screen"
+  ],
+  "module_type_output": "NONE",
+  "gpu_device_output": "NONE",
+  "quota_output": "NONE_WITH_STDERR_SUPPRESSED; QUOTA_UNKNOWN",
+  "ulimit_cpu_memory": "unlimited shell limits; NOT an allocation",
+  "load_average_at_observation": [
+    0.62,
+    0.62,
+    0.58
+  ],
+  "allocation_permission": "NOT_CONFIRMED",
+  "remote_actions_by_codex": [],
+  "model_calls": 0
+}

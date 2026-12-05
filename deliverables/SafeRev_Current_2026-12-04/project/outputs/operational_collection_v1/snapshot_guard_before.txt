@@ -1,0 +1,88 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+___ test_transfer_uses_reparsed_private_snapshot_if_caller_mutates_its_batch ___
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-39/test_transfer_uses_reparsed_pr0')
+
+    def test_transfer_uses_reparsed_private_snapshot_if_caller_mutates_its_batch(tmp_path):
+        batch = authored_batch("WZDX", 1)
+        expected = dict(batch.manifest.rows[0].observation.fields)
+        blobs, calls = {}, []
+    
+        def rpc(request):
+            value = json.loads(request.content)
+            assert value["p_observation"]["fields"] == expected
+            return httpx.Response(
+                200,
+                json={
+                    "id": digest(value),
+                    "binding_sha256": value["p_binding"],
+                    "duplicate": False,
+                    "status": "PENDING",
+                    "seen_count": 1,
+                    "last_collected_at": batch.manifest.collected_at.isoformat(),
+                },
+            )
+    
+        original = storage_handler(blobs, calls, rpc)
+    
+        def handler(request):
+            batch.manifest.rows[0].observation.fields["event_status"] = "UNBOUND_CALLER_MUTATION"
+            return original(request)
+    
+        with httpx.Client(transport=httpx.MockTransport(handler)) as client:
+>           result = retain_prepared_batch(
+                batch, URL, KEY, journal=tmp_path / "transfer", client=client
+            )
+
+tests/test_collection_handoff.py:180: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/saferev/operations/handoff.py:139: in retain_prepared_batch
+    selector=row.selector, receipt=intake.enqueue(row.observation, row.raw)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/saferev/operations/intake.py:102: in enqueue
+    self._rpc(
+src/saferev/operations/intake.py:82: in _rpc
+    with active.stream(
+/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/contextlib.py:141: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/httpx/_client.py:868: in stream
+    response = self.send(
+.venv/lib/python3.14/site-packages/httpx/_client.py:914: in send
+    response = self._send_handling_auth(
+.venv/lib/python3.14/site-packages/httpx/_client.py:942: in _send_handling_auth
+    response = self._send_handling_redirects(
+.venv/lib/python3.14/site-packages/httpx/_client.py:979: in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/httpx/_client.py:1014: in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/httpx/_transports/mock.py:24: in handle_request
+    response = self.handler(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+tests/test_collection_handoff.py:177: in handler
+    return original(request)
+           ^^^^^^^^^^^^^^^^^
+tests/test_collection_handoff.py:32: in handler
+    return rpc(request)
+           ^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+request = <Request('POST', 'https://abcdefghijklmnopqrst.supabase.co/rest/v1/rpc/saferev_enqueue_intake_v1')>
+
+    def rpc(request):
+        value = json.loads(request.content)
+>       assert value["p_observation"]["fields"] == expected
+E       AssertionError: assert {'end_date': ...l-lanes-open'} == {'vehicle_imp...:00:00+00:00'}
+E         
+E         Omitting 3 identical items, use -vv to show
+E         Differing items:
+E         {'event_status': 'UNBOUND_CALLER_MUTATION'} != {'event_status': 'active'}
+E         Use -v to get more diff
+
+tests/test_collection_handoff.py:160: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_collection_handoff.py::test_transfer_uses_reparsed_private_snapshot_if_caller_mutates_its_batch
+1 failed in 2.19s

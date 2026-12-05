@@ -1,0 +1,66 @@
+{
+  "metadata_only": true,
+  "source_meaning_inspected": false,
+  "rows": [
+    {
+      "attempt_id": "2f5f151838c0434a8bed998a14619aec",
+      "family": "IPAWS",
+      "http_status": 200,
+      "capture_status": "CAPTURED",
+      "capture_usable": true,
+      "binding_issues": [],
+      "capture_issues": [],
+      "decoded_bytes": 1209364,
+      "transport_bytes": 161054,
+      "transport_exhausted": true,
+      "encoding": "gzip"
+    },
+    {
+      "attempt_id": "41f8e5759086439ba22ca71e5756185c",
+      "family": "NWS",
+      "http_status": 200,
+      "capture_status": "CAPTURED",
+      "capture_usable": true,
+      "binding_issues": [],
+      "capture_issues": [],
+      "decoded_bytes": 2477890,
+      "transport_bytes": 167982,
+      "transport_exhausted": true,
+      "encoding": "gzip"
+    },
+    {
+      "attempt_id": "a18414fa80a24ea981229ec3f836a3b9",
+      "family": "WZDX",
+      "http_status": 200,
+      "capture_status": "CAPTURED",
+      "capture_usable": true,
+      "binding_issues": [],
+      "capture_issues": [],
+      "decoded_bytes": 1447773,
+      "transport_bytes": 65891,
+      "transport_exhausted": true,
+      "encoding": "gzip"
+    },
+    {
+      "attempt_id": "de176dc8f5a54fd6b9b6ea3f7b6618b6",
+      "family": "GTFS_RT",
+      "http_status": 200,
+      "capture_status": "CAPTURED",
+      "capture_usable": true,
+      "binding_issues": [],
+      "capture_issues": [],
+      "decoded_bytes": 344250,
+      "transport_bytes": 98143,
+      "transport_exhausted": true,
+      "encoding": "gzip"
+    }
+  ],
+  "dispatch_attempts": 4,
+  "total_decoded_bytes": 5479277,
+  "total_transport_bytes": 493070,
+  "all_capture_usable": true,
+  "eligible_real_pairs": 0,
+  "config_models_equal": true,
+  "worker_config_sha256": "5def070ced150cb3a7687ddb17319f297d96dae3f27e74a28984b525cf07e60a",
+  "external_config_sha256": "5bdf8f0f653bbfb750d053c3265380e9766edbaebd18c5ba4742c73712dae3d6"
+}

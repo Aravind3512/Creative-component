@@ -1,0 +1,13 @@
+{
+  "automation_id": "continue-saferev-goal-first-delivery",
+  "name": "Continue SafeRev \u2014 goal-first delivery",
+  "status": "ACTIVE",
+  "kind": "heartbeat",
+  "cadence": "every five hours",
+  "target": "current chat",
+  "target_thread": "01a1480f-fcef-77b2-997c-6f4c95b54cf1",
+  "create_result": "Created automation in the app; automationId and ACTIVE status returned",
+  "previous_update_result": "Automation does not exist in the app and could not be updated",
+  "immediate_start": "R2 implementation started in this turn independently of scheduled wake",
+  "prompt_sha256": "47e5d8f6fc4888e6cd5d02b21698d0340a69e121b8cdaec427afb1f98d139dd4"
+}

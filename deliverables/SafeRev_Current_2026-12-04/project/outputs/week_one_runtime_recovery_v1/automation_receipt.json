@@ -1,0 +1,11 @@
+{
+  "verified_at": "2026-10-19T14:16:18.854672+00:00",
+  "id": "continue-saferev-goal-first-delivery",
+  "kind": "heartbeat",
+  "status": "ACTIVE",
+  "rrule": "FREQ=HOURLY;INTERVAL=5",
+  "target_thread_id": "01a1480f-fcef-77b2-997c-6f4c95b54cf1",
+  "notification_policy": null,
+  "prompt_sha256": "df0331c406ef6a8463b1660592c73d4e4600aeaa70b4fbc383ae581671475870",
+  "exact_saved_prompt_match": true
+}

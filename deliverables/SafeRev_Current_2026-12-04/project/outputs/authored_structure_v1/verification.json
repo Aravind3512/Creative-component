@@ -1,0 +1,50 @@
+{
+  "status": "AUTHORED_CONTAINER_STRUCTURE_VERIFIED_NOT_SELECTOR_MAPPING",
+  "checked_at_utc": "2026-10-16T15:06:34.906044+00:00",
+  "parent_head": "4720c8d972c4c7f8683d0d6216d307add3ee4da1",
+  "pins": {
+    "src/saferev/authored_structure.py": "714bbac14fa23960564931b435b92bb493cab385844c362121e08f1bc0963cae",
+    "tests/test_authored_structure.py": "b3a142ab33551c0a2fb591f52afc96f1f57d284029e197d7bf43da87c926e0a5",
+    "outputs/authored_structure_v1/frozen_pilot.txt": "ed72b5f01c44eeaf714276060af52b06bddd40c2e080a1c1df91f06a7220e948",
+    "outputs/authored_structure_v1/focused_initial.txt": "6cfb81cd439929e4e749485a362722144a59599ffda343ffee29b7b0f55e2467",
+    "outputs/authored_structure_v1/mypy.txt": "960745a059df2e6bf5556b518f6404c7707247bf3da084d48c3008145eb95a5d",
+    "outputs/authored_structure_v1/ruff.txt": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+    "outputs/authored_structure_v1/missing_list_STRUCTURE.json": "1124222b6f71e9ded3652ad1bd6048968aef1efb76268723cd41f8fae47ac175",
+    "outputs/authored_structure_v1/frozen_reproduction.json": "e2689f5f32e66840db27c4f93a14a5590b5556ea074fb4f40e61dfc63a1a2896",
+    "outputs/authored_structure_v1/focused.txt": "50792d54d601979b675d2e2946ea33ebb6a06e8f1108819c7b4015377b1c835b",
+    "outputs/authored_structure_v1/explicit_empty_list_STRUCTURE.json": "38330e22138872e002216db5723e4d6e8147d56dfde4c3aebf26058974c32167",
+    "outputs/authored_structure_v1/initial_ruff.txt": "6c0f85fb24c74db46470d7aab6bf31e669be3a66d31447a7dcb7d776b61b0ad5",
+    "outputs/authored_structure_v1/full_pytest.txt": "b4999716e5ca47a09f1caf48b326f969c4401f93bc23370b08e657bb87d59fbd",
+    "outputs/authored_structure_v1/focused_final.txt": "ac1766310229050b6df3dac97af7d6c267d6b784f733abc8a372f9a4819893dc",
+    "outputs/authored_structure_v1/README.md": "c4aa9f3ccf437ed1c6fe799ecdc0cd4edf2c91563d55bc2a6204b3ad85260f6b"
+  },
+  "unchanged_dependencies": {
+    "src/saferev/authored_json.py": "807433adde33d6badad370ee8ece79ad86b49fb5428c808a3e1f98478f33aff0",
+    "tests/test_authored_json.py": "928cb1c16e9ad0e485236b66ce2ba2c89cad8cf8a53e2d3873594ce33dc6f8f0",
+    "src/saferev/scoped_packet.py": "91e3636beda3087f5940b39a133be8b67ebe80019e64088c9b9ae85c8469cf2d",
+    "src/saferev/claim_contract.py": "009eae996f495ef5e8c8560539381a0035f8ddbebcec3a592917970a417f3c73",
+    "outputs/selector_interface_preflight_v1/preflight.json": "6831ec7dd04155f3ec4fcf9401ca035d3fd0745106f8aac4eb264ee308d2f19b"
+  },
+  "old_tracked_files_unchanged_before_continuity": true,
+  "review": "COORDINATOR_SOFTWARE_REVIEW_ONLY",
+  "checks": {
+    "focused": "175 passed in 1.22s, including 18 structure cases",
+    "full": "800 passed in 20.39s including retained count-gate regressions",
+    "ruff": "PASS no-cache whole repository",
+    "mypy": "PASS strict 59 source files",
+    "frozen_pilot": "PASS",
+    "in_memory_reproductions": "PASS all three",
+    "ui": "UNCHANGED"
+  },
+  "source_model_reference_or_claim_calls": 0,
+  "registry_writes": 0,
+  "usage_at_checks": {
+    "five_hour_used_percent": 20,
+    "weekly_used_percent": 61
+  },
+  "limits": [
+    "Authored JSON shape/presence only; no semantic mapping, source authentication or delivery isolation",
+    "Combined scalar plus structure receipt bound is 1 MB; large valid sources can fail explicitly",
+    "Full method/runtime/reference freeze and real corpus closure remain pending"
+  ]
+}

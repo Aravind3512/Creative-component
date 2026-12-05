@@ -1,0 +1,180 @@
+{
+  "version": "authored-scoped-outcome-scorecard-v1",
+  "method": "Rejected / failed / pending",
+  "evidence_kind": "AUTHORED_STRUCTURAL_AGREEMENT",
+  "input_sha256": "b8def839185c1dfa27b31f37e8c4741ebc46d645ae0f7535b9212eedc96a0029",
+  "case_count": 3,
+  "supplied_outcome_count": 2,
+  "status_counts": {
+    "COMPLETED": 0,
+    "REJECTED": 1,
+    "FAILED": 1,
+    "NOT_RUN": 1
+  },
+  "deferral_count": 0,
+  "decision_agreement": {
+    "numerator": 1,
+    "denominator": 1,
+    "value": 1.0
+  },
+  "completed_joint_agreement": {
+    "numerator": 0,
+    "denominator": 3,
+    "value": 0.0
+  },
+  "intended": {
+    "available_cases": {
+      "numerator": 1,
+      "denominator": 3,
+      "value": 0.3333333333333333
+    },
+    "exact_states": {
+      "numerator": 0,
+      "denominator": 1,
+      "value": 0.0
+    },
+    "achieved_changes": {
+      "numerator": 1,
+      "denominator": 1,
+      "value": 1.0
+    },
+    "preserved_claims": {
+      "numerator": 0,
+      "denominator": 1,
+      "value": 0.0
+    },
+    "unsupported_changes": {
+      "numerator": 1,
+      "denominator": 2,
+      "value": 0.5
+    },
+    "expected_changes_not_measured": 0,
+    "unaffected_claims_not_measured": 4,
+    "unexpected_changes": 1,
+    "wrong_changes": 0,
+    "unavailable_case_ids": [
+      "authored-WZDX-2",
+      "authored-WZDX-3"
+    ]
+  },
+  "recorded": {
+    "available_cases": {
+      "numerator": 1,
+      "denominator": 3,
+      "value": 0.3333333333333333
+    },
+    "exact_states": {
+      "numerator": 0,
+      "denominator": 1,
+      "value": 0.0
+    },
+    "achieved_changes": {
+      "numerator": 0,
+      "denominator": 1,
+      "value": 0.0
+    },
+    "preserved_claims": {
+      "numerator": 1,
+      "denominator": 1,
+      "value": 1.0
+    },
+    "unsupported_changes": {
+      "numerator": 0,
+      "denominator": 0,
+      "value": null
+    },
+    "expected_changes_not_measured": 0,
+    "unaffected_claims_not_measured": 4,
+    "unexpected_changes": 0,
+    "wrong_changes": 0,
+    "unavailable_case_ids": [
+      "authored-WZDX-2",
+      "authored-WZDX-3"
+    ]
+  },
+  "rows": [
+    {
+      "case_id": "authored-WZDX-1",
+      "title": "Changed value",
+      "status": "REJECTED",
+      "expected_decision": "APPLY",
+      "recorded_decision": "APPLY",
+      "decision_match": true,
+      "intended": {
+        "exact_match": false,
+        "required_change_ids": [
+          "authored-WZDX-access"
+        ],
+        "achieved_change_ids": [
+          "authored-WZDX-access"
+        ],
+        "missed_change_ids": [],
+        "unaffected_ids": [
+          "authored-WZDX-access-signage"
+        ],
+        "preserved_ids": [],
+        "altered_unaffected_ids": [
+          "authored-WZDX-access-signage"
+        ],
+        "actual_change_ids": [
+          "authored-WZDX-access",
+          "authored-WZDX-access-signage"
+        ],
+        "unexpected_change_ids": [
+          "authored-WZDX-access-signage"
+        ],
+        "wrong_change_ids": [],
+        "unsupported_change_ids": [
+          "authored-WZDX-access-signage"
+        ]
+      },
+      "recorded": {
+        "exact_match": false,
+        "required_change_ids": [
+          "authored-WZDX-access"
+        ],
+        "achieved_change_ids": [],
+        "missed_change_ids": [
+          "authored-WZDX-access"
+        ],
+        "unaffected_ids": [
+          "authored-WZDX-access-signage"
+        ],
+        "preserved_ids": [
+          "authored-WZDX-access-signage"
+        ],
+        "altered_unaffected_ids": [],
+        "actual_change_ids": [],
+        "unexpected_change_ids": [],
+        "wrong_change_ids": [],
+        "unsupported_change_ids": []
+      },
+      "reason": "Authored rejection; original catalog retained"
+    },
+    {
+      "case_id": "authored-WZDX-2",
+      "title": "Unchanged update",
+      "status": "FAILED",
+      "expected_decision": "PRESERVE",
+      "recorded_decision": null,
+      "decision_match": null,
+      "intended": null,
+      "recorded": null,
+      "reason": "Authored failure; after-state was not measured"
+    },
+    {
+      "case_id": "authored-WZDX-3",
+      "title": "Missing older context",
+      "status": "NOT_RUN",
+      "expected_decision": "DEFER",
+      "recorded_decision": null,
+      "decision_match": null,
+      "intended": null,
+      "recorded": null,
+      "reason": "No outcome supplied for this scheduled authored case"
+    }
+  ],
+  "execution_authorized": false,
+  "model_calls": 0,
+  "real_pair_quota_credit": 0
+}

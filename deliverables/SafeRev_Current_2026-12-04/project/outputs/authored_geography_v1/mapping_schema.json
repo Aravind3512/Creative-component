@@ -1,0 +1,167 @@
+{
+  "$defs": {
+    "GeographyRoot": {
+      "additionalProperties": false,
+      "properties": {
+        "source": {
+          "$ref": "#/$defs/SourceIdentity"
+        },
+        "path": {
+          "items": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "integer"
+              }
+            ]
+          },
+          "maxItems": 32,
+          "minItems": 1,
+          "title": "Path",
+          "type": "array"
+        }
+      },
+      "required": [
+        "source",
+        "path"
+      ],
+      "title": "GeographyRoot",
+      "type": "object"
+    },
+    "SourceIdentity": {
+      "additionalProperties": false,
+      "properties": {
+        "family": {
+          "enum": [
+            "NWS",
+            "IPAWS",
+            "GTFS_RT",
+            "WZDX"
+          ],
+          "title": "Family",
+          "type": "string"
+        },
+        "provider_id": {
+          "maxLength": 500,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Provider Id",
+          "type": "string"
+        },
+        "message_id": {
+          "maxLength": 500,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "version_id": {
+          "maxLength": 500,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Version Id",
+          "type": "string"
+        },
+        "raw_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Raw Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "family",
+        "provider_id",
+        "message_id",
+        "version_id",
+        "raw_sha256"
+      ],
+      "title": "SourceIdentity",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "mapping_version": {
+      "const": "authored-geography-mapping-v1",
+      "title": "Mapping Version",
+      "type": "string"
+    },
+    "material_kind": {
+      "const": "AUTHORED_FIXTURE",
+      "title": "Material Kind",
+      "type": "string"
+    },
+    "manifest_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Manifest Sha256",
+      "type": "string"
+    },
+    "packet_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Packet Sha256",
+      "type": "string"
+    },
+    "transform_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Transform Sha256",
+      "type": "string"
+    },
+    "derivation_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Derivation Sha256",
+      "type": "string"
+    },
+    "scalar_result_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Scalar Result Sha256",
+      "type": "string"
+    },
+    "structure_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Structure Sha256",
+      "type": "string"
+    },
+    "structure_result_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Structure Result Sha256",
+      "type": "string"
+    },
+    "comparator_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Comparator Sha256",
+      "type": "string"
+    },
+    "roots": {
+      "items": {
+        "$ref": "#/$defs/GeographyRoot"
+      },
+      "maxItems": 32,
+      "minItems": 1,
+      "title": "Roots",
+      "type": "array"
+    },
+    "execution_authorized": {
+      "const": false,
+      "default": false,
+      "title": "Execution Authorized",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "mapping_version",
+    "material_kind",
+    "manifest_sha256",
+    "packet_sha256",
+    "transform_sha256",
+    "derivation_sha256",
+    "scalar_result_sha256",
+    "structure_sha256",
+    "structure_result_sha256",
+    "comparator_sha256",
+    "roots"
+  ],
+  "title": "GeographyMapping",
+  "type": "object"
+}

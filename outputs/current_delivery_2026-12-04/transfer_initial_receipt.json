@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-04",
+  "folder": "deliverables/SafeRev_Current_2026-12-04",
+  "archive": "outputs/current_delivery_2026-12-04/SafeRev_Current_2026-12-04.zip",
+  "archive_sha256": "ed156c0452da98d220ea5763152a002a301bb115cbaf7134404b288322092166",
+  "archive_bytes": 115430874,
+  "folder_files": 3246,
+  "folder_bytes": 343299335,
+  "all_archive_members_exactly_match_folder": "PASS",
+  "folder_integrity": {
+    "copied_files_exact": 3241,
+    "total_files": 3246,
+    "total_bytes": 343299335,
+    "start_page_local_links_verified": 23,
+    "wheel_resources_exact": 158,
+    "prohibited_paths": [],
+    "full_checksum_inventory": "PASS",
+    "status": "PASS"
+  },
+  "original_project_preserved": true,
+  "full_forensic_archive": false
+}

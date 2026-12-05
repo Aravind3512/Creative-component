@@ -1,0 +1,12 @@
+E501 Line too long (101 > 100)
+   --> src/saferev/research_model.py:110:101
+    |
+108 |             "Defer unknown ancestry/scope/time. Cancellation does not imply reopening. "
+109 |             "Use preserve_ids only for supported named no-change judgments. "
+110 |             "Use lifecycle NONE and reference_indices [] unless source lifecycle explicitly applies."
+    |                                                                                                     ^
+111 |         )
+112 |         prompts["compact-direct"] = (
+    |
+
+Found 1 error.

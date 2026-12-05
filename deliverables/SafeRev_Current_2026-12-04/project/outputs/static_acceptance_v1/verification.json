@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-10-14T03:58:56.989035+00:00",
+  "step": "2.4",
+  "status": "VERIFIED_STATIC_CONTEXT_ACCEPTANCE_CHECKPOINT_NOT_STEP2_4_CLOSURE",
+  "focused_tests": 18,
+  "full_tests": 580,
+  "full_seconds": 15.04,
+  "ruff": "PASS_NO_CACHE",
+  "mypy": "PASS_STRICT_46_FILES",
+  "diff_check": "PASS",
+  "pilot": "FROZEN_INPUTS_VALID",
+  "protected_files_unchanged": 491,
+  "saved_packet_replay_CAP": "MATCH",
+  "evaluation_capture_freezes": "MATCH",
+  "evidence_kind": "MOCK_TRANSPORT_TEMPORARY_CAPTURE_STORES_ONLY",
+  "live_realtime_requests": 0,
+  "new_static_requests": 0,
+  "model_calls": 0,
+  "real_compatibility_acceptances": 0,
+  "fresh_assignments": 0,
+  "eligible_real_pairs": 0,
+  "context_card_example": "ILLUSTRATIVE_NOT_ACTIVATED_NOT_APPLIED_TO_LIVE_DATA",
+  "files": {
+    "src/saferev/static_acceptance.py": "fe34328d468cc48850396c81b8a38c03d553a08e700682cde2a1c5abc1f56bb6",
+    "tests/test_static_acceptance.py": "a39ac062a90c593c685f9d1a1e2b501d2ec891a2e3f4f94be269fa872663eb6a",
+    "outputs/static_acceptance_v1/README.md": "39efbf7bdc2ce3266bd4066ccfbd42be048f606cbe452de7ed8deb13c92436c6",
+    "outputs/static_acceptance_v1/acceptance_schema.json": "091a5e946ab6fbf231fbd2732e675e8b7615b6265b911dbf0c169af9c8aa3f60",
+    "outputs/static_acceptance_v1/context_card_example.json": "ea40c21631eefbe9a1592b4563d0312e76db8979a467c3116a96cabacb0cf1f9",
+    "outputs/static_acceptance_v1/context_card_schema.json": "dbf4834ae5ad2d1eb7edf8dc17c309375199cf79d26a9bcf5363898bc482ab99"
+  },
+  "next": "Remaining source policy/context-to-membership acceptance and pinned grouping/collection manifest before Step2.5"
+}

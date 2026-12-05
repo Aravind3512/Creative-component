@@ -1,0 +1,37 @@
+{
+  "status": "APPROVED_WAITING_FOR_WINDOW",
+  "approved_at_recorded_utc": "2026-10-15T08:21:57.449567+00:00",
+  "human_answer": "Approve this single bounded capture",
+  "chat_id": "01a13e74-3db2-74b1-bcbf-6bac4ba9c01f",
+  "proposal_pins": {
+    "config": {
+      "path": "outputs/collection_proposal_v3/capture_config_proposed.json",
+      "sha256": "709392b78acc1186fe5652e523607221cec520d1a5525ae7eaef3d51bb8a4a31"
+    },
+    "manifest": {
+      "path": "outputs/collection_proposal_v3/collection_manifest_proposed.json",
+      "sha256": "bd95a3e1a254437dc51cea2fe32b05d376ff96540388b6ff5e03430b68da7b10"
+    },
+    "card": {
+      "path": "outputs/collection_proposal_v3/guard_card_proposed.json",
+      "sha256": "3416c9d272aba01471b0585c41692e6d1afa9dfdd8f83c7a688823c394f296e8"
+    }
+  },
+  "approved_config": {
+    "path": "outputs/collection_approved_v3/capture_config_approved.json",
+    "sha256": "35c74d7d7550fc3ffe1779036998f5f884de8dcd4dc1d0780d8f3d4434671116"
+  },
+  "approved_manifest": {
+    "path": "outputs/collection_approved_v3/collection_manifest_approved.json",
+    "sha256": "2d7ae20e002d92f616e3651892440f5d4146ad8da9a579272a95bbb93a7e64c8"
+  },
+  "approved_card": {
+    "path": "outputs/collection_approved_v3/guard_card_approved.json",
+    "sha256": "cb2af83a4d268106724783e379f8a3c290520d28206bd8b8b93137b0ae4afce0"
+  },
+  "fresh_raw_store": "data/collection_v2/seq3-intake-proposed-20261015T123000Z",
+  "outside_window_real_entry_point_rejected": true,
+  "raw_store_absent": true,
+  "new_capture_model_calls": 0,
+  "execution": "Next existing scheduled wake inside the approved window may execute once after usage/hash/lock/store checks. No separate waiting runner or service started."
+}

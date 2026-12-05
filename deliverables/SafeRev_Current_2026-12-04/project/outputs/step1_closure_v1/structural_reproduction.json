@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "report_matches_saved": true,
+  "targets": 5,
+  "semantics": "Saved structural report retains NOT_EVALUATED; separate silver review preserved.",
+  "execution_enabled": false,
+  "model_called": false,
+  "failed_check_preserved": "Coordinator initially imported ProposalBatch from wrong module (proposal_adapter); ImportError. Corrected import from proposal_dry_run, matching inspected CLI, then exact reproduction passed."
+}

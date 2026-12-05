@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "pair_rows": 37,
+  "distinct_components": 21,
+  "all37_pairs_unresolved_mirror": true,
+  "eight_pairs_additional_identity_clock_conflict": true,
+  "full_suite_plus_regressions": "696 passed in22.10s",
+  "ruff_no_cache": "PASS",
+  "strict_mypy_project54_and_diagnostic": "PASS",
+  "exact_snapshot_raw_sha256": "db9905a0853022e7d049b4790b0e6c90b6b93920b1f2e91fc8915b19bba87033",
+  "exact_raw_bytes": 166109196,
+  "prior_full_ledger_prefix_preserved": true,
+  "one_structural_access_event_only": true,
+  "initial_draft_diagnostic": "One E501 fixed by formatting before execution; original ruff_initial.log retained",
+  "no_promotion_or_membership_change": true,
+  "source_semantics_or_independent_accuracy_measured": false
+}

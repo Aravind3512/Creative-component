@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+    <identifier>urn:oid:2.49.0.1.840.0.04657f344162e73e196443b6d34908436bd8bff6.001.1</identifier>
+    <sender>w-nws.webmaster@noaa.gov</sender>
+    <sent>2026-10-13T22:46:00-04:00</sent>
+    <status>Actual</status>
+    <msgType>Update</msgType>
+    <source>211803 v2.3.0</source>
+    <scope>Public</scope>
+    <code>IPAWSv1.0</code>
+    <references>w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.a765d3398509331f953d27f49d7d499407ca1c98.001.1,2026-10-13T14:49:00-04:00</references>
+    <info>
+        <language>en-US</language>
+        <category>Met</category>
+        <event>Small Craft Advisory</event>
+        <responseType>Avoid</responseType>
+        <urgency>Expected</urgency>
+        <severity>Minor</severity>
+        <certainty>Likely</certainty>
+        <eventCode>
+            <valueName>SAME</valueName>
+            <value>NWS</value>
+        </eventCode>
+        <eventCode>
+            <valueName>NationalWeatherService</valueName>
+            <value>SCY</value>
+        </eventCode>
+        <effective>2026-10-13T22:46:00-04:00</effective>
+        <onset>2026-10-14T01:00:00-04:00</onset>
+        <expires>2026-10-14T07:00:00-04:00</expires>
+        <senderName>NWS Gaylord MI</senderName>
+        <headline>Small Craft Advisory issued October 13 at 10:46PM EDT until October 14 at 8:00PM EDT by NWS Gaylord MI</headline>
+        <description>* WHAT...Highest gusts up to 25 kts from the northwest and
+highest waves around 5 feet expected.
+
+* WHERE...Whitefish Bay (U. S. Portion)/Whitefish Point to Point
+Iroquois MI.
+
+* WHEN...Until 8 PM EDT Wednesday.
+
+* IMPACTS...Conditions will be hazardous to small craft.
+</description>
+        <instruction>Inexperienced mariners, especially those operating smaller
+vessels, should avoid navigating in hazardous conditions.</instruction>
+        <web>http://www.weather.gov</web>
+        <parameter>
+            <valueName>AWIPSidentifier</valueName>
+            <value>MWWAPX</value>
+        </parameter>
+        <parameter>
+            <valueName>WMOidentifier</valueName>
+            <value>WHUS73 KAPX 140246</value>
+        </parameter>
+        <parameter>
+            <valueName>NWSheadline</valueName>
+            <value>SMALL CRAFT ADVISORY REMAINS IN EFFECT UNTIL 8 PM EDT WEDNESDAY</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>EAS</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>NWEM</value>
+        </parameter>
+        <parameter>
+            <valueName>VTEC</valueName>
+            <value>/O.CON.KAPX.SC.Y.0092.261014T0500Z-261015T0000Z/</value>
+        </parameter>
+        <parameter>
+            <valueName>eventEndingTime</valueName>
+            <value>2026-10-14T20:00:00-04:00</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>CMAS</value>
+        </parameter>
+        <area>
+            <areaDesc>Whitefish Bay (U.S. Portion)/Whitefish Point to Point Iroquois MI</areaDesc>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>091321</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>LSZ321</value>
+            </geocode>
+        </area>
+    </info>
+</alert>

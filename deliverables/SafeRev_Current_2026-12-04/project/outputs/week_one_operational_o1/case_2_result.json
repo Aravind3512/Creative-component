@@ -1,0 +1,33 @@
+{
+  "simulation": false,
+  "execution_authorized": false,
+  "packet_sha256": "6bd63369db5e1e3ae6301eb91c8645985f62e2a446da0cb24ca32ec3b464db61",
+  "before_sha256": "495a20cfc64d1c5c4a7bf14f454932339a31d1a1221a81f9b675972afc1fd1b8",
+  "after_sha256": "495a20cfc64d1c5c4a7bf14f454932339a31d1a1221a81f9b675972afc1fd1b8",
+  "annotation": {
+    "decision": "APPLY",
+    "operations": [
+      {
+        "operation": "REPLACE",
+        "target_id": "authored-recovery-2",
+        "candidate_id": "authored-recovery-2"
+      }
+    ],
+    "preserve_ids": [],
+    "lifecycle": "NONE",
+    "reference_indices": [],
+    "reason": "The current extraction shows a change from 'PREPARE' to 'EVACUATE' in the value,"
+  },
+  "host_binding": "ACCEPTED_ASSESSMENT_ONLY",
+  "bound_assessment_sha256": "f9a7c079d56048c2fbcd710166af78fe3f34a90ee70b1fcf581a71a60bf5501b",
+  "verification": {
+    "verdict": "SUPPORTED",
+    "reason": "The candidate's proposed claim matches the expected claim's structure and values",
+    "limitations": "Exact field values must be verified against source content"
+  },
+  "operational_pass": true,
+  "started_at": "2026-10-20T17:14:25.269454+00:00",
+  "ended_at": "2026-10-20T17:16:10.546682+00:00",
+  "utc_seconds": 105.277236,
+  "monotonic_seconds": 105.27979020799103
+}

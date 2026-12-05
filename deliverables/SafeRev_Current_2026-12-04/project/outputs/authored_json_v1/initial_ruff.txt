@@ -1,0 +1,54 @@
+E501 Line too long (102 > 100)
+  --> src/saferev/authored_json.py:69:101
+   |
+67 |         raise ValueError("Authored JSON exceeds byte bound")
+68 |     try:
+69 |         return json.loads(payload.decode("utf-8"), object_pairs_hook=_pairs, parse_constant=_constant)
+   |                                                                                                     ^^
+70 |     except (UnicodeError, RecursionError) as error:
+71 |         raise ValueError("Invalid or excessively nested authored JSON") from error
+   |
+
+E501 Line too long (106 > 100)
+   --> src/saferev/authored_json.py:108:101
+    |
+106 |     chunks: list[bytes] = []
+107 |     size = 0
+108 |     encoder = json.JSONEncoder(ensure_ascii=False, sort_keys=True, separators=(",", ":"), allow_nan=False)
+    |                                                                                                     ^^^^^^
+109 |     for text in encoder.iterencode(value):
+110 |         chunk = text.encode("utf-8")
+    |
+
+E501 Line too long (103 > 100)
+   --> src/saferev/authored_json.py:183:101
+    |
+181 |             if address is not None:
+182 |                 key = (address.field_path, address.field_index)
+183 |                 if key in bound or key not in fields or type(value) is not str or fields[key] != value:
+    |                                                                                                     ^^^
+184 |                     raise ValueError("Normalized field has duplicate, missing or non-exact binding")
+185 |                 bound.add(key)
+    |
+
+E501 Line too long (105 > 100)
+  --> tests/test_authored_json.py:64:101
+   |
+62 |     replace(packet)
+63 |     frozen = freeze_authored_packet(
+64 |         AuthoredScopedPacket.model_validate(packet), expected_transform_sha256=packet["transform_sha256"]
+   |                                                                                                     ^^^^^
+65 |     )
+66 |     manifest = {
+   |
+
+E501 Line too long (151 > 100)
+   --> tests/test_authored_json.py:135:101
+    |
+135 | …ex", "duplicate_path", "missing_field", "duplicate_source", "wrong_type", "unbound_field"])
+    |                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+136 | …-> None:
+137 | …
+    |
+
+Found 5 errors.

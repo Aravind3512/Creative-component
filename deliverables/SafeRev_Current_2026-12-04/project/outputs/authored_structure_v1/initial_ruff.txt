@@ -1,0 +1,54 @@
+B023 Function definition does not bind loop variable `observed_leaves`
+  --> src/saferev/authored_structure.py:94:17
+   |
+92 |                 raise ValueError("Structure exceeds node/depth bound")
+93 |             if not isinstance(value, (dict, list)):
+94 |                 observed_leaves.add(path)
+   |                 ^^^^^^^^^^^^^^^
+95 |                 return
+96 |             row: dict[str, object] = {
+   |
+
+B023 Function definition does not bind loop variable `source`
+  --> src/saferev/authored_structure.py:97:27
+   |
+95 |                 return
+96 |             row: dict[str, object] = {
+97 |                 "source": source,
+   |                           ^^^^^^
+98 |                 "payload_path": list(path),
+99 |                 "kind": "OBJECT" if isinstance(value, dict) else "ARRAY",
+   |
+
+E501 Line too long (103 > 100)
+  --> tests/test_authored_structure.py:40:101
+   |
+38 |         manifest, packet, raws,
+39 |         **{**args, "expected_scalar_result_sha256": scalar.sha256,
+40 |            "expected_structure_sha256": hashlib.sha256(Path(module.__file__).read_bytes()).hexdigest(),
+   |                                                                                                     ^^^
+41 |            **updates},
+42 |     )
+   |
+
+E501 Line too long (112 > 100)
+  --> tests/test_authored_structure.py:60:101
+   |
+60 | @pytest.mark.parametrize("pin", ["manifest", "packet", "transform", "derivation", "scalar_result", "structure"])
+   |                                                                                                     ^^^^^^^^^^^^
+61 | def test_all_external_pins_reject_drift(pin: str) -> None:
+62 |     with pytest.raises(ValueError):
+   |
+
+E501 Line too long (102 > 100)
+  --> tests/test_authored_structure.py:79:101
+   |
+77 |         result = run(inputs(case))
+78 |         saved = (ROOT / case / "AUTHORED_RESULT.json").read_bytes()
+79 |         assert json.loads(result.payload)["scalar_result_sha256"] == hashlib.sha256(saved).hexdigest()
+   |                                                                                                     ^^
+80 |         assert hashlib.sha256(result.payload).hexdigest() == result.sha256
+81 |         assert isinstance(result.payload, bytes)
+   |
+
+Found 5 errors.

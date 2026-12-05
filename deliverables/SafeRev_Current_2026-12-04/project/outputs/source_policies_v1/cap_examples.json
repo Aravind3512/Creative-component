@@ -1,0 +1,34 @@
+[
+  {
+    "family": "NWS",
+    "path": "data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.001.1-df087cdeb48e.xml",
+    "sha256": "df087cdeb48ecf44eb9b278462c02c9478a5d80375e5340b056c5b94c7485234",
+    "fields": {
+      "identifier": "urn:oid:2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.001.1",
+      "sender": "w-nws.webmaster@noaa.gov",
+      "sent": "2026-09-22T10:38:00-05:00",
+      "status": "Actual",
+      "msgType": "Update",
+      "references": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.001.1,2026-09-21T20:54:00-05:00",
+      "info": {
+        "effective": "2026-09-22T10:38:00-05:00",
+        "onset": "2026-09-22T10:38:00-05:00",
+        "expires": "2026-09-23T10:45:00-05:00",
+        "headline": "Flood Warning issued September 22 at 10:38AM CDT until September 26 at 3:00AM CDT by NWS Quad Cities IA IL"
+      }
+    }
+  },
+  {
+    "family": "IPAWS",
+    "path": "data/raw/ipaws-145bc420b5a8ab686e55250538d449b69544f75e9251e3b3cafdfb93ea4b59f1.xml",
+    "sha256": "145bc420b5a8ab686e55250538d449b69544f75e9251e3b3cafdfb93ea4b59f1",
+    "fields": {
+      "identifier": "3.13.6-1547163-1790113589933",
+      "sender": "avillegas@ceooem.lacounty.gov",
+      "sent": "2026-09-22T22:46:29+01:00",
+      "status": "Actual",
+      "msgType": "Cancel",
+      "references": "avillegas@ceooem.lacounty.gov,v2-3.13.6-1547163-1790106263864,2026-09-22T20:44:24+01:00"
+    }
+  }
+]

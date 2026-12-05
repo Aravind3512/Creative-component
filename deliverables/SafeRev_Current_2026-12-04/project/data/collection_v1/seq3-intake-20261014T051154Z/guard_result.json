@@ -1,0 +1,38 @@
+{
+  "status": "BOUNDED_CAPTURE_CYCLE_RETURNED",
+  "outcomes": [
+    {
+      "attempt": "7eee50faad7944ed9ae1cdfe71fee858",
+      "stream": "nws-configured-stream-v1",
+      "status": "CAPTURED",
+      "received_bytes": 1360525,
+      "http_status": 200
+    },
+    {
+      "attempt": "679a1792ee2d4eadafd58e5b8b2d03d9",
+      "stream": "ipaws-configured-stream-v1",
+      "status": "CAPTURED",
+      "received_bytes": 1407561,
+      "http_status": 200
+    },
+    {
+      "attempt": "5e3a964da66b41c7af613bd838af4890",
+      "stream": "gtfs-configured-stream-v1",
+      "status": "CAPTURED",
+      "received_bytes": 293555,
+      "http_status": 200
+    },
+    {
+      "attempt": "b2dcf1a021f84027b35668bd45c06206",
+      "stream": "wzdx-configured-stream-v1",
+      "status": "CAPTURED",
+      "received_bytes": 1392232,
+      "http_status": 200
+    }
+  ],
+  "dispatch_attempts": 4,
+  "transport_bytes_retained": 411190,
+  "model_calls": 0,
+  "claim_changes": 0,
+  "decoding": "NOT_DECODED"
+}

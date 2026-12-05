@@ -1,0 +1,8 @@
+{
+  "path": "outputs/collection_v3_execution_v1/intake_audit.json",
+  "sha256": "62201555b8d00a2a69980f8147b27d64579f17e72f5cbef5ae9d2af53239d59c",
+  "usage_before_unit": {
+    "five_hour_used_percent": 34,
+    "weekly_used_percent": 21
+  }
+}

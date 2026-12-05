@@ -1,0 +1,30 @@
+"""Offline empty-page smoke of the exact minimal export; no private data or HTTP."""
+import hashlib
+import json
+import os
+from pathlib import Path
+import sys
+
+root=Path.cwd().resolve()
+export=root/'outputs/public_runtime_v2'
+sys.path.insert(0,str(export/'src'))
+for key in list(os.environ):
+ if key.startswith('SAFEREV_PUBLIC_'): os.environ.pop(key)
+import httpx
+from streamlit.testing.v1 import AppTest
+
+def forbidden(*args,**kwargs):raise AssertionError('No actual HTTP client allowed')
+httpx.Client.__init__=forbidden
+manifest=json.loads((export/'EXPORT_MANIFEST.json').read_text())
+assert all(hashlib.sha256((export/name).read_bytes()).hexdigest()==value
+           for name,value in manifest.items())
+assert len(manifest)==16
+app=AppTest.from_file(str(export/'app.py'),default_timeout=60).run()
+assert not app.exception and any('No data has been published' in x.value for x in app.info)
+origins={name:str(Path(module.__file__).relative_to(export)) for name,module in sys.modules.items()
+         if name.startswith('saferev') and getattr(module,'__file__',None)}
+for denied in ('store','postgres','worker','vault','intake','handoff','publisher'):
+ assert 'saferev.operations.'+denied not in sys.modules
+print(json.dumps({'status':'PASS','manifest_files':len(manifest),'hashes_match':True,
+ 'actual_http_forbidden':True,'empty_public_app':'PASS','module_origins':origins,
+ 'public_host_deployment':'NOT_RUN'},indent=2))

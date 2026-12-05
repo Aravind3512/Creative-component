@@ -1,0 +1,10 @@
+{
+  "baseline_files": 1311,
+  "unchanged": 1308,
+  "expected_changes": [
+    "data/collection_registry_v1/REGISTRY_SNAPSHOT.json",
+    "docs/PROJECT_WORKLOG.md",
+    "docs/project/STATE.md"
+  ],
+  "all_acquisition_proof_pins_unchanged": true
+}

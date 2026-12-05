@@ -2,13 +2,20 @@
 
 Project status and worklog. Existing internal prototype/package name: SafeRev.
 
-Last reviewed: **November 22, 2026 (America/Chicago)**. This is the running explanation of
+Last reviewed: **December 4, 2026 (America/Chicago)**. This is the running explanation of
 what was changed, why, what was verified, and what should happen next. Update it after
 every meaningful project task using [STEP2_WORK_PROMPT.md](STEP2_WORK_PROMPT.md).
 Historical entries describe the evidence available at that time; newer audits supersede
 older counts without erasing them.
 
-## Current status — November 22, 2026
+## Current delivery task — December 4, 2026
+
+Series copy-only compilation requested by the user is completed at
+deliverables/SafeRev_Current_2026-12-04/. See the dated entry at the end for fresh
+packaging checks and finalization receipts. Application/research status remains governed by the November23
+milestones and their original open gates; no feature or deployment is implied.
+
+## Historical status snapshot — November 22, 2026
 
 The user requests continued local development and packaging while Nova setup is
 unknown. No cloud project/login details are available; no setup question is pending.
@@ -8392,3 +8399,104 @@ receipt/state save repeats no unchanged application checks. No live source/model
 registry/cloud/Nova action or schedule activation. Next immediate task: NWS child-body
 and durable raw-export integration under separate finite admission; actual resources/
 operator approval remain open. Scope and research gates unchanged.
+
+## December 4 — Current delivery selection and initial integrity verified
+
+Goal: compile current code, necessary data, PRDs and final documents into a single
+portable folder without modifying the working research archive. User selected series.
+Owner: current packaging task on main; source HEAD9ec963e. Pre-existing modified
+saferev.db and untracked captures/readiness evidence remain intact and unstaged.
+
+Authored prompt, copy builder, start guide, Week15unsubmitted draft and verification
+helper are in outputs/current_delivery_2026-12-04/. Delivery is
+deliverables/SafeRev_Current_2026-12-04/.
+Copies retain src/data/research paths. Current complete registry archive/sidecar/marker
+replace redundant old registry copies in the delivery only; originals remain. Latest
+sealed-v2 metadata index, original captures/context, current package/tests and failure
+records are retained. Final Version3design is selected by content despite `_v2.pdf`
+filename; final Demo2deck chosen over adjacent older copy. Week6/8PDF originals remain
+unchanged, Week15is an explicitly unsubmitted draft with attribution/date review pending.
+No missing biweekly was invented. Superseded installs/designs/decks/derived indexes,
+render workspaces, environments, locks and caches are excluded with per-file reasons.
+
+Fresh initial integrity:3228copied source files/341423852bytes exact;23guide links,
+158wheel/package resources and current gzip/decompressed registry hash/size pass.
+Packaging helpers Ruff/strict Mypy pass; copied project maintained Ruff and strict
+Mypy137files pass. Isolated full pytest:1483pass/41skip/21subtests with one localhost
+socket-bind sandbox failure; targeted unrestricted retry1pass0.07s. Complete
+unrestricted confirmation is running. Initial helper lint/type failures and the
+initial guide check before verification.json existed are retained/corrected. No
+product code or tests were weakened. Optional PostgreSQL bridge is unavailable,
+so40SQL tests skip; one other platform skip remains. Historical1524suite is distinct.
+
+Git fetch needed sandbox permission for FETCH_HEAD; authorized retry succeeds and
+HEAD/originmain have0/0divergence. No force or concurrent remote overwrite. Current
+registry snapshot command is running without event interpretation. Next immediate
+step: finish full confirmation, refresh copied canonical records, seal exact manifest
+and optional transfer ZIP, then checkpoint/push authorized owned files. This is not a
+full forensic archive, public runtime deployment, model qualification or study result.
+
+## December 4 — Current delivery regression confirmation and final handoff
+
+Completed the requested series compilation. The structured folder is
+`deliverables/SafeRev_Current_2026-12-04/`; start at START_HERE.md. Its detailed
+PACKAGING_PROMPT.md explains selection, preservation, verification and limits.
+Current source, full maintained tests/scripts, SQL preparation, canonical PRDs/docs,
+original captures/context, saved database snapshot, current complete registry/index,
+retained relevant research/failure evidence, final design/Demo1/Demo2/progress
+artifacts and Week6/8reports are compiled together. Week15is explicitly a draft;
+individual attribution and meeting details still need team review. Unfound report
+periods are not invented. Per-file source mapping/exclusion reasons are retained.
+
+Fresh complete confirmation from an isolated copy: **1484passed,41skipped,
+21subtests passed in46.85s** with imports proven to originate in the copied src.
+40optional PostgreSQL-WASM tests skip without their local dependency; one other
+platform skip. The original sandbox run1483pass/1localhost bind failure/41skip in
+46.09s and targeted permitted retry1pass0.07s are retained. No product change or
+weakened test was used. Copied maintained source/tests/scripts/entrypoints Ruff and
+strict Mypy137source files pass. Both new helpers pass Ruff and strict Mypy. Actual
+helper tamper rejection and existing-destination refusal were checked. First helper
+lint/type and pre-receipt guide-check failures remain evidence; corrected checks pass.
+Fresh whole-workspace Ruff retains exactly298findings in the same five unchanged
+historical presentation/progress builders; no new packaging or copied-code findings.
+
+Source-to-copy inventory now3240files plus generated manifests/receipts, approximately
+319MB before transfer compression. A completed24.6MBstatic-context partial.body is
+omitted only after SHA equality to the retained final raw object was verified; the
+original remains in place. Exact copies,23top-guide links and158wheel/source
+resources pass. Current registry is32647777compressed bytes and189450082raw bytes,
+with unchanged original SHAe1a6178d/archives; snapshot command confirms the same marker
+without event interpretation or registry append. Selected code/data bytes are retained
+without reserved semantic inspection. Original database/captures remain unmodified.
+Finalization refreshes only this task's copied canonical records and helper receipts,
+then checks the complete checksum inventory and optional ZIP against the folder.
+Actual final totals and archive hash/status are in outputs/current_delivery_2026-12-04/
+transfer_receipt.json; original byte/copy/check evidence is retained there.
+
+This is a current operational/research handoff, not every historical forensic export.
+Original superseded packages, design/deck candidates, large derived inventories and
+all older registry archives remain in place. Some retained historical docs point to
+excluded history; manifest/exclusions.json explains it. The final folder omits .git,
+.venv, secrets, caches, transient locks and duplicate build workspaces. Existing
+macOS dependencies were reused; no clean Linux install or actual managed gateway/
+TLS/concurrency verification, successful real inference, study or deployment is claimed.
+
+Next immediate delivery step is the authorized private GitHub checkpoint with exact
+receipt in the same output directory; remote was fetched and initially matched HEAD.
+Do not stage unrelated source database/captures/readiness edits. Next separately
+requested development remains NWS child-body/durable raw-export integration, qualified
+model admission and original benchmark/reference/study gates. No source/model/cloud/
+Nova action, new schedule, account change or research gate promotion occurred.
+
+Final delivery seal:3245files/318703457bytes; transfer ZIP93011556bytes, SHA256
+b43a947855bc87b6923537091a3f7b25d15d8d0fbe603fa6949863147c1278d3.
+All ZIP member names/counts and decompressed bytes independently match the folder;
+full checksum inventory,3240source copies,23guide links and158wheel resources pass.
+Additional static-context checks35pass2.02s. The removed completed transport duplicate
+has identical SHA to the final retained raw object; no source file was removed.
+Final package snapshots precede this persistence-only receipt; no code/data changed.
+Full staged diff check reports6756diagnostic lines across68paths, confined to retained
+source/evidence/PDF bytes and intentional Markdown hard breaks. Those original bytes
+are preserved; canonical maintained-doc and new Python-helper checks pass separately.
+Staging review confirms no unrelated original database/capture/readiness path and no
+file at or above GitHub100MiB. Owned private checkpoint persistence follows.

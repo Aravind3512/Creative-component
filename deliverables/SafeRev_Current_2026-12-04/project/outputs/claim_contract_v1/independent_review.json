@@ -1,0 +1,20 @@
+{
+  "date": "2026-10-12",
+  "reviewer": "/root/claim_contract_review",
+  "requested_model": "gpt-6.1-sol",
+  "effort": "medium",
+  "verdict": "PASS_CONDITIONAL_ON_FINAL_CHECKS",
+  "focused_tests": "71 passed in 0.27 s",
+  "legacy_focused_tests": "46 passed in 0.30 s",
+  "source_sha256": "009eae996f495ef5e8c8560539381a0035f8ddbebcec3a592917970a417f3c73",
+  "test_sha256": "f02035291f67bac49dd6bcff67b7cfb0280905f6c4f5727743e3fc7cbeac6764",
+  "resolved_blockers": [
+    "peer ADD/REPLACE catalog collisions",
+    "unknown scope with empty catalog",
+    "missing predecessor checksum/version",
+    "numeric and numeric-string epoch coercion",
+    "one-to-one declared/available predecessor partition"
+  ],
+  "execution_authorized": false,
+  "semantic_support_verified": false
+}

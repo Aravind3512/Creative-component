@@ -1,0 +1,33 @@
+{
+  "version": "capture-worker-v1",
+  "scope": "Step2.2 offline definition/worker",
+  "live_enabled": false,
+  "files": {
+    "src/saferev/capture_worker.py": {
+      "bytes": 15404,
+      "sha256": "ab07c0ec7afac9336d91e3514aaa36d41f7f9be902e149c783f0e2a9817befbd"
+    },
+    "tests/test_capture_worker.py": {
+      "bytes": 11043,
+      "sha256": "f3eb88a56b0529e1e9c89ae8b7563bbc7e9ceb82c69b7d39159bdfa159021418"
+    },
+    "outputs/capture_worker_v1/config.json": {
+      "bytes": 1945,
+      "sha256": "cb120e857efd76b8aad6bcbddce8d248bf9907cce017f0d5d605a891fb17dc1a"
+    },
+    "outputs/capture_worker_v1/config_schema.json": {
+      "bytes": 3481,
+      "sha256": "323a163f1020c83344941483981d6bbb4cbb6020291a247284a557e93a54660b"
+    },
+    "outputs/capture_worker_v1/collection_manifest.json": {
+      "bytes": 1836,
+      "sha256": "290f3bb9a85bb5a5ac6072048fd71170378d4142b6d80e2f348e1fc4831635d0"
+    },
+    "outputs/capture_worker_v1/README.md": {
+      "bytes": 5472,
+      "sha256": "575ee8cf1d13275232371ad643770861f45fcc1929e7ce00bb51888e53163998"
+    }
+  },
+  "canonical_stored_config_sha256": "5863d7c0d476b87452859d5d71407258e7fc72ac3a22ec66b213af25297e53b6",
+  "amendment_rule": "Additive parent hash/version/reason; do not rewrite definition card to enable live collection"
+}

@@ -1,0 +1,6 @@
+{
+  "packet": true,
+  "replay": true,
+  "legacy_cap": true,
+  "approved_capture_pins_still_match": true
+}

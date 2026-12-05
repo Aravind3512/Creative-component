@@ -1,0 +1,265 @@
+{
+  "protocol_path": "/tmp/saferev_eval_protocol_v1.md",
+  "protocol_sha256": "d10e2dc1b55aa83b1d5a036b04d4873c3d8a737d20b710f7f25ab5a17352b742",
+  "date": "2026-10-12",
+  "status": "FAIL",
+  "scope": "Independent Step 1.7 definition review only; authored in-memory arithmetic, no real predictions/references scored",
+  "checks": [
+    {
+      "id": "A",
+      "status": "PASS",
+      "observed": {
+        "over": "UNDEFINED_ZERO_DENOMINATOR",
+        "under": "UNDEFINED_ZERO_DENOMINATOR",
+        "precision": "UNDEFINED_ZERO_DENOMINATOR",
+        "recall": "UNDEFINED_ZERO_DENOMINATOR",
+        "preservation": "1/1",
+        "unknown_mutations": 0
+      },
+      "expected": {
+        "over": "UNDEFINED_ZERO_DENOMINATOR",
+        "under": "UNDEFINED_ZERO_DENOMINATOR",
+        "precision": "UNDEFINED_ZERO_DENOMINATOR",
+        "recall": "UNDEFINED_ZERO_DENOMINATOR",
+        "preservation": "1/1",
+        "unknown_mutations": 0
+      },
+      "note": "INACTION != PRESERVE; whole state equals reference, but decision/operation agreement 0/1."
+    },
+    {
+      "id": "B",
+      "status": "PASS",
+      "observed": [
+        true,
+        false,
+        "UNDEFINED_ZERO_DENOMINATOR"
+      ],
+      "expected": [
+        true,
+        false,
+        "UNDEFINED_ZERO_DENOMINATOR"
+      ],
+      "note": "Lifecycle-only retained state has no affirmative unaffected reference."
+    },
+    {
+      "id": "C",
+      "status": "PASS",
+      "observed": {
+        "over": "UNDEFINED_ZERO_DENOMINATOR",
+        "under": "UNDEFINED_ZERO_DENOMINATOR",
+        "precision": "UNDEFINED_ZERO_DENOMINATOR",
+        "recall": "UNDEFINED_ZERO_DENOMINATOR",
+        "preservation": "1/1",
+        "unknown_mutations": 1
+      },
+      "expected": {
+        "over": "UNDEFINED_ZERO_DENOMINATOR",
+        "under": "UNDEFINED_ZERO_DENOMINATOR",
+        "precision": "UNDEFINED_ZERO_DENOMINATOR",
+        "recall": "UNDEFINED_ZERO_DENOMINATOR",
+        "preservation": "1/1",
+        "unknown_mutations": 1
+      },
+      "note": "A disagreement excluded; B eligible; incomplete whole inventory excludes task state denominator."
+    },
+    {
+      "id": "D",
+      "status": "PASS",
+      "observed": {
+        "carrier_pairs": 6,
+        "canonical_pairs": 3,
+        "immediate_pairs": 2,
+        "canonical_tasks": 2,
+        "global_groups": 1,
+        "canonical_sequences": 1,
+        "snapshot_adjacent_pairs": 2
+      },
+      "expected": {
+        "carrier_pairs": 6,
+        "canonical_pairs": 3,
+        "immediate_pairs": 2,
+        "canonical_tasks": 2,
+        "global_groups": 1,
+        "canonical_sequences": 1,
+        "snapshot_adjacent_pairs": 2
+      },
+      "note": "Mirrors share split and are not six trials; non-immediate CAP edge remains explicit quota edge."
+    },
+    {
+      "id": "E",
+      "status": "PASS",
+      "observed": false,
+      "expected": false,
+      "note": "Sets differ; merging their components is forbidden overlap and FAIL_LEAKAGE, never selective clean-run repair."
+    },
+    {
+      "id": "F",
+      "status": "PASS",
+      "observed": {
+        "over": "1/2",
+        "under": "0/1",
+        "precision": "1/2",
+        "recall": "1/1",
+        "preservation": "0/1",
+        "unknown_mutations": 0
+      },
+      "expected": {
+        "over": "1/2",
+        "under": "0/1",
+        "precision": "1/2",
+        "recall": "1/1",
+        "preservation": "0/1",
+        "unknown_mutations": 0
+      },
+      "note": "Correct A plus extra B mutation."
+    },
+    {
+      "id": "F_wrong",
+      "status": "PASS",
+      "observed": {
+        "over": "1/1",
+        "under": "1/1",
+        "precision": "0/1",
+        "recall": "0/1",
+        "preservation": "1/1",
+        "unknown_mutations": 0
+      },
+      "expected": {
+        "over": "1/1",
+        "under": "1/1",
+        "precision": "0/1",
+        "recall": "0/1",
+        "preservation": "1/1",
+        "unknown_mutations": 0
+      },
+      "note": "Wrong replacement is both unsupported and missed."
+    },
+    {
+      "id": "G",
+      "status": "PASS",
+      "observed": {
+        "over": "UNDEFINED_ZERO_DENOMINATOR",
+        "under": "1/1",
+        "precision": "UNDEFINED_ZERO_DENOMINATOR",
+        "recall": "0/1",
+        "preservation": "1/1",
+        "unknown_mutations": 0
+      },
+      "expected": {
+        "over": "UNDEFINED_ZERO_DENOMINATOR",
+        "under": "1/1",
+        "precision": "UNDEFINED_ZERO_DENOMINATOR",
+        "recall": "0/1",
+        "preservation": "1/1",
+        "unknown_mutations": 0
+      },
+      "note": "Observed unchanged rejected batch misses A; intended correct state scored separately; rejection and failure 1/1."
+    },
+    {
+      "id": "H",
+      "status": "PASS",
+      "observed": {
+        "defer_decision": "1/1",
+        "timeout_decision": "0/1",
+        "timeout_deferral": "0/1",
+        "timeout_failure": "1/1",
+        "semantic": "UNDEFINED_ZERO_DENOMINATOR"
+      },
+      "expected": {
+        "defer_decision": "1/1",
+        "timeout_decision": "0/1",
+        "timeout_deferral": "0/1",
+        "timeout_failure": "1/1",
+        "semantic": "UNDEFINED_ZERO_DENOMINATOR"
+      },
+      "note": "Scheduled qualified target denominator remains 1 after timeout."
+    },
+    {
+      "id": "I",
+      "status": "PASS",
+      "observed": {
+        "failed_calls": "1/2",
+        "retry_calls": "1/2",
+        "retried_logical": "1/1",
+        "duration_s": 6,
+        "invalid_failure": "1/1",
+        "invalid_retry": "0/1"
+      },
+      "expected": {
+        "failed_calls": "1/2",
+        "retry_calls": "1/2",
+        "retried_logical": "1/1",
+        "duration_s": 6,
+        "invalid_failure": "1/1",
+        "invalid_retry": "0/1"
+      },
+      "note": "Actual attempts=2, logical task=1; invalid schema prohibits retry; unknown failed-call usage remains unknown."
+    },
+    {
+      "id": "J",
+      "status": "PASS",
+      "observed": {
+        "applied_state": "0/1",
+        "required_miss": "1/1",
+        "unobserved_precision": "UNDEFINED_ZERO_DENOMINATOR",
+        "unenumerable_semantic_tasks": "UNDEFINED_ZERO_DENOMINATOR"
+      },
+      "expected": {
+        "applied_state": "0/1",
+        "required_miss": "1/1",
+        "unobserved_precision": "UNDEFINED_ZERO_DENOMINATOR",
+        "unenumerable_semantic_tasks": "UNDEFINED_ZERO_DENOMINATOR"
+      },
+      "note": "Unknown A is not empty or unchanged; reference failure differs from method failure."
+    },
+    {
+      "id": "failure_denominator",
+      "status": "PASS",
+      "observed": "1/3",
+      "expected": "1/3",
+      "note": "One correct and two failed scheduled qualified targets: failure never removed denominator."
+    },
+    {
+      "id": "required_minimum_source_groups",
+      "status": "PASS",
+      "observed": 20,
+      "expected": 20,
+      "note": "Split groups disjoint; source quota counts overlap across families rather than summing independent incidents."
+    },
+    {
+      "id": "macro_ambiguity_demonstrator",
+      "status": "PASS",
+      "observed": "1/2",
+      "expected": "1/2",
+      "note": "Unweighted group mean is 1/2 whereas pooled target agreement is 1/10; undefined groups require explicit exclusion convention."
+    }
+  ],
+  "findings": [
+    {
+      "id": "R1",
+      "severity": "definition-blocking",
+      "location": "section 3 assignment key",
+      "finding": "Exact identity encoding is deferred to collection manifest, so fixed salt/parity does not yet freeze deterministic assignments. Different field serialization may reassign the same cohort without versioning protocol.",
+      "required_amendment": "Freeze fixed ordered fields and byte grammar now: nonempty UTF-8 strings with decimal byte-count colon value concatenation; specify normalization/no-normalization, raw lowercase hash, source version components (including entity identity), list sort by bytes and LF joining/termination. Keep future manifest responsible for actual field values, not encoding choice."
+    },
+    {
+      "id": "R2",
+      "severity": "definition-blocking",
+      "location": "section 8 mutation precision/over-revision",
+      "finding": "An applied extra ADD ID not in expected inventory has no explicit qualified R value. Current assessable-R clause could exclude it as unknown even with complete agreed closed catalog, understating over-revision. Missing claim versus inactive is distinguished but closed inventory ABSENT inference is not.",
+      "required_amendment": "Define explicit ABSENT sentinel and complete closed reference-domain inventory. Inside complete domain, any method ID absent in before/reference is assessable R=ABSENT, so unexpected ADD is unsupported. For partial/unresolved domain or unmatched scope, keep UNKNOWN/exclusion and report count, never infer ABSENT. Add authored unexpected-ADD worked check."
+    },
+    {
+      "id": "R3",
+      "severity": "definition-blocking",
+      "location": "sections 6 and 8 aggregation/delay",
+      "finding": "Unweighted group means mention contributing/undefined groups without explicit included-set formula; percentile convention deferred until later despite predeclared metric freeze.",
+      "required_amendment": "Freeze group macro mean as sum(n_g/d_g for d_g>0)/count(d_g>0), UNDEFINED if no eligible groups, explicitly disclose undefined groups and distinguish failure from denominator zero. Freeze required quantiles and algorithm now (e.g. p50/p90/p95 nearest rank, separately median midpoint for even n), with observed failed tasks included and censored tasks reported."
+    }
+  ],
+  "limits": [
+    "PASS arithmetic does not establish semantic correctness, accuracy, authenticity or operational safety.",
+    "No production tests/code, collection, runtime selection, model prediction evaluation, executor operation or repository writes.",
+    "Review PASS remains pending amendments and hash-bound re-review; current freeze receipt not installed."
+  ]
+}

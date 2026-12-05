@@ -1,0 +1,80 @@
+{
+  "actual_cycle_receipt_elapsed_seconds": 1.793762,
+  "capture_files_preserved": 24,
+  "config_canonical_sha256": "aee845daeff6513f81df7f62d853b97f0a24d5fb3b6756021120336e1144ac20",
+  "decoded_bytes": 5266128,
+  "membership_committed": false,
+  "new_pair_credit": 0,
+  "new_structural_access_events": 1,
+  "old_tracked_files_changed": [
+    "docs/PROJECT_WORKLOG.md",
+    "docs/project/STATE.md"
+  ],
+  "registry_after_sha256": "25bf6bef73594a1abe871c48ccdbaf24a97ac4828d7a57c0b4af8341cc70f44d",
+  "registry_before_sha256": "ce4e608d1415241afdf4b87f4237c5cee6477cf7cfa2a44b3b9452d741d7c8e0",
+  "rows": [
+    {
+      "attempt_id": "5272a76fccd04419ba9365df3a2889a4",
+      "capture_completeness": "UNKNOWN",
+      "decoded_bytes": 1077678,
+      "encoding": "gzip",
+      "family": "IPAWS",
+      "finished": "2026-10-15T17:39:58.334692+00:00",
+      "http_status": 200,
+      "raw_sha256": "0acc49a720ae791febc354d24d093a371ae5b1a67df945321c137f5ab7e3babd",
+      "semantic_inspection": false,
+      "started": "2026-10-15T17:39:57.614668+00:00",
+      "status": "CAPTURED",
+      "transport_bytes": 169182,
+      "transport_sha256": "c2e9c4d25a54f66f581b6a42dceeedeb7683c83394d2deccfab24cd71a61e1b5"
+    },
+    {
+      "attempt_id": "6dffd45f58524d37a3690f406e9c6d4c",
+      "capture_completeness": "UNKNOWN",
+      "decoded_bytes": 2482162,
+      "encoding": "gzip",
+      "family": "NWS",
+      "finished": "2026-10-15T17:39:57.613522+00:00",
+      "http_status": 200,
+      "raw_sha256": "3a204d9c539f7c35f2389fab8cddd0209e15026919415b9aca2ebb4de4aa0a6f",
+      "semantic_inspection": false,
+      "started": "2026-10-15T17:39:57.068866+00:00",
+      "status": "CAPTURED",
+      "transport_bytes": 172913,
+      "transport_sha256": "93b87ba14a78e53f71e2ca91df21af53005927f0f510e03dfb3bf12e296ee721"
+    },
+    {
+      "attempt_id": "7854cc2fb990494b9d6fe2699808eb62",
+      "capture_completeness": "UNKNOWN",
+      "decoded_bytes": 309247,
+      "encoding": "gzip",
+      "family": "GTFS_RT",
+      "finished": "2026-10-15T17:39:58.568486+00:00",
+      "http_status": 200,
+      "raw_sha256": "3e7170a1e982042dce09457dd5763f86bac1f6ddeb6964fde6ccd266f3d94f34",
+      "semantic_inspection": false,
+      "started": "2026-10-15T17:39:58.336005+00:00",
+      "status": "CAPTURED",
+      "transport_bytes": 91182,
+      "transport_sha256": "ed1ba4164a720d350e6a454d91c18de7b134d8ff847cf143cbefd6cabe7d71c8"
+    },
+    {
+      "attempt_id": "d3965f7f72544f5f9bf6b230d549f1e2",
+      "capture_completeness": "UNKNOWN",
+      "decoded_bytes": 1397041,
+      "encoding": "gzip",
+      "family": "WZDX",
+      "finished": "2026-10-15T17:39:58.862628+00:00",
+      "http_status": 200,
+      "raw_sha256": "8f4f2e8e9fb0543de69cbbb272a2e6d6a87b3eb99bb9af3c064719a6549fd2e6",
+      "semantic_inspection": false,
+      "started": "2026-10-15T17:39:58.569478+00:00",
+      "status": "CAPTURED",
+      "transport_bytes": 64301,
+      "transport_sha256": "d735baadfe9af8b03d9c23da8c203dcfa555bf56a0064b966028e0c6c7817596"
+    }
+  ],
+  "source_meaning_inspected": false,
+  "status": "APPROVED_CAPTURE_BYTES_AND_RECEIPTS_VERIFIED",
+  "transport_bytes": 497578
+}

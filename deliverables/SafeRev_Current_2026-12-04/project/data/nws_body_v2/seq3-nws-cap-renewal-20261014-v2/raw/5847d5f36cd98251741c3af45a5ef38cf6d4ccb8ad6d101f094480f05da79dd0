@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+    <identifier>urn:oid:2.49.0.1.840.0.1835dc2bd47853898e95664dc000dcd00f7907e0.005.1</identifier>
+    <sender>w-nws.webmaster@noaa.gov</sender>
+    <sent>2026-10-13T17:44:00-08:00</sent>
+    <status>Actual</status>
+    <msgType>Update</msgType>
+    <source>211803 v2.3.0</source>
+    <scope>Public</scope>
+    <code>IPAWSv1.0</code>
+    <references>w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.648e8eb2cc482f68ba332c9ff15627134b66816c.003.1,2026-10-13T15:09:00-08:00</references>
+    <info>
+        <language>en-US</language>
+        <category>Met</category>
+        <event>Small Craft Advisory</event>
+        <responseType>Avoid</responseType>
+        <urgency>Expected</urgency>
+        <severity>Minor</severity>
+        <certainty>Likely</certainty>
+        <eventCode>
+            <valueName>SAME</valueName>
+            <value>NWS</value>
+        </eventCode>
+        <eventCode>
+            <valueName>NationalWeatherService</valueName>
+            <value>SCY</value>
+        </eventCode>
+        <effective>2026-10-13T17:44:00-08:00</effective>
+        <onset>2026-10-14T19:00:00-08:00</onset>
+        <expires>2026-10-14T01:45:00-08:00</expires>
+        <senderName>NWS Juneau AK</senderName>
+        <headline>Small Craft Advisory issued October 13 at 5:44PM AKDT until October 15 at 1:00AM AKDT by NWS Juneau AK</headline>
+        <description>* WHAT...For the first Small Craft Advisory, east winds 20 to 30
+kt with gusts up to 35 kt expected. For the Gale Warning,
+southeast winds 35 to 45 kt with gusts up to 50 kt and seas 12
+to 17 ft expected. For the second Small Craft Advisory,
+southeast winds 25 to 35 kt with gusts up to 40 kt and seas 12
+to 17 ft expected.
+
+* WHERE...Cape Decision to Cape Edgecumbe out to 15 NM.
+
+* WHEN...For the first Small Craft Advisory, from 7 PM Wednesday
+to 1 AM AKDT Thursday. For the Gale Warning, from 1 AM to 10
+AM AKDT Thursday. For the second Small Craft Advisory, from 10
+AM Thursday to 4 AM AKDT Friday.
+
+* IMPACTS...Strong winds will cause hazardous seas which could
+capsize or damage vessels and reduce visibility.
+</description>
+        <instruction>Mariners should alter plans to avoid these hazardous conditions.
+Remain in port, seek safe harbor, alter course, and/or secure the
+vessel for hazardous conditions.</instruction>
+        <web>http://www.weather.gov</web>
+        <parameter>
+            <valueName>AWIPSidentifier</valueName>
+            <value>MWWAJK</value>
+        </parameter>
+        <parameter>
+            <valueName>WMOidentifier</valueName>
+            <value>WHAK77 PAJK 140144</value>
+        </parameter>
+        <parameter>
+            <valueName>NWSheadline</valueName>
+            <value>SMALL CRAFT ADVISORY REMAINS IN EFFECT FROM 7 PM WEDNESDAY TO 1 AM AKDT THURSDAY... ...GALE WARNING REMAINS IN EFFECT FROM 1 AM TO 10 AM AKDT THURSDAY... ...SMALL CRAFT ADVISORY REMAINS IN EFFECT FROM 10 AM THURSDAY TO 4 AM AKDT FRIDAY</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>EAS</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>NWEM</value>
+        </parameter>
+        <parameter>
+            <valueName>VTEC</valueName>
+            <value>/O.CON.PAJK.SC.Y.0330.261015T0300Z-261015T0900Z/</value>
+        </parameter>
+        <parameter>
+            <valueName>eventEndingTime</valueName>
+            <value>2026-10-15T01:00:00-08:00</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>CMAS</value>
+        </parameter>
+        <area>
+            <areaDesc>Cape Decision to Cape Edgecumbe out to 15 NM</areaDesc>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>058642</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>PKZ642</value>
+            </geocode>
+        </area>
+    </info>
+</alert>

@@ -1,0 +1,4747 @@
+[
+  {
+    "source": "src/saferev/__pycache__/__init__.cpython-314.pyc",
+    "bytes": 211,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/agent_annotation_audit.cpython-314.pyc",
+    "bytes": 16150,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/agent_annotation_v2.cpython-314.pyc",
+    "bytes": 6770,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/agent_annotation_v2_audit.cpython-314.pyc",
+    "bytes": 10415,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/agent_annotation_v2_update_audit.cpython-314.pyc",
+    "bytes": 15528,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/annotations.cpython-314.pyc",
+    "bytes": 6356,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/benchmark.cpython-314.pyc",
+    "bytes": 12898,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/bounded_http.cpython-314.pyc",
+    "bytes": 5851,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/cap.cpython-314.pyc",
+    "bytes": 14564,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/cap_carrier.cpython-314.pyc",
+    "bytes": 10319,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/cap_policy.cpython-314.pyc",
+    "bytes": 39789,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/cap_validation.cpython-314.pyc",
+    "bytes": 21405,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/capture_binding.cpython-314.pyc",
+    "bytes": 15264,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/capture_guard.cpython-314.pyc",
+    "bytes": 27875,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/capture_worker.cpython-314.pyc",
+    "bytes": 24010,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/chains.cpython-314.pyc",
+    "bytes": 10979,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/claim_contract.cpython-314.pyc",
+    "bytes": 56142,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/corpus_audit.cpython-314.pyc",
+    "bytes": 7082,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/decision_replay.cpython-314.pyc",
+    "bytes": 22284,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/development_packet.cpython-314.pyc",
+    "bytes": 11849,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/eval_split.cpython-314.pyc",
+    "bytes": 13981,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/fresh_intake.cpython-314.pyc",
+    "bytes": 19111,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/frozen_reproduction.cpython-314.pyc",
+    "bytes": 5788,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/group_registry.cpython-314.pyc",
+    "bytes": 47920,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/gtfs_policy.cpython-314.pyc",
+    "bytes": 31204,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/http.cpython-314.pyc",
+    "bytes": 1947,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/ipaws_context.cpython-314.pyc",
+    "bytes": 11417,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/mechanical_groups.cpython-314.pyc",
+    "bytes": 22584,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/membership.cpython-314.pyc",
+    "bytes": 22453,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/metadata_index.cpython-314.pyc",
+    "bytes": 6380,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/ollama_client.cpython-314.pyc",
+    "bytes": 15825,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/pilot_protocol.cpython-314.pyc",
+    "bytes": 13342,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/pipeline_ui.cpython-314.pyc",
+    "bytes": 427,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/policy_inventory.cpython-314.pyc",
+    "bytes": 12951,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/proposal_dry_run.cpython-314.pyc",
+    "bytes": 11566,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/registry_snapshot.cpython-314.pyc",
+    "bytes": 16537,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/research_admission.cpython-314.pyc",
+    "bytes": 11972,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/research_contract.cpython-314.pyc",
+    "bytes": 21038,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/research_demo.cpython-314.pyc",
+    "bytes": 14211,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/research_model.cpython-314.pyc",
+    "bytes": 16676,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/research_native.cpython-314.pyc",
+    "bytes": 17428,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/research_store.cpython-314.pyc",
+    "bytes": 31315,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/research_ui.cpython-314.pyc",
+    "bytes": 798,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/research_worker.cpython-314.pyc",
+    "bytes": 23351,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/schemas.cpython-314.pyc",
+    "bytes": 11465,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/sealed_membership.cpython-314.pyc",
+    "bytes": 11361,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/source_acceptance.cpython-314.pyc",
+    "bytes": 15099,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/source_manifest.cpython-314.pyc",
+    "bytes": 13622,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/source_schema.cpython-314.pyc",
+    "bytes": 11902,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/sources.cpython-314.pyc",
+    "bytes": 18459,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/state.cpython-314.pyc",
+    "bytes": 9865,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/static_acceptance.cpython-314.pyc",
+    "bytes": 16929,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/static_context.cpython-314.pyc",
+    "bytes": 25158,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/storage.cpython-314.pyc",
+    "bytes": 9931,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/transit.cpython-314.pyc",
+    "bytes": 7617,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/__pycache__/wzdx_policy.cpython-314.pyc",
+    "bytes": 31610,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/model_runtime/__pycache__/__init__.cpython-314.pyc",
+    "bytes": 260,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/model_runtime/__pycache__/budget.cpython-314.pyc",
+    "bytes": 35262,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/model_runtime/__pycache__/cloud_preparation.cpython-314.pyc",
+    "bytes": 18941,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/model_runtime/__pycache__/cloud_probe.cpython-314.pyc",
+    "bytes": 27233,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/model_runtime/__pycache__/context_input.cpython-314.pyc",
+    "bytes": 13059,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/model_runtime/__pycache__/context_probe.cpython-314.pyc",
+    "bytes": 32978,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/model_runtime/__pycache__/failure_inspection.cpython-314.pyc",
+    "bytes": 13786,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/model_runtime/__pycache__/operational_probe.cpython-314.pyc",
+    "bytes": 32231,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/model_runtime/__pycache__/qualification.cpython-314.pyc",
+    "bytes": 4568,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/model_runtime/__pycache__/response_contract.cpython-314.pyc",
+    "bytes": 7288,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/model_runtime/__pycache__/study_input.cpython-314.pyc",
+    "bytes": 17210,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/operations/__pycache__/__init__.cpython-314.pyc",
+    "bytes": 282,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/operations/__pycache__/__main__.cpython-314.pyc",
+    "bytes": 4050,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/operations/__pycache__/contracts.cpython-314.pyc",
+    "bytes": 12616,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/operations/__pycache__/database.cpython-314.pyc",
+    "bytes": 2984,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/operations/__pycache__/demo.cpython-314.pyc",
+    "bytes": 7642,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/operations/__pycache__/domain.cpython-314.pyc",
+    "bytes": 19477,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/operations/__pycache__/export.cpython-314.pyc",
+    "bytes": 4544,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/operations/__pycache__/intake.cpython-314.pyc",
+    "bytes": 11294,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/operations/__pycache__/operator.cpython-314.pyc",
+    "bytes": 2032,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/operations/__pycache__/publication.cpython-314.pyc",
+    "bytes": 5936,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/operations/__pycache__/schedule.cpython-314.pyc",
+    "bytes": 3311,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/operations/__pycache__/store.cpython-314.pyc",
+    "bytes": 35566,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/operations/__pycache__/vault.cpython-314.pyc",
+    "bytes": 8068,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/operations/__pycache__/worker.cpython-314.pyc",
+    "bytes": 7337,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/revision/__pycache__/__init__.cpython-314.pyc",
+    "bytes": 267,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/revision/__pycache__/cap_adapter.cpython-314.pyc",
+    "bytes": 9306,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/revision/__pycache__/chains.cpython-314.pyc",
+    "bytes": 8852,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/revision/__pycache__/comparison.cpython-314.pyc",
+    "bytes": 9700,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/revision/__pycache__/demo.cpython-314.pyc",
+    "bytes": 6956,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/revision/__pycache__/protocol_examples.cpython-314.pyc",
+    "bytes": 4359,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/revision/__pycache__/scorecard.cpython-314.pyc",
+    "bytes": 29389,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/revision/__pycache__/scorecard_demo.cpython-314.pyc",
+    "bytes": 6176,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/revision/__pycache__/snapshot_adapters.cpython-314.pyc",
+    "bytes": 11515,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/source_views/__pycache__/__init__.cpython-314.pyc",
+    "bytes": 277,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/source_views/__pycache__/admission.cpython-314.pyc",
+    "bytes": 19157,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/source_views/__pycache__/domain.cpython-314.pyc",
+    "bytes": 21497,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/source_views/__pycache__/packet.cpython-314.pyc",
+    "bytes": 10895,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/source_views/__pycache__/pair.cpython-314.pyc",
+    "bytes": 23580,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/source_views/__pycache__/report.cpython-314.pyc",
+    "bytes": 10964,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/source_views/__pycache__/workflow.cpython-314.pyc",
+    "bytes": 18568,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/source_views/__pycache__/wzdx.cpython-314.pyc",
+    "bytes": 9515,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/ui/__pycache__/__init__.cpython-314.pyc",
+    "bytes": 249,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/ui/__pycache__/change_inspection.cpython-314.pyc",
+    "bytes": 3984,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/ui/__pycache__/domain_history.cpython-314.pyc",
+    "bytes": 13576,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/ui/__pycache__/domain_inspection.cpython-314.pyc",
+    "bytes": 9635,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/ui/__pycache__/pipeline.cpython-314.pyc",
+    "bytes": 11203,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/ui/__pycache__/protocol_inspection.cpython-314.pyc",
+    "bytes": 3918,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/ui/__pycache__/public.cpython-314.pyc",
+    "bytes": 17723,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/ui/__pycache__/qualification_history.cpython-314.pyc",
+    "bytes": 3969,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/ui/__pycache__/research.cpython-314.pyc",
+    "bytes": 28931,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev/ui/__pycache__/scoped_scorecard.cpython-314.pyc",
+    "bytes": 7925,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "src/saferev.egg-info/PKG-INFO",
+    "bytes": 16541,
+    "reason": "Generated installation metadata"
+  },
+  {
+    "source": "src/saferev.egg-info/SOURCES.txt",
+    "bytes": 1679,
+    "reason": "Generated installation metadata"
+  },
+  {
+    "source": "src/saferev.egg-info/dependency_links.txt",
+    "bytes": 1,
+    "reason": "Generated installation metadata"
+  },
+  {
+    "source": "src/saferev.egg-info/requires.txt",
+    "bytes": 131,
+    "reason": "Generated installation metadata"
+  },
+  {
+    "source": "src/saferev.egg-info/top_level.txt",
+    "bytes": 8,
+    "reason": "Generated installation metadata"
+  },
+  {
+    "source": "tests/__pycache__/conftest.cpython-314-pytest-9.1.1.pyc",
+    "bytes": 1266,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "tests/__pycache__/test_change_inspection_ui.cpython-314-pytest-9.1.1.pyc",
+    "bytes": 6557,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "tests/__pycache__/test_domain_inspection_ui.cpython-314-pytest-9.1.1.pyc",
+    "bytes": 12236,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "tests/__pycache__/test_group_registry.cpython-314-pytest-9.1.1.pyc",
+    "bytes": 64464,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "tests/__pycache__/test_gtfs_policy.cpython-314.pyc",
+    "bytes": 19689,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "tests/__pycache__/test_lowmem_runtime.cpython-314-pytest-9.1.1.pyc",
+    "bytes": 13747,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "tests/__pycache__/test_model_budget.cpython-314-pytest-9.1.1.pyc",
+    "bytes": 64450,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "tests/__pycache__/test_protocol_inspection.cpython-314-pytest-9.1.1.pyc",
+    "bytes": 16769,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "tests/__pycache__/test_research_pipeline.cpython-314-pytest-9.1.1.pyc",
+    "bytes": 86525,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "tests/__pycache__/test_response_contract.cpython-314-pytest-9.1.1.pyc",
+    "bytes": 22046,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "tests/__pycache__/test_snapshot_chain_adapters.cpython-314.pyc",
+    "bytes": 9115,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "tests/__pycache__/test_study_input.cpython-314.pyc",
+    "bytes": 9247,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "tests/__pycache__/test_view_admission.cpython-314-pytest-9.1.1.pyc",
+    "bytes": 23424,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "tests/__pycache__/test_view_admission.cpython-314.pyc",
+    "bytes": 15847,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "tests/__pycache__/test_wzdx_domain.cpython-314-pytest-9.1.1.pyc",
+    "bytes": 40770,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "tests/__pycache__/test_wzdx_domain.cpython-314.pyc",
+    "bytes": 17883,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "tests/__pycache__/test_wzdx_feature_view.cpython-314-pytest-9.1.1.pyc",
+    "bytes": 14514,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "tests/__pycache__/test_wzdx_feature_view.cpython-314.pyc",
+    "bytes": 6794,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "tests/__pycache__/test_wzdx_policy.cpython-314-pytest-9.1.1.pyc",
+    "bytes": 43448,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "tests/__pycache__/test_wzdx_policy.cpython-314.pyc",
+    "bytes": 15701,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "docs/CLEANUP_MANIFEST.json",
+    "bytes": 105923,
+    "reason": "Historical organization inventory; current source map supplied in manifest"
+  },
+  {
+    "source": "docs/MIGRATION_MANIFEST.json",
+    "bytes": 62937,
+    "reason": "Historical organization inventory; current source map supplied in manifest"
+  },
+  {
+    "source": "docs/maintenance/STATE_HISTORY_2026-10-16.md",
+    "bytes": 103986,
+    "reason": "Superseded state snapshot; canonical state and full live worklog included"
+  },
+  {
+    "source": "data/collection_registry_v1/events.jsonl",
+    "bytes": 189450082,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/events.jsonl.lock",
+    "bytes": 0,
+    "reason": "Operating-system metadata or transient lock/database sidecar"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/05fc742d8505d8a25da1400a2eb032e4562c94a3b1aa0742bb92e11da59d7e56.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/05fc742d8505d8a25da1400a2eb032e4562c94a3b1aa0742bb92e11da59d7e56.jsonl.gz",
+    "bytes": 28902943,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/07fe4bd52abb51f3b99de3bb3c1cae35c6f25693486ea4e4659a1dd49c2ffb2f.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/07fe4bd52abb51f3b99de3bb3c1cae35c6f25693486ea4e4659a1dd49c2ffb2f.jsonl.gz",
+    "bytes": 30709807,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/17c9886dea5d6d7cdf15c4303e96c8afbde4f064fe69b9ac15501f16ef5b3211.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/17c9886dea5d6d7cdf15c4303e96c8afbde4f064fe69b9ac15501f16ef5b3211.jsonl.gz",
+    "bytes": 30713756,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/25bf6bef73594a1abe871c48ccdbaf24a97ac4828d7a57c0b4af8341cc70f44d.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/25bf6bef73594a1abe871c48ccdbaf24a97ac4828d7a57c0b4af8341cc70f44d.jsonl.gz",
+    "bytes": 26828828,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/2bd4e0b8b61f715ff1e8d289e590e4c41c14618f51aaee2ccfe1a4534d892096.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/2bd4e0b8b61f715ff1e8d289e590e4c41c14618f51aaee2ccfe1a4534d892096.jsonl.gz",
+    "bytes": 25844693,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/2c588dc31fb33f4c2766358ae8de0471818ef83ca19e8d69ddfb0266affcecd0.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/2c588dc31fb33f4c2766358ae8de0471818ef83ca19e8d69ddfb0266affcecd0.jsonl.gz",
+    "bytes": 32643211,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/2d1ebcd2c6de23882b0c43afd16afc9eb4e89c3dece155b3e5a07eddb73dad67.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/2d1ebcd2c6de23882b0c43afd16afc9eb4e89c3dece155b3e5a07eddb73dad67.jsonl.gz",
+    "bytes": 30714303,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/3398741f9be04395b40dddd44785f4e964aa9e5c7414117a33be58d3b490f2f7.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/3398741f9be04395b40dddd44785f4e964aa9e5c7414117a33be58d3b490f2f7.jsonl.gz",
+    "bytes": 30713477,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/346e46b1efbdb003dda08de911d0bc6e6685b4362612a5eda020211592af6526.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/346e46b1efbdb003dda08de911d0bc6e6685b4362612a5eda020211592af6526.jsonl.gz",
+    "bytes": 23835689,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/35307d7a0917957a588a468ff2e3c2f9d1734ac962f8aa110f7e1a96af5ed6e3.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/35307d7a0917957a588a468ff2e3c2f9d1734ac962f8aa110f7e1a96af5ed6e3.jsonl.gz",
+    "bytes": 32645957,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/37f3d5dfa823894b96ce6263ed6c8270d1040f628cd707be360b88ff05943feb.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/37f3d5dfa823894b96ce6263ed6c8270d1040f628cd707be360b88ff05943feb.jsonl.gz",
+    "bytes": 30713843,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/3907116d787d8347eeeb928bb9657d09f90ca95ed3abb6c902fb6581a03803d0.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/3907116d787d8347eeeb928bb9657d09f90ca95ed3abb6c902fb6581a03803d0.jsonl.gz",
+    "bytes": 28901665,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/3c792dc5bc10efe1d5858b7872d1dbc70f200c840961ab4bbe886db93f5d04fb.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/3c792dc5bc10efe1d5858b7872d1dbc70f200c840961ab4bbe886db93f5d04fb.jsonl.gz",
+    "bytes": 32647404,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/44cf2b895cef55c8aad1b1579364b03e99e81ea74a20ebe9b55aa896450ff2a3.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/44cf2b895cef55c8aad1b1579364b03e99e81ea74a20ebe9b55aa896450ff2a3.jsonl.gz",
+    "bytes": 23826812,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/468902c92ae928cbdbd4d2fc45880593624007eccedf2d08e48a113b9b2508f0.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/468902c92ae928cbdbd4d2fc45880593624007eccedf2d08e48a113b9b2508f0.jsonl.gz",
+    "bytes": 32645668,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/4b0ed0c8137958894be0d37f99660356d24c4bbf41cd30ad51aeddfd844a9aca.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/4b0ed0c8137958894be0d37f99660356d24c4bbf41cd30ad51aeddfd844a9aca.jsonl.gz",
+    "bytes": 30714027,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/51692d8cfc513ce95f344bf380785ecae5e63062b5223269a5d8ddf4ae91dcbf.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/51692d8cfc513ce95f344bf380785ecae5e63062b5223269a5d8ddf4ae91dcbf.jsonl.gz",
+    "bytes": 28901995,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/5857d26fc50e62f2d5a5359e19d04bde90733cf56131dfbc8a88d07d8d3f072f.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/5857d26fc50e62f2d5a5359e19d04bde90733cf56131dfbc8a88d07d8d3f072f.jsonl.gz",
+    "bytes": 26823741,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/6ce7bdd7e5881de3b11ef1602f908968efd4051cacce6e472a9aca018b2f986c.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/6ce7bdd7e5881de3b11ef1602f908968efd4051cacce6e472a9aca018b2f986c.jsonl.gz",
+    "bytes": 30713610,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/730b1ca74bf7684155b26297c0a4cb73f35fb5dcf10c423717956ac25134f71b.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/730b1ca74bf7684155b26297c0a4cb73f35fb5dcf10c423717956ac25134f71b.jsonl.gz",
+    "bytes": 32646928,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/76661790d647d3589d3947cfdae5af7455577d97384677712b53d564b6695201.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/76661790d647d3589d3947cfdae5af7455577d97384677712b53d564b6695201.jsonl.gz",
+    "bytes": 25850017,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/76fafc5b096a8000194766ce994826e1b48eb06c060fadbf29b03f8597175067.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/76fafc5b096a8000194766ce994826e1b48eb06c060fadbf29b03f8597175067.jsonl.gz",
+    "bytes": 32646388,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/7b860021f1097b69ce039628f35e312e3d5da737aa4df860a1662b37e58f42c2.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/7b860021f1097b69ce039628f35e312e3d5da737aa4df860a1662b37e58f42c2.jsonl.gz",
+    "bytes": 32647315,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/7d209ca9a064da8b39bfb673fcb1093b1dc54e8985b6bcb8ab2f2fea87aa7b63.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/7d209ca9a064da8b39bfb673fcb1093b1dc54e8985b6bcb8ab2f2fea87aa7b63.jsonl.gz",
+    "bytes": 30713388,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/968650322ec2144a5460776fb9b2ab3b5016f8dc24a8c05ebc213939bd42924d.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/968650322ec2144a5460776fb9b2ab3b5016f8dc24a8c05ebc213939bd42924d.jsonl.gz",
+    "bytes": 25849435,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/999d2423e162f0b50eccf065cdd32f80496659cfb38158820cefa45d85894136.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/999d2423e162f0b50eccf065cdd32f80496659cfb38158820cefa45d85894136.jsonl.gz",
+    "bytes": 32647080,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/9a2193242bd9ce1b35709a61bb6d97402f88b7bf44b42964550438cd1070b939.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/9a2193242bd9ce1b35709a61bb6d97402f88b7bf44b42964550438cd1070b939.jsonl.gz",
+    "bytes": 30714119,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/9dd876bb8bd0602cee84939759ea61d0953db7d01de180731eb931b91ed394e6.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/9dd876bb8bd0602cee84939759ea61d0953db7d01de180731eb931b91ed394e6.jsonl.gz",
+    "bytes": 23825285,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/ae6c147d460968a12e8982a0a1a641b9efeb17930c2ba08ef65eaf94864ab954.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/ae6c147d460968a12e8982a0a1a641b9efeb17930c2ba08ef65eaf94864ab954.jsonl.gz",
+    "bytes": 32646094,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/ae9d347016316c1b56f60bd921044e3d493636522969a5ba670a5536b689e70e.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/ae9d347016316c1b56f60bd921044e3d493636522969a5ba670a5536b689e70e.jsonl.gz",
+    "bytes": 23836065,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/b1d2eaa3fbbaa744aa9313c22294fdc11386171f4e54c1e881b358c1107b61b3.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/b1d2eaa3fbbaa744aa9313c22294fdc11386171f4e54c1e881b358c1107b61b3.jsonl.gz",
+    "bytes": 32645779,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/b36e44ec098d830a0e6ebb7acf01c088d016f2217a451063712174e3b60351ec.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/b36e44ec098d830a0e6ebb7acf01c088d016f2217a451063712174e3b60351ec.jsonl.gz",
+    "bytes": 30711349,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/b65ffc3977158a9231547da5fbf699bd10595db0931f037d9348ed9475de71c1.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/b65ffc3977158a9231547da5fbf699bd10595db0931f037d9348ed9475de71c1.jsonl.gz",
+    "bytes": 26826644,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/b706b013470701a2ba99364e809650b3f446d3bd6829ef1194a4b2c5008b22a2.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/b706b013470701a2ba99364e809650b3f446d3bd6829ef1194a4b2c5008b22a2.jsonl.gz",
+    "bytes": 30713939,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/be73c9949125ef6f41969c46565d58ce3351be821f222980d95d3918c0777fc1.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/be73c9949125ef6f41969c46565d58ce3351be821f222980d95d3918c0777fc1.jsonl.gz",
+    "bytes": 30712840,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/c1fb6e12d1f9058848f86d86b70a9868245120c5b71448fdc69c30af2752f76c.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/c1fb6e12d1f9058848f86d86b70a9868245120c5b71448fdc69c30af2752f76c.jsonl.gz",
+    "bytes": 30712720,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/c3a6a54f1cc9d1f2d4940510ae5095b357d91fb73e61e449e1aa1d6a5a72d3b9.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/c3a6a54f1cc9d1f2d4940510ae5095b357d91fb73e61e449e1aa1d6a5a72d3b9.jsonl.gz",
+    "bytes": 28904416,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/c985f4053cfcb8e02b5a221d23516198ee61ea7ae0d87e0356c0cdb2a564d978.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/c985f4053cfcb8e02b5a221d23516198ee61ea7ae0d87e0356c0cdb2a564d978.jsonl.gz",
+    "bytes": 25851408,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/cb45ed274d4c0abe699d3c61af9adb69d802e4f7e8bd5eb5ea53724e250eed31.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/cb45ed274d4c0abe699d3c61af9adb69d802e4f7e8bd5eb5ea53724e250eed31.jsonl.gz",
+    "bytes": 28898830,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/ce4e608d1415241afdf4b87f4237c5cee6477cf7cfa2a44b3b9452d741d7c8e0.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/ce4e608d1415241afdf4b87f4237c5cee6477cf7cfa2a44b3b9452d741d7c8e0.jsonl.gz",
+    "bytes": 26827461,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/ce78ffb92d82c81d09acb2803c2a0499060c613fd3dad80a3536fd41e132fa8d.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/ce78ffb92d82c81d09acb2803c2a0499060c613fd3dad80a3536fd41e132fa8d.jsonl.gz",
+    "bytes": 30707008,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/d3035c823de3588ec0c2f440b52adc06ab3032fbbc147919b68ee245d3fad36d.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/d3035c823de3588ec0c2f440b52adc06ab3032fbbc147919b68ee245d3fad36d.jsonl.gz",
+    "bytes": 30714207,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/db9905a0853022e7d049b4790b0e6c90b6b93920b1f2e91fc8915b19bba87033.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/db9905a0853022e7d049b4790b0e6c90b6b93920b1f2e91fc8915b19bba87033.jsonl.gz",
+    "bytes": 28903280,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/de432172459c5591826c8e46dc7230ee80f0be413daeb8b89cb66694f053f54b.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/de432172459c5591826c8e46dc7230ee80f0be413daeb8b89cb66694f053f54b.jsonl.gz",
+    "bytes": 32645866,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/dfce9d230c4eaa21df2f919ecc5a770ec94528c8979cc23107ec28496d482b56.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/dfce9d230c4eaa21df2f919ecc5a770ec94528c8979cc23107ec28496d482b56.jsonl.gz",
+    "bytes": 30713095,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/e83bf4448d9e9824db4751c362e2f0cd1a1bcc4c58efefa2a99862fbf70353e2.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/e83bf4448d9e9824db4751c362e2f0cd1a1bcc4c58efefa2a99862fbf70353e2.jsonl.gz",
+    "bytes": 28905784,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/e885c64e6c8081331a9bbe0d6275ea888e69a029c5447d191c9750b8def12caa.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/e885c64e6c8081331a9bbe0d6275ea888e69a029c5447d191c9750b8def12caa.jsonl.gz",
+    "bytes": 30714875,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/e9c964fb9c4ec0d89b6b3dd01ed87b4d483b2cd6dd79957043dd347433441e6b.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/e9c964fb9c4ec0d89b6b3dd01ed87b4d483b2cd6dd79957043dd347433441e6b.jsonl.gz",
+    "bytes": 25811529,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/ed83fbc757b0f2a0cab3486fbe9dcb1b060cb1fc1427f2f0a0db3effb9f4f45a.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/ed83fbc757b0f2a0cab3486fbe9dcb1b060cb1fc1427f2f0a0db3effb9f4f45a.jsonl.gz",
+    "bytes": 32645480,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/f2002133a3d680a4da65c37123fed7462209700014a937df51399990e3c980c6.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/f2002133a3d680a4da65c37123fed7462209700014a937df51399990e3c980c6.jsonl.gz",
+    "bytes": 32642758,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/f4cc5ea0781437e030523fa141e4d3f82943be347ffabacf09c4ca8f5037a8ae.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/f4cc5ea0781437e030523fa141e4d3f82943be347ffabacf09c4ca8f5037a8ae.jsonl.gz",
+    "bytes": 30710910,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/f92efed1935d11f8e366725bc0aec649359f7bb7cdc04f0dee682cb265de3177.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/f92efed1935d11f8e366725bc0aec649359f7bb7cdc04f0dee682cb265de3177.jsonl.gz",
+    "bytes": 32647634,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/fbb11dd7a8114d5d54dcf7fdaaca692858bf70f205ca002345a590a686c495c2.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/fbb11dd7a8114d5d54dcf7fdaaca692858bf70f205ca002345a590a686c495c2.jsonl.gz",
+    "bytes": 32646483,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/fc46dbcd1ca43217fc58a05af336d2ef1bf4cc8ab823db97b0d3cffd73640ce1.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/fc46dbcd1ca43217fc58a05af336d2ef1bf4cc8ab823db97b0d3cffd73640ce1.jsonl.gz",
+    "bytes": 32645301,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/fddcb98f39fd442a50a2f8c2293b7ea7b355cad813bc80d99f1ba60de87dfc25.json",
+    "bytes": 420,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_registry_v1/registry_snapshots/fddcb98f39fd442a50a2f8c2293b7ea7b355cad813bc80d99f1ba60de87dfc25.jsonl.gz",
+    "bytes": 30713273,
+    "reason": "Redundant registry copy; complete current archive included"
+  },
+  {
+    "source": "data/collection_v1/seq3-intake-20261014T051154Z/worker.lock",
+    "bytes": 0,
+    "reason": "Operating-system metadata or transient lock/database sidecar"
+  },
+  {
+    "source": "data/collection_v2/seq3-intake-20261014T223936Z/worker.lock",
+    "bytes": 0,
+    "reason": "Operating-system metadata or transient lock/database sidecar"
+  },
+  {
+    "source": "data/collection_v2/seq3-intake-proposed-20261015T123000Z/worker.lock",
+    "bytes": 0,
+    "reason": "Operating-system metadata or transient lock/database sidecar"
+  },
+  {
+    "source": "data/collection_v2/seq3-intake-proposed-20261015T173000Z/worker.lock",
+    "bytes": 0,
+    "reason": "Operating-system metadata or transient lock/database sidecar"
+  },
+  {
+    "source": "data/collection_v2/seq3-intake-proposed-20261016T065500Z/worker.lock",
+    "bytes": 0,
+    "reason": "Operating-system metadata or transient lock/database sidecar"
+  },
+  {
+    "source": "data/collection_v2/seq3-intake-proposed-20261016T152000Z/worker.lock",
+    "bytes": 0,
+    "reason": "Operating-system metadata or transient lock/database sidecar"
+  },
+  {
+    "source": "data/nws_body_v2/seq3-nws-cap-renewal-20261014-v2/capture.lock",
+    "bytes": 0,
+    "reason": "Operating-system metadata or transient lock/database sidecar"
+  },
+  {
+    "source": "data/research_sources.zip",
+    "bytes": 3041869,
+    "reason": "Duplicate archive of source objects; raw files and source manifest included"
+  },
+  {
+    "source": "data/static_context_v1/mbta-static-context-approved-v1/acquisition.lock",
+    "bytes": 0,
+    "reason": "Operating-system metadata or transient lock/database sidecar"
+  },
+  {
+    "source": "outputs/.DS_Store",
+    "bytes": 40964,
+    "reason": "Operating-system metadata or transient lock/database sidecar"
+  },
+  {
+    "source": "outputs/SafeRev_Biweekly_Project_Progress_Update.docx",
+    "bytes": 32170,
+    "reason": "Submitted biweekly PDF originals selected separately"
+  },
+  {
+    "source": "outputs/SafeRev_W6_Biweekly_Project_Progress_Update.docx",
+    "bytes": 40188,
+    "reason": "Submitted biweekly PDF originals selected separately"
+  },
+  {
+    "source": "outputs/W6_browser_scorecard.jpg",
+    "bytes": 19847,
+    "reason": "Intermediate render; final documents and original input assets selected separately"
+  },
+  {
+    "source": "outputs/cloud_migration_v1/MIGRATION_MANIFEST.json",
+    "bytes": 62937,
+    "reason": "Historical transfer copy; current source/data included directly"
+  },
+  {
+    "source": "outputs/cloud_migration_v1/database_review.json",
+    "bytes": 617,
+    "reason": "Historical transfer copy; current source/data included directly"
+  },
+  {
+    "source": "outputs/cloud_migration_v1/original_snapshot.json",
+    "bytes": 48913,
+    "reason": "Historical transfer copy; current source/data included directly"
+  },
+  {
+    "source": "outputs/cloud_migration_v1/preservation_receipt.json",
+    "bytes": 265,
+    "reason": "Historical transfer copy; current source/data included directly"
+  },
+  {
+    "source": "outputs/cloud_migration_v1/private/cloud_history_backup.db",
+    "bytes": 81920,
+    "reason": "Historical transfer copy; current source/data included directly"
+  },
+  {
+    "source": "outputs/cloud_migration_v1/transfer_receipt.json",
+    "bytes": 56938,
+    "reason": "Historical transfer copy; current source/data included directly"
+  },
+  {
+    "source": "outputs/cloud_migration_v1/upload_manifest.json",
+    "bytes": 52123,
+    "reason": "Historical transfer copy; current source/data included directly"
+  },
+  {
+    "source": "outputs/collection_campaign_v8_proposed/README.md",
+    "bytes": 453,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v8_proposed/build.py",
+    "bytes": 5661,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v8_proposed/campaign_pin.json",
+    "bytes": 159,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v8_proposed/campaign_proposed.json",
+    "bytes": 4317,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v8_proposed/collection_manifest_proposed.json",
+    "bytes": 676,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v8_proposed/nws_body_card_proposed.json",
+    "bytes": 197400,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v8_proposed/preparation.txt",
+    "bytes": 150,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v8_proposed/root_01_config_proposed.json",
+    "bytes": 1994,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v8_proposed/root_01_guard_proposed.json",
+    "bytes": 825,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v8_proposed/root_02_config_proposed.json",
+    "bytes": 1994,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v8_proposed/root_02_guard_proposed.json",
+    "bytes": 825,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v8_proposed/root_03_config_proposed.json",
+    "bytes": 1994,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v8_proposed/root_03_guard_proposed.json",
+    "bytes": 825,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v9_proposed/build.py",
+    "bytes": 6609,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v9_proposed/campaign_pin.json",
+    "bytes": 159,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v9_proposed/campaign_proposed.json",
+    "bytes": 8355,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v9_proposed/collection_manifest_proposed.json",
+    "bytes": 3126,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v9_proposed/nws_body_slot_00_proposed.json",
+    "bytes": 197406,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v9_proposed/nws_body_slot_01_proposed.json",
+    "bytes": 197406,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v9_proposed/nws_body_slot_02_proposed.json",
+    "bytes": 197406,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v9_proposed/nws_body_slot_03_proposed.json",
+    "bytes": 197406,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v9_proposed/nws_body_slot_04_proposed.json",
+    "bytes": 197406,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v9_proposed/nws_body_slot_05_proposed.json",
+    "bytes": 197406,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v9_proposed/nws_body_slot_06_proposed.json",
+    "bytes": 197406,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v9_proposed/nws_body_slot_07_proposed.json",
+    "bytes": 197406,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v9_proposed/preparation.txt",
+    "bytes": 150,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v9_proposed/root_01_config_proposed.json",
+    "bytes": 1994,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v9_proposed/root_01_guard_proposed.json",
+    "bytes": 825,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v9_proposed/root_02_config_proposed.json",
+    "bytes": 1994,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v9_proposed/root_02_guard_proposed.json",
+    "bytes": 825,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v9_proposed/root_03_config_proposed.json",
+    "bytes": 1994,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v9_proposed/root_03_guard_proposed.json",
+    "bytes": 825,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/collection_campaign_v9_proposed/validation.json",
+    "bytes": 402,
+    "reason": "Unapproved historical proposal"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-00a5c9db24b351c6eb4bd4abdd7a7714c1a30d9fdaf7bf9e7f65db451a7ebe74.xml",
+    "bytes": 4985,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-1179547bbd1a3ffb8232d0cdda486c5bb19a081abdddb8cc4d13ff7ac69fa363.xml",
+    "bytes": 11984,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-145bc420b5a8ab686e55250538d449b69544f75e9251e3b3cafdfb93ea4b59f1.xml",
+    "bytes": 4421,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-15f6be3fe71cf367b82818774e95e426e2472bd8141fb6e547271a63bc35f06d.xml",
+    "bytes": 11535,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-18635837a1e188c2e918cd77462c2ae9e56abc4579c17f6ffe51b784f05644ab.xml",
+    "bytes": 6168,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-19dab8287c11ef03440d9abf10455161483e84eaa6f1001a0cca464dd30c0da1.xml",
+    "bytes": 11609,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-22974f031328146b0f6323e39d0a786fbd5417af94ece0d8beea9cb504d4163c.xml",
+    "bytes": 7547,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-249197da768fcc2c1a9062f111e3996cdb1d5f93f204de31da58b32384234b63.xml",
+    "bytes": 6712,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-333d1e12bdf403ea864c20a88b614082d248f8de31b52a7d443122182d96d975.xml",
+    "bytes": 5651,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-371ded62d67aa9d8b0d6cdd921e53f20c3130f2357492db5c93a8dfa724cd449.xml",
+    "bytes": 11749,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-3aa69a8b55dfb194d9a97c9972f99c22b46e431d43b752d8201a112b21f02f3a.xml",
+    "bytes": 5572,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-429a805619dc6c26fdd00da2c48ea4ea4819c54957ecf6f886872942b205074f.xml",
+    "bytes": 5981,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-42d9b2664361e509c51bb4e2a474e51589465584ce06badcad721fa857811371.xml",
+    "bytes": 4051,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-48379cc0f680489763b8f6da6ddd3b35a543ca6d7c81c14978028558aa1ba7c1.xml",
+    "bytes": 12216,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-4b3383bd037ef0209645b8385429b89803ac19beb8fd327f96c925e46490ccd5.xml",
+    "bytes": 13153,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-4bac4590bb95b9ef3d5085827594467a8cf4a2c9b221e335c61bb3272a5900c4.xml",
+    "bytes": 5538,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-4e86d272638d9583bbb2589b503ee865df4ae8bd3e86047825941ab63c39d10f.xml",
+    "bytes": 6947,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-502f129a99b424e9438efe903d3e4e9fa25e855d8b577ec4a015841fa1a7849f.xml",
+    "bytes": 11632,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-51b19e8b54f6e85659bd6d9f5cc28a777a99533e07104870985faea6665cc913.xml",
+    "bytes": 4051,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-51f0f93602d652a24091af0df1e2f38997a0589375cb2c9c6d1e9a3baad559f3.xml",
+    "bytes": 12027,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-52b61ef9267190f58a6bb4bf861de487c45cdff3975197b37d1ed9c0bd39082b.xml",
+    "bytes": 5936,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-53c273226c0d267cc8409916823886c390db7ecd3cedeeabf178a4a57faa17d2.xml",
+    "bytes": 6248,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-55f8b75f842a77b95259e60d5aed0ca7819b83746c0d0496329c2ebc96ed2cba.xml",
+    "bytes": 6158,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-56b0c631623dcd103f39fffdf69f04eb50037a3a89720d435d06cabbdf75b25e.xml",
+    "bytes": 6123,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-582245e81ce58d290b2c85a0243d58474d60681c8e14d68f6f571f84a0d09fe8.xml",
+    "bytes": 11974,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-5e72428b3a832838b2094c3a20fd67ddd77c816934434abb23b46c679c1eb6b0.xml",
+    "bytes": 4320,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-6033252af2f7363d6ef7067dd65429d781bc6a05386121cc73e50b146b7c60d7.xml",
+    "bytes": 4051,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-6458e52b5b9d6c6f8c53f74e174cd09697e7eb11e8cd2638a9694a3ebb46d992.xml",
+    "bytes": 10993,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-6aec6a39e2496639e38211a5ee8ebeb4e6871dc54ec2fa3b96725c487da82c80.xml",
+    "bytes": 6129,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-73b63253ed45ef00f4a1843cf1d1553c9a05643985df77836db8efa5101fcab5.xml",
+    "bytes": 7487,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-7d5482b670fcc7cbcedfc5dff5a9d918baa3e9b2ce9f31fb03c4f8d1fff9ed5c.xml",
+    "bytes": 4051,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-85c7d299e75e48ecf170f5a528a0602a03e2ace40efc027a9ce8232157a993fa.xml",
+    "bytes": 5619,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-86b4dd970c5f32e87a0c6a9956f2de62ddd5b0e624b2e590b9ed2c250923ac1a.xml",
+    "bytes": 4051,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-86c20fe3bcbc115d21b01fb2f32ad2d9f07be63965187dd2fc37f88f781bf00c.xml",
+    "bytes": 6552,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-89831ad9007694f1af912078ee2c9ad8cbe681ae1c5e2dc2e2384cb2fdf413d6.xml",
+    "bytes": 12580,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-8b92464ce47bda0144f9553b0a23da454991c1fd4cfc2c05dcca697fdc9411e0.xml",
+    "bytes": 5453,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-963d369e6e5f1ad6348600055d5499b56e73a9b30df754bc2e0b5ceb2a5a5f01.xml",
+    "bytes": 6671,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-99e81a41adb32a50fad176037942f1dd1c2c8cfdf8711e14d2425762c88c6566.xml",
+    "bytes": 6713,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-9fa6f15eb0833d6dd027bfc1523e1394bffa096e3bc0bf8aa911c12884dbf11f.xml",
+    "bytes": 6653,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-a08b8b8e8b044ed076efee0c1b45250415b83e2803e0a77d25d272b01d378bcf.xml",
+    "bytes": 7424,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-a58bc115754a53be35d6b895db90027f621e1b7afcc8c51c24d9e7521ee75df8.xml",
+    "bytes": 6001,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-acbd85a8ae002e4943717f334d2cc917d87c90b9ba2c4bf8fea157d2c9424008.xml",
+    "bytes": 4051,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-b02f888e9f46efc0940ff99d0fba574f519136a5c14051d302dc2836523c2ca3.xml",
+    "bytes": 12384,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-b1df0ddabe287d84044071af1f67c5ed00f68b5649c5f3aa8a30caae02ae187d.xml",
+    "bytes": 6330,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-b66190a7a8c44b7216bebadb0be278010dd74817e0157cc9bd45f5e72ce81102.xml",
+    "bytes": 11893,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-b7443ad002eb161a7683df1712f4188d34f27030af3dfb01e17462c9c08eca9d.xml",
+    "bytes": 6054,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-bbebe474b24e32dbff4e63f4301606121b7c6d8489002a24d9209570ca695c6f.xml",
+    "bytes": 4051,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-bd03ac93928be65df337df2700e8ba9df927a3eae5818fb923e240f5dc95c59c.xml",
+    "bytes": 12044,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-bedf581806d1e2b9053eb84d84564f7af9b387c76c723fef548a47e1bde4ce67.xml",
+    "bytes": 6713,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-c0c016d96b26a0a480a6d0c0ff2fb419cb2c3b7fb1885edf98efbbf80093d16b.xml",
+    "bytes": 13135,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-c1dab41f2ec10595908a67ff28bbb7e70c23deb98daf91c652ff2b37297f5e15.xml",
+    "bytes": 6712,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-c46e345c920d5ce67dd10f17584fe70d3d814a18dd59d43d1527bca06e7bd720.xml",
+    "bytes": 6947,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-c6f19b504b900db572ec3175baff5a64862df82bb03a63d72d7f7a34dd8a3c59.xml",
+    "bytes": 4965,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-c84552607bade3b80facdc99231c09a079c4b69a63dadd94f4f1c5620cc44ebe.xml",
+    "bytes": 5741,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-c87f4b21e3d332e27175d9aab9e29e21ed511b18bae86ad853d04848951ff64c.xml",
+    "bytes": 5392,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-ce775c067327523119411c6ec891aa85bd8b3ea1c6bd23ba6596ab474e612927.xml",
+    "bytes": 11840,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-cf3d22e84637865e9009f780476757663448d66aa343c27064b95bc66d926438.xml",
+    "bytes": 5700,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-deee813e7ba9d410374b883511ff108bd0a00c18a346c4823eb85c82c0fe69f5.xml",
+    "bytes": 12153,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-dfea5b2170f2a04abc5f002739ada05314b400e21c816ea7180da0394019f0da.xml",
+    "bytes": 11419,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-e246e851a017767a37a7567b0df14c9da1bc8478cfa9a15105a85c851eb367af.xml",
+    "bytes": 5257,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-e3c1fa66d0271140b03305e34ceb52641f2b9b3a771c66446baa13961ad6eca6.xml",
+    "bytes": 6897,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-ebbf87e94713eb1c713de2b0c6be36b457e7842afdee89aaf249b3cd4b775b04.xml",
+    "bytes": 4372,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-f5e0b3dc2a0749eef9f6968100e9ca0f85617c8d5f88561ffc844c3dd3a0e5f2.xml",
+    "bytes": 12616,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-fb59276615b100d53f0cc066bdb4502ac6d3556171ed523d1d163667d69f33b4.xml",
+    "bytes": 5177,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/ipaws-fffb3eb05a10367ab9e52d549da7d7611463e9b3dc1ce5670c126d9a1c12f83f.xml",
+    "bytes": 5655,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.028e8251aa70e3d55ed828118c66bc70295e815d.001.1-701ed6179477.xml",
+    "bytes": 4104,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.001.1-df087cdeb48e.xml",
+    "bytes": 4778,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.002.1-ed85fd3434d1.xml",
+    "bytes": 4703,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.003.1-5c1fe9843a81.xml",
+    "bytes": 5179,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.03226bd34756804c5eedaff87f175f1772b33136.004.1-145d6ee357c9.xml",
+    "bytes": 5458,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.07e8b75fb57f05a4b356f7591a8dd7bac660e5d3.001.1-2bcd11b65094.xml",
+    "bytes": 4725,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.1e26f400c7e39a056bdba8a8692077a3131f0938.001.1-33ec862c7ccd.xml",
+    "bytes": 5208,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.24d2bd17865c52f9442732d35243b23883465114.001.1-9f727d02d845.xml",
+    "bytes": 4750,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.38e3609bd8bd3285eccfceefdd6217d4056c22f7.001.1-e3e0deb06fe7.xml",
+    "bytes": 5346,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.001.1-5a4e367d1267.xml",
+    "bytes": 4642,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.3d2cef778e6b7be60e34840d7695e13a0c94caea.002.1-0a3a4d0e9433.xml",
+    "bytes": 4786,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.3ed01defc641d77d7fa593c1e7abf9598913a661.001.1-c7025072b6d2.xml",
+    "bytes": 4471,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.3ed01defc641d77d7fa593c1e7abf9598913a661.002.1-e1366a174560.xml",
+    "bytes": 5086,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.3ed01defc641d77d7fa593c1e7abf9598913a661.003.1-2575109ba609.xml",
+    "bytes": 5065,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.3fc7c2c3dbe53d70b1b361062ebf5c46431789fa.001.1-ab14fce55447.xml",
+    "bytes": 4723,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.001.1-0dc31a81d470.xml",
+    "bytes": 4756,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.002.1-fb39521ce5ee.xml",
+    "bytes": 4687,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.003.1-62f74ca7e8aa.xml",
+    "bytes": 5163,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.004.1-ee27be4bcaca.xml",
+    "bytes": 5392,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.48aa12bf10db358e788523c185b5b13657e93ac9.005.1-ba22722d5d62.xml",
+    "bytes": 5264,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.54661e554cfb2b267dca88f782974a2ed0da4bc3.001.2-fb47efb911ec.xml",
+    "bytes": 4197,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.5a1541b9193001ff5dbb02ca227dc1af3eb9256b.001.1-32a14bda07e1.xml",
+    "bytes": 4876,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.5a1541b9193001ff5dbb02ca227dc1af3eb9256b.002.1-49c1d628c254.xml",
+    "bytes": 10232,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.643e1a5bad068170f5a87acecb147d866903aff3.003.1-be90a4251aa0.xml",
+    "bytes": 3475,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.6d947515d2591a3c916588c5cc2f05eb96ad91ac.001.1-362546ae47f3.xml",
+    "bytes": 7816,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.7a4e058c9e6f2e4c107ebe9446aca8dfcfc29c0a.001.1-42ab0ced8eda.xml",
+    "bytes": 4355,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.7a882f60e11a848dd6f7766e2de6b1c4614252a6.001.1-20e485c59a92.xml",
+    "bytes": 4574,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.83efe04a984fdec82a083ad6d2d6fdf7820f0d96.001.1-e0810b72a8d5.xml",
+    "bytes": 4389,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.920c6945b6aff9a2c0a5f9717fec2dd6ad44bc81.001.1-8c8f0ef3d750.xml",
+    "bytes": 4160,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.96a20b84ffe7e6d5f3fafc279dab60e396ad91e8.001.1-1e68ef25934d.xml",
+    "bytes": 4906,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.96a20b84ffe7e6d5f3fafc279dab60e396ad91e8.002.1-9114be14f7ee.xml",
+    "bytes": 6102,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.9c9592e585be66fd55b61c1390cccbcf2572d5e3.001.1-702e9388ed6e.xml",
+    "bytes": 4954,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.9c9592e585be66fd55b61c1390cccbcf2572d5e3.002.1-205bc3be9a8b.xml",
+    "bytes": 5540,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.a345d4952a72ea30f73728b8a238a297c083b499.001.1-c66cdabe9713.xml",
+    "bytes": 4625,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.b0b32033c3c5415e8cae5f7d91bc6d38ee02aa81.001.1-31d9b0efc3b2.xml",
+    "bytes": 3810,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.c3d4f6fc2760f716ebc9a3b5e8f5d32867f94dae.001.1-32962c6b32b2.xml",
+    "bytes": 5245,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.c56e0225fe37d3198b183c397221a7fb7d3b9417.001.1-91a396d7640e.xml",
+    "bytes": 4728,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.c8e3b4ea8885639f537b78004a26b3cefd01101b.001.1-fe5b5d1c156c.xml",
+    "bytes": 4191,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.ce46d219c8b677000cc6cbb26e48d72d6c9f1cfd.001.1-4154005fbf78.xml",
+    "bytes": 5589,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.d0d68f592fd2b66e2587f09b90c3e66b4cb2927a.001.1-4962955bebf3.xml",
+    "bytes": 5599,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.d95279b4367d06b3ed130f533faed606da9a9ed8.001.1-a3c121a83de6.xml",
+    "bytes": 6502,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.daf703b1f03f401eeca4ee4a2f450dec8c6915b9.001.1-d7af8385ea32.xml",
+    "bytes": 5979,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.daf703b1f03f401eeca4ee4a2f450dec8c6915b9.003.1-b00614096359.xml",
+    "bytes": 5330,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.daf703b1f03f401eeca4ee4a2f450dec8c6915b9.004.1-c04fbca2115f.xml",
+    "bytes": 5222,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.daf703b1f03f401eeca4ee4a2f450dec8c6915b9.005.1-9c7d078ed2f7.xml",
+    "bytes": 5892,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.ea8fdec7f6d6c27827f4ccc86bd622edc090feca.001.1-9114959b5106.xml",
+    "bytes": 4779,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.f8198c64b21d4591880d7d1110214d4a4a87952e.001.1-e5b2babc3612.xml",
+    "bytes": 6500,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/data/raw/urn-oid-2.49.0.1.840.0.fd820fa8e82bcafc1afa9714aefb8bd68b4a9950.001.1-2015e1aaa58e.xml",
+    "bytes": 5256,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/outputs/CAP_cancellation_audit.json",
+    "bytes": 21871,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/outputs/CAP_event_level_dev_test_split.json",
+    "bytes": 11420,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/outputs/CAP_event_split_policy.json",
+    "bytes": 930,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/outputs/CAP_source_completeness_groups.json",
+    "bytes": 106849,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/outputs/agent_annotations/v2_update_targets.json",
+    "bytes": 2982,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/outputs/development_packet.json",
+    "bytes": 115949,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/outputs/proposal_pilot_v1/proposal_schema.json",
+    "bytes": 4730,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/outputs/proposal_pilot_v1/proposer_prompt.txt",
+    "bytes": 3606,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/outputs/proposal_pilot_v1/protocol.json",
+    "bytes": 6113,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/src/saferev/__init__.py",
+    "bytes": 30,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/src/saferev/agent_annotation_audit.py",
+    "bytes": 8637,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/src/saferev/agent_annotation_v2.py",
+    "bytes": 4205,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/src/saferev/agent_annotation_v2_audit.py",
+    "bytes": 5477,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/src/saferev/agent_annotation_v2_update_audit.py",
+    "bytes": 8788,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/src/saferev/cap.py",
+    "bytes": 9043,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/src/saferev/chains.py",
+    "bytes": 7592,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/src/saferev/corpus_audit.py",
+    "bytes": 4585,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/src/saferev/development_packet.py",
+    "bytes": 7499,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/src/saferev/eval_split.py",
+    "bytes": 8423,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/src/saferev/http.py",
+    "bytes": 942,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/src/saferev/pilot_protocol.py",
+    "bytes": 9872,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/src/saferev/proposal_dry_run.py",
+    "bytes": 6667,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/src/saferev/schemas.py",
+    "bytes": 5702,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/src/saferev/source_manifest.py",
+    "bytes": 9100,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/frozen_pilot_replay/workspace/src/saferev/storage.py",
+    "bytes": 5499,
+    "reason": "Duplicate source/runtime workspace retained only in the original research archive"
+  },
+  {
+    "source": "outputs/compact_native_v2/local_decision_rules_v3/research.worker.lock",
+    "bytes": 0,
+    "reason": "Operating-system metadata or transient lock/database sidecar"
+  },
+  {
+    "source": "outputs/compact_native_v2/local_development_case/research.worker.lock",
+    "bytes": 0,
+    "reason": "Operating-system metadata or transient lock/database sidecar"
+  },
+  {
+    "source": "outputs/compact_native_v2/lossless_input_v4/research.worker.lock",
+    "bytes": 0,
+    "reason": "Operating-system metadata or transient lock/database sidecar"
+  },
+  {
+    "source": "outputs/current_delivery_2026-12-04/PACKAGING_PROMPT.md",
+    "bytes": 5733,
+    "reason": "Packaging work files; prompt and results provided separately"
+  },
+  {
+    "source": "outputs/current_delivery_2026-12-04/START_HERE.md",
+    "bytes": 8724,
+    "reason": "Packaging work files; prompt and results provided separately"
+  },
+  {
+    "source": "outputs/current_delivery_2026-12-04/Week_15_Progress_Update_DRAFT.md",
+    "bytes": 7478,
+    "reason": "Packaging work files; prompt and results provided separately"
+  },
+  {
+    "source": "outputs/current_delivery_2026-12-04/build_delivery.py",
+    "bytes": 15864,
+    "reason": "Packaging work files; prompt and results provided separately"
+  },
+  {
+    "source": "outputs/current_delivery_2026-12-04/build_result.json",
+    "bytes": 0,
+    "reason": "Packaging work files; prompt and results provided separately"
+  },
+  {
+    "source": "outputs/current_delivery_2026-12-04/mypy_final.txt",
+    "bytes": 42,
+    "reason": "Packaging work files; prompt and results provided separately"
+  },
+  {
+    "source": "outputs/current_delivery_2026-12-04/mypy_initial.txt",
+    "bytes": 1961,
+    "reason": "Packaging work files; prompt and results provided separately"
+  },
+  {
+    "source": "outputs/current_delivery_2026-12-04/ruff_final.txt",
+    "bytes": 19,
+    "reason": "Packaging work files; prompt and results provided separately"
+  },
+  {
+    "source": "outputs/current_delivery_2026-12-04/ruff_initial.txt",
+    "bytes": 8183,
+    "reason": "Packaging work files; prompt and results provided separately"
+  },
+  {
+    "source": "outputs/current_delivery_2026-12-04/source_status_before.txt",
+    "bytes": 3956,
+    "reason": "Packaging work files; prompt and results provided separately"
+  },
+  {
+    "source": "outputs/design_v2/BUILD_RECEIPT.json",
+    "bytes": 881,
+    "reason": "Superseded design; Version 3 final content is included"
+  },
+  {
+    "source": "outputs/design_v2/Creative_Component_Design_Draft_V2.md",
+    "bytes": 11966,
+    "reason": "Superseded design; Version 3 final content is included"
+  },
+  {
+    "source": "outputs/design_v2/build_design.py",
+    "bytes": 26801,
+    "reason": "Superseded design; Version 3 final content is included"
+  },
+  {
+    "source": "outputs/design_v2/content.json",
+    "bytes": 16593,
+    "reason": "Superseded design; Version 3 final content is included"
+  },
+  {
+    "source": "outputs/design_v3/Requirements_Design_Draft_V3.md",
+    "bytes": 10614,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/design_v3/attempt_1/Design_SC_CC_1_v2.pdf",
+    "bytes": 83310,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/design_v3/attempt_1/build.json",
+    "bytes": 2500,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/design_v3/attempt_1/content.json",
+    "bytes": 16651,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/design_v3/attempt_1/page-1.png",
+    "bytes": 233701,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/design_v3/attempt_1/page-2.png",
+    "bytes": 191270,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/design_v3/attempt_1/page-3.png",
+    "bytes": 68700,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/design_v3/attempt_1/page-4.png",
+    "bytes": 162172,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/design_v3/attempt_1/page-5.png",
+    "bytes": 90467,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/design_v3/attempt_1/page-6.png",
+    "bytes": 195967,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/design_v3/attempt_1/page-7.png",
+    "bytes": 68432,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/design_v3/attempt_1/page-8.png",
+    "bytes": 271691,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/design_v3/before_final_render_hashes.json",
+    "bytes": 378,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/design_v3/build.json",
+    "bytes": 2528,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/design_v3/build_design.py",
+    "bytes": 14430,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/design_v3/content.json",
+    "bytes": 15048,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/design_v3/extracted_text.txt",
+    "bytes": 12304,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/design_v3/format_final.txt",
+    "bytes": 26,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/design_v3/github_checkpoint.json",
+    "bytes": 428,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/design_v3/page-1.png",
+    "bytes": 237338,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/design_v3/page-2.png",
+    "bytes": 218489,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/design_v3/page-3.png",
+    "bytes": 201393,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/design_v3/page-4.png",
+    "bytes": 189416,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/design_v3/page-5.png",
+    "bytes": 275973,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/design_v3/registry_snapshot.json",
+    "bytes": 420,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/design_v3/ruff_final.txt",
+    "bytes": 19,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/design_v3/ruff_initial.json",
+    "bytes": 1294,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/design_v3/ruff_validation_initial.txt",
+    "bytes": 521,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/design_v3/verification.json",
+    "bytes": 2182,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/design_v3/verify_design.py",
+    "bytes": 3935,
+    "reason": "Final PDF/editable text selected separately; render/build intermediates omitted"
+  },
+  {
+    "source": "outputs/finite_controller_v1/authored_demo/captures/7a4f8c64e3eb01eea13782ddb2d0ae8806ab29c6ce53d02d57519370deae8e5a/capture/worker.lock",
+    "bytes": 0,
+    "reason": "Operating-system metadata or transient lock/database sidecar"
+  },
+  {
+    "source": "outputs/finite_controller_v1/authored_demo/captures/84efe112a8a1d12ea5c636fcc7802ce81d63f987d311f70f82ae59db8c436956/capture/worker.lock",
+    "bytes": 0,
+    "reason": "Operating-system metadata or transient lock/database sidecar"
+  },
+  {
+    "source": "outputs/group_registry_v1/legacy_exposure_events.jsonl",
+    "bytes": 53632820,
+    "reason": "Superseded inventory; current registry/index and latest coverage retained"
+  },
+  {
+    "source": "outputs/group_registry_v1/legacy_exposure_events.jsonl.lock",
+    "bytes": 0,
+    "reason": "Operating-system metadata or transient lock/database sidecar"
+  },
+  {
+    "source": "outputs/group_registry_v1/legacy_metadata_index.jsonl",
+    "bytes": 18679367,
+    "reason": "Superseded inventory; current registry/index and latest coverage retained"
+  },
+  {
+    "source": "outputs/integrated_delivery_v1/local_model_explicit_scope_v2/research.worker.lock",
+    "bytes": 0,
+    "reason": "Operating-system metadata or transient lock/database sidecar"
+  },
+  {
+    "source": "outputs/integrated_delivery_v1/local_model_pilot/research.worker.lock",
+    "bytes": 0,
+    "reason": "Operating-system metadata or transient lock/database sidecar"
+  },
+  {
+    "source": "outputs/integrated_delivery_v1/walkthrough/research.worker.lock",
+    "bytes": 0,
+    "reason": "Operating-system metadata or transient lock/database sidecar"
+  },
+  {
+    "source": "outputs/integrated_delivery_v1/walkthrough_explicit_scope/research.worker.lock",
+    "bytes": 0,
+    "reason": "Operating-system metadata or transient lock/database sidecar"
+  },
+  {
+    "source": "outputs/isu_inference_bundle_v1/.DS_Store",
+    "bytes": 10244,
+    "reason": "Operating-system metadata or transient lock/database sidecar"
+  },
+  {
+    "source": "outputs/local_release_v1/README.md",
+    "bytes": 3395,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v1/build_driver.stderr.txt",
+    "bytes": 0,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v1/build_driver.stdout.txt",
+    "bytes": 802,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v1/build_release.py.txt",
+    "bytes": 4312,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v1/github_checkpoint.json",
+    "bytes": 507,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v1/install_build_dependency.stderr.txt",
+    "bytes": 280,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v1/install_build_dependency.stdout.txt",
+    "bytes": 229,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v1/installed_smoke.py.txt",
+    "bytes": 2125,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v1/installed_smoke.stderr.txt",
+    "bytes": 317,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v1/installed_smoke.stdout.txt",
+    "bytes": 1466,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v1/regular_install.stderr.txt",
+    "bytes": 280,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v1/regular_install.stdout.txt",
+    "bytes": 194,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v1/runtime-pins.txt",
+    "bytes": 130,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v1/runtime-source.tar.gz",
+    "bytes": 328288,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v1/saferev-0.2.0-py3-none-any.whl",
+    "bytes": 398481,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v1/source_manifest.json",
+    "bytes": 17073,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v1/verification.json",
+    "bytes": 802,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v1/wheel_build.stderr.txt",
+    "bytes": 0,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v1/wheel_build.stdout.txt",
+    "bytes": 748,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v2/README.md",
+    "bytes": 3709,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v2/build_driver.stderr.txt",
+    "bytes": 0,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v2/build_driver.stdout.txt",
+    "bytes": 823,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v2/build_release.py.txt",
+    "bytes": 4477,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v2/github_checkpoint.json",
+    "bytes": 104,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v2/install_build_dependency.stderr.txt",
+    "bytes": 280,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v2/install_build_dependency.stdout.txt",
+    "bytes": 229,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v2/installed_smoke.py.txt",
+    "bytes": 2409,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v2/installed_smoke.stderr.txt",
+    "bytes": 317,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v2/installed_smoke.stdout.txt",
+    "bytes": 1764,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v2/regular_install.stderr.txt",
+    "bytes": 280,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v2/regular_install.stdout.txt",
+    "bytes": 194,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v2/runtime-pins.txt",
+    "bytes": 130,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v2/runtime-source.tar.gz",
+    "bytes": 335447,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v2/saferev-0.2.0-py3-none-any.whl",
+    "bytes": 404700,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v2/source_manifest.json",
+    "bytes": 17511,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v2/verification.json",
+    "bytes": 823,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v2/wheel_build.stderr.txt",
+    "bytes": 0,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v2/wheel_build.stdout.txt",
+    "bytes": 748,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v3/README.md",
+    "bytes": 462,
+    "reason": "Superseded pre-fix release candidate"
+  },
+  {
+    "source": "outputs/local_release_v3/build_driver.stderr.txt",
+    "bytes": 0,
+    "reason": "Superseded pre-fix release candidate"
+  },
+  {
+    "source": "outputs/local_release_v3/build_driver.stdout.txt",
+    "bytes": 836,
+    "reason": "Superseded pre-fix release candidate"
+  },
+  {
+    "source": "outputs/local_release_v3/build_release.py.txt",
+    "bytes": 4490,
+    "reason": "Superseded pre-fix release candidate"
+  },
+  {
+    "source": "outputs/local_release_v3/install_build_dependency.stderr.txt",
+    "bytes": 280,
+    "reason": "Superseded pre-fix release candidate"
+  },
+  {
+    "source": "outputs/local_release_v3/install_build_dependency.stdout.txt",
+    "bytes": 229,
+    "reason": "Superseded pre-fix release candidate"
+  },
+  {
+    "source": "outputs/local_release_v3/installed_smoke.py.txt",
+    "bytes": 2987,
+    "reason": "Superseded pre-fix release candidate"
+  },
+  {
+    "source": "outputs/local_release_v3/installed_smoke.stderr.txt",
+    "bytes": 317,
+    "reason": "Superseded pre-fix release candidate"
+  },
+  {
+    "source": "outputs/local_release_v3/installed_smoke.stdout.txt",
+    "bytes": 3090,
+    "reason": "Superseded pre-fix release candidate"
+  },
+  {
+    "source": "outputs/local_release_v3/regular_install.stderr.txt",
+    "bytes": 280,
+    "reason": "Superseded pre-fix release candidate"
+  },
+  {
+    "source": "outputs/local_release_v3/regular_install.stdout.txt",
+    "bytes": 194,
+    "reason": "Superseded pre-fix release candidate"
+  },
+  {
+    "source": "outputs/local_release_v3/runtime-pins.txt",
+    "bytes": 130,
+    "reason": "Superseded pre-fix release candidate"
+  },
+  {
+    "source": "outputs/local_release_v3/runtime-source.tar.gz",
+    "bytes": 342499,
+    "reason": "Superseded pre-fix release candidate"
+  },
+  {
+    "source": "outputs/local_release_v3/saferev-0.2.0-py3-none-any.whl",
+    "bytes": 412466,
+    "reason": "Superseded pre-fix release candidate"
+  },
+  {
+    "source": "outputs/local_release_v3/source_manifest.json",
+    "bytes": 17736,
+    "reason": "Superseded pre-fix release candidate"
+  },
+  {
+    "source": "outputs/local_release_v3/verification.json",
+    "bytes": 836,
+    "reason": "Superseded pre-fix release candidate"
+  },
+  {
+    "source": "outputs/local_release_v3/wheel_build.stderr.txt",
+    "bytes": 0,
+    "reason": "Superseded pre-fix release candidate"
+  },
+  {
+    "source": "outputs/local_release_v3/wheel_build.stdout.txt",
+    "bytes": 748,
+    "reason": "Superseded pre-fix release candidate"
+  },
+  {
+    "source": "outputs/local_release_v4/README.md",
+    "bytes": 4733,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v4/build_driver.stderr.txt",
+    "bytes": 0,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v4/build_driver.stdout.txt",
+    "bytes": 837,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v4/build_release.py.txt",
+    "bytes": 4490,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v4/github_checkpoint.json",
+    "bytes": 104,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v4/install_build_dependency.stderr.txt",
+    "bytes": 280,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v4/install_build_dependency.stdout.txt",
+    "bytes": 229,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v4/installed_smoke.py.txt",
+    "bytes": 2987,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v4/installed_smoke.stderr.txt",
+    "bytes": 317,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v4/installed_smoke.stdout.txt",
+    "bytes": 3090,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v4/regular_install.stderr.txt",
+    "bytes": 280,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v4/regular_install.stdout.txt",
+    "bytes": 194,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v4/runtime-pins.txt",
+    "bytes": 130,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v4/runtime-source.tar.gz",
+    "bytes": 342641,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v4/saferev-0.2.0-py3-none-any.whl",
+    "bytes": 412476,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v4/source_manifest.json",
+    "bytes": 17736,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v4/verification.json",
+    "bytes": 837,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v4/wheel_build.stderr.txt",
+    "bytes": 0,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v4/wheel_build.stdout.txt",
+    "bytes": 748,
+    "reason": "Superseded by verified local_release_v5"
+  },
+  {
+    "source": "outputs/local_release_v5/README.md",
+    "bytes": 6211,
+    "reason": "Current wheel/pins/receipt selected separately"
+  },
+  {
+    "source": "outputs/local_release_v5/build_driver.stderr.txt",
+    "bytes": 804,
+    "reason": "Current wheel/pins/receipt selected separately"
+  },
+  {
+    "source": "outputs/local_release_v5/build_driver.stdout.txt",
+    "bytes": 0,
+    "reason": "Current wheel/pins/receipt selected separately"
+  },
+  {
+    "source": "outputs/local_release_v5/build_release.py.txt",
+    "bytes": 4529,
+    "reason": "Current wheel/pins/receipt selected separately"
+  },
+  {
+    "source": "outputs/local_release_v5/github_checkpoint.json",
+    "bytes": 104,
+    "reason": "Current wheel/pins/receipt selected separately"
+  },
+  {
+    "source": "outputs/local_release_v5/install_build_dependency.stderr.txt",
+    "bytes": 280,
+    "reason": "Current wheel/pins/receipt selected separately"
+  },
+  {
+    "source": "outputs/local_release_v5/install_build_dependency.stdout.txt",
+    "bytes": 229,
+    "reason": "Current wheel/pins/receipt selected separately"
+  },
+  {
+    "source": "outputs/local_release_v5/installed_smoke.initial.py.txt",
+    "bytes": 3704,
+    "reason": "Current wheel/pins/receipt selected separately"
+  },
+  {
+    "source": "outputs/local_release_v5/installed_smoke.py.txt",
+    "bytes": 3763,
+    "reason": "Current wheel/pins/receipt selected separately"
+  },
+  {
+    "source": "outputs/local_release_v5/installed_smoke.stderr.txt",
+    "bytes": 1513,
+    "reason": "Current wheel/pins/receipt selected separately"
+  },
+  {
+    "source": "outputs/local_release_v5/installed_smoke.stdout.txt",
+    "bytes": 0,
+    "reason": "Current wheel/pins/receipt selected separately"
+  },
+  {
+    "source": "outputs/local_release_v5/installed_smoke_retry.stderr.txt",
+    "bytes": 443,
+    "reason": "Current wheel/pins/receipt selected separately"
+  },
+  {
+    "source": "outputs/local_release_v5/installed_smoke_retry.stdout.txt",
+    "bytes": 3636,
+    "reason": "Current wheel/pins/receipt selected separately"
+  },
+  {
+    "source": "outputs/local_release_v5/regular_install.stderr.txt",
+    "bytes": 280,
+    "reason": "Current wheel/pins/receipt selected separately"
+  },
+  {
+    "source": "outputs/local_release_v5/regular_install.stdout.txt",
+    "bytes": 194,
+    "reason": "Current wheel/pins/receipt selected separately"
+  },
+  {
+    "source": "outputs/local_release_v5/runtime-pins.txt",
+    "bytes": 130,
+    "reason": "Current wheel/pins/receipt selected separately"
+  },
+  {
+    "source": "outputs/local_release_v5/runtime-source.tar.gz",
+    "bytes": 356752,
+    "reason": "Current wheel/pins/receipt selected separately"
+  },
+  {
+    "source": "outputs/local_release_v5/saferev-0.2.0-py3-none-any.whl",
+    "bytes": 427044,
+    "reason": "Current wheel/pins/receipt selected separately"
+  },
+  {
+    "source": "outputs/local_release_v5/source_manifest.json",
+    "bytes": 18420,
+    "reason": "Current wheel/pins/receipt selected separately"
+  },
+  {
+    "source": "outputs/local_release_v5/verification.json",
+    "bytes": 940,
+    "reason": "Current wheel/pins/receipt selected separately"
+  },
+  {
+    "source": "outputs/local_release_v5/wheel_build.stderr.txt",
+    "bytes": 0,
+    "reason": "Current wheel/pins/receipt selected separately"
+  },
+  {
+    "source": "outputs/local_release_v5/wheel_build.stdout.txt",
+    "bytes": 748,
+    "reason": "Current wheel/pins/receipt selected separately"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-20261014T051154Z/closure_metadata_audit.json",
+    "bytes": 2553,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-20261014T051154Z/metadata_index.jsonl",
+    "bytes": 20628239,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-20261014T051154Z/pending.json",
+    "bytes": 272,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-20261014T051154Z/policy_000.json",
+    "bytes": 244506,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-20261014T051154Z/policy_001.json",
+    "bytes": 259261,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-20261014T051154Z/policy_002.json",
+    "bytes": 538276,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-20261014T051154Z/policy_003.json",
+    "bytes": 2275252,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-20261014T051154Z/result.json",
+    "bytes": 27068,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-20261014T051154Z/screening.json",
+    "bytes": 22528171,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-20261014T223936Z/closure_metadata_audit.json",
+    "bytes": 1663,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-20261014T223936Z/metadata_index.jsonl",
+    "bytes": 22947469,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-20261014T223936Z/pending.json",
+    "bytes": 272,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-20261014T223936Z/policy_000.json",
+    "bytes": 255939,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-20261014T223936Z/policy_001.json",
+    "bytes": 985616,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-20261014T223936Z/policy_002.json",
+    "bytes": 2366871,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-20261014T223936Z/policy_003.json",
+    "bytes": 345047,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-20261014T223936Z/result.json",
+    "bytes": 37189,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-20261014T223936Z/screening.json",
+    "bytes": 24555569,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-proposed-20261015T123000Z/metadata_index.jsonl",
+    "bytes": 25347949,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-proposed-20261015T123000Z/pending.json",
+    "bytes": 256,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-proposed-20261015T123000Z/policy_000.json",
+    "bytes": 2259018,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-proposed-20261015T123000Z/policy_001.json",
+    "bytes": 294667,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-proposed-20261015T123000Z/policy_002.json",
+    "bytes": 1104059,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-proposed-20261015T123000Z/policy_003.json",
+    "bytes": 255460,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-proposed-20261015T123000Z/result.json",
+    "bytes": 45306,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-proposed-20261015T123000Z/screening.json",
+    "bytes": 26399265,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-proposed-20261015T173000Z/metadata_index.jsonl",
+    "bytes": 27568736,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-proposed-20261015T173000Z/pending.json",
+    "bytes": 256,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-proposed-20261015T173000Z/policy_000.json",
+    "bytes": 254532,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-proposed-20261015T173000Z/policy_001.json",
+    "bytes": 954161,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-proposed-20261015T173000Z/policy_002.json",
+    "bytes": 274267,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-proposed-20261015T173000Z/policy_003.json",
+    "bytes": 2293293,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-proposed-20261015T173000Z/result.json",
+    "bytes": 49844,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-proposed-20261015T173000Z/screening.json",
+    "bytes": 28433185,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-proposed-20261016T065500Z/metadata_index.jsonl",
+    "bytes": 29758066,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-proposed-20261016T065500Z/pending.json",
+    "bytes": 256,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-proposed-20261016T065500Z/policy_000.json",
+    "bytes": 2196814,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-proposed-20261016T065500Z/policy_001.json",
+    "bytes": 1015166,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-proposed-20261016T065500Z/policy_002.json",
+    "bytes": 259801,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-proposed-20261016T065500Z/policy_003.json",
+    "bytes": 253056,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-proposed-20261016T065500Z/result.json",
+    "bytes": 59606,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/membership_runs/seq3-intake-proposed-20261016T065500Z/screening.json",
+    "bytes": 30173215,
+    "reason": "Earlier complete derived index; current sealed-v2 index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_000.json",
+    "bytes": 34242,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_001.json",
+    "bytes": 33676,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_002.json",
+    "bytes": 34311,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_003.json",
+    "bytes": 34062,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_004.json",
+    "bytes": 34062,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_005.json",
+    "bytes": 34062,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_006.json",
+    "bytes": 34062,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_007.json",
+    "bytes": 34062,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_008.json",
+    "bytes": 34062,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_009.json",
+    "bytes": 33677,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_010.json",
+    "bytes": 34062,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_011.json",
+    "bytes": 34312,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_012.json",
+    "bytes": 33928,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_013.json",
+    "bytes": 33928,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_014.json",
+    "bytes": 34062,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_015.json",
+    "bytes": 34062,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_016.json",
+    "bytes": 34062,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_017.json",
+    "bytes": 33927,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_018.json",
+    "bytes": 34062,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_019.json",
+    "bytes": 34312,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_020.json",
+    "bytes": 33677,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_021.json",
+    "bytes": 34062,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_022.json",
+    "bytes": 34312,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_023.json",
+    "bytes": 34395,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_024.json",
+    "bytes": 34395,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_025.json",
+    "bytes": 34395,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_026.json",
+    "bytes": 34395,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_027.json",
+    "bytes": 34311,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_028.json",
+    "bytes": 34311,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_029.json",
+    "bytes": 34395,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_030.json",
+    "bytes": 34395,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_031.json",
+    "bytes": 34395,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_032.json",
+    "bytes": 34311,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_033.json",
+    "bytes": 34311,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_034.json",
+    "bytes": 34395,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_035.json",
+    "bytes": 34311,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_036.json",
+    "bytes": 34311,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_037.json",
+    "bytes": 34395,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_038.json",
+    "bytes": 34311,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_039.json",
+    "bytes": 34395,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_040.json",
+    "bytes": 34395,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_041.json",
+    "bytes": 34311,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_042.json",
+    "bytes": 34311,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_043.json",
+    "bytes": 34395,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_044.json",
+    "bytes": 34395,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_045.json",
+    "bytes": 34395,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_046.json",
+    "bytes": 34395,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_047.json",
+    "bytes": 34395,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_048.json",
+    "bytes": 34395,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_049.json",
+    "bytes": 34395,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_050.json",
+    "bytes": 34395,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_051.json",
+    "bytes": 34395,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_052.json",
+    "bytes": 34395,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_053.json",
+    "bytes": 34395,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_054.json",
+    "bytes": 34395,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_055.json",
+    "bytes": 34395,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_056.json",
+    "bytes": 34395,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_057.json",
+    "bytes": 34395,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_058.json",
+    "bytes": 34395,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_059.json",
+    "bytes": 34395,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_060.json",
+    "bytes": 34396,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_061.json",
+    "bytes": 34395,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_062.json",
+    "bytes": 34312,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/attempt_063.json",
+    "bytes": 34479,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/metadata_index.jsonl",
+    "bytes": 23047686,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/pending.json",
+    "bytes": 250,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/result.json",
+    "bytes": 36496,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/nws_cohort_runs/seq3-nws-conservative-import-20261015-v1/screening.json",
+    "bytes": 24418637,
+    "reason": "Superseded derived cohort index; latest complete metadata index included"
+  },
+  {
+    "source": "outputs/presentations/.DS_Store",
+    "bytes": 8196,
+    "reason": "Operating-system metadata or transient lock/database sidecar"
+  },
+  {
+    "source": "outputs/presentations/.gitattributes",
+    "bytes": 89,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/Language_Models_Understanding_Updates.pptx",
+    "bytes": 6547127,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/Language_Models_Updates_Slide_Plan.md",
+    "bytes": 28945,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/Language_Models_Updates_Speaker_Guide.md",
+    "bytes": 22488,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/README.md",
+    "bytes": 5408,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/REVIEW_CHANGES.md",
+    "bytes": 2362,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/SC_CC_1_demo2_outline.md",
+    "bytes": 17922,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/assets/codex_slides_cover_title_preview.jpg",
+    "bytes": 22029,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/assets/codex_slides_english_preview.jpg",
+    "bytes": 17927,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/assets/codex_slides_revision_preview.jpg",
+    "bytes": 30256,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/assets/q2_failure.jpg",
+    "bytes": 78962,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/assets/scoped_comparison.jpg",
+    "bytes": 78193,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/assets/scoped_scorecard.jpg",
+    "bytes": 62158,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/.gitignore",
+    "bytes": 113,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/build_deck.mjs",
+    "bytes": 14555,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/candidate.pptx",
+    "bytes": 360673,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/candidate.pptx.inspect.ndjson",
+    "bytes": 166197,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/content.json",
+    "bytes": 74406,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/delivery_manifest.json",
+    "bytes": 9818,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/export_pdf.py",
+    "bytes": 2335,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/main_slides.mjs",
+    "bytes": 14041,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/pdf-cover-01.png",
+    "bytes": 81287,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/pdf-page-20.png",
+    "bytes": 126524,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/pdf-page-21.png",
+    "bytes": 113836,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/pdf-page32.png",
+    "bytes": 207908,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/prepare_content.py",
+    "bytes": 2614,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/presentation.json",
+    "bytes": 3403422,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-01.layout.json",
+    "bytes": 2604,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-01.png",
+    "bytes": 118760,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-02.layout.json",
+    "bytes": 4085,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-02.png",
+    "bytes": 137471,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-03.layout.json",
+    "bytes": 4955,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-03.png",
+    "bytes": 124091,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-04.layout.json",
+    "bytes": 5555,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-04.png",
+    "bytes": 188644,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-05.layout.json",
+    "bytes": 4048,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-05.png",
+    "bytes": 123785,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-06.layout.json",
+    "bytes": 3750,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-06.png",
+    "bytes": 100700,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-07.layout.json",
+    "bytes": 3991,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-07.png",
+    "bytes": 120925,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-08.layout.json",
+    "bytes": 3541,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-08.png",
+    "bytes": 118711,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-09.layout.json",
+    "bytes": 2589,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-09.png",
+    "bytes": 175525,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-10.layout.json",
+    "bytes": 3017,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-10.png",
+    "bytes": 112635,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-11.layout.json",
+    "bytes": 1813,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-11.png",
+    "bytes": 142878,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-12.layout.json",
+    "bytes": 2343,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-12.png",
+    "bytes": 297561,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-13.layout.json",
+    "bytes": 3270,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-13.png",
+    "bytes": 100049,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-14.layout.json",
+    "bytes": 3903,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-14.png",
+    "bytes": 143128,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-15.layout.json",
+    "bytes": 3169,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-15.png",
+    "bytes": 107801,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-16.layout.json",
+    "bytes": 3154,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-16.png",
+    "bytes": 158743,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-17.layout.json",
+    "bytes": 4252,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-17.png",
+    "bytes": 130953,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-18.layout.json",
+    "bytes": 1800,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-18.png",
+    "bytes": 116968,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-19.layout.json",
+    "bytes": 2807,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-19.png",
+    "bytes": 275701,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-20.layout.json",
+    "bytes": 1688,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-20.png",
+    "bytes": 164010,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-21.layout.json",
+    "bytes": 1815,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-21.png",
+    "bytes": 150044,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-22.layout.json",
+    "bytes": 3027,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-22.png",
+    "bytes": 136161,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-23.layout.json",
+    "bytes": 4741,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-23.png",
+    "bytes": 128199,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-24.layout.json",
+    "bytes": 1684,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-24.png",
+    "bytes": 60617,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-25.layout.json",
+    "bytes": 1804,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-25.png",
+    "bytes": 156109,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-26.layout.json",
+    "bytes": 1916,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-26.png",
+    "bytes": 170472,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-27.layout.json",
+    "bytes": 3166,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-27.png",
+    "bytes": 153654,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-28.layout.json",
+    "bytes": 2032,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-28.png",
+    "bytes": 151904,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-29.layout.json",
+    "bytes": 1834,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-29.png",
+    "bytes": 169633,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-30.layout.json",
+    "bytes": 3957,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-30.png",
+    "bytes": 151614,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-31.layout.json",
+    "bytes": 1948,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-31.png",
+    "bytes": 194418,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-32.layout.json",
+    "bytes": 2287,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-32.png",
+    "bytes": 257403,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-33.layout.json",
+    "bytes": 1671,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-33.png",
+    "bytes": 186731,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-34.layout.json",
+    "bytes": 1599,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-34.png",
+    "bytes": 153239,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-35.layout.json",
+    "bytes": 3577,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-35.png",
+    "bytes": 134488,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-36.layout.json",
+    "bytes": 1627,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/renders/slide-36.png",
+    "bytes": 453239,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/requirements.json",
+    "bytes": 268,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/review_validation.json",
+    "bytes": 8402,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/revise_content.py",
+    "bytes": 27126,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/revision-first.pptx",
+    "bytes": 363064,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/revision-first.validation.json",
+    "bytes": 9146,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/revision-second.pptx",
+    "bytes": 362649,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/revision-second.validation.json",
+    "bytes": 8402,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/revision1.pptx",
+    "bytes": 367221,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/revision1.validation.json",
+    "bytes": 10525,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/revision2.pptx",
+    "bytes": 367094,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/revision2.validation.json",
+    "bytes": 9388,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/validation.json",
+    "bytes": 8402,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/verify_delivery.py",
+    "bytes": 5974,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/build/visible_content.json",
+    "bytes": 10935,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/final/SC_CC_1_demo2_slides.pdf",
+    "bytes": 5243788,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/final/SC_CC_1_demo2_slides.pptx",
+    "bytes": 362772,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/final/SC_CC_1_demo2_speaker_notes.md",
+    "bytes": 59134,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/presentation_authoring_sources.zip",
+    "bytes": 4582999,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/revised/SC_CC_1_demo2_slides.pptx",
+    "bytes": 362772,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/revisions/v1/SC_CC_1_demo2_slides.pptx",
+    "bytes": 366706,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/revisions/v1/validation.json",
+    "bytes": 8676,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/revisions/v2/SC_CC_1_demo2_slides.pptx",
+    "bytes": 362643,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/presentations/revisions/v2/validation.json",
+    "bytes": 8402,
+    "reason": "Final presentation/notes selected separately"
+  },
+  {
+    "source": "outputs/project_progress_2026-10-24/REPORT.md",
+    "bytes": 57922,
+    "reason": "Final report selected separately; intermediates omitted"
+  },
+  {
+    "source": "outputs/project_progress_2026-10-24/SOURCE_MANIFEST.json",
+    "bytes": 25917,
+    "reason": "Final report selected separately; intermediates omitted"
+  },
+  {
+    "source": "outputs/project_progress_2026-10-24/VERIFICATION.json",
+    "bytes": 1619,
+    "reason": "Final report selected separately; intermediates omitted"
+  },
+  {
+    "source": "outputs/project_progress_2026-10-24/build_report.py",
+    "bytes": 56139,
+    "reason": "Final report selected separately; intermediates omitted"
+  },
+  {
+    "source": "outputs/project_progress_2026-10-24/report_content.json",
+    "bytes": 63444,
+    "reason": "Final report selected separately; intermediates omitted"
+  },
+  {
+    "source": "outputs/project_summary_20261016/FILE_INVENTORY.tsv",
+    "bytes": 202059,
+    "reason": "Dated inventory superseded by current handoff inventory"
+  },
+  {
+    "source": "outputs/project_summary_20261016/INVENTORY_METADATA.json",
+    "bytes": 879,
+    "reason": "Dated inventory superseded by current handoff inventory"
+  },
+  {
+    "source": "outputs/project_summary_20261016/SOURCE_AND_TEST_INDEX.json",
+    "bytes": 72429,
+    "reason": "Dated inventory superseded by current handoff inventory"
+  },
+  {
+    "source": "outputs/project_summary_20261016/SUMMARY.md",
+    "bytes": 58088,
+    "reason": "Dated inventory superseded by current handoff inventory"
+  },
+  {
+    "source": "outputs/project_summary_20261016/SUMMARY_VERIFICATION.json",
+    "bytes": 413,
+    "reason": "Dated inventory superseded by current handoff inventory"
+  },
+  {
+    "source": "outputs/project_summary_20261016/git_status.txt",
+    "bytes": 1802,
+    "reason": "Dated inventory superseded by current handoff inventory"
+  },
+  {
+    "source": "outputs/public_platform_v1/change_details.jpg",
+    "bytes": 27872,
+    "reason": "Intermediate render; final documents and original input assets selected separately"
+  },
+  {
+    "source": "outputs/public_platform_v1/change_details_full.jpg",
+    "bytes": 28032,
+    "reason": "Intermediate render; final documents and original input assets selected separately"
+  },
+  {
+    "source": "outputs/public_platform_v1/overview.jpg",
+    "bytes": 29189,
+    "reason": "Intermediate render; final documents and original input assets selected separately"
+  },
+  {
+    "source": "outputs/real_wzdx_four_capture_v1/source_policy_inventory_sealed.json",
+    "bytes": 65230813,
+    "reason": "Superseded inventory; current registry/index and latest coverage retained"
+  },
+  {
+    "source": "outputs/real_wzdx_pair_audit_v1/source_policy_inventory_sealed.json",
+    "bytes": 32179213,
+    "reason": "Superseded inventory; current registry/index and latest coverage retained"
+  },
+  {
+    "source": "outputs/real_wzdx_three_capture_v1/source_policy_inventory_sealed.json",
+    "bytes": 48646384,
+    "reason": "Superseded inventory; current registry/index and latest coverage retained"
+  },
+  {
+    "source": "outputs/restructure_r1_ui_v2/baseline_lint.json",
+    "bytes": 64934,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_ui_v2/before_sha256.json",
+    "bytes": 14281,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_ui_v2/focused_ui.txt",
+    "bytes": 99,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_ui_v2/github_checkpoint.json",
+    "bytes": 575,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_ui_v2/mypy.txt",
+    "bytes": 44,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_ui_v2/original_scripts/campaign.formatted.py.txt",
+    "bytes": 6609,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_ui_v2/original_scripts/campaign.py.txt",
+    "bytes": 6577,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_ui_v2/original_scripts/design.formatted.py.txt",
+    "bytes": 26801,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_ui_v2/original_scripts/design.py.txt",
+    "bytes": 20233,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_ui_v2/original_scripts/experiment.py.txt",
+    "bytes": 3776,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_ui_v2/preservation.json",
+    "bytes": 459,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_ui_v2/pytest.txt",
+    "bytes": 1061,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_ui_v2/registry_snapshot.json",
+    "bytes": 420,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_ui_v2/ruff.txt",
+    "bytes": 19,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_ui_v2/ruff_initial.txt",
+    "bytes": 28550,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_ui_v2/ruff_second.txt",
+    "bytes": 602,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_ui_v2/verification.json",
+    "bytes": 1069,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_v1/baseline_mypy.txt",
+    "bytes": 44,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_v1/baseline_pytest.txt",
+    "bytes": 1061,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_v1/baseline_ruff.txt",
+    "bytes": 76506,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_v1/before_source_sha256.json",
+    "bytes": 13984,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_v1/before_status.txt",
+    "bytes": 2096,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_v1/final_mypy.txt",
+    "bytes": 44,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_v1/final_pytest.txt",
+    "bytes": 1061,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_v1/final_ruff.txt",
+    "bytes": 76506,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_v1/focused_ruff.txt",
+    "bytes": 1645,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_v1/focused_ruff_final.txt",
+    "bytes": 19,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_v1/focused_ui.txt",
+    "bytes": 98,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_v1/github_checkpoint.json",
+    "bytes": 781,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_v1/package_smoke.json",
+    "bytes": 504,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_v1/preservation.json",
+    "bytes": 321,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/restructure_r1_v1/verification.json",
+    "bytes": 610,
+    "reason": "Superseded layout verification; final baseline remains included"
+  },
+  {
+    "source": "outputs/runtime_github_transfer_v1/README.md",
+    "bytes": 941,
+    "reason": "Superseded runtime transfer"
+  },
+  {
+    "source": "outputs/runtime_github_transfer_v1/preservation.json",
+    "bytes": 338,
+    "reason": "Superseded runtime transfer"
+  },
+  {
+    "source": "outputs/runtime_github_transfer_v1/protected_snapshot.json",
+    "bytes": 48283,
+    "reason": "Superseded runtime transfer"
+  },
+  {
+    "source": "outputs/runtime_github_transfer_v1/transfer_receipt.json",
+    "bytes": 4354,
+    "reason": "Superseded runtime transfer"
+  },
+  {
+    "source": "outputs/runtime_github_transfer_v1/validation.json",
+    "bytes": 852,
+    "reason": "Superseded runtime transfer"
+  },
+  {
+    "source": "outputs/source_decoding_v1/cap_field_report.json",
+    "bytes": 3604989,
+    "reason": "Superseded inventory; current registry/index and latest coverage retained"
+  },
+  {
+    "source": "outputs/source_decoding_v1/gtfs_report.json",
+    "bytes": 26520071,
+    "reason": "Superseded inventory; current registry/index and latest coverage retained"
+  },
+  {
+    "source": "outputs/source_decoding_v1/wzdx_report.json",
+    "bytes": 13064673,
+    "reason": "Superseded inventory; current registry/index and latest coverage retained"
+  },
+  {
+    "source": "outputs/week_one_context_q2/__pycache__/native_tokenizer.cpython-314.pyc",
+    "bytes": 9132,
+    "reason": "Disposable cache/bytecode"
+  },
+  {
+    "source": "outputs/week_one_qualification_v1/research.worker.lock",
+    "bytes": 0,
+    "reason": "Operating-system metadata or transient lock/database sidecar"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/EVIDENCE_MANIFEST.json",
+    "bytes": 7619,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/README.md",
+    "bytes": 3893,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/build_dependencies/setuptools-84.2.1-py3-none-any.whl",
+    "bytes": 876263,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/build_dependency_download.txt",
+    "bytes": 434,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/build_wheel.stderr.txt",
+    "bytes": 0,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/build_wheel.stdout.txt",
+    "bytes": 748,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/checkpoint_timing.json",
+    "bytes": 261,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/code-only-a1139d4fbf42.tar.gz",
+    "bytes": 285098,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/fresh_app_smoke.py.txt",
+    "bytes": 1687,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/fresh_app_smoke.stderr.txt",
+    "bytes": 8806,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/fresh_app_smoke.stdout.txt",
+    "bytes": 4314,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/fresh_attempt_1/fresh_app_smoke.py.txt",
+    "bytes": 1586,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/fresh_attempt_1/fresh_app_smoke.stderr.txt",
+    "bytes": 1983,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/fresh_attempt_1/fresh_app_smoke.stdout.txt",
+    "bytes": 0,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/fresh_attempt_1/fresh_install.stderr.txt",
+    "bytes": 0,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/fresh_attempt_1/fresh_install.stdout.txt",
+    "bytes": 19988,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/fresh_attempt_1/fresh_install_report.json",
+    "bytes": 554466,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/fresh_attempt_1/fresh_installed_smoke.stderr.txt",
+    "bytes": 0,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/fresh_attempt_1/fresh_installed_smoke.stdout.txt",
+    "bytes": 74548,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/fresh_attempt_1/fresh_requirements.txt",
+    "bytes": 130,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/fresh_attempt_1/fresh_verification_stderr.txt",
+    "bytes": 2626,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/fresh_attempt_1/fresh_verification_stdout.txt",
+    "bytes": 0,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/fresh_attempt_1/verify_fresh_environment.py.txt",
+    "bytes": 4532,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/fresh_freeze.stderr.txt",
+    "bytes": 0,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/fresh_freeze.stdout.txt",
+    "bytes": 1206,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/fresh_install.stderr.txt",
+    "bytes": 0,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/fresh_install.stdout.txt",
+    "bytes": 19983,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/fresh_install_report.json",
+    "bytes": 554466,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/fresh_installed_smoke.stderr.txt",
+    "bytes": 0,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/fresh_installed_smoke.stdout.txt",
+    "bytes": 74548,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/fresh_pip_check.stderr.txt",
+    "bytes": 0,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/fresh_pip_check.stdout.txt",
+    "bytes": 30,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/fresh_requirements.txt",
+    "bytes": 130,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/fresh_verification.json",
+    "bytes": 1060,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/fresh_verification_stderr.txt",
+    "bytes": 0,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/fresh_verification_stdout.txt",
+    "bytes": 1060,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/install_build_dependency.stderr.txt",
+    "bytes": 280,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/install_build_dependency.stdout.txt",
+    "bytes": 229,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/installed_smoke.py.txt",
+    "bytes": 1748,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/installed_smoke.stderr.txt",
+    "bytes": 0,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/installed_smoke.stdout.txt",
+    "bytes": 74548,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/registry_snapshot.json",
+    "bytes": 420,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/regular_install.stderr.txt",
+    "bytes": 280,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/regular_install.stdout.txt",
+    "bytes": 199,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/requirements-lock.txt",
+    "bytes": 995,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/saferev-0.2.0-py3-none-any.whl",
+    "bytes": 368939,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/verification.json",
+    "bytes": 2385,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/verification_stderr.txt",
+    "bytes": 0,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/verification_stdout.txt",
+    "bytes": 2385,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/verify_fresh_environment.py.txt",
+    "bytes": 4544,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wheel_reproduction_v1/verify_wheel.py.txt",
+    "bytes": 5417,
+    "reason": "Earlier package/install artifacts"
+  },
+  {
+    "source": "outputs/wzdx_domain_workflow_v1/research.worker.lock",
+    "bytes": 0,
+    "reason": "Operating-system metadata or transient lock/database sidecar"
+  },
+  {
+    "source": "outputs/wzdx_view_admission_v1/AUTHORED_ONLY/capture/worker.lock",
+    "bytes": 0,
+    "reason": "Operating-system metadata or transient lock/database sidecar"
+  },
+  {
+    "source": "outputs/wzdx_view_admission_v1/AUTHORED_ONLY/registry/events.jsonl.lock",
+    "bytes": 0,
+    "reason": "Operating-system metadata or transient lock/database sidecar"
+  },
+  {
+    "source": "../.DS_Store",
+    "bytes": 10244,
+    "reason": "Superseded workflow/deck, old checkout archive or OS metadata"
+  },
+  {
+    "source": "../SC_CC_1_demo2_slides.pptx",
+    "bytes": 280628,
+    "reason": "Superseded workflow/deck, old checkout archive or OS metadata"
+  },
+  {
+    "source": "../SafeRev \u00b7 Product requirements & workflow.pdf",
+    "bytes": 1052813,
+    "reason": "Superseded workflow/deck, old checkout archive or OS metadata"
+  },
+  {
+    "source": "../i-a 2.zip",
+    "bytes": 160553696,
+    "reason": "Superseded workflow/deck, old checkout archive or OS metadata"
+  },
+  {
+    "source": "../i-a.zip",
+    "bytes": 156946623,
+    "reason": "Superseded workflow/deck, old checkout archive or OS metadata"
+  },
+  {
+    "source": "../saferev_workflow.html",
+    "bytes": 92521,
+    "reason": "Superseded workflow/deck, old checkout archive or OS metadata"
+  },
+  {
+    "source": "../Design doc/Creative_Component_Draft.pdf",
+    "bytes": 339821,
+    "reason": "Superseded design or duplicate PDF template"
+  },
+  {
+    "source": "../Design doc/Design_SC_CC_1_V2.pdf",
+    "bytes": 78719,
+    "reason": "Superseded design or duplicate PDF template"
+  },
+  {
+    "source": "../Biweekly/Biweekly_Project_Progress_Update_Template.pdf",
+    "bytes": 305553,
+    "reason": "Superseded design or duplicate PDF template"
+  },
+  {
+    "source": "data/static_context_v1/mbta-static-context-approved-v1/partial.body",
+    "bytes": 24596791,
+    "reason": "Completed transport duplicate; identical final raw context object retained"
+  }
+]

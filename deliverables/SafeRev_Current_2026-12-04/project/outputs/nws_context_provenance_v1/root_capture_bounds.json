@@ -1,0 +1,92 @@
+[
+  {
+    "config_sha256": "1ef4d4a2e8ec262744ec603f7df7be5b6dd085ea36559556a6efde77a6719fac",
+    "ends_at": "2026-10-14T05:14:54+00:00",
+    "receipt_metadata": [
+      {
+        "completeness": "UNKNOWN",
+        "family": "IPAWS",
+        "http_status": 200,
+        "status": "CAPTURED"
+      },
+      {
+        "completeness": "UNKNOWN",
+        "family": "NWS",
+        "http_status": 200,
+        "status": "CAPTURED"
+      }
+    ],
+    "source_definitions": [
+      {
+        "endpoint": "https://api.weather.gov/alerts/active",
+        "family": "NWS",
+        "params": {},
+        "publisher": "National Weather Service",
+        "raw_format": "json",
+        "spec_context": "Source-declared version must be decoded/validated; UNKNOWN until Step 2.3",
+        "static_feed_version": null,
+        "stream_id": "nws-configured-stream-v1"
+      },
+      {
+        "endpoint": "https://www.fema.gov/api/open/v1/IpawsArchivedAlerts",
+        "family": "IPAWS",
+        "params": {
+          "$orderby": "sent desc",
+          "$top": "100"
+        },
+        "publisher": "FEMA IPAWS",
+        "raw_format": "json",
+        "spec_context": "Source-declared version must be decoded/validated; UNKNOWN until Step 2.3",
+        "static_feed_version": null,
+        "stream_id": "ipaws-configured-stream-v1"
+      }
+    ],
+    "starts_at": "2026-10-14T05:11:54+00:00",
+    "store": "data/collection_v1/seq3-intake-20261014T051154Z"
+  },
+  {
+    "config_sha256": "5def070ced150cb3a7687ddb17319f297d96dae3f27e74a28984b525cf07e60a",
+    "ends_at": "2026-10-14T22:44:36+00:00",
+    "receipt_metadata": [
+      {
+        "completeness": "UNKNOWN",
+        "family": "IPAWS",
+        "http_status": 200,
+        "status": "CAPTURED"
+      },
+      {
+        "completeness": "UNKNOWN",
+        "family": "NWS",
+        "http_status": 200,
+        "status": "CAPTURED"
+      }
+    ],
+    "source_definitions": [
+      {
+        "endpoint": "https://api.weather.gov/alerts/active",
+        "family": "NWS",
+        "params": {},
+        "publisher": "National Weather Service",
+        "raw_format": "json",
+        "spec_context": "Receipt-bound source schema and policy/context checks required; capture grants no eligibility",
+        "static_feed_version": null,
+        "stream_id": "nws-configured-stream-v1"
+      },
+      {
+        "endpoint": "https://www.fema.gov/api/open/v1/IpawsArchivedAlerts",
+        "family": "IPAWS",
+        "params": {
+          "$orderby": "sent desc",
+          "$top": "100"
+        },
+        "publisher": "FEMA IPAWS",
+        "raw_format": "json",
+        "spec_context": "Receipt-bound source schema and policy/context checks required; capture grants no eligibility",
+        "static_feed_version": null,
+        "stream_id": "ipaws-configured-stream-v1"
+      }
+    ],
+    "starts_at": "2026-10-14T22:39:36+00:00",
+    "store": "data/collection_v2/seq3-intake-20261014T223936Z"
+  }
+]

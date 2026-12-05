@@ -1,0 +1,2 @@
+time=2026-10-16T17:40:50.396-05:00 level=WARN source=llama_server.go:1313 msg="client connection closed before llama-server finished loading, aborting load"
+time=2026-10-16T17:40:54.817-05:00 level=INFO source=sched.go:646 msg="Load failed" model=/Users/aravindadari/.ollama/models/blobs/sha256-3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f error="timed out waiting for llama-server to start: context canceled"

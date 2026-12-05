@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+    <identifier>urn:oid:2.49.0.1.840.0.83ff35d5c2ef2f7e6cda3c1d1889b187612f1906.001.1</identifier>
+    <sender>w-nws.webmaster@noaa.gov</sender>
+    <sent>2026-10-26T21:20:00-05:00</sent>
+    <status>Actual</status>
+    <msgType>Update</msgType>
+    <source>211803 v2.3.0</source>
+    <scope>Public</scope>
+    <code>IPAWSv1.0</code>
+    <references>w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.3cf1308af8a80ada6939e070ba168fef87a9bb9a.001.1,2026-10-26T13:59:00-05:00</references>
+    <info>
+        <language>en-US</language>
+        <category>Met</category>
+        <event>Flood Warning</event>
+        <responseType>Avoid</responseType>
+        <urgency>Immediate</urgency>
+        <severity>Severe</severity>
+        <certainty>Observed</certainty>
+        <eventCode>
+            <valueName>SAME</valueName>
+            <value>FLS</value>
+        </eventCode>
+        <eventCode>
+            <valueName>NationalWeatherService</valueName>
+            <value>FLW</value>
+        </eventCode>
+        <effective>2026-10-26T21:20:00-05:00</effective>
+        <onset>2026-10-26T21:20:00-05:00</onset>
+        <expires>2026-10-27T09:30:00-05:00</expires>
+        <senderName>NWS Midland/Odessa TX</senderName>
+        <headline>Flood Warning issued October 26 at 9:20PM CDT until October 27 at 5:00PM CDT by NWS Midland/Odessa TX</headline>
+        <description>...The Flood Warning is extended for the following rivers in Texas...
+
+Rio Grande below Rio Grande below Rio Conchos near Presidio, Texas
+affecting Presidio County.
+
+For the Rio Grande...including Rio Grande above Rio Conchos near
+Presidio,  Texas, Test Forecast Point A, Rio Grande at Presidio
+Vehicle Bridge, Rio Grande below Rio Conchos near Presidio,  Texas,
+Rio Grande near Castolon,  Texas, Rio Grande at Johnson Ranch near
+Castolon,  Texas, Rio Grande at Rio Grande Village,  BBNP,  Texas,
+Rio Grande near Dryden,  Texas, Terlingua Creek near Terlingua,
+Texas...Minor flooding is forecast.
+
+* WHAT...Minor flooding is occurring and minor flooding is forecast.
+
+* WHERE...Rio Grande below Rio Grande below Rio Conchos near
+Presidio, Texas.
+
+* WHEN...Until Tuesday afternoon.
+
+* IMPACTS...At 11.0 feet, minor flooding continues along the river.
+Irrigation pumps may need to be removed.  No threats to residences
+or other structures are known to occur. At 9.0 feet, the river
+reaches minor flood stage, and low lying areas begin to flood.
+
+* ADDITIONAL DETAILS...
+- At 9:15 PM CDT Monday the stage was 9.6 feet (2.9 meters).
+- Bankfull stage is 8.0 feet (2.4 meters).
+- Recent Activity...The maximum river stage in the 24 hours ending
+at 9:15 PM CDT Monday was 9.7 feet (3.0 meters).
+- Forecast...The river is expected to rise to a crest of 9.7 feet
+(3.0 meters) late this evening. It will then fall below flood
+stage late tonight.
+- Flood stage is 9.0 feet (2.7 meters).
+- Flood History...This crest compares to a previous crest of 9.7
+feet (3.0 meters) on 07/23/2017.
+- http://www.weather.gov/safety/flood
+</description>
+        <instruction>
+
+Caution is urged when walking near riverbanks.
+
+Stay tuned to further developments by listening to your local radio,
+television, or NOAA Weather Radio for further information.
+
+Please report observed flooding to local emergency services or law
+enforcement and request they pass this information to the National
+Weather Service when you can do so safely.
+
+Additional information is available at www.weather.gov.
+
+The next statement will be issued Tuesday morning at 930 AM CDT.</instruction>
+        <web>http://www.weather.gov</web>
+        <parameter>
+            <valueName>AWIPSidentifier</valueName>
+            <value>FLSMAF</value>
+        </parameter>
+        <parameter>
+            <valueName>WMOidentifier</valueName>
+            <value>WGUS84 KMAF 270220</value>
+        </parameter>
+        <parameter>
+            <valueName>NWSheadline</valueName>
+            <value>FLOOD WARNING NOW IN EFFECT UNTIL TUESDAY AFTERNOON</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>EAS</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>NWEM</value>
+        </parameter>
+        <parameter>
+            <valueName>EAS-ORG</valueName>
+            <value>WXR</value>
+        </parameter>
+        <parameter>
+            <valueName>VTEC</valueName>
+            <value>/O.EXT.KMAF.FL.W.0012.000000T0000Z-261027T2200Z/</value>
+        </parameter>
+        <parameter>
+            <valueName>eventEndingTime</valueName>
+            <value>2026-10-27T17:00:00-05:00</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>CMAS</value>
+        </parameter>
+        <area>
+            <areaDesc>Presidio, TX</areaDesc>
+            <polygon>29.45,-104.35 29.61,-104.3 29.59,-104.25 29.37,-103.94 29.23,-103.58 29.09,-103.66 29.23,-104.01 29.45,-104.35</polygon>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048377</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXC377</value>
+            </geocode>
+        </area>
+    </info>
+</alert>

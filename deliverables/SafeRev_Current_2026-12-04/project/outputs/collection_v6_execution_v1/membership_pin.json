@@ -1,0 +1,25 @@
+{
+  "status": "PREPARED_NOT_EXECUTED_REVALIDATE_AT_WINDOW_CLOSURE",
+  "card": {
+    "path": "outputs/collection_v6_execution_v1/membership_card.json",
+    "sha256": "6eb19101809abb01c00a58974010fcf778eaf8df61d5886f1f080dbbf5165082"
+  },
+  "static_context_card": {
+    "path": "outputs/collection_v6_execution_v1/static_context_card.json",
+    "sha256": "08571f6ac37a645786fe5ab2f73dc959c31367d491065103569179f923ca4c91"
+  },
+  "current_baseline_records": 23550,
+  "earliest_intake_utc": "2026-10-16T07:25:00+00:00",
+  "run_folder": "outputs/membership_runs/seq3-intake-proposed-20261016T065500Z",
+  "intake_session": "current-chat-v6-cohort-intake-20261016-v1",
+  "then_current_index_gate": "Recheck this exact index is complete/current and dependencies/store hashes unchanged immediately before intake. If superseded, preserve this card and prepare an additive amendment; never use stale membership card.",
+  "parent_wrappers": {
+    "outputs/collection_v4_execution_v1/run_intake.py": "6f2a7f9444155560c4b58cbca3827eac9c6799eee1b18490476662bf9163e567",
+    "outputs/collection_v4_post_audit_v2/audit_intake.py": "bd0137571504ad8bb37c53800d83b5353ab562d0724f84ee58aa15e1ef9c1f23"
+  },
+  "new_wrappers": {
+    "outputs/collection_v6_execution_v1/run_intake.py": "970df52d2870e03064750228418df904f16afdd1828c94b87ec0fa4f6c9df784",
+    "outputs/collection_v6_execution_v1/post_intake_audit_v2/audit_intake.py": "c8bbd5fd06029e748f16960fa304289cc0290f71554ac5ca70969f399cb74f0b"
+  },
+  "static_rule": "Original retained ZIP only; explicit realtime version match. No new download, no versionless fallback or context assertion."
+}

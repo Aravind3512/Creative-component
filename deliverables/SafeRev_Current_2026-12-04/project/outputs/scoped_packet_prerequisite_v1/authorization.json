@@ -1,0 +1,18 @@
+{
+  "status": "EXPLICIT_NARROW_OFFLINE_PREREQUISITE_APPROVAL",
+  "recorded_at_utc": "2026-10-16T07:09:16.910160+00:00",
+  "human_answer": "Approve the narrow offline prerequisite work",
+  "decision_document": {
+    "path": "outputs/step2_closure_assessment_v1/REFERENCE_DEPENDENCY_DECISION.md",
+    "sha256": "f2140a3c273407349dd17b27f783d8840b8938a6d0008fba54c0096ed59be022"
+  },
+  "allowed": "Offline implementation/review only of method/input-transform prerequisites needed before reserved reference production",
+  "excluded": [
+    "Reserved source/label delivery",
+    "New model/inference calls",
+    "Final runtime/provider selection",
+    "Real-data claim execution",
+    "General Steps3\u20134 work beyond the narrow freeze prerequisites",
+    "Waiving source/coverage/reference gates"
+  ]
+}

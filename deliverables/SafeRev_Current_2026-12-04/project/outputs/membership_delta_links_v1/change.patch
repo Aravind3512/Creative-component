@@ -1,0 +1,74 @@
+diff --git a/src/saferev/membership.py b/src/saferev/membership.py
+index 323716e..8830321 100644
+--- a/src/saferev/membership.py
++++ b/src/saferev/membership.py
+@@ -290,6 +290,13 @@ def _ingest(
+                 and (set(a.series_keys) & set(b.series_keys) or set(a.copy_keys) & set(b.copy_keys))
+             ):
+                 link.resolved = True
++        # Keep the complete screening artifact, but do not append unchanged
++        # ledger facts again for every later observation of the same cohort.
++        delta_links = [
++            link
++            for link in links
++            if prior_links.get((link.left, link.right, link.kind, link.evidence)) != link
++        ]
+         _json(
+             run_folder / "screening.json",
+             {
+@@ -322,7 +329,7 @@ def _ingest(
+                 raise ValueError(f"Membership proof changed before commit: {path}")
+         commit = registry.ingest_with_receipt(
+             [n.version for n in incoming],
+-            links,
++            delta_links,
+             actor=actor,
+             role="membership",
+             session=session,
+@@ -344,6 +351,7 @@ def _ingest(
+             "incoming_records": len(incoming),
+             "components": len(components),
+             "new_assignment_keys": commit.assignment_count - assignment_count,
++            "new_link_events": len(delta_links),
+             "component_statuses": [c.status for c in components],
+             "registry_sha256": commit.registry_sha256,
+             "next_metadata_index": {"path": str(index_path), "sha256": _digest(index_path)},
+diff --git a/tests/test_membership.py b/tests/test_membership.py
+index e655e9a..6ea68e1 100644
+--- a/tests/test_membership.py
++++ b/tests/test_membership.py
+@@ -78,6 +78,34 @@ def test_full_cohort_assignment_and_next_index_are_consistent(tmp_path):
+     assert len(list((tmp_path / "run").glob("policy_*.json"))) == 4
+ 
+ 
++def test_later_cohort_does_not_duplicate_unchanged_old_link_events(tmp_path):
++    from saferev.mechanical_groups import screen_links
++
++    f = setup(tmp_path)
++    old = [
++        _cap_node(b"<invalid/>", Path(name), "", "NWS")
++        for name in ("authored-old-a.xml", "authored-old-b.xml")
++    ]
++    edges = screen_links(old)
++    assert len(edges) == 1
++    f[2].ingest([n.version for n in old], edges, actor="test", role="fixture", session="old")
++    index = Path(f[1]["registry_index"]["path"])
++    index.write_text("".join(n.model_dump_json() + "\n" for n in old))
++    f[1]["registry_index"]["sha256"] = sha(index)
++    f[0].write_text(json.dumps(f[1]))
++    result = run(f, tmp_path / "run")
++    retained = [
++        e for e in f[2].events() if e.kind == "LINK" and e.data["evidence"] == edges[0].evidence
++    ]
++    assert len(retained) == 1
++    assert result["new_assignment_keys"] == 1
++    assert all(
++        c.status == "development"
++        for c in f[2].components()
++        if any(n.version.record_id in c.record_ids for n in old)
++    )
++
++
+ def test_omitted_attempts_fail_and_keep_pending_failure_evidence(tmp_path):
+     f = setup(tmp_path)
+     f[1]["all_attempt_ids"] = f[1]["all_attempt_ids"][:-1]

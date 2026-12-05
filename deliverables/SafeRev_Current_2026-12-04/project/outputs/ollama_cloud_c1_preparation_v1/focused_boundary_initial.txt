@@ -1,0 +1,36 @@
+.........................F..................                             [100%]
+=================================== FAILURES ===================================
+_____________ test_raw_response_limit_retains_only_bounded_prefix ______________
+
+annotation = (ResearchPacket(version='research-packet-v1', material_kind='AUTHORED_FIXTURE', context=SourceContext(relation='UPDATE...n='DEFER', operations=[], preserve_ids=[], lifecycle='NONE', reference_indices=[], reason='ANNOTATOR_REASON_SENTINEL'))
+
+    def test_raw_response_limit_retains_only_bounded_prefix(annotation):
+        _, _, payload, _ = annotation
+        retained = []
+    
+        class Oversized(httpx.SyncByteStream):
+            def __iter__(self):
+                yield b'{"message":'
+                yield b"x" * 1_000_001
+    
+        gateway = OfflineCloudPreparation(
+            CloudPreparationConfig(),
+            httpx.MockTransport(lambda r: httpx.Response(200, stream=Oversized())),
+        )
+        with pytest.raises(httpx.DecodingError):
+            gateway.generate(
+                "compact-propose",
+                payload,
+                NativeAssessment.model_json_schema(),
+                timeout=10,
+                raw_sink=retained.append,
+            )
+>       assert b"".join(retained) == b'{"message":'
+E       assert b'{"message":...xxxxxxxxxxxxx' == b'{"message":'
+E         
+E         Use -v to get more diff
+
+tests/test_cloud_preparation.py:325: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_cloud_preparation.py::test_raw_response_limit_retains_only_bounded_prefix
+1 failed, 43 passed in 4.82s

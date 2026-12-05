@@ -1,0 +1,6 @@
+{
+  "old_store_sha256": "2c0e6f8c5934a94d4289ab0d0ba3527296e28b3d2b5eb2bcb04d4d20f5d3067f",
+  "source_checkpoint": "ead00b25857def5a516eb8d2d439ebcd389aaaf0",
+  "historical_permits": "FAIL_CLOSED_UNDER_CHANGED_IMPLEMENTATION",
+  "actual_model_calls": 0
+}

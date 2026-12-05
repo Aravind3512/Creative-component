@@ -1,0 +1,25 @@
+{
+  "status": "ACTUAL_CLOSED_WINDOW_CURRENT_INDEX_INTAKE_PREFLIGHT_PASS",
+  "checked_at_utc": "2026-10-16T07:25:25.365547+00:00",
+  "usage": {
+    "checked_at_utc": "2026-10-16T07:25:16+00:00",
+    "five_hour_used_percent": 49,
+    "weekly_used_percent": 54,
+    "ordinary_usage_allowed": true,
+    "source": "get_usage_limits.rateLimitsByLimitId.codex; 300/10080-minute windows"
+  },
+  "card_sha256": "6eb19101809abb01c00a58974010fcf778eaf8df61d5886f1f080dbbf5165082",
+  "window_closed": true,
+  "capture_store_24_files_unchanged": true,
+  "current_index": {
+    "path": "outputs/membership_runs/seq3-intake-proposed-20261015T173000Z/metadata_index.jsonl",
+    "sha256": "fbc7940d7e02779031f34ec3d56021a205d53087df610283e54e714308dcf6b0"
+  },
+  "prior_index_records": 23550,
+  "all_dependencies_and_static_card_unchanged": true,
+  "registry_before_sha256": "e83bf4448d9e9824db4751c362e2f0cd1a1bcc4c58efefa2a99862fbf70353e2",
+  "protected_tracked_files": 1794,
+  "git_head": "4c419511dcdbeec5f94c86fe98db85f66bf8f69d",
+  "actual_run_not_started": true,
+  "static_rule": "EXPLICIT_REALTIME_VERSION_MATCH_ONLY; no new ZIP/versionless fallback"
+}

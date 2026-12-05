@@ -1,0 +1,469 @@
+{
+  "$defs": {
+    "IntakeIssue": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "title": "Path",
+          "type": "string"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path",
+        "reason"
+      ],
+      "title": "IntakeIssue",
+      "type": "object"
+    },
+    "MetadataNode": {
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "$ref": "#/$defs/VersionRecord"
+        },
+        "copy_keys": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Copy Keys",
+          "type": "array"
+        },
+        "native_version_keys": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Native Version Keys",
+          "type": "array"
+        },
+        "series_keys": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Series Keys",
+          "type": "array"
+        },
+        "possible_keys": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Possible Keys",
+          "type": "array"
+        },
+        "parent_keys": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Parent Keys",
+          "type": "array"
+        },
+        "unknown_scope": {
+          "default": true,
+          "title": "Unknown Scope",
+          "type": "boolean"
+        },
+        "scope_key": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Scope Key"
+        }
+      },
+      "required": [
+        "version"
+      ],
+      "title": "MetadataNode",
+      "type": "object"
+    },
+    "RecordAcceptance": {
+      "additionalProperties": false,
+      "properties": {
+        "record_id": {
+          "title": "Record Id",
+          "type": "string"
+        },
+        "source_checks_passed": {
+          "default": false,
+          "title": "Source Checks Passed",
+          "type": "boolean"
+        },
+        "exclusions": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Exclusions",
+          "type": "array"
+        },
+        "context_gaps": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Context Gaps",
+          "type": "array"
+        },
+        "membership_status": {
+          "const": "REQUIRE_COMPLETE_COHORT_SCREENING",
+          "default": "REQUIRE_COMPLETE_COHORT_SCREENING",
+          "title": "Membership Status",
+          "type": "string"
+        },
+        "benchmark_eligibility": {
+          "const": "NOT_ASSESSED",
+          "default": "NOT_ASSESSED",
+          "title": "Benchmark Eligibility",
+          "type": "string"
+        }
+      },
+      "required": [
+        "record_id"
+      ],
+      "title": "RecordAcceptance",
+      "type": "object"
+    },
+    "StaticScope": {
+      "additionalProperties": false,
+      "properties": {
+        "dataset_id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Dataset Id",
+          "type": "string"
+        },
+        "feed_version": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Feed Version",
+          "type": "string"
+        },
+        "zip_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Zip Sha256",
+          "type": "string"
+        },
+        "context_receipt_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Context Receipt Sha256",
+          "type": "string"
+        },
+        "realtime_endpoint": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Realtime Endpoint",
+          "type": "string"
+        },
+        "valid_from": {
+          "format": "date-time",
+          "title": "Valid From",
+          "type": "string"
+        },
+        "valid_until": {
+          "format": "date-time",
+          "title": "Valid Until",
+          "type": "string"
+        },
+        "proof": {
+          "enum": [
+            "PUBLISHER_DECLARED_LINKAGE",
+            "REALTIME_VERSION_MATCH"
+          ],
+          "title": "Proof",
+          "type": "string"
+        }
+      },
+      "required": [
+        "dataset_id",
+        "feed_version",
+        "zip_sha256",
+        "context_receipt_sha256",
+        "realtime_endpoint",
+        "valid_from",
+        "valid_until",
+        "proof"
+      ],
+      "title": "StaticScope",
+      "type": "object"
+    },
+    "StructuralIntake": {
+      "additionalProperties": false,
+      "properties": {
+        "attempt_id": {
+          "title": "Attempt Id",
+          "type": "string"
+        },
+        "config_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Config Sha256",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "BOUND_STRUCTURAL_ONLY",
+            "CAPTURE_UNUSABLE"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "retained_receipt": {
+          "additionalProperties": true,
+          "title": "Retained Receipt",
+          "type": "object"
+        },
+        "material_hashes": {
+          "additionalProperties": {
+            "pattern": "^[0-9a-f]{64}$",
+            "type": "string"
+          },
+          "title": "Material Hashes",
+          "type": "object"
+        },
+        "nodes": {
+          "items": {
+            "$ref": "#/$defs/MetadataNode"
+          },
+          "title": "Nodes",
+          "type": "array"
+        },
+        "issues": {
+          "items": {
+            "$ref": "#/$defs/IntakeIssue"
+          },
+          "title": "Issues",
+          "type": "array"
+        },
+        "automatic_assignment": {
+          "const": false,
+          "default": false,
+          "title": "Automatic Assignment",
+          "type": "boolean"
+        },
+        "benchmark_eligibility": {
+          "const": "NOT_ASSESSED",
+          "default": "NOT_ASSESSED",
+          "title": "Benchmark Eligibility",
+          "type": "string"
+        }
+      },
+      "required": [
+        "attempt_id",
+        "config_sha256",
+        "status",
+        "retained_receipt",
+        "material_hashes"
+      ],
+      "title": "StructuralIntake",
+      "type": "object"
+    },
+    "VersionFields": {
+      "additionalProperties": false,
+      "properties": {
+        "family": {
+          "enum": [
+            "NWS",
+            "IPAWS",
+            "GTFS_RT",
+            "WZDX"
+          ],
+          "title": "Family",
+          "type": "string"
+        },
+        "publisher": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Publisher"
+        },
+        "stream": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Stream"
+        },
+        "source_spec": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Source Spec"
+        },
+        "static_feed_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Static Feed Version"
+        },
+        "source_identity": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Source Identity"
+        },
+        "raw_sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Raw Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "family",
+        "publisher",
+        "stream",
+        "source_spec",
+        "static_feed_version",
+        "source_identity",
+        "raw_sha256"
+      ],
+      "title": "VersionFields",
+      "type": "object"
+    },
+    "VersionRecord": {
+      "additionalProperties": false,
+      "properties": {
+        "record_id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Record Id",
+          "type": "string"
+        },
+        "fields": {
+          "$ref": "#/$defs/VersionFields"
+        },
+        "raw_path": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Raw Path",
+          "type": "string"
+        },
+        "origin": {
+          "enum": [
+            "EXPOSED_LEGACY",
+            "FIXTURE",
+            "REAL_PUBLIC_CAPTURE"
+          ],
+          "title": "Origin",
+          "type": "string"
+        },
+        "exposure": {
+          "default": "UNVERIFIED",
+          "enum": [
+            "SEMANTIC",
+            "STRUCTURAL",
+            "UNVERIFIED"
+          ],
+          "title": "Exposure",
+          "type": "string"
+        },
+        "source_policy_ready": {
+          "default": false,
+          "title": "Source Policy Ready",
+          "type": "boolean"
+        },
+        "unresolved_membership": {
+          "default": true,
+          "title": "Unresolved Membership",
+          "type": "boolean"
+        },
+        "reasons": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Reasons",
+          "type": "array"
+        }
+      },
+      "required": [
+        "record_id",
+        "fields",
+        "raw_path",
+        "origin"
+      ],
+      "title": "VersionRecord",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "intake": {
+      "$ref": "#/$defs/StructuralIntake"
+    },
+    "records": {
+      "items": {
+        "$ref": "#/$defs/RecordAcceptance"
+      },
+      "title": "Records",
+      "type": "array"
+    },
+    "proof_paths_hashes": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Proof Paths Hashes",
+      "type": "object"
+    },
+    "static_scope": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/StaticScope"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "automatic_assignment": {
+      "const": false,
+      "default": false,
+      "title": "Automatic Assignment",
+      "type": "boolean"
+    },
+    "eligible_real_pairs": {
+      "const": 0,
+      "default": 0,
+      "title": "Eligible Real Pairs",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "intake",
+    "records",
+    "proof_paths_hashes"
+  ],
+  "title": "SourceAcceptance",
+  "type": "object"
+}

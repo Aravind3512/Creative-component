@@ -1,0 +1,44 @@
+[
+  {
+    "event_id": "cfbddeb6-9298-4076-901f-e609dc9c30b9",
+    "when": "2026-10-19T19:34:06.747952Z",
+    "actor": "research-view-projector-v1",
+    "role": "trusted-selected-feature-transform",
+    "session": "075e70366a2392c7218a7c6771f9e7b3e5125e119262f844ccaad83c31501664",
+    "kind": "PROJECTION",
+    "data": {
+      "authorization_event_id": null,
+      "failure_type": null,
+      "membership_sha256": "44874b3332d66076db6d59d8df1f4e088078f79a89b3a1e8d09b8cb7e81168ed",
+      "parent_sha256": "729ad0060151ed63cf0c7d01eceabc2a1064a5283a67ae8cc552f1b09834c020",
+      "phase": "AUTHORIZED",
+      "proof_sha256": "075e70366a2392c7218a7c6771f9e7b3e5125e119262f844ccaad83c31501664",
+      "record_id": "record-0",
+      "record_sha256": "a280df17a1ba3623132411744c0b697a7df903497a2451c69ef6aa6283299d5c",
+      "transformation_sha256": "45ebd205c941e484374cc99294095f56e244fbcfc05b3b49cea5ead9cca74703",
+      "version": "selected-feature-projection-v1",
+      "view_sha256": null
+    }
+  },
+  {
+    "event_id": "29697c02-216a-43d2-9e55-aa7f43cc2591",
+    "when": "2026-10-19T19:34:06.754479Z",
+    "actor": "research-view-projector-v1",
+    "role": "trusted-selected-feature-transform",
+    "session": "075e70366a2392c7218a7c6771f9e7b3e5125e119262f844ccaad83c31501664",
+    "kind": "PROJECTION",
+    "data": {
+      "authorization_event_id": "cfbddeb6-9298-4076-901f-e609dc9c30b9",
+      "failure_type": null,
+      "membership_sha256": "44874b3332d66076db6d59d8df1f4e088078f79a89b3a1e8d09b8cb7e81168ed",
+      "parent_sha256": "729ad0060151ed63cf0c7d01eceabc2a1064a5283a67ae8cc552f1b09834c020",
+      "phase": "DELIVERED",
+      "proof_sha256": "075e70366a2392c7218a7c6771f9e7b3e5125e119262f844ccaad83c31501664",
+      "record_id": "record-0",
+      "record_sha256": "a280df17a1ba3623132411744c0b697a7df903497a2451c69ef6aa6283299d5c",
+      "transformation_sha256": "45ebd205c941e484374cc99294095f56e244fbcfc05b3b49cea5ead9cca74703",
+      "version": "selected-feature-projection-v1",
+      "view_sha256": "76760dcd93310a323c3f7e3fe3c18d6939907d5c5060ed8d3d2abc91d586e146"
+    }
+  }
+]

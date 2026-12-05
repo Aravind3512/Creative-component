@@ -1,0 +1,32 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+______ test_changed_catalog_scope_cannot_commit_against_old_claimed_scope ______
+
+pg = <saferev.operations.postgres.PostgresStore object at 0x10c001010>
+bridge = <test_postgres_operations.Bridge object at 0x10c000ec0>
+
+    def test_changed_catalog_scope_cannot_commit_against_old_claimed_scope(pg, bridge):
+        first = authored_source("WZDX", 1)[0]
+        pg.ingest(first)
+        process_item(pg, pg.claim(datetime.now(UTC)), AuthoredControl(), allow_apply=True)
+        pg.ingest(authored_source("WZDX", 2)[0])
+        item = pg.claim(datetime.now(UTC))
+    
+        class ConcurrentScope(AuthoredControl):
+            def generate(self, stage, payload, sink):
+                result = super().generate(stage, payload, sink)
+                if stage == "verification":
+                    bridge.execute(
+                        "UPDATE saferev_ops.op_catalog SET scope=%s WHERE entity=%s",
+                        ('{"road_names":"CONCURRENT_SCOPE"}', item.entity_key),
+                    )
+                return result
+    
+>       with pytest.raises(ValueError, match="scope"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests/test_postgres_operations.py:387: Failed
+=========================== short test summary info ============================
+FAILED tests/test_postgres_operations.py::test_changed_catalog_scope_cannot_commit_against_old_claimed_scope
+1 failed, 27 deselected in 4.64s

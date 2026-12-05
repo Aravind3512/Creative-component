@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+    <identifier>urn:oid:2.49.0.1.840.0.131bc9690277476af4689c34f97c3220e7f39576.002.1</identifier>
+    <sender>w-nws.webmaster@noaa.gov</sender>
+    <sent>2026-10-13T12:49:00-05:00</sent>
+    <status>Actual</status>
+    <msgType>Update</msgType>
+    <source>211803 v2.3.0</source>
+    <scope>Public</scope>
+    <code>IPAWSv1.0</code>
+    <references>w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.ee51771b7f39fc3642f77d6af490a05ead92ef09.001.1,2026-10-13T02:15:00-05:00</references>
+    <info>
+        <language>en-US</language>
+        <category>Met</category>
+        <event>Flood Watch</event>
+        <responseType>Prepare</responseType>
+        <urgency>Future</urgency>
+        <severity>Severe</severity>
+        <certainty>Possible</certainty>
+        <eventCode>
+            <valueName>SAME</valueName>
+            <value>FFA</value>
+        </eventCode>
+        <eventCode>
+            <valueName>NationalWeatherService</valueName>
+            <value>FAA</value>
+        </eventCode>
+        <effective>2026-10-13T12:49:00-05:00</effective>
+        <onset>2026-10-13T17:00:00-05:00</onset>
+        <expires>2026-10-14T07:30:00-05:00</expires>
+        <senderName>NWS Wichita KS</senderName>
+        <headline>Flood Watch issued October 13 at 12:49PM CDT until October 15 at 1:00PM CDT by NWS Wichita KS</headline>
+        <description>* WHAT...Flooding caused by excessive rainfall continues to be
+possible.
+
+* WHERE...Portions of central, east central, south central, and
+southeast Kansas, including the following counties, in central
+Kansas, Marion and McPherson. In east central Kansas, Chase. In
+south central Kansas, Butler, Harvey, Kingman, Reno and Sedgwick.
+In southeast Kansas, Allen, Greenwood and Woodson.
+
+* WHEN...From 5 PM CDT this afternoon through Thursday afternoon.
+
+* IMPACTS...Excessive runoff may result in flooding of rivers,
+creeks, streams, and other low-lying and flood-prone locations.
+
+* ADDITIONAL DETAILS...
+- Showers and storms producing heavy rainfall are expected to
+develop late this afternoon and become more numerous this evening
+into Wednesday morning. Another around of heavy rain is then
+expected Wednesday evening into Thursday morning, with the Flint
+Hills into southeast Kansas having the higher chances to see
+flooding.
+- http://www.weather.gov/safety/flood
+</description>
+        <instruction>You should monitor later forecasts and be alert for possible Flood
+Warnings. Those living in areas prone to flooding should be prepared
+to take action should flooding develop.</instruction>
+        <web>http://www.weather.gov</web>
+        <parameter>
+            <valueName>AWIPSidentifier</valueName>
+            <value>FFAICT</value>
+        </parameter>
+        <parameter>
+            <valueName>WMOidentifier</valueName>
+            <value>WGUS63 KICT 131749</value>
+        </parameter>
+        <parameter>
+            <valueName>NWSheadline</valueName>
+            <value>FLOOD WATCH NOW IN EFFECT FROM 5 PM CDT THIS AFTERNOON THROUGH THURSDAY AFTERNOON</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>EAS</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>NWEM</value>
+        </parameter>
+        <parameter>
+            <valueName>EAS-ORG</valueName>
+            <value>WXR</value>
+        </parameter>
+        <parameter>
+            <valueName>VTEC</valueName>
+            <value>/O.EXT.KICT.FA.A.0008.261013T2200Z-261015T1800Z/</value>
+        </parameter>
+        <parameter>
+            <valueName>eventEndingTime</valueName>
+            <value>2026-10-15T13:00:00-05:00</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>CMAS</value>
+        </parameter>
+        <area>
+            <areaDesc>McPherson; Marion; Chase; Reno; Harvey; Butler; Greenwood; Woodson; Allen; Kingman; Sedgwick</areaDesc>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>020113</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>020115</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>020017</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>020155</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>020079</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>020015</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>020073</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>020207</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>020001</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>020095</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>020173</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>KSZ051</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>KSZ052</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>KSZ053</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>KSZ067</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>KSZ068</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>KSZ069</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>KSZ070</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>KSZ071</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>KSZ072</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>KSZ082</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>KSZ083</value>
+            </geocode>
+        </area>
+    </info>
+</alert>

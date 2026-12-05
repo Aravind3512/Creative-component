@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "source_base_commit": "6dad12dcb8dcdd0f712a71a6781f0c9f5b145cdd",
+  "source_pin": "source_manifest.json; verified finite controller changes saved in same checkpoint",
+  "runtime_files": 170,
+  "packaged_modules_resources": 158,
+  "wheel": "saferev-0.2.0-py3-none-any.whl",
+  "wheel_bytes": 427044,
+  "wheel_sha256": "0f7e37d4a3ec1c6597fd05527eee1fb5c50802ba4721701d180ae8ae96d0b985",
+  "source_archive": "runtime-source.tar.gz",
+  "source_sha256": "17c890debf5697a0e9d7fcbc66b2635f51749e443405b553493d64143d61818e",
+  "regular_offline_target_install": "PASS",
+  "installed_smoke_retry": "PASS",
+  "initial_smoke": "FAILED_HARNESS_BLOCKED_MOCK_HTTPX_CLIENT; original script/logs retained",
+  "actual_http_transport_construction_forbidden": true,
+  "dependency_environment": "REUSED_EXISTING_MACOS_DEPENDENCIES",
+  "existing_venv_modified": false,
+  "clean_linux_install": "NOT_RUN",
+  "source_model_cloud_calls": 0
+}

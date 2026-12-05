@@ -1,0 +1,134 @@
+{
+  "search": {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"qn_rule\":\"qn = qn_prefix == \\\"\\\" ? name : qn_prefix + \\\".\\\" + name\",\"cols\":[\"name\",\"label\",\"lines\",\"in\",\"out\"],\"groups\":[{\"qn_prefix\":\"Users-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.mechanical_groups\",\"file\":\"saferev/mechanical_groups.py\",\"rows\":[[\"MetadataNode\",\"Class\",\"23-32\",6,0]]},{\"qn_prefix\":\"Users-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.group_registry.GroupRegistry\",\"file\":\"saferev/group_registry.py\",\"rows\":[[\"components\",\"Method\",\"315-414\",6,13]]},{\"qn_prefix\":\"Users-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.mechanical_groups\",\"file\":\"saferev/mechanical_groups.py\",\"rows\":[[\"screen_links\",\"Function\",\"40-118\",1,4]]}],\"total\":3,\"returned\":3,\"count\":3,\"has_more\":false,\"truncated\":false}"
+        }
+      ],
+      "structuredContent": {
+        "qn_rule": "qn = qn_prefix == \"\" ? name : qn_prefix + \".\" + name",
+        "cols": [
+          "name",
+          "label",
+          "lines",
+          "in",
+          "out"
+        ],
+        "groups": [
+          {
+            "qn_prefix": "Users-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.mechanical_groups",
+            "file": "saferev/mechanical_groups.py",
+            "rows": [
+              [
+                "MetadataNode",
+                "Class",
+                "23-32",
+                6,
+                0
+              ]
+            ]
+          },
+          {
+            "qn_prefix": "Users-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.group_registry.GroupRegistry",
+            "file": "saferev/group_registry.py",
+            "rows": [
+              [
+                "components",
+                "Method",
+                "315-414",
+                6,
+                13
+              ]
+            ]
+          },
+          {
+            "qn_prefix": "Users-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.mechanical_groups",
+            "file": "saferev/mechanical_groups.py",
+            "rows": [
+              [
+                "screen_links",
+                "Function",
+                "40-118",
+                1,
+                4
+              ]
+            ]
+          }
+        ],
+        "total": 3,
+        "returned": 3,
+        "count": 3,
+        "has_more": false,
+        "truncated": false
+      },
+      "isError": false
+    }
+  },
+  "coverage": {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"project\":\"Users-aravindadari-Documents-Codex-2026-09-20-i-a-src\",\"signal\":\"best_effort\",\"indexed_at\":\"2026-10-15T05:20:55Z\",\"metadata\":{\"generation\":\"2026-10-15T05:20:55Z\",\"index_mode\":\"full\",\"recorded_at\":\"2026-10-15T05:20:55Z\",\"recording_status\":\"complete\",\"ignored_files_stored\":0,\"ignored_files_total\":0,\"hash_records_complete\":true,\"coverage_version\":3,\"generation_matches\":true},\"paths\":[{\"requested_path\":\"saferev/group_registry.py\",\"path\":\"saferev/group_registry.py\",\"status\":\"no_recorded_issue\",\"freshness\":\"metadata_match\",\"recommended_action\":\"use_graph_with_best_effort_caveat\",\"coverage\":[]},{\"requested_path\":\"saferev/mechanical_groups.py\",\"path\":\"saferev/mechanical_groups.py\",\"status\":\"no_recorded_issue\",\"freshness\":\"metadata_match\",\"recommended_action\":\"use_graph_with_best_effort_caveat\",\"coverage\":[]},{\"requested_path\":\"saferev/metadata_index.py\",\"path\":\"saferev/metadata_index.py\",\"status\":\"no_recorded_issue\",\"freshness\":\"metadata_match\",\"recommended_action\":\"use_graph_with_best_effort_caveat\",\"coverage\":[]}],\"path_total\":3,\"path_returned\":3,\"path_has_more\":false,\"scopes\":[],\"scope_total\":0,\"scope_returned\":0,\"scope_truncated\":false,\"has_more\":false,\"caveat\":\"Best-effort signal only. No recorded issue does not prove graph or source completeness; read flagged source and qualify claims when metadata is changed or unavailable.\"}"
+        }
+      ],
+      "structuredContent": {
+        "project": "Users-aravindadari-Documents-Codex-2026-09-20-i-a-src",
+        "signal": "best_effort",
+        "indexed_at": "2026-10-15T05:20:55Z",
+        "metadata": {
+          "generation": "2026-10-15T05:20:55Z",
+          "index_mode": "full",
+          "recorded_at": "2026-10-15T05:20:55Z",
+          "recording_status": "complete",
+          "ignored_files_stored": 0,
+          "ignored_files_total": 0,
+          "hash_records_complete": true,
+          "coverage_version": 3,
+          "generation_matches": true
+        },
+        "paths": [
+          {
+            "requested_path": "saferev/group_registry.py",
+            "path": "saferev/group_registry.py",
+            "status": "no_recorded_issue",
+            "freshness": "metadata_match",
+            "recommended_action": "use_graph_with_best_effort_caveat",
+            "coverage": []
+          },
+          {
+            "requested_path": "saferev/mechanical_groups.py",
+            "path": "saferev/mechanical_groups.py",
+            "status": "no_recorded_issue",
+            "freshness": "metadata_match",
+            "recommended_action": "use_graph_with_best_effort_caveat",
+            "coverage": []
+          },
+          {
+            "requested_path": "saferev/metadata_index.py",
+            "path": "saferev/metadata_index.py",
+            "status": "no_recorded_issue",
+            "freshness": "metadata_match",
+            "recommended_action": "use_graph_with_best_effort_caveat",
+            "coverage": []
+          }
+        ],
+        "path_total": 3,
+        "path_returned": 3,
+        "path_has_more": false,
+        "scopes": [],
+        "scope_total": 0,
+        "scope_returned": 0,
+        "scope_truncated": false,
+        "has_more": false,
+        "caveat": "Best-effort signal only. No recorded issue does not prove graph or source completeness; read flagged source and qualify claims when metadata is changed or unavailable."
+      },
+      "isError": false
+    }
+  },
+  "exact_source": "group_registry.components and mechanical_groups.screen_links: unresolved plausible mirrors quarantine components; exact structural scope alone is a suspected mirror clue; context transitions cannot erase non-context identity/clock failures."
+}

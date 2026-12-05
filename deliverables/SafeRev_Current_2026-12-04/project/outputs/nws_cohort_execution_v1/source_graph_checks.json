@@ -1,0 +1,63 @@
+{
+  "project": "Users-aravindadari-Documents-Codex-2026-09-20-i-a-src",
+  "scope": "Source tree only; tests/evidence/data not indexed",
+  "index_status": {
+    "content": [
+      {
+        "type": "text",
+        "text": "project: Users-aravindadari-Documents-Codex-2026-09-20-i-a-src\nnodes: 860\nedges: 3655\nstatus: ready\nroot_path: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src\nindexed_at: 2026-10-15T05:20:55Z\nparse_partial:\n  files: 0\n  count: 0\n  truncated: false\nparse_unusable:\n  files: 0\n  count: 0\n  truncated: false\nskipped:\n  files: 0\n  count: 0\n  truncated: false\nnot_indexed:\n  dirs: 0\n  dirs_count: 1\n  files: 0\n  files_count: 0\n  truncated: true\n  dirs_omitted: 1\n"
+      }
+    ],
+    "isError": false
+  },
+  "search": {
+    "content": [
+      {
+        "type": "text",
+        "text": "results: 4  (cols: qn label file lines in out)\n  Users-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.nws_attachment.assess_nws_attachment Function saferev/nws_attachment.py 62-255 1 23\n  Users-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.nws_cohort_audit.audit_nws_import Function saferev/nws_cohort_audit.py 67-243 0 16\n  Users-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.nws_cohort.ingest_nws_cohort Function saferev/nws_cohort.py 79-114 0 3\n  Users-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.sequence_paths.select_structural_sequences Function saferev/sequence_paths.py 78-150 0 8\ntotal: 4\nreturned: 4\nhas_more: false\ntruncated: false\n"
+      }
+    ],
+    "isError": false
+  },
+  "attachment_trace": {
+    "content": [
+      {
+        "type": "text",
+        "text": "function: assess_nws_attachment\ndirection: both\ncallees_total: 21\ncallees_total_relation: eq\ncallees: 21  (rows: name hop; qn = group prefix empty ? name : prefix + \".\" + name; \"\" marks empty prefix)\nUsers-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.cap_policy:\n  CapCaptureContext 1\n  CapSource 1\n  decode_cap 1\nUsers-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.cap_validation:\n  validate_cap_fields 1\nUsers-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.group_registry:\n  Access 1\nUsers-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.group_registry.GroupRegistry:\n  record_access 1\nUsers-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.mechanical_groups:\n  _cap_node 1\n  token 1\nUsers-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.metadata_index:\n  load_registered_index 1\n  screen_registered_intake 1\nUsers-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.nws_attachment:\n  AdvertisementAttachment 1\n  NwsAttachmentAssessment 1\n  _pinned_read 1\nUsers-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.nws_body_binding:\n  bind_nws_body 1\nUsers-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.source_schema:\n  validate_cap_schema 1\nUsers-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.specs.manifest:\n  sha256 1\nUsers-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.specs.wzdx4.0.RoadEventFeature:\n  next 1\nbuiltins.dict:\n  get 1\nbuiltins:\n  len 1\nbuiltins.list:\n  append 1\nbuiltins:\n  str 1\ncallers_total: 1\ncallers_total_relation: eq\ncallers: 1  (cols: qn hop)\n  Users-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.nws_cohort._ingest 1\n"
+      }
+    ],
+    "isError": false
+  },
+  "sequence_trace": {
+    "content": [
+      {
+        "type": "text",
+        "text": "function: select_structural_sequences\ndirection: both\ncallees_total: 5\ncallees_total_relation: eq\ncallees: 5  (cols: qn hop)\n  builtins.len 1\n  builtins.list.append 1\n  builtins.dict.get 1\n  Users-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.specs.manifest.sha256 1\n  Users-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.sequence_paths.StructuralSequence 1\ncallers_total: 0\ncallers_total_relation: eq\ncallers: 0  (cols: qn hop)\n"
+      }
+    ],
+    "isError": false
+  },
+  "coverage": {
+    "content": [
+      {
+        "type": "text",
+        "text": "project: Users-aravindadari-Documents-Codex-2026-09-20-i-a-src\nsignal: best_effort\nindexed_at: 2026-10-15T05:20:55Z\nmetadata:\n  generation: 2026-10-15T05:20:55Z\n  index_mode: full\n  recorded_at: 2026-10-15T05:20:55Z\n  recording_status: complete\n  ignored_files_stored: 0\n  ignored_files_total: 0\n  hash_records_complete: true\n  coverage_version: 3\n  generation_matches: true\npaths: 4  (cols: requested_path path status freshness recommended_action coverage)\n  saferev/nws_attachment.py saferev/nws_attachment.py no_recorded_issue metadata_match use_graph_with_best_effort_caveat []\n  saferev/nws_cohort.py saferev/nws_cohort.py no_recorded_issue metadata_match use_graph_with_best_effort_caveat []\n  saferev/nws_cohort_audit.py saferev/nws_cohort_audit.py no_recorded_issue metadata_match use_graph_with_best_effort_caveat []\n  saferev/sequence_paths.py saferev/sequence_paths.py no_recorded_issue metadata_match use_graph_with_best_effort_caveat []\npath_total: 4\npath_returned: 4\npath_has_more: false\nscopes: 0\nscope_total: 0\nscope_returned: 0\nscope_truncated: false\nhas_more: false\ncaveat: \"Best-effort signal only. No recorded issue does not prove graph or source completeness; read flagged source and qualify claims when metadata is changed or unavailable.\"\n"
+      }
+    ],
+    "isError": false
+  },
+  "sequence_snippet": {
+    "content": [
+      {
+        "type": "text",
+        "text": "name: select_structural_sequences\nqualified_name: Users-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.sequence_paths.select_structural_sequences\nlabel: Function\nfile_path: /Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/sequence_paths.py\nstart_line: 78\nend_line: 150\nsource_mode: full\nsource: |\n  def select_structural_sequences(edges: list[SuccessorEdge]) -> list[StructuralSequence]:\n      \"\"\"Select longest nonbranching paths, then lexicographically smallest key lists.\n  \n      CAP callers supply immediate declared edges only; snapshot callers supply\n      adjacent eligible changed observations only. This algorithm cannot establish\n      those facts from caller assertions, so its result never grants quota credit.\n      Revalidate edited models; reject cross-component identities or any cycle.\n      \"\"\"\n      if len(edges) > 30_000:\n          raise ValueError(\"Sequence input edge bound exceeded\")\n      grouped: dict[tuple[Family, str], set[tuple[str, str]]] = defaultdict(set)\n      membership: dict[tuple[Family, str], str] = {}\n      for raw in edges:\n          edge = SuccessorEdge.model_validate(raw.model_dump())\n          for key in (edge.parent_key, edge.child_key):\n              identity = (edge.family, key)\n              if identity in membership and membership[identity] != edge.component:\n                  raise ValueError(\"A source version appears in different components\")\n              membership[identity] = edge.component\n          grouped[(edge.family, edge.component)].add((edge.parent_key, edge.child_key))\n      if len(membership) > 10_000:\n          raise ValueError(\"Sequence input version bound exceeded\")\n      answer = []\n      for (family, component), relationships in sorted(grouped.items()):\n          children: dict[str, set[str]] = defaultdict(set)\n          indegree: dict[str, int] = {}\n          for parent, child in relationships:\n              children[parent].add(child)\n              indegree.setdefault(parent, 0)\n              indegree[child] = indegree.get(child, 0) + 1\n          ready = [key for key, count in indegree.items() if count == 0]\n          heapq.heapify(ready)\n          order = []\n          while ready:\n              key = heapq.heappop(ready)\n              order.append(key)\n              for child in children[key]:\n                  indegree[child] -= 1\n                  if indegree[child] == 0:\n                      heapq.heappush(ready, child)\n          if len(order) != len(indegree):\n              raise ValueError(\"Cyclic successor graph cannot establish a sequence\")\n          length: dict[str, int] = {}\n          successor: dict[str, str] = {}\n          for key in reversed(order):\n              if children[key]:\n                  best = min(children[key], key=lambda child: (-length[child], child))\n                  successor[key] = best\n                  length[key] = 1 + length[best]\n              else:\n                  length[key] = 1\n          start = min(order, key=lambda key: (-length[key], key))\n          if length[start] < 3:\n              continue\n          path = [start]\n          while path[-1] in successor:\n              path.append(successor[path[-1]])\n          digest = hashlib.sha256(\n              json.dumps(\n                  [family, component, path],\n                  separators=(\",\", \":\"),\n                  ensure_ascii=False,\n              ).encode()\n          ).hexdigest()\n          answer.append(\n              StructuralSequence(\n                  family=family,\n                  component=component,\n                  ordered_version_keys=path,\n                  path_sha256=digest,\n              )\n          )\n      return answer\ncallers: 0\ncallees: 5\n"
+      }
+    ],
+    "isError": false
+  },
+  "limits": [
+    "Best effort; no exhaustive/absence or independent Astra review claim",
+    "Trace maps hashlib.sha256 to specs.manifest.sha256 and builtin next to JSON schema symbol; exact source imports override these false resolutions",
+    "Saved tests and actual projection are external to this source-only graph"
+  ]
+}

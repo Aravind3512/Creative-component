@@ -1,0 +1,32 @@
+{
+  "dependency_hash_matches": {
+    "src/saferev/bounded_http.py": true,
+    "src/saferev/membership.py": true,
+    "src/saferev/group_registry.py": true,
+    "src/saferev/mechanical_groups.py": true,
+    "src/saferev/metadata_index.py": true,
+    "src/saferev/source_acceptance.py": true,
+    "src/saferev/fresh_intake.py": true,
+    "src/saferev/static_acceptance.py": true,
+    "src/saferev/static_context.py": true,
+    "src/saferev/capture_binding.py": true,
+    "src/saferev/capture_worker.py": true,
+    "src/saferev/cap_carrier.py": true,
+    "src/saferev/cap_policy.py": true,
+    "src/saferev/cap_validation.py": true,
+    "src/saferev/ipaws_context.py": true,
+    "src/saferev/gtfs_policy.py": true,
+    "src/saferev/wzdx_policy.py": true,
+    "src/saferev/source_schema.py": true,
+    "src/saferev/specs/manifest.json": true,
+    "outputs/source_policies_v1/README.md": true,
+    "outputs/evaluation_protocol_v1/protocol.md": true,
+    "src/saferev/nws_body.py": true
+  },
+  "implementation_hash_match": true,
+  "git_head_at_capture": "373751a5f79d22489c60306910d70d70e46cf09d",
+  "all_http_200": true,
+  "no_retry": true,
+  "verification_mode": "metadata/hash only; no semantic display; no production code changes",
+  "prior_code_checks": "647 tests, Ruff, strict Mypy53 files passed at prior checkpoint; not rerun for data-only capture"
+}

@@ -1,0 +1,55 @@
+"""Bounded code-only reproduction from a committed snapshot; no installation/inference."""
+import hashlib,json,os,pathlib,platform,subprocess,sys,tarfile,tempfile,time
+repo=pathlib.Path.cwd()
+out=repo/'outputs/week_one_readiness_2026-10-24'
+commit=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+archive=out/('code-only-'+commit[:12]+'.tar.gz')
+assert not archive.exists()
+subprocess.run(['git','archive','--format=tar.gz','--output='+str(archive),commit,'src','app.py','pyproject.toml','README.md'],check=True,timeout=20)
+program=r'''
+import importlib.metadata,json,pathlib,sqlite3,socket,sys,time
+from saferev.revision import scorecard as module
+from saferev.revision.scorecard_demo import DEMO_PROFILES,demo_scorecard
+from saferev.research_demo import FAMILIES
+root=pathlib.Path(sys.argv[1]).resolve()
+assert pathlib.Path(module.__file__).resolve().is_relative_to(root/'src'),module.__file__
+def forbidden(*args,**kwargs): raise AssertionError('No network or database in clean-source reproduction')
+socket.create_connection=forbidden
+sqlite3.connect=forbidden
+began=time.perf_counter();results=[]
+for family in FAMILIES:
+ for index,profile in enumerate(DEMO_PROFILES,1):
+  score=demo_scorecard(family,profile)
+  results.append({'family':family,'profile':index,'input_sha256':score.input_sha256,'score':score.model_dump(mode='json')})
+print(json.dumps({'import_origin':str(pathlib.Path(module.__file__).resolve()),'results':results,'seconds':time.perf_counter()-began,'dependency_versions':{n:importlib.metadata.version(n) for n in ('pydantic','streamlit','httpx')},'network_and_database_seams':'FORBIDDEN','model_calls':0}))
+'''
+with tempfile.TemporaryDirectory(prefix='saferev-clean-source-') as temporary:
+ root=pathlib.Path(temporary).resolve()/'checkout';root.mkdir()
+ with tarfile.open(archive) as handle:
+  members=handle.getnames()
+  assert all(n.split('/')[0] in ('src','app.py','pyproject.toml','README.md') for n in members)
+  handle.extractall(root,filter='data')
+ assert not any((root/n).exists() for n in ('data','outputs','.git','.venv'))
+ empty=root.parent/'empty-working-directory';empty.mkdir()
+ environment={**os.environ,'PYTHONPATH':str(root/'src'),'PYTHONDONTWRITEBYTECODE':'1'}
+ run=subprocess.run([sys.executable,'-B','-c',program,str(root)],cwd=empty,env=environment,capture_output=True,timeout=30)
+ (out/'clean_source_stdout.json').write_bytes(run.stdout)
+ (out/'clean_source_stderr.txt').write_bytes(run.stderr)
+ assert run.returncode==0,run.stderr
+ proof=json.loads(run.stdout)
+ for item in proof['results']:
+  if item['family']=='WZDX':
+   previous=json.loads((repo/f"outputs/scoped_outcome_scorecard_v1/authored_wzdx_profile_{item['profile']}.json").read_bytes())
+   assert item['score']==previous
+ # Exercise the module CLI from outside the checkout, with the archive's src owning imports.
+ result_file=empty/'scorecard.json'
+ cli=subprocess.run([sys.executable,'-B','-m','saferev.revision.scorecard_demo','--family','WZDX','--profile','Preserve everything','--format','json','--output',str(result_file)],cwd=empty,env=environment,capture_output=True,timeout=20)
+ (out/'clean_cli_stdout.txt').write_bytes(cli.stdout)
+ (out/'clean_cli_stderr.txt').write_bytes(cli.stderr)
+ assert cli.returncode==0,cli.stderr
+ expected=(repo/'outputs/scoped_outcome_scorecard_v1/authored_wzdx_profile_2.json').read_bytes()
+ assert result_file.read_bytes()==expected
+ (out/'clean_cli_result.json').write_bytes(result_file.read_bytes())
+ proof.update({'source_commit':commit,'source_archive_sha256':hashlib.sha256(archive.read_bytes()).hexdigest(),'archive_bytes':archive.stat().st_size,'reproduced_profiles':len(proof.pop('results')),'wzdx_saved_results_match':4,'cli_byte_identical':True,'code_only_snapshot':True,'regular_wheel_install':'NOT_VERIFIED_BUILD_BACKEND_ABSENT','dependency_environment':'REUSED_EXISTING_VENV; NOT_A_FRESH_INSTALL','python':platform.python_version(),'platform':platform.platform(),'no_bytecode_in_snapshot':not any(root.rglob('__pycache__'))})
+(out/'clean_source_verification.json').write_text(json.dumps(proof,indent=2)+'\n')
+print(json.dumps(proof,indent=2))

@@ -1,0 +1,82 @@
+{
+  "status": "PREPARED_NOT_RUN_REQUIRES_SUCCESSFUL_V6_INTAKE_AUDIT_AND_EXACT_EXTERNAL_PIN",
+  "parent": {
+    "path": "outputs/real_wzdx_four_capture_v1/inventory.py",
+    "sha256": "451ffb7db3a26e820a320f87ae09efbada689efde6dccb0b5ffebde7e25702b9"
+  },
+  "derived_script": {
+    "path": "outputs/real_wzdx_five_capture_v1/inventory.py",
+    "sha256": "3ea1878624f998e6a76834863aada64ef3dcc34d7f9417c83d88e567f2b543ff"
+  },
+  "changes": [
+    [
+      "Bind four real WZDx observations",
+      "Bind five real WZDx observations"
+    ],
+    [
+      "outputs/real_wzdx_four_capture_v1",
+      "outputs/real_wzdx_five_capture_v1"
+    ],
+    [
+      "outputs/collection_v4_post_audit_v2/intake_audit.json",
+      "outputs/collection_v6_execution_v1/post_intake_audit_v2/intake_audit.json"
+    ],
+    [
+      "current-chat-four-real-wzdx-observations-20261015-v1",
+      "current-chat-five-real-wzdx-observations-20261016-v1"
+    ],
+    [
+      "FOUR_REAL_WZDX_OBSERVATIONS_CURRENT_GROUP_BOUND_COVERAGE",
+      "FIVE_REAL_WZDX_OBSERVATIONS_CURRENT_GROUP_BOUND_COVERAGE"
+    ],
+    [
+      "\"captures\": 4",
+      "\"captures\": 5"
+    ],
+    [
+      "Whole four-observation inventory",
+      "Whole five-observation inventory"
+    ]
+  ],
+  "database_pins": [
+    "979d31cde2ec7f4a39b9e291b41ec7fcc7c30ce0f982c8548e582fe37d8130a6",
+    "47b8241b78efee155e471b0177b0a61cc2d14a2e631348ddf654cec752ad4029",
+    "d85f569dab7857894f64789b99185d6bdc66fc35068e4287fdad8312df63c8ed",
+    "d983e71a64b9da3dabbde4216518022d7da149f7b4893111af7a955269ed4796",
+    "bbda203ed76aaa5b114949821e63f5846f5a91db57202bdff42d5b9031947559"
+  ],
+  "five_capture_parameters": [
+    [
+      "data/collection_v1/seq3-intake-20261014T051154Z",
+      "b2dcf1a021f84027b35668bd45c06206",
+      "1ef4d4a2e8ec262744ec603f7df7be5b6dd085ea36559556a6efde77a6719fac",
+      "2d99105949d12b3a1c08324b4cd4381dc87b51ecf8cabfd9cc4e71f10fe21cce"
+    ],
+    [
+      "data/collection_v2/seq3-intake-20261014T223936Z",
+      "a18414fa80a24ea981229ec3f836a3b9",
+      "5def070ced150cb3a7687ddb17319f297d96dae3f27e74a28984b525cf07e60a",
+      "af20702f5467970ca71878425a12480d9a807c3922683942554ad6fc00843a00"
+    ],
+    [
+      "data/collection_v2/seq3-intake-proposed-20261015T123000Z",
+      "085875f9f34b4a2487cd12a3f9eb814a",
+      "8aea21cae6ae184410ee5494798d1f9bc08077b05acc7498052efaf11c0b51f4",
+      "cad807faee40b4711b5eacf0994a9459a04abc7ada02ac35eaab8f0acfc6dcb7"
+    ],
+    [
+      "data/collection_v2/seq3-intake-proposed-20261015T173000Z",
+      "d3965f7f72544f5f9bf6b230d549f1e2",
+      "aee845daeff6513f81df7f62d853b97f0a24d5fb3b6756021120336e1144ac20",
+      "8f4f2e8e9fb0543de69cbbb272a2e6d6a87b3eb99bb9af3c064719a6549fd2e6"
+    ],
+    [
+      "data/collection_v2/seq3-intake-proposed-20261016T065500Z",
+      "2206223e267e48da92ee6cfba076af1a",
+      "ac183aa36a323d34447568224c5553d45084609c652a77071c7599b956a52f20",
+      "e88859170408abc548ab7f5d67236152c0020a37010da65afa92713051f48903"
+    ]
+  ],
+  "preserved": "All original receipt/policy/native-version/current-index/exposure/component/sequence gates; no source interpretation, grouping or eligibility rule changed.",
+  "current_intake_still_pending": true
+}

@@ -1,0 +1,16 @@
+{
+  "version": "bounded-retained-feature-admission-v1",
+  "record_ids": [
+    "fresh-capture-record:98a821eacbcfa003d8815d95c70c2d5e5ee3cd4cea9e4173d13237dac742ec60",
+    "fresh-capture-record:a09d7f43fdc1e7ffd5eda89213abb05c8ecfcf090895dd16b7afb6bbce9e54f5"
+  ],
+  "selection": "Reuse the two record IDs fixed before prior pipeline development; no semantic/performance selection",
+  "index_path": "outputs/membership_runs/seq3-intake-v7-sealed-v2/metadata_index.jsonl",
+  "index_sha256": "afab41148f6d57f003d4d96feba1ebacad00962a0052911f76cb207fdd4b4bef",
+  "max_selected_views": 2,
+  "max_model_calls": 0,
+  "no_new_collection": true,
+  "admission_sha256": "1af49c52cac4df245ac4dc157e1022d54d1381801491575bc23a7a891628d181",
+  "transformation_sha256": "45ebd205c941e484374cc99294095f56e244fbcfc05b3b49cea5ead9cca74703",
+  "started_at": "2026-10-19T19:36:11.330782+00:00"
+}

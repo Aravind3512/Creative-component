@@ -1,0 +1,71 @@
+{
+  "manifest_version": "authored-json-locators-v1",
+  "raw_schema": "authored-json-fields-v1",
+  "material_kind": "AUTHORED_FIXTURE",
+  "packet_sha256": "807a1f733c5a0447b05557e871e3938407c797e35f4d2266a1ccba5284c056d7",
+  "transform_sha256": "91e3636beda3087f5940b39a133be8b67ebe80019e64088c9b9ae85c8469cf2d",
+  "derivation_sha256": "807433adde33d6badad370ee8ece79ad86b49fb5428c808a3e1f98478f33aff0",
+  "sources": [
+    {
+      "source": {
+        "family": "WZDX",
+        "message_id": "current",
+        "provider_id": "authored-provider",
+        "raw_sha256": "89002e1ffacb6e2b8a217740d3a724e37ac2f3c1455adcb2f1919150564dc41f",
+        "version_id": "1"
+      },
+      "locators": [
+        {
+          "path": [
+            "fields",
+            0
+          ],
+          "scalar_type": "string",
+          "normalized_field": {
+            "field_path": "status",
+            "field_index": 0
+          }
+        },
+        {
+          "path": [
+            "selector",
+            "status"
+          ],
+          "scalar_type": "string",
+          "normalized_field": null
+        },
+        {
+          "path": [
+            "selector",
+            "reason"
+          ],
+          "scalar_type": "string",
+          "normalized_field": null
+        }
+      ]
+    },
+    {
+      "source": {
+        "family": "WZDX",
+        "message_id": "old",
+        "provider_id": "authored-provider",
+        "raw_sha256": "c071399c5073389bef72f9e6be3f544fff6fbceae9f8c8b1ab3be4b29b4e1837",
+        "version_id": "1"
+      },
+      "locators": [
+        {
+          "path": [
+            "fields",
+            0
+          ],
+          "scalar_type": "string",
+          "normalized_field": {
+            "field_path": "status",
+            "field_index": 0
+          }
+        }
+      ]
+    }
+  ],
+  "execution_authorized": false
+}

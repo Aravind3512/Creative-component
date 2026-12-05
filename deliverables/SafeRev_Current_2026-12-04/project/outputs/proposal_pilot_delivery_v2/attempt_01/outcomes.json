@@ -1,0 +1,60 @@
+{
+  "target_indices": [
+    1,
+    5,
+    9,
+    10,
+    14
+  ],
+  "returned_indices": [
+    1,
+    5,
+    9,
+    10,
+    14
+  ],
+  "attempt_count": 1,
+  "retry_count": 0,
+  "structural_batch_valid": true,
+  "semantic_status": "NOT_EVALUATED",
+  "execution_enabled": false,
+  "claim_state_mutations_executed": false,
+  "isolation_status": "UNVERIFIED; local tool names visible, payloads encrypted",
+  "items": [
+    {
+      "candidate_index": 1,
+      "structural_status": "VALID_FOR_REVIEW",
+      "decision": "APPLY",
+      "semantic_status": "NOT_EVALUATED",
+      "reason": null
+    },
+    {
+      "candidate_index": 5,
+      "structural_status": "VALID_FOR_REVIEW",
+      "decision": "APPLY",
+      "semantic_status": "NOT_EVALUATED",
+      "reason": null
+    },
+    {
+      "candidate_index": 9,
+      "structural_status": "VALID_FOR_REVIEW",
+      "decision": "APPLY",
+      "semantic_status": "NOT_EVALUATED",
+      "reason": null
+    },
+    {
+      "candidate_index": 10,
+      "structural_status": "VALID_FOR_REVIEW",
+      "decision": "APPLY",
+      "semantic_status": "NOT_EVALUATED",
+      "reason": null
+    },
+    {
+      "candidate_index": 14,
+      "structural_status": "VALID_FOR_REVIEW",
+      "decision": "APPLY",
+      "semantic_status": "NOT_EVALUATED",
+      "reason": null
+    }
+  ]
+}

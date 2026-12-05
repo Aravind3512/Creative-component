@@ -1,0 +1,12 @@
+E501 Line too long (137 > 100)
+   --> src/saferev/operations/campaign_store.py:212:101
+    |
+210 | …
+211 | …
+212 | …charged_transport=charged_transport+?,charged_decoded=charged_decoded+? WHERE id=?",
+    |                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+213 | …dentifier),
+214 | …
+    |
+
+Found 2 errors (1 fixed, 1 remaining).

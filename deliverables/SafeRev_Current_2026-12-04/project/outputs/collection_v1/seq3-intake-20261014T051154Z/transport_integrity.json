@@ -1,0 +1,52 @@
+{
+  "metadata_only": true,
+  "source_text_interpreted": false,
+  "rows": [
+    {
+      "attempt_id": "5e3a964da66b41c7af613bd838af4890",
+      "family": "GTFS_RT",
+      "status": "CAPTURED",
+      "http_status": 200,
+      "decoded_bytes": 293555,
+      "transport_bytes": 89811,
+      "encoding": "gzip",
+      "transport_stream_exhausted": true,
+      "capture_completeness": "UNKNOWN"
+    },
+    {
+      "attempt_id": "679a1792ee2d4eadafd58e5b8b2d03d9",
+      "family": "IPAWS",
+      "status": "CAPTURED",
+      "http_status": 200,
+      "decoded_bytes": 1407561,
+      "transport_bytes": 158205,
+      "encoding": "gzip",
+      "transport_stream_exhausted": true,
+      "capture_completeness": "UNKNOWN"
+    },
+    {
+      "attempt_id": "7eee50faad7944ed9ae1cdfe71fee858",
+      "family": "NWS",
+      "status": "CAPTURED",
+      "http_status": 200,
+      "decoded_bytes": 1360525,
+      "transport_bytes": 100142,
+      "encoding": "gzip",
+      "transport_stream_exhausted": true,
+      "capture_completeness": "UNKNOWN"
+    },
+    {
+      "attempt_id": "b2dcf1a021f84027b35668bd45c06206",
+      "family": "WZDX",
+      "status": "CAPTURED",
+      "http_status": 200,
+      "decoded_bytes": 1392232,
+      "transport_bytes": 63032,
+      "encoding": "gzip",
+      "transport_stream_exhausted": true,
+      "capture_completeness": "UNKNOWN"
+    }
+  ],
+  "model_calls": 0,
+  "eligible_real_pairs": 0
+}

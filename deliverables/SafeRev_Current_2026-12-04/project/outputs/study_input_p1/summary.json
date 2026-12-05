@@ -1,0 +1,154 @@
+{
+  "status": "OFFLINE_PREPARATION_COMPLETE_CONTEXT_FIT_UNMEASURED",
+  "started_at": "2026-10-20T17:52:01.708601+00:00",
+  "ended_at": "2026-10-20T17:52:01.889394+00:00",
+  "elapsed_seconds": 0.18042279200744815,
+  "configuration_sha256": "47369f239eb58af195c7ff43afab40da737b3c5adbf64f0fed6e23f346600bd8",
+  "inputs": {
+    "outputs/week_one_operational_o1/manifest.json": "c458bc023f073dd1f88105ab738a363de3ccd89f2dab32c7bfcbbb463c976394",
+    "outputs/wzdx_domain_packet_v1/prepared_real.json": "35fac266e33889d052df53b34024385c4bf3878e33d1ebe4c55c6f6f2be9929d",
+    "outputs/week_one_operational_o1/case_1_result.json": "0c3fd6fe02db1792971f94476f6f87a8dc93e732c2ccd02b2c1ae15d07a4b20e",
+    "outputs/week_one_operational_o1/case_2_result.json": "c8af6d6bc4f42a7f4e1870ea77e74e288c0a9efedcdbff9b0070aa733ff91589",
+    "docs/project/WEEK_ONE_STUDY_INPUT_DECISION_2026-10-20.md": "c4d9ae5043318557158c5f0964a69aac60dcd7fd696bb9715350c163cbd291f5"
+  },
+  "measurements": {
+    "o1_1_annotation": {
+      "original_sha256": "8f406674cea29af3f070deaebda34a3db595eb3463f70afadc703bc3cb4a9f05",
+      "compact_sha256": "dbc34c2b87aced9edc2c45643fdb404efa679eb1a709d6dbf1a28f6a78f19529",
+      "decoded_sha256": "8f406674cea29af3f070deaebda34a3db595eb3463f70afadc703bc3cb4a9f05",
+      "exact_canonical_roundtrip": true,
+      "original_characters": 7442,
+      "original_bytes": 7442,
+      "legacy_source_table_characters": 5396,
+      "compact_characters": 5236,
+      "compact_bytes": 5236,
+      "within_20000_character_bound": true,
+      "encoding": "lossless-study-object-tables-p1",
+      "tables": {
+        "scope": 2,
+        "time": 1
+      },
+      "token_context_fit_4096": "UNMEASURED"
+    },
+    "o1_1_verification": {
+      "original_sha256": "3082308e70a67b00eae5c5f7fd1109084cf164426fd4d514b0edf6c49543a48f",
+      "compact_sha256": "176c1d250f15fef844cd4bf9220b17faa66132c78b37466540790112878a0ebe",
+      "decoded_sha256": "3082308e70a67b00eae5c5f7fd1109084cf164426fd4d514b0edf6c49543a48f",
+      "exact_canonical_roundtrip": true,
+      "original_characters": 11995,
+      "original_bytes": 11995,
+      "legacy_source_table_characters": 8169,
+      "compact_characters": 5647,
+      "compact_bytes": 5647,
+      "within_20000_character_bound": true,
+      "encoding": "lossless-study-object-tables-p1",
+      "tables": {
+        "claim": 2,
+        "scope": 2,
+        "time": 1
+      },
+      "token_context_fit_4096": "UNMEASURED"
+    },
+    "o1_2_annotation": {
+      "original_sha256": "9e1ed5966e2b4f0f938cb520b5ef1bea938ba903e0454df3dd6be561be34f19f",
+      "compact_sha256": "913264c247068af44ddd99f2c51e33741ef537ff627aa80f836fce1d12b8f3fe",
+      "decoded_sha256": "9e1ed5966e2b4f0f938cb520b5ef1bea938ba903e0454df3dd6be561be34f19f",
+      "exact_canonical_roundtrip": true,
+      "original_characters": 7475,
+      "original_bytes": 7475,
+      "legacy_source_table_characters": 5405,
+      "compact_characters": 5245,
+      "compact_bytes": 5245,
+      "within_20000_character_bound": true,
+      "encoding": "lossless-study-object-tables-p1",
+      "tables": {
+        "scope": 2,
+        "time": 1
+      },
+      "token_context_fit_4096": "UNMEASURED"
+    },
+    "o1_2_verification": {
+      "original_sha256": "fd0017eb575fb52990df0bfc7320da2909d2a001665327902a5b007272731950",
+      "compact_sha256": "968c2e157042c573df4500ec05febb261f30b8ef5042a11c63e25d183f0aab1f",
+      "decoded_sha256": "fd0017eb575fb52990df0bfc7320da2909d2a001665327902a5b007272731950",
+      "exact_canonical_roundtrip": true,
+      "original_characters": 12050,
+      "original_bytes": 12050,
+      "legacy_source_table_characters": 8180,
+      "compact_characters": 5656,
+      "compact_bytes": 5656,
+      "within_20000_character_bound": true,
+      "encoding": "lossless-study-object-tables-p1",
+      "tables": {
+        "claim": 2,
+        "scope": 2,
+        "time": 1
+      },
+      "token_context_fit_4096": "UNMEASURED"
+    },
+    "real_annotation": {
+      "original_sha256": "9e3d1e3ed8c4cbb2f6a05c34ee63e00459b25e5cae92d7f7c3c434c7ffb85f37",
+      "compact_sha256": "ed1975e2d22b842725634adf512fe44c0f1649bc010460cca1fdb006eff69739",
+      "decoded_sha256": "9e3d1e3ed8c4cbb2f6a05c34ee63e00459b25e5cae92d7f7c3c434c7ffb85f37",
+      "exact_canonical_roundtrip": true,
+      "original_characters": 29709,
+      "original_bytes": 29713,
+      "legacy_source_table_characters": 18319,
+      "compact_characters": 13552,
+      "compact_bytes": 13556,
+      "within_20000_character_bound": true,
+      "encoding": "lossless-study-object-tables-p1",
+      "tables": {
+        "scope": 2,
+        "time": 1,
+        "citation": 8
+      },
+      "token_context_fit_4096": "UNMEASURED"
+    },
+    "real_verification_authored_shape": {
+      "original_sha256": "ac6b94e30f1e9e8456fe4f68a8ac5a6bb6fc41c1358d60ca1bedaa015ef9f6bb",
+      "compact_sha256": "4963675d706d7dafd73b527f796476ecd7c14927fb23ee47cd252111232dbdac",
+      "decoded_sha256": "ac6b94e30f1e9e8456fe4f68a8ac5a6bb6fc41c1358d60ca1bedaa015ef9f6bb",
+      "exact_canonical_roundtrip": true,
+      "original_characters": 49752,
+      "original_bytes": 49756,
+      "legacy_source_table_characters": 28842,
+      "compact_characters": 14603,
+      "compact_bytes": 14607,
+      "within_20000_character_bound": true,
+      "encoding": "lossless-study-object-tables-p1",
+      "tables": {
+        "claim": 5,
+        "scope": 2,
+        "time": 1,
+        "citation": 8
+      },
+      "token_context_fit_4096": "UNMEASURED"
+    }
+  },
+  "instructions_characters": 511,
+  "context_must_also_include": [
+    "system instructions",
+    "chat template",
+    "schema",
+    "output"
+  ],
+  "tokenizer_packages_present": {
+    "tokenizers": false,
+    "transformers": false,
+    "tiktoken": false,
+    "llama_cpp": false,
+    "sentencepiece": false
+  },
+  "qualification_reservations_unchanged": 12,
+  "study_reservations_unchanged": 0,
+  "model_calls": 0,
+  "registry_writes": 0,
+  "original_parent_reopens": 0,
+  "installations": 0,
+  "allocation_changes": 0,
+  "execution_authorized": false,
+  "model_dispatch_authorized": false,
+  "real_verification_candidate": "AUTHORED_FEASIBILITY_SHAPE_NOT_MODEL_OR_REFERENCE",
+  "remaining_blocker": "Exact token/context fit and new-encoding operation not qualified"
+}

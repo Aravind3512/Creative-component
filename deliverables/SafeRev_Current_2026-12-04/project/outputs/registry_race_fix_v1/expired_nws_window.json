@@ -1,0 +1,13 @@
+{
+  "card_path": "outputs/nws_body_capture_v1/nws_body_card_approved.json",
+  "card_sha256": "97fe8d04a5982dcefa2e8a86d8263ba4c348da130a8011860aade8c649d2b67d",
+  "approved_window_end_utc": "2026-10-14T18:00:00Z",
+  "status": "WINDOW_EXPIRED_WITHOUT_EXECUTION",
+  "capture_store_exists": false,
+  "body_requests_made": 0,
+  "implementation_dependency_pins_changed": [
+    "src/saferev/membership.py",
+    "src/saferev/group_registry.py"
+  ],
+  "action": "Do not execute/extend/rewrite old card; any future run needs an additive current contract and renewed explicit window authorization"
+}

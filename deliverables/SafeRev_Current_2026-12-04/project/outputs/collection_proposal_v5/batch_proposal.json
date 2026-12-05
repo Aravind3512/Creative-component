@@ -1,0 +1,107 @@
+{
+  "version": "step2-5-three-finite-cycle-proposal-v5",
+  "status": "PROPOSED_NOT_AUTHORIZED_FOR_EXECUTION",
+  "created_at_utc": "2026-10-16T00:35:16.878208+00:00",
+  "cycles": [
+    {
+      "cycle": 1,
+      "window_utc": {
+        "starts_at": "2026-10-16T03:30:00+00:00",
+        "ends_at": "2026-10-16T04:00:00+00:00"
+      },
+      "window_chicago": {
+        "starts_at": "2026-10-15T22:30:00-05:00",
+        "ends_at": "2026-10-15T23:00:00-05:00"
+      },
+      "config": {
+        "path": "outputs/collection_proposal_v5/cycle_01/capture_config_proposed.json",
+        "sha256": "19196ee367292f0b9bcbb23f3b8ee8719d6230d368e06ff8eec1fd981f8f3c5c"
+      },
+      "manifest": {
+        "path": "outputs/collection_proposal_v5/cycle_01/collection_manifest_proposed.json",
+        "sha256": "88fa727be730dfc26943eec8ac381620b5c4647c11b7e8514b285a7eb8730961"
+      },
+      "card": {
+        "path": "outputs/collection_proposal_v5/cycle_01/guard_card_proposed.json",
+        "sha256": "7abf0a15ca064009d08cd02e1268b70e1ccfd68dc7c39737d4282a5877cc7ba4"
+      },
+      "fresh_raw_store": "data/collection_v2/seq3-intake-proposed-20261016T033000Z",
+      "live_enabled": false
+    },
+    {
+      "cycle": 2,
+      "window_utc": {
+        "starts_at": "2026-10-16T08:30:00+00:00",
+        "ends_at": "2026-10-16T09:00:00+00:00"
+      },
+      "window_chicago": {
+        "starts_at": "2026-10-16T03:30:00-05:00",
+        "ends_at": "2026-10-16T04:00:00-05:00"
+      },
+      "config": {
+        "path": "outputs/collection_proposal_v5/cycle_02/capture_config_proposed.json",
+        "sha256": "18495c604eb938eb6bc5e56cbfd8f2f81c35643da718971a157e9605e71b9938"
+      },
+      "manifest": {
+        "path": "outputs/collection_proposal_v5/cycle_02/collection_manifest_proposed.json",
+        "sha256": "4c09a4c7fb1180b6e27b17876fa46db9b80cd8d58fbf8957b49292035017fef7"
+      },
+      "card": {
+        "path": "outputs/collection_proposal_v5/cycle_02/guard_card_proposed.json",
+        "sha256": "70e7921c14c9c334248455546371075c0de023261c663a160c3cec4fa0060b46"
+      },
+      "fresh_raw_store": "data/collection_v2/seq3-intake-proposed-20261016T083000Z",
+      "live_enabled": false
+    },
+    {
+      "cycle": 3,
+      "window_utc": {
+        "starts_at": "2026-10-16T13:30:00+00:00",
+        "ends_at": "2026-10-16T14:00:00+00:00"
+      },
+      "window_chicago": {
+        "starts_at": "2026-10-16T08:30:00-05:00",
+        "ends_at": "2026-10-16T09:00:00-05:00"
+      },
+      "config": {
+        "path": "outputs/collection_proposal_v5/cycle_03/capture_config_proposed.json",
+        "sha256": "6574c3da4c926f2f7fa6ad864f793fec1cc4473b57a3f4c8ca145724463b6c9d"
+      },
+      "manifest": {
+        "path": "outputs/collection_proposal_v5/cycle_03/collection_manifest_proposed.json",
+        "sha256": "358e569317a0c0485030e62c4efaa4eddab68e199edbe095096fc9e999c6bd48"
+      },
+      "card": {
+        "path": "outputs/collection_proposal_v5/cycle_03/guard_card_proposed.json",
+        "sha256": "946a13b124cf05d3c917ba9fd9b43264d22b047a4610cb4f57b83bd12eea2554"
+      },
+      "fresh_raw_store": "data/collection_v2/seq3-intake-proposed-20261016T133000Z",
+      "live_enabled": false
+    }
+  ],
+  "per_cycle": {
+    "get_attempts_max": 4,
+    "wall_seconds_max": 120,
+    "request_timeout_seconds": 20,
+    "response_transport_bytes_max": 20000000,
+    "response_decoded_bytes_max": 20000000,
+    "aggregate_transport_bytes_max": 80000000,
+    "aggregate_decoded_charge_bytes_max": 80000000,
+    "retries": 0,
+    "redirects": false,
+    "model_calls": 0,
+    "claim_changes": 0
+  },
+  "entire_batch_maxima": {
+    "cycles": 3,
+    "get_attempts": 12,
+    "wall_seconds": 360,
+    "aggregate_transport_bytes": 240000000,
+    "aggregate_decoded_charge_bytes": 240000000
+  },
+  "existing_schedule_only": true,
+  "worker_or_new_service_started": false,
+  "approval_gate": "Explicit approval of all3 fixed cycles or firstcycle only. Approval creates additive enabled childconfig/manifest/cards preserving all proposed bytes/pins. Never roll an expired/missed window forward or infer renewed approval.",
+  "usage_gate": "Each cycle rechecks actual300/10080minute usage; stop at80%/65% used, wrap75%/60%, defer if meter unavailable. No reset/spending. Approval does not override this gate.",
+  "postcapture_gate": "Each rawstore is single-use. Verify bytes; afterwindow closes create a separate then-current index/dependency-bound intake card, preserve original result and post-audit. Reuse corrected pinned-prior-count verifier pattern, never stale19768literal. No inherited readiness/reference/coverage credit."
+}

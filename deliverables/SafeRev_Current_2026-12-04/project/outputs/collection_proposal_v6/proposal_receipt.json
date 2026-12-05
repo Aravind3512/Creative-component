@@ -1,0 +1,35 @@
+{
+  "status": "PROPOSED_DISABLED_NOT_AUTHORIZED",
+  "created_at_utc": "2026-10-16T06:39:57.776823+00:00",
+  "config": {
+    "path": "outputs/collection_proposal_v6/capture_config_proposed.json",
+    "sha256": "a866d1bdbc9aff3450d40c35c972b43bcde280f710e0eb319c96c804b08b2fe6"
+  },
+  "manifest": {
+    "path": "outputs/collection_proposal_v6/collection_manifest_proposed.json",
+    "sha256": "1546be28a01bac645b1d2d58dd8bda03586249b07ac318ba33bd3f3372e4d097"
+  },
+  "guard_card": {
+    "path": "outputs/collection_proposal_v6/guard_card_proposed.json",
+    "sha256": "4125b3d4b1946d0caaf32c8ccb12df1a653e8d6073223fa52529aa2c2f980cd7"
+  },
+  "window_chicago": "October 16, 2026, 1:55\u20132:25 a.m. CDT",
+  "one_cycle_maxima": {
+    "cycles": 1,
+    "dispatch_attempts": 4,
+    "retries": 0,
+    "redirects": false,
+    "wall_seconds": 120,
+    "individual_timeout_seconds": 20,
+    "per_response_transport_bytes": 20000000,
+    "total_transport_bytes": 80000000,
+    "per_response_decoded_bytes": 20000000,
+    "total_decoded_charge_bytes": 80000000
+  },
+  "current_usage_used_percent": {
+    "five_hour": 2,
+    "weekly": 47
+  },
+  "validation": "CaptureConfig/GuardCard schemas, implementation/decoder pins and absent new raw store PASS; no capture invoked",
+  "approval_required": "Explicit approval of this saved card/window; general completion request does not amend earlier fixed-window approvals. Preserve proposal bytes; create additive approved children only after approval."
+}

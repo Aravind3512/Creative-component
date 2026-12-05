@@ -1,0 +1,1 @@
+Typed CAP policy gaps retained as pending context separately from protected hard failures. Focused13 tests2.46s and full692 tests20.90s pass; Ruff, strict Mypy54 files, frozen pilot and saved reproduction pass. No real NWS import/readiness promotion yet.

@@ -1,0 +1,1638 @@
+{
+  "cases": [
+    {
+      "material_kind": "AUTHORED_FIXTURE",
+      "case_id": "authored-WZDX-1",
+      "title": "Changed value",
+      "prior": [
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "authored-WZDX-access",
+          "entity": "AUTHORED-WZDX-ZONE-A",
+          "predicate": "access_status",
+          "value": "CLOSED",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-zone",
+                "identifier": "A",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "NOT_APPLICABLE",
+            "identifiers": [],
+            "reason": "Authored fixture explicitly applies to the whole zone"
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-16T00:00:00Z",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-17T00:00:00Z",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "AUTHORED-FIXTURE",
+            "message_id": "WZDX-authored-event",
+            "version_id": "1",
+            "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "1",
+                "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+              },
+              "field_path": "value",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "CLOSED"
+            }
+          ]
+        },
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "authored-WZDX-access-signage",
+          "entity": "AUTHORED-WZDX-ZONE-A",
+          "predicate": "signage_status",
+          "value": "POSTED",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-zone",
+                "identifier": "A",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "NOT_APPLICABLE",
+            "identifiers": [],
+            "reason": "Authored fixture explicitly applies to the whole zone"
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-16T00:00:00Z",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-17T00:00:00Z",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "AUTHORED-FIXTURE",
+            "message_id": "WZDX-authored-event",
+            "version_id": "1",
+            "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "1",
+                "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+              },
+              "field_path": "signage_status",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "POSTED"
+            }
+          ]
+        }
+      ],
+      "expected": [
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "authored-WZDX-access",
+          "entity": "AUTHORED-WZDX-ZONE-A",
+          "predicate": "access_status",
+          "value": "OPEN",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-zone",
+                "identifier": "A",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "NOT_APPLICABLE",
+            "identifiers": [],
+            "reason": "Authored fixture explicitly applies to the whole zone"
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-16T00:00:00Z",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-17T00:00:00Z",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "AUTHORED-FIXTURE",
+            "message_id": "WZDX-authored-event",
+            "version_id": "2",
+            "raw_sha256": "d4a35466e7fb5bba5ab6c0cd51dfd5cacfcc6fbf52061b8bfb716c7971893c9a"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "2",
+                "raw_sha256": "d4a35466e7fb5bba5ab6c0cd51dfd5cacfcc6fbf52061b8bfb716c7971893c9a"
+              },
+              "field_path": "entity",
+              "field_index": 0,
+              "start": 0,
+              "end": 20,
+              "quote": "AUTHORED-WZDX-ZONE-A"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "2",
+                "raw_sha256": "d4a35466e7fb5bba5ab6c0cd51dfd5cacfcc6fbf52061b8bfb716c7971893c9a"
+              },
+              "field_path": "predicate",
+              "field_index": 0,
+              "start": 0,
+              "end": 13,
+              "quote": "access_status"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "2",
+                "raw_sha256": "d4a35466e7fb5bba5ab6c0cd51dfd5cacfcc6fbf52061b8bfb716c7971893c9a"
+              },
+              "field_path": "value",
+              "field_index": 0,
+              "start": 0,
+              "end": 4,
+              "quote": "OPEN"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "2",
+                "raw_sha256": "d4a35466e7fb5bba5ab6c0cd51dfd5cacfcc6fbf52061b8bfb716c7971893c9a"
+              },
+              "field_path": "geography",
+              "field_index": 0,
+              "start": 0,
+              "end": 133,
+              "quote": "{\"description\":null,\"identifiers\":[{\"identifier\":\"A\",\"kind\":\"geography\",\"namespace\":\"authored-zone\"}],\"reason\":null,\"status\":\"KNOWN\"}"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "2",
+                "raw_sha256": "d4a35466e7fb5bba5ab6c0cd51dfd5cacfcc6fbf52061b8bfb716c7971893c9a"
+              },
+              "field_path": "affected_scope",
+              "field_index": 0,
+              "start": 0,
+              "end": 109,
+              "quote": "{\"identifiers\":[],\"reason\":\"Authored fixture explicitly applies to the whole zone\",\"status\":\"NOT_APPLICABLE\"}"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "2",
+                "raw_sha256": "d4a35466e7fb5bba5ab6c0cd51dfd5cacfcc6fbf52061b8bfb716c7971893c9a"
+              },
+              "field_path": "start_date",
+              "field_index": 0,
+              "start": 0,
+              "end": 20,
+              "quote": "2026-10-16T00:00:00Z"
+            },
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "2",
+                "raw_sha256": "d4a35466e7fb5bba5ab6c0cd51dfd5cacfcc6fbf52061b8bfb716c7971893c9a"
+              },
+              "field_path": "end_date",
+              "field_index": 0,
+              "start": 0,
+              "end": 20,
+              "quote": "2026-10-17T00:00:00Z"
+            }
+          ]
+        },
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "authored-WZDX-access-signage",
+          "entity": "AUTHORED-WZDX-ZONE-A",
+          "predicate": "signage_status",
+          "value": "POSTED",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-zone",
+                "identifier": "A",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "NOT_APPLICABLE",
+            "identifiers": [],
+            "reason": "Authored fixture explicitly applies to the whole zone"
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-16T00:00:00Z",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-17T00:00:00Z",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "AUTHORED-FIXTURE",
+            "message_id": "WZDX-authored-event",
+            "version_id": "2",
+            "raw_sha256": "d4a35466e7fb5bba5ab6c0cd51dfd5cacfcc6fbf52061b8bfb716c7971893c9a"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "2",
+                "raw_sha256": "d4a35466e7fb5bba5ab6c0cd51dfd5cacfcc6fbf52061b8bfb716c7971893c9a"
+              },
+              "field_path": "signage_status",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "POSTED"
+            }
+          ]
+        }
+      ],
+      "expected_decision": "APPLY"
+    },
+    {
+      "material_kind": "AUTHORED_FIXTURE",
+      "case_id": "authored-WZDX-2",
+      "title": "Unchanged update",
+      "prior": [
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "authored-WZDX-access",
+          "entity": "AUTHORED-WZDX-ZONE-A",
+          "predicate": "access_status",
+          "value": "CLOSED",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-zone",
+                "identifier": "A",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "NOT_APPLICABLE",
+            "identifiers": [],
+            "reason": "Authored fixture explicitly applies to the whole zone"
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-16T00:00:00Z",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-17T00:00:00Z",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "AUTHORED-FIXTURE",
+            "message_id": "WZDX-authored-event",
+            "version_id": "1",
+            "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "1",
+                "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+              },
+              "field_path": "value",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "CLOSED"
+            }
+          ]
+        },
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "authored-WZDX-access-signage",
+          "entity": "AUTHORED-WZDX-ZONE-A",
+          "predicate": "signage_status",
+          "value": "POSTED",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-zone",
+                "identifier": "A",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "NOT_APPLICABLE",
+            "identifiers": [],
+            "reason": "Authored fixture explicitly applies to the whole zone"
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-16T00:00:00Z",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-17T00:00:00Z",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "AUTHORED-FIXTURE",
+            "message_id": "WZDX-authored-event",
+            "version_id": "1",
+            "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "1",
+                "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+              },
+              "field_path": "signage_status",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "POSTED"
+            }
+          ]
+        }
+      ],
+      "expected": [
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "authored-WZDX-access",
+          "entity": "AUTHORED-WZDX-ZONE-A",
+          "predicate": "access_status",
+          "value": "CLOSED",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-zone",
+                "identifier": "A",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "NOT_APPLICABLE",
+            "identifiers": [],
+            "reason": "Authored fixture explicitly applies to the whole zone"
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-16T00:00:00Z",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-17T00:00:00Z",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "AUTHORED-FIXTURE",
+            "message_id": "WZDX-authored-event",
+            "version_id": "1",
+            "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "1",
+                "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+              },
+              "field_path": "value",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "CLOSED"
+            }
+          ]
+        },
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "authored-WZDX-access-signage",
+          "entity": "AUTHORED-WZDX-ZONE-A",
+          "predicate": "signage_status",
+          "value": "POSTED",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-zone",
+                "identifier": "A",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "NOT_APPLICABLE",
+            "identifiers": [],
+            "reason": "Authored fixture explicitly applies to the whole zone"
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-16T00:00:00Z",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-17T00:00:00Z",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "AUTHORED-FIXTURE",
+            "message_id": "WZDX-authored-event",
+            "version_id": "1",
+            "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "1",
+                "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+              },
+              "field_path": "signage_status",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "POSTED"
+            }
+          ]
+        }
+      ],
+      "expected_decision": "PRESERVE"
+    },
+    {
+      "material_kind": "AUTHORED_FIXTURE",
+      "case_id": "authored-WZDX-3",
+      "title": "Missing older context",
+      "prior": [
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "authored-WZDX-access",
+          "entity": "AUTHORED-WZDX-ZONE-A",
+          "predicate": "access_status",
+          "value": "CLOSED",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-zone",
+                "identifier": "A",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "NOT_APPLICABLE",
+            "identifiers": [],
+            "reason": "Authored fixture explicitly applies to the whole zone"
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-16T00:00:00Z",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-17T00:00:00Z",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "AUTHORED-FIXTURE",
+            "message_id": "WZDX-authored-event",
+            "version_id": "1",
+            "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "1",
+                "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+              },
+              "field_path": "value",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "CLOSED"
+            }
+          ]
+        },
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "authored-WZDX-access-signage",
+          "entity": "AUTHORED-WZDX-ZONE-A",
+          "predicate": "signage_status",
+          "value": "POSTED",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-zone",
+                "identifier": "A",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "NOT_APPLICABLE",
+            "identifiers": [],
+            "reason": "Authored fixture explicitly applies to the whole zone"
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-16T00:00:00Z",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-17T00:00:00Z",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "AUTHORED-FIXTURE",
+            "message_id": "WZDX-authored-event",
+            "version_id": "1",
+            "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "1",
+                "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+              },
+              "field_path": "signage_status",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "POSTED"
+            }
+          ]
+        }
+      ],
+      "expected": [
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "authored-WZDX-access",
+          "entity": "AUTHORED-WZDX-ZONE-A",
+          "predicate": "access_status",
+          "value": "CLOSED",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-zone",
+                "identifier": "A",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "NOT_APPLICABLE",
+            "identifiers": [],
+            "reason": "Authored fixture explicitly applies to the whole zone"
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-16T00:00:00Z",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-17T00:00:00Z",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "AUTHORED-FIXTURE",
+            "message_id": "WZDX-authored-event",
+            "version_id": "1",
+            "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "1",
+                "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+              },
+              "field_path": "value",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "CLOSED"
+            }
+          ]
+        },
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "authored-WZDX-access-signage",
+          "entity": "AUTHORED-WZDX-ZONE-A",
+          "predicate": "signage_status",
+          "value": "POSTED",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-zone",
+                "identifier": "A",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "NOT_APPLICABLE",
+            "identifiers": [],
+            "reason": "Authored fixture explicitly applies to the whole zone"
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-16T00:00:00Z",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-17T00:00:00Z",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "AUTHORED-FIXTURE",
+            "message_id": "WZDX-authored-event",
+            "version_id": "1",
+            "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "1",
+                "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+              },
+              "field_path": "signage_status",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "POSTED"
+            }
+          ]
+        }
+      ],
+      "expected_decision": "DEFER"
+    }
+  ],
+  "outcomes": [
+    {
+      "case_id": "authored-WZDX-1",
+      "status": "COMPLETED",
+      "decision": "PRESERVE",
+      "intended_after": [
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "authored-WZDX-access",
+          "entity": "AUTHORED-WZDX-ZONE-A",
+          "predicate": "access_status",
+          "value": "CLOSED",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-zone",
+                "identifier": "A",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "NOT_APPLICABLE",
+            "identifiers": [],
+            "reason": "Authored fixture explicitly applies to the whole zone"
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-16T00:00:00Z",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-17T00:00:00Z",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "AUTHORED-FIXTURE",
+            "message_id": "WZDX-authored-event",
+            "version_id": "1",
+            "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "1",
+                "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+              },
+              "field_path": "value",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "CLOSED"
+            }
+          ]
+        },
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "authored-WZDX-access-signage",
+          "entity": "AUTHORED-WZDX-ZONE-A",
+          "predicate": "signage_status",
+          "value": "POSTED",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-zone",
+                "identifier": "A",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "NOT_APPLICABLE",
+            "identifiers": [],
+            "reason": "Authored fixture explicitly applies to the whole zone"
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-16T00:00:00Z",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-17T00:00:00Z",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "AUTHORED-FIXTURE",
+            "message_id": "WZDX-authored-event",
+            "version_id": "1",
+            "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "1",
+                "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+              },
+              "field_path": "signage_status",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "POSTED"
+            }
+          ]
+        }
+      ],
+      "recorded_after": [
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "authored-WZDX-access",
+          "entity": "AUTHORED-WZDX-ZONE-A",
+          "predicate": "access_status",
+          "value": "CLOSED",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-zone",
+                "identifier": "A",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "NOT_APPLICABLE",
+            "identifiers": [],
+            "reason": "Authored fixture explicitly applies to the whole zone"
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-16T00:00:00Z",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-17T00:00:00Z",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "AUTHORED-FIXTURE",
+            "message_id": "WZDX-authored-event",
+            "version_id": "1",
+            "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "1",
+                "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+              },
+              "field_path": "value",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "CLOSED"
+            }
+          ]
+        },
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "authored-WZDX-access-signage",
+          "entity": "AUTHORED-WZDX-ZONE-A",
+          "predicate": "signage_status",
+          "value": "POSTED",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-zone",
+                "identifier": "A",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "NOT_APPLICABLE",
+            "identifiers": [],
+            "reason": "Authored fixture explicitly applies to the whole zone"
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-16T00:00:00Z",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-17T00:00:00Z",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "AUTHORED-FIXTURE",
+            "message_id": "WZDX-authored-event",
+            "version_id": "1",
+            "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "1",
+                "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+              },
+              "field_path": "signage_status",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "POSTED"
+            }
+          ]
+        }
+      ],
+      "reason": "Developer-authored outcome snapshot; no model or executor ran"
+    },
+    {
+      "case_id": "authored-WZDX-2",
+      "status": "COMPLETED",
+      "decision": "PRESERVE",
+      "intended_after": [
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "authored-WZDX-access",
+          "entity": "AUTHORED-WZDX-ZONE-A",
+          "predicate": "access_status",
+          "value": "CLOSED",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-zone",
+                "identifier": "A",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "NOT_APPLICABLE",
+            "identifiers": [],
+            "reason": "Authored fixture explicitly applies to the whole zone"
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-16T00:00:00Z",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-17T00:00:00Z",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "AUTHORED-FIXTURE",
+            "message_id": "WZDX-authored-event",
+            "version_id": "1",
+            "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "1",
+                "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+              },
+              "field_path": "value",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "CLOSED"
+            }
+          ]
+        },
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "authored-WZDX-access-signage",
+          "entity": "AUTHORED-WZDX-ZONE-A",
+          "predicate": "signage_status",
+          "value": "POSTED",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-zone",
+                "identifier": "A",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "NOT_APPLICABLE",
+            "identifiers": [],
+            "reason": "Authored fixture explicitly applies to the whole zone"
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-16T00:00:00Z",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-17T00:00:00Z",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "AUTHORED-FIXTURE",
+            "message_id": "WZDX-authored-event",
+            "version_id": "1",
+            "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "1",
+                "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+              },
+              "field_path": "signage_status",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "POSTED"
+            }
+          ]
+        }
+      ],
+      "recorded_after": [
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "authored-WZDX-access",
+          "entity": "AUTHORED-WZDX-ZONE-A",
+          "predicate": "access_status",
+          "value": "CLOSED",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-zone",
+                "identifier": "A",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "NOT_APPLICABLE",
+            "identifiers": [],
+            "reason": "Authored fixture explicitly applies to the whole zone"
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-16T00:00:00Z",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-17T00:00:00Z",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "AUTHORED-FIXTURE",
+            "message_id": "WZDX-authored-event",
+            "version_id": "1",
+            "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "1",
+                "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+              },
+              "field_path": "value",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "CLOSED"
+            }
+          ]
+        },
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "authored-WZDX-access-signage",
+          "entity": "AUTHORED-WZDX-ZONE-A",
+          "predicate": "signage_status",
+          "value": "POSTED",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-zone",
+                "identifier": "A",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "NOT_APPLICABLE",
+            "identifiers": [],
+            "reason": "Authored fixture explicitly applies to the whole zone"
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-16T00:00:00Z",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-17T00:00:00Z",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "AUTHORED-FIXTURE",
+            "message_id": "WZDX-authored-event",
+            "version_id": "1",
+            "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "1",
+                "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+              },
+              "field_path": "signage_status",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "POSTED"
+            }
+          ]
+        }
+      ],
+      "reason": "Developer-authored outcome snapshot; no model or executor ran"
+    },
+    {
+      "case_id": "authored-WZDX-3",
+      "status": "COMPLETED",
+      "decision": "PRESERVE",
+      "intended_after": [
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "authored-WZDX-access",
+          "entity": "AUTHORED-WZDX-ZONE-A",
+          "predicate": "access_status",
+          "value": "CLOSED",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-zone",
+                "identifier": "A",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "NOT_APPLICABLE",
+            "identifiers": [],
+            "reason": "Authored fixture explicitly applies to the whole zone"
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-16T00:00:00Z",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-17T00:00:00Z",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "AUTHORED-FIXTURE",
+            "message_id": "WZDX-authored-event",
+            "version_id": "1",
+            "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "1",
+                "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+              },
+              "field_path": "value",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "CLOSED"
+            }
+          ]
+        },
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "authored-WZDX-access-signage",
+          "entity": "AUTHORED-WZDX-ZONE-A",
+          "predicate": "signage_status",
+          "value": "POSTED",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-zone",
+                "identifier": "A",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "NOT_APPLICABLE",
+            "identifiers": [],
+            "reason": "Authored fixture explicitly applies to the whole zone"
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-16T00:00:00Z",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-17T00:00:00Z",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "AUTHORED-FIXTURE",
+            "message_id": "WZDX-authored-event",
+            "version_id": "1",
+            "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "1",
+                "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+              },
+              "field_path": "signage_status",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "POSTED"
+            }
+          ]
+        }
+      ],
+      "recorded_after": [
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "authored-WZDX-access",
+          "entity": "AUTHORED-WZDX-ZONE-A",
+          "predicate": "access_status",
+          "value": "CLOSED",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-zone",
+                "identifier": "A",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "NOT_APPLICABLE",
+            "identifiers": [],
+            "reason": "Authored fixture explicitly applies to the whole zone"
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-16T00:00:00Z",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-17T00:00:00Z",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "AUTHORED-FIXTURE",
+            "message_id": "WZDX-authored-event",
+            "version_id": "1",
+            "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "1",
+                "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+              },
+              "field_path": "value",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "CLOSED"
+            }
+          ]
+        },
+        {
+          "contract_version": "scoped-claim-v1",
+          "claim_id": "authored-WZDX-access-signage",
+          "entity": "AUTHORED-WZDX-ZONE-A",
+          "predicate": "signage_status",
+          "value": "POSTED",
+          "active": true,
+          "geography": {
+            "status": "KNOWN",
+            "identifiers": [
+              {
+                "namespace": "authored-zone",
+                "identifier": "A",
+                "kind": "geography"
+              }
+            ],
+            "description": null,
+            "reason": null
+          },
+          "affected_scope": {
+            "status": "NOT_APPLICABLE",
+            "identifiers": [],
+            "reason": "Authored fixture explicitly applies to the whole zone"
+          },
+          "validity_periods": [
+            {
+              "start": {
+                "status": "KNOWN",
+                "instant": "2026-10-16T00:00:00Z",
+                "reason": null
+              },
+              "end": {
+                "status": "KNOWN",
+                "instant": "2026-10-17T00:00:00Z",
+                "reason": null
+              }
+            }
+          ],
+          "source": {
+            "family": "WZDX",
+            "provider_id": "AUTHORED-FIXTURE",
+            "message_id": "WZDX-authored-event",
+            "version_id": "1",
+            "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+          },
+          "citations": [
+            {
+              "source": {
+                "family": "WZDX",
+                "provider_id": "AUTHORED-FIXTURE",
+                "message_id": "WZDX-authored-event",
+                "version_id": "1",
+                "raw_sha256": "7767c38232716087fc29c741d328d0b267817efbb4bcf1ef696170515d2e7e01"
+              },
+              "field_path": "signage_status",
+              "field_index": 0,
+              "start": 0,
+              "end": 6,
+              "quote": "POSTED"
+            }
+          ]
+        }
+      ],
+      "reason": "Developer-authored outcome snapshot; no model or executor ran"
+    }
+  ]
+}

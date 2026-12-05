@@ -1,0 +1,2 @@
+src/saferev/source_views/domain.py:161: error: List comprehension has incompatible type List[dict[str, object]]; expected List[SourceField]  [misc]
+Found 1 error in 1 file (checked 91 source files)

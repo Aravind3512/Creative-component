@@ -1,0 +1,13 @@
+{
+  "full_tests": 603,
+  "full_seconds": 18.14,
+  "guard_tests": "Two new regressions plus existing registry tests",
+  "live_denial": "DENIED_AND_RETAINED_NO_DELIVERY",
+  "actual_source_delivery": false,
+  "files": {
+    "src/saferev/group_registry.py": "cd44f20d5bffb903ed108615c2e12743a83b3a3e18d120785d154994532eb7f4",
+    "tests/test_group_registry.py": "26c7d5fc5cbb84eccba319b10bec38cf1eaf8fdd64e56c285d554d7b445d0262",
+    "outputs/semantic_access_v1/change.json": "95ae674bdb2516e205e12f19198cea8bdd57982896730d6fc2812923ee23538a",
+    "outputs/semantic_access_v1/group_registry_guard.patch": "795f2604cbcd0c2285d9a9cd17a06522ac7f0539f3812b16bbb5a4056aceaf3d"
+  }
+}

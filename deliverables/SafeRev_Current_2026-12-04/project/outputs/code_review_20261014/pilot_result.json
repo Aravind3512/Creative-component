@@ -1,0 +1,9 @@
+{
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "saferev.pilot_protocol"
+  ],
+  "exit_code": 0,
+  "seconds": 1.326
+}

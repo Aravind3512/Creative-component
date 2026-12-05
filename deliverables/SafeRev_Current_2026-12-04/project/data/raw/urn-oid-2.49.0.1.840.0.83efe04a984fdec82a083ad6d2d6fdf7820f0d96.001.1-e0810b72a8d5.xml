@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+    <identifier>urn:oid:2.49.0.1.840.0.83efe04a984fdec82a083ad6d2d6fdf7820f0d96.001.1</identifier>
+    <sender>w-nws.webmaster@noaa.gov</sender>
+    <sent>2026-09-20T19:11:00-05:00</sent>
+    <status>Actual</status>
+    <msgType>Alert</msgType>
+    <source>211803 v2.3.0</source>
+    <scope>Public</scope>
+    <code>IPAWSv1.0</code>
+    <info>
+        <language>en-US</language>
+        <category>Met</category>
+        <event>Flood Advisory</event>
+        <responseType>Avoid</responseType>
+        <urgency>Expected</urgency>
+        <severity>Minor</severity>
+        <certainty>Likely</certainty>
+        <eventCode>
+            <valueName>SAME</valueName>
+            <value>NWS</value>
+        </eventCode>
+        <eventCode>
+            <valueName>NationalWeatherService</valueName>
+            <value>FAY</value>
+        </eventCode>
+        <effective>2026-09-20T19:11:00-05:00</effective>
+        <onset>2026-09-20T19:11:00-05:00</onset>
+        <expires>2026-09-20T21:30:00-05:00</expires>
+        <senderName>NWS Fort Worth TX</senderName>
+        <headline>Flood Advisory issued September 20 at 7:11PM CDT until September 20 at 9:30PM CDT by NWS Fort Worth TX</headline>
+        <description>* WHAT...Flooding caused by excessive rainfall is expected.
+
+* WHERE...Fannin County in north central Texas...
+Southern Grayson County in north central Texas...
+
+* WHEN...Until 930 PM CDT.
+
+* IMPACTS...Minor flooding in low-lying and poor drainage areas.
+Dangerous flows over low-water crossings. Ponding of water in urban
+or other areas is occurring or is imminent.
+
+* ADDITIONAL DETAILS...
+- At 710 PM CDT, Doppler radar indicated heavy rain due to
+thunderstorms. Overflowing poor drainage areas will cause minor
+flooding in the advisory area.
+- Some locations that will experience flooding include...
+Sherman, Bonham, Van Alstyne, Howe, Leonard, Honey Grove,
+Whitewright, Gunter, Bells, Tom Bean, Savoy, Ector, Trenton, Dodd
+City, Ravenna, Dorchester, Randolph, Valley Lake, Bonham State
+Park and Lake Bonham.
+</description>
+        <instruction>Turn around, don't drown when encountering flooded roads. Most flood
+deaths occur in vehicles.
+
+Be aware of your surroundings and do not drive on flooded roads.</instruction>
+        <web>http://www.weather.gov</web>
+        <parameter>
+            <valueName>AWIPSidentifier</valueName>
+            <value>FLSFWD</value>
+        </parameter>
+        <parameter>
+            <valueName>WMOidentifier</valueName>
+            <value>WGUS84 KFWD 210011</value>
+        </parameter>
+        <parameter>
+            <valueName>NWSheadline</valueName>
+            <value>FLOOD ADVISORY IN EFFECT UNTIL 930 PM CDT THIS EVENING</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>EAS</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>NWEM</value>
+        </parameter>
+        <parameter>
+            <valueName>VTEC</valueName>
+            <value>/O.NEW.KFWD.FA.Y.0122.260921T0011Z-260921T0230Z/</value>
+        </parameter>
+        <parameter>
+            <valueName>eventEndingTime</valueName>
+            <value>2026-09-20T21:30:00-05:00</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>CMAS</value>
+        </parameter>
+        <area>
+            <areaDesc>Fannin, TX; Grayson, TX</areaDesc>
+            <polygon>33.5,-96.94 33.63,-96.83 33.59,-96.7 33.62,-96.52 33.76,-96.41 33.69,-96.35 33.7,-96.32 33.76,-96.3 33.76,-96.18 33.84,-96.15 33.86,-96.03 33.84,-96.02 33.87,-96.0 33.86,-95.95 33.89,-95.94 33.84,-95.85 33.41,-95.86 33.34,-96.38 33.4,-96.39 33.42,-96.94 33.5,-96.94</polygon>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048147</value>
+            </geocode>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>048181</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXC147</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>TXC181</value>
+            </geocode>
+        </area>
+    </info>
+</alert>

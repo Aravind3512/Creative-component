@@ -1,3 +1,30 @@
+## December 4 — Current delivery compiled and regression verified
+
+User requested one structured current-only folder covering code, necessary data and
+final documents, and selected series packaging. Scope is copy-only; originals,
+existing modified database/untracked captures and research gates are preserved.
+Detailed prompt: outputs/current_delivery_2026-12-04/PACKAGING_PROMPT.md. Delivery:
+deliverables/SafeRev_Current_2026-12-04/. No application feature or activation work.
+
+Current copy:3,240 source files plus generated manifests/receipts. Exact copied-byte
+checks,23start-page links and158wheel/source resources pass. Complete registry gzip/decompressed
+hashes match; earlier registry/derived snapshots and superseded package/design/deck
+candidates are omitted from the copy only. Week6/8 originals and an unsubmitted
+Week15draft are included; missing reporting periods are not fabricated.
+One completed24.6MBstatic-context partial.body is byte-identical to its retained
+final raw object and is omitted as redundant; original source files stay in place.
+Packaging helpers Ruff/strict Mypy pass; copied project maintained Ruff and strict
+Mypy137files pass. Final isolated full pytest1484pass/41skip/21subtests46.85s.
+Initial1483pass/one sandbox localhost-bind failure and targeted retry1pass remain
+retained.40optional PostgreSQL-WASM checks skip because their local dependency is
+unavailable; one platform skip remains. This is not fresh actual SQL/host evidence.
+Integrity checker rejects tampering; copy builder refuses existing destinations.
+Final checksum, transfer-archive and private-checkpoint receipts are in
+outputs/current_delivery_2026-12-04/. Current delivery is a curated snapshot rather
+than the full forensic archive. Next project development remains NWS child-body and
+durable raw-export integration under separate finite admission; no new implementation
+is started by packaging. No capture, inference, reserved semantic access, Nova or deployment.
+
 ## November 23 — Finite root controller and package verified
 
 New campaign plan/ledger/capture/demo modules compile exact finite UTC15minute slots,

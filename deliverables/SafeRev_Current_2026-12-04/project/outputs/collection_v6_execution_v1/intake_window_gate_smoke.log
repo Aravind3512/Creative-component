@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/collection_v6_execution_v1/run_intake.py", line 69, in <module>
+    main()
+    ~~~~^^
+  File "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/collection_v6_execution_v1/run_intake.py", line 24, in main
+    raise ValueError("Capture window is not closed; do not create an intake attempt yet")
+ValueError: Capture window is not closed; do not create an intake attempt yet

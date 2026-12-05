@@ -1,0 +1,6 @@
+{
+  "old_controller_sha256": "930c8f454cd33d49d4b330f78b18927eb9733cc3adcd5900f7ceb29122e4d1ab",
+  "new_controller_sha256": "451ffb7db3a26e820a320f87ae09efbada689efde6dccb0b5ffebde7e25702b9",
+  "change": "Require successful additive v2 intake audit; v1 failed stale-baseline gate and remains retained. No source/candidate/pair/sequence eligibility change.",
+  "actual_controller_execution_before_amendment": false
+}

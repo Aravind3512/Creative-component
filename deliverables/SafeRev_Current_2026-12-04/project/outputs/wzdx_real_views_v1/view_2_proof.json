@@ -1,0 +1,23 @@
+{
+  "version": "development-feature-proof-v1",
+  "registry_path": "data/collection_registry_v1/events.jsonl",
+  "registry_sha256": "7b860021f1097b69ce039628f35e312e3d5da737aa4df860a1662b37e58f42c2",
+  "index_path": "outputs/membership_runs/seq3-intake-v7-sealed-v2/metadata_index.jsonl",
+  "index_sha256": "afab41148f6d57f003d4d96feba1ebacad00962a0052911f76cb207fdd4b4bef",
+  "record_id": "fresh-capture-record:a09d7f43fdc1e7ffd5eda89213abb05c8ecfcf090895dd16b7afb6bbce9e54f5",
+  "capture_store": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/collection_v2/seq3-intake-proposed-20261015T123000Z",
+  "capture_id": "085875f9f34b4a2487cd12a3f9eb814a",
+  "config_sha256": "8aea21cae6ae184410ee5494798d1f9bc08077b05acc7498052efaf11c0b51f4",
+  "capture_receipt_sha256": "98ab1d1998476469fc8151ed43e4dce4aad331acc252a4703335edf20c3de299",
+  "binding": {
+    "parent_sha256": "cad807faee40b4711b5eacf0994a9459a04abc7ada02ac35eaab8f0acfc6dcb7",
+    "feature_index": 114,
+    "feature_sha256": "b42ae9534f4d1ba466e5e299c395675dbb5edfba74f4d66d7610a87d8c8f01c4",
+    "event_id": "OpenTMS-Event24619017995",
+    "data_source_id": "IowaDOT-WZDx",
+    "publisher": "Iowa DOT",
+    "source_organization": "Iowa DOT"
+  },
+  "transformation_sha256": "45ebd205c941e484374cc99294095f56e244fbcfc05b3b49cea5ead9cca74703",
+  "admission_sha256": "1af49c52cac4df245ac4dc157e1022d54d1381801491575bc23a7a891628d181"
+}

@@ -1,0 +1,184 @@
+{
+  "method": "Exact sender/identifier/sent tuple match against saved NWS JSON feature identities and reference mentions. VTEC event keys are review cues only; neither a reference mention nor a key proves a complete chain.",
+  "summary": {
+    "saved_nws_envelopes_checked": 16,
+    "distinct_missing_predecessor_tuples": 7,
+    "tuples_with_primary_feature": 0,
+    "tuples_mentioned_as_reference": 7
+  },
+  "missing_predecessors": [
+    {
+      "canonical_reference": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.49a193e8aec85d794f732c61d1f5a20309954cf9.001.1,2026-09-21T05:53:00+00:00",
+      "declared_reference_variants": [
+        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.49a193e8aec85d794f732c61d1f5a20309954cf9.001.1,2026-09-21T00:53:00-05:00"
+      ],
+      "candidate_indices": [
+        5
+      ],
+      "primary_feature_envelopes": [],
+      "reference_mention_envelopes": [
+        "data/raw/nws-3dfbbf477d2ffc7015ec986711c140574bb904c7989a84788e189217bc3c51d8.json"
+      ],
+      "saved_envelope_recovery_status": "reference mention only; predecessor content unavailable"
+    },
+    {
+      "canonical_reference": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.62b0e63d88e6832b5ac68059af81f9b2d8260e54.001.1,2026-09-21T14:46:00+00:00",
+      "declared_reference_variants": [
+        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.62b0e63d88e6832b5ac68059af81f9b2d8260e54.001.1,2026-09-21T09:46:00-05:00"
+      ],
+      "candidate_indices": [
+        2
+      ],
+      "primary_feature_envelopes": [],
+      "reference_mention_envelopes": [
+        "data/raw/nws-3dfbbf477d2ffc7015ec986711c140574bb904c7989a84788e189217bc3c51d8.json",
+        "data/raw/nws-daad21dae622b1f13477d93a790b035df8f68311555818ddf7da9a8d9f236cdd.json"
+      ],
+      "saved_envelope_recovery_status": "reference mention only; predecessor content unavailable"
+    },
+    {
+      "canonical_reference": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.71acef68e750c8547dad09860588c21c7c3f0f6f.001.1,2026-09-21T16:15:00+00:00",
+      "declared_reference_variants": [
+        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.71acef68e750c8547dad09860588c21c7c3f0f6f.001.1,2026-09-21T11:15:00-05:00"
+      ],
+      "candidate_indices": [
+        12
+      ],
+      "primary_feature_envelopes": [],
+      "reference_mention_envelopes": [
+        "data/raw/nws-3dfbbf477d2ffc7015ec986711c140574bb904c7989a84788e189217bc3c51d8.json",
+        "data/raw/nws-daad21dae622b1f13477d93a790b035df8f68311555818ddf7da9a8d9f236cdd.json"
+      ],
+      "saved_envelope_recovery_status": "reference mention only; predecessor content unavailable"
+    },
+    {
+      "canonical_reference": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.777723224f12ececb5796cfc24f721e613dbaff1.001.1,2026-09-21T14:49:00+00:00",
+      "declared_reference_variants": [
+        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.777723224f12ececb5796cfc24f721e613dbaff1.001.1,2026-09-21T09:49:00-05:00"
+      ],
+      "candidate_indices": [
+        10
+      ],
+      "primary_feature_envelopes": [],
+      "reference_mention_envelopes": [
+        "data/raw/nws-3dfbbf477d2ffc7015ec986711c140574bb904c7989a84788e189217bc3c51d8.json"
+      ],
+      "saved_envelope_recovery_status": "reference mention only; predecessor content unavailable"
+    },
+    {
+      "canonical_reference": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.779ddad3291cf0d7d067b864b710bfc2cb8f054e.001.1,2026-09-21T14:44:00+00:00",
+      "declared_reference_variants": [
+        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.779ddad3291cf0d7d067b864b710bfc2cb8f054e.001.1,2026-09-21T09:44:00-05:00"
+      ],
+      "candidate_indices": [
+        14
+      ],
+      "primary_feature_envelopes": [],
+      "reference_mention_envelopes": [
+        "data/raw/nws-3dfbbf477d2ffc7015ec986711c140574bb904c7989a84788e189217bc3c51d8.json"
+      ],
+      "saved_envelope_recovery_status": "reference mention only; predecessor content unavailable"
+    },
+    {
+      "canonical_reference": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.f60f4f75ebc4aaf544b7189409d78673c8a89efe.001.1,2026-09-21T14:45:00+00:00",
+      "declared_reference_variants": [
+        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.f60f4f75ebc4aaf544b7189409d78673c8a89efe.001.1,2026-09-21T09:45:00-05:00"
+      ],
+      "candidate_indices": [
+        1
+      ],
+      "primary_feature_envelopes": [],
+      "reference_mention_envelopes": [
+        "data/raw/nws-3dfbbf477d2ffc7015ec986711c140574bb904c7989a84788e189217bc3c51d8.json"
+      ],
+      "saved_envelope_recovery_status": "reference mention only; predecessor content unavailable"
+    },
+    {
+      "canonical_reference": "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.f60f4f75ebc4aaf544b7189409d78673c8a89efe.002.1,2026-09-21T14:45:00+00:00",
+      "declared_reference_variants": [
+        "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.f60f4f75ebc4aaf544b7189409d78673c8a89efe.002.1,2026-09-21T09:45:00-05:00"
+      ],
+      "candidate_indices": [
+        9
+      ],
+      "primary_feature_envelopes": [],
+      "reference_mention_envelopes": [
+        "data/raw/nws-3dfbbf477d2ffc7015ec986711c140574bb904c7989a84788e189217bc3c51d8.json"
+      ],
+      "saved_envelope_recovery_status": "reference mention only; predecessor content unavailable"
+    }
+  ],
+  "nws_pair_event_cues": [
+    {
+      "candidate_index": 1,
+      "review_group_id": "review-6da55bffeb37",
+      "parent_vtec_event_keys": [
+        "2026:O:KDVN:FL:W:0075"
+      ],
+      "child_vtec_event_keys": [
+        "2026:O:KDVN:FL:W:0075"
+      ]
+    },
+    {
+      "candidate_index": 2,
+      "review_group_id": "review-6da55bffeb37",
+      "parent_vtec_event_keys": [
+        "2026:O:KDVN:FL:W:0068"
+      ],
+      "child_vtec_event_keys": [
+        "2026:O:KDVN:FL:W:0068"
+      ]
+    },
+    {
+      "candidate_index": 5,
+      "review_group_id": "review-6da55bffeb37",
+      "parent_vtec_event_keys": [
+        "2026:O:KDVN:FL:W:0072"
+      ],
+      "child_vtec_event_keys": [
+        "2026:O:KDVN:FL:W:0072"
+      ]
+    },
+    {
+      "candidate_index": 9,
+      "review_group_id": "review-6da55bffeb37",
+      "parent_vtec_event_keys": [
+        "2026:O:KDVN:FL:W:0076"
+      ],
+      "child_vtec_event_keys": [
+        "2026:O:KDVN:FL:W:0076"
+      ]
+    },
+    {
+      "candidate_index": 10,
+      "review_group_id": "review-6da55bffeb37",
+      "parent_vtec_event_keys": [
+        "2026:O:KDVN:FL:W:0073"
+      ],
+      "child_vtec_event_keys": [
+        "2026:O:KDVN:FL:W:0073"
+      ]
+    },
+    {
+      "candidate_index": 12,
+      "review_group_id": "review-6da55bffeb37",
+      "parent_vtec_event_keys": [
+        "2026:O:KDVN:FL:W:0067"
+      ],
+      "child_vtec_event_keys": [
+        "2026:O:KDVN:FL:W:0067"
+      ]
+    },
+    {
+      "candidate_index": 14,
+      "review_group_id": "review-6da55bffeb37",
+      "parent_vtec_event_keys": [
+        "2026:O:KDVN:FL:W:0069"
+      ],
+      "child_vtec_event_keys": [
+        "2026:O:KDVN:FL:W:0069"
+      ]
+    }
+  ],
+  "source_manifest_sha256": "a36f217c8945fb399943e6a4b23703ab7fc22210c872792d32f47e10ebf48a57"
+}

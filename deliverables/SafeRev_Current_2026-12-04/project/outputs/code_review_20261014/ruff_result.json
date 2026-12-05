@@ -1,0 +1,10 @@
+{
+  "command": [
+    ".venv/bin/ruff",
+    "check",
+    "--no-cache",
+    "."
+  ],
+  "exit_code": 0,
+  "seconds": 0.278
+}

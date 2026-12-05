@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+    <identifier>urn:oid:2.49.0.1.840.0.062920a737f1339d13ad28a126651570ad2d8b06.014.1</identifier>
+    <sender>w-nws.webmaster@noaa.gov</sender>
+    <sent>2026-10-13T15:49:00-08:00</sent>
+    <status>Actual</status>
+    <msgType>Alert</msgType>
+    <source>211803 v2.3.0</source>
+    <scope>Public</scope>
+    <code>IPAWSv1.0</code>
+    <info>
+        <language>en-US</language>
+        <category>Met</category>
+        <event>Small Craft Advisory</event>
+        <responseType>Avoid</responseType>
+        <urgency>Expected</urgency>
+        <severity>Minor</severity>
+        <certainty>Likely</certainty>
+        <eventCode>
+            <valueName>SAME</valueName>
+            <value>NWS</value>
+        </eventCode>
+        <eventCode>
+            <valueName>NationalWeatherService</valueName>
+            <value>SCY</value>
+        </eventCode>
+        <effective>2026-10-13T15:49:00-08:00</effective>
+        <onset>2026-10-13T15:00:00-08:00</onset>
+        <expires>2026-10-14T06:00:00-08:00</expires>
+        <senderName>NWS Fairbanks AK</senderName>
+        <headline>Small Craft Advisory issued October 13 at 3:49PM AKDT until October 14 at 5:00PM AKDT by NWS Fairbanks AK</headline>
+        <description>Northwestern Alaska Coastal Waters out 100 NM
+
+Wind forecasts reflect the predominant speed and direction
+expected. Sea forecasts represent the average of the highest one-
+third of the combined wind-wave and swell height.
+
+.TONIGHT...N winds 25 kt. Seas 9 ft.
+.WED...N winds 25 kt. Seas 8 ft.
+.WED NIGHT...N winds 25 kt. Seas 8 ft.
+.THU...N winds 25 kt. Seas 7 ft.
+.THU NIGHT...N winds 25 kt. Seas 7 ft.
+.FRI...NW winds 20 kt. Seas 6 ft.
+.FRI NIGHT...NW winds 15 kt. Seas 5 ft.
+.SAT...W winds 10 kt. Seas 4 ft.
+.SUN...SW winds 10 kt. Seas 5 ft.
+</description>
+        <web>http://www.weather.gov</web>
+        <parameter>
+            <valueName>AWIPSidentifier</valueName>
+            <value>CWFWCZ</value>
+        </parameter>
+        <parameter>
+            <valueName>WMOidentifier</valueName>
+            <value>FZAK52 PAFG 132349</value>
+        </parameter>
+        <parameter>
+            <valueName>NWSheadline</valueName>
+            <value>SMALL CRAFT ADVISORY IN EFFECT THROUGH WEDNESDAY AFTERNOON</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>EAS</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>NWEM</value>
+        </parameter>
+        <parameter>
+            <valueName>VTEC</valueName>
+            <value>/O.NEW.PAFG.SC.Y.5384.261013T2300Z-261015T0100Z/</value>
+        </parameter>
+        <parameter>
+            <valueName>eventEndingTime</valueName>
+            <value>2026-10-14T17:00:00-08:00</value>
+        </parameter>
+        <parameter>
+            <valueName>BLOCKCHANNEL</valueName>
+            <value>CMAS</value>
+        </parameter>
+        <area>
+            <areaDesc>Southwest of Saint Lawrence Island from 15 to 100 NM</areaDesc>
+            <geocode>
+                <valueName>SAME</valueName>
+                <value>058851</value>
+            </geocode>
+            <geocode>
+                <valueName>UGC</valueName>
+                <value>PKZ851</value>
+            </geocode>
+        </area>
+    </info>
+</alert>

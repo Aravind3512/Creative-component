@@ -1,0 +1,17 @@
+{
+  "request": {
+    "model": "qwen3:4b",
+    "stream": false,
+    "keep_alive": "5m",
+    "options": {
+      "num_ctx": 16384
+    }
+  },
+  "max_wall_seconds": 180,
+  "max_response_bytes": 100000,
+  "max_load_requests": 1,
+  "source_bearing_prompts": 0,
+  "retries": 0,
+  "purpose": "Cold-start diagnostic, separate from failed authored proposal pilot",
+  "official_preload_documentation": "https://docs.ollama.com/faq#how-can-i-preload-a-model-into-ollama-to-get-faster-response-times"
+}

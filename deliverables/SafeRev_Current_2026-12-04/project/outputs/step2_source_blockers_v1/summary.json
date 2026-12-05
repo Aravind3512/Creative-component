@@ -1,0 +1,73 @@
+{
+  "status": "RETAINED_LATEST_COHORT_POLICY_DIAGNOSTICS",
+  "sources": [
+    {
+      "family": "IPAWS",
+      "record_assessments_including_container": 101,
+      "source_checks_passed": 0,
+      "exclusion_code_counts": {
+        "RAW_CONTAINER_NOT_A_SOURCE_VERSION": 1,
+        "UNSUPPORTED_ELEMENT_OR_NAMESPACE": 100,
+        "IPAWS_BROADCAST_MIME_REQUIRED": 19,
+        "NONPOSITIVE_INFORMATION_VALIDITY": 1
+      },
+      "context_gap_code_counts": {
+        "DISSEMINATION_CHANNELS_UNKNOWN": 100,
+        "GUBERNATORIAL_MUST_CARRY_CONTEXT_UNKNOWN": 100,
+        "IPAWS_DISSEMINATION_CONTEXT_REQUIRED": 100,
+        "SINGLE_INCIDENT_AND_IMMEDIATE_PUBLIC_RELEASE_SEMANTICS_UNVERIFIED": 100,
+        "PATH_QUALIFIED_VALIDATION_ISSUE": 154,
+        "ALL_RELATED_UNEXPIRED_MESSAGES_COMPLETENESS_UNVERIFIED": 14,
+        "IPAWS_RELATED_UNEXPIRED_REFERENCE_SET_UNVERIFIED": 14,
+        "NO_BODY_LIFECYCLE_ONLY": 7
+      },
+      "policy_file": "outputs/membership_runs/seq3-intake-20261014T223936Z/policy_000.json",
+      "sha256": "dd89e7017fd896c4baef54d7691127132e5bd9df88b43777415dff7794376cef"
+    },
+    {
+      "family": "NWS",
+      "record_assessments_including_container": 567,
+      "source_checks_passed": 0,
+      "exclusion_code_counts": {
+        "RAW_CONTAINER_NOT_A_SOURCE_VERSION": 1,
+        "CAP_BODY_RECEIPTS_REQUIRED": 566
+      },
+      "context_gap_code_counts": {},
+      "policy_file": "outputs/membership_runs/seq3-intake-20261014T223936Z/policy_001.json",
+      "sha256": "27663760281d90bcd10cdd11fb4672cb2f46c2a76eb226ceca48f1940151cff2"
+    },
+    {
+      "family": "WZDX",
+      "record_assessments_including_container": 1109,
+      "source_checks_passed": 1108,
+      "exclusion_code_counts": {
+        "RAW_CONTAINER_NOT_A_SOURCE_VERSION": 1
+      },
+      "context_gap_code_counts": {},
+      "policy_file": "outputs/membership_runs/seq3-intake-20261014T223936Z/policy_002.json",
+      "sha256": "fcb35f8c105616893a42741afa749d508385fe9476743477ae57ba5fbf2e5886"
+    },
+    {
+      "family": "GTFS_RT",
+      "record_assessments_including_container": 169,
+      "source_checks_passed": 0,
+      "exclusion_code_counts": {
+        "RAW_CONTAINER_NOT_A_SOURCE_VERSION": 1,
+        "PATH_QUALIFIED_VALIDATION_ISSUE": 76
+      },
+      "context_gap_code_counts": {
+        "REALTIME_VERSION_PROOF_UNSATISFIED": 168,
+        "STATIC_CONTEXT_UNKNOWN": 168
+      },
+      "policy_file": "outputs/membership_runs/seq3-intake-20261014T223936Z/policy_003.json",
+      "sha256": "2e5795388b5803336911ab7e8f1530c16ec5a34a2edd1235b01adcd7c6bf8414"
+    }
+  ],
+  "scope": "Latest four-root cohort only; containers are included in record counts; not independent units or a new quota audit",
+  "current_WZDx_group_bound_pair_count": 1,
+  "current_WZDx_reserved_contributing_groups": 1,
+  "other_source_accepted_pair_inventory": "No accepted bound pair inventory established; do not infer from capture success",
+  "NWS_body_preflight": "One deterministic sampled body has four combined source/context exclusions; not all64",
+  "source_meaning_inspected": false,
+  "new_network_model_or_claim_calls": 0
+}

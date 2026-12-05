@@ -1,0 +1,8 @@
+{
+  "model": "gpt-6-astra",
+  "reasoning_effort": "medium",
+  "status": "FOLLOWUP_INCOMPLETE_SERVICE_CONTENT_FLAG",
+  "raw_message": "Fix review: decoder/EOF logic looks sound and 16 focused bounded_http/guard tests pass. Investigating one integration blocker: DecodedLimitError subclasses httpx.DecodingError (not TransportError), while frozen worker conservatively charges only TransportError. Its iter_bytes(65536) can buffer then discard a bounded decoded prefix on exception, leaving received/charged=0 and allowing later requests to reuse decoded budget. Will reproduce with tiny synthetic max_total_bytes before final report.",
+  "termination": "Agent errored: This content was flagged for possible cybersecurity risk. If this seems wrong, try rephrasing your request. If you\u2019re doing authorized security work that requires more cyber permissive safeguards, apply for Daybreak access via https://platform.openai.com/settings/organization/status-and-access before retrying.",
+  "parent_action": "No retry/rephrasing of flagged agent request. Guard now maps decoding failures to ReadError to retain full worker reservation; local regression verifies buffering case. No independent Astra approval claimed."
+}

@@ -1,0 +1,10 @@
+{
+  "impact-change.json": "5858ff8b1e329fcbf7755ff384f71ce3be531e4f6704505df8bb8d5c3da85b89",
+  "clock-only.json": "f7d121aec9a25c5087ee9c161cc0c0bbb348e3303c41d4cd72d6bdf8df4d92af",
+  "missing-status.json": "ca61454c5d9625bb15408b16c422c432e6e085d3ba75f980d4f5630e4d1b9374",
+  "scope-drift.json": "d0f639f52cba454ad7093bcf3e8aef9bca4f7a642b318ea122a09273e0ed5025",
+  "clock-conflict.json": "3f616d3f5f2121573dbae0c4ba133c9f0e2231f3f4cc2510bd31857ae22d9378",
+  "accuracy-change.json": "cd8550621cc0df78d7f733968b90eb389bc0bcbe2d92fab8852fb6c5be153b9f",
+  "equivalent-utc.json": "2fa83ff7ef048a87050845c2e76b4895cf0727aa070317415f2e7a0e347d9f84",
+  "cancellation.json": "6e9be5696ad319a4dad08b5bf66991549238fe7286603ca510757a0d5b47d71d"
+}

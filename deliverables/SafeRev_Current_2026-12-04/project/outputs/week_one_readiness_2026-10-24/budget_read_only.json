@@ -1,0 +1,19 @@
+{
+  "reservations_by_phase": {
+    "qualification": 14
+  },
+  "unresolved_backend_rowids": [
+    14
+  ],
+  "database_sha256_before": "b1488b5eb8f1e8d7b0e3b4bbb7dc594d1c353a13584d379c6ec96fad5d1ec64d",
+  "database_sha256_after": "b1488b5eb8f1e8d7b0e3b4bbb7dc594d1c353a13584d379c6ec96fad5d1ec64d",
+  "read_mode": "ro+immutable; aggregate metadata only",
+  "ledger_writes": 0,
+  "new_model_attempts": 0,
+  "study_cap_from_accepted_Q2": 88,
+  "qualification_cap_from_accepted_Q2": 16,
+  "total_cap": 104,
+  "planned_maximum_15_cases_x_6": 90,
+  "twelve_authored_plus_one_certified_pair_x_6": 78,
+  "study_dispatch_authorized": false
+}

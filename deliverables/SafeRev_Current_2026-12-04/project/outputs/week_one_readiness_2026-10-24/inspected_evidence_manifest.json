@@ -1,0 +1,46 @@
+{
+  "purpose": "dated_readiness_assessment_not_admission_or_research_freeze",
+  "files": {
+    "docs/project/WEEK_ONE_PRD_2026-10-18.md": {
+      "sha256": "9456dee1d170fe3c7c43c2e322a5f93a5684391a155e3c3732c255f40e124989",
+      "bytes": 16944
+    },
+    "outputs/wzdx_real_views_v1/summary.json": {
+      "sha256": "a4776a07825bd34b21d313de22c10f4f7d07086ec5beca452098426476b9feab",
+      "bytes": 1090
+    },
+    "outputs/wzdx_domain_real_v1/summary.json": {
+      "sha256": "a77b61c6f0bc721707bd6e0159ca9c39a9c4a7be00f5a615859b4c2ca992e015",
+      "bytes": 1475
+    },
+    "outputs/wzdx_pair_certificate_v1/actual_result.json": {
+      "sha256": "79ab9b7fea5dbd641294397629eed92dac1ffeda139def59c3b587c06dc3941e",
+      "bytes": 585
+    },
+    "outputs/week_one_operational_o1/summary.json": {
+      "sha256": "21e29334e4a93a74a6430d67cd67eeb0c4dc37b17ac9bee42e226992eab6e575",
+      "bytes": 980
+    },
+    "outputs/week_one_context_q2/summary.json": {
+      "sha256": "34b219027200b0b0ce3cd783dab9467ed2cb72e57f85319e1e52395a7b6fd415",
+      "bytes": 847
+    },
+    "outputs/ollama_cloud_c2_connectivity_v1/result.json": {
+      "sha256": "7a72d355d1a162a64b8ac7180dc6059b69fddff583141342c82065f07f7f5101",
+      "bytes": 609
+    },
+    "outputs/scoped_outcome_scorecard_v1/focused_verification.json": {
+      "sha256": "24208c151771ff933079bf979a191d969ae659f2b73c571dbbc2a667029879dc",
+      "bytes": 627
+    },
+    "outputs/scoped_outcome_scorecard_v1/CHECKPOINT.json": {
+      "sha256": "e0af4c8d7f98208adca5d8cb2931e376968d09a70e46b3aa1a36026974cffa41",
+      "bytes": 396
+    },
+    "outputs/isu_inference_bundle_v1/RELEASE.json": {
+      "sha256": "fe26f880fa9ca7d6559b86cfd20592b994a36f85077a34c8ad68d78765f2368f",
+      "bytes": 956
+    }
+  },
+  "raw_parent_or_reserved_material_read": false
+}

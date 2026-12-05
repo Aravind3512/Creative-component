@@ -1,0 +1,14 @@
+SIM102 Use a single `if` statement instead of nested `if` statements
+   --> src/saferev/revision/comparison.py:100:9
+    |
+ 98 |           if blocked is None and (not _known(old) or new is None or not _known(new)):
+ 99 |               blocked = "Geography, affected scope or validity is unknown"
+100 | /         if blocked is None and new is not None and new.claim_id in prior_ids:
+101 | |             if new.claim_id != old.claim_id:
+    | |____________________________________________^
+102 |                   blocked = "Candidate ID belongs to a different prior target"
+103 |           if blocked is not None:
+    |
+help: Combine `if` statements using `and`
+
+Found 1 error.

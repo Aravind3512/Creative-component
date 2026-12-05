@@ -1,0 +1,16 @@
+{
+  "version": "independent-review-dispatch-v1",
+  "user_requested_model": "Astra Medium",
+  "dispatched_model": "gpt-6-astra",
+  "reasoning_effort": "medium",
+  "agent_task": "/root/astra_formal_review",
+  "history": "none; explicit file-based review packet",
+  "request_file": "outputs/code_review_20261014/REVIEW_REQUEST.md",
+  "request_sha256": "a64fcf050edfccfba2a0b926dbf1964e3a73ae2fee1b0418a931fd0cef447030",
+  "reviewed_commit": "f2e09553ed1b1cd3e65ffde872e5d992bac1338f",
+  "role": "code reviewer, not silver-reference/proposer role",
+  "changes_allowed": "review and safe synthetic repro artifacts only",
+  "status": "COMPLETED_BOUNDED_REVIEW_AFTER_USAGE_RESET",
+  "interruption_retained_in": "ASTRA_RAW_RETURNS.json",
+  "completion": "ASTRA_COMPLETION.json"
+}

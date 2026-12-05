@@ -1,0 +1,10 @@
+{
+  "preexisting_tracked_files": 1365,
+  "unchanged": 1362,
+  "expected_canonical_marker_changes": [
+    "data/collection_registry_v1/REGISTRY_SNAPSHOT.json",
+    "docs/PROJECT_WORKLOG.md",
+    "docs/project/STATE.md"
+  ],
+  "all_capture_store_pins_unchanged": true
+}

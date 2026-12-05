@@ -1,0 +1,8 @@
+{
+  "packet": true,
+  "replay": true,
+  "legacy_cap": true,
+  "original_worker_freeze": true,
+  "live_requests": 0,
+  "actual_registry_mutations": 0
+}

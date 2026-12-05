@@ -1,0 +1,12 @@
+{
+  "files": {
+    "outputs/nws_body_capture_v2/collection_manifest_proposed.json": "ceb42f35aa2e50b2c4983c3cd4cf538368309bf440c1af8d59854d3831c7ed6b",
+    "outputs/nws_body_capture_v2/nws_body_card_proposed.json": "b7f983168926a7f32dad8b01bca09c4b97c8eeb40d5badea6a260f945cfc0eaa"
+  },
+  "previous_proposal_sha256": "3fca31de2a28ab058ad49d38b621bd03aebde8a80a3ea4c44263fec1937e2ce1",
+  "selected_urls": 64,
+  "omitted_urls": 397,
+  "url_selection_unchanged": true,
+  "body_requests_made": 0,
+  "status": "PROPOSED_NOT_AUTHORIZED"
+}

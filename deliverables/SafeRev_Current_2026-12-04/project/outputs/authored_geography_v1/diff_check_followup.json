@@ -1,0 +1,14 @@
+{
+  "checkpoint": "55c4c38881f3811f3d230202f925d4672ef05d60",
+  "maintained_diff_check": "PASS excluding only immutable original failed pytest traceback",
+  "raw_evidence_exception": {
+    "path": "outputs/authored_geography_v1/focused_initial.txt",
+    "sha256": "a5609d98cd338735b71d150ea91ebb90caff0f719b7f71cccc57f84509c81632",
+    "trailing_whitespace_lines": [
+      9,
+      10,
+      19
+    ],
+    "preservation": "Original traceback retained byte-for-byte under GITHUB_SYNC raw-evidence policy; not a maintained-code whitespace failure"
+  }
+}

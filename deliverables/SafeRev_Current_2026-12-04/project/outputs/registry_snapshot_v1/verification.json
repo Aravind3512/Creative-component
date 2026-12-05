@@ -1,0 +1,27 @@
+{
+  "status": "LOSSLESS_LARGE_LEDGER_STORAGE_VERIFIED",
+  "focused": "9 passed in 0.29s",
+  "full_pytest": "677 passed in 19.26s",
+  "ruff": "All checks passed!",
+  "strict_mypy": "Success: no issues found in 53 source files",
+  "pilot": "FROZEN_INPUTS_VALID",
+  "reproduction": {
+    "packet": true,
+    "replay": true,
+    "legacy_cap": true
+  },
+  "actual_restore": {
+    "actual_snapshot_restored_in_isolated_temporary_directory": true,
+    "missing_ledger_guard_verified": true,
+    "raw_bytes": 134025249,
+    "raw_sha256": "9dd876bb8bd0602cee84939759ea61d0953db7d01de180731eb931b91ed394e6",
+    "archive_bytes": 23825285,
+    "active_source_modified": false,
+    "temporary_duplicate_removed": true
+  },
+  "active_ledger_bytes": 134025249,
+  "archive_bytes": 23825285,
+  "active_ledger_unchanged_by_snapshot": true,
+  "registry_assignment_functions_unchanged": true,
+  "independent_review": "NOT_PERFORMED; parent review and authored checks"
+}

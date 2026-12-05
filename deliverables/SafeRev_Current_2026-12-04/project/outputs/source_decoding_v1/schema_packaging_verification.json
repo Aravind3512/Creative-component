@@ -1,0 +1,8 @@
+{
+  "wheel_sha256": "b44463c9468e4b3bf870a30169412ad4c5734872f0dcec04a538553c12097bfc",
+  "asset_count": 7,
+  "asset_hashes": "MATCH",
+  "isolated_location_import": "PASS",
+  "working_source_and_original_metadata": "UNCHANGED_BY_TEMP_BUILD",
+  "temporary_wheel": "/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/seq3-schema-wheel-t4iy08mf/wheels/saferev-0.2.0-py3-none-any.whl"
+}

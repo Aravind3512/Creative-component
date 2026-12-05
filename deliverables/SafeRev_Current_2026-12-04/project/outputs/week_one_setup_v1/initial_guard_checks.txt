@@ -1,0 +1,1 @@
+Initial checks: Ruff E501 at budget.py:145; Mypy invariant inferred request dictionary at budget.py:204. Fixed with split SQL string and explicit dict[str, object] annotation. No model calls.

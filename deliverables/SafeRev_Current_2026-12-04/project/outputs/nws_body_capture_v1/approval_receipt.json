@@ -1,0 +1,28 @@
+{
+  "version": "nws-body-user-approval-v1",
+  "recorded_at_utc": "2026-10-14T06:03:15.467951+00:00",
+  "question_item_id": "[\"request_user_input_async\",\"call_5014c27c5cf04f838c312d471056ab31\",0]",
+  "user_answer": "You can approve this and I want you to compact the present chat because the context length is becoming too much.",
+  "approved_proposal_sha256": "3fca31de2a28ab058ad49d38b621bd03aebde8a80a3ea4c44263fec1937e2ce1",
+  "approved_manifest_sha256": "ca8a3bc1f30ee97ad18060071e9f17a76baae1cb07ee894ae14474b093cf911c",
+  "scope": "Only https://api.weather.gov/alerts/{single-resource-id} URIs explicitly advertised by pinned active-index current/reference fields",
+  "window_utc": {
+    "starts_at": "2026-10-14T12:00:00Z",
+    "ends_at": "2026-10-14T18:00:00Z"
+  },
+  "resource_bounds": {
+    "max_requests": 64,
+    "max_response_bytes": 5000000,
+    "max_total_transport_charge_bytes": 64000000,
+    "max_total_decoded_charge_bytes": 64000000,
+    "max_wall_seconds": 180,
+    "timeout_seconds": 20,
+    "retries": 0,
+    "redirects": false,
+    "credentials": false
+  },
+  "authorized_runs": 1,
+  "body_requests_made": 0,
+  "status": "APPROVED_NOT_EXECUTED",
+  "capture_store": "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/nws_body_v1/seq3-nws-cap-20261014-v1"
+}

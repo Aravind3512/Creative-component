@@ -1,0 +1,39 @@
+{
+  "manifest": {
+    "approval_sha256": "bed9627633d4c204980175165dc3d787033a827a02f5b5c7d2fd924174b4e172",
+    "cases": [
+      "acd66b5005429b1f705fa4c8f56f4bac3fc8490621ba90566f3edfb0d5e2d389",
+      "6bd63369db5e1e3ae6301eb91c8645985f62e2a446da0cb24ca32ec3b464db61"
+    ],
+    "configuration": {
+      "budget_gateway_sha256": "ea8d0faa10067cf441716ccfa8528a212725682baa13733d5e037e33a45bac79",
+      "claim_count_cap": 4,
+      "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+      "gateway_sha256": "c04d1d7867b63bbc363f3677437753ab8b546f2276f40e99ff6cf5f6dca3c083",
+      "identifier_character_cap": 160,
+      "input_encoding": "source-identity-table-v1",
+      "interface": "compact-lowmem-v3",
+      "max_input_characters": 20000,
+      "model": "qwen3:4b",
+      "num_ctx": 4096,
+      "num_predict": 256,
+      "provider": "ollama-local",
+      "reason_character_cap": 80,
+      "response_contract": "native-short-explanations-v1",
+      "response_contract_sha256": "df97ad1b7c128bdb1149aec2ccfd899102cdc599b5d73d00ec53c3da01d9350f",
+      "retries": 0,
+      "temperature": 0,
+      "timeout_seconds": 180,
+      "verification_input": "candidate-facts-without-annotation-reasoning-v1",
+      "week_budget_version": "week-one-v1"
+    },
+    "limits": {
+      "qualification": 11,
+      "study": 93
+    },
+    "total": 104,
+    "version": "week-one-approved-response-contract-v1"
+  },
+  "approved_at": "2026-10-19T21:11:42.206480+00:00",
+  "attempts_before_dispatch": 7
+}

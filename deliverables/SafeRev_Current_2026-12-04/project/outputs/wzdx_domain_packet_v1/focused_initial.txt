@@ -1,0 +1,32 @@
+....F..............                                                      [100%]
+=================================== FAILURES ===================================
+____ test_existing_store_cannot_treat_preparation_as_real_packet_admission _____
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-30/test_existing_store_cannot_tre0')
+
+    def test_existing_store_cannot_treat_preparation_as_real_packet_admission(tmp_path):
+        packet = assemble_domain_draft(*inputs()).packet
+        store = ResearchStore(tmp_path / "research.sqlite")
+        store.create_catalog("isolated", packet.prior_claims)
+        permit = make_permit(packet, "isolated", "structured", {})
+        with pytest.raises(ValueError):
+>           store.enqueue(packet, permit)
+
+tests/test_domain_packet.py:117: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/saferev/research_store.py:148: in enqueue
+    verify_development_packet(packet)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+packet = ResearchPacket(version='research-packet-v1', material_kind='REGISTERED_DEVELOPMENT', context=SourceContext(relation='O...reason='Only observed four-predicate inventory; missing: event_status', admission_receipt=None, development_proof=None)
+
+    def verify_development_packet(packet: ResearchPacket) -> None:
+        proof = packet.development_proof
+        if proof is None or packet.admission_receipt != digest(proof.model_dump(mode="json")):
+>           raise PermissionError("Real material needs an externally bound registry proof")
+E           PermissionError: Real material needs an externally bound registry proof
+
+src/saferev/research_admission.py:124: PermissionError
+=========================== short test summary info ============================
+FAILED tests/test_domain_packet.py::test_existing_store_cannot_treat_preparation_as_real_packet_admission
+1 failed, 18 passed in 1.92s

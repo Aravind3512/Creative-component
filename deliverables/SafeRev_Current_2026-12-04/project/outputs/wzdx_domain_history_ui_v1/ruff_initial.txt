@@ -1,0 +1,44 @@
+E501 Line too long (101 > 100)
+  --> src/saferev/ui/domain_history.py:35:101
+   |
+33 |     database: Path, comparison: DomainComparison, admitted: list[AdmittedView]
+34 | ) -> HistoryView:
+35 |     """Validate retained bindings against the caller's current source verification, without scans."""
+   |                                                                                                     ^
+36 |     if database.is_symlink() or not database.is_file() or database.stat().st_size > 8_000_000:
+37 |         raise ValueError("Saved workflow database is missing or exceeds its bound")
+   |
+
+E501 Line too long (102 > 100)
+   --> src/saferev/ui/domain_history.py:140:101
+    |
+138 |     st.subheader("Saved assessment workflow")
+139 |     st.caption(
+140 |         "Simulation only: these are not actual LLM annotation or separate LLM verification judgments."
+    |                                                                                                     ^^
+141 |     )
+142 |     if st.button("Inspect simulated workflow history", key="load_domain_history"):
+    |
+
+E501 Line too long (102 > 100)
+   --> src/saferev/ui/domain_history.py:150:101
+    |
+148 |     except (ValueError, OSError, RuntimeError, sqlite3.Error, KeyError, TypeError) as error:
+149 |         st.warning(
+150 |             f"Saved history withheld ({type(error).__name__}). Check bindings and current provenance."
+    |                                                                                                     ^^
+151 |         )
+152 |         return
+    |
+
+E501 Line too long (103 > 100)
+   --> src/saferev/ui/domain_history.py:165:101
+    |
+163 |     st.dataframe(history.state, hide_index=True)
+164 |     st.info(
+165 |         "No state change was applied. Model qualification and real-pair study eligibility remain open."
+    |                                                                                                     ^^^
+166 |     )
+    |
+
+Found 4 errors.

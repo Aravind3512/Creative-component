@@ -1,0 +1,2 @@
+src/saferev/operations/postgres.py:141: error: Incompatible types in assignment (expression has type "bool | None", variable has type "bool")  [assignment]
+Found 1 error in 1 file (checked 130 source files)

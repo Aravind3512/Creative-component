@@ -1,0 +1,4 @@
+{
+  "detail": "Current complete version count differs from prior index plus cohort",
+  "type": "ValueError"
+}

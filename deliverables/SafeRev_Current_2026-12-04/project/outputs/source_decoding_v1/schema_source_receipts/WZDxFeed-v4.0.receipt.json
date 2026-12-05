@@ -1,0 +1,11 @@
+{
+  "url": "https://raw.githubusercontent.com/usdot-jpo-ode/wzdx/v4.0/schemas/4.0/WZDxFeed.json",
+  "started_at": "2026-10-14T00:51:14.449144+00:00",
+  "kind": "PUBLIC_SCHEMA_DOCUMENTATION_NOT_FEED",
+  "http_status": 200,
+  "status": "FETCHED",
+  "path": "outputs/source_decoding_v1/schema_source_receipts/WZDxFeed-v4.0.json",
+  "bytes": 1585,
+  "sha256": "38a0a3602f14d56375c6b109599ec9d659d5c4fff818a71a3b982e3d33f16f2d",
+  "finished_at": "2026-10-14T00:51:14.647210+00:00"
+}

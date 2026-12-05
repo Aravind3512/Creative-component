@@ -1,0 +1,29 @@
+{
+  "generation": "2026-10-15T05:20:55Z",
+  "scope": "src only; evidence controller/tests/data outside graph",
+  "trace": {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "function: Users-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.policy_inventory.build_policy_inventory\ndirection: both\ncallees_total: 13\ncallees_total_relation: eq\ncallees: 13  (rows: name hop; qn = group prefix empty ? name : prefix + \".\" + name; \"\" marks empty prefix)\nUsers-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.cap_policy:\n  inspect_cap 1\nUsers-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.cap_validation:\n  validate_cap_fields 1\nUsers-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.gtfs_policy:\n  inspect_gtfs 1\nUsers-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.ipaws_context:\n  check_ipaws_context 1\nUsers-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.policy_inventory:\n  PairPolicy 1\n  PolicyInventory 1\nUsers-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.source_schema:\n  validate_cap_schema 1\n  validate_wzdx_schema 1\nUsers-aravindadari-Documents-Codex-2026-09-20-i-a-src.saferev.wzdx_policy:\n  inspect_wzdx 1\nbuiltins.dict:\n  get 1\nbuiltins:\n  len 1\n  list 1\nbuiltins.list:\n  append 1\ncallers_total: 0\ncallers_total_relation: eq\ncallers: 0  (cols: qn hop)\n"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "coverage": {
+    "status": "fulfilled",
+    "value": {
+      "content": [
+        {
+          "type": "text",
+          "text": "project: Users-aravindadari-Documents-Codex-2026-09-20-i-a-src\nsignal: best_effort\nindexed_at: 2026-10-15T05:20:55Z\nmetadata:\n  generation: 2026-10-15T05:20:55Z\n  index_mode: full\n  recorded_at: 2026-10-15T05:20:55Z\n  recording_status: complete\n  ignored_files_stored: 0\n  ignored_files_total: 0\n  hash_records_complete: true\n  coverage_version: 3\n  generation_matches: true\npaths: 7  (cols: requested_path path status freshness recommended_action coverage)\n  saferev/policy_inventory.py saferev/policy_inventory.py no_recorded_issue metadata_match use_graph_with_best_effort_caveat []\n  saferev/wzdx_policy.py saferev/wzdx_policy.py no_recorded_issue metadata_match use_graph_with_best_effort_caveat []\n  saferev/sequence_paths.py saferev/sequence_paths.py no_recorded_issue metadata_match use_graph_with_best_effort_caveat []\n  saferev/fresh_intake.py saferev/fresh_intake.py no_recorded_issue metadata_match use_graph_with_best_effort_caveat []\n  saferev/group_registry.py saferev/group_registry.py no_recorded_issue metadata_match use_graph_with_best_effort_caveat []\n  saferev/metadata_index.py saferev/metadata_index.py no_recorded_issue metadata_match use_graph_with_best_effort_caveat []\n  saferev/capture_binding.py saferev/capture_binding.py no_recorded_issue metadata_match use_graph_with_best_effort_caveat []\npath_total: 7\npath_returned: 7\npath_has_more: false\nscopes: 0\nscope_total: 0\nscope_returned: 0\nscope_truncated: false\nhas_more: false\ncaveat: \"Best-effort signal only. No recorded issue does not prove graph or source completeness; read flagged source and qualify claims when metadata is changed or unavailable.\"\n"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "exact_source_review": "WZDx observation adjacency/conflict handling; frozen version identities and sequence rules; current index/group/exposure binding; exact source consulted. Best-effort graph does not establish completeness."
+}

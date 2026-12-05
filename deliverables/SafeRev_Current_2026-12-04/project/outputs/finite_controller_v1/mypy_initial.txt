@@ -1,0 +1,4 @@
+src/saferev/operations/campaign_capture.py:290: error: Argument "status" to "CycleCompletion" has incompatible type "str"; expected "Literal['CAPTURED', 'PARTIAL', 'FAILED', 'INTERRUPTED', 'EXPIRED']"  [arg-type]
+src/saferev/operations/campaign_capture.py:291: error: Argument "dispatch_attempts" to "CycleCompletion" has incompatible type "object"; expected "int"  [arg-type]
+src/saferev/operations/campaign_capture.py:292: error: Argument "transport_bytes" to "CycleCompletion" has incompatible type "object"; expected "int"  [arg-type]
+Found 3 errors in 1 file (checked 136 source files)

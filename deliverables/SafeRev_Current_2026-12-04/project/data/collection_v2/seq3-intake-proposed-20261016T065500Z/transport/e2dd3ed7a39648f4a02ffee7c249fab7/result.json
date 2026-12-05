@@ -1,0 +1,21 @@
+{
+  "attempt_id": "e2dd3ed7a39648f4a02ffee7c249fab7",
+  "stream": "ipaws-configured-stream-v1",
+  "request_url": "https://www.fema.gov/api/open/v1/IpawsArchivedAlerts?%24top=100&%24orderby=sent+desc",
+  "started_at": "2026-10-16T06:55:33.744473+00:00",
+  "dispatch_attempted": true,
+  "config_sha256": "ac183aa36a323d34447568224c5553d45084609c652a77071c7599b956a52f20",
+  "http_status": 200,
+  "response_headers": {
+    "content-type": "application/json; charset=utf-8",
+    "content-encoding": "gzip",
+    "date": "Fri, 16 Oct 2026 06:55:34 GMT"
+  },
+  "finished_at": "2026-10-16T06:55:34.609029+00:00",
+  "received_bytes": 171626,
+  "sha256": "1eeb7a643e01fa370eaf16ecce158db1093e4ad04796991a41cf1f44688e4b36",
+  "stream_exhausted": true,
+  "error": null,
+  "byte_layer": "HTTPX_TRANSPORT_BODY_BEFORE_DECODING",
+  "capture_completeness": "UNKNOWN"
+}

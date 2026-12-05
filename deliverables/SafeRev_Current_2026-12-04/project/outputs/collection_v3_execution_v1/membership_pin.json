@@ -1,0 +1,8 @@
+{
+  "status": "PREPARED_NOT_EXECUTED_UNTIL_CLOSED_WINDOW",
+  "card_path": "outputs/collection_v3_execution_v1/membership_card.json",
+  "card_sha256": "456ed672fb71789e7c5ce73aeda52f09be7ad425af48bb38d1f102caabf8b00d",
+  "not_before_utc": "2026-10-15T13:00:00+00:00",
+  "run_folder": "outputs/membership_runs/seq3-intake-proposed-20261015T123000Z",
+  "static_rule": "Retained ZIP compared only when fresh RT header explicitly matches its version; no new static acquisition or versionless fallback"
+}

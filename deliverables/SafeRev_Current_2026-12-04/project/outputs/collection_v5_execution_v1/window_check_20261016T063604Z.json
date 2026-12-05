@@ -1,0 +1,61 @@
+{
+  "checked_at_utc": "2026-10-16T06:36:04.524990+00:00",
+  "head": "e3c4179c8900ce50978f623b148f884d6137ac2d",
+  "cycles": [
+    {
+      "cycle": 1,
+      "window": {
+        "starts_at": "2026-10-16T03:30:00+00:00",
+        "ends_at": "2026-10-16T04:00:00+00:00"
+      },
+      "store_exists": false,
+      "execution_artifacts_present": [],
+      "pins": {
+        "approved_card": true,
+        "approved_config": true,
+        "approved_manifest": true,
+        "audit_script": true
+      },
+      "status": "EXPIRED_UNEXECUTED"
+    },
+    {
+      "cycle": 2,
+      "window": {
+        "starts_at": "2026-10-16T08:30:00+00:00",
+        "ends_at": "2026-10-16T09:00:00+00:00"
+      },
+      "store_exists": false,
+      "execution_artifacts_present": [],
+      "pins": {
+        "approved_card": true,
+        "approved_config": true,
+        "approved_manifest": true,
+        "audit_script": true
+      },
+      "status": "FUTURE"
+    },
+    {
+      "cycle": 3,
+      "window": {
+        "starts_at": "2026-10-16T13:30:00+00:00",
+        "ends_at": "2026-10-16T14:00:00+00:00"
+      },
+      "store_exists": false,
+      "execution_artifacts_present": [],
+      "pins": {
+        "approved_card": true,
+        "approved_config": true,
+        "approved_manifest": true,
+        "audit_script": true
+      },
+      "status": "FUTURE"
+    }
+  ],
+  "index_sha256": "fbc7940d7e02779031f34ec3d56021a205d53087df610283e54e714308dcf6b0",
+  "ledger_sha256": "c3a6a54f1cc9d1f2d4940510ae5095b357d91fb73e61e449e1aa1d6a5a72d3b9",
+  "ledger_bytes": 166114930,
+  "five_hour_used_percent": 0,
+  "weekly_used_percent": 47,
+  "source_or_model_calls": 0,
+  "registry_writes": 0
+}

@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "checks": 10,
+  "runtime": "0.5.17",
+  "scope": "PostgreSQL-WASM SQL and role checks; not hosted Supabase or concurrent sessions"
+}

@@ -1,0 +1,23 @@
+{
+  "import_origin": "/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/saferev-clean-source-n939tpxc/checkout/src/saferev/revision/scorecard.py",
+  "seconds": 0.3891685410053469,
+  "dependency_versions": {
+    "pydantic": "2.13.5",
+    "streamlit": "1.64.0",
+    "httpx": "0.28.1"
+  },
+  "network_and_database_seams": "FORBIDDEN",
+  "model_calls": 0,
+  "source_commit": "b4b114d836e2b5a2be609c801fcd4b355e7dc5f2",
+  "source_archive_sha256": "af7e9b9def42352e7b4d1490cbc224e28dee8bfb482511c33666371c8813317e",
+  "archive_bytes": 280517,
+  "reproduced_profiles": 16,
+  "wzdx_saved_results_match": 4,
+  "cli_byte_identical": true,
+  "code_only_snapshot": true,
+  "regular_wheel_install": "NOT_VERIFIED_BUILD_BACKEND_ABSENT",
+  "dependency_environment": "REUSED_EXISTING_VENV; NOT_A_FRESH_INSTALL",
+  "python": "3.14.3",
+  "platform": "macOS-26.7.1-arm64-arm-64bit-Mach-O",
+  "no_bytecode_in_snapshot": true
+}

@@ -1,0 +1,75 @@
+{
+  "version": "operational-feed-bundle-v1",
+  "family": "NWS",
+  "endpoint": "https://api.weather.gov/alerts/active",
+  "collected_at": "2026-11-22T14:01:00Z",
+  "material": "AUTHORED",
+  "carrier": {
+    "bucket": "saferev-raw-v1",
+    "sha256": "b811482604edbbc54b5c2f0f7c5b5bd64ec39ba6bd568caec7435ad8e1384e47",
+    "size": 208
+  },
+  "supplied_bodies": [
+    {
+      "url": "https://api.weather.gov/alerts/AUTHORED-NWS-2",
+      "raw": {
+        "bucket": "saferev-raw-v1",
+        "sha256": "5f6a766f494e61e183089005e922edd76a7c92790a0adbde9685b5cc779e6ee0",
+        "size": 679
+      },
+      "collected_at": "2026-11-22T14:01:00Z"
+    }
+  ],
+  "selection_limit": 20,
+  "envelope_records": 1,
+  "candidate_records": 1,
+  "omitted_records": 0,
+  "rows": [
+    {
+      "selector": "/features/0",
+      "status": "PREPARED",
+      "transform": "ADVERTISED_CAP_BODY",
+      "source_url": "https://api.weather.gov/alerts/AUTHORED-NWS-2",
+      "raw": {
+        "bucket": "saferev-raw-v1",
+        "sha256": "5f6a766f494e61e183089005e922edd76a7c92790a0adbde9685b5cc779e6ee0",
+        "size": 679
+      },
+      "observation": {
+        "version": "operational-observation-v1",
+        "family": "NWS",
+        "provider": "AUTHORED-PROVIDER",
+        "native_id": "AUTHORED-NWS-2",
+        "native_key": "c8f774699912c5010c72e3e39a056a1b50eea1219ac19865c6f440076655af92",
+        "scope": {
+          "areas": "[\"<ns0:area xmlns:ns0=\\\"urn:oasis:names:tc:emergency:cap:1.2\\\"><ns0:areaDesc>AUTHORED ZONE A</ns0:areaDesc></ns0:area>\"]"
+        },
+        "fields": {
+          "event": "Authored warning",
+          "severity": "Moderate",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "effective": "2026-11-22T12:00:00+00:00",
+          "expires": "2026-11-23T12:00:00+00:00"
+        },
+        "lifecycle": "UPDATE",
+        "predecessors": [
+          "3e71d4e6aba47adacb09088f7e441b53ca01ed0b6a8096d2b5395f93ba06591a"
+        ],
+        "blockers": [],
+        "headline": "AUTHORED NWS example 2",
+        "source_url": "https://api.weather.gov/alerts/AUTHORED-NWS-2",
+        "source_time": "2026-11-22T14:00:00Z",
+        "collected_at": "2026-11-22T14:01:00Z",
+        "raw_sha256": "5f6a766f494e61e183089005e922edd76a7c92790a0adbde9685b5cc779e6ee0",
+        "archived": false,
+        "material": "AUTHORED"
+      },
+      "issue": null
+    }
+  ],
+  "issues": [],
+  "interpretation": "SOURCE_PROJECTION_ONLY",
+  "model_calls": 0,
+  "execution_authorized": false
+}

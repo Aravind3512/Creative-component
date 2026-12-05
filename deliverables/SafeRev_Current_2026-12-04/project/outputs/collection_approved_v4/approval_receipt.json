@@ -1,0 +1,33 @@
+{
+  "status": "APPROVED_READY_IN_WINDOW",
+  "human_answer": "approved",
+  "recorded_utc": "2026-10-15T17:39:41.793693+00:00",
+  "proposal_pins": {
+    "config": {
+      "path": "outputs/collection_proposal_v4/capture_config_proposed.json",
+      "sha256": "1a1f266d32308b972576d373dd6674a7755a468cb48b66e86fe87a78a8204ffe"
+    },
+    "manifest": {
+      "path": "outputs/collection_proposal_v4/collection_manifest_proposed.json",
+      "sha256": "af44097eea0316323707dfde6e214f26001a03f2d3a5379e189ae935f6761846"
+    },
+    "card": {
+      "path": "outputs/collection_proposal_v4/guard_card_proposed.json",
+      "sha256": "758aa73ea8d6e773bc38da3f9a4bb8e8bde9fbe0a3cd5a3d83c11b0314dd7d97"
+    }
+  },
+  "approved_config": {
+    "path": "outputs/collection_approved_v4/capture_config_approved.json",
+    "sha256": "16dfcc4ee870d7439c4d07953cd0fc506b1a491c5c7b4a454e5bea81e54a502b"
+  },
+  "approved_manifest": {
+    "path": "outputs/collection_approved_v4/collection_manifest_approved.json",
+    "sha256": "1ffdb201a72415343a1c6a431ab0b4b4160a695f415628f736fa01c0e7cfefe6"
+  },
+  "approved_card": {
+    "path": "outputs/collection_approved_v4/guard_card_approved.json",
+    "sha256": "75ffa9742daad6d8c240ed20246c9a0a6b0ae052286c662b6267608249bfd36a"
+  },
+  "fresh_raw_store": "data/collection_v2/seq3-intake-proposed-20261015T173000Z",
+  "no_approval_scope_or_window_extension": true
+}

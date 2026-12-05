@@ -1,0 +1,182 @@
+[
+  {
+    "actor": "research-view-projector-v1",
+    "data": {
+      "allowed_split": "STRUCTURAL_ONLY",
+      "decision": "ALLOWED",
+      "kind": "STRUCTURAL",
+      "material_paths_hashes": {
+        "outputs/membership_runs/seq3-intake-v7-sealed-v2/metadata_index.jsonl": "afab41148f6d57f003d4d96feba1ebacad00962a0052911f76cb207fdd4b4bef"
+      },
+      "purpose": "Pinned complete metadata-index integrity/coverage screening",
+      "record_ids": []
+    },
+    "event_id": "3c577126-4e50-4a3c-b06f-0870379f8e58",
+    "kind": "ACCESS",
+    "role": "metadata_screening",
+    "session": "bounded-two-retained-views-v1",
+    "when": "2026-10-19T19:36:11.332379Z"
+  },
+  {
+    "actor": "research-view-projector-v1",
+    "data": {
+      "allowed_split": "STRUCTURAL_ONLY",
+      "decision": "ALLOWED",
+      "kind": "STRUCTURAL",
+      "material_paths_hashes": {
+        "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/collection_v1/seq3-intake-20261014T051154Z/captures.sqlite": "979d31cde2ec7f4a39b9e291b41ec7fcc7c30ce0f982c8548e582fe37d8130a6",
+        "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/collection_v1/seq3-intake-20261014T051154Z/config.json": "1ef4d4a2e8ec262744ec603f7df7be5b6dd085ea36559556a6efde77a6719fac"
+      },
+      "purpose": "Bind retained capture receipt metadata for selected-feature derivation; no source body delivery",
+      "record_ids": [
+        "fresh-capture-record:98a821eacbcfa003d8815d95c70c2d5e5ee3cd4cea9e4173d13237dac742ec60"
+      ]
+    },
+    "event_id": "bee25bec-c823-4e9e-91ee-6facbe93e10d",
+    "kind": "ACCESS",
+    "role": "receipt-metadata",
+    "session": "bounded-two-retained-views-v1",
+    "when": "2026-10-19T19:36:43.486379Z"
+  },
+  {
+    "actor": "research-view-projector-v1",
+    "data": {
+      "allowed_split": "STRUCTURAL_ONLY",
+      "decision": "ALLOWED",
+      "kind": "STRUCTURAL",
+      "material_paths_hashes": {
+        "outputs/membership_runs/seq3-intake-v7-sealed-v2/metadata_index.jsonl": "afab41148f6d57f003d4d96feba1ebacad00962a0052911f76cb207fdd4b4bef"
+      },
+      "purpose": "Pinned complete metadata-index integrity/coverage screening",
+      "record_ids": []
+    },
+    "event_id": "60439f16-5491-4b44-bf6c-6ae15f22254a",
+    "kind": "ACCESS",
+    "role": "metadata_screening",
+    "session": "view-preflight-v1",
+    "when": "2026-10-19T19:36:55.498352Z"
+  },
+  {
+    "actor": "research-view-projector-v1",
+    "data": {
+      "authorization_event_id": null,
+      "failure_type": null,
+      "membership_sha256": "4cc4d20b14e82495fe89c9e55e9207f2244ea342ba9ed389900f593def3228b3",
+      "parent_sha256": "2d99105949d12b3a1c08324b4cd4381dc87b51ecf8cabfd9cc4e71f10fe21cce",
+      "phase": "AUTHORIZED",
+      "proof_sha256": "014313db1aef76f7dac7ba43a4395d7b1971dd8fffbd4fb9e8bf27e8668aa59b",
+      "record_id": "fresh-capture-record:98a821eacbcfa003d8815d95c70c2d5e5ee3cd4cea9e4173d13237dac742ec60",
+      "record_sha256": "44c8d3040a2204a3c54cdef6b5c421527d811e3899fea9da190ca3714c3a2ed8",
+      "transformation_sha256": "45ebd205c941e484374cc99294095f56e244fbcfc05b3b49cea5ead9cca74703",
+      "version": "selected-feature-projection-v1",
+      "view_sha256": null
+    },
+    "event_id": "683bbb66-6e38-43ac-ac42-025cf116992b",
+    "kind": "PROJECTION",
+    "role": "trusted-selected-feature-transform",
+    "session": "014313db1aef76f7dac7ba43a4395d7b1971dd8fffbd4fb9e8bf27e8668aa59b",
+    "when": "2026-10-19T19:37:47.670385Z"
+  },
+  {
+    "actor": "research-view-projector-v1",
+    "data": {
+      "authorization_event_id": "683bbb66-6e38-43ac-ac42-025cf116992b",
+      "failure_type": null,
+      "membership_sha256": "4cc4d20b14e82495fe89c9e55e9207f2244ea342ba9ed389900f593def3228b3",
+      "parent_sha256": "2d99105949d12b3a1c08324b4cd4381dc87b51ecf8cabfd9cc4e71f10fe21cce",
+      "phase": "DELIVERED",
+      "proof_sha256": "014313db1aef76f7dac7ba43a4395d7b1971dd8fffbd4fb9e8bf27e8668aa59b",
+      "record_id": "fresh-capture-record:98a821eacbcfa003d8815d95c70c2d5e5ee3cd4cea9e4173d13237dac742ec60",
+      "record_sha256": "44c8d3040a2204a3c54cdef6b5c421527d811e3899fea9da190ca3714c3a2ed8",
+      "transformation_sha256": "45ebd205c941e484374cc99294095f56e244fbcfc05b3b49cea5ead9cca74703",
+      "version": "selected-feature-projection-v1",
+      "view_sha256": "c41221d5fb61fa5be27d75cc6eeb4edb0b21c37ccbd2406f143de536f9e690ce"
+    },
+    "event_id": "27b86826-0b74-4509-99d8-a473e333d854",
+    "kind": "PROJECTION",
+    "role": "trusted-selected-feature-transform",
+    "session": "014313db1aef76f7dac7ba43a4395d7b1971dd8fffbd4fb9e8bf27e8668aa59b",
+    "when": "2026-10-19T19:38:20.518668Z"
+  },
+  {
+    "actor": "research-view-projector-v1",
+    "data": {
+      "allowed_split": "STRUCTURAL_ONLY",
+      "decision": "ALLOWED",
+      "kind": "STRUCTURAL",
+      "material_paths_hashes": {
+        "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/collection_v2/seq3-intake-proposed-20261015T123000Z/captures.sqlite": "d85f569dab7857894f64789b99185d6bdc66fc35068e4287fdad8312df63c8ed",
+        "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/data/collection_v2/seq3-intake-proposed-20261015T123000Z/config.json": "8aea21cae6ae184410ee5494798d1f9bc08077b05acc7498052efaf11c0b51f4"
+      },
+      "purpose": "Bind retained capture receipt metadata for selected-feature derivation; no source body delivery",
+      "record_ids": [
+        "fresh-capture-record:a09d7f43fdc1e7ffd5eda89213abb05c8ecfcf090895dd16b7afb6bbce9e54f5"
+      ]
+    },
+    "event_id": "5041c4c3-8480-4e26-866a-df2ed672ed45",
+    "kind": "ACCESS",
+    "role": "receipt-metadata",
+    "session": "bounded-two-retained-views-v1",
+    "when": "2026-10-19T19:39:14.351968Z"
+  },
+  {
+    "actor": "research-view-projector-v1",
+    "data": {
+      "allowed_split": "STRUCTURAL_ONLY",
+      "decision": "ALLOWED",
+      "kind": "STRUCTURAL",
+      "material_paths_hashes": {
+        "outputs/membership_runs/seq3-intake-v7-sealed-v2/metadata_index.jsonl": "afab41148f6d57f003d4d96feba1ebacad00962a0052911f76cb207fdd4b4bef"
+      },
+      "purpose": "Pinned complete metadata-index integrity/coverage screening",
+      "record_ids": []
+    },
+    "event_id": "78f0c390-bf9e-44a3-ab12-81da84fd4545",
+    "kind": "ACCESS",
+    "role": "metadata_screening",
+    "session": "view-preflight-v1",
+    "when": "2026-10-19T19:39:26.337263Z"
+  },
+  {
+    "actor": "research-view-projector-v1",
+    "data": {
+      "authorization_event_id": null,
+      "failure_type": null,
+      "membership_sha256": "4cc4d20b14e82495fe89c9e55e9207f2244ea342ba9ed389900f593def3228b3",
+      "parent_sha256": "cad807faee40b4711b5eacf0994a9459a04abc7ada02ac35eaab8f0acfc6dcb7",
+      "phase": "AUTHORIZED",
+      "proof_sha256": "504109ef9d69f8ff8efe55e4a498389e1e2863dd62201a647b1243dacbbbcafc",
+      "record_id": "fresh-capture-record:a09d7f43fdc1e7ffd5eda89213abb05c8ecfcf090895dd16b7afb6bbce9e54f5",
+      "record_sha256": "3347415b67ad28d3f73eb31ff0039f4f345abb7e66d4043e333cc290caf78a33",
+      "transformation_sha256": "45ebd205c941e484374cc99294095f56e244fbcfc05b3b49cea5ead9cca74703",
+      "version": "selected-feature-projection-v1",
+      "view_sha256": null
+    },
+    "event_id": "fb35bcd0-2440-443e-8748-02a1c6e83b51",
+    "kind": "PROJECTION",
+    "role": "trusted-selected-feature-transform",
+    "session": "504109ef9d69f8ff8efe55e4a498389e1e2863dd62201a647b1243dacbbbcafc",
+    "when": "2026-10-19T19:40:23.242754Z"
+  },
+  {
+    "actor": "research-view-projector-v1",
+    "data": {
+      "authorization_event_id": "fb35bcd0-2440-443e-8748-02a1c6e83b51",
+      "failure_type": null,
+      "membership_sha256": "4cc4d20b14e82495fe89c9e55e9207f2244ea342ba9ed389900f593def3228b3",
+      "parent_sha256": "cad807faee40b4711b5eacf0994a9459a04abc7ada02ac35eaab8f0acfc6dcb7",
+      "phase": "DELIVERED",
+      "proof_sha256": "504109ef9d69f8ff8efe55e4a498389e1e2863dd62201a647b1243dacbbbcafc",
+      "record_id": "fresh-capture-record:a09d7f43fdc1e7ffd5eda89213abb05c8ecfcf090895dd16b7afb6bbce9e54f5",
+      "record_sha256": "3347415b67ad28d3f73eb31ff0039f4f345abb7e66d4043e333cc290caf78a33",
+      "transformation_sha256": "45ebd205c941e484374cc99294095f56e244fbcfc05b3b49cea5ead9cca74703",
+      "version": "selected-feature-projection-v1",
+      "view_sha256": "67a001bdf4c4d2e6b76ae74805fb74f2949e10add48239e4223d7a247a997224"
+    },
+    "event_id": "3973a026-4e31-46c8-9795-3b50fa7cf4ac",
+    "kind": "PROJECTION",
+    "role": "trusted-selected-feature-transform",
+    "session": "504109ef9d69f8ff8efe55e4a498389e1e2863dd62201a647b1243dacbbbcafc",
+    "when": "2026-10-19T19:40:57.438566Z"
+  }
+]

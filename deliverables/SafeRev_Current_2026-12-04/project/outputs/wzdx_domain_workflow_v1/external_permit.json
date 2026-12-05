@@ -1,0 +1,16 @@
+{
+  "version": "wzdx-domain-assessment-permit-v1",
+  "prepared_sha256": "26a1965fc05e146f26bbb4dc9452534f39105cc0ab81801299f74ef91c314565",
+  "workflow_sha256": "3661b92d623b9b3404c6d2d88a887abb72a2519174c2ba07399a175ffa27a47b",
+  "research_permit": {
+    "purpose": "LOCAL_RESEARCH",
+    "catalog_id": "LOCAL_RESEARCH-wzdx-domain-walkthrough-v1",
+    "packet_sha256": "442f9cb5effce372dceb0ceb1fe7328bdcde7ab38f787a4ee4fd68ca2d1c734a",
+    "expected_state_sha256": "02fe8525165cd5e0b2e385b580786790a574327fc7d03a3bf1f1aa172eec69e1",
+    "method": "structured",
+    "implementation_sha256": "f674df304877cfa4de935455fa0d7959ee6f4f0c4df9ee48920e5b573bcc483b",
+    "model_config_sha256": "dd163e12108477bc55d2f81c27fa43617391761a94abc271c29aeb0582e4836e",
+    "allow_apply": false,
+    "issued_by": "LOCAL_USER_WORKFLOW"
+  }
+}

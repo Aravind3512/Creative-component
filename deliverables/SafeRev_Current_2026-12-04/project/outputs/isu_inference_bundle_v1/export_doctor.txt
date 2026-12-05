@@ -1,0 +1,16 @@
+/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/isu-export-qif8e0of/bundle/outputs/doctor-20261022T070330Z-29aec20e9d
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/isu-export-qif8e0of/bundle/isu_bundle/server.py", line 734, in <module>
+    main()
+    ~~~~^^
+  File "/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/isu-export-qif8e0of/bundle/isu_bundle/server.py", line 723, in main
+    result.update(status="COMPLETED", result=actions[args.operation]())
+                                             ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/isu-export-qif8e0of/bundle/isu_bundle/server.py", line 716, in <lambda>
+    "doctor": lambda: doctor(layout),
+                      ~~~~~~^^^^^^^^
+  File "/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/isu-export-qif8e0of/bundle/isu_bundle/server.py", line 260, in doctor
+    raise RuntimeError("Actual runtime requires Linux x86_64; local unit tests are separate")
+RuntimeError: Actual runtime requires Linux x86_64; local unit tests are separate

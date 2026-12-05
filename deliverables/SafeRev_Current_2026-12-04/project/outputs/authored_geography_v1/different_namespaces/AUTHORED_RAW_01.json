@@ -1,0 +1,1 @@
+{"schema_version": "authored-json-fields-v1", "payload": {"fields": ["Closed"], "geo": {"status": "KNOWN", "identifiers": [{"namespace": "other-publisher", "identifier": "A", "kind": "geography"}, {"namespace": "other-publisher", "identifier": "B", "kind": "geography"}], "description": null, "reason": null}}}
