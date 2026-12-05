@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/operations/__main__.py", line 103, in <module>
+    main()
+    ~~~~^^
+  File "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/operations/__main__.py", line 85, in main
+    print(json.dumps(run_pipeline_demo(args.output), indent=2))
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/operations/pipeline_demo.py", line 154, in run_pipeline_demo
+    process_item(queue, item, AuthoredControl(), allow_apply=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/operations/worker.py", line 96, in process_item
+    store.complete(
+    ~~~~~~~~~~~~~~^
+        item, annotation, verification, allow_apply=allow_apply, now=datetime.now(UTC)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/operations/store.py", line 311, in complete
+    self._complete(db, item, annotation, review, allow_apply=allow_apply, now=now)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/operations/store.py", line 327, in _complete
+    self._owned(db, item, now)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/src/saferev/operations/store.py", line 219, in _owned
+    raise ValueError("Operational lease expired")
+ValueError: Operational lease expired

@@ -8,7 +8,15 @@ every meaningful project task using [STEP2_WORK_PROMPT.md](STEP2_WORK_PROMPT.md)
 Historical entries describe the evidence available at that time; newer audits supersede
 older counts without erasing them.
 
-## Current task — December 4, 2026: GitLab synchronization complete
+## Current task — December 4, 2026: Reviewed local increment verified; project partial
+
+User authorizes series implementation to finish available local code and identify
+remaining dependencies at the end. Work is on codex/finalize-local-code-dec04; detailed
+contract: docs/project/CODE_FINALIZATION_PROMPT_2026-12-04.md. Current status is in the
+newest dated entry and docs/project/STATE.md. No live collection/inference/deployment
+or reserved study access follows from this task. Original unrelated files are preserved.
+
+## Previous task — December 4, 2026: GitLab synchronization complete
 
 Reviewed source-only branch `codex/gitlab-sync-child-plan-dec04` is pushed at
 `e7d26d2061a60b7dfaa4e80f8d84774eb9c81d9a`; GitLab branch/tree and MR1head are
@@ -8719,3 +8727,94 @@ Next: compose root-context binding with child proposal, run actual guarded
 authored integration on provisioned environment, prepare independent child
 reservations and exact raw handoff. Account connection/repository creation
 remain immediate deployment blockers. No main branch changes.
+
+## December 4 — Finalization integration and source/model boundaries (in progress)
+
+Goal: integrate verified development and close local acquisition/composition gaps
+without resetting research or activating external work. Merge edd3c79 combines4cf5fe1
+and audited main0c9499d. Only canonical records conflicted; both histories retained.
+Prompt: docs/project/CODE_FINALIZATION_PROMPT_2026-12-04.md. Original unrelated file
+identities: outputs/code_finalization_2026-12-04/original_unrelated.json.
+
+Changes: operations/child_campaign.py owns separate finite child policy/approval and
+SQLite/PostgreSQL reservations. child_capture.py independently binds root/selection,
+charges worst case before I/O, uses bounded_http decoding, retains exact transport/
+decoded failures and unknown acknowledgments, writes private prepared bundles and
+verifies exact readback. root_context.py gains a generic family binder with compatible
+NWS entry; root_prepare.py composes terminal approvals and child receipts without
+forcing other families to depend on NWS. Migration006 prepares private child tables/RLS
+only. pipeline_demo.py plus CLI exercise root/child/preparation/queue/authored stages/
+projection. model_io.py adds pure versioned-input schema request/envelope parsing with
+raw retention and independent completion classification, not actual model admission.
+revision/evaluation_demo.py connects all five existing methods to measured authored
+catalogs, structural scorecards and explicit per-case timing/raw/status accounting.
+Tests and the disposable PostgreSQL bridge cover new boundaries.
+
+Verification so far:59child/root/capture-binding pass;25expanded child/pipeline pass;
+13model-I/O pass; strict Mypy145files pass before last additions. First new child tests
+failed on wrong PreparedBatch attribute and were corrected to .bodies; the actual
+pipeline then exposed an expired synthetic lease and now uses real local queue time.
+Initial history assertion was corrected from4to8because existing projection retains
+both versions. Initial Ruff loop closures were bound explicitly. Failure logs remain.
+PostgreSQL integration before public001 additions:85pass/1history-assertion failure;
+corrected test rerun25pass. Temporary isolated PGlite0.5.17 install used npm ignore-
+scripts/no-audit/no-fund; existing .venv unchanged. SQL/public/evaluation combined suite,
+full tests, lint, strict types, code review and fresh release remain in progress.
+
+Actual pipeline CLI:10mock requests,8prepared/APPLIED versions,16authored stages,
+23MISSED/2CAPTURED windows, exact duplicate ingest adds no jobs. Authored evaluation
+runs20planned cases across five methods; it is software development evidence only.
+No actual source/model/storage calls, private migration, Nova work, semantic reserved
+access or deployment. Original research budgets and historical failures are intact.
+Next immediate step: resolve integrated tests, finish maintained checks and code review,
+then package/verify a new release and persist coherent reviewed checkpoints.
+
+## December 4 — Final local checks and release v6 verified
+
+Goal: review failure/authority boundaries and deliver an installable current increment.
+New source/test changes are described in the preceding entry. Review found child SQL/
+evidence-writing time was outside its finite deadline; child_capture now starts the
+monotonic budget before reservation, with a regression proving expired setup dispatches
+nothing. No authority, research outcome, old protocol or runtime refusal was relaxed.
+Model I/O13tests and child26tests pass. Existing five-method worker plus scorecards run
+20actual authored cases with retained raw attempts/catalogs; failure tests retain all
+planned denominators. Public/private migrations001–006 execute only in disposable
+PostgreSQL-WASM, including read/write/RPC/RLS/CAS/unknown-commit tests.
+
+Final full suite1628pass/1platformskip/21subtests85.98s; Ruff src/tests and strict
+Mypy147source files pass. Whole-repo Ruff298pre-existing historical-builder findings
+remain. Initial full run1626pass/1sandbox socket failure was followed by1627pass with
+local socket permission; final review correction then passed1628. Initial integration
+failures (wrong fixture API/raw storage-column/status assumptions) are retained; tests
+now use actual APIs and distinguish FAILED from REJECTED. These were new test errors,
+not silently repaired model attempts. No original research evidence was changed.
+
+outputs/local_release_v6 contains182runtime/guide inputs and168wheel resources, exact
+source/wheel manifests, regular offline target install and actual installed-package
+pipeline/evaluation/public UI smoke. Wheel451975bytes/SHAe49c8224da333a66283c83a3c01bf0c171fabb8069c00938b3acc93490e555eb;
+source SHA6202919644c6a674507b6e78c022fdfd7391a7f419439bb0c642c165a02bf1ee.
+Initial package alias-path failure resolved by canonicalizing temporary build paths;
+symlink guard unchanged. Both initial failed and pre-wall-correction candidates retained.
+Existing .venv unchanged; actual HTTPTransport construction forbidden during smoke.
+Clean Linux/real service checks are unrun. Public-only export16files+manifest matches
+fresh allowlist and remains undeployed. All45original unrelated files match baseline;
+registry exact snapshote1a6178d/189450082bytes remains unchanged.
+
+GitLab delta14source/test/SQL paths, no private data/history. Correctly pinned portable
+candidate1299pass/330skip/21subtests44.49s, with329omitted private-evidence cases and
+1platformskip; actual PostgreSQL tests enabled. Whole-candidate Ruff and Mypy147pass.
+An initial run accidentally used the shared editable package and failed checkout-root
+identity; retained as gitlab_portable_initial_unpinned.txt, never claimed as candidate
+verification. Corrected PYTHONPATH selects candidate src explicitly.
+
+Status remains partial overall. Qualified actual model coordinator/admission and finite
+Storage-transfer campaign admission/accounting remain software work dependent on the
+selected runtime/finite operating contract. Live source coverage/reference labeling,
+actual study, managed service permissions/recovery and deployment are unrun. Research
+14/0and16/88/104ceilings intact; no Nova/SSH/Slurm, model dispatch, reserved access,
+real migration, new background service or deployment. Detailed report:
+docs/project/LOCAL_CODE_FINALIZATION_2026-12-04.md; exact receipts/logs/review:
+outputs/code_finalization_2026-12-04/verification.json and CODE_REVIEW.md.
+Next immediate step: save reviewed private checkpoint and source-only GitLab update,
+verify remote refs, then resolve selected runtime/finite qualification/transfer contract
+before implementing/admitting actual operational activation.

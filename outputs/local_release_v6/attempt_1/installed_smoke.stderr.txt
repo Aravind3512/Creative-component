@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/Users/aravindadari/Documents/Codex/2026-09-20/i-a/outputs/local_release_v6/installed_smoke.py.txt", line 31, in <module>
+    pipeline=run_pipeline_demo(work/'pipeline')
+  File "/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/saferev-local-release-3u7vea8_/installed/saferev/operations/pipeline_demo.py", line 121, in run_pipeline_demo
+    acquired = acquire_children(
+        child,
+    ...<6 lines>...
+        clock=clock,
+    )
+  File "/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/saferev-local-release-3u7vea8_/installed/saferev/operations/child_capture.py", line 170, in acquire_children
+    raise ValueError("Child destination cannot traverse a symlink")
+ValueError: Child destination cannot traverse a symlink

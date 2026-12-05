@@ -1,0 +1,16 @@
+{
+  "src/saferev/operations/__main__.py": "f5fd65a346d36424ff36af7e31f4d37d8e6f4be81d89b75a9d1cd103b11824aa",
+  "src/saferev/operations/root_context.py": "0166acdf2fc32a7f0f6deec96a51ddd834fea1e9f8b3552a34d90842520b3561",
+  "src/saferev/operations/child_campaign.py": "1c33027f82869a8bd2aa254b613d8a5e764647944e940772f1e18f17f6a71726",
+  "src/saferev/operations/child_capture.py": "fddd77768a9d4d903d0752b33c35f45ba1958b34f6622d2e961a6525084253e5",
+  "src/saferev/operations/root_prepare.py": "50940ebb766027fa0f5deddb7a380b33dc02de9747951f4e8ad9ec33c632e30e",
+  "src/saferev/operations/pipeline_demo.py": "53a383a3ab9befe6cfa36eeb3cacabc130c56b0d8f7afa792bc4f0c5567f35a0",
+  "src/saferev/operations/model_io.py": "f6dfe46a585084720adaeb8a1c8d3ccbd14c2e2bc81d8a3fa4edb9e59a1cec64",
+  "src/saferev/revision/evaluation_demo.py": "78a4c46020a5238ea3a5f6fa70b9eeeff978c5fdf24ecda57c09f658cc38f930",
+  "tests/test_child_capture.py": "83b44481ea259d4842f483589c607f895ddbed01946d275024d1fc47261d1ca3",
+  "tests/test_evaluation_demo.py": "df8239413edd7b4f0e8e4362e03bf6b472c78f86f7d07a020730606bd48743a4",
+  "tests/test_operational_model_io.py": "9267aff48cac5fe9db398b19c14b95faccdf1299aeff855acc863041c46d897d",
+  "tests/test_postgres_operations.py": "843634a792329fbb228e0ed53795ac2318e231468dca7b777b0b30d958259b64",
+  "tests/operational_postgres_bridge.mjs": "5513997c481f0e1540650be5a30e949c8c0e4e28d6d758217fb2f34199e9ab28",
+  "deploy/supabase/006_private_child_campaign.sql": "a44e6d74e5f763550fdf6bbe9c0e47474189f18160369ab988a68539eecb9019"
+}

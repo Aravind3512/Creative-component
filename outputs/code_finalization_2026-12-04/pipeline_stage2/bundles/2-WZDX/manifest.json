@@ -1,0 +1,63 @@
+{
+  "version": "operational-feed-bundle-v1",
+  "family": "WZDX",
+  "endpoint": "https://iowa-atms.cloud-q-free.com/api/rest/dataprism/wzdx/wzdxfeed",
+  "collected_at": "2026-12-04T18:00:00Z",
+  "material": "AUTHORED",
+  "carrier": {
+    "bucket": "saferev-raw-v1",
+    "sha256": "43eee4c2ab675a4128bfcaa59c44de11e7ec54bb7f2b880d31bef7090b9defef",
+    "size": 434
+  },
+  "supplied_bodies": [],
+  "selection_limit": 20,
+  "envelope_records": 1,
+  "candidate_records": 1,
+  "omitted_records": 0,
+  "rows": [
+    {
+      "selector": "/features/0",
+      "status": "PREPARED",
+      "transform": "IDENTITY",
+      "source_url": null,
+      "raw": {
+        "bucket": "saferev-raw-v1",
+        "sha256": "43eee4c2ab675a4128bfcaa59c44de11e7ec54bb7f2b880d31bef7090b9defef",
+        "size": 434
+      },
+      "observation": {
+        "version": "operational-observation-v1",
+        "family": "WZDX",
+        "provider": "iowa-atms.cloud-q-free.com",
+        "native_id": "AUTHORED-ROAD-1",
+        "native_key": "a53470786a86e0a359466a35aa0712685772bcfcf5916357020d451a0b136e68",
+        "scope": {
+          "direction": "eastbound",
+          "road_names": "[\"AUTHORED ROAD\"]",
+          "geometry": "{\"coordinates\":[[-93.0,42.0],[-93.1,42.1]],\"type\":\"LineString\"}"
+        },
+        "fields": {
+          "vehicle_impact": "all-lanes-open",
+          "event_status": "active",
+          "start_date": "2026-11-22T12:00:00+00:00",
+          "end_date": "2026-11-24T12:00:00+00:00"
+        },
+        "lifecycle": "SNAPSHOT",
+        "predecessors": [],
+        "blockers": [],
+        "headline": "AUTHORED ROAD · eastbound",
+        "source_url": "https://iowa-atms.cloud-q-free.com/api/rest/dataprism/wzdx/wzdxfeed",
+        "source_time": "2026-11-22T14:00:00Z",
+        "collected_at": "2026-12-04T18:00:00Z",
+        "raw_sha256": "43eee4c2ab675a4128bfcaa59c44de11e7ec54bb7f2b880d31bef7090b9defef",
+        "archived": false,
+        "material": "AUTHORED"
+      },
+      "issue": null
+    }
+  ],
+  "issues": [],
+  "interpretation": "SOURCE_PROJECTION_ONLY",
+  "model_calls": 0,
+  "execution_authorized": false
+}

@@ -1,0 +1,6 @@
+{
+  "card_path": "outputs/code_finalization_2026-12-04/pipeline_stage1/captures/8bf2a20b1a90c8585d129cb0fc85579a08b8c94c7467e156ee9965b776b4aea6/transport_card.json",
+  "card_sha256": "aeacc408b59f6f28d6b8c1fce21a2a46094de4e51258de920bffc256b6cf6e41",
+  "started_at": "2026-12-04T12:00:00+00:00",
+  "max_elapsed_seconds": 120
+}

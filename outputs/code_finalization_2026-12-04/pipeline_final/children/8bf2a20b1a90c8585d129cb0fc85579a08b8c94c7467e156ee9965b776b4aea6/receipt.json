@@ -1,0 +1,72 @@
+{
+  "version": "nws-child-receipt-v1",
+  "mode": "AUTHORED_OFFLINE",
+  "policy_sha256": "2e2d79137509578f1506c92e7ad0bca576e9c66d3e19758578c2bcf015dbedb5",
+  "approval_sha256": "fc1980b2fc414ed24b937e6ee74d9552a45c9c01d724a6f64570178ed3f71535",
+  "root": {
+    "cycle_id": "8bf2a20b1a90c8585d129cb0fc85579a08b8c94c7467e156ee9965b776b4aea6",
+    "expected_campaign_sha256": "5ee398becea197080f732634e4b992a5ee0230c054bcf1ba1a081e66c3d00b02",
+    "expected_config_sha256": "b7bac5e4ff5747219ddbfd9213ad5b0423ff181596049d59a186b2a0926e0175",
+    "expected_carrier_sha256": "0db4fad56a653bdc2a2abe4d2c7cb8be0bc4b07468a168ccdfa84bd8d6e8b71d"
+  },
+  "root_proof_sha256": "549ab52e81765fe33f307ffe0b79a44ccfe25368d40c72a32943ecefa7164af0",
+  "child_plan_sha256": "b84d3374b68bb76b0a801f2b6edeba4bfa0e06cb2c78fd0e1ad12fb9d740819c",
+  "status": "CAPTURED",
+  "requests": [
+    {
+      "ordinal": 0,
+      "url": "https://api.weather.gov/alerts/AUTHORED-NWS-1",
+      "status": "CAPTURED",
+      "http_status": 200,
+      "transport_bytes": 593,
+      "decoded_bytes": 593,
+      "raw_sha256": "f8c1a3099623eb523f5f844cd364a005ef617aeb29ddb7d203b1e7d0cdd3b76d",
+      "error_type": null
+    }
+  ],
+  "bundle_manifest_sha256": "5588297b5a3300331bafaf498426c0738e95a9124cea4c4a45e483f126744de8",
+  "artifacts": {
+    "policy.json": {
+      "bucket": "saferev-raw-v1",
+      "sha256": "1ffc8b28d652bc5fc87fee948fc93fc81643140565d9c1f445dee704e1732eea",
+      "size": 1293
+    },
+    "plan.json": {
+      "bucket": "saferev-raw-v1",
+      "sha256": "62745cab4b4f10d6113e4d8c15f51e75634f5ca34e3ba4594a81a4af8b27af58",
+      "size": 550
+    },
+    "approval.json": {
+      "bucket": "saferev-raw-v1",
+      "sha256": "fc1980b2fc414ed24b937e6ee74d9552a45c9c01d724a6f64570178ed3f71535",
+      "size": 189
+    },
+    "root.json": {
+      "bucket": "saferev-raw-v1",
+      "sha256": "0db4fad56a653bdc2a2abe4d2c7cb8be0bc4b07468a168ccdfa84bd8d6e8b71d",
+      "size": 208
+    },
+    "body-00/result.json": {
+      "bucket": "saferev-raw-v1",
+      "sha256": "31234e02fa1494ce209abce7b9e6c0577a5a4969a97caf5d421356b9eb2740fc",
+      "size": 278
+    },
+    "body-00/transport.body": {
+      "bucket": "saferev-raw-v1",
+      "sha256": "f8c1a3099623eb523f5f844cd364a005ef617aeb29ddb7d203b1e7d0cdd3b76d",
+      "size": 593
+    },
+    "body-00/decoded.body": {
+      "bucket": "saferev-raw-v1",
+      "sha256": "f8c1a3099623eb523f5f844cd364a005ef617aeb29ddb7d203b1e7d0cdd3b76d",
+      "size": 593
+    },
+    "body-00/pending.json": {
+      "bucket": "saferev-raw-v1",
+      "sha256": "d26541ae2780faee733596e90aee6b6494b484160885617ce1917eb8e5c94eeb",
+      "size": 56
+    }
+  },
+  "model_calls": 0,
+  "storage_requests": 0
+}

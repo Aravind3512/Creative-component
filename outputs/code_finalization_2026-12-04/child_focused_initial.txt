@@ -1,0 +1,1353 @@
+EEEEEEEEEEEEEEEEEEE                                                      [100%]
+==================================== ERRORS ====================================
+____ ERROR at setup of test_actual_guard_root_child_and_preparation_compose ____
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-7/test_actual_guard_root_child_a0')
+
+    @pytest.fixture
+    def context(tmp_path):
+        root_plan = proposed_plan(
+            "AUTHORED-CHILD-COMPOSITION",
+            NOW,
+            hours=1,
+            response_bytes=10_000,
+            transport_total=130_000,
+            decoded_total=130_000,
+        )
+        parent = LocalCampaignLedger.create(tmp_path / "ledger.sqlite", root_plan)
+        original = CampaignApproval(campaign_sha256=campaign_sha(root_plan), mode="AUTHORED_OFFLINE")
+        root_approval = tmp_path / "root-approval.json"
+        root_approval.write_text(original.model_dump_json())
+        root = tmp_path / "root"
+        batches = {f.family: authored_batch(f.family, 1) for f in root_plan.feeds}
+    
+        def respond(request):
+            family = next(
+                f.family
+                for f in root_plan.feeds
+                if request.url == httpx.URL(f.endpoint, params=f.params)
+            )
+            return httpx.Response(200, content=batches[family].carrier)
+    
+        result = run_due(
+            parent,
+            root_approval,
+            expected_approval_sha256=sha(root_approval.read_bytes()),
+            capture_root=root,
+            transport=httpx.MockTransport(respond),
+            clock=lambda: NOW,
+        )
+        assert result.status == "CAPTURED"
+        cycle = cycles(root_plan)[0]
+        pins = RootPins(
+            cycle_id=cycle.id,
+            expected_campaign_sha256=campaign_sha(root_plan),
+            expected_config_sha256=sha((root / cycle.id / "capture/config.json").read_bytes()),
+            expected_carrier_sha256=sha(batches["NWS"].carrier),
+        )
+        policy = ChildPolicy(
+            identifier="AUTHORED-CHILD",
+            root_campaign_sha256=campaign_sha(root_plan),
+            starts_at=NOW,
+            ends_at=root_plan.ends_at,
+            selection_limit=2,
+            max_requests=4,
+            max_transport_response_bytes=5000,
+            max_decoded_response_bytes=5000,
+            max_transport_total_bytes=20000,
+            max_decoded_total_bytes=20000,
+            implementation=child_implementation(),
+        )
+        ledger = ChildLedger.prepare(parent, policy)
+        approval = tmp_path / "child-approval.json"
+        approval.write_text(
+            ChildApproval(
+                mode="AUTHORED_OFFLINE", policy_sha256=child_policy_sha(policy)
+            ).model_dump_json()
+        )
+>       return ledger, root, pins, approval, tmp_path / "children", batches["NWS"].nws_bodies[0].raw
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: 'PreparedBatch' object has no attribute 'nws_bodies'
+
+tests/test_child_capture.py:100: AttributeError
+_____ ERROR at setup of test_terminal_child_is_not_replayed_after_restart ______
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-7/test_terminal_child_is_not_rep0')
+
+    @pytest.fixture
+    def context(tmp_path):
+        root_plan = proposed_plan(
+            "AUTHORED-CHILD-COMPOSITION",
+            NOW,
+            hours=1,
+            response_bytes=10_000,
+            transport_total=130_000,
+            decoded_total=130_000,
+        )
+        parent = LocalCampaignLedger.create(tmp_path / "ledger.sqlite", root_plan)
+        original = CampaignApproval(campaign_sha256=campaign_sha(root_plan), mode="AUTHORED_OFFLINE")
+        root_approval = tmp_path / "root-approval.json"
+        root_approval.write_text(original.model_dump_json())
+        root = tmp_path / "root"
+        batches = {f.family: authored_batch(f.family, 1) for f in root_plan.feeds}
+    
+        def respond(request):
+            family = next(
+                f.family
+                for f in root_plan.feeds
+                if request.url == httpx.URL(f.endpoint, params=f.params)
+            )
+            return httpx.Response(200, content=batches[family].carrier)
+    
+        result = run_due(
+            parent,
+            root_approval,
+            expected_approval_sha256=sha(root_approval.read_bytes()),
+            capture_root=root,
+            transport=httpx.MockTransport(respond),
+            clock=lambda: NOW,
+        )
+        assert result.status == "CAPTURED"
+        cycle = cycles(root_plan)[0]
+        pins = RootPins(
+            cycle_id=cycle.id,
+            expected_campaign_sha256=campaign_sha(root_plan),
+            expected_config_sha256=sha((root / cycle.id / "capture/config.json").read_bytes()),
+            expected_carrier_sha256=sha(batches["NWS"].carrier),
+        )
+        policy = ChildPolicy(
+            identifier="AUTHORED-CHILD",
+            root_campaign_sha256=campaign_sha(root_plan),
+            starts_at=NOW,
+            ends_at=root_plan.ends_at,
+            selection_limit=2,
+            max_requests=4,
+            max_transport_response_bytes=5000,
+            max_decoded_response_bytes=5000,
+            max_transport_total_bytes=20000,
+            max_decoded_total_bytes=20000,
+            implementation=child_implementation(),
+        )
+        ledger = ChildLedger.prepare(parent, policy)
+        approval = tmp_path / "child-approval.json"
+        approval.write_text(
+            ChildApproval(
+                mode="AUTHORED_OFFLINE", policy_sha256=child_policy_sha(policy)
+            ).model_dump_json()
+        )
+>       return ledger, root, pins, approval, tmp_path / "children", batches["NWS"].nws_bodies[0].raw
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: 'PreparedBatch' object has no attribute 'nws_bodies'
+
+tests/test_child_capture.py:100: AttributeError
+_____ ERROR at setup of test_invalid_admission_does_not_dispatch[update0] ______
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-7/test_invalid_admission_does_no0')
+
+    @pytest.fixture
+    def context(tmp_path):
+        root_plan = proposed_plan(
+            "AUTHORED-CHILD-COMPOSITION",
+            NOW,
+            hours=1,
+            response_bytes=10_000,
+            transport_total=130_000,
+            decoded_total=130_000,
+        )
+        parent = LocalCampaignLedger.create(tmp_path / "ledger.sqlite", root_plan)
+        original = CampaignApproval(campaign_sha256=campaign_sha(root_plan), mode="AUTHORED_OFFLINE")
+        root_approval = tmp_path / "root-approval.json"
+        root_approval.write_text(original.model_dump_json())
+        root = tmp_path / "root"
+        batches = {f.family: authored_batch(f.family, 1) for f in root_plan.feeds}
+    
+        def respond(request):
+            family = next(
+                f.family
+                for f in root_plan.feeds
+                if request.url == httpx.URL(f.endpoint, params=f.params)
+            )
+            return httpx.Response(200, content=batches[family].carrier)
+    
+        result = run_due(
+            parent,
+            root_approval,
+            expected_approval_sha256=sha(root_approval.read_bytes()),
+            capture_root=root,
+            transport=httpx.MockTransport(respond),
+            clock=lambda: NOW,
+        )
+        assert result.status == "CAPTURED"
+        cycle = cycles(root_plan)[0]
+        pins = RootPins(
+            cycle_id=cycle.id,
+            expected_campaign_sha256=campaign_sha(root_plan),
+            expected_config_sha256=sha((root / cycle.id / "capture/config.json").read_bytes()),
+            expected_carrier_sha256=sha(batches["NWS"].carrier),
+        )
+        policy = ChildPolicy(
+            identifier="AUTHORED-CHILD",
+            root_campaign_sha256=campaign_sha(root_plan),
+            starts_at=NOW,
+            ends_at=root_plan.ends_at,
+            selection_limit=2,
+            max_requests=4,
+            max_transport_response_bytes=5000,
+            max_decoded_response_bytes=5000,
+            max_transport_total_bytes=20000,
+            max_decoded_total_bytes=20000,
+            implementation=child_implementation(),
+        )
+        ledger = ChildLedger.prepare(parent, policy)
+        approval = tmp_path / "child-approval.json"
+        approval.write_text(
+            ChildApproval(
+                mode="AUTHORED_OFFLINE", policy_sha256=child_policy_sha(policy)
+            ).model_dump_json()
+        )
+>       return ledger, root, pins, approval, tmp_path / "children", batches["NWS"].nws_bodies[0].raw
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: 'PreparedBatch' object has no attribute 'nws_bodies'
+
+tests/test_child_capture.py:100: AttributeError
+_____ ERROR at setup of test_invalid_admission_does_not_dispatch[update1] ______
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-7/test_invalid_admission_does_no1')
+
+    @pytest.fixture
+    def context(tmp_path):
+        root_plan = proposed_plan(
+            "AUTHORED-CHILD-COMPOSITION",
+            NOW,
+            hours=1,
+            response_bytes=10_000,
+            transport_total=130_000,
+            decoded_total=130_000,
+        )
+        parent = LocalCampaignLedger.create(tmp_path / "ledger.sqlite", root_plan)
+        original = CampaignApproval(campaign_sha256=campaign_sha(root_plan), mode="AUTHORED_OFFLINE")
+        root_approval = tmp_path / "root-approval.json"
+        root_approval.write_text(original.model_dump_json())
+        root = tmp_path / "root"
+        batches = {f.family: authored_batch(f.family, 1) for f in root_plan.feeds}
+    
+        def respond(request):
+            family = next(
+                f.family
+                for f in root_plan.feeds
+                if request.url == httpx.URL(f.endpoint, params=f.params)
+            )
+            return httpx.Response(200, content=batches[family].carrier)
+    
+        result = run_due(
+            parent,
+            root_approval,
+            expected_approval_sha256=sha(root_approval.read_bytes()),
+            capture_root=root,
+            transport=httpx.MockTransport(respond),
+            clock=lambda: NOW,
+        )
+        assert result.status == "CAPTURED"
+        cycle = cycles(root_plan)[0]
+        pins = RootPins(
+            cycle_id=cycle.id,
+            expected_campaign_sha256=campaign_sha(root_plan),
+            expected_config_sha256=sha((root / cycle.id / "capture/config.json").read_bytes()),
+            expected_carrier_sha256=sha(batches["NWS"].carrier),
+        )
+        policy = ChildPolicy(
+            identifier="AUTHORED-CHILD",
+            root_campaign_sha256=campaign_sha(root_plan),
+            starts_at=NOW,
+            ends_at=root_plan.ends_at,
+            selection_limit=2,
+            max_requests=4,
+            max_transport_response_bytes=5000,
+            max_decoded_response_bytes=5000,
+            max_transport_total_bytes=20000,
+            max_decoded_total_bytes=20000,
+            implementation=child_implementation(),
+        )
+        ledger = ChildLedger.prepare(parent, policy)
+        approval = tmp_path / "child-approval.json"
+        approval.write_text(
+            ChildApproval(
+                mode="AUTHORED_OFFLINE", policy_sha256=child_policy_sha(policy)
+            ).model_dump_json()
+        )
+>       return ledger, root, pins, approval, tmp_path / "children", batches["NWS"].nws_bodies[0].raw
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: 'PreparedBatch' object has no attribute 'nws_bodies'
+
+tests/test_child_capture.py:100: AttributeError
+_____ ERROR at setup of test_invalid_admission_does_not_dispatch[update2] ______
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-7/test_invalid_admission_does_no2')
+
+    @pytest.fixture
+    def context(tmp_path):
+        root_plan = proposed_plan(
+            "AUTHORED-CHILD-COMPOSITION",
+            NOW,
+            hours=1,
+            response_bytes=10_000,
+            transport_total=130_000,
+            decoded_total=130_000,
+        )
+        parent = LocalCampaignLedger.create(tmp_path / "ledger.sqlite", root_plan)
+        original = CampaignApproval(campaign_sha256=campaign_sha(root_plan), mode="AUTHORED_OFFLINE")
+        root_approval = tmp_path / "root-approval.json"
+        root_approval.write_text(original.model_dump_json())
+        root = tmp_path / "root"
+        batches = {f.family: authored_batch(f.family, 1) for f in root_plan.feeds}
+    
+        def respond(request):
+            family = next(
+                f.family
+                for f in root_plan.feeds
+                if request.url == httpx.URL(f.endpoint, params=f.params)
+            )
+            return httpx.Response(200, content=batches[family].carrier)
+    
+        result = run_due(
+            parent,
+            root_approval,
+            expected_approval_sha256=sha(root_approval.read_bytes()),
+            capture_root=root,
+            transport=httpx.MockTransport(respond),
+            clock=lambda: NOW,
+        )
+        assert result.status == "CAPTURED"
+        cycle = cycles(root_plan)[0]
+        pins = RootPins(
+            cycle_id=cycle.id,
+            expected_campaign_sha256=campaign_sha(root_plan),
+            expected_config_sha256=sha((root / cycle.id / "capture/config.json").read_bytes()),
+            expected_carrier_sha256=sha(batches["NWS"].carrier),
+        )
+        policy = ChildPolicy(
+            identifier="AUTHORED-CHILD",
+            root_campaign_sha256=campaign_sha(root_plan),
+            starts_at=NOW,
+            ends_at=root_plan.ends_at,
+            selection_limit=2,
+            max_requests=4,
+            max_transport_response_bytes=5000,
+            max_decoded_response_bytes=5000,
+            max_transport_total_bytes=20000,
+            max_decoded_total_bytes=20000,
+            implementation=child_implementation(),
+        )
+        ledger = ChildLedger.prepare(parent, policy)
+        approval = tmp_path / "child-approval.json"
+        approval.write_text(
+            ChildApproval(
+                mode="AUTHORED_OFFLINE", policy_sha256=child_policy_sha(policy)
+            ).model_dump_json()
+        )
+>       return ledger, root, pins, approval, tmp_path / "children", batches["NWS"].nws_bodies[0].raw
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: 'PreparedBatch' object has no attribute 'nws_bodies'
+
+tests/test_child_capture.py:100: AttributeError
+_____ ERROR at setup of test_invalid_admission_does_not_dispatch[update3] ______
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-7/test_invalid_admission_does_no3')
+
+    @pytest.fixture
+    def context(tmp_path):
+        root_plan = proposed_plan(
+            "AUTHORED-CHILD-COMPOSITION",
+            NOW,
+            hours=1,
+            response_bytes=10_000,
+            transport_total=130_000,
+            decoded_total=130_000,
+        )
+        parent = LocalCampaignLedger.create(tmp_path / "ledger.sqlite", root_plan)
+        original = CampaignApproval(campaign_sha256=campaign_sha(root_plan), mode="AUTHORED_OFFLINE")
+        root_approval = tmp_path / "root-approval.json"
+        root_approval.write_text(original.model_dump_json())
+        root = tmp_path / "root"
+        batches = {f.family: authored_batch(f.family, 1) for f in root_plan.feeds}
+    
+        def respond(request):
+            family = next(
+                f.family
+                for f in root_plan.feeds
+                if request.url == httpx.URL(f.endpoint, params=f.params)
+            )
+            return httpx.Response(200, content=batches[family].carrier)
+    
+        result = run_due(
+            parent,
+            root_approval,
+            expected_approval_sha256=sha(root_approval.read_bytes()),
+            capture_root=root,
+            transport=httpx.MockTransport(respond),
+            clock=lambda: NOW,
+        )
+        assert result.status == "CAPTURED"
+        cycle = cycles(root_plan)[0]
+        pins = RootPins(
+            cycle_id=cycle.id,
+            expected_campaign_sha256=campaign_sha(root_plan),
+            expected_config_sha256=sha((root / cycle.id / "capture/config.json").read_bytes()),
+            expected_carrier_sha256=sha(batches["NWS"].carrier),
+        )
+        policy = ChildPolicy(
+            identifier="AUTHORED-CHILD",
+            root_campaign_sha256=campaign_sha(root_plan),
+            starts_at=NOW,
+            ends_at=root_plan.ends_at,
+            selection_limit=2,
+            max_requests=4,
+            max_transport_response_bytes=5000,
+            max_decoded_response_bytes=5000,
+            max_transport_total_bytes=20000,
+            max_decoded_total_bytes=20000,
+            implementation=child_implementation(),
+        )
+        ledger = ChildLedger.prepare(parent, policy)
+        approval = tmp_path / "child-approval.json"
+        approval.write_text(
+            ChildApproval(
+                mode="AUTHORED_OFFLINE", policy_sha256=child_policy_sha(policy)
+            ).model_dump_json()
+        )
+>       return ledger, root, pins, approval, tmp_path / "children", batches["NWS"].nws_bodies[0].raw
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: 'PreparedBatch' object has no attribute 'nws_bodies'
+
+tests/test_child_capture.py:100: AttributeError
+______ ERROR at setup of test_local_ledger_cannot_activate_real_transport ______
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-7/test_local_ledger_cannot_activ0')
+
+    @pytest.fixture
+    def context(tmp_path):
+        root_plan = proposed_plan(
+            "AUTHORED-CHILD-COMPOSITION",
+            NOW,
+            hours=1,
+            response_bytes=10_000,
+            transport_total=130_000,
+            decoded_total=130_000,
+        )
+        parent = LocalCampaignLedger.create(tmp_path / "ledger.sqlite", root_plan)
+        original = CampaignApproval(campaign_sha256=campaign_sha(root_plan), mode="AUTHORED_OFFLINE")
+        root_approval = tmp_path / "root-approval.json"
+        root_approval.write_text(original.model_dump_json())
+        root = tmp_path / "root"
+        batches = {f.family: authored_batch(f.family, 1) for f in root_plan.feeds}
+    
+        def respond(request):
+            family = next(
+                f.family
+                for f in root_plan.feeds
+                if request.url == httpx.URL(f.endpoint, params=f.params)
+            )
+            return httpx.Response(200, content=batches[family].carrier)
+    
+        result = run_due(
+            parent,
+            root_approval,
+            expected_approval_sha256=sha(root_approval.read_bytes()),
+            capture_root=root,
+            transport=httpx.MockTransport(respond),
+            clock=lambda: NOW,
+        )
+        assert result.status == "CAPTURED"
+        cycle = cycles(root_plan)[0]
+        pins = RootPins(
+            cycle_id=cycle.id,
+            expected_campaign_sha256=campaign_sha(root_plan),
+            expected_config_sha256=sha((root / cycle.id / "capture/config.json").read_bytes()),
+            expected_carrier_sha256=sha(batches["NWS"].carrier),
+        )
+        policy = ChildPolicy(
+            identifier="AUTHORED-CHILD",
+            root_campaign_sha256=campaign_sha(root_plan),
+            starts_at=NOW,
+            ends_at=root_plan.ends_at,
+            selection_limit=2,
+            max_requests=4,
+            max_transport_response_bytes=5000,
+            max_decoded_response_bytes=5000,
+            max_transport_total_bytes=20000,
+            max_decoded_total_bytes=20000,
+            implementation=child_implementation(),
+        )
+        ledger = ChildLedger.prepare(parent, policy)
+        approval = tmp_path / "child-approval.json"
+        approval.write_text(
+            ChildApproval(
+                mode="AUTHORED_OFFLINE", policy_sha256=child_policy_sha(policy)
+            ).model_dump_json()
+        )
+>       return ledger, root, pins, approval, tmp_path / "children", batches["NWS"].nws_bodies[0].raw
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: 'PreparedBatch' object has no attribute 'nws_bodies'
+
+tests/test_child_capture.py:100: AttributeError
+_ ERROR at setup of test_http_failure_retains_bytes_and_never_refunds_or_retries _
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-7/test_http_failure_retains_byte0')
+
+    @pytest.fixture
+    def context(tmp_path):
+        root_plan = proposed_plan(
+            "AUTHORED-CHILD-COMPOSITION",
+            NOW,
+            hours=1,
+            response_bytes=10_000,
+            transport_total=130_000,
+            decoded_total=130_000,
+        )
+        parent = LocalCampaignLedger.create(tmp_path / "ledger.sqlite", root_plan)
+        original = CampaignApproval(campaign_sha256=campaign_sha(root_plan), mode="AUTHORED_OFFLINE")
+        root_approval = tmp_path / "root-approval.json"
+        root_approval.write_text(original.model_dump_json())
+        root = tmp_path / "root"
+        batches = {f.family: authored_batch(f.family, 1) for f in root_plan.feeds}
+    
+        def respond(request):
+            family = next(
+                f.family
+                for f in root_plan.feeds
+                if request.url == httpx.URL(f.endpoint, params=f.params)
+            )
+            return httpx.Response(200, content=batches[family].carrier)
+    
+        result = run_due(
+            parent,
+            root_approval,
+            expected_approval_sha256=sha(root_approval.read_bytes()),
+            capture_root=root,
+            transport=httpx.MockTransport(respond),
+            clock=lambda: NOW,
+        )
+        assert result.status == "CAPTURED"
+        cycle = cycles(root_plan)[0]
+        pins = RootPins(
+            cycle_id=cycle.id,
+            expected_campaign_sha256=campaign_sha(root_plan),
+            expected_config_sha256=sha((root / cycle.id / "capture/config.json").read_bytes()),
+            expected_carrier_sha256=sha(batches["NWS"].carrier),
+        )
+        policy = ChildPolicy(
+            identifier="AUTHORED-CHILD",
+            root_campaign_sha256=campaign_sha(root_plan),
+            starts_at=NOW,
+            ends_at=root_plan.ends_at,
+            selection_limit=2,
+            max_requests=4,
+            max_transport_response_bytes=5000,
+            max_decoded_response_bytes=5000,
+            max_transport_total_bytes=20000,
+            max_decoded_total_bytes=20000,
+            implementation=child_implementation(),
+        )
+        ledger = ChildLedger.prepare(parent, policy)
+        approval = tmp_path / "child-approval.json"
+        approval.write_text(
+            ChildApproval(
+                mode="AUTHORED_OFFLINE", policy_sha256=child_policy_sha(policy)
+            ).model_dump_json()
+        )
+>       return ledger, root, pins, approval, tmp_path / "children", batches["NWS"].nws_bodies[0].raw
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: 'PreparedBatch' object has no attribute 'nws_bodies'
+
+tests/test_child_capture.py:100: AttributeError
+_____________ ERROR at setup of test_gzip_uses_bounded_raw_decoder _____________
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-7/test_gzip_uses_bounded_raw_dec0')
+
+    @pytest.fixture
+    def context(tmp_path):
+        root_plan = proposed_plan(
+            "AUTHORED-CHILD-COMPOSITION",
+            NOW,
+            hours=1,
+            response_bytes=10_000,
+            transport_total=130_000,
+            decoded_total=130_000,
+        )
+        parent = LocalCampaignLedger.create(tmp_path / "ledger.sqlite", root_plan)
+        original = CampaignApproval(campaign_sha256=campaign_sha(root_plan), mode="AUTHORED_OFFLINE")
+        root_approval = tmp_path / "root-approval.json"
+        root_approval.write_text(original.model_dump_json())
+        root = tmp_path / "root"
+        batches = {f.family: authored_batch(f.family, 1) for f in root_plan.feeds}
+    
+        def respond(request):
+            family = next(
+                f.family
+                for f in root_plan.feeds
+                if request.url == httpx.URL(f.endpoint, params=f.params)
+            )
+            return httpx.Response(200, content=batches[family].carrier)
+    
+        result = run_due(
+            parent,
+            root_approval,
+            expected_approval_sha256=sha(root_approval.read_bytes()),
+            capture_root=root,
+            transport=httpx.MockTransport(respond),
+            clock=lambda: NOW,
+        )
+        assert result.status == "CAPTURED"
+        cycle = cycles(root_plan)[0]
+        pins = RootPins(
+            cycle_id=cycle.id,
+            expected_campaign_sha256=campaign_sha(root_plan),
+            expected_config_sha256=sha((root / cycle.id / "capture/config.json").read_bytes()),
+            expected_carrier_sha256=sha(batches["NWS"].carrier),
+        )
+        policy = ChildPolicy(
+            identifier="AUTHORED-CHILD",
+            root_campaign_sha256=campaign_sha(root_plan),
+            starts_at=NOW,
+            ends_at=root_plan.ends_at,
+            selection_limit=2,
+            max_requests=4,
+            max_transport_response_bytes=5000,
+            max_decoded_response_bytes=5000,
+            max_transport_total_bytes=20000,
+            max_decoded_total_bytes=20000,
+            implementation=child_implementation(),
+        )
+        ledger = ChildLedger.prepare(parent, policy)
+        approval = tmp_path / "child-approval.json"
+        approval.write_text(
+            ChildApproval(
+                mode="AUTHORED_OFFLINE", policy_sha256=child_policy_sha(policy)
+            ).model_dump_json()
+        )
+>       return ledger, root, pins, approval, tmp_path / "children", batches["NWS"].nws_bodies[0].raw
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: 'PreparedBatch' object has no attribute 'nws_bodies'
+
+tests/test_child_capture.py:100: AttributeError
+__ ERROR at setup of test_compression_bomb_retains_only_bounded_failed_prefix __
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-7/test_compression_bomb_retains_0')
+
+    @pytest.fixture
+    def context(tmp_path):
+        root_plan = proposed_plan(
+            "AUTHORED-CHILD-COMPOSITION",
+            NOW,
+            hours=1,
+            response_bytes=10_000,
+            transport_total=130_000,
+            decoded_total=130_000,
+        )
+        parent = LocalCampaignLedger.create(tmp_path / "ledger.sqlite", root_plan)
+        original = CampaignApproval(campaign_sha256=campaign_sha(root_plan), mode="AUTHORED_OFFLINE")
+        root_approval = tmp_path / "root-approval.json"
+        root_approval.write_text(original.model_dump_json())
+        root = tmp_path / "root"
+        batches = {f.family: authored_batch(f.family, 1) for f in root_plan.feeds}
+    
+        def respond(request):
+            family = next(
+                f.family
+                for f in root_plan.feeds
+                if request.url == httpx.URL(f.endpoint, params=f.params)
+            )
+            return httpx.Response(200, content=batches[family].carrier)
+    
+        result = run_due(
+            parent,
+            root_approval,
+            expected_approval_sha256=sha(root_approval.read_bytes()),
+            capture_root=root,
+            transport=httpx.MockTransport(respond),
+            clock=lambda: NOW,
+        )
+        assert result.status == "CAPTURED"
+        cycle = cycles(root_plan)[0]
+        pins = RootPins(
+            cycle_id=cycle.id,
+            expected_campaign_sha256=campaign_sha(root_plan),
+            expected_config_sha256=sha((root / cycle.id / "capture/config.json").read_bytes()),
+            expected_carrier_sha256=sha(batches["NWS"].carrier),
+        )
+        policy = ChildPolicy(
+            identifier="AUTHORED-CHILD",
+            root_campaign_sha256=campaign_sha(root_plan),
+            starts_at=NOW,
+            ends_at=root_plan.ends_at,
+            selection_limit=2,
+            max_requests=4,
+            max_transport_response_bytes=5000,
+            max_decoded_response_bytes=5000,
+            max_transport_total_bytes=20000,
+            max_decoded_total_bytes=20000,
+            implementation=child_implementation(),
+        )
+        ledger = ChildLedger.prepare(parent, policy)
+        approval = tmp_path / "child-approval.json"
+        approval.write_text(
+            ChildApproval(
+                mode="AUTHORED_OFFLINE", policy_sha256=child_policy_sha(policy)
+            ).model_dump_json()
+        )
+>       return ledger, root, pins, approval, tmp_path / "children", batches["NWS"].nws_bodies[0].raw
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: 'PreparedBatch' object has no attribute 'nws_bodies'
+
+tests/test_child_capture.py:100: AttributeError
+___ ERROR at setup of test_wire_limit_keeps_prefix_without_a_successful_body ___
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-7/test_wire_limit_keeps_prefix_w0')
+
+    @pytest.fixture
+    def context(tmp_path):
+        root_plan = proposed_plan(
+            "AUTHORED-CHILD-COMPOSITION",
+            NOW,
+            hours=1,
+            response_bytes=10_000,
+            transport_total=130_000,
+            decoded_total=130_000,
+        )
+        parent = LocalCampaignLedger.create(tmp_path / "ledger.sqlite", root_plan)
+        original = CampaignApproval(campaign_sha256=campaign_sha(root_plan), mode="AUTHORED_OFFLINE")
+        root_approval = tmp_path / "root-approval.json"
+        root_approval.write_text(original.model_dump_json())
+        root = tmp_path / "root"
+        batches = {f.family: authored_batch(f.family, 1) for f in root_plan.feeds}
+    
+        def respond(request):
+            family = next(
+                f.family
+                for f in root_plan.feeds
+                if request.url == httpx.URL(f.endpoint, params=f.params)
+            )
+            return httpx.Response(200, content=batches[family].carrier)
+    
+        result = run_due(
+            parent,
+            root_approval,
+            expected_approval_sha256=sha(root_approval.read_bytes()),
+            capture_root=root,
+            transport=httpx.MockTransport(respond),
+            clock=lambda: NOW,
+        )
+        assert result.status == "CAPTURED"
+        cycle = cycles(root_plan)[0]
+        pins = RootPins(
+            cycle_id=cycle.id,
+            expected_campaign_sha256=campaign_sha(root_plan),
+            expected_config_sha256=sha((root / cycle.id / "capture/config.json").read_bytes()),
+            expected_carrier_sha256=sha(batches["NWS"].carrier),
+        )
+        policy = ChildPolicy(
+            identifier="AUTHORED-CHILD",
+            root_campaign_sha256=campaign_sha(root_plan),
+            starts_at=NOW,
+            ends_at=root_plan.ends_at,
+            selection_limit=2,
+            max_requests=4,
+            max_transport_response_bytes=5000,
+            max_decoded_response_bytes=5000,
+            max_transport_total_bytes=20000,
+            max_decoded_total_bytes=20000,
+            implementation=child_implementation(),
+        )
+        ledger = ChildLedger.prepare(parent, policy)
+        approval = tmp_path / "child-approval.json"
+        approval.write_text(
+            ChildApproval(
+                mode="AUTHORED_OFFLINE", policy_sha256=child_policy_sha(policy)
+            ).model_dump_json()
+        )
+>       return ledger, root, pins, approval, tmp_path / "children", batches["NWS"].nws_bodies[0].raw
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: 'PreparedBatch' object has no attribute 'nws_bodies'
+
+tests/test_child_capture.py:100: AttributeError
+_ ERROR at setup of test_raw_or_metadata_tampering_fails_exact_readback[root.json] _
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-7/test_raw_or_metadata_tampering0')
+
+    @pytest.fixture
+    def context(tmp_path):
+        root_plan = proposed_plan(
+            "AUTHORED-CHILD-COMPOSITION",
+            NOW,
+            hours=1,
+            response_bytes=10_000,
+            transport_total=130_000,
+            decoded_total=130_000,
+        )
+        parent = LocalCampaignLedger.create(tmp_path / "ledger.sqlite", root_plan)
+        original = CampaignApproval(campaign_sha256=campaign_sha(root_plan), mode="AUTHORED_OFFLINE")
+        root_approval = tmp_path / "root-approval.json"
+        root_approval.write_text(original.model_dump_json())
+        root = tmp_path / "root"
+        batches = {f.family: authored_batch(f.family, 1) for f in root_plan.feeds}
+    
+        def respond(request):
+            family = next(
+                f.family
+                for f in root_plan.feeds
+                if request.url == httpx.URL(f.endpoint, params=f.params)
+            )
+            return httpx.Response(200, content=batches[family].carrier)
+    
+        result = run_due(
+            parent,
+            root_approval,
+            expected_approval_sha256=sha(root_approval.read_bytes()),
+            capture_root=root,
+            transport=httpx.MockTransport(respond),
+            clock=lambda: NOW,
+        )
+        assert result.status == "CAPTURED"
+        cycle = cycles(root_plan)[0]
+        pins = RootPins(
+            cycle_id=cycle.id,
+            expected_campaign_sha256=campaign_sha(root_plan),
+            expected_config_sha256=sha((root / cycle.id / "capture/config.json").read_bytes()),
+            expected_carrier_sha256=sha(batches["NWS"].carrier),
+        )
+        policy = ChildPolicy(
+            identifier="AUTHORED-CHILD",
+            root_campaign_sha256=campaign_sha(root_plan),
+            starts_at=NOW,
+            ends_at=root_plan.ends_at,
+            selection_limit=2,
+            max_requests=4,
+            max_transport_response_bytes=5000,
+            max_decoded_response_bytes=5000,
+            max_transport_total_bytes=20000,
+            max_decoded_total_bytes=20000,
+            implementation=child_implementation(),
+        )
+        ledger = ChildLedger.prepare(parent, policy)
+        approval = tmp_path / "child-approval.json"
+        approval.write_text(
+            ChildApproval(
+                mode="AUTHORED_OFFLINE", policy_sha256=child_policy_sha(policy)
+            ).model_dump_json()
+        )
+>       return ledger, root, pins, approval, tmp_path / "children", batches["NWS"].nws_bodies[0].raw
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: 'PreparedBatch' object has no attribute 'nws_bodies'
+
+tests/test_child_capture.py:100: AttributeError
+_ ERROR at setup of test_raw_or_metadata_tampering_fails_exact_readback[body-00/transport.body] _
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-7/test_raw_or_metadata_tampering1')
+
+    @pytest.fixture
+    def context(tmp_path):
+        root_plan = proposed_plan(
+            "AUTHORED-CHILD-COMPOSITION",
+            NOW,
+            hours=1,
+            response_bytes=10_000,
+            transport_total=130_000,
+            decoded_total=130_000,
+        )
+        parent = LocalCampaignLedger.create(tmp_path / "ledger.sqlite", root_plan)
+        original = CampaignApproval(campaign_sha256=campaign_sha(root_plan), mode="AUTHORED_OFFLINE")
+        root_approval = tmp_path / "root-approval.json"
+        root_approval.write_text(original.model_dump_json())
+        root = tmp_path / "root"
+        batches = {f.family: authored_batch(f.family, 1) for f in root_plan.feeds}
+    
+        def respond(request):
+            family = next(
+                f.family
+                for f in root_plan.feeds
+                if request.url == httpx.URL(f.endpoint, params=f.params)
+            )
+            return httpx.Response(200, content=batches[family].carrier)
+    
+        result = run_due(
+            parent,
+            root_approval,
+            expected_approval_sha256=sha(root_approval.read_bytes()),
+            capture_root=root,
+            transport=httpx.MockTransport(respond),
+            clock=lambda: NOW,
+        )
+        assert result.status == "CAPTURED"
+        cycle = cycles(root_plan)[0]
+        pins = RootPins(
+            cycle_id=cycle.id,
+            expected_campaign_sha256=campaign_sha(root_plan),
+            expected_config_sha256=sha((root / cycle.id / "capture/config.json").read_bytes()),
+            expected_carrier_sha256=sha(batches["NWS"].carrier),
+        )
+        policy = ChildPolicy(
+            identifier="AUTHORED-CHILD",
+            root_campaign_sha256=campaign_sha(root_plan),
+            starts_at=NOW,
+            ends_at=root_plan.ends_at,
+            selection_limit=2,
+            max_requests=4,
+            max_transport_response_bytes=5000,
+            max_decoded_response_bytes=5000,
+            max_transport_total_bytes=20000,
+            max_decoded_total_bytes=20000,
+            implementation=child_implementation(),
+        )
+        ledger = ChildLedger.prepare(parent, policy)
+        approval = tmp_path / "child-approval.json"
+        approval.write_text(
+            ChildApproval(
+                mode="AUTHORED_OFFLINE", policy_sha256=child_policy_sha(policy)
+            ).model_dump_json()
+        )
+>       return ledger, root, pins, approval, tmp_path / "children", batches["NWS"].nws_bodies[0].raw
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: 'PreparedBatch' object has no attribute 'nws_bodies'
+
+tests/test_child_capture.py:100: AttributeError
+_ ERROR at setup of test_raw_or_metadata_tampering_fails_exact_readback[body-00/decoded.body] _
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-7/test_raw_or_metadata_tampering2')
+
+    @pytest.fixture
+    def context(tmp_path):
+        root_plan = proposed_plan(
+            "AUTHORED-CHILD-COMPOSITION",
+            NOW,
+            hours=1,
+            response_bytes=10_000,
+            transport_total=130_000,
+            decoded_total=130_000,
+        )
+        parent = LocalCampaignLedger.create(tmp_path / "ledger.sqlite", root_plan)
+        original = CampaignApproval(campaign_sha256=campaign_sha(root_plan), mode="AUTHORED_OFFLINE")
+        root_approval = tmp_path / "root-approval.json"
+        root_approval.write_text(original.model_dump_json())
+        root = tmp_path / "root"
+        batches = {f.family: authored_batch(f.family, 1) for f in root_plan.feeds}
+    
+        def respond(request):
+            family = next(
+                f.family
+                for f in root_plan.feeds
+                if request.url == httpx.URL(f.endpoint, params=f.params)
+            )
+            return httpx.Response(200, content=batches[family].carrier)
+    
+        result = run_due(
+            parent,
+            root_approval,
+            expected_approval_sha256=sha(root_approval.read_bytes()),
+            capture_root=root,
+            transport=httpx.MockTransport(respond),
+            clock=lambda: NOW,
+        )
+        assert result.status == "CAPTURED"
+        cycle = cycles(root_plan)[0]
+        pins = RootPins(
+            cycle_id=cycle.id,
+            expected_campaign_sha256=campaign_sha(root_plan),
+            expected_config_sha256=sha((root / cycle.id / "capture/config.json").read_bytes()),
+            expected_carrier_sha256=sha(batches["NWS"].carrier),
+        )
+        policy = ChildPolicy(
+            identifier="AUTHORED-CHILD",
+            root_campaign_sha256=campaign_sha(root_plan),
+            starts_at=NOW,
+            ends_at=root_plan.ends_at,
+            selection_limit=2,
+            max_requests=4,
+            max_transport_response_bytes=5000,
+            max_decoded_response_bytes=5000,
+            max_transport_total_bytes=20000,
+            max_decoded_total_bytes=20000,
+            implementation=child_implementation(),
+        )
+        ledger = ChildLedger.prepare(parent, policy)
+        approval = tmp_path / "child-approval.json"
+        approval.write_text(
+            ChildApproval(
+                mode="AUTHORED_OFFLINE", policy_sha256=child_policy_sha(policy)
+            ).model_dump_json()
+        )
+>       return ledger, root, pins, approval, tmp_path / "children", batches["NWS"].nws_bodies[0].raw
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: 'PreparedBatch' object has no attribute 'nws_bodies'
+
+tests/test_child_capture.py:100: AttributeError
+_ ERROR at setup of test_raw_or_metadata_tampering_fails_exact_readback[plan.json] _
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-7/test_raw_or_metadata_tampering3')
+
+    @pytest.fixture
+    def context(tmp_path):
+        root_plan = proposed_plan(
+            "AUTHORED-CHILD-COMPOSITION",
+            NOW,
+            hours=1,
+            response_bytes=10_000,
+            transport_total=130_000,
+            decoded_total=130_000,
+        )
+        parent = LocalCampaignLedger.create(tmp_path / "ledger.sqlite", root_plan)
+        original = CampaignApproval(campaign_sha256=campaign_sha(root_plan), mode="AUTHORED_OFFLINE")
+        root_approval = tmp_path / "root-approval.json"
+        root_approval.write_text(original.model_dump_json())
+        root = tmp_path / "root"
+        batches = {f.family: authored_batch(f.family, 1) for f in root_plan.feeds}
+    
+        def respond(request):
+            family = next(
+                f.family
+                for f in root_plan.feeds
+                if request.url == httpx.URL(f.endpoint, params=f.params)
+            )
+            return httpx.Response(200, content=batches[family].carrier)
+    
+        result = run_due(
+            parent,
+            root_approval,
+            expected_approval_sha256=sha(root_approval.read_bytes()),
+            capture_root=root,
+            transport=httpx.MockTransport(respond),
+            clock=lambda: NOW,
+        )
+        assert result.status == "CAPTURED"
+        cycle = cycles(root_plan)[0]
+        pins = RootPins(
+            cycle_id=cycle.id,
+            expected_campaign_sha256=campaign_sha(root_plan),
+            expected_config_sha256=sha((root / cycle.id / "capture/config.json").read_bytes()),
+            expected_carrier_sha256=sha(batches["NWS"].carrier),
+        )
+        policy = ChildPolicy(
+            identifier="AUTHORED-CHILD",
+            root_campaign_sha256=campaign_sha(root_plan),
+            starts_at=NOW,
+            ends_at=root_plan.ends_at,
+            selection_limit=2,
+            max_requests=4,
+            max_transport_response_bytes=5000,
+            max_decoded_response_bytes=5000,
+            max_transport_total_bytes=20000,
+            max_decoded_total_bytes=20000,
+            implementation=child_implementation(),
+        )
+        ledger = ChildLedger.prepare(parent, policy)
+        approval = tmp_path / "child-approval.json"
+        approval.write_text(
+            ChildApproval(
+                mode="AUTHORED_OFFLINE", policy_sha256=child_policy_sha(policy)
+            ).model_dump_json()
+        )
+>       return ledger, root, pins, approval, tmp_path / "children", batches["NWS"].nws_bodies[0].raw
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: 'PreparedBatch' object has no attribute 'nws_bodies'
+
+tests/test_child_capture.py:100: AttributeError
+_____ ERROR at setup of test_extra_object_and_changed_receipt_are_rejected _____
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-7/test_extra_object_and_changed_0')
+
+    @pytest.fixture
+    def context(tmp_path):
+        root_plan = proposed_plan(
+            "AUTHORED-CHILD-COMPOSITION",
+            NOW,
+            hours=1,
+            response_bytes=10_000,
+            transport_total=130_000,
+            decoded_total=130_000,
+        )
+        parent = LocalCampaignLedger.create(tmp_path / "ledger.sqlite", root_plan)
+        original = CampaignApproval(campaign_sha256=campaign_sha(root_plan), mode="AUTHORED_OFFLINE")
+        root_approval = tmp_path / "root-approval.json"
+        root_approval.write_text(original.model_dump_json())
+        root = tmp_path / "root"
+        batches = {f.family: authored_batch(f.family, 1) for f in root_plan.feeds}
+    
+        def respond(request):
+            family = next(
+                f.family
+                for f in root_plan.feeds
+                if request.url == httpx.URL(f.endpoint, params=f.params)
+            )
+            return httpx.Response(200, content=batches[family].carrier)
+    
+        result = run_due(
+            parent,
+            root_approval,
+            expected_approval_sha256=sha(root_approval.read_bytes()),
+            capture_root=root,
+            transport=httpx.MockTransport(respond),
+            clock=lambda: NOW,
+        )
+        assert result.status == "CAPTURED"
+        cycle = cycles(root_plan)[0]
+        pins = RootPins(
+            cycle_id=cycle.id,
+            expected_campaign_sha256=campaign_sha(root_plan),
+            expected_config_sha256=sha((root / cycle.id / "capture/config.json").read_bytes()),
+            expected_carrier_sha256=sha(batches["NWS"].carrier),
+        )
+        policy = ChildPolicy(
+            identifier="AUTHORED-CHILD",
+            root_campaign_sha256=campaign_sha(root_plan),
+            starts_at=NOW,
+            ends_at=root_plan.ends_at,
+            selection_limit=2,
+            max_requests=4,
+            max_transport_response_bytes=5000,
+            max_decoded_response_bytes=5000,
+            max_transport_total_bytes=20000,
+            max_decoded_total_bytes=20000,
+            implementation=child_implementation(),
+        )
+        ledger = ChildLedger.prepare(parent, policy)
+        approval = tmp_path / "child-approval.json"
+        approval.write_text(
+            ChildApproval(
+                mode="AUTHORED_OFFLINE", policy_sha256=child_policy_sha(policy)
+            ).model_dump_json()
+        )
+>       return ledger, root, pins, approval, tmp_path / "children", batches["NWS"].nws_bodies[0].raw
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: 'PreparedBatch' object has no attribute 'nws_bodies'
+
+tests/test_child_capture.py:100: AttributeError
+_ ERROR at setup of test_altered_parent_approval_blocks_child_before_reservation _
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-7/test_altered_parent_approval_b0')
+
+    @pytest.fixture
+    def context(tmp_path):
+        root_plan = proposed_plan(
+            "AUTHORED-CHILD-COMPOSITION",
+            NOW,
+            hours=1,
+            response_bytes=10_000,
+            transport_total=130_000,
+            decoded_total=130_000,
+        )
+        parent = LocalCampaignLedger.create(tmp_path / "ledger.sqlite", root_plan)
+        original = CampaignApproval(campaign_sha256=campaign_sha(root_plan), mode="AUTHORED_OFFLINE")
+        root_approval = tmp_path / "root-approval.json"
+        root_approval.write_text(original.model_dump_json())
+        root = tmp_path / "root"
+        batches = {f.family: authored_batch(f.family, 1) for f in root_plan.feeds}
+    
+        def respond(request):
+            family = next(
+                f.family
+                for f in root_plan.feeds
+                if request.url == httpx.URL(f.endpoint, params=f.params)
+            )
+            return httpx.Response(200, content=batches[family].carrier)
+    
+        result = run_due(
+            parent,
+            root_approval,
+            expected_approval_sha256=sha(root_approval.read_bytes()),
+            capture_root=root,
+            transport=httpx.MockTransport(respond),
+            clock=lambda: NOW,
+        )
+        assert result.status == "CAPTURED"
+        cycle = cycles(root_plan)[0]
+        pins = RootPins(
+            cycle_id=cycle.id,
+            expected_campaign_sha256=campaign_sha(root_plan),
+            expected_config_sha256=sha((root / cycle.id / "capture/config.json").read_bytes()),
+            expected_carrier_sha256=sha(batches["NWS"].carrier),
+        )
+        policy = ChildPolicy(
+            identifier="AUTHORED-CHILD",
+            root_campaign_sha256=campaign_sha(root_plan),
+            starts_at=NOW,
+            ends_at=root_plan.ends_at,
+            selection_limit=2,
+            max_requests=4,
+            max_transport_response_bytes=5000,
+            max_decoded_response_bytes=5000,
+            max_transport_total_bytes=20000,
+            max_decoded_total_bytes=20000,
+            implementation=child_implementation(),
+        )
+        ledger = ChildLedger.prepare(parent, policy)
+        approval = tmp_path / "child-approval.json"
+        approval.write_text(
+            ChildApproval(
+                mode="AUTHORED_OFFLINE", policy_sha256=child_policy_sha(policy)
+            ).model_dump_json()
+        )
+>       return ledger, root, pins, approval, tmp_path / "children", batches["NWS"].nws_bodies[0].raw
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: 'PreparedBatch' object has no attribute 'nws_bodies'
+
+tests/test_child_capture.py:100: AttributeError
+_ ERROR at setup of test_unknown_reservation_commit_is_charged_and_never_dispatched _
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-7/test_unknown_reservation_commi0')
+
+    @pytest.fixture
+    def context(tmp_path):
+        root_plan = proposed_plan(
+            "AUTHORED-CHILD-COMPOSITION",
+            NOW,
+            hours=1,
+            response_bytes=10_000,
+            transport_total=130_000,
+            decoded_total=130_000,
+        )
+        parent = LocalCampaignLedger.create(tmp_path / "ledger.sqlite", root_plan)
+        original = CampaignApproval(campaign_sha256=campaign_sha(root_plan), mode="AUTHORED_OFFLINE")
+        root_approval = tmp_path / "root-approval.json"
+        root_approval.write_text(original.model_dump_json())
+        root = tmp_path / "root"
+        batches = {f.family: authored_batch(f.family, 1) for f in root_plan.feeds}
+    
+        def respond(request):
+            family = next(
+                f.family
+                for f in root_plan.feeds
+                if request.url == httpx.URL(f.endpoint, params=f.params)
+            )
+            return httpx.Response(200, content=batches[family].carrier)
+    
+        result = run_due(
+            parent,
+            root_approval,
+            expected_approval_sha256=sha(root_approval.read_bytes()),
+            capture_root=root,
+            transport=httpx.MockTransport(respond),
+            clock=lambda: NOW,
+        )
+        assert result.status == "CAPTURED"
+        cycle = cycles(root_plan)[0]
+        pins = RootPins(
+            cycle_id=cycle.id,
+            expected_campaign_sha256=campaign_sha(root_plan),
+            expected_config_sha256=sha((root / cycle.id / "capture/config.json").read_bytes()),
+            expected_carrier_sha256=sha(batches["NWS"].carrier),
+        )
+        policy = ChildPolicy(
+            identifier="AUTHORED-CHILD",
+            root_campaign_sha256=campaign_sha(root_plan),
+            starts_at=NOW,
+            ends_at=root_plan.ends_at,
+            selection_limit=2,
+            max_requests=4,
+            max_transport_response_bytes=5000,
+            max_decoded_response_bytes=5000,
+            max_transport_total_bytes=20000,
+            max_decoded_total_bytes=20000,
+            implementation=child_implementation(),
+        )
+        ledger = ChildLedger.prepare(parent, policy)
+        approval = tmp_path / "child-approval.json"
+        approval.write_text(
+            ChildApproval(
+                mode="AUTHORED_OFFLINE", policy_sha256=child_policy_sha(policy)
+            ).model_dump_json()
+        )
+>       return ledger, root, pins, approval, tmp_path / "children", batches["NWS"].nws_bodies[0].raw
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: 'PreparedBatch' object has no attribute 'nws_bodies'
+
+tests/test_child_capture.py:100: AttributeError
+__ ERROR at setup of test_policy_mutation_and_unsafe_windows_are_revalidated ___
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-7/test_policy_mutation_and_unsaf0')
+
+    @pytest.fixture
+    def context(tmp_path):
+        root_plan = proposed_plan(
+            "AUTHORED-CHILD-COMPOSITION",
+            NOW,
+            hours=1,
+            response_bytes=10_000,
+            transport_total=130_000,
+            decoded_total=130_000,
+        )
+        parent = LocalCampaignLedger.create(tmp_path / "ledger.sqlite", root_plan)
+        original = CampaignApproval(campaign_sha256=campaign_sha(root_plan), mode="AUTHORED_OFFLINE")
+        root_approval = tmp_path / "root-approval.json"
+        root_approval.write_text(original.model_dump_json())
+        root = tmp_path / "root"
+        batches = {f.family: authored_batch(f.family, 1) for f in root_plan.feeds}
+    
+        def respond(request):
+            family = next(
+                f.family
+                for f in root_plan.feeds
+                if request.url == httpx.URL(f.endpoint, params=f.params)
+            )
+            return httpx.Response(200, content=batches[family].carrier)
+    
+        result = run_due(
+            parent,
+            root_approval,
+            expected_approval_sha256=sha(root_approval.read_bytes()),
+            capture_root=root,
+            transport=httpx.MockTransport(respond),
+            clock=lambda: NOW,
+        )
+        assert result.status == "CAPTURED"
+        cycle = cycles(root_plan)[0]
+        pins = RootPins(
+            cycle_id=cycle.id,
+            expected_campaign_sha256=campaign_sha(root_plan),
+            expected_config_sha256=sha((root / cycle.id / "capture/config.json").read_bytes()),
+            expected_carrier_sha256=sha(batches["NWS"].carrier),
+        )
+        policy = ChildPolicy(
+            identifier="AUTHORED-CHILD",
+            root_campaign_sha256=campaign_sha(root_plan),
+            starts_at=NOW,
+            ends_at=root_plan.ends_at,
+            selection_limit=2,
+            max_requests=4,
+            max_transport_response_bytes=5000,
+            max_decoded_response_bytes=5000,
+            max_transport_total_bytes=20000,
+            max_decoded_total_bytes=20000,
+            implementation=child_implementation(),
+        )
+        ledger = ChildLedger.prepare(parent, policy)
+        approval = tmp_path / "child-approval.json"
+        approval.write_text(
+            ChildApproval(
+                mode="AUTHORED_OFFLINE", policy_sha256=child_policy_sha(policy)
+            ).model_dump_json()
+        )
+>       return ledger, root, pins, approval, tmp_path / "children", batches["NWS"].nws_bodies[0].raw
+                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: 'PreparedBatch' object has no attribute 'nws_bodies'
+
+tests/test_child_capture.py:100: AttributeError
+=========================== short test summary info ============================
+ERROR tests/test_child_capture.py::test_actual_guard_root_child_and_preparation_compose
+ERROR tests/test_child_capture.py::test_terminal_child_is_not_replayed_after_restart
+ERROR tests/test_child_capture.py::test_invalid_admission_does_not_dispatch[update0]
+ERROR tests/test_child_capture.py::test_invalid_admission_does_not_dispatch[update1]
+ERROR tests/test_child_capture.py::test_invalid_admission_does_not_dispatch[update2]
+ERROR tests/test_child_capture.py::test_invalid_admission_does_not_dispatch[update3]
+ERROR tests/test_child_capture.py::test_local_ledger_cannot_activate_real_transport
+ERROR tests/test_child_capture.py::test_http_failure_retains_bytes_and_never_refunds_or_retries
+ERROR tests/test_child_capture.py::test_gzip_uses_bounded_raw_decoder - Attri...
+ERROR tests/test_child_capture.py::test_compression_bomb_retains_only_bounded_failed_prefix
+ERROR tests/test_child_capture.py::test_wire_limit_keeps_prefix_without_a_successful_body
+ERROR tests/test_child_capture.py::test_raw_or_metadata_tampering_fails_exact_readback[root.json]
+ERROR tests/test_child_capture.py::test_raw_or_metadata_tampering_fails_exact_readback[body-00/transport.body]
+ERROR tests/test_child_capture.py::test_raw_or_metadata_tampering_fails_exact_readback[body-00/decoded.body]
+ERROR tests/test_child_capture.py::test_raw_or_metadata_tampering_fails_exact_readback[plan.json]
+ERROR tests/test_child_capture.py::test_extra_object_and_changed_receipt_are_rejected
+ERROR tests/test_child_capture.py::test_altered_parent_approval_blocks_child_before_reservation
+ERROR tests/test_child_capture.py::test_unknown_reservation_commit_is_charged_and_never_dispatched
+ERROR tests/test_child_capture.py::test_policy_mutation_and_unsafe_windows_are_revalidated
+19 errors in 3.17s

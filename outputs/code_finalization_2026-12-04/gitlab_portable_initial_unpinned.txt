@@ -1,0 +1,42 @@
+....................................ssssssssssssssssssssssssssssssssssss [  4%]
+sssssssssssssssssssssssssssssssssssssssssssssssssssssssss............... [  8%]
+........................................................................ [ 13%]
+........................................................................ [ 17%]
+........................................................................ [ 22%]
+........................................................................ [ 26%]
+..................s....................................................s [ 30%]
+sssssssssssssssssssssssssssssssssssssssss............................... [ 35%]
+......ssssssssssss................ssssss....sssss.ss.........s.......... [ 39%]
+........................................................................ [ 44%]
+..........................s........................ [ 47%]
+..................sssss.sssss.......................sssssssssssss.sss.ss [ 51%]
+sssssssssssssssssssssssssssssssss....................................... [ 56%]
+..................................................sssssssss............. [ 60%]
+................................ssssssssssssssssssssss...........s...... [ 65%]
+........................................................................ [ 69%]
+..........sssssssssssssss....s......................................ssss [ 73%]
+sssssssssssss........................................................... [ 78%]
+........................................................................ [ 82%]
+........................................................................ [ 87%]
+...........s...............................ssss..........s.............. [ 91%]
+.................sssssssssssssssssssssssssssssss.ssss................... [ 95%]
+...F..............................................................       [100%]
+=================================== FAILURES ===================================
+________________ test_pipeline_compatibility_and_checkout_root _________________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x115f84910>
+
+    def test_pipeline_compatibility_and_checkout_root(monkeypatch):
+        monkeypatch.delenv("SAFEREV_RESEARCH_DIR", raising=False)
+        assert pipeline_ui.render_pipeline is pipeline.render_pipeline
+        assert pipeline_ui.launch_worker is pipeline.launch_worker
+        assert pipeline_ui.research_directory is pipeline.research_directory
+        expected_root = Path(__file__).resolve().parents[1]
+>       assert expected_root == pipeline_ui.ROOT
+E       AssertionError: assert PosixPath('/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout') == PosixPath('/Users/aravindadari/Documents/Codex/2026-09-20/i-a')
+E        +  where PosixPath('/Users/aravindadari/Documents/Codex/2026-09-20/i-a') = pipeline_ui.ROOT
+
+tests/test_ui_layout.py:16: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_ui_layout.py::test_pipeline_compatibility_and_checkout_root
+1 failed, 1298 passed, 330 skipped, 21 subtests passed in 52.74s

@@ -125,6 +125,7 @@ def pg(bridge):
     bridge.execute(
         "TRUNCATE saferev_ops.op_intake_receipt,saferev_ops.op_attempt,saferev_ops.op_job,"
         "saferev_ops.op_catalog,saferev_ops.op_seen,saferev_ops.op_identity,"
+        "saferev_ops.op_child_cycle,saferev_ops.op_child_policy,"
         "saferev_ops.op_collection_cycle,saferev_ops.op_collection_campaign,"
         "saferev_ops.intake_v1,storage.objects RESTART IDENTITY CASCADE"
     )
@@ -622,5 +623,157 @@ def test_existing_service_role_can_reserve_private_campaign_without_owner(pg, br
         ledger = PostgresCampaignLedger.prepare(pg, plan, url)
         assert ledger.claim(current, approval_sha256="a" * 64) is not None
         assert ledger.inspect()["charged_requests"] == 4
+    finally:
+        bridge.execute("RESET ROLE")
+
+
+@pytest.fixture
+def child_pg(pg, bridge):
+    from saferev.operations.campaign import campaign_sha, proposed_plan
+    from saferev.operations.campaign_store import CycleCompletion, PostgresCampaignLedger
+    from saferev.operations.child_campaign import ChildLedger, ChildPolicy, child_implementation
+    from saferev.operations.child_plan import propose_children
+    from saferev.operations.collection_demo import authored_batch
+
+    now = datetime.fromisoformat(scalar(bridge, "SELECT clock_timestamp()::text"))
+    aligned = now.replace(minute=now.minute // 15 * 15, second=0, microsecond=0)
+    url = "https://abcdefghijklmnopqrst.supabase.co"
+    plan = proposed_plan(
+        "AUTHORED-CHILD-SQL",
+        aligned,
+        hours=1,
+        response_bytes=5000,
+        transport_total=65000,
+        decoded_total=65000,
+        project_url=url,
+    )
+    parent = PostgresCampaignLedger.prepare(pg, plan, url)
+    item = parent.claim(now, approval_sha256="a" * 64)
+    parent.finish(
+        item,
+        CycleCompletion(
+            status="CAPTURED",
+            dispatch_attempts=4,
+            transport_bytes=100,
+            decoded_bytes=100,
+            proof_sha256="b" * 64,
+        ),
+        now,
+    )
+    policy = ChildPolicy(
+        identifier="AUTHORED-CHILD-SQL",
+        root_campaign_sha256=campaign_sha(plan),
+        starts_at=aligned,
+        ends_at=plan.ends_at,
+        selection_limit=20,
+        max_requests=1,
+        max_transport_response_bytes=5000,
+        max_decoded_response_bytes=5000,
+        max_transport_total_bytes=5000,
+        max_decoded_total_bytes=5000,
+        project_url=url,
+        implementation=child_implementation(),
+    )
+    child = ChildLedger.prepare(parent, policy)
+    raw = authored_batch("NWS", 1).carrier
+    import hashlib
+
+    selection = propose_children(
+        raw,
+        expected_parent_sha256=hashlib.sha256(raw).hexdigest(),
+        cycle_id=item.cycle.id,
+        starts_at=aligned,
+        ends_at=item.cycle.ends_at,
+        selection_limit=20,
+        max_requests=1,
+        max_response_bytes=5000,
+        max_total_bytes=5000,
+    )
+    return child, selection, now
+
+
+def test_postgres_child_reservation_atomic_server_clock_restart_and_lease(child_pg, bridge):
+    from saferev.operations.child_campaign import ChildLedger
+
+    child, plan, now = child_pg
+    bridge.fail_query = "INSERT INTO op_child_cycle"
+    with pytest.raises(RuntimeError, match="injected"):
+        child.reserve(plan, now, approval_sha256="c" * 64)
+    assert scalar(bridge, "SELECT requests FROM saferev_ops.op_child_policy") == 0
+    reservation = child.reserve(plan, now + timedelta(days=1000), approval_sha256="c" * 64)
+    assert reservation.reserved_at < now + timedelta(minutes=1)
+    assert scalar(bridge, "SELECT requests FROM saferev_ops.op_child_policy") == 1
+    with pytest.raises(ValueError, match="Stale"):
+        child.finish(reservation.model_copy(update={"lease": "WRONG"}), "CAPTURED", "d" * 64)
+    child.finish(reservation, "CAPTURED", "d" * 64)
+    reopened = ChildLedger(child.parent, child.identifier)
+    assert reopened.reserve(plan, now, approval_sha256="c" * 64) is None
+    with pytest.raises(ValueError, match="Stale"):
+        child.finish(reservation, "CAPTURED", "d" * 64)
+
+
+def test_postgres_child_unknown_commit_is_charged_and_never_replayed(child_pg, bridge):
+    child, plan, now = child_pg
+    bridge.fail_after_commit = True
+    with pytest.raises(ConnectionError, match="lost commit"):
+        child.reserve(plan, now, approval_sha256="c" * 64)
+    assert scalar(bridge, "SELECT requests FROM saferev_ops.op_child_policy") == 1
+    assert child.inspect_cycle(plan.cycle_id)["status"] == "RUNNING"
+    with pytest.raises(RuntimeError, match="Unresolved"):
+        child.reserve(plan, now, approval_sha256="c" * 64)
+
+
+@pytest.mark.parametrize("role", ["anon", "authenticated"])
+def test_child_tables_deny_public_roles(child_pg, bridge, role):
+    bridge.execute("SET ROLE " + role)
+    try:
+        with pytest.raises(BridgeError) as error:
+            bridge.execute("SELECT * FROM saferev_ops.op_child_policy")
+        assert error.value.code == "42501"
+    finally:
+        bridge.execute("RESET ROLE")
+
+
+@pytest.mark.parametrize("role", ["anon", "authenticated"])
+def test_public_projection_roles_can_read_but_not_write_or_publish(pg, bridge, role):
+    bridge.execute("SET ROLE " + role)
+    try:
+        bridge.execute("SELECT revision FROM public.saferev_public")
+        for query in (
+            "DELETE FROM public.saferev_public",
+            "UPDATE public.saferev_public SET revision=repeat('a',64)",
+            "SELECT public.saferev_publish_projection('{}'::jsonb,repeat('a',64),NULL)",
+        ):
+            with pytest.raises(BridgeError) as error:
+                bridge.execute(query)
+            assert error.value.code == "42501"
+    finally:
+        bridge.execute("RESET ROLE")
+
+
+def test_empty_public_bootstrap_and_stale_revision_are_atomic(pg, bridge):
+    from saferev.operations.contracts import PublicSnapshot
+    from saferev.research_contract import canonical
+
+    bridge.execute("TRUNCATE public.saferev_public")
+    payload = PublicSnapshot(generated_at=datetime.now(UTC))
+    import hashlib
+
+    revision = hashlib.sha256(canonical(payload.model_dump(mode="json"))).hexdigest()
+    bridge.execute("SET ROLE service_role")
+    try:
+        receipt = scalar(
+            bridge,
+            "SELECT public.saferev_publish_projection(%s::jsonb,%s,NULL)",
+            (payload.model_dump_json(), revision),
+        )
+        assert receipt["revision"] == revision
+        with pytest.raises(BridgeError) as error:
+            bridge.execute(
+                "SELECT public.saferev_publish_projection(%s::jsonb,%s,NULL)",
+                (payload.model_dump_json(), "b" * 64),
+            )
+        assert error.value.code == "40001"
+        assert scalar(bridge, "SELECT revision FROM public.saferev_public") == revision
     finally:
         bridge.execute("RESET ROLE")

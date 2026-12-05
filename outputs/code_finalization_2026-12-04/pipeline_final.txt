@@ -1,0 +1,39 @@
+{
+  "status": "AUTHORED_OFFLINE_COMPLETE_PIPELINE",
+  "simulated_source_requests": 10,
+  "actual_source_requests": 0,
+  "actual_model_calls": 0,
+  "hosted_storage_requests": 0,
+  "prepared_versions": 8,
+  "manifest_sha256": {
+    "1-NWS": "5588297b5a3300331bafaf498426c0738e95a9124cea4c4a45e483f126744de8",
+    "1-IPAWS": "e66cb477ddf87bb6a27040f8933736903b16bcb1a94c7c0969d2672408a9c0d9",
+    "1-GTFS": "a98e954f8255457305a599c1cf442c268c868a334a371b59f2c823fd6f1bab85",
+    "1-WZDX": "e1f434fc171253b2e7aa123e354ca5c759d0fcbf291fd3a4aa89c68f343d08d6",
+    "2-NWS": "191dc8e805a2ffcd08072b9e14d70e6fb5e0995a3514ea42f6cc4be7b80943d6",
+    "2-IPAWS": "042e9a02851d5415f2f8ff6be09f15d463360119e6465857f571410615a0dec3",
+    "2-GTFS": "fda77462c9768b681ac89c23ccbc96bab5ce3eda3322e07ad8d92a99a652e253",
+    "2-WZDX": "9e2275b8116b2abf4491a9fb718aca60da533b046602056e087ee6ae61f7436e"
+  },
+  "records": 8,
+  "applied": 8,
+  "families": [
+    "NWS",
+    "IPAWS",
+    "GTFS",
+    "WZDX"
+  ],
+  "ledger": {
+    "campaign_sha256": "5ee398becea197080f732634e4b992a5ee0230c054bcf1ba1a081e66c3d00b02",
+    "charged_requests": 8,
+    "charged_transport_bytes": 80000,
+    "charged_decoded_bytes": 80000,
+    "cycles": {
+      "CAPTURED": 2,
+      "MISSED": 23,
+      "PENDING": 3
+    }
+  },
+  "projection": "public.json",
+  "semantic_accuracy": "NOT_MEASURED"
+}

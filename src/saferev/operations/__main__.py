@@ -11,6 +11,7 @@ from saferev.operations.campaign_demo import write_proposal
 from saferev.operations.collection_demo import run_collection_demo
 from saferev.operations.demo import run_demo
 from saferev.operations.export import export_public
+from saferev.operations.pipeline_demo import run_pipeline_demo
 from saferev.operations.publication import write_snapshot
 from saferev.operations.schedule import plan_slurm
 from saferev.operations.store import OperationalStore
@@ -49,6 +50,8 @@ def main() -> None:
     campaign.add_argument("--output", required=True, type=Path)
     campaign_demo = sub.add_parser("campaign-demo")
     campaign_demo.add_argument("--output", required=True, type=Path)
+    pipeline_demo = sub.add_parser("pipeline-demo")
+    pipeline_demo.add_argument("--output", required=True, type=Path)
     args = parser.parse_args()
     if args.command == "init":
         OperationalStore.create(args.database)
@@ -78,6 +81,8 @@ def main() -> None:
         print(json.dumps(write_proposal(plan, args.output), indent=2))
     elif args.command == "campaign-demo":
         print(json.dumps(run_campaign_demo(args.output), indent=2))
+    elif args.command == "pipeline-demo":
+        print(json.dumps(run_pipeline_demo(args.output), indent=2))
     elif args.command == "collection-demo":
         print(json.dumps(run_collection_demo(args.output), indent=2))
     elif args.command == "export-public":

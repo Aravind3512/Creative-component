@@ -1,0 +1,22 @@
+{
+  "mode": "AUTHORED_OFFLINE",
+  "campaign_sha256": "5ee398becea197080f732634e4b992a5ee0230c054bcf1ba1a081e66c3d00b02",
+  "approval_sha256": "fdab9a9e05c3966b40b173a29a3eb102babc1ed5cbf903c16c55ac5e36361bd0",
+  "lease": {
+    "campaign_sha256": "5ee398becea197080f732634e4b992a5ee0230c054bcf1ba1a081e66c3d00b02",
+    "cycle": {
+      "id": "8bf2a20b1a90c8585d129cb0fc85579a08b8c94c7467e156ee9965b776b4aea6",
+      "index": 0,
+      "due_at": "2026-12-04T12:00:00Z",
+      "ends_at": "2026-12-04T12:15:00Z",
+      "families": [
+        "NWS",
+        "IPAWS",
+        "GTFS",
+        "WZDX"
+      ]
+    },
+    "lease": "f0e59b71-c662-4626-8cd8-65646ded8179",
+    "expires_at": "2026-12-04T12:02:00Z"
+  }
+}

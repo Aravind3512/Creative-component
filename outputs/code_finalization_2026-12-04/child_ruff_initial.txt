@@ -1,0 +1,23 @@
+B023 Function definition does not bind loop variable `outcome`
+   --> src/saferev/operations/child_capture.py:248:43
+    |
+246 | …                     remaining = (
+247 | …                         policy.max_transport_response_bytes
+248 | …                         - outcome.transport_bytes
+    |                             ^^^^^^^
+249 | …                     )
+250 | …                     prefix = block[:remaining]
+    |
+
+B023 Function definition does not bind loop variable `outcome`
+   --> src/saferev/operations/child_capture.py:254:37
+    |
+252 | …                     wire.flush()
+253 | …                     os.fsync(wire.fileno())
+254 | …                     outcome.transport_bytes += len(prefix)
+    |                       ^^^^^^^
+255 | …                     if len(block) > remaining:
+256 | …                         raise httpx.ReadError("Child transport byte bound exceeded")
+    |
+
+Found 2 errors.

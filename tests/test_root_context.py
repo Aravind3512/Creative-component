@@ -19,8 +19,14 @@ BODY = b'{"type":"FeatureCollection","features":[]}'
 
 @pytest.fixture
 def captured(tmp_path):
-    plan = proposed_plan("AUTHORED-ROOT-BINDING", NOW, hours=1, response_bytes=10000,
-                         transport_total=130000, decoded_total=130000)
+    plan = proposed_plan(
+        "AUTHORED-ROOT-BINDING",
+        NOW,
+        hours=1,
+        response_bytes=10000,
+        transport_total=130000,
+        decoded_total=130000,
+    )
     ledger = LocalCampaignLedger.create(tmp_path / "ledger.sqlite", plan)
     root = tmp_path / "captures"
     cycle = cycles(plan)[0]
@@ -28,30 +34,61 @@ def captured(tmp_path):
     lease = ledger.claim(NOW, approval_sha256="a" * 64)
     assert lease is not None
     config = CaptureConfig(
-        cohort_id=cycle.id, starts_at=cycle.due_at, ends_at=cycle.ends_at,
-        feeds=[FeedConfig(family="GTFS_RT" if f.family == "GTFS" else f.family,
-                          publisher=f.family, stream_id=f.family, endpoint=f.endpoint,
-                          params=f.params, raw_format="pb" if f.family == "GTFS" else "json",
-                          spec_context="authored") for f in plan.feeds],
-        live_enabled=True, max_requests=4, max_response_bytes=10000,
+        cohort_id=cycle.id,
+        starts_at=cycle.due_at,
+        ends_at=cycle.ends_at,
+        feeds=[
+            FeedConfig(
+                family="GTFS_RT" if f.family == "GTFS" else f.family,
+                publisher=f.family,
+                stream_id=f.family,
+                endpoint=f.endpoint,
+                params=f.params,
+                raw_format="pb" if f.family == "GTFS" else "json",
+                spec_context="authored",
+            )
+            for f in plan.feeds
+        ],
+        live_enabled=True,
+        max_requests=4,
+        max_response_bytes=10000,
     )
     worker = CaptureWorker(config, folder)
-    with httpx.Client(transport=httpx.MockTransport(
-            lambda _: httpx.Response(200, content=BODY))) as client:
+    with httpx.Client(
+        transport=httpx.MockTransport(lambda _: httpx.Response(200, content=BODY))
+    ) as client:
         outcomes = worker.cycle(client, clock=lambda: NOW)
     # Explicitly synthetic guard result: the current bounded guard cannot import
     # in this environment. The real ledger and raw receipt binding are exercised.
-    proof = json.dumps(dict(status="BOUNDED_CAPTURE_CYCLE_RETURNED",
-        outcomes=outcomes, dispatch_attempts=4, transport_bytes_retained=4 * len(BODY),
-        model_calls=0, transport_decoding="BOUNDED_V2")).encode()
+    proof = json.dumps(
+        dict(
+            status="BOUNDED_CAPTURE_CYCLE_RETURNED",
+            outcomes=outcomes,
+            dispatch_attempts=4,
+            transport_bytes_retained=4 * len(BODY),
+            model_calls=0,
+            transport_decoding="BOUNDED_V2",
+        )
+    ).encode()
     (folder / "guard_result.json").write_bytes(proof)
-    result = ledger.finish(lease, CycleCompletion(status="CAPTURED", dispatch_attempts=4,
-        transport_bytes=4 * len(BODY), decoded_bytes=4 * len(BODY),
-        proof_sha256=hashlib.sha256(proof).hexdigest()), NOW)
+    result = ledger.finish(
+        lease,
+        CycleCompletion(
+            status="CAPTURED",
+            dispatch_attempts=4,
+            transport_bytes=4 * len(BODY),
+            decoded_bytes=4 * len(BODY),
+            proof_sha256=hashlib.sha256(proof).hexdigest(),
+        ),
+        NOW,
+    )
     assert result.status == "CAPTURED"
-    pins = dict(cycle_id=cycle.id, expected_campaign_sha256=campaign_sha(plan),
-                expected_config_sha256=hashlib.sha256((folder / "config.json").read_bytes()).hexdigest(),
-                expected_carrier_sha256=hashlib.sha256(BODY).hexdigest())
+    pins = dict(
+        cycle_id=cycle.id,
+        expected_campaign_sha256=campaign_sha(plan),
+        expected_config_sha256=hashlib.sha256((folder / "config.json").read_bytes()).hexdigest(),
+        expected_carrier_sha256=hashlib.sha256(BODY).hexdigest(),
+    )
     return ledger, root, folder, pins
 
 
@@ -64,8 +101,10 @@ def test_completed_root_binds_exact_bytes_read_only(captured):
     assert before == {p: p.read_bytes() for p in folder.rglob("*") if p.is_file()}
 
 
-@pytest.mark.parametrize("key", ["expected_campaign_sha256", "expected_config_sha256",
-                                 "expected_carrier_sha256", "cycle_id"])
+@pytest.mark.parametrize(
+    "key",
+    ["expected_campaign_sha256", "expected_config_sha256", "expected_carrier_sha256", "cycle_id"],
+)
 def test_mismatched_external_pin(captured, key):
     ledger, root, _, pins = captured
     with pytest.raises(ValueError):

@@ -1,3 +1,70 @@
+## December 4 — Reviewed local finalization increment verified
+
+Current work: codex/finalize-local-code-dec04; detailed result and remaining software:
+docs/project/LOCAL_CODE_FINALIZATION_2026-12-04.md. Full final suite1628passed/1platform
+skip/21subtests85.98s with all PostgreSQL-WASM tests enabled. Ruff src/tests passes;
+strict Mypy147source files passes. Whole-repo Ruff still298unchanged historical-builder
+findings. Full first run had a sandbox temporary-socket failure; local-permission rerun
+passed1627. Final review then fixed child setup time outside wall deadline and added a
+regression test; final1628run includes that correction. No frozen tests were weakened.
+
+Current package outputs/local_release_v6/:182runtime/guide files,168wheel resources;
+wheel SHAe49c8224da333a66283c83a3c01bf0c171fabb8069c00938b3acc93490e555eb;
+source SHA6202919644c6a674507b6e78c022fdfd7391a7f419439bb0c642c165a02bf1ee.
+Regular offline target install, exact wheel/source manifest, installed pipeline/evaluation
+and public empty/pending/history AppTest pass. First packaging alias-path failure and
+pre-wall-fix candidate retained. No environment changes or clean Linux install claimed.
+16-file public-only export independently verified, not deployed. All45unrelated originals
+and exact registry snapshot unchanged. Authored pipeline8versions/10mock requests and
+five-method20run controls are not model/research success. Remaining software is explicit:
+qualified operational model coordinator/admission and finite Storage-transfer campaign
+accounting. Actual runtime, live/source/reference/study/managed-host gates remain open.
+GitLab source-only candidate1299pass/330skip (329missing private evidence+1platform),
+whole-candidate Ruff and strict Mypy147files pass. Corrected candidate imports are pinned
+to its own src; the earlier shared-environment import failure is retained separately.
+Private/source-only checkpoint persistence is next; no force push or main merge.
+
+## December 4 — Local code finalization in progress
+
+Series user-authorized implementation is on codex/finalize-local-code-dec04.
+Merge edd3c79 integrates verified GitHub development4cf5fe1 with audit main0c9499d;
+shared-record conflicts retain both histories. Detailed execution contract:
+docs/project/CODE_FINALIZATION_PROMPT_2026-12-04.md. Original user DB/captures and
+readiness work are isolated by outputs/code_finalization_2026-12-04/original_unrelated.json.
+
+New child_campaign/child_capture compose exact terminal v2 root evidence, separate
+hashed child approval/implementation pins, finite worst-case durable reservations,
+bounded raw/decoded responses, failure retention, no retries and exact prepared-bundle
+readback. The generic root binder and root_prepare preserve family independence and
+bind material mode to retained parent approval. New pipeline-demo exercises two full
+four-family cycles including NWS bodies, duplicate intake, authored two-stage revision
+and public history:10mock source requests,8prepared/APPLIED versions,16authored stages,
+23missed windows, zero actual source/model/storage calls. First run exposed an expired
+synthetic queue lease; fixed by using the actual local queue clock, preserving logs.
+An initial test expected only current records; corrected to the existing eight-version
+history contract. Focused child/root/binding59pass; expanded child/pipeline25pass.
+PostgreSQL-WASM dependency0.5.17 is installed only in a temporary prefix; .venv unchanged.
+New migration006 and existing public/private SQL are under local regression testing,
+never applied to a real service. Mypy145source files passed before model/evaluation
+additions. Tests/whole checks/package/persistence remain in progress.
+
+Model_io adds pure bounded annotation/verification request/response contracts:
+withholds annotator reasoning/host authority, preserves envelope bytes before strict
+parsing and distinguishes complete/truncated/unknown responses.13authored tests pass.
+It does not qualify/select a model or bypass the existing actual-inference refusal.
+New evaluation_demo connects all five existing worker methods to actual authored
+catalogs and existing structural scorecards; four cases/method,20planned runs,
+intended vs recorded states, failures, raw hashes and local control timings. Evaluation
+regression is in progress. It grants no real study, independent labels or quota credit.
+
+Next: finish integrated SQL/evaluation checks, review changed boundaries, full pytest/
+Ruff/strict Mypy/UI and installed-package checks, build a new dated release, update
+reviewed source-only GitLab export if applicable, checkpoint private GitHub. Runtime
+selection/qualification/finite model admission, live collection/transfer approval,
+research coverage/reference freezes and actual hosted permissions/deployment remain
+open. No Nova/SSH/Slurm, model dispatch, reserved access, migration or activation.
+Historical14qualification/0study and16/88/104ceilings remain unchanged.
+
 ## December 4 — Terminal NWS root-context binding (partial, offline)
 
 Added root_context.py as a read-only proposal-input boundary: rebinds terminal
