@@ -1,3 +1,98 @@
+## December 4 — Terminal NWS root-context binding (partial, offline)
+
+Added root_context.py as a read-only proposal-input boundary: rebinds terminal
+CAPTURED/PARTIAL ledger cycle, guard proof digest, external campaign/config/carrier
+pins, NWS stream identity, source endpoint/parameters, cycle time and exact raw
+receipt. Rejects noncompleted cycles, altered evidence and missing/failed context.
+Requires a trusted ledger and quiescent private capture directory. Not a child
+reservation, dispatch permission, decoder audit, or direct child-plan integration.
+
+Initial full guarded-controller fixture failed during import: missing
+google.transit.gtfs_realtime_pb2. Alternative explicitly authored guard proof
+fixture exercises actual local ledger and raw worker with MockTransport only;
+no frozen network calls or source acquisition. 13 new root-context tests and
+27 existing capture-binding tests passed together (40 passed in 1.08s, Linux
+Python 3.13.5). Four existing boundary blob hashes matched current remote.
+Full suite, Ruff, strict Mypy and actual guarded/controller integration remain
+blocked or unverified. No private data, registry or research gates changed.
+Supabase plugin still unavailable in this chat; isolated SafeRev-Public lookup
+returned 404 (absent or inaccessible). No database or public hosting activated.
+Next: compose root-context binding with child proposal, run actual guarded
+authored integration on provisioned environment, prepare independent child
+reservations and exact raw handoff. Account connection/repository creation
+remain immediate deployment blockers. No main branch changes.
+
+## December 4 — Empty public activation preparation (offline)
+
+User chose Streamlit Community Cloud, a new dedicated Supabase project, and
+undecided model runtime. Added an operator-only empty projection SQL generator
+and read-only public schema privilege audit. Generator validates a UTC-aware
+timestamp, canonical empty NOT_QUALIFIED/NOT_RUN snapshot, exact digest and
+initial compare-and-swap NULL; it writes a new file only and never connects.
+Three focused tests passed in 0.08s (Python 3.13.5). SQL audit not executed:
+no selected actual database or local PostgreSQL server. Target runtime and full
+suite remain unverified due missing dependencies. No migration, publication,
+collection, model dispatch or hosting occurred. Existing public archive unchanged.
+Proposed isolated SafeRev-Public repository lookup returned 404; GitHub connector
+does not expose repository creation. Supabase connection and Streamlit account
+interaction require user action. Private migrations and all research gates remain
+inactive. No main branch change, no new automation. Next: connect Supabase, create
+isolated repository, run migration 001 and verify actual permissions/REST behavior
+on the dedicated project, initialize empty projection once, and verify host
+startup privately before public visibility. No new inference or capture approval.
+
+## December 4 — Public export integrity gate (offline, not deployed)
+
+Added operations/public_release.py and 11 authored release-boundary tests.
+Independently rebuilds the existing allowlisted export in a temporary directory,
+compares exact paths, file types and bytes (including the manifest), and rejects
+extra/missing paths, symlinks, altered files and a matching forged manifest.
+Requires a quiescent private staging directory and trusted source checkout.
+No public runtime code, dependency pin, research budget or frozen path changed.
+
+Sandbox Python 3.13.5: combined new and previous focused suites 40 passed in 0.19s.
+Fresh export 16 allowlisted files plus manifest; ZIP 28074 bytes; SHA256
+8b2304c2b160e9b1976f2211c1f3c6590fd9ce508d11448baeb9bbacb641b9dd.
+ZIP CRC, inventory and exact bytes verified. All 12 copied source/entrypoint
+blob hashes checked against the development checkpoint. Manifest SHA256
+9261d08ed12a8b5d609bf8016aec380a2ec60017be756274bdac5a891c75b4d3.
+Candidate ZIP delivered separately in chat, not attached to the full research
+repository. Full checks remain blocked: pinned Streamlit 1.64.0 unavailable
+from sandbox package index; no target installation/UI/host evidence. No
+actual collection, model calls, registry writes, migrations, credentials
+changes or deployment. No new automation. The previous child plan remains
+proposal-only and the December 4 sealed private delivery is unchanged.
+
+Next: verify dependencies and full maintained checks on a provisioned Linux
+environment; finish NWS root receipt/child reservation/transfer integration.
+Select isolated public-runtime repository, Supabase project and host before
+activation. Verify actual privileges, startup, read-only behavior and rollback.
+
+## December 4 — Offline NWS child proposal checkpoint (partial)
+
+Separate proposal-only module operations/child_plan.py binds the exact parent
+index bytes, cycle ID, finite UTC interval, selected prefix and worst-case request
+and byte capacity. It rejects duplicate identities even outside the selected
+prefix, unsafe/encoded URLs (conservative subset), malformed JSON and mismatched
+pins, and rebuilds selection on verification. No ancestor traversal, network,
+storage transfer, reservation, model dispatch, approval or root campaign change.
+
+Sandbox Python 3.13.5: 29 focused authored tests passed in 0.08s; full pytest
+collection blocked by missing Streamlit. Dependency installation failed because
+gtfs-realtime-bindings was unavailable from the configured package index. Ruff
+and strict Mypy unavailable; full-suite and UI verification pending. This is
+not integrated collection or actual runtime evidence. Source files for the
+relevant existing boundaries matched the uploaded snapshot by Git blob SHA;
+current main documentation was retained. Private review branch only; main and
+the sealed December 4 delivery remain unchanged. No registry writes, model
+calls, reserved semantic access, deployment or Nova activity.
+
+Next: restore the declared dependencies in an authorized environment and run
+the full maintained checks; then bind child proposals to completed root
+receipts, separate approval and durable reservations, use the current bounded
+transport, and compose raw retention and pending-queue handoff. Preserve all
+original research budgets, stopped attempts, and completion gates.
+
 ## December 4 — GitLab synchronization pushed and MR verified
 
 Current user explicitly authorizes a reviewed GitLab synchronization branch and

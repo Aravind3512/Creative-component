@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-04",
+  "base": "a1d557b7cdcfecd7bb00d64660de700172eac1dd",
+  "scope": "offline initial empty projection and read-only metadata audit",
+  "environment": "Python 3.13.5",
+  "focused": {
+    "command": "PYTHONPATH=src PYTHONDONTWRITEBYTECODE=1 python -m pytest -p no:cacheprovider -q tests/test_public_bootstrap.py",
+    "passed": 3,
+    "seconds": 0.08
+  },
+  "source_blobs": [
+    "ff1331d28864ae1a32424a51209c65d1cfb38f1b",
+    "4e877b2dc2fc202f9b8790b25d32c8393c0eeff2",
+    "995fd1b548076df7706d8d5424ad9fdb8f309faa"
+  ],
+  "existing_migration_blob": "ab7c2ddcfd6379818626ebb155764dda0b841afd",
+  "sql_audit": "NOT_RUN",
+  "live_database": "NOT_PROVISIONED_OR_VERIFIED",
+  "host": "NOT_DEPLOYED",
+  "runtime": "UNDECIDED",
+  "model_calls": 0,
+  "live_collection_calls": 0,
+  "registry_writes": 0,
+  "full_suite": "BLOCKED from prior checkpoint",
+  "ruff_mypy": "UNAVAILABLE"
+}
