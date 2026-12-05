@@ -1,0 +1,181 @@
+....................................ssssssssssssssssssssssssssssssssssss [  4%]
+sssssssssssssssssssssssssssssssssssssssssssssssssssssssss............... [  9%]
+........................................................................ [ 13%]
+........................................................................ [ 18%]
+........................................................................ [ 22%]
+................................................................s....... [ 27%]
+.............................................sssssssssssssssssssssssssss [ 31%]
+sssssssssssssss.....................................ssssssssssss........ [ 36%]
+........ssssss....sssss.ss.........s.................................... [ 40%]
+......................................................................s..........................................sssss.ssss [ 48%]
+s.......................sssssssssssss.sss.ssssssssssssssssssssssssssssss [ 53%]
+sssss................................................................... [ 57%]
+.........sssssssss.............................................sssssssss [ 62%]
+sssssssssssss...........s.......sssssssssssssssssss....sssssssssssssssss [ 66%]
+ssss..............................sssssssssssssss....s.................. [ 71%]
+....................sssssssssssssssss................................... [ 76%]
+........................................................................ [ 80%]
+........................................................................ [ 85%]
+...................................s...............................ssss. [ 89%]
+.........s...............................sssssssssssssssssssssssssFFFsss [ 94%]
+.ssss................................................................... [ 98%]
+..................                                                       [100%]
+=================================== FAILURES ===================================
+_ test_failures_keep_body_and_receipt[PK\x03\x04\x14\x00\x00\x00\x00\x00\xdd\xad\x84]o\xfc\x84\xf8j\x00\x00\x00j\x00\x00\x00\r\x00\x00\x00feed_info.txtfeed_id,feed_version,feed_start_date,feed_end_date,feed_publisher_name\nfixture-id,,20261014,20261020,MBTA\nPK\x03\x04\x14\x00\x00\x00\x00\x00\xdd\xad\x84]\xc6\xd8L\S\x00\x00\x00S\x00\x00\x00\x13\x00\x00\x00linked_datasets.txturl,service_alerts,authentication_type\nhttps://cdn.mbta.com/realtime/Alerts.pb,1,0\nPK\x03\x04\x14\x00\x00\x00\x00\x00\xdd\xad\x84]\tK\xc4O\x17\x00\x00\x00\x17\x00\x00\x00\n\x00\x00\x00routes.txtroute_id\nfixture-route\nPK\x01\x02\x14\x03\x14\x00\x00\x00\x00\x00\xdd\xad\x84]o\xfc\x84\xf8j\x00\x00\x00j\x00\x00\x00\r\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x80\x01\x00\x00\x00\x00feed_info.txtPK\x01\x02\x14\x03\x14\x00\x00\x00\x00\x00\xdd\xad\x84]\xc6\xd8L\S\x00\x00\x00S\x00\x00\x00\x13\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x80\x01\x95\x00\x00\x00linked_datasets.txtPK\x01\x02\x14\x03\x14\x00\x00\x00\x00\x00\xdd\xad\x84]\tK\xc4O\x17\x00\x00\x00\x17\x00\x00\x00\n\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x80\x01\x19\x01\x00\x00routes.txtPK\x05\x06\x00\x00\x00\x00\x03\x00\x03\x00\xb4\x00\x00\x00X\x01\x00\x00\x00\x00-200-context missing] _
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-5/test_failures_keep_body_and_re0')
+body = b'PK\x03\x04\x14\x00\x00\x00\x00\x00\xdd\xad\x84]o\xfc\x84\xf8j\x00\x00\x00j\x00\x00\x00\r\x00\x00\x00feed_info.txtfee...0\x00\x80\x01\x19\x01\x00\x00routes.txtPK\x05\x06\x00\x00\x00\x00\x03\x00\x03\x00\xb4\x00\x00\x00X\x01\x00\x00\x00\x00'
+status = 200, error = 'context missing'
+
+    @pytest.mark.parametrize(
+        "body,status,error",
+        [
+            (b"not zip", 200, "BadZipFile"),
+            (b"failure", 500, "HTTPStatusError"),
+            (archive(version=""), 200, "context missing"),
+            (archive(link="https://example.org/other"), 200, "linkage missing"),
+            (archive(extra=("../escape", b"x")), 200, "Unsafe"),
+        ],
+    )
+    def test_failures_keep_body_and_receipt(
+        tmp_path: Path, body: bytes, status: int, error: str
+    ) -> None:
+>       result, calls = run(tmp_path, body, status=status)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_static_context.py:147: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_static_context.py:50: in run
+    path, digest = card(tmp_path, **updates)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_static_context.py:42: in card
+    data = json.loads(CARD.read_text())
+                      ^^^^^^^^^^^^^^^^
+/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py:787: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('outputs/collection_context_v1/static_context_acquisition_card_approved.json')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'
+
+/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py:771: FileNotFoundError
+_ test_failures_keep_body_and_receipt[PK\x03\x04\x14\x00\x00\x00\x00\x00\xdd\xad\x84]M\xbe\xc7\x0cy\x00\x00\x00y\x00\x00\x00\r\x00\x00\x00feed_info.txtfeed_id,feed_version,feed_start_date,feed_end_date,feed_publisher_name\nfixture-id,fixture-version,20261014,20261020,MBTA\nPK\x03\x04\x14\x00\x00\x00\x00\x00\xdd\xad\x84]\xc8\x1b\xe4\xacE\x00\x00\x00E\x00\x00\x00\x13\x00\x00\x00linked_datasets.txturl,service_alerts,authentication_type\nhttps://example.org/other,1,0\nPK\x03\x04\x14\x00\x00\x00\x00\x00\xdd\xad\x84]\tK\xc4O\x17\x00\x00\x00\x17\x00\x00\x00\n\x00\x00\x00routes.txtroute_id\nfixture-route\nPK\x01\x02\x14\x03\x14\x00\x00\x00\x00\x00\xdd\xad\x84]M\xbe\xc7\x0cy\x00\x00\x00y\x00\x00\x00\r\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x80\x01\x00\x00\x00\x00feed_info.txtPK\x01\x02\x14\x03\x14\x00\x00\x00\x00\x00\xdd\xad\x84]\xc8\x1b\xe4\xacE\x00\x00\x00E\x00\x00\x00\x13\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x80\x01\xa4\x00\x00\x00linked_datasets.txtPK\x01\x02\x14\x03\x14\x00\x00\x00\x00\x00\xdd\xad\x84]\tK\xc4O\x17\x00\x00\x00\x17\x00\x00\x00\n\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x80\x01\x1a\x01\x00\x00routes.txtPK\x05\x06\x00\x00\x00\x00\x03\x00\x03\x00\xb4\x00\x00\x00Y\x01\x00\x00\x00\x00-200-linkage missing] _
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-5/test_failures_keep_body_and_re1')
+body = b'PK\x03\x04\x14\x00\x00\x00\x00\x00\xdd\xad\x84]M\xbe\xc7\x0cy\x00\x00\x00y\x00\x00\x00\r\x00\x00\x00feed_info.txtfee...0\x00\x80\x01\x1a\x01\x00\x00routes.txtPK\x05\x06\x00\x00\x00\x00\x03\x00\x03\x00\xb4\x00\x00\x00Y\x01\x00\x00\x00\x00'
+status = 200, error = 'linkage missing'
+
+    @pytest.mark.parametrize(
+        "body,status,error",
+        [
+            (b"not zip", 200, "BadZipFile"),
+            (b"failure", 500, "HTTPStatusError"),
+            (archive(version=""), 200, "context missing"),
+            (archive(link="https://example.org/other"), 200, "linkage missing"),
+            (archive(extra=("../escape", b"x")), 200, "Unsafe"),
+        ],
+    )
+    def test_failures_keep_body_and_receipt(
+        tmp_path: Path, body: bytes, status: int, error: str
+    ) -> None:
+>       result, calls = run(tmp_path, body, status=status)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_static_context.py:147: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_static_context.py:50: in run
+    path, digest = card(tmp_path, **updates)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_static_context.py:42: in card
+    data = json.loads(CARD.read_text())
+                      ^^^^^^^^^^^^^^^^
+/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py:787: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('outputs/collection_context_v1/static_context_acquisition_card_approved.json')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'
+
+/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py:771: FileNotFoundError
+_ test_failures_keep_body_and_receipt[PK\x03\x04\x14\x00\x00\x00\x00\x00\xdd\xad\x84]M\xbe\xc7\x0cy\x00\x00\x00y\x00\x00\x00\r\x00\x00\x00feed_info.txtfeed_id,feed_version,feed_start_date,feed_end_date,feed_publisher_name\nfixture-id,fixture-version,20261014,20261020,MBTA\nPK\x03\x04\x14\x00\x00\x00\x00\x00\xdd\xad\x84]\xc6\xd8L\S\x00\x00\x00S\x00\x00\x00\x13\x00\x00\x00linked_datasets.txturl,service_alerts,authentication_type\nhttps://cdn.mbta.com/realtime/Alerts.pb,1,0\nPK\x03\x04\x14\x00\x00\x00\x00\x00\xdd\xad\x84]\tK\xc4O\x17\x00\x00\x00\x17\x00\x00\x00\n\x00\x00\x00routes.txtroute_id\nfixture-route\nPK\x03\x04\x14\x00\x00\x00\x00\x00\xdd\xad\x84]\x83\x16\xdc\x8c\x01\x00\x00\x00\x01\x00\x00\x00\t\x00\x00\x00../escapexPK\x01\x02\x14\x03\x14\x00\x00\x00\x00\x00\xdd\xad\x84]M\xbe\xc7\x0cy\x00\x00\x00y\x00\x00\x00\r\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x80\x01\x00\x00\x00\x00feed_info.txtPK\x01\x02\x14\x03\x14\x00\x00\x00\x00\x00\xdd\xad\x84]\xc6\xd8L\S\x00\x00\x00S\x00\x00\x00\x13\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x80\x01\xa4\x00\x00\x00linked_datasets.txtPK\x01\x02\x14\x03\x14\x00\x00\x00\x00\x00\xdd\xad\x84]\tK\xc4O\x17\x00\x00\x00\x17\x00\x00\x00\n\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x80\x01(\x01\x00\x00routes.txtPK\x01\x02\x14\x03\x14\x00\x00\x00\x00\x00\xdd\xad\x84]\x83\x16\xdc\x8c\x01\x00\x00\x00\x01\x00\x00\x00\t\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x80\x01g\x01\x00\x00../escapePK\x05\x06\x00\x00\x00\x00\x04\x00\x04\x00\xeb\x00\x00\x00\x8f\x01\x00\x00\x00\x00-200-Unsafe] _
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-5/test_failures_keep_body_and_re2')
+body = b'PK\x03\x04\x14\x00\x00\x00\x00\x00\xdd\xad\x84]M\xbe\xc7\x0cy\x00\x00\x00y\x00\x00\x00\r\x00\x00\x00feed_info.txtfee...00\x00\x80\x01g\x01\x00\x00../escapePK\x05\x06\x00\x00\x00\x00\x04\x00\x04\x00\xeb\x00\x00\x00\x8f\x01\x00\x00\x00\x00'
+status = 200, error = 'Unsafe'
+
+    @pytest.mark.parametrize(
+        "body,status,error",
+        [
+            (b"not zip", 200, "BadZipFile"),
+            (b"failure", 500, "HTTPStatusError"),
+            (archive(version=""), 200, "context missing"),
+            (archive(link="https://example.org/other"), 200, "linkage missing"),
+            (archive(extra=("../escape", b"x")), 200, "Unsafe"),
+        ],
+    )
+    def test_failures_keep_body_and_receipt(
+        tmp_path: Path, body: bytes, status: int, error: str
+    ) -> None:
+>       result, calls = run(tmp_path, body, status=status)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_static_context.py:147: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_static_context.py:50: in run
+    path, digest = card(tmp_path, **updates)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_static_context.py:42: in card
+    data = json.loads(CARD.read_text())
+                      ^^^^^^^^^^^^^^^^
+/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py:787: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('outputs/collection_context_v1/static_context_acquisition_card_approved.json')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'
+
+/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/pathlib/__init__.py:771: FileNotFoundError
+=========================== short test summary info ============================
+FAILED tests/test_static_context.py::test_failures_keep_body_and_receipt[PK\x03\x04\x14\x00\x00\x00\x00\x00\xdd\xad\x84]o\xfc\x84\xf8j\x00\x00\x00j\x00\x00\x00\r\x00\x00\x00feed_info.txtfeed_id,feed_version,feed_start_date,feed_end_date,feed_publisher_name\nfixture-id,,20261014,20261020,MBTA\nPK\x03\x04\x14\x00\x00\x00\x00\x00\xdd\xad\x84]\xc6\xd8L\S\x00\x00\x00S\x00\x00\x00\x13\x00\x00\x00linked_datasets.txturl,service_alerts,authentication_type\nhttps://cdn.mbta.com/realtime/Alerts.pb,1,0\nPK\x03\x04\x14\x00\x00\x00\x00\x00\xdd\xad\x84]\tK\xc4O\x17\x00\x00\x00\x17\x00\x00\x00\n\x00\x00\x00routes.txtroute_id\nfixture-route\nPK\x01\x02\x14\x03\x14\x00\x00\x00\x00\x00\xdd\xad\x84]o\xfc\x84\xf8j\x00\x00\x00j\x00\x00\x00\r\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x80\x01\x00\x00\x00\x00feed_info.txtPK\x01\x02\x14\x03\x14\x00\x00\x00\x00\x00\xdd\xad\x84]\xc6\xd8L\S\x00\x00\x00S\x00\x00\x00\x13\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x80\x01\x95\x00\x00\x00linked_datasets.txtPK\x01\x02\x14\x03\x14\x00\x00\x00\x00\x00\xdd\xad\x84]\tK\xc4O\x17\x00\x00\x00\x17\x00\x00\x00\n\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x80\x01\x19\x01\x00\x00routes.txtPK\x05\x06\x00\x00\x00\x00\x03\x00\x03\x00\xb4\x00\x00\x00X\x01\x00\x00\x00\x00-200-context missing]
+FAILED tests/test_static_context.py::test_failures_keep_body_and_receipt[PK\x03\x04\x14\x00\x00\x00\x00\x00\xdd\xad\x84]M\xbe\xc7\x0cy\x00\x00\x00y\x00\x00\x00\r\x00\x00\x00feed_info.txtfeed_id,feed_version,feed_start_date,feed_end_date,feed_publisher_name\nfixture-id,fixture-version,20261014,20261020,MBTA\nPK\x03\x04\x14\x00\x00\x00\x00\x00\xdd\xad\x84]\xc8\x1b\xe4\xacE\x00\x00\x00E\x00\x00\x00\x13\x00\x00\x00linked_datasets.txturl,service_alerts,authentication_type\nhttps://example.org/other,1,0\nPK\x03\x04\x14\x00\x00\x00\x00\x00\xdd\xad\x84]\tK\xc4O\x17\x00\x00\x00\x17\x00\x00\x00\n\x00\x00\x00routes.txtroute_id\nfixture-route\nPK\x01\x02\x14\x03\x14\x00\x00\x00\x00\x00\xdd\xad\x84]M\xbe\xc7\x0cy\x00\x00\x00y\x00\x00\x00\r\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x80\x01\x00\x00\x00\x00feed_info.txtPK\x01\x02\x14\x03\x14\x00\x00\x00\x00\x00\xdd\xad\x84]\xc8\x1b\xe4\xacE\x00\x00\x00E\x00\x00\x00\x13\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x80\x01\xa4\x00\x00\x00linked_datasets.txtPK\x01\x02\x14\x03\x14\x00\x00\x00\x00\x00\xdd\xad\x84]\tK\xc4O\x17\x00\x00\x00\x17\x00\x00\x00\n\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x80\x01\x1a\x01\x00\x00routes.txtPK\x05\x06\x00\x00\x00\x00\x03\x00\x03\x00\xb4\x00\x00\x00Y\x01\x00\x00\x00\x00-200-linkage missing]
+FAILED tests/test_static_context.py::test_failures_keep_body_and_receipt[PK\x03\x04\x14\x00\x00\x00\x00\x00\xdd\xad\x84]M\xbe\xc7\x0cy\x00\x00\x00y\x00\x00\x00\r\x00\x00\x00feed_info.txtfeed_id,feed_version,feed_start_date,feed_end_date,feed_publisher_name\nfixture-id,fixture-version,20261014,20261020,MBTA\nPK\x03\x04\x14\x00\x00\x00\x00\x00\xdd\xad\x84]\xc6\xd8L\S\x00\x00\x00S\x00\x00\x00\x13\x00\x00\x00linked_datasets.txturl,service_alerts,authentication_type\nhttps://cdn.mbta.com/realtime/Alerts.pb,1,0\nPK\x03\x04\x14\x00\x00\x00\x00\x00\xdd\xad\x84]\tK\xc4O\x17\x00\x00\x00\x17\x00\x00\x00\n\x00\x00\x00routes.txtroute_id\nfixture-route\nPK\x03\x04\x14\x00\x00\x00\x00\x00\xdd\xad\x84]\x83\x16\xdc\x8c\x01\x00\x00\x00\x01\x00\x00\x00\t\x00\x00\x00../escapexPK\x01\x02\x14\x03\x14\x00\x00\x00\x00\x00\xdd\xad\x84]M\xbe\xc7\x0cy\x00\x00\x00y\x00\x00\x00\r\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x80\x01\x00\x00\x00\x00feed_info.txtPK\x01\x02\x14\x03\x14\x00\x00\x00\x00\x00\xdd\xad\x84]\xc6\xd8L\S\x00\x00\x00S\x00\x00\x00\x13\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x80\x01\xa4\x00\x00\x00linked_datasets.txtPK\x01\x02\x14\x03\x14\x00\x00\x00\x00\x00\xdd\xad\x84]\tK\xc4O\x17\x00\x00\x00\x17\x00\x00\x00\n\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x80\x01(\x01\x00\x00routes.txtPK\x01\x02\x14\x03\x14\x00\x00\x00\x00\x00\xdd\xad\x84]\x83\x16\xdc\x8c\x01\x00\x00\x00\x01\x00\x00\x00\t\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x80\x01g\x01\x00\x00../escapePK\x05\x06\x00\x00\x00\x00\x04\x00\x04\x00\xeb\x00\x00\x00\x8f\x01\x00\x00\x00\x00-200-Unsafe]
+3 failed, 1211 passed, 367 skipped, 21 subtests passed in 30.37s

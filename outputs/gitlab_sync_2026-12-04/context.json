@@ -1,0 +1,11 @@
+{
+  "source": "4cf5fe1c119e1cb0989f377d27c852e6cf422ba3",
+  "gitlab_base": "8548881fe81ed704429469885021debdc1d0778f",
+  "branch": "codex/gitlab-sync-child-plan-dec04",
+  "checkout": "/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout",
+  "private_validation": "/private/tmp/saferev-gitlab-sync-rm21g5c9/private_validation",
+  "original_head": "bca7e3106e2b3df9efb4235aed66a757f73ef3ee",
+  "original_branch": "main",
+  "history": "No common ancestor; create reviewed snapshot commit descended only from GitLab main",
+  "authorization": "Current user authorizes GitLab synchronization, tests, branch push and merge-request review; no runtime activation"
+}

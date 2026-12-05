@@ -8509,3 +8509,105 @@ size-limit failure or LFS/storage representation change. The sealed folder/ZIP r
 unchanged; this post-seal persistence-only receipt is outside the compiled snapshot.
 Disposable isolated test copy removed; original user work remains unstaged and intact.
 No unchanged tests repeated for this receipt. Requested compilation is complete.
+
+## December 4 — Authorized GitLab synchronization recovery and selection
+
+Current user authorizes actual synchronization of GitHub saferev/child-plan-dec04
+checkpoint4cf5fe1c119e1cb0989f377d27c852e6cf422ba3 to a dedicated reviewed ISU GitLab
+branch. This supersedes older GitLab deferrals only for the requested repository
+work. Existing series mode continues; no model/source/migration/deployment activation.
+
+Fetched both remotes. GitLab main8548881 is a9commit independent line with no common
+ancestor to the154commit GitHub source line. Direct tree diff is7093files/16103879
+insertions/248deletions, dominated by private research artifacts and delivery copies.
+Exact requested diff-stat is retained in outputs/gitlab_sync_2026-12-04/.
+Latest GitHub branch is exactly the supplied checkpoint: four offline additions
+(child proposal, export validation, empty bootstrap and root-context binding).
+Historical focused checks do not replace a fresh complete run in this environment.
+
+Preserve GitLab-only README, Documents/Backend/Frontend placeholders, NOVA_SETUP.md
+and run_saferev.sh plus all GitLab history. Prepare an isolated descendant of GitLab
+main with reviewed current application source, regression tests and appropriate docs;
+do not merge/cherry-pick private GitHub ancestry or upload private data/ledgers.
+The original modified database, untracked captures/readiness and main branch remain
+untouched. Exact unrelated-file hashes and refs saved in the task evidence directory.
+Next immediate step: build the isolated candidate and classify portable versus
+private-evidence tests, then run fresh full checks with existing .venv dependencies.
+
+Latest-source validation completed from an isolated copy of the sealed private test
+material with tracked src/tests/setup from exact4cf5fe1:1540passed,41skipped,
+21subtests79.26s. Strict Mypy141source files passes. Forty optional local PostgreSQL
+checks and one platform check skip. No source/model/registry activity. Ruff detects
+two existing E501lines in the new root_context.py and test_root_context.py; the
+GitLab candidate wraps these without changing AST. Source failures are retained.
+The source-only candidate deliberately omits private outputs/data and currently
+exposes missing-artifact test dependencies; preserve those suites as explicitly
+optional and document exclusions, never fabricate labels or upload private evidence.
+
+Sanitized candidate complete portable pytest:1211passed,370skipped,21subtests36.63s.
+The329additional skips are known omitted research dependencies (43frozen-pilot,
+286cases/165stable test-function declarations);40optional PostgreSQL and one platform
+skip remain. All original assertions are retained and full source1540pass is separate.
+Initial missing-artifact failure logs, one manifest-setup failure and three dynamic
+ZIP-timestamp parameter-ID mismatches are retained. The fixture map uses stable
+function IDs and skips only declared missing paths; it does not suppress new failures.
+Whole-candidate Ruff, strict Mypy141source files and strict harness Mypy pass. Two
+source E501lines are wrapped with AST equality verified; no model/transport semantics
+changed. Existing138GitLab files (outside intentional README/ignore/pyproject/current
+qualification-UI changes) and copied academic documents match original byte hashes.
+Next: stage exact allowed paths, verify no private history/data/secrets, and push the
+review branch/MR. No actual model, collection, database or deployment activation.
+
+Extra harness Mypy precision: the3.11target attempt encountered installed NumPy stubs
+using3.12+syntax (original failure retained). The harness passes strict Mypy at actual
+host Python3.14; project source remains strict at3.11and141files pass. No dependency,
+project target or type exclusion changed. Public verification docs label both scopes.
+
+Pre-push review:187staged files,33620insertions/5deletions. Every staged path/byte
+matches the reviewed candidate; only the authored data/fixtures/sample_cap.xml is
+included under data/. No raw capture, registry/archive, catalog, output, credential,
+environment/cache path or secret-pattern hit. Largest asset is a necessary final
+presentation PDF, below10MiB. Clone has only the original9GitLab-reachable commits
+before committing; private GitHub ancestry cannot be pushed. GitLab main remains
+8548881on fresh ls-remote. Maintained code/new docs diff check passes; full diff has
+original academic/source whitespace preserved byte-for-byte. Exact staged inventory,
+private history exclusions, hashes and checks retained in outputs/gitlab_sync_2026-12-04/.
+Next immediate step: commit/push the reviewed codex/gitlab-sync-child-plan-dec04 branch
+and request a merge review against main, without merging main or activating runtime.
+
+## December 4 — GitLab source synchronization completed and remote verified
+
+Pushed the exact reviewed187file/8537349byte snapshot on
+codex/gitlab-sync-child-plan-dec04. Commit e7d26d2061a60b7dfaa4e80f8d84774eb9c81d9a,
+tree610224676fd81dc09eebc286eb2d63bcf011b4db. GitLab ls-remote and a fetched tree
+match; refs/merge-requests/1/head independently resolves to the same commit.
+Merge request:https://git.las.iastate.edu/SeniorDesignComS/2026fall/599/sc_cc_1/-/merge_requests/1
+GitLab main remains8548881fe81ed704429469885021debdc1d0778f; no merge or force-push.
+
+The request's source checkpoint4cf5fe1 is integrated as a reviewed snapshot with only
+GitLab ancestry, never the private GitHub history. Existing academic/source files,
+Nova files and submitted report bytes remain preserved. Excluded all private raw
+research material, reference answers/ledgers/model attempts, environments, credentials,
+caches, delivery archives and oversized duplicates. Added reviewed PRDs/design and
+final academic document copies; Week15 remains an explicit unsubmitted draft.
+Only source code formatting (two E501wraps, AST-identical), export fixture availability
+handling, allowed-file ignore rules and appropriate docs differ from source content.
+
+Fresh exact-source full suite1540pass/41skip/21subtests79.26s; portable full suite
+1211pass/370skip/21subtests36.63s.329portable skips require omitted historical evidence;
+40optional PostgreSQL and one platform skip are separate. All assertions retained.
+Whole GitLab-candidate Ruff and strict source Mypy141files/3.11target pass. Extra
+harness strict Mypy passes at host3.14; original3.11NumPy-stub parse block retained.
+Maintained diff check passes; original academic/source whitespace remains unchanged.
+Imported package/root-context origins were verified inside the candidate checkout.
+Full private/history/per-file/secret-pattern/staging review and reproduction patch are
+retained in outputs/gitlab_sync_2026-12-04/, with gitlab_receipt.json and verification.json.
+
+Original local application code/branch selection, modified user database, untracked
+captures/readiness files and sealed package remain unchanged;45original file hashes
+were rechecked. The upcoming main checkpoint changes only audit/context records. Latest
+GitHub development was validated/exported in isolation, not fast-forwarded into main.
+No actual inference, source acquisition, private migration, deployment, Nova job,
+new schedule or research gate promotion. Next immediate action: user/team review and
+merge MR1; future implementation resumes the verified development branch under its
+unchanged finite approvals and original completion gates. Overall project incomplete.

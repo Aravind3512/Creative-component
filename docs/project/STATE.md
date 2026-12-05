@@ -1,3 +1,42 @@
+## December 4 — GitLab synchronization pushed and MR verified
+
+Current user explicitly authorizes a reviewed GitLab synchronization branch and
+push, superseding older GitLab deferrals for this task only. Scope remains repository
+integration; no inference, collection, private migration or deployment is authorized.
+Series work in an isolated GitLab-based checkout preserves main and unrelated files.
+Source origin/saferev/child-plan-dec04 is verified at
+4cf5fe1c119e1cb0989f377d27c852e6cf422ba3: four offline development commits beyond
+the local packaging checkpoint. Source full checks remain to be run here.
+GitLab main8548881 has nine independent academic/source-snapshot commits and no
+common ancestor with the154-commit GitHub line. Do not merge GitHub ancestry into
+GitLab: it contains private datasets and oversized historical artifacts. Preserve
+GitLab-only README history, Documents/Backend/Frontend placeholders, NOVA_SETUP.md
+and run_saferev.sh; neither Nova artifact is activated or newly qualified.
+Latest-source isolated full suite:1540passed/41skipped/21subtests79.26s; strict
+Mypy141files passes. Ruff found two E501lines in the new root-context module/test;
+GitLab candidate fixes only line wrapping, with AST equality to source to be checked.
+Portable GitLab full suite1211pass/370skip/21subtests36.63s:329additional historical
+evidence cases are explicitly unavailable, not evaluated. Whole-candidate Ruff and
+strict Mypy141files (3.11target) pass; harness strict Mypy passes at host3.14target. All assertions remain;
+stable per-function missing-evidence declarations avoid timestamp-varying parameter IDs.
+Existing138GitLab files and academic copies preserve exact bytes; only README/ignore/
+optional dependency/current qualification UI are intentional existing-file changes.
+Exact staged review:187files/8537349bytes; no private data/output paths or secret
+pattern hits; largest file5243788bytes. GitLab has only its original9reachable
+commits before the snapshot commit; no private GitHub ancestry is present. Maintained
+code/new docs diff check passes; full diff retains original academic/source whitespace.
+Pushed codex/gitlab-sync-child-plan-dec04 at
+e7d26d2061a60b7dfaa4e80f8d84774eb9c81d9a; branch, fetched tree610224676fd81dc09eebc286eb2d63bcf011b4db
+and merge-request1head are independently verified. GitLab main remains8548881;
+no merge to main occurred. MR:https://git.las.iastate.edu/SeniorDesignComS/2026fall/599/sc_cc_1/-/merge_requests/1
+Original working branch/unrelated files and sealed delivery remain unchanged.
+The latest code was validated/exported from GitHub4cf5fe1 in isolation; local main
+was not switched or fast-forwarded to that development checkpoint. Only audit/context
+records are checkpointed on main. Next: review/merge MR1, then continue the verified
+development branch under original source/model/research admission gates. Sync is
+complete; model/benchmark/actual-host/deployment project gates remain unfinished.
+Evidence and exact source/base refs: outputs/gitlab_sync_2026-12-04/.
+
 ## December 4 — Current delivery compiled and regression verified
 
 User requested one structured current-only folder covering code, necessary data and

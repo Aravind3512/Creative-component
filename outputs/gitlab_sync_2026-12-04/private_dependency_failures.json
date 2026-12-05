@@ -1,0 +1,1718 @@
+[
+  {
+    "module": "tests.test_authored_geography",
+    "test": "test_identifier_order_is_lossless_without_semantic_operations",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_geography",
+    "test": "test_namespaces_are_not_aliased_and_all_parents_are_retained",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_geography",
+    "test": "test_unmapped_unknown_and_description_only_do_not_become_global[value0-UNMAPPED_ROOT_ABSENT]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_geography",
+    "test": "test_unmapped_unknown_and_description_only_do_not_become_global[None-UNMAPPED_TYPED_GEOGRAPHY]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_geography",
+    "test": "test_unmapped_unknown_and_description_only_do_not_become_global[value2-DECLARED_UNKNOWN]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_geography",
+    "test": "test_unmapped_unknown_and_description_only_do_not_become_global[value3-UNMAPPED_TYPED_GEOGRAPHY]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_geography",
+    "test": "test_unmapped_unknown_and_description_only_do_not_become_global[value4-UNMAPPED_DESCRIPTION_ONLY]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_geography",
+    "test": "test_cancel_metadata_is_not_an_all_clear",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_geography",
+    "test": "test_mapping_dependency_pin_drift_is_rejected[manifest]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_geography",
+    "test": "test_mapping_dependency_pin_drift_is_rejected[packet]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_geography",
+    "test": "test_mapping_dependency_pin_drift_is_rejected[transform]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_geography",
+    "test": "test_mapping_dependency_pin_drift_is_rejected[derivation]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_geography",
+    "test": "test_mapping_dependency_pin_drift_is_rejected[scalar_result]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_geography",
+    "test": "test_mapping_dependency_pin_drift_is_rejected[structure]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_geography",
+    "test": "test_mapping_dependency_pin_drift_is_rejected[structure_result]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_geography",
+    "test": "test_mapping_dependency_pin_drift_is_rejected[comparator]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_geography",
+    "test": "test_external_mapping_pin_duplicates_roots_and_unchecked_extras_fail",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_geography",
+    "test": "test_description_changes_do_not_drive_machine_identifier_observation",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_geography",
+    "test": "test_invalid_selector_shape_stays_unmapped[duplicate_identifier]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_geography",
+    "test": "test_invalid_selector_shape_stays_unmapped[non_geography_kind]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_geography",
+    "test": "test_duplicate_mapping_keys_and_oversized_mapping_are_rejected",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_exact_fixture_presence_is_not_semantics_or_execution",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_external_pins_reject_drift[manifest]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_external_pins_reject_drift[packet]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_external_pins_reject_drift[transform]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_external_pins_reject_drift[derivation]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_raw_failure_is_retained_as_failure_without_repair[{\"schema_version\":\"authored-json-fields-v1\",\"payload\":{\"x\":1,\"x\":2}}]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_raw_failure_is_retained_as_failure_without_repair[{\"schema_version\":\"authored-json-fields-v1\",\"payload\":{\"x\":NaN}}]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_raw_failure_is_retained_as_failure_without_repair[{\"schema_version\":\"authored-json-fields-v1\",\"payload\":{\"x\":1e999}}]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_raw_failure_is_retained_as_failure_without_repair[{\"schema_version\":\"other\",\"payload\":{}}]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_raw_failure_is_retained_as_failure_without_repair[\\xff]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_raw_failure_is_retained_as_failure_without_repair[{\"schema_version\":\"authored-json-fields-v1\",\"payload\":{\"fields\":[\"wrong text\"]}}]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_changed_raw_or_packet_bytes_rejected",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_locator_and_source_ambiguity_rejected[wrong_index]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_locator_and_source_ambiguity_rejected[bool_index]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_locator_and_source_ambiguity_rejected[duplicate_path]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_locator_and_source_ambiguity_rejected[missing_field]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_locator_and_source_ambiguity_rejected[duplicate_source]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_locator_and_source_ambiguity_rejected[wrong_type]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_locator_and_source_ambiguity_rejected[unbound_field]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_manifest_duplicate_keys_and_unchecked_nested_extras_rejected",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_input_bounds_fail_before_parsing",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_scalar_types_do_not_coerce[True-boolean-True]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_scalar_types_do_not_coerce[True-integer-False]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_scalar_types_do_not_coerce[1-integer-True]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_scalar_types_do_not_coerce[1-boolean-False]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_scalar_types_do_not_coerce[1.0-number-True]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_scalar_types_do_not_coerce[1.0-integer-False]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_scalar_types_do_not_coerce[None-null-True]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_scalar_types_do_not_coerce[1-integer-False]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_duplicate_normalized_binding_and_missing_source_rejected",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_node_and_depth_bounds[{\"schema_version\":\"authored-json-fields-v1\",\"payload\":{\"nested\":[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[[0]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]]}}]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_node_and_depth_bounds[{\"schema_version\": \"authored-json-fields-v1\", \"payload\": {\"wide\": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}}]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_escaped_text_presence_retains_original_raw_bytes",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_json",
+    "test": "test_result_expansion_is_bounded_even_with_small_raw_input",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_metadata",
+    "test": "test_typed_identity_differences_are_not_semantic_operations",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/verification.json'"
+  },
+  {
+    "module": "tests.test_authored_metadata",
+    "test": "test_natural_language_changes_do_not_change_metadata_judgment",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/verification.json'"
+  },
+  {
+    "module": "tests.test_authored_metadata",
+    "test": "test_header_only_cancel_never_becomes_retraction_or_all_clear",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/verification.json'"
+  },
+  {
+    "module": "tests.test_authored_metadata",
+    "test": "test_missing_source_is_not_a_zero_change_observation",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/verification.json'"
+  },
+  {
+    "module": "tests.test_authored_metadata",
+    "test": "test_all_declared_available_parents_retained_without_picking_one",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/verification.json'"
+  },
+  {
+    "module": "tests.test_authored_metadata",
+    "test": "test_new_alert_does_not_invent_predecessor_or_claim_addition",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/verification.json'"
+  },
+  {
+    "module": "tests.test_authored_metadata",
+    "test": "test_each_external_pin_is_required[expected_packet_sha256]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/verification.json'"
+  },
+  {
+    "module": "tests.test_authored_metadata",
+    "test": "test_each_external_pin_is_required[expected_transform_sha256]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/verification.json'"
+  },
+  {
+    "module": "tests.test_authored_metadata",
+    "test": "test_each_external_pin_is_required[expected_method_sha256]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/verification.json'"
+  },
+  {
+    "module": "tests.test_authored_preserve_all",
+    "test": "test_preserve_all_is_inaction_without_semantic_or_applied_success",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/verification.json'"
+  },
+  {
+    "module": "tests.test_authored_preserve_all",
+    "test": "test_full_scoped_prior_state_and_uncertainty_preserved",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/verification.json'"
+  },
+  {
+    "module": "tests.test_authored_preserve_all",
+    "test": "test_input_unchanged_and_result_deterministic",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_preserve_all",
+    "test": "test_all_external_pins_checked[expected_packet_sha256]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/verification.json'"
+  },
+  {
+    "module": "tests.test_authored_preserve_all",
+    "test": "test_all_external_pins_checked[expected_transform_sha256]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/verification.json'"
+  },
+  {
+    "module": "tests.test_authored_preserve_all",
+    "test": "test_all_external_pins_checked[expected_method_sha256]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/verification.json'"
+  },
+  {
+    "module": "tests.test_authored_preserve_all",
+    "test": "test_modified_input_not_silently_repaired",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/AUTHORED_PACKET.json'"
+  },
+  {
+    "module": "tests.test_authored_preserve_all",
+    "test": "test_boundary_cases_do_not_become_semantic_preserve_or_retraction[inactive]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/verification.json'"
+  },
+  {
+    "module": "tests.test_authored_preserve_all",
+    "test": "test_boundary_cases_do_not_become_semantic_preserve_or_retraction[header_cancel]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/verification.json'"
+  },
+  {
+    "module": "tests.test_authored_preserve_all",
+    "test": "test_boundary_cases_do_not_become_semantic_preserve_or_retraction[empty_unknown]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/verification.json'"
+  },
+  {
+    "module": "tests.test_authored_preserve_all",
+    "test": "test_boundary_cases_do_not_become_semantic_preserve_or_retraction[empty_complete]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/scoped_packet_prerequisite_v1/verification.json'"
+  },
+  {
+    "module": "tests.test_authored_structure",
+    "test": "test_explicit_empty_and_absent_are_distinct_without_semantic_judgment",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/selector_interface_preflight_v1/explicit_empty_list/AUTHORED_MANIFEST.json'"
+  },
+  {
+    "module": "tests.test_authored_structure",
+    "test": "test_all_external_pins_reject_drift[manifest]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/selector_interface_preflight_v1/explicit_empty_list/AUTHORED_MANIFEST.json'"
+  },
+  {
+    "module": "tests.test_authored_structure",
+    "test": "test_all_external_pins_reject_drift[packet]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/selector_interface_preflight_v1/explicit_empty_list/AUTHORED_MANIFEST.json'"
+  },
+  {
+    "module": "tests.test_authored_structure",
+    "test": "test_all_external_pins_reject_drift[transform]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/selector_interface_preflight_v1/explicit_empty_list/AUTHORED_MANIFEST.json'"
+  },
+  {
+    "module": "tests.test_authored_structure",
+    "test": "test_all_external_pins_reject_drift[derivation]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/selector_interface_preflight_v1/explicit_empty_list/AUTHORED_MANIFEST.json'"
+  },
+  {
+    "module": "tests.test_authored_structure",
+    "test": "test_all_external_pins_reject_drift[scalar_result]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/selector_interface_preflight_v1/explicit_empty_list/AUTHORED_MANIFEST.json'"
+  },
+  {
+    "module": "tests.test_authored_structure",
+    "test": "test_all_external_pins_reject_drift[structure]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/selector_interface_preflight_v1/explicit_empty_list/AUTHORED_MANIFEST.json'"
+  },
+  {
+    "module": "tests.test_authored_structure",
+    "test": "test_raw_tampering_duplicate_keys_and_omitted_source_fail",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/selector_interface_preflight_v1/explicit_empty_list/AUTHORED_MANIFEST.json'"
+  },
+  {
+    "module": "tests.test_authored_structure",
+    "test": "test_prior_scalar_receipt_reproduces_exactly_and_result_is_immutable",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/selector_interface_preflight_v1/explicit_empty_list/AUTHORED_MANIFEST.json'"
+  },
+  {
+    "module": "tests.test_authored_structure",
+    "test": "test_container_types_and_typed_paths_remain_distinct[value0]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/selector_interface_preflight_v1/explicit_empty_list/AUTHORED_MANIFEST.json'"
+  },
+  {
+    "module": "tests.test_authored_structure",
+    "test": "test_container_types_and_typed_paths_remain_distinct[value1]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/selector_interface_preflight_v1/explicit_empty_list/AUTHORED_MANIFEST.json'"
+  },
+  {
+    "module": "tests.test_authored_structure",
+    "test": "test_container_types_and_typed_paths_remain_distinct[None]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/selector_interface_preflight_v1/explicit_empty_list/AUTHORED_MANIFEST.json'"
+  },
+  {
+    "module": "tests.test_authored_structure",
+    "test": "test_container_types_and_typed_paths_remain_distinct[value3]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/selector_interface_preflight_v1/explicit_empty_list/AUTHORED_MANIFEST.json'"
+  },
+  {
+    "module": "tests.test_authored_structure",
+    "test": "test_many_empty_containers_cannot_expand_receipts_without_bound",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/selector_interface_preflight_v1/explicit_empty_list/AUTHORED_MANIFEST.json'"
+  },
+  {
+    "module": "tests.test_authored_structure",
+    "test": "test_mutable_input_cannot_change_between_bound_passes",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/selector_interface_preflight_v1/explicit_empty_list/AUTHORED_MANIFEST.json'"
+  },
+  {
+    "module": "tests.test_authored_structure",
+    "test": "test_existing_node_depth_and_input_caps_remain_enforced[deep]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/selector_interface_preflight_v1/explicit_empty_list/AUTHORED_MANIFEST.json'"
+  },
+  {
+    "module": "tests.test_authored_structure",
+    "test": "test_existing_node_depth_and_input_caps_remain_enforced[wide]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/selector_interface_preflight_v1/explicit_empty_list/AUTHORED_MANIFEST.json'"
+  },
+  {
+    "module": "tests.test_authored_structure",
+    "test": "test_existing_node_depth_and_input_caps_remain_enforced[oversized]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/selector_interface_preflight_v1/explicit_empty_list/AUTHORED_MANIFEST.json'"
+  },
+  {
+    "module": "tests.test_claim_contract",
+    "test": "test_schema_and_example_artifacts_are_generated_contracts",
+    "kind": "failure",
+    "message": "Failed: contract artifacts are required"
+  },
+  {
+    "module": "tests.test_cloud_probe",
+    "test": "test_two_stages_raw_accounting_disagreement_and_terminal_resume",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/ollama_cloud_c1_preparation_v1/c2_authored_input.json'\""
+  },
+  {
+    "module": "tests.test_cloud_probe",
+    "test": "test_stop_first_failure_no_retry_or_resume_resampling[timeout]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/ollama_cloud_c1_preparation_v1/c2_authored_input.json'\""
+  },
+  {
+    "module": "tests.test_cloud_probe",
+    "test": "test_stop_first_failure_no_retry_or_resume_resampling[http]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/ollama_cloud_c1_preparation_v1/c2_authored_input.json'\""
+  },
+  {
+    "module": "tests.test_cloud_probe",
+    "test": "test_stop_first_failure_no_retry_or_resume_resampling[ids]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/ollama_cloud_c1_preparation_v1/c2_authored_input.json'\""
+  },
+  {
+    "module": "tests.test_cloud_probe",
+    "test": "test_stop_first_failure_no_retry_or_resume_resampling[length]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/ollama_cloud_c1_preparation_v1/c2_authored_input.json'\""
+  },
+  {
+    "module": "tests.test_cloud_probe",
+    "test": "test_stop_first_failure_no_retry_or_resume_resampling[json]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/ollama_cloud_c1_preparation_v1/c2_authored_input.json'\""
+  },
+  {
+    "module": "tests.test_cloud_probe",
+    "test": "test_interrupted_reservation_cannot_redispatch",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/ollama_cloud_c1_preparation_v1/c2_authored_input.json'\""
+  },
+  {
+    "module": "tests.test_cloud_probe",
+    "test": "test_completed_annotation_is_recovered_without_redispatch",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/ollama_cloud_c1_preparation_v1/c2_authored_input.json'\""
+  },
+  {
+    "module": "tests.test_cloud_probe",
+    "test": "test_expired_case_window_and_unresolved_backend_block_dispatch",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/ollama_cloud_c1_preparation_v1/c2_authored_input.json'\""
+  },
+  {
+    "module": "tests.test_cloud_probe",
+    "test": "test_stale_permit_changed_input_config_and_external_pin_are_rejected",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/ollama_cloud_c1_preparation_v1/c2_authored_input.json'\""
+  },
+  {
+    "module": "tests.test_cloud_probe",
+    "test": "test_simulation_never_uses_live_transport_and_old_rows_are_not_writable",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/ollama_cloud_c1_preparation_v1/c2_authored_input.json'\""
+  },
+  {
+    "module": "tests.test_cloud_probe",
+    "test": "test_duplicate_and_wrong_order_cannot_reserve_extra_calls",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/ollama_cloud_c1_preparation_v1/c2_authored_input.json'\""
+  },
+  {
+    "module": "tests.test_cloud_probe",
+    "test": "test_failed_completed_stage_cannot_advance_directly",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/ollama_cloud_c1_preparation_v1/c2_authored_input.json'\""
+  },
+  {
+    "module": "tests.test_cloud_probe",
+    "test": "test_extra_reservation_cannot_exceed_protocol_two_call_bound",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/ollama_cloud_c1_preparation_v1/c2_authored_input.json'\""
+  },
+  {
+    "module": "tests.test_cloud_rejection",
+    "test": "test_actual_rejection_is_read_only_no_network_or_dispatch",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/ollama_cloud_c2_connectivity_v1/after_c2.sqlite'\""
+  },
+  {
+    "module": "tests.test_cloud_rejection",
+    "test": "test_external_bytes_cannot_be_substituted[manifest.json]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/ollama_cloud_c2_connectivity_v1/after_c2.sqlite'\""
+  },
+  {
+    "module": "tests.test_cloud_rejection",
+    "test": "test_external_bytes_cannot_be_substituted[result.json]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/ollama_cloud_c2_connectivity_v1/after_c2.sqlite'\""
+  },
+  {
+    "module": "tests.test_cloud_rejection",
+    "test": "test_external_bytes_cannot_be_substituted[compact-propose.actual.request.json]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/ollama_cloud_c2_connectivity_v1/after_c2.sqlite'\""
+  },
+  {
+    "module": "tests.test_cloud_rejection",
+    "test": "test_external_bytes_cannot_be_substituted[compact-propose.actual.raw.json]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/ollama_cloud_c2_connectivity_v1/after_c2.sqlite'\""
+  },
+  {
+    "module": "tests.test_cloud_rejection",
+    "test": "test_external_bytes_cannot_be_substituted[attempts.json]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/ollama_cloud_c2_connectivity_v1/after_c2.sqlite'\""
+  },
+  {
+    "module": "tests.test_cloud_rejection",
+    "test": "test_ledger_changes_cannot_promote_or_rebind_rejection[UPDATE week_cloud_c2 SET manifest='{}']",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/ollama_cloud_c2_connectivity_v1/after_c2.sqlite'\""
+  },
+  {
+    "module": "tests.test_cloud_rejection",
+    "test": "test_ledger_changes_cannot_promote_or_rebind_rejection[UPDATE week_cloud_case SET status='PASSED_OPERATIONAL_ONLY']",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/ollama_cloud_c2_connectivity_v1/after_c2.sqlite'\""
+  },
+  {
+    "module": "tests.test_cloud_rejection",
+    "test": "test_ledger_changes_cannot_promote_or_rebind_rejection[UPDATE week_cloud_case SET result='{}']",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/ollama_cloud_c2_connectivity_v1/after_c2.sqlite'\""
+  },
+  {
+    "module": "tests.test_cloud_rejection",
+    "test": "test_ledger_changes_cannot_promote_or_rebind_rejection[UPDATE week_cloud_case SET started_at='substituted']",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/ollama_cloud_c2_connectivity_v1/after_c2.sqlite'\""
+  },
+  {
+    "module": "tests.test_cloud_rejection",
+    "test": "test_ledger_changes_cannot_promote_or_rebind_rejection[DELETE FROM week_cloud_case]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/ollama_cloud_c2_connectivity_v1/after_c2.sqlite'\""
+  },
+  {
+    "module": "tests.test_cloud_rejection",
+    "test": "test_ledger_changes_cannot_promote_or_rebind_rejection[UPDATE week_attempt SET phase='study' WHERE rowid=14]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/ollama_cloud_c2_connectivity_v1/after_c2.sqlite'\""
+  },
+  {
+    "module": "tests.test_cloud_rejection",
+    "test": "test_ledger_changes_cannot_promote_or_rebind_rejection[UPDATE week_attempt SET stage='compact-review' WHERE rowid=14]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/ollama_cloud_c2_connectivity_v1/after_c2.sqlite'\""
+  },
+  {
+    "module": "tests.test_cloud_rejection",
+    "test": "test_ledger_changes_cannot_promote_or_rebind_rejection[UPDATE week_attempt SET request='{}' WHERE rowid=14]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/ollama_cloud_c2_connectivity_v1/after_c2.sqlite'\""
+  },
+  {
+    "module": "tests.test_cloud_rejection",
+    "test": "test_ledger_changes_cannot_promote_or_rebind_rejection[UPDATE week_attempt SET result='{}' WHERE rowid=14]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/ollama_cloud_c2_connectivity_v1/after_c2.sqlite'\""
+  },
+  {
+    "module": "tests.test_cloud_rejection",
+    "test": "test_ledger_changes_cannot_promote_or_rebind_rejection[UPDATE week_attempt SET server_complete=1 WHERE rowid=14]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/ollama_cloud_c2_connectivity_v1/after_c2.sqlite'\""
+  },
+  {
+    "module": "tests.test_cloud_rejection",
+    "test": "test_ledger_changes_cannot_promote_or_rebind_rejection[UPDATE week_attempt SET finished_at=NULL WHERE rowid=14]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/ollama_cloud_c2_connectivity_v1/after_c2.sqlite'\""
+  },
+  {
+    "module": "tests.test_cloud_rejection",
+    "test": "test_ledger_changes_cannot_promote_or_rebind_rejection[UPDATE week_attempt SET started_at='substituted' WHERE rowid=14]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/ollama_cloud_c2_connectivity_v1/after_c2.sqlite'\""
+  },
+  {
+    "module": "tests.test_cloud_rejection",
+    "test": "test_ledger_changes_cannot_promote_or_rebind_rejection[UPDATE week_attempt SET finished_at='substituted' WHERE rowid=14]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/ollama_cloud_c2_connectivity_v1/after_c2.sqlite'\""
+  },
+  {
+    "module": "tests.test_cloud_rejection",
+    "test": "test_ledger_changes_cannot_promote_or_rebind_rejection[DELETE FROM week_cloud_raw]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/ollama_cloud_c2_connectivity_v1/after_c2.sqlite'\""
+  },
+  {
+    "module": "tests.test_cloud_rejection",
+    "test": "test_ledger_changes_cannot_promote_or_rebind_rejection[UPDATE week_cloud_raw SET seq=1]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/ollama_cloud_c2_connectivity_v1/after_c2.sqlite'\""
+  },
+  {
+    "module": "tests.test_cloud_rejection",
+    "test": "test_ledger_changes_cannot_promote_or_rebind_rejection[UPDATE week_cloud_raw SET bytes=x'7b7d']",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/ollama_cloud_c2_connectivity_v1/after_c2.sqlite'\""
+  },
+  {
+    "module": "tests.test_cloud_rejection",
+    "test": "test_ledger_changes_cannot_promote_or_rebind_rejection[INSERT INTO week_cloud_raw SELECT attempt_id,1,bytes FROM week_cloud_raw]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/ollama_cloud_c2_connectivity_v1/after_c2.sqlite'\""
+  },
+  {
+    "module": "tests.test_cloud_rejection",
+    "test": "test_extra_c2_attempt_tagged_under_other_case_cannot_be_hidden",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/ollama_cloud_c2_connectivity_v1/after_c2.sqlite'\""
+  },
+  {
+    "module": "tests.test_cloud_rejection",
+    "test": "test_chunk_segmentation_is_allowed_but_order_and_bytes_remain_bound",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/ollama_cloud_c2_connectivity_v1/after_c2.sqlite'\""
+  },
+  {
+    "module": "tests.test_cloud_rejection",
+    "test": "test_missing_or_symlinked_inputs_never_create_a_database",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/ollama_cloud_c2_connectivity_v1/after_c2.sqlite'\""
+  },
+  {
+    "module": "tests.test_cloud_rejection",
+    "test": "test_cli_prints_only_verified_receipt_without_writes",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/ollama_cloud_c2_connectivity_v1/after_c2.sqlite'\""
+  },
+  {
+    "module": "tests.test_cloud_rejection",
+    "test": "test_pipeline_c2_panel_is_lazy_and_failed_reload_hides_old_receipt",
+    "kind": "failure",
+    "message": "assert False\n +  where False = any(<generator object test_pipeline_c2_panel_is_lazy_and_failed_reload_hides_old_receipt.<locals>.<genexpr> at 0x1197c0a00>)"
+  },
+  {
+    "module": "tests.test_context_probe",
+    "test": "test_two_mock_cases_cached_resume_no_application_and_rejected_judgment",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/wzdx_domain_packet_v1/prepared_real.json'\""
+  },
+  {
+    "module": "tests.test_context_probe",
+    "test": "test_first_failure_retains_raw_stops_stages_and_no_repeat[unknown]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/wzdx_domain_packet_v1/prepared_real.json'\""
+  },
+  {
+    "module": "tests.test_context_probe",
+    "test": "test_first_failure_retains_raw_stops_stages_and_no_repeat[cap]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/wzdx_domain_packet_v1/prepared_real.json'\""
+  },
+  {
+    "module": "tests.test_context_probe",
+    "test": "test_first_failure_retains_raw_stops_stages_and_no_repeat[json]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/wzdx_domain_packet_v1/prepared_real.json'\""
+  },
+  {
+    "module": "tests.test_context_probe",
+    "test": "test_first_failure_retains_raw_stops_stages_and_no_repeat[tokens]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/wzdx_domain_packet_v1/prepared_real.json'\""
+  },
+  {
+    "module": "tests.test_context_probe",
+    "test": "test_first_failure_retains_raw_stops_stages_and_no_repeat[transport]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/wzdx_domain_packet_v1/prepared_real.json'\""
+  },
+  {
+    "module": "tests.test_context_probe",
+    "test": "test_context_overflow_fails_before_reservation_and_model_request",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/wzdx_domain_packet_v1/prepared_real.json'\""
+  },
+  {
+    "module": "tests.test_context_probe",
+    "test": "test_wrong_permit_scope_pins_order_and_manifest_are_rejected",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/wzdx_domain_packet_v1/prepared_real.json'\""
+  },
+  {
+    "module": "tests.test_context_probe",
+    "test": "test_interrupted_preflight_cannot_resume_or_resample",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/wzdx_domain_packet_v1/prepared_real.json'\""
+  },
+  {
+    "module": "tests.test_context_probe",
+    "test": "test_framed_request_and_proof_are_bound_to_exact_assets_and_no_hidden_template",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/wzdx_domain_packet_v1/prepared_real.json'\""
+  },
+  {
+    "module": "tests.test_context_probe",
+    "test": "test_installed_counter_wire_contract_and_cleanup_without_starting_a_real_process",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/week_one_context_q2/native_tokenizer.py'"
+  },
+  {
+    "module": "tests.test_context_probe",
+    "test": "test_saved_external_manifest_uses_json_mode_for_strict_embedded_source_bytes",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/wzdx_domain_packet_v1/prepared_real.json'\""
+  },
+  {
+    "module": "tests.test_development_pair",
+    "test": "test_bound_source_policy_pair_is_assessment_only_and_no_quota",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/wzdx_domain_packet_v1/prepared_real.json'\""
+  },
+  {
+    "module": "tests.test_development_pair",
+    "test": "test_current_group_index_scope_or_custody_changes_fail_closed[reserved]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/wzdx_domain_packet_v1/prepared_real.json'\""
+  },
+  {
+    "module": "tests.test_development_pair",
+    "test": "test_current_group_index_scope_or_custody_changes_fail_closed[index]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/wzdx_domain_packet_v1/prepared_real.json'\""
+  },
+  {
+    "module": "tests.test_development_pair",
+    "test": "test_current_group_index_scope_or_custody_changes_fail_closed[scope]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/wzdx_domain_packet_v1/prepared_real.json'\""
+  },
+  {
+    "module": "tests.test_development_pair",
+    "test": "test_current_group_index_scope_or_custody_changes_fail_closed[custody]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/wzdx_domain_packet_v1/prepared_real.json'\""
+  },
+  {
+    "module": "tests.test_development_pair",
+    "test": "test_pinned_subset_is_not_a_complete_registry_index",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/wzdx_domain_packet_v1/prepared_real.json'\""
+  },
+  {
+    "module": "tests.test_development_pair",
+    "test": "test_registry_change_between_custody_and_pair_gate_is_rejected",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/wzdx_domain_packet_v1/prepared_real.json'\""
+  },
+  {
+    "module": "tests.test_domain_inspection_ui",
+    "test": "test_inspection_is_lazy_and_invalidates_changed_provenance",
+    "kind": "failure",
+    "message": "IndexError: list index out of range"
+  },
+  {
+    "module": "tests.test_membership",
+    "test": "test_full_cohort_assignment_and_next_index_are_consistent",
+    "kind": "failure",
+    "message": "StopIteration"
+  },
+  {
+    "module": "tests.test_membership",
+    "test": "test_later_cohort_does_not_duplicate_unchanged_old_link_events",
+    "kind": "failure",
+    "message": "StopIteration"
+  },
+  {
+    "module": "tests.test_membership",
+    "test": "test_omitted_attempts_fail_and_keep_pending_failure_evidence",
+    "kind": "failure",
+    "message": "StopIteration"
+  },
+  {
+    "module": "tests.test_membership",
+    "test": "test_active_window_cannot_be_declared_closed",
+    "kind": "failure",
+    "message": "StopIteration"
+  },
+  {
+    "module": "tests.test_membership",
+    "test": "test_dependency_pin_drift_and_existing_run_never_overwrite",
+    "kind": "failure",
+    "message": "StopIteration"
+  },
+  {
+    "module": "tests.test_membership",
+    "test": "test_known_exposed_content_never_gets_fresh_assignment",
+    "kind": "failure",
+    "message": "StopIteration"
+  },
+  {
+    "module": "tests.test_membership",
+    "test": "test_tied_clock_different_content_never_assigns",
+    "kind": "failure",
+    "message": "StopIteration"
+  },
+  {
+    "module": "tests.test_membership",
+    "test": "test_concurrent_exposed_copy_rejects_membership_without_assignment[after_screening]",
+    "kind": "failure",
+    "message": "StopIteration"
+  },
+  {
+    "module": "tests.test_membership",
+    "test": "test_concurrent_exposed_copy_rejects_membership_without_assignment[after_audit]",
+    "kind": "failure",
+    "message": "StopIteration"
+  },
+  {
+    "module": "tests.test_membership",
+    "test": "test_membership_receipt_stays_bound_to_commit_when_another_writer_follows",
+    "kind": "failure",
+    "message": "StopIteration"
+  },
+  {
+    "module": "tests.test_nws_attachment",
+    "test": "test_separate_body_retains_stubs_and_conservative_mirror_link",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_attachment",
+    "test": "test_bad_or_mismatched_cap_never_gains_readiness[<broken/>-CAP_RECORD_UNAVAILABLE]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_attachment",
+    "test": "test_bad_or_mismatched_cap_never_gains_readiness[<alert xmlns=\"urn:oasis:names:tc:emergency:cap:1.2\"><identifier>another</identifier><sender>issuer</sender><sent>2026-10-13T18:00:00-05:00</sent><status>Actual</status><msgType>Alert</msgType><scope>Public</scope><info><category>Met</category><event>authored event</event><urgency>Expected</urgency><severity>Minor</severity><certainty>Likely</certainty><description>SEALED_AUTHORED_SENTINEL</description><area><areaDesc>authored area</areaDesc></area></info></alert>-ADVERTISED_IDENTIFIER_MISMATCH]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_attachment",
+    "test": "test_bad_or_mismatched_cap_never_gains_readiness[<alert xmlns=\"urn:oasis:names:tc:emergency:cap:1.2\"><identifier>fixture0</identifier><sender>issuer</sender><sent>2026-10-13T18:00:00-05:00</sent><status>Test</status><msgType>Alert</msgType><scope>Public</scope><info><category>Met</category><event>authored event</event><urgency>Expected</urgency><severity>Minor</severity><certainty>Likely</certainty><description>SEALED_AUTHORED_SENTINEL</description><area><areaDesc>authored area</areaDesc></area></info></alert>-SOURCE_NOT_ACTUAL_PUBLIC]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_attachment",
+    "test": "test_bad_or_mismatched_cap_never_gains_readiness[<alert xmlns=\"urn:oasis:names:tc:emergency:cap:1.2\"><identifier>fixture0</identifier><sender>issuer</sender><sent>2026-10-15T18:00:00-05:00</sent><status>Actual</status><msgType>Alert</msgType><scope>Public</scope><info><category>Met</category><event>authored event</event><urgency>Expected</urgency><severity>Minor</severity><certainty>Likely</certainty><description>SEALED_AUTHORED_SENTINEL</description><area><areaDesc>authored area</areaDesc></area></info></alert>-SOURCE_CLOCK_INVALID]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_attachment",
+    "test": "test_failed_http_does_not_decode_or_attach",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_attachment",
+    "test": "test_incomplete_current_index_rejected",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_attachment",
+    "test": "test_complete_index_without_advertising_stub_is_not_an_attachment",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_attachment",
+    "test": "test_reference_advertisement_does_not_imply_same_version",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_attachment",
+    "test": "test_concurrent_writer_invalidates_readonly_screen_snapshot",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_attachment",
+    "test": "test_pending_context_is_removable_but_identity_failures_are_not[False]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_attachment",
+    "test": "test_pending_context_is_removable_but_identity_failures_are_not[True]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_attachment",
+    "test": "test_typed_policy_gaps_do_not_become_permanent_or_hide_unsupported_context",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_body",
+    "test": "test_unapproved_proposal_never_dispatches",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_body",
+    "test": "test_approved_fixture_retains_wire_body_and_request_receipts",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_body",
+    "test": "test_partial_transport_error_is_retained_without_retry",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_body",
+    "test": "test_changed_selection_cannot_add_requests",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_body",
+    "test": "test_uncertain_transport_failure_consumes_reserved_budget",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_body",
+    "test": "test_interruption_retains_partial_and_cannot_restart_in_new_store",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_body_binding",
+    "test": "test_body_wire_pending_controller_bind_readonly_without_delivery[True]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_body_binding",
+    "test": "test_body_wire_pending_controller_bind_readonly_without_delivery[False]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_body_binding",
+    "test": "test_body_content_corruption_retains_unusable_receipt[raw]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_body_binding",
+    "test": "test_body_content_corruption_retains_unusable_receipt[wire]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_body_binding",
+    "test": "test_body_content_corruption_retains_unusable_receipt[escaped_path]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_body_binding",
+    "test": "test_body_content_corruption_retains_unusable_receipt[wire_checksum]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_body_binding",
+    "test": "test_controller_or_request_tampering_fails_explicitly[summary_count]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_body_binding",
+    "test": "test_controller_or_request_tampering_fails_explicitly[pending]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_body_binding",
+    "test": "test_controller_or_request_tampering_fails_explicitly[unknown_attempt]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_body_binding",
+    "test": "test_controller_or_request_tampering_fails_explicitly[duplicate_key]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_body_binding",
+    "test": "test_failed_http_body_is_retained_but_not_usable",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_body_binding",
+    "test": "test_active_capture_lock_prevents_reading",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_body_binding",
+    "test": "test_complete_two_attempt_accounting_and_attempt_id_validation",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_cohort",
+    "test": "test_whole_cohort_links_fresh_bodies_and_preserves_stubs",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_cohort",
+    "test": "test_failed_attempt_retained_without_manufacturing_version",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_cohort",
+    "test": "test_existing_identical_link_facts_are_not_appended_again",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_cohort",
+    "test": "test_precommit_gate_retains_failure_without_version_mutation[missing_attempt]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_cohort",
+    "test": "test_precommit_gate_retains_failure_without_version_mutation[dependency]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_cohort",
+    "test": "test_precommit_gate_retains_failure_without_version_mutation[active_window]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_cohort",
+    "test": "test_active_capture_lock_blocks_import",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_cohort",
+    "test": "test_concurrent_writer_before_audit_prevents_commit",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_cohort",
+    "test": "test_duplicate_job_folder_cannot_reimport",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_cohort",
+    "test": "test_change_after_final_audit_cannot_import_versions[writer]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_cohort",
+    "test": "test_change_after_final_audit_cannot_import_versions[proof]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_cohort_audit",
+    "test": "test_completed_import_and_repeated_structural_audits",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_cohort_audit",
+    "test": "test_changed_or_missing_proofs_never_get_success[raw]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_cohort_audit",
+    "test": "test_changed_or_missing_proofs_never_get_success[attempt]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_cohort_audit",
+    "test": "test_changed_or_missing_proofs_never_get_success[index]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_cohort_audit",
+    "test": "test_changed_or_missing_proofs_never_get_success[result]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_cohort_audit",
+    "test": "test_later_version_event_cannot_reuse_old_snapshot_completion",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_cohort_audit",
+    "test": "test_saved_counter_with_new_file_pin_cannot_override_committed_events",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_nws_cohort_audit",
+    "test": "test_writer_during_proof_hashing_invalidates_audit",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_operational_probe",
+    "test": "test_wrong_semantics_still_verified_but_never_executable_and_no_repeats",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/week_one_response_contract_v1/manifest.json'\""
+  },
+  {
+    "module": "tests.test_operational_probe",
+    "test": "test_failed_call_stops_remaining_stages_and_cases_without_resampling[unknown]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/week_one_response_contract_v1/manifest.json'\""
+  },
+  {
+    "module": "tests.test_operational_probe",
+    "test": "test_failed_call_stops_remaining_stages_and_cases_without_resampling[transport]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/week_one_response_contract_v1/manifest.json'\""
+  },
+  {
+    "module": "tests.test_operational_probe",
+    "test": "test_failed_call_stops_remaining_stages_and_cases_without_resampling[interrupt]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/week_one_response_contract_v1/manifest.json'\""
+  },
+  {
+    "module": "tests.test_operational_probe",
+    "test": "test_no_reason_leak_and_unchanged_candidate_facts",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/week_one_response_contract_v1/manifest.json'\""
+  },
+  {
+    "module": "tests.test_operational_probe",
+    "test": "test_changed_configuration_frozen_manifest_and_order_are_denied",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/week_one_response_contract_v1/manifest.json'\""
+  },
+  {
+    "module": "tests.test_operational_probe",
+    "test": "test_manifest_tampering_and_terminal_raw_writes_are_denied",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/week_one_response_contract_v1/manifest.json'\""
+  },
+  {
+    "module": "tests.test_operational_probe",
+    "test": "test_unresolved_backend_blocks_before_dispatch",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/week_one_response_contract_v1/manifest.json'\""
+  },
+  {
+    "module": "tests.test_operational_probe",
+    "test": "test_shared_worker_lock_blocks_concurrent_probe",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: 'outputs/week_one_response_contract_v1/manifest.json'\""
+  },
+  {
+    "module": "tests.test_policy_inventory",
+    "test": "test_wzdx_formal_schema_failure_blocks_an_otherwise_ordered_local_pair",
+    "kind": "failure",
+    "message": "StopIteration"
+  },
+  {
+    "module": "tests.test_protocol_inspection",
+    "test": "test_packaged_bytes_are_exact_retained_authored_inputs_and_tamper_fails",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/authored_cap_chain_v1/nws_missing_parent_inputs.json'"
+  },
+  {
+    "module": "tests.test_q2_failure_inspection",
+    "test": "test_actual_failure_is_read_only_metadata_with_no_dispatch",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/week_one_qualification_v1/research.sqlite'\""
+  },
+  {
+    "module": "tests.test_q2_failure_inspection",
+    "test": "test_external_evidence_tampering_fails[manifest.json]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/week_one_qualification_v1/research.sqlite'\""
+  },
+  {
+    "module": "tests.test_q2_failure_inspection",
+    "test": "test_external_evidence_tampering_fails[case_1_result.json]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/week_one_qualification_v1/research.sqlite'\""
+  },
+  {
+    "module": "tests.test_q2_failure_inspection",
+    "test": "test_external_evidence_tampering_fails[backend_shutdown.json]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/week_one_qualification_v1/research.sqlite'\""
+  },
+  {
+    "module": "tests.test_q2_failure_inspection",
+    "test": "test_ledger_tampering_cannot_promote_failure[DELETE FROM week_context_resolution]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/week_one_qualification_v1/research.sqlite'\""
+  },
+  {
+    "module": "tests.test_q2_failure_inspection",
+    "test": "test_ledger_tampering_cannot_promote_failure[UPDATE week_attempt SET server_complete=0 WHERE rowid=13]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/week_one_qualification_v1/research.sqlite'\""
+  },
+  {
+    "module": "tests.test_q2_failure_inspection",
+    "test": "test_ledger_tampering_cannot_promote_failure[UPDATE week_context_case SET status='PASSED']",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/week_one_qualification_v1/research.sqlite'\""
+  },
+  {
+    "module": "tests.test_q2_failure_inspection",
+    "test": "test_ledger_tampering_cannot_promote_failure[INSERT INTO week_context_case VALUES(1,'RUNNING',NULL,'now',NULL)]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/week_one_qualification_v1/research.sqlite'\""
+  },
+  {
+    "module": "tests.test_q2_failure_inspection",
+    "test": "test_ledger_tampering_cannot_promote_failure[UPDATE week_attempt SET phase='study' WHERE rowid=13]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/week_one_qualification_v1/research.sqlite'\""
+  },
+  {
+    "module": "tests.test_q2_failure_inspection",
+    "test": "test_ledger_tampering_cannot_promote_failure[UPDATE week_attempt SET result='{}' WHERE rowid=13]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/week_one_qualification_v1/research.sqlite'\""
+  },
+  {
+    "module": "tests.test_q2_failure_inspection",
+    "test": "test_ledger_tampering_cannot_promote_failure[INSERT INTO week_context_raw SELECT id,0,x'61' FROM week_attempt WHERE rowid=13]",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/week_one_qualification_v1/research.sqlite'\""
+  },
+  {
+    "module": "tests.test_q2_failure_inspection",
+    "test": "test_ledger_tampering_cannot_promote_failure[UPDATE week_context_q2 SET manifest='{}']",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/week_one_qualification_v1/research.sqlite'\""
+  },
+  {
+    "module": "tests.test_q2_failure_inspection",
+    "test": "test_prompt_and_matching_forged_proof_still_fail",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/week_one_qualification_v1/research.sqlite'\""
+  },
+  {
+    "module": "tests.test_q2_failure_inspection",
+    "test": "test_extra_owned_attempt_cannot_hide_under_a_different_case_hash",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/week_one_qualification_v1/research.sqlite'\""
+  },
+  {
+    "module": "tests.test_q2_failure_inspection",
+    "test": "test_missing_database_is_never_created",
+    "kind": "error",
+    "message": "failed on setup with \"FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/week_one_qualification_v1/research.sqlite'\""
+  },
+  {
+    "module": "tests.test_q2_failure_inspection",
+    "test": "test_pipeline_panel_is_lazy_and_clears_failed_reload",
+    "kind": "failure",
+    "message": "assert False\n +  where False = any(<generator object test_pipeline_panel_is_lazy_and_clears_failed_reload.<locals>.<genexpr> at 0x1197c0ba0>)"
+  },
+  {
+    "module": "tests.test_q2_failure_inspection",
+    "test": "test_actual_app_inspection_preserves_saved_ledger",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/saferev-gitlab-sync-rm21g5c9/checkout/outputs/week_one_qualification_v1/research.sqlite'"
+  },
+  {
+    "module": "tests.test_sealed_membership",
+    "test": "test_early_v2_membership_and_old_v1_window_behavior",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/source_policies_v1/README.md'"
+  },
+  {
+    "module": "tests.test_source_acceptance",
+    "test": "test_gtfs_receipt_proof_and_policy_can_pass_without_membership_or_assignment",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_source_acceptance",
+    "test": "test_gtfs_versionless_header_not_resolved_by_source_assessment",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_source_acceptance",
+    "test": "test_wzdx_official_schema_and_bound_policy_feed_acceptance",
+    "kind": "failure",
+    "message": "StopIteration"
+  },
+  {
+    "module": "tests.test_source_acceptance",
+    "test": "test_wzdx_schema_error_cannot_be_hidden_by_decoder_success",
+    "kind": "failure",
+    "message": "StopIteration"
+  },
+  {
+    "module": "tests.test_source_schema",
+    "test": "test_versioned_wzdx_schema_validates_original_exposed_fixture",
+    "kind": "failure",
+    "message": "StopIteration"
+  },
+  {
+    "module": "tests.test_static_acceptance",
+    "test": "test_matching_version_has_bound_scope_without_assignment",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_acceptance",
+    "test": "test_versionless_or_mismatched_feed_remains_blocked[None-REALTIME_VERSION_PROOF_UNSATISFIED]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_acceptance",
+    "test": "test_versionless_or_mismatched_feed_remains_blocked[other-STATIC_VERSION_MISMATCH]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_acceptance",
+    "test": "test_wrong_realtime_family_blocked",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_acceptance",
+    "test": "test_pre_acquisition_window_rejected",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_acceptance",
+    "test": "test_capture_outside_pinned_window_blocked",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_acceptance",
+    "test": "test_static_identity_mismatch_rejected",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_acceptance",
+    "test": "test_tampered_zip_rejected",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_acceptance",
+    "test": "test_tampered_acquisition_result_rejected",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_acceptance",
+    "test": "test_rehashed_but_false_metadata_still_rejected",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_acceptance",
+    "test": "test_pin_failure_is_logged_before_loading",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_acceptance",
+    "test": "test_naive_overlong_and_non_utc_windows_rejected[valid_from-2026-10-14T01:40:00]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_acceptance",
+    "test": "test_naive_overlong_and_non_utc_windows_rejected[valid_until-2026-10-22T00:00:00+00:00]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_acceptance",
+    "test": "test_naive_overlong_and_non_utc_windows_rejected[valid_until-2026-10-14T08:00:00+03:00]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_acceptance",
+    "test": "test_static_date_boundary_not_inferred_as_utc_validity",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_acceptance",
+    "test": "test_static_symlink_cannot_substitute_for_original_object",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_acceptance",
+    "test": "test_capture_failure_still_blocks_matching_header",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_acceptance",
+    "test": "test_approved_receipt_time_cannot_be_rewritten_to_fit",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_context",
+    "test": "test_context_success_is_not_historical_binding",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_context",
+    "test": "test_duplicate_attempt_and_pin_drift_never_dispatch",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_context",
+    "test": "test_window_gates_before_store_or_request[when0]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_context",
+    "test": "test_window_gates_before_store_or_request[when1]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_context",
+    "test": "test_window_gates_before_store_or_request[when2]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_context",
+    "test": "test_failures_keep_body_and_receipt[not zip-200-BadZipFile]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_context",
+    "test": "test_failures_keep_body_and_receipt[failure-500-HTTPStatusError]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_context",
+    "test": "test_failures_keep_body_and_receipt[PK\\x03\\x04\\x14\\x00\\x00\\x00\\x00\\x00L\\xad\\x84]o\\xfc\\x84\\xf8j\\x00\\x00\\x00j\\x00\\x00\\x00\\r\\x00\\x00\\x00feed_info.txtfeed_id,feed_version,feed_start_date,feed_end_date,feed_publisher_name\\nfixture-id,,20261014,20261020,MBTA\\nPK\\x03\\x04\\x14\\x00\\x00\\x00\\x00\\x00L\\xad\\x84]\\xc6\\xd8L\\S\\x00\\x00\\x00S\\x00\\x00\\x00\\x13\\x00\\x00\\x00linked_datasets.txturl,service_alerts,authentication_type\\nhttps://cdn.mbta.com/realtime/Alerts.pb,1,0\\nPK\\x03\\x04\\x14\\x00\\x00\\x00\\x00\\x00L\\xad\\x84]\\tK\\xc4O\\x17\\x00\\x00\\x00\\x17\\x00\\x00\\x00\\n\\x00\\x00\\x00routes.txtroute_id\\nfixture-route\\nPK\\x01\\x02\\x14\\x03\\x14\\x00\\x00\\x00\\x00\\x00L\\xad\\x84]o\\xfc\\x84\\xf8j\\x00\\x00\\x00j\\x00\\x00\\x00\\r\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x80\\x01\\x00\\x00\\x00\\x00feed_info.txtPK\\x01\\x02\\x14\\x03\\x14\\x00\\x00\\x00\\x00\\x00L\\xad\\x84]\\xc6\\xd8L\\S\\x00\\x00\\x00S\\x00\\x00\\x00\\x13\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x80\\x01\\x95\\x00\\x00\\x00linked_datasets.txtPK\\x01\\x02\\x14\\x03\\x14\\x00\\x00\\x00\\x00\\x00L\\xad\\x84]\\tK\\xc4O\\x17\\x00\\x00\\x00\\x17\\x00\\x00\\x00\\n\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x80\\x01\\x19\\x01\\x00\\x00routes.txtPK\\x05\\x06\\x00\\x00\\x00\\x00\\x03\\x00\\x03\\x00\\xb4\\x00\\x00\\x00X\\x01\\x00\\x00\\x00\\x00-200-context missing]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_context",
+    "test": "test_failures_keep_body_and_receipt[PK\\x03\\x04\\x14\\x00\\x00\\x00\\x00\\x00L\\xad\\x84]M\\xbe\\xc7\\x0cy\\x00\\x00\\x00y\\x00\\x00\\x00\\r\\x00\\x00\\x00feed_info.txtfeed_id,feed_version,feed_start_date,feed_end_date,feed_publisher_name\\nfixture-id,fixture-version,20261014,20261020,MBTA\\nPK\\x03\\x04\\x14\\x00\\x00\\x00\\x00\\x00L\\xad\\x84]\\xc8\\x1b\\xe4\\xacE\\x00\\x00\\x00E\\x00\\x00\\x00\\x13\\x00\\x00\\x00linked_datasets.txturl,service_alerts,authentication_type\\nhttps://example.org/other,1,0\\nPK\\x03\\x04\\x14\\x00\\x00\\x00\\x00\\x00L\\xad\\x84]\\tK\\xc4O\\x17\\x00\\x00\\x00\\x17\\x00\\x00\\x00\\n\\x00\\x00\\x00routes.txtroute_id\\nfixture-route\\nPK\\x01\\x02\\x14\\x03\\x14\\x00\\x00\\x00\\x00\\x00L\\xad\\x84]M\\xbe\\xc7\\x0cy\\x00\\x00\\x00y\\x00\\x00\\x00\\r\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x80\\x01\\x00\\x00\\x00\\x00feed_info.txtPK\\x01\\x02\\x14\\x03\\x14\\x00\\x00\\x00\\x00\\x00L\\xad\\x84]\\xc8\\x1b\\xe4\\xacE\\x00\\x00\\x00E\\x00\\x00\\x00\\x13\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x80\\x01\\xa4\\x00\\x00\\x00linked_datasets.txtPK\\x01\\x02\\x14\\x03\\x14\\x00\\x00\\x00\\x00\\x00L\\xad\\x84]\\tK\\xc4O\\x17\\x00\\x00\\x00\\x17\\x00\\x00\\x00\\n\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x80\\x01\\x1a\\x01\\x00\\x00routes.txtPK\\x05\\x06\\x00\\x00\\x00\\x00\\x03\\x00\\x03\\x00\\xb4\\x00\\x00\\x00Y\\x01\\x00\\x00\\x00\\x00-200-linkage missing]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_context",
+    "test": "test_failures_keep_body_and_receipt[PK\\x03\\x04\\x14\\x00\\x00\\x00\\x00\\x00L\\xad\\x84]M\\xbe\\xc7\\x0cy\\x00\\x00\\x00y\\x00\\x00\\x00\\r\\x00\\x00\\x00feed_info.txtfeed_id,feed_version,feed_start_date,feed_end_date,feed_publisher_name\\nfixture-id,fixture-version,20261014,20261020,MBTA\\nPK\\x03\\x04\\x14\\x00\\x00\\x00\\x00\\x00L\\xad\\x84]\\xc6\\xd8L\\S\\x00\\x00\\x00S\\x00\\x00\\x00\\x13\\x00\\x00\\x00linked_datasets.txturl,service_alerts,authentication_type\\nhttps://cdn.mbta.com/realtime/Alerts.pb,1,0\\nPK\\x03\\x04\\x14\\x00\\x00\\x00\\x00\\x00L\\xad\\x84]\\tK\\xc4O\\x17\\x00\\x00\\x00\\x17\\x00\\x00\\x00\\n\\x00\\x00\\x00routes.txtroute_id\\nfixture-route\\nPK\\x03\\x04\\x14\\x00\\x00\\x00\\x00\\x00L\\xad\\x84]\\x83\\x16\\xdc\\x8c\\x01\\x00\\x00\\x00\\x01\\x00\\x00\\x00\\t\\x00\\x00\\x00../escapexPK\\x01\\x02\\x14\\x03\\x14\\x00\\x00\\x00\\x00\\x00L\\xad\\x84]M\\xbe\\xc7\\x0cy\\x00\\x00\\x00y\\x00\\x00\\x00\\r\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x80\\x01\\x00\\x00\\x00\\x00feed_info.txtPK\\x01\\x02\\x14\\x03\\x14\\x00\\x00\\x00\\x00\\x00L\\xad\\x84]\\xc6\\xd8L\\S\\x00\\x00\\x00S\\x00\\x00\\x00\\x13\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x80\\x01\\xa4\\x00\\x00\\x00linked_datasets.txtPK\\x01\\x02\\x14\\x03\\x14\\x00\\x00\\x00\\x00\\x00L\\xad\\x84]\\tK\\xc4O\\x17\\x00\\x00\\x00\\x17\\x00\\x00\\x00\\n\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x80\\x01(\\x01\\x00\\x00routes.txtPK\\x01\\x02\\x14\\x03\\x14\\x00\\x00\\x00\\x00\\x00L\\xad\\x84]\\x83\\x16\\xdc\\x8c\\x01\\x00\\x00\\x00\\x01\\x00\\x00\\x00\\t\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x80\\x01g\\x01\\x00\\x00../escapePK\\x05\\x06\\x00\\x00\\x00\\x00\\x04\\x00\\x04\\x00\\xeb\\x00\\x00\\x00\\x8f\\x01\\x00\\x00\\x00\\x00-200-Unsafe]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_context",
+    "test": "test_response_bound_keeps_partial",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_context",
+    "test": "test_transport_failure_dispatch_count_is_retained",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_context",
+    "test": "test_hard_elapsed_deadline_retains_failure",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_context",
+    "test": "test_credentialled_client_rejected",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_context",
+    "test": "test_static_context_checks_encoding_before_acceptance[True]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_static_context",
+    "test": "test_static_context_checks_encoding_before_acceptance[False]",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/collection_context_v1/static_context_acquisition_card_approved.json'"
+  },
+  {
+    "module": "tests.test_study_input",
+    "test": "test_real_exact_roundtrip_reduces_full_candidate_below_character_cap",
+    "kind": "failure",
+    "message": "FileNotFoundError: [Errno 2] No such file or directory: 'outputs/wzdx_domain_packet_v1/prepared_real.json'"
+  }
+]

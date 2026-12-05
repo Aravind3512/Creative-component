@@ -1,0 +1,34 @@
+{
+  "source_checkpoint": "4cf5fe1c119e1cb0989f377d27c852e6cf422ba3",
+  "gitlab_base": "8548881fe81ed704429469885021debdc1d0778f",
+  "branch": "codex/gitlab-sync-child-plan-dec04",
+  "source_pytest": {
+    "passed": 1540,
+    "skipped": 41,
+    "subtests_passed": 21,
+    "seconds": 79.26
+  },
+  "portable_pytest": {
+    "passed": 1211,
+    "skipped": 370,
+    "subtests_passed": 21,
+    "seconds": 36.63
+  },
+  "private_evidence_skips": 329,
+  "optional_bridge_skips": 40,
+  "platform_skips": 1,
+  "ruff": "PASS_ENTIRE_CANDIDATE",
+  "mypy": "PASS_STRICT_141_SOURCE_FILES",
+  "test_harness_mypy": "PASS_STRICT_HOST_PYTHON_3_14",
+  "source_ast_preserved": true,
+  "raw_research_data_transferred": false,
+  "private_github_ancestry_merged": false,
+  "inference_collection_migration_deployment_activated": false,
+  "limits": [
+    "Private evidence is excluded; portable skips are not evaluation results",
+    "Existing macOS dependencies reused; no clean Linux installation",
+    "No actual managed services, GPU qualification or public deployment"
+  ],
+  "test_harness_mypy_py311": "DEPENDENCY_NUMPY_STUB_SYNTAX_BLOCKED_RETAINED",
+  "project_mypy_target": "3.11"
+}

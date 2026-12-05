@@ -1,0 +1,6 @@
+remote: 
+remote: View merge request for codex/gitlab-sync-child-plan-dec04:        
+remote:   https://git.las.iastate.edu/SeniorDesignComS/2026fall/599/sc_cc_1/-/merge_requests/1        
+remote: 
+To https://git.las.iastate.edu/SeniorDesignComS/2026fall/599/sc_cc_1.git
+ * [new branch]      HEAD -> codex/gitlab-sync-child-plan-dec04

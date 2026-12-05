@@ -1,0 +1,23 @@
+E501 Line too long (101 > 100)
+  --> src/saferev/operations/root_context.py:78:101
+   |
+76 |     if any(path.is_symlink() for path in (capture_root, folder.parent, folder)):
+77 |         raise ValueError("Root capture directories must not be symlinks")
+78 |     if plan.capture_root is not None and capture_root.resolve() != Path(plan.capture_root).resolve():
+   |                                                                                                     ^
+79 |         raise ValueError("Capture destination differs from campaign")
+80 |     if (folder / "guard_failure.json").exists():
+   |
+
+E501 Line too long (105 > 100)
+  --> tests/test_root_context.py:53:101
+   |
+51 |     assert result.status == "CAPTURED"
+52 |     pins = dict(cycle_id=cycle.id, expected_campaign_sha256=campaign_sha(plan),
+53 |                 expected_config_sha256=hashlib.sha256((folder / "config.json").read_bytes()).hexdigest(),
+   |                                                                                                     ^^^^^
+54 |                 expected_carrier_sha256=hashlib.sha256(BODY).hexdigest())
+55 |     return ledger, root, folder, pins
+   |
+
+Found 2 errors.
