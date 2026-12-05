@@ -8,7 +8,16 @@ every meaningful project task using [STEP2_WORK_PROMPT.md](STEP2_WORK_PROMPT.md)
 Historical entries describe the evidence available at that time; newer audits supersede
 older counts without erasing them.
 
-## Current delivery task — December 4, 2026
+## Current task — December 4, 2026: GitLab synchronization complete
+
+Reviewed source-only branch `codex/gitlab-sync-child-plan-dec04` is pushed at
+`e7d26d2061a60b7dfaa4e80f8d84774eb9c81d9a`; GitLab branch/tree and MR1head are
+verified. Main is unchanged. Full source1540pass/41skip and portable1211pass/370skip
+are distinct; Ruff/strict Mypy141source files pass.329portable cases require omitted
+research evidence. See the final dated entries and outputs/gitlab_sync_2026-12-04/.
+Next: review/merge MR1; original model/source/research/host/deployment gates remain.
+
+## Historical delivery snapshot — December 4, 2026
 
 Series copy-only compilation requested by the user is completed at
 deliverables/SafeRev_Current_2026-12-04/. See the dated entry at the end for fresh
