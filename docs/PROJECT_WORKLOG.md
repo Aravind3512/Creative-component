@@ -12,7 +12,7 @@ older counts without erasing them.
 
 Series copy-only compilation requested by the user is completed at
 deliverables/SafeRev_Current_2026-12-04/. See the dated entry at the end for fresh
-packaging checks and finalization receipts. Application/research status remains governed by the November23
+packaging checks and finalization receipts. Application/research status remains governed by the new partial offline NWS child proposal checkpoint and the November23
 milestones and their original open gates; no feature or deployment is implied.
 
 ## Historical status snapshot — November 22, 2026
@@ -8509,3 +8509,30 @@ size-limit failure or LFS/storage representation change. The sealed folder/ZIP r
 unchanged; this post-seal persistence-only receipt is outside the compiled snapshot.
 Disposable isolated test copy removed; original user work remains unstaged and intact.
 No unchanged tests repeated for this receipt. Requested compilation is complete.
+
+
+## December 4 — Offline NWS child proposal checkpoint (partial)
+
+Separate proposal-only module operations/child_plan.py binds the exact parent
+index bytes, cycle ID, finite UTC interval, selected prefix and worst-case request
+and byte capacity. It rejects duplicate identities even outside the selected
+prefix, unsafe/encoded URLs (conservative subset), malformed JSON and mismatched
+pins, and rebuilds selection on verification. No ancestor traversal, network,
+storage transfer, reservation, model dispatch, approval or root campaign change.
+
+Sandbox Python 3.13.5: 29 focused authored tests passed in 0.08s; full pytest
+collection blocked by missing Streamlit. Dependency installation failed because
+gtfs-realtime-bindings was unavailable from the configured package index. Ruff
+and strict Mypy unavailable; full-suite and UI verification pending. This is
+not integrated collection or actual runtime evidence. Source files for the
+relevant existing boundaries matched the uploaded snapshot by Git blob SHA;
+current main documentation was retained. Private review branch only; main and
+the sealed December 4 delivery remain unchanged. No registry writes, model
+calls, reserved semantic access, deployment or Nova activity.
+
+Next: restore the declared dependencies in an authorized environment and run
+the full maintained checks; then bind child proposals to completed root
+receipts, separate approval and durable reservations, use the current bounded
+transport, and compose raw retention and pending-queue handoff. Preserve all
+original research budgets, stopped attempts, and completion gates.
+
