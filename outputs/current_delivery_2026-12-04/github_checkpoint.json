@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/Aravind3512/Creative-component",
+  "branch": "main",
+  "checkpoint": "8fcd3881af8f8e91a5712d6edd5bafda613253c6",
+  "local_tree": "ea5b65775f8475f45040a4ff27f3445953dbc618",
+  "remote_ls_remote_sha": "8fcd3881af8f8e91a5712d6edd5bafda613253c6",
+  "origin_main_tree": "ea5b65775f8475f45040a4ff27f3445953dbc618",
+  "status": "PUSHED_AND_REMOTE_REF_VERIFIED",
+  "archive_bytes": 93011556,
+  "archive_sha256": "b43a947855bc87b6923537091a3f7b25d15d8d0fbe603fa6949863147c1278d3",
+  "payload_folder_unchanged_after_seal": true,
+  "unrelated_original_work_staged": false,
+  "github_large_file_advisory": "88.70MiB ZIP accepted; below hard limit"
+}

@@ -8500,3 +8500,12 @@ source/evidence/PDF bytes and intentional Markdown hard breaks. Those original b
 are preserved; canonical maintained-doc and new Python-helper checks pass separately.
 Staging review confirms no unrelated original database/capture/readiness path and no
 file at or above GitHub100MiB. Owned private checkpoint persistence follows.
+
+Delivery checkpoint8fcd3881af8f8e91a5712d6edd5bafda613253c6 is pushed and independently
+ls-remote verified. Local/origin treeea5b65775f8475f45040a4ff27f3445953dbc618 matches
+that commit identity. Receipt outputs/current_delivery_2026-12-04/github_checkpoint.json.
+GitHub accepted the88.70MiBZIP with its normal50MBrecommendation advisory; no hard
+size-limit failure or LFS/storage representation change. The sealed folder/ZIP remain
+unchanged; this post-seal persistence-only receipt is outside the compiled snapshot.
+Disposable isolated test copy removed; original user work remains unstaged and intact.
+No unchanged tests repeated for this receipt. Requested compilation is complete.

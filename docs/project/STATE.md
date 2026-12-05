@@ -24,6 +24,11 @@ outputs/current_delivery_2026-12-04/. Current delivery is a curated snapshot rat
 than the full forensic archive. Next project development remains NWS child-body and
 durable raw-export integration under separate finite admission; no new implementation
 is started by packaging. No capture, inference, reserved semantic access, Nova or deployment.
+Final seal:3245files/318703457bytes; ZIP93011556bytes, all members byte-match. Checkpoint
+8fcd3881af8f8e91a5712d6edd5bafda613253c6 is pushed and remote-ref verified; local/origin
+treeea5b65775f8475f45040a4ff27f3445953dbc618 matches. Receipt: github_checkpoint.json
+in the output directory above. This persistence-only receipt postdates the sealed
+folder snapshot; its content, checksums and ZIP remain unchanged.
 
 ## November 23 — Finite root controller and package verified
 
