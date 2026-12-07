@@ -2,12 +2,17 @@
 
 import hashlib
 import json
+import os
+import runpy
+from datetime import UTC, datetime
 from pathlib import Path
 
 import pytest
 
+from saferev.operations.contracts import PublicSnapshot
 from saferev.operations.export import export_public
 from saferev.operations.public_release import verify_public_export
+from saferev.operations.publication import write_snapshot
 
 
 @pytest.fixture
@@ -21,6 +26,15 @@ def test_clean_export(runtime: Path) -> None:
     manifest = verify_public_export(runtime)
     assert len(manifest) == 16
     assert manifest == json.loads((runtime / "EXPORT_MANIFEST.json").read_text())
+
+
+def test_exported_launcher_reads_bundled_snapshot_without_cloud_secret(
+    runtime: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    write_snapshot(PublicSnapshot(generated_at=datetime.now(UTC)), runtime / "public.json")
+    monkeypatch.delenv("SAFEREV_PUBLIC_SNAPSHOT", raising=False)
+    runpy.run_path(str(runtime / "app.py"), run_name="saferev_launch_test")
+    assert os.environ["SAFEREV_PUBLIC_SNAPSHOT"] == str(runtime / "public.json")
 
 
 @pytest.mark.parametrize("extra", ["data/raw.txt", ".streamlit/secrets.toml", "extra.py"])

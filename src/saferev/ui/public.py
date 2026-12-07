@@ -224,8 +224,8 @@ def render_public() -> None:
     else:
         st.subheader("Collection and GPU processing run independently")
         st.write(
-            "Planned GPU windows: 06:00, 14:00 and 22:00 America/Chicago. "
-            "Allocation start times depend on Nova availability."
+            "This presentation release has no continuous collection or active GPU schedule. "
+            "Any analyzed result came from one separately admitted finite run."
         )
         st.info("Runtime qualification: " + snapshot.qualification.replace("_", " "))
         st.write("Public projection generated: " + snapshot.generated_at.isoformat())

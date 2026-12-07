@@ -1,3 +1,73 @@
+## December 7 — Public dashboard live; Nova stage retry pending
+
+Tomorrow's 10:00 a.m. final talk has a six-hour finish window. User selected one
+real, previously certified WZDx development pair, `qwen3:4b` on Nova, a results-file
+Streamlit site and equal 10-minute Sai/Aravind sections. This is a bounded demo,
+not completion of original research gates or four-source live operation.
+
+New `operations/finite_model.py`, `finite_demo.py`, `store.seed_wzdx_prior`,
+`scripts/run_finite_presentation.py` and `deploy/nova/` implement exact finite
+model/source/resource pins, four authored qualification cases with positive/negative
+separate verification, ten maximum durable calls, raw retention, no retries, Slurm
+allocation checks, certified real-pair source baseline and host-guarded revision.
+The public output is created only after retained qualified stages. The code was
+tested locally with a deterministic test transport, **not with a real model**.
+Full suite: 1632 passed, 1 platform skip, 21 subtests in 54.47s with existing
+temporary PostgreSQL-WASM enabled. Ruff maintained source/tests/new scripts and
+strict Mypy 149 source files passed. Nova wheel SHA bbbaccacb465e30b57b3e9ffba7cda39ecfc5be06cf95f0dfaf415cdf25147a5;
+private nine-file Nova transfer ZIP SHA 4cd5a847762e8613a0447e498d3ac0318e64ede07e97f3500300d45779533c52.
+The ZIP is local at outputs/presentation_release_2026-12-07/nova_transfer/ and its
+nine listed files passed user-run `sha256sum -c` on Nova. User submitted CPU-only
+model staging job 18161974. It failed 7:0 before model pull: the Apptainer image
+listened at default [::]:11434 while the job required loopback 127.0.0.1:11435.
+The wrapper is `apptainer exec --nv`; all three Slurm scripts now set
+`APPTAINERENV_OLLAMA_HOST` and `APPTAINERENV_OLLAMA_MODELS` to override image
+defaults. User submitted corrected CPU staging job 18162278 after remote `bash -n`
+and observed both prefixed exports. Its outcome and pins remain pending.
+
+User-observed Nova: login `arvind`, account f2026.coms.5990.01, instruction/scavenger
+association, Python 3.11.9 and ollama/0.7.0 modules, instruction GPU inventory.
+Agent verified the SSH host ED25519 fingerprint against ISU Research IT but direct
+SSH authentication failed; user OnDemand shell is the current staging route. No
+model pull completion/call or website deployment yet. The isolated public-only
+repository https://github.com/Aravind3512/SafeRev-Public is created and remote main
+verified at 4425557de8f3afa131dae7c14cee4c2afe46fa23. It contains 19 reviewed
+files and an empty NOT_QUALIFIED/NOT_RUN snapshot. The independent export manifest
+SHA is 5d591623d54ff9da0cea367e63941d7aa97facb785e6a55826cc1e07794ef9b3;
+isolated installed-source AppTest passed. Streamlit Community Cloud now serves
+https://saferev-sc-cc-1.streamlit.app/ from the public repo. Browser checks showed
+Overview at zero records, Methods & results at NOT RUN, and Processing status at
+NOT QUALIFIED with no active collection or GPU schedule. No real result is published.
+The GitLab source-only candidate remains staged but unpushed. Original research
+14 qualification/0 study and 16/88/104 ceilings remain unchanged.
+
+The new 18-slide presentation source is
+outputs/presentations/final_2026-12-08/content.json, with 600 seconds assigned
+to each presenter and a 150-second read-only demo. A local editable PPTX candidate
+passed package, layout, heading, notes and first-party import validation and all
+18 rendered slides were inspected. Its Nova status wording remains provisional
+until the retry outcome; it is not yet the final presentation checkpoint. The
+post-public-code full suite passed 1633 tests, 1 platform skip, 21 subtests in
+55.85s with local socket permission. Ruff and strict Mypy (149 source files)
+passed. A sandbox-only first run failed one socket-bind self-test after 1632
+other passes; the same test passed in the permitted rerun.
+
+Next immediate step: receive corrected Nova staging job ID and pin receipt; prepare/review
+the exact two-hour plan/approval before any inference. Then qualify, run one real
+pair if qualified, validate and publish only the public snapshot,
+finish GitLab/GitHub checkpoints and the final slides/notes before rehearsal.
+
+## December 4 — Concurrent academic merge preserved
+
+Fetch discovered GitLab main advanced tobb595fee902fe13d50830856a178a8e67f00ce5e,
+merging MR1; the old synchronization branch was deleted externally. Its tree matches
+previous reviewed e7d26d2 exactly. Finalization delta is carried onto the new dedicated
+codex/gitlab-sync-finalization-dec04 branch based on that merge, not onto the deleted
+branch or main. Candidate tests remain applicable because base tree bytes are identical.
+No private GitHub ancestry or academic document replacement is introduced. New MR/push
+verification is pending. Private source checkpointb502215 is pushed; final ref receipt
+will follow. No code/test change or external activation follows from this reconciliation.
+
 ## December 4 — Reviewed local finalization increment verified
 
 Current work: codex/finalize-local-code-dec04; detailed result and remaining software:

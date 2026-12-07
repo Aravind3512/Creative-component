@@ -8818,3 +8818,160 @@ outputs/code_finalization_2026-12-04/verification.json and CODE_REVIEW.md.
 Next immediate step: save reviewed private checkpoint and source-only GitLab update,
 verify remote refs, then resolve selected runtime/finite qualification/transfer contract
 before implementing/admitting actual operational activation.
+
+## December 4 — Concurrent GitLab merge reconciliation
+
+Fetch found MR1 merged externally atbb595fee902fe13d50830856a178a8e67f00ce5e and
+its source branch deleted. Verified main/e7d26d2 trees have no differences. Preserve
+that merge and create codex/gitlab-sync-finalization-dec04 from the new GitLab main,
+carrying only reviewed finalization code/tests/SQL/docs. No ancestry rewrite, main
+push or document replacement. Prior1299pass/330skip candidate checks remain applicable
+to the identical base tree. Private sourceb502215 push returned success; exact remote
+ref/tree and new GitLab MR verification remain next. No tests repeated for prose only.
+
+## December 7 — Bounded Nova presentation implementation and local verification
+
+Goal: prepare a truthful 20-minute final presentation with one real WZDx demo if a
+qualified Nova runtime and public host can be established within six hours. User
+selected `qwen3:4b`, one certified development pair, results-file Streamlit, and
+deferred Supabase/continuous collection. Earlier research gates remain open.
+
+Changed `src/saferev/operations/finite_model.py` and `finite_demo.py` for an exact
+model/binary/source/account/GPU/time/call plan, Slurm-only admission, a separate
+ten-call SQLite ledger with raw-before-parse retention and no retry of failed or
+unknown attempts, four authored qualification cases including two negative verifier
+checks, and one certified real WZDx pair. `store.py` now seeds a fresh catalog only
+from a byte-verified earlier WZDx view; the later view is revalidated and must have
+the same identity/scope and later source clock. The host still checks annotation,
+verification binding, lease/CAS and final application. Added
+`scripts/run_finite_presentation.py`, three finite Slurm scripts, a plan builder,
+private transfer builder, and `deploy/nova/PRESENTATION_RELEASE.md`. Added
+`tests/test_finite_presentation.py` for ten-call end-to-end flow, a wrong final
+verifier, tampered pair and login-node refusal. Initial integration assertion
+incorrectly expected an authored start-date change; corrected it to the actual
+one-field change after inspecting the produced source-derived record. No failed
+model attempt was repaired or erased.
+
+Verification: focused operational/finite/model tests 45 passed; full suite with
+existing temporary PostgreSQL-WASM prefix 1632 passed, 1 platform skip, 21 subtests
+in 54.47s. Ruff maintained `src`, `tests`, new Nova Python and runner scripts passed;
+strict Mypy passed 149 source files; `bash -n` passed three Slurm scripts. New wheel
+460350 bytes/SHA bbbaccacb465e30b57b3e9ffba7cda39ecfc5be06cf95f0dfaf415cdf25147a5.
+The nine-file private Nova ZIP is 463893 bytes/SHA
+4cd5a847762e8613a0447e498d3ac0318e64ede07e97f3500300d45779533c52;
+builder checked its exact inventory and bytes. Local test transport only; clean
+Nova install, staging, qualification, actual inference and hosted UI unrun.
+
+Read-only Nova evidence supplied by user: account f2026.coms.5990.01,
+instruction/scavenger association, Python3.11.9 and ollama/0.7.0 modules and
+instruction GPU inventory. Agent checked the presented SSH ED25519 fingerprint
+against the official ISU publication, then BatchMode authentication was denied.
+No password/key requested. User was given the private ZIP path and OnDemand CPU
+staging instructions; no job receipt yet. Existing private GitLab staged candidate
+and unrelated user DB/raw files remain untouched. Original research counters
+14/0 and16/88/104 remain; no live source capture, model call, Slurm job, cloud
+migration, reserved study access or website deployment occurred.
+
+Next immediate step: verify user's Nova stage job and exact runtime/model pins; create
+the reviewable finite plan and separate approval before inference. Then run bounded
+qualification and the one pair only if it passes, validate a sanitized snapshot,
+publish the isolated public runtime, and finish presentation/remote checkpoints.
+
+## December 7 — Nova transfer and isolated public shell remotely verified
+
+Goal: stage only the bounded private input/runtime on Nova and give Streamlit a
+data-free public checkout. User uploaded the 463893-byte private ZIP to
+`/work/classtmp/arvind/nova_bundle`, verified all nine SHA256SUMS entries, and
+submitted CPU-only staging Slurm job 18161974. Job status, actual `qwen3:4b` pull,
+Linux install and runtime pins are pending; no inference approval or job exists.
+The uploaded directory listing omitted the empty `logs/` directory needed for the
+Slurm output path. User was asked to create it and inspect the job before any
+resubmission; do not treat a submission receipt as a successful stage.
+
+Updated `public_app.py` to read adjacent `public.json` when one exists, preserving
+explicit environment override and read-only validation. Updated the public UI
+processing text to state there is no active schedule in this presentation release.
+Updated `operations/export.py` README text to describe results-file hosting and
+optional, unconfigured Supabase. Added a bundled-snapshot launcher regression in
+`tests/test_public_release.py`. Focused public/finite tests39passed; maintained
+Ruff and strict Mypy149files passed. Initial standalone AppTest assertion used the
+wrong test-element property (`message`); corrected to `value` and passed, with
+isolated import from the exported source. AppTest-generated bytecode caches were
+removed from the public candidate before inventory review. No private source file,
+worker, queue, raw attempt, model, credential or research data is in the public
+19-file candidate; its snapshot is empty NOT_QUALIFIED/NOT_RUN.
+
+Fresh 16-file base export independently verified; manifest SHA
+5d591623d54ff9da0cea367e63941d7aa97facb785e6a55826cc1e07794ef9b3.
+Exact 19-file public candidate passed no-symlink, allowlist, per-file hash and
+snapshot validation. Created separate public repository
+https://github.com/Aravind3512/SafeRev-Public, committed reviewed main
+4425557de8f3afa131dae7c14cee4c2afe46fa23, and `ls-remote` matched it exactly.
+The private research repository was not deployed, and the Streamlit app has not
+been created or hosted yet. Browser authentication handoff remains pending.
+
+Next immediate step: inspect stage job18161974, then generate/review its exact
+finite manifest and approval before any GPU inference. Deploy the public shell
+through Streamlit Cloud, verify live URL and later update only `public.json` after
+actual qualified result and privacy review. Keep final slide/rehearsal cutoff.
+
+## December 7 — Stage failure diagnosed; public dashboard live
+
+Goal: recover bounded CPU staging and verify the public read-only dashboard.
+Nova `sacct` showed stage job 18161974 FAILED 7:0. Its server log showed Ollama
+0.7.0 listening at [::]:11434 despite the script's loopback 127.0.0.1:11435;
+the initial curl failed before any model pull or runtime pin. The user inspected
+the module wrapper: `ollama` invokes `apptainer exec --nv`. Official Apptainer
+documentation confirms `APPTAINERENV_` overrides image variables. Added explicit
+prefixed host/model-path exports to all three Slurm scripts; local `bash -n` passed.
+The user applied and syntax-checked the exact remote patch and submitted one CPU
+retry, job 18162278. Runtime pins and completion are pending; no inference call
+or GPU job has run.
+
+The separate public GitHub repository remains at verified commit 4425557. The
+user completed Streamlit sign-in/Terms. Deployed branch `main`, entry `app.py`,
+at https://saferev-sc-cc-1.streamlit.app/. Browser checks saw Overview with zero
+records, Methods & results with Study results: NOT RUN, and Processing status
+with Runtime qualification: NOT QUALIFIED and no active collection/GPU schedule.
+The site is a truthful empty shell. No private source packet, raw attempt,
+credential, model data or real result was sent to the public host.
+
+Limits: the Apptainer override is documented and locally syntax-checked but its
+Nova retry is not yet verified. The hosted UI shows no inference result. No
+research coverage or semantic accuracy follows from this release.
+
+Next immediate step: inspect retry job 18162278 and its `runtime_pins.json`;
+only after verified pins, build the exact two-hour plan for separate approval.
+Finish the 20-minute deck and rehearsal, then reconcile private GitHub/GitLab
+checkpoints and final maintained checks.
+
+## December 7 — Presentation draft and post-release regression checkpoint
+
+Goal: give Sai and Aravind a truthful 20-minute final talk while retaining the
+current Nova outcome as provisional. Added
+`outputs/presentations/final_2026-12-08/content.json` with 18 ordered slides,
+600 seconds per presenter, one handoff after slide 9 and a 150-second read-only
+hosted demo. It distinguishes the certified WZDx source comparison, authored
+scoring controls, software checks, an empty public shell and the unrun frozen
+study. Added `outputs/presentations/build_2026-12-08/build_final.mjs` using
+editable text/shapes and the existing deck palette. Initial finalization rejected
+an unsupported old validator flag, then an unrequested full-width subtitle rule,
+then a missing bundled runtime environment path; each was corrected in the
+builder. The 18-slide PPTX candidate passed package integrity, layout/font,
+heading, speaker-notes and first-party Artifact Tool import checks. Rendered
+contact sheet and all slides were inspected; no clipping was observed. The
+current PPTX SHA is 96e87bbee992f57c63d0a3892b8d71c62bca9c3c168d0644a472cd45aa6b2a3c.
+Two title edits in the content source are not yet reflected in that candidate;
+the final export waits for Nova status, so do not present this as the frozen deck.
+
+Ran post-public-code verification: maintained Ruff passed; strict Mypy passed
+149 source files. First full pytest in the restricted sandbox had one existing
+ISU bundle socket-bind PermissionError, with 1632 passes, one platform skip and
+21 subtests. An authorized rerun with local socket access passed **1633 tests**,
+one platform skip and 21 subtests in 55.85 seconds. This confirms software
+regression behavior, not real model output or semantic accuracy. The Nova stage
+retry 18162278 and live result remain pending.
+
+Next immediate step: inspect Nova stage retry and exact pins; update slide 13
+and demo notes only from retained evidence. After runtime gating, export a final
+deck and speaker guide, then save reviewed source checkpoints.

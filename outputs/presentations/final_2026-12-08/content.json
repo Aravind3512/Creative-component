@@ -1,0 +1,146 @@
+[
+  {
+    "title": "Can language models understand what an update changes?",
+    "subtitle": "SafeRev  |  Final presentation  |  December 8, 2026",
+    "points": ["Sai Ujwal", "Aravind Adari"],
+    "presenter": "Sai",
+    "seconds": 30,
+    "notes": "Introduce the team and the question. We test whether a system can change supported facts while preserving unrelated claims. This is a bounded development demonstration, with the original research study still open."
+  },
+  {
+    "title": "An update changes some facts and leaves others alone",
+    "subtitle": "A safe revision needs evidence for each field",
+    "points": ["Revise a supported value", "Preserve an unaffected claim", "Defer when the source lacks context"],
+    "presenter": "Sai",
+    "seconds": 45,
+    "notes": "Use a road-work notice as an example: a revised estimated end date does not establish that the road reopened. A source quotation proves that text appeared, not that a proposed database edit is correct."
+  },
+  {
+    "title": "Four source families feed one evidence workflow",
+    "subtitle": "The formats have different identity, time and scope rules",
+    "points": ["NWS and FEMA CAP alerts", "GTFS-Realtime transit notices", "WZDx road-work records"],
+    "presenter": "Sai",
+    "seconds": 65,
+    "notes": "The implemented parsers retain source-specific fields. FEMA is an archive, not an emergency dispatch feed. Capture is bounded and manually admitted. Complete four-source acquisition remains open. Evidence: docs/project/STATE.md and docs/PROJECT_WORKLOG.md."
+  },
+  {
+    "title": "Every conclusion keeps a path back to source bytes",
+    "subtitle": "Capture, parse, compare and record remain inspectable",
+    "points": ["Retain original bytes and timestamps", "Bind parsed views to their input hashes", "Keep failed attempts and disagreements"],
+    "presenter": "Sai",
+    "seconds": 65,
+    "notes": "A hash detects changed bytes; it does not authenticate a source's claim. The registry and attempt logs preserve what happened, including failures. This is provenance and software behavior, not an accuracy measure."
+  },
+  {
+    "title": "Version links are candidates until context is checked",
+    "subtitle": "Source declarations and chronology constrain the graph",
+    "points": ["Detect missing parents and conflicting links", "Keep branches and incomplete ancestry visible", "Never infer a revision from similarity alone"],
+    "presenter": "Sai",
+    "seconds": 70,
+    "notes": "The retained CAP development corpus had 113 parsed records, 15 candidate links and seven pairs without complete older context. No resolved three-message path. These are corpus counts, not accuracy. Evidence: prior Demo 2 outline and canonical worklog."
+  },
+  {
+    "title": "Scoped claims prevent collateral edits",
+    "subtitle": "Fact, place, affected part, validity and evidence stay distinct",
+    "points": ["Match the same entity and field", "Check old and proposed values", "Leave unsupported status undecided"],
+    "presenter": "Sai",
+    "seconds": 70,
+    "notes": "A road closure's location, lane impact, end estimate and operational status can change independently. The host requires identity and old-value agreement before recording a replacement."
+  },
+  {
+    "title": "Research access follows a frozen boundary",
+    "subtitle": "Development evidence cannot silently become benchmark evidence",
+    "points": ["Project only permitted source views", "Keep reserved material sealed", "Freeze inputs and labels before study"],
+    "presenter": "Sai",
+    "seconds": 55,
+    "notes": "The selected WZDx pair is a previously certified development pair. Its earlier ancestry is unknown, so it cannot count as a complete sequence. Silver model judgments are not independent gold labels. The original 14 qualification and zero study reservations remain unchanged."
+  },
+  {
+    "title": "One real Iowa source pair shows a bounded change",
+    "subtitle": "IA-92 eastbound, two saved WZDx views, times in UTC",
+    "points": ["Estimated start: Oct 19 to Oct 14", "Estimated end: Oct 22 to Oct 16", "All lanes open in both; event status absent"],
+    "presenter": "Sai",
+    "seconds": 85,
+    "notes": "Walk through the actual saved pair. Start is 13:00 UTC in both source records and the end times are 23:00 UTC. Six captures reduced to two distinct contents and one bounded development pair. This is a source comparison, not an LLM accuracy result. Evidence: outputs/readable_change_report_v1/real_source_report.md and outputs/wzdx_pair_certificate_v1/actual_result.json."
+  },
+  {
+    "title": "The demonstration has a precise boundary",
+    "subtitle": "A source pair and a working interface do not close the study",
+    "points": ["One permitted WZDx development pair", "No continuous collection or live alert service", "No claim of five-method accuracy"],
+    "presenter": "Sai",
+    "seconds": 115,
+    "notes": "End Sai's 10 minutes here. Show the source comparison and explain what it does and does not establish. Handoff once: Aravind will show how the model stages, host gate and public interface fit together."
+  },
+  {
+    "title": "Annotation proposes, then verification checks",
+    "subtitle": "Both stages retain the source and their own raw response",
+    "points": ["Annotator partitions changed, preserved and deferred fields", "Verifier checks a specific candidate against source", "Model agreement never grants write authority"],
+    "presenter": "Aravind",
+    "seconds": 55,
+    "notes": "Introduce yourself. The same model may make correlated errors across prompts, so separate stages improve inspection but do not prove independence or accuracy. The host still validates the candidate."
+  },
+  {
+    "title": "The host controls every applied revision",
+    "subtitle": "A model response must pass source and state checks",
+    "points": ["Verify source identity and permission", "Require the expected prior value", "Commit the new claim and history atomically"],
+    "presenter": "Aravind",
+    "seconds": 55,
+    "notes": "A controlled authored case showed a model and verifier agreeing on an unsupported replacement; the host rejected it. That proves a guard path, not semantic correctness on real data."
+  },
+  {
+    "title": "Durable attempts make failures visible",
+    "subtitle": "The finite demo refuses retries after ambiguous model output",
+    "points": ["Reserve each call before dispatch", "Store bounded raw bytes before parsing", "Keep timeout, invalid and rejected outcomes"],
+    "presenter": "Aravind",
+    "seconds": 55,
+    "notes": "SQLite retains calls and qualification cases. The finite presentation path caps the workload at ten calls in two 30-minute GPU jobs after a separate approval. A previous real-input annotation timed out with zero response bytes; its verification never started. Do not treat that as model quality."
+  },
+  {
+    "title": "Nova qualification has an exact finite contract",
+    "subtitle": "One qwen3:4b digest, one binary hash and one Slurm account",
+    "points": ["Four authored cases test both model stages", "One certified real pair follows only if they pass", "Original research quota remains unchanged"],
+    "presenter": "Aravind",
+    "seconds": 60,
+    "notes": "Update this slide verbally with the retained Nova receipt. As of initial deck build, CPU staging is a retry, with no inference receipt. A separate approved two-hour manifest is required before a GPU call. Do not claim qualification from local mock tests."
+  },
+  {
+    "title": "The scorecard measures change and preservation",
+    "subtitle": "Authored examples establish the scoring method",
+    "points": ["Required change: 1 of 1 for the expected outcome", "Unaffected claims preserved: 5 of 5", "Preserve everything misses the required change"],
+    "presenter": "Aravind",
+    "seconds": 70,
+    "notes": "The authored scorecard gives the expected result 1/1 required changes and 5/5 unaffected claims. Preserving everything yields 0/1 and 5/5. These supplied outcomes test the scorer; they are not model accuracy. Five revision methods have authored integration controls, while the frozen real study is unrun. Evidence: outputs/scoped_outcome_scorecard_v1/README.md."
+  },
+  {
+    "title": "Live demo: inspect the public snapshot",
+    "subtitle": "Read-only dashboard at saferev-sc-cc-1.streamlit.app",
+    "points": ["Overview: record count and source family", "Change details: source time and field outcome", "Processing status: qualification and study state"],
+    "presenter": "Aravind",
+    "seconds": 150,
+    "notes": "Keep the browser demo under 2:30. The public site begins with zero records and NOT QUALIFIED / NOT RUN. If a qualified real pair is published, show it; otherwise show the empty state and saved source comparison. Do not trigger collection or inference during the talk. Browser verification on Dec 7 confirmed the hosted empty Overview, Methods & results and Processing status pages."
+  },
+  {
+    "title": "Regression checks protect the evidence path",
+    "subtitle": "Failures are reproduced with controlled inputs",
+    "points": ["Prevent source identity mix-ups", "Reject stale registry changes", "Bound decompression and incomplete streams"],
+    "presenter": "Aravind",
+    "seconds": 55,
+    "notes": "These are engineering guards verified by tests, not claims of observed production corruption. The latest full suite before this deck was 1,632 passed, one platform skip, 21 subtests; Ruff and strict Mypy passed. Recheck after any final code changes."
+  },
+  {
+    "title": "Delivery paths are documented while research gates stay open",
+    "subtitle": "Private evidence, public runtime and course source are separate",
+    "points": ["Reviewed public repository and hosted UI", "Private source and course GitLab sync in progress", "Remaining: real coverage, references and five-method study"],
+    "presenter": "Aravind",
+    "seconds": 60,
+    "notes": "The public repository contains 19 reviewed runtime files and an empty snapshot at its initial commit. The live Streamlit shell loaded. Check private GitHub and GitLab commit/MR receipts before claiming sync. Supabase and continuous collection were deferred for this presentation. The original completion gates still require all source coverage, labels, study, metrics and limits."
+  },
+  {
+    "title": "Thank you / Questions",
+    "subtitle": "SafeRev: change supported facts, preserve the rest",
+    "points": ["Development demo is bounded and inspectable", "Final study remains the next research milestone"],
+    "presenter": "Aravind",
+    "seconds": 40,
+    "notes": "The two presenter sections total 10 minutes each in the deck plan. End with the current verified status, not a projection. Invite questions."
+  }
+]
