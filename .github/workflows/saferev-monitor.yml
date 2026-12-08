@@ -18,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 22e7a409aa6d11f91c5a538961b49d0943a740b5
+          ref: 63e371b8eecf6fae08c6a989d915f7422525e4a8
           path: application
           persist-credentials: false
       - uses: actions/checkout@v4
@@ -35,7 +35,7 @@ jobs:
         working-directory: application
         run: |
           python -m pip install -e '.[dev]'
-          python -m pytest tests/test_monitor.py tests/test_unified_sources.py tests/test_unified_ui.py tests/test_public_platform.py -q
+          python -m pytest tests/test_monitor.py tests/test_unified_sources.py tests/test_unified_ui.py tests/test_public_platform.py tests/test_evidence_ablation.py -q
       - name: Collect bounded public observations
         working-directory: application
         run: |
@@ -67,7 +67,7 @@ jobs:
         run: |
           set -euo pipefail
           test -f candidate/monitor.json
-          test "$(wc -c < candidate/monitor.json)" -le 4000000
+          test "$(wc -c < candidate/monitor.json)" -le 32000000
           cp candidate/monitor.json observations/monitor.json
           cd observations
           git config user.name 'github-actions[bot]'
