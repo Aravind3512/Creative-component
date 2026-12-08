@@ -65,7 +65,8 @@ def _record(m, raw, regions):
     else:
         fields = {k: v for k, v in {"severity": m.severity, "urgency": m.urgency,
                   "certainty": m.certainty, "status": f.get("status"), "scope": f.get("scope")}.items() if v is not None}
-    return {"id": m.message_id, "headline": m.headline or m.event_type, "event": m.event_type,
+    return {"id": m.message_id, "identity_namespace": sha256(str(f.get("sender") or m.source).encode()).hexdigest(),
+            "headline": m.headline or m.event_type, "event": m.event_type,
             "type": m.message_type, "source_time": m.sent_at.isoformat(),
             "time_kind": "Feed timestamp, not alert issue time" if m.source == "GTFS" else "Source message/event time",
             "effective": m.effective_at.isoformat() if m.effective_at else None,
@@ -77,8 +78,10 @@ def _record(m, raw, regions):
             "sha256": sha256(raw).hexdigest()}
 
 
-def fetch_current(family, state="", *, client=None):
+def fetch_current(family, state="", *, client=None, limit=LIMIT):
     """Fetch a small sample from one fixed source. Errors are isolated per record/feed."""
+    if type(limit) is not int or not 1 <= limit <= 20:
+        raise ValueError("Invalid record limit")
     if family not in FAMILIES or (state and state not in STATES):
         raise ValueError("Invalid source or state")
     result = {"family": family, "state": state, "checked_at": datetime.now(UTC).isoformat(),
@@ -92,19 +95,19 @@ def fetch_current(family, state="", *, client=None):
     active = client or httpx.Client(timeout=8, follow_redirects=False, trust_env=False)
     try:
         params = {"area": state} if family == "NWS" and state else (
-            {"$top": str(LIMIT), "$orderby": "sent desc"} if family == "IPAWS" else None)
+            {"$top": str(limit), "$orderby": "sent desc"} if family == "IPAWS" else None)
         accept = "application/x-protobuf" if family == "GTFS" else "application/geo+json, application/json"
         raw = _download(active, url, params=params, accept=accept)
         result["carrier_sha256"] = sha256(raw).hexdigest()
         if family == "GTFS":
-            messages, inspected = parse_transit(raw, Path("PUBLIC_FEED"), url, LIMIT)
+            messages, inspected = parse_transit(raw, Path("PUBLIC_FEED"), url, limit)
             result["inspected"] = inspected
             result["records"] = [_record(m, raw, ["MA"]) for m in messages]
         else:
             rows = _rows(raw, "IpawsArchivedAlerts" if family == "IPAWS" else "features", 100 if family == "IPAWS" else 10000)
             result["envelope_count"] = len(rows)
-            result["inspected"] = min(LIMIT, len(rows))
-            for row in rows[:LIMIT]:
+            result["inspected"] = min(limit, len(rows))
+            for row in rows[:limit]:
                 try:
                     if family == "NWS":
                         child = row["id"]

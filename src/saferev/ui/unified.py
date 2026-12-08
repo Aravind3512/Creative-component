@@ -11,6 +11,7 @@ import streamlit as st
 from saferev.operations.contracts import FAMILIES, PublicSnapshot, PublishedRecord
 from saferev.operations.publication import read_snapshot, read_supabase_snapshot
 from saferev.ui.source_browser import render_sources
+from saferev.ui.monitor import render_monitor
 
 NAMES = {"NWS": "NWS Weather", "IPAWS": "FEMA Emergency Archive", "GTFS": "MBTA Transit",
          "WZDX": "Iowa Work Zones"}
@@ -20,8 +21,8 @@ SOURCE_INFO = {
     "GTFS": ("Boston-area transit service alerts", "https://www.mbta.com/alerts"),
     "WZDX": ("Iowa road work and traffic restrictions", "https://511ia.org/"),
 }
-PAGES = ("Overview", "Source browser", "Alert explorer", "Change details", "Methods & results", "Processing status")
-PAGE_NAMES = dict(zip(PAGES, ("Overview", "Explore sources", "Published alerts", "What changed", "Research & methods", "System status"), strict=True))
+PAGES = ("Overview", "Source monitoring", "Source browser", "Alert explorer", "Change details", "Methods & results", "Processing status")
+PAGE_NAMES = dict(zip(PAGES, ("Overview", "Source monitoring", "Explore sources", "Published alerts", "What changed", "Research & methods", "System status"), strict=True))
 STATUS = {"PENDING": "Awaiting analysis", "RUNNING": "Processing", "APPLIED": "Change recorded",
           "PRESERVED": "Prior state preserved", "DEFERRED": "Decision deferred",
           "REJECTED": "Proposal rejected", "FAILED": "Processing failed"}
@@ -146,6 +147,7 @@ def _record_card(record: PublishedRecord, key: str) -> None:
 
 def _overview(snapshot: PublicSnapshot, records: list[PublishedRecord]) -> None:
     st.title("Understand what changed.")
+    st.button("Open source monitoring", key="hero_monitor", on_click=_go, args=("Source monitoring",), type="primary")
     st.write("SafeRev compares versions of public alerts and explains which information was changed, preserved or left uncertain.")
     a, b = st.columns(2)
     a.button("Explore original sources", type="primary", key="hero_browse", on_click=_go,
@@ -296,7 +298,7 @@ def _methods(snapshot: PublicSnapshot) -> None:
 def _processing(snapshot: PublicSnapshot, origin: str) -> None:
     st.title("System status")
     st.write("Publication, collection and model processing are independent. The dashboard cannot launch jobs or change the queue.")
-    st.info("Explore sources provides bounded on-demand retrieval. Continuous collection and GPU processing are not deployed here.")
+    st.info("Source monitoring reports the collector heartbeat and retained observations when available. GPU processing and qualified research publication are separate.")
     a, b = st.columns(2)
     a.metric("Runtime qualification", snapshot.qualification.replace("_", " ").title())
     b.metric("Study status", snapshot.study_status.replace("_", " ").title())
@@ -337,6 +339,9 @@ def render_public() -> None:
         st.caption("Read-only · not an emergency notification service.")
         if st.button("Refresh published view", key="refresh_view"):
             cached_load.clear()
+    if page == "Source monitoring":
+        render_monitor()
+        return
     if page == "Source browser":
         render_sources()
         st.divider()

@@ -1,0 +1,64 @@
+from datetime import UTC, datetime, timedelta
+import json
+import unittest
+from saferev import monitor as m
+
+T = datetime(2026, 12, 8, 12, tzinfo=UTC)
+
+def record(family='WZDX', value='active', source_time=T):
+    return dict(id='id1', identity_namespace='agency', headline='Road work', event='work zone', type='Road event', source_time=m.stamp(source_time), effective=m.stamp(T-timedelta(hours=1)), expires=m.stamp(T+timedelta(days=1)), regions=['IA'], area='Iowa', fields={'event_status': value}, sha256='a'*64)
+
+def batch(family='WZDX', at=T, status='SUCCESS', records=None):
+    return dict(family=family, checked_at=m.stamp(at), status=status, records=[record(family)] if records is None else records, inspected=1, rejected=0)
+
+class Tests(unittest.TestCase):
+    def test_dedupe(self):
+        s=m.merge(m.empty(),[batch()],T)
+        n=T+timedelta(minutes=30)
+        s=m.merge(s,[batch(at=n)],n)
+        self.assertEqual(len(s['versions']),1)
+        self.assertEqual(s['versions'][0]['last_seen'],m.stamp(n))
+    def test_change_and_compare(self):
+        s=m.merge(m.empty(),[batch()],T)
+        n=T+timedelta(minutes=30)
+        s=m.merge(s,[batch(at=n,records=[record(value='planned')])],n)
+        self.assertEqual(len(s['versions']),2)
+        self.assertEqual(m.differences(s['versions'][1],s['versions'][0])[0]['Later'],'planned')
+    def test_failure_retains(self):
+        s=m.merge(m.empty(),[batch()],T)
+        n=T+timedelta(minutes=30)
+        s=m.merge(s,[batch(at=n,status='ERROR',records=[])],n)
+        self.assertEqual(len(s['versions']),1)
+        self.assertEqual(s['health']['WZDX']['last_success'],m.stamp(T))
+        self.assertEqual(m.label(s['versions'][0],s,n),'Status unknown / stale')
+    def test_empty_not_resolved(self):
+        s=m.merge(m.empty(),[batch()],T)
+        n=T+timedelta(minutes=30)
+        s=m.merge(s,[batch(at=n,status='EMPTY_SAMPLE',records=[])],n)
+        self.assertEqual(m.label(s['versions'][0],s,n),'Not seen in latest sample')
+    def test_gtfs_clock(self):
+        s=m.merge(m.empty(),[batch('GTFS')],T)
+        n=T+timedelta(minutes=30)
+        s=m.merge(s,[batch('GTFS',n,records=[record('GTFS',source_time=n)])],n)
+        self.assertEqual(len(s['versions']),1)
+    def test_archive(self):
+        s=m.merge(m.empty(),[batch('IPAWS')],T)
+        self.assertEqual(m.label(s['versions'][0],s,T),'Historical archive')
+        self.assertIsNone(s['versions'][0]['record']['area'])
+    def test_stale(self):
+        s=m.merge(m.empty(),[batch()],T)
+        self.assertEqual(m.label(s['versions'][0],s,T),'Source reports active')
+        self.assertEqual(m.label(s['versions'][0],s,T+timedelta(hours=2)),'Status unknown / stale')
+    def test_retention(self):
+        s=m.merge(m.empty(),[batch()],T)
+        s=m.merge(s,[],T+timedelta(days=15))
+        self.assertEqual(s['versions'],[])
+    def test_invalid_fingerprint(self):
+        s=m.merge(m.empty(),[batch()],T)
+        s['versions'][0]['record']['headline']='bad'
+        with self.assertRaises(ValueError): m.read(json.dumps(s).encode())
+    def test_out_of_order(self):
+        s=m.merge(m.empty(),[batch()],T)
+        with self.assertRaises(ValueError): m.merge(s,[],T-timedelta(minutes=1))
+
+if __name__=='__main__': unittest.main()
