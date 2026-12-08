@@ -33,9 +33,15 @@ wheel install/resource/historical-view AppTest passes (wheel SHA174d4562). Initi
 no-build-isolation attempt lacked setuptools; temporary build isolation succeeded
 without changing .venv. Added offline frontend CI; it never collects or calls models.
 
-Next immediate step: save the reviewed source-only GitHub checkpoint and draft PR
-against main; verify frontend CI. Hosted changes require the reviewed
-branch to be adopted; no deployment is claimed. Remaining main-code work includes
+Source checkpoint2bd13787fed30d258f3a9b4e54a39d0a42f337d6 is pushed non-force;
+draft PR4 targets main: https://github.com/Aravind3512/Creative-component/pull/4.
+GitHub Actions48105887763 passed on Python3.11: changed-file Ruff, new-module strict
+Mypy and83tests in4.24s. Receipt: outputs/frontend_analysis_2026-12-08/github_receipt.json.
+Follow-up workflow path filters include source/tests/entrypoints/configuration;
+documentation-only push checkpoints do not trigger the push lane. Original checkout
+remains untouched; only disposable build/ is untracked in this isolated checkout.
+Next immediate step: review draft PR and adopt the reviewed branch for hosting under
+explicit deployment authority. Hosted app/main/recovery branch have not been changed. Remaining main-code work includes
 existing monitoring typing/lint debt and ablation response retention/bounded transport.
 
 ## December 7 — Public dashboard live; Nova stage retry pending

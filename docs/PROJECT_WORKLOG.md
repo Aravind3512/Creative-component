@@ -9026,3 +9026,15 @@ The first offline build failed because .venv lacks setuptools; retained failure,
 then temporary isolated build succeeded without changing the shared environment.
 Final changed-file Ruff and diff checks pass. Next: reviewed GitHub checkpoint,
 draft PR and actual frontend CI verification. Hosted site remains unchanged.
+
+GitHub checkpoint verified:2bd13787fed30d258f3a9b4e54a39d0a42f337d6 pushed
+non-force to codex/frontend-analysis-dec08. Draft PR4 targets unchanged main514ba44;
+attached to the chat. Actual Actions run48105887763 completed SUCCESS on Python3.11:
+changed-file Ruff pass, new-module strict Mypy pass,83tests4.24s. Retained
+outputs/frontend_analysis_2026-12-08/github_receipt.json. Workflow trigger paths now
+cover source/tests/entrypoints/configuration and avoid documentation-only push noise;
+no collector scheduling or app activation changed. Code tested by the successful run
+is unchanged in this final documentation/trigger checkpoint. No deployment occurred.
+Next immediate step: review draft PR, then adopt its code for hosting only under
+explicit deployment authority; remaining main lint/type and ablation boundary debt
+are separate bounded follow-ups.

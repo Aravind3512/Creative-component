@@ -2,12 +2,27 @@ name: SafeRev frontend regression
 on:
   pull_request:
     paths:
-      - 'src/saferev/ui/**'
-      - 'src/saferev/specs/public_experiments_v1.json'
-      - 'tests/test_historical_results.py'
+      - 'src/**'
+      - 'tests/**'
+      - '.streamlit/**'
+      - 'pyproject.toml'
+      - 'requirements.txt'
+      - '*public_app.py'
+      - 'streamlit_app.py'
+      - 'deploy/public_monitor_bootstrap.json'
       - '.github/workflows/saferev-ui.yml'
   push:
     branches: [codex/frontend-analysis-dec08]
+    paths:
+      - 'src/**'
+      - 'tests/**'
+      - '.streamlit/**'
+      - 'pyproject.toml'
+      - 'requirements.txt'
+      - '*public_app.py'
+      - 'streamlit_app.py'
+      - 'deploy/public_monitor_bootstrap.json'
+      - '.github/workflows/saferev-ui.yml'
 permissions:
   contents: read
 jobs:
