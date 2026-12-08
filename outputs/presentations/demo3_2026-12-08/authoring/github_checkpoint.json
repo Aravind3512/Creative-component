@@ -1,0 +1,9 @@
+{
+  "presentation_checkpoint": "370f43082068e709a8bc38d385784212aa173db6",
+  "remote_branch": "refs/heads/codex/finalize-local-code-dec04",
+  "remote_sha_verified": "370f43082068e709a8bc38d385784212aa173db6",
+  "repository": "https://github.com/Aravind3512/Creative-component",
+  "included": "Authored presentation sources, assets, render/review receipts and owned project context additions",
+  "excluded": "Existing database/raw files, earlier uncommitted context additions, unrelated build/experimental outputs",
+  "no_force_push": true
+}

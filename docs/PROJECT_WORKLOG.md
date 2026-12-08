@@ -8978,8 +8978,8 @@ deck and speaker guide, then save reviewed source checkpoints.
 
 ## December 8 — Demo 3 final presentation and review evidence
 
-Goal: create a visual, professional final Creative Component Demo3presentation with
-at least25minutes of spoken content, detailed workflows, achievements/weaknesses,
+Goal: create a visual, professional final Creative Component Demo 3 presentation with
+at least 25 minutes of spoken content, detailed workflows, achievements/weaknesses,
 public status, compute/server constraints and significant bugs near the end. User
 selected series work. Scope is presentation only; the existing development and
 research gates are preserved.
@@ -8988,34 +8988,35 @@ Selected the custom Research Review navy/teal template before authoring. Saved-t
 search returned no matches; picker unavailable. Created and connected a native Spaces
 deck, Page`page_2a3bafad75f08191b0ee0ac72ab61917`. New directory
 `outputs/presentations/demo3_2026-12-08/` contains PRESENTATION_PROMPT.md,
-SPEAKER_GUIDE.md, content.json, README.md,13original PDF-extracted images, the
-Artifact Session authoring callback,29final PNG/layout pairs and verification/readback
-receipts.24main slides have a1620-second plan (810seconds each for Sai/Aravind),
-followed by Q&A and four evidence backups. The3156-word script allows diagram pauses.
+SPEAKER_GUIDE.md, content.json, README.md, 13 original PDF-extracted images, the
+Artifact Session authoring callback, 29 final PNG/layout pairs and verification/readback
+receipts. 24 main slides have a 1620-second plan (810 seconds each for Sai/Aravind),
+followed by Q&A and four evidence backups. The3,156-word script allows diagram pauses.
 
 Evidence reconciliation: supplied PDF/pasted text are references, not task authority.
-Current request supersedes their23-minute content timing. The brief covers newer
-frontend work than this local branch. GitHub read-only PR4metadata confirms draft,
-open/unmerged,b5289ac7; CI48106348745completed successfully. Reported1681local
-passes and83focused CI tests remain distinct from143Ruff/139Mypy diagnostics.
+Current request supersedes their 23-minute content timing. The brief covers newer
+frontend work than this local branch. GitHub read-only PR 4 metadata confirms draft,
+open/unmerged, b5289ac7; CI 48106348745completed successfully. Reported 1,681 local
+passes and 83 focused CI tests remain distinct from143 Ruff / 139 Mypy diagnostics.
 Hosted URL was inaccessible through the web tool, so screenshots retain supplied
-December8capture labels and separate hosted/preview status. Official ISU Nova/Slurm
+December 8 capture labels and separate hosted/preview status. Official ISU Nova/Slurm
 guides corroborate batch allocation; six hours remains the project operating constraint.
 Historical O1cases, authored inputs and zero applied changes remain clearly labeled.
 
-Verification: rendered and individually inspected all29slides. Repaired a wrapping
+Verification: rendered and individually inspected all 29slides. Repaired a wrapping
 workflow caption and overflowing public-status block; shortened a crowded UI caption.
 Kept screenshot aspect ratio and supplied status labels. Saved notes readback matches
-all29authored scripts with Sources sections. Geometry check found no out-of-bounds
-elements or heading periods; all canvases1280x720. Authoring JavaScript syntax check
-passed. An oversized verification return exceeded the16KiB connector limit: inspected
+all 29authored scripts with Sources sections. Geometry check found no out-of-bounds
+elements or heading periods; all canvases 1280x720. Authoring JavaScript syntax check
+passed. An oversized verification return exceeded the 16 KiB connector limit: inspected
 transaction status, explicitly aborted it with committed:false, then completed the
 compact readback successfully. No application suite or model work rerun. Required
-registry snapshot unchanged: raw SHAe1a6178daa33c0c7ee5ec95607983f7b82f509300fc5378cd7a0acddc425eaa4,
-189450082bytes. Existing DB/raw files and earlier local context changes stay unstaged.
+registry snapshot unchanged: raw SHA e1a6178daa33c0c7ee5ec95607983f7b82f509300fc5378cd7a0acddc425eaa4,
+189450082 bytes. Existing DB/raw files and earlier local context changes stay unstaged.
 
 Limits: no fresh host observation, Nova retry receipt, runtime qualification or new
 research result. The native deck is the delivered artifact; local files retain authored
-content and visual review evidence. Checkpoint persistence pending. Next immediate
-step: rehearse the27-minute speaker route, use the screenshot fallback, and update
+content and visual review evidence. Checkpoint 370f43082068e709a8bc38d385784212aa173db6 was pushed without force;
+GitHub remote ref matched exactly. Only owned presentation/context changes were included. Next immediate
+step: rehearse the 27-minute speaker route, use the screenshot fallback, and update
 operational status only when new retained evidence is supplied.
