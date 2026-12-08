@@ -22,7 +22,7 @@ SOURCE_INFO = {
     "WZDX": ("Iowa road work and traffic restrictions", "https://511ia.org/"),
 }
 PAGES = ("Overview", "Source monitoring", "Source browser", "Alert explorer", "Change details", "Methods & results", "Processing status")
-PAGE_NAMES = dict(zip(PAGES, ("Overview", "Source monitoring", "Explore sources", "Published alerts", "What changed", "Research & methods", "System status"), strict=True))
+PAGE_NAMES = dict(zip(PAGES, ("Overview", "Monitor alerts", "Explore sources", "Published results", "Compare revisions", "AI analysis & study", "System status"), strict=True))
 STATUS = {"PENDING": "Awaiting analysis", "RUNNING": "Processing", "APPLIED": "Change recorded",
           "PRESERVED": "Prior state preserved", "DEFERRED": "Decision deferred",
           "REJECTED": "Proposal rejected", "FAILED": "Processing failed"}
@@ -146,32 +146,22 @@ def _record_card(record: PublishedRecord, key: str) -> None:
 
 
 def _overview(snapshot: PublicSnapshot, records: list[PublishedRecord]) -> None:
-    st.subheader("Published research results")
-    st.button("Open source monitoring", key="hero_monitor", on_click=_go, args=("Source monitoring",), type="primary")
-    st.write("SafeRev compares versions of public alerts and explains which information was changed, preserved or left uncertain.")
-    a, b = st.columns(2)
-    a.button("Explore original sources", type="primary", key="hero_browse", on_click=_go,
-             args=("Source browser",), width="stretch")
-    b.button("Browse published revision history", key="hero_methods", on_click=_go,
-             args=("Alert explorer",), width="stretch")
-    if not snapshot.records:
-        st.info("No qualified research results have been published yet. Scheduled source observations appear above; they are not AI results.")
-    elif not records:
-        st.info("No versions match the current sidebar filters. Source coverage below is unfiltered.")
-    st.caption("Current filtered view · source coverage below is unfiltered")
-    a, b, c = st.columns(3)
-    a.metric("Published versions in view", len(records))
-    b.metric("Awaiting or processing", sum(r.status in {"PENDING", "RUNNING"} for r in records))
-    c.metric("Sources represented", f"{len({r.family for r in records})} / 4")
-    _source_cards(snapshot)
-    st.subheader("Latest published versions")
-    if not records:
-        st.caption("Nothing to inspect in this view yet. Browse the original source websites above.")
-    for i, r in enumerate(records[:5]):
-        _record_card(r, f"recent_{i}")
-    if len(records) > 5:
-        st.button("See all matching versions", key="more_records", on_click=_go,
-                  args=("Alert explorer",))
+    st.subheader("Analysis readiness")
+    a,b,c = st.columns(3)
+    a.metric("Published research versions", len(snapshot.records))
+    b.metric("Runtime", snapshot.qualification.replace("_"," ").title())
+    c.metric("Study", snapshot.study_status.replace("_"," ").title())
+    st.caption("Source observations above are independent of qualified AI results.")
+    a,b,c = st.columns(3)
+    a.button("Monitor alerts", key="hero_monitor", on_click=_go, args=("Source monitoring",), type="primary", width="stretch")
+    b.button("Explore sources", key="hero_browse", on_click=_go, args=("Source browser",), width="stretch")
+    c.button("AI analysis & study", key="hero_methods", on_click=_go, args=("Methods & results",), width="stretch")
+    if records:
+        with st.expander("Latest published research versions"):
+            for i,r in enumerate(records[:5]):
+                _record_card(r,f"recent_{i}")
+    else:
+        st.info("No qualified research results have been published yet. See AI analysis & study for the original research workflow and clearly labeled demonstrations.")
 
 
 def _explorer(snapshot: PublicSnapshot, records: list[PublishedRecord]) -> None:
@@ -272,27 +262,50 @@ def _changes(snapshot: PublicSnapshot, records: list[PublishedRecord]) -> None:
 
 
 def _methods(snapshot: PublicSnapshot) -> None:
-    st.title("Research & methods")
-    st.write("Research question: Can language models understand what an update actually changes?")
-    st.caption("Goal: record supported revisions while preserving unaffected information and deferring uncertain decisions.")
-    for i, (name, desc) in enumerate((
-        ("Collect & retain", "Keep source identity, timestamps and original evidence."),
-        ("Identify a revision", "Compare source versions and check context and scope."),
-        ("Propose field judgments", "An LLM suggests which fields change, stay or need more context."),
-        ("Verify separately", "A separate model pass reviews the proposed judgment."),
-        ("Guard & publish", "Host checks control what can be recorded; publish a sanitized view.")), 1):
-        with st.container(border=True):
-            st.markdown(f"**{i:02d} · {name}**")
-            st.write(desc)
-    st.subheader("Study methods")
-    st.dataframe([{"Method": n, "Purpose": d} for n, d in (
-        ("Preserve all", "Measure changes missed by retaining old facts"),
-        ("Metadata only", "Compare explicit identity and fields"),
-        ("Direct prompting", "Request a decision directly"),
-        ("Structured guarded revision", "Annotation, separate verification and host checks"),
-        ("Replace all (offline)", "Compare aggressive replacement in isolation"))], hide_index=True, width="stretch")
-    st.info("Study results: " + snapshot.study_status.replace("_", " "))
-    st.caption("Authored controls and model agreement do not measure independent semantic accuracy.")
+    st.title("AI analysis & study")
+    st.write("Can language models understand what an update actually changes?")
+    a,b,c = st.columns(3)
+    a.metric("Runtime qualification", snapshot.qualification.replace("_"," ").title())
+    b.metric("Published analyzed versions", sum(r.analyzed_at is not None and r.material=="OPERATIONAL_CAPTURE" for r in snapshot.records))
+    c.metric("Study", snapshot.study_status.replace("_"," ").title())
+    view = st.radio("Analysis view", ["Published AI results", "Original demo workflow", "Evaluation & methods"], horizontal=True,key="ai_view")
+    if view == "Published AI results":
+        records = [r for r in snapshot.records if r.analyzed_at is not None and r.material=="OPERATIONAL_CAPTURE"]
+        if not records or snapshot.qualification != "QUALIFIED":
+            st.info("No qualified operational LLM analysis is available. Source observations and deterministic differences remain available; no model result is generated here.")
+            st.caption("Nova V1–V3 qualification attempts failed. See System status for current source collection; the original demo below is separate.")
+        else:
+            ids={r.job_id:r for r in records}
+            selected=st.selectbox("Analyzed version",list(ids),format_func=lambda k:NAMES[ids[k].family]+" · "+ids[k].headline,key="ai_record")
+            _detail(ids[selected])
+    elif view == "Original demo workflow":
+        st.warning("AUTHORED ILLUSTRATION FROM DEMO 2 · No model inference or operational mutation.")
+        st.markdown("**Input update:** Work now ends at 20:00 and a new detour is open. Existing catalog: Bridge A, eastbound, end time 18:00.")
+        st.dataframe([{"Decision":"ADD","Prior":"No detour claim","New evidence":"New detour is open","Outcome":"Candidate new claim"},
+                      {"Decision":"REVISE","Prior":"End 18:00","New evidence":"End 20:00","Outcome":"Revise declared end"},
+                      {"Decision":"RETAIN","Prior":"Bridge A, eastbound","New evidence":"No supported location change","Outcome":"Keep scoped location"},
+                      {"Decision":"UNRESOLVED","Prior":"Actual reopening unknown","New evidence":"No confirmation","Outcome":"Defer"}],hide_index=True,width="stretch")
+        st.caption("Illustration of the four original claim decisions. An ADD candidate is not permission to apply a mutation.")
+        st.markdown("**Guarded transaction:** source evidence → scoped proposal → separate verification → host validation → before/after receipt.")
+        st.caption("Demo 1 used a controlled transaction; Demo 2 added source relationships, scoped claims, persistent history and scorecards.")
+        st.link_button("Original Demo 2 speaker notes","https://github.com/Aravind3512/Creative-component/blob/13f39ca5d530c075cf8a25e4c597c82797a3918b/deliverables/SafeRev_Current_2026-12-04/documents/presentation/SC_CC_1_demo2_speaker_notes.md")
+    else:
+        st.subheader("Comparison methods")
+        st.dataframe([{"Method":n,"Purpose":d} for n,d in (
+            ("Preserve all","Missed changes baseline"),("Metadata only","Explicit structured differences"),
+            ("Direct prompting","Unguided model proposal"),("Structured guarded revision","Annotation, verification and host validation"),
+            ("Replace all (offline)","Aggressive replacement baseline"))],hide_index=True,width="stretch")
+        st.subheader("Original authored scorecard")
+        st.caption("Supplied Demo 2 profiles — not measured model accuracy.")
+        st.dataframe([{"Profile":"Expected supplied outcome","Required changes":"1/1","Unaffected claims preserved":"5/5"},
+                      {"Profile":"Preserve all","Required changes":"0/1","Unaffected claims preserved":"5/5"},
+                      {"Profile":"Collateral edit","Required changes":"1/1","Unaffected claims preserved":"4/5"}],hide_index=True,width="stretch")
+        st.subheader("Research extension: evidence ablation")
+        st.write("Compare a judgment with complete evidence against the same case with the decisive evidence removed. Measure whether it defers rather than repeating an unsupported decision.")
+        st.caption("Development protocol only. No new evaluation results have been published.")
+        st.link_button("Evidence-ablation research (2026 preprint)","https://arxiv.org/abs/2609.08943")
+        st.link_button("Temporal knowledge conflict research (ACL 2026)","https://aclanthology.org/2026.findings-acl.103/")
+    st.caption("A second model pass is not independent ground truth. Only approved host decisions may change recorded state.")
 
 
 def _processing(snapshot: PublicSnapshot, origin: str) -> None:
@@ -327,7 +340,8 @@ def render_public() -> None:
         st.caption("Public alert intelligence · Research platform")
         page = st.radio("Workspace", PAGES, format_func=lambda x: PAGE_NAMES[x], key="public_page")
         st.divider()
-        with st.expander("Published research filters", expanded=page in {"Alert explorer", "Change details"}):
+        families, query, status = list(FAMILIES), "", "All statuses"
+        if page in {"Alert explorer", "Change details"}:
             if "public_sources" not in st.session_state:
                 st.session_state.public_sources = list(FAMILIES)
             families = st.multiselect("Source families", FAMILIES,
@@ -337,7 +351,7 @@ def render_public() -> None:
                                   format_func=lambda s: STATUS.get(s, s), key="public_status")
             st.button("Reset filters", key="reset_filters", on_click=_clear_filters)
         st.caption("Read-only · not an emergency notification service.")
-        if st.button("Refresh published view", key="refresh_view"):
+        if page in {"Alert explorer", "Change details", "Methods & results", "Processing status"} and st.button("Refresh published view", key="refresh_view"):
             cached_load.clear()
     if page == "Source monitoring":
         render_monitor()
@@ -386,7 +400,8 @@ def render_public() -> None:
         return
     if any(r.material == "AUTHORED" for r in snapshot.records):
         st.warning("AUTHORED SOFTWARE PREVIEW · No live collection, LLM annotation or separate LLM verification ran.")
-    st.caption("SAFEREV / " + PAGE_NAMES[page].upper())
+    if page != "Overview":
+        st.caption("SAFEREV / " + PAGE_NAMES[page].upper())
     if origin != "Not configured":
         st.caption("Published snapshot · " + _time(snapshot.generated_at))
     else:

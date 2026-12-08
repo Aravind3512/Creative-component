@@ -1,6 +1,6 @@
 """Source exploration UI. No LLM, credentials or private state."""
 import streamlit as st
-from saferev.public_sources import COVERAGE, FAMILIES, LIMIT, STATES, fetch_current
+from saferev.public_sources import BROAD_LIMITS, COVERAGE, FAMILIES, LIMIT, STATES, fetch_current
 
 NAMES = {"NWS":"NWS Weather","IPAWS":"FEMA Emergency Archive","GTFS":"MBTA Transit","WZDX":"Iowa Work Zones"}
 LINKS = {"NWS":"https://www.weather.gov/documentation/services-web-alerts","IPAWS":"https://www.fema.gov/openfema-data-page/ipaws-archived-alerts-v1","GTFS":"https://www.mbta.com/alerts","WZDX":"https://511ia.org/"}
@@ -8,11 +8,11 @@ STATUS = {"SUCCESS":"Records received","PARTIAL":"Partial retrieval","EMPTY_SAMP
 
 @st.cache_data(ttl=300, max_entries=64, show_spinner=False)
 def cached_current(family, state):
-    return fetch_current(family, state)
+    return fetch_current(family, state, limit=BROAD_LIMITS[family], broad=True)
 
 def render_sources():
     st.title("Explore original sources")
-    st.write("Select sources and geographic coverage, then retrieve a small sample of original alerts. No model or GPU is required.")
+    st.write("Select sources and geographic coverage, then retrieve available source records within explicit safety limits. No model or GPU is required.")
     st.info("Research browser, not an official warning service. Source observations are not qualified model results or retained revision history.")
     with st.form("source_request"):
         state = st.selectbox("State / territory", ["", *STATES], format_func=lambda s: s or "All available coverage", key="source_area")
@@ -35,7 +35,7 @@ def render_sources():
     if not results:
         st.caption("No retrieval requested yet.")
         return
-    st.caption("Last request: " + (st.session_state.get("last_source_area") or "All coverage") + f" · Up to {LIMIT} records per feed · 5-minute shared cache")
+    st.caption("Last request: " + (st.session_state.get("last_source_area") or "All coverage") + " · Up to 1,000 per current feed; 100 archive records · 5-minute shared cache")
     a,b,c = st.columns(3)
     a.metric("Sources requested",len(results))
     b.metric("Records visible",sum(len(r["records"]) for r in results))
@@ -53,6 +53,8 @@ def render_sources():
                 st.warning(label)
             st.caption(f"Checked: {result['checked_at']} · Inspected: {result['inspected']} · Rejected: {result['rejected']} · Excluded: {result['excluded']}")
             st.link_button("Original agency", LINKS[f])
+            if result.get("truncated"):
+                st.warning("Safety ceiling or archive page reached; not exhaustive.")
             for note in result["notes"]:
                 st.caption(note)
             records = result["records"]
@@ -63,6 +65,10 @@ def render_sources():
             if not records:
                 st.caption("No retrieved records match the search.")
                 continue
+            pages=(len(records)+24)//25
+            page=st.selectbox("Results page",list(range(1,pages+1)),key="source_page_"+f) if pages>1 else 1
+            st.caption(f"{len(records)} matching records · 25 per page")
+            records=records[(page-1)*25:page*25]
             st.dataframe([{"Title":r["headline"],"Event":r["event"],"Source time":r["source_time"],"Area":r["area"] or "Not supplied","Expires":r["expires"] or "Not supplied"} for r in records],hide_index=True,width="stretch")
             i = st.selectbox("Inspect record", range(len(records)),format_func=lambda j: records[j]["headline"],key="inspect_" + f)
             r = records[i]

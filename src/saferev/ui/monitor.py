@@ -77,7 +77,7 @@ def _read_view():
 @st.fragment(run_every="60s")
 def render_monitor_summary():
     st.subheader("Source observations")
-    st.caption("Scheduled bounded source samples — not qualified AI results or a count of all current hazards.")
+    st.caption("Scheduled source observations · not qualified AI results or a count of all current hazards.")
     view = _read_view()
     if view is None:
         return
@@ -91,7 +91,7 @@ def render_monitor_summary():
                 versions = [v for v in state["versions"] if v["family"] == family]
                 health = state["health"].get(family, {})
                 st.metric("Retained observations", len(versions))
-                st.caption("Last collection result: " + health.get("status", "NOT_REQUESTED"))
+                st.caption("Last collection: " + health.get("status", "NOT_REQUESTED") + (" · safety ceiling reached" if health.get("truncated") else ""))
                 st.caption("Last check (UTC): " + _text(health.get("checked_at")))
                 if versions:
                     newest = max(versions, key=lambda v: timestamp(v["last_seen"]))
@@ -133,7 +133,7 @@ def render_monitor():
     state, origin, degraded = view
     now = datetime.now(UTC)
     _context(state, origin, degraded)
-    with st.expander("Source health and coverage", expanded=True):
+    with st.expander("Source health and coverage", expanded=False):
         for f in FAMILIES:
             h = state["health"].get(f, {})
             with st.container(border=True):
@@ -147,6 +147,8 @@ def render_monitor():
                     st.caption(str(h["compacted"]) + " alert(s) retained with compact affected-entity previews; full scope is not shown.")
                 if h.get("rejection_reasons"):
                     st.caption("Rejection categories: " + ", ".join(str(k) + "=" + str(v) for k,v in h["rejection_reasons"].items()))
+                if h.get("truncated"):
+                    st.warning("Safety ceiling or archive page reached; coverage incomplete.")
                 if h.get("envelope_count") is not None:
                     st.caption("Feed envelope records: " + str(h["envelope_count"]) + " (not a count of active issues)")
                 st.link_button("Official " + NAMES[f], LINKS[f])
@@ -167,7 +169,7 @@ def render_monitor():
     changed = [v for v in current if len(groups[v["entity"]]) > 1]
     older = [v for v in state["versions"] if matches(v)]
     a,b,c,d = st.columns(4)
-    a.metric("Last sample records", len(observed))
+    a.metric("Last collection records", len(observed))
     b.metric("Source reports / display window", "Unknown" if degraded else len(active))
     c.metric("Identities with versions", len(changed))
     d.metric("Retained versions", len(older))
@@ -203,6 +205,12 @@ def render_monitor():
         if v is not groups[v["entity"]][0]:
             return "Earlier retained version"
         return observation_status(v,state,now,degraded)
+    page_count=(len(rows)+24)//25
+    if st.session_state.get("monitor_page",1) not in range(1,page_count+1):
+        st.session_state["monitor_page"]=1
+    page=st.selectbox("Results page",list(range(1,page_count+1)),key="monitor_page") if page_count>1 else 1
+    st.caption(f"{len(rows)} matching observations · 25 per page")
+    rows=rows[(page-1)*25:page*25]
     st.dataframe([{"Source":NAMES[v["family"]],"Title":v["record"]["headline"],"Status":status(v),"Source time":v["record"]["source_time"],"Last observed":v["last_seen"],"State":", ".join(v["record"]["regions"]) or "Unknown"} for v in rows], hide_index=True,width="stretch")
     choices = {v["entity"] + ":" + v["first_seen"] + ":" + v["fingerprint"]: v for v in rows}
     if st.session_state.get("monitor_record_id") not in choices:
@@ -214,6 +222,8 @@ def render_monitor():
     r = v["record"]
     st.text(r["headline"])
     st.caption(status(v) + " · First seen: " + v["first_seen"] + " · Last seen: " + v["last_seen"])
+    if r.get("representation") == "NWS_JSON_INDEX":
+        st.caption("NWS GeoJSON index observation, not an exact CAP XML capture.")
     st.text("Source ID: " + r["id"])
     st.caption("Source window: " + _text(r["effective"]) + " — " + _text(r["expires"]))
     st.link_button("Open agency source", LINKS[v["family"]])
@@ -244,4 +254,4 @@ def render_monitor():
             st.dataframe([{"Field":x["Field"],"Earlier":_text(x["Earlier"]),"Later":_text(x["Later"]),"Observation":x["Observation"]} for x in diff],hide_index=True,width="stretch")
         else:
             st.caption("No comparable structured-field differences; other projected metadata may differ.")
-    st.caption("Explicit CAP links are displayed when available; no cross-identifier event merge is inferred. Feed disappearance is not cancellation or resolution. Up to 14 days, eight versions per identity and 200 versions per source in this projection.")
+    st.caption("Explicit CAP links are displayed when available; no cross-identifier event merge is inferred. Feed disappearance is not cancellation or resolution. Up to 14 days, eight versions per identity and 1,500 versions per source in this projection. Retention may be shorter when the cap is reached.")

@@ -53,3 +53,20 @@ def test_remote_failure_uses_dated_public_fallback(monkeypatch):
             monitor.datetime.now(monitor.UTC),degraded)=="Status unknown / stale"
     finally:
         monitor.load_monitor.clear()
+
+
+def test_analysis_page_preserves_demo_and_empty_status(monkeypatch):
+    monkeypatch.setenv("SAFEREV_MONITOR_FILE",str(ROOT/"deploy"/"public_monitor_bootstrap.json"))
+    monkeypatch.setenv("SAFEREV_PUBLIC_BACKEND","file")
+    monkeypatch.setenv("SAFEREV_PUBLIC_MODE","live")
+    monkeypatch.delenv("SAFEREV_PUBLIC_SNAPSHOT",raising=False)
+    app=AppTest.from_file(str(ROOT/"streamlit_app.py"),default_timeout=20).run()
+    app.radio(key="public_page").set_value("Methods & results").run()
+    assert not app.exception, app.exception
+    assert any("No qualified operational" in x.value for x in app.info)
+    app.radio(key="ai_view").set_value("Original demo workflow").run()
+    assert not app.exception, app.exception
+    assert any("AUTHORED ILLUSTRATION" in x.value for x in app.warning)
+    app.radio(key="ai_view").set_value("Evaluation & methods").run()
+    assert not app.exception, app.exception
+    assert any("Original authored scorecard" in x.value for x in app.subheader)
