@@ -1,3 +1,32 @@
+## December 8 — Demo 3 final presentation delivered
+
+Series presentation-only workflow in the existing checkout/branch
+`codex/finalize-local-code-dec04`, based on HEAD87e807c. The current user requests
+at least25minutes of accessible final-presentation content, superseding the supplied
+brief's23-minute talk. New native Spaces presentation Page
+`page_2a3bafad75f08191b0ee0ac72ab61917` is saved and reviewed:24main slides,
+27-minute plan,13:30per presenter, questions plus four evidence backups. Prompt,
+3156-word speaker guide, source content, original extracted pictures, authoring
+callback and29inspected slide renders are retained under
+`outputs/presentations/demo3_2026-12-08/`. Saved notes match all29authored scripts;
+all canvases1280x720 and geometry/heading checks pass. Two initial layout defects
+were corrected and reviewed. An oversized notes-readback transaction was explicitly
+aborted uncommitted; a compact readback then succeeded. No application checks rerun.
+
+The supplied December8brief has newer frontend evidence than this checkout.
+Read-only GitHub verification confirms draft/open/unmerged PR4atb5289ac7 and
+successful focused CI48106348745. Its1681local-test/83CI-test results and remaining
+143Ruff/139Mypy diagnostics are historical reported candidate evidence, not a fresh
+application pass here. Hosted web recheck failed, so all website images remain
+labeled supplied December8captures; preview and hosted release stay distinct.
+Nova retry outcome, qualification, original study and research gates remain open.
+No application code, collection, model call, deployment or schedule changed.
+Existing modified database/raw captures and22lines of earlier local context edits
+are preserved. Registry snapshot is unchanged, raw SHAe1a6178d/189450082bytes.
+Presentation checkpoint persistence is pending. Next immediate presentation step:
+rehearse the saved27-minute route and use the supplied screenshot fallback. Any
+later operational status changes require evidence before updating the deck.
+
 ## December 7 — Public dashboard live; Nova stage retry pending
 
 Tomorrow's 10:00 a.m. final talk has a six-hour finish window. User selected one

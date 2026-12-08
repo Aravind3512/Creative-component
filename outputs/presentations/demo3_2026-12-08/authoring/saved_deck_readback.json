@@ -1,0 +1,238 @@
+{
+  "allNotesPresent": true,
+  "count": 29,
+  "rows": [
+    {
+      "images": 0,
+      "notesWords": 68,
+      "scriptMatches": true,
+      "slide": 1,
+      "sourcesPresent": true,
+      "tables": 0
+    },
+    {
+      "images": 0,
+      "notesWords": 176,
+      "scriptMatches": true,
+      "slide": 2,
+      "sourcesPresent": true,
+      "tables": 0
+    },
+    {
+      "images": 0,
+      "notesWords": 154,
+      "scriptMatches": true,
+      "slide": 3,
+      "sourcesPresent": true,
+      "tables": 0
+    },
+    {
+      "images": 0,
+      "notesWords": 118,
+      "scriptMatches": true,
+      "slide": 4,
+      "sourcesPresent": true,
+      "tables": 0
+    },
+    {
+      "images": 0,
+      "notesWords": 129,
+      "scriptMatches": true,
+      "slide": 5,
+      "sourcesPresent": true,
+      "tables": 0
+    },
+    {
+      "images": 0,
+      "notesWords": 202,
+      "scriptMatches": true,
+      "slide": 6,
+      "sourcesPresent": true,
+      "tables": 0
+    },
+    {
+      "images": 0,
+      "notesWords": 191,
+      "scriptMatches": true,
+      "slide": 7,
+      "sourcesPresent": true,
+      "tables": 0
+    },
+    {
+      "images": 0,
+      "notesWords": 130,
+      "scriptMatches": true,
+      "slide": 8,
+      "sourcesPresent": true,
+      "tables": 0
+    },
+    {
+      "images": 0,
+      "notesWords": 130,
+      "scriptMatches": true,
+      "slide": 9,
+      "sourcesPresent": true,
+      "tables": 0
+    },
+    {
+      "images": 0,
+      "notesWords": 184,
+      "scriptMatches": true,
+      "slide": 10,
+      "sourcesPresent": true,
+      "tables": 1
+    },
+    {
+      "images": 1,
+      "notesWords": 228,
+      "scriptMatches": true,
+      "slide": 11,
+      "sourcesPresent": true,
+      "tables": 0
+    },
+    {
+      "images": 0,
+      "notesWords": 182,
+      "scriptMatches": true,
+      "slide": 12,
+      "sourcesPresent": true,
+      "tables": 1
+    },
+    {
+      "images": 0,
+      "notesWords": 132,
+      "scriptMatches": true,
+      "slide": 13,
+      "sourcesPresent": true,
+      "tables": 0
+    },
+    {
+      "images": 0,
+      "notesWords": 186,
+      "scriptMatches": true,
+      "slide": 14,
+      "sourcesPresent": true,
+      "tables": 0
+    },
+    {
+      "images": 1,
+      "notesWords": 127,
+      "scriptMatches": true,
+      "slide": 15,
+      "sourcesPresent": true,
+      "tables": 0
+    },
+    {
+      "images": 2,
+      "notesWords": 235,
+      "scriptMatches": true,
+      "slide": 16,
+      "sourcesPresent": true,
+      "tables": 0
+    },
+    {
+      "images": 0,
+      "notesWords": 129,
+      "scriptMatches": true,
+      "slide": 17,
+      "sourcesPresent": true,
+      "tables": 0
+    },
+    {
+      "images": 0,
+      "notesWords": 197,
+      "scriptMatches": true,
+      "slide": 18,
+      "sourcesPresent": true,
+      "tables": 0
+    },
+    {
+      "images": 0,
+      "notesWords": 134,
+      "scriptMatches": true,
+      "slide": 19,
+      "sourcesPresent": true,
+      "tables": 0
+    },
+    {
+      "images": 0,
+      "notesWords": 179,
+      "scriptMatches": true,
+      "slide": 20,
+      "sourcesPresent": true,
+      "tables": 0
+    },
+    {
+      "images": 0,
+      "notesWords": 188,
+      "scriptMatches": true,
+      "slide": 21,
+      "sourcesPresent": true,
+      "tables": 1
+    },
+    {
+      "images": 0,
+      "notesWords": 119,
+      "scriptMatches": true,
+      "slide": 22,
+      "sourcesPresent": true,
+      "tables": 0
+    },
+    {
+      "images": 0,
+      "notesWords": 123,
+      "scriptMatches": true,
+      "slide": 23,
+      "sourcesPresent": true,
+      "tables": 1
+    },
+    {
+      "images": 0,
+      "notesWords": 82,
+      "scriptMatches": true,
+      "slide": 24,
+      "sourcesPresent": true,
+      "tables": 0
+    },
+    {
+      "images": 0,
+      "notesWords": 46,
+      "scriptMatches": true,
+      "slide": 25,
+      "sourcesPresent": true,
+      "tables": 0
+    },
+    {
+      "images": 1,
+      "notesWords": 54,
+      "scriptMatches": true,
+      "slide": 26,
+      "sourcesPresent": true,
+      "tables": 0
+    },
+    {
+      "images": 1,
+      "notesWords": 46,
+      "scriptMatches": true,
+      "slide": 27,
+      "sourcesPresent": true,
+      "tables": 0
+    },
+    {
+      "images": 0,
+      "notesWords": 56,
+      "scriptMatches": true,
+      "slide": 28,
+      "sourcesPresent": true,
+      "tables": 1
+    },
+    {
+      "images": 0,
+      "notesWords": 55,
+      "scriptMatches": true,
+      "slide": 29,
+      "sourcesPresent": true,
+      "tables": 1
+    }
+  ]
+}

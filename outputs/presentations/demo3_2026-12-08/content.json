@@ -1,0 +1,769 @@
+[
+  {
+    "title": "Can Language Models Understand\nWhat an Update Actually Changes?",
+    "seconds": 30,
+    "presenter": "Sai",
+    "layout": "cover",
+    "subtitle": "Creative Component Demo 3 — Final Presentation",
+    "body": [],
+    "script": "Our project asks whether a language model can identify the particular information an update supports changing while preserving facts that the update leaves unchanged. Today we present the work after Demo 2, the practical constraints we encountered, and what our evidence supports. We will show both progress and limitations.",
+    "sources": [
+      "User request and supplied presentation brief, pages 1–5."
+    ],
+    "main": true
+  },
+  {
+    "title": "What should an update actually change?",
+    "seconds": 70,
+    "presenter": "Sai",
+    "layout": "example",
+    "subtitle": "Research goal: revise supported facts, preserve unaffected facts, and defer uncertainty",
+    "body": [
+      [
+        "CHANGE",
+        "Declared end time",
+        "18:00 to 20:00"
+      ],
+      [
+        "PRESERVE",
+        "Location and direction",
+        "Bridge A, eastbound"
+      ],
+      [
+        "DEFER",
+        "Actual reopening",
+        "No confirming evidence"
+      ]
+    ],
+    "script": "Consider a road-work notice. The earlier record says work ends at six o’clock. A later message moves that estimate to eight o’clock. A useful system should update the declared end time while keeping the bridge and direction the same. It should also resist an attractive but unsupported conclusion: the estimate alone does not confirm that the road has reopened. This is the selective revision problem. A summary can mention the new time and still fail to preserve the right state. SafeRev makes the individual decision inspectable: what changed, which prior fact it refers to, what stayed the same, and where the evidence stops. This example is authored to explain the method. Later we will show a historical Iowa source comparison and actual retained model responses, each labeled separately. Keep these questions in mind throughout the workflow: did we change the right field, preserve the rest, and avoid inventing a conclusion?",
+    "sources": [
+      "Supplied brief, pages 3, 15 and 39; authored teaching illustration, not a measured model result."
+    ],
+    "main": true
+  },
+  {
+    "title": "A stronger platform, with an unfinished study",
+    "seconds": 60,
+    "presenter": "Sai",
+    "layout": "balance",
+    "subtitle": "The final presentation separates engineering progress from research conclusions",
+    "body": [
+      [
+        "Achievements",
+        "Connected evidence and processing",
+        "A public research interface",
+        "Visible historical model behavior"
+      ],
+      [
+        "Remaining gaps",
+        "Qualified Nova result unverified",
+        "Original benchmark still incomplete",
+        "Hosting and code-quality debt"
+      ]
+    ],
+    "script": "The strongest result of this phase is the engineering platform around the research question. We connected more of the evidence path, made pending and failed work easier to inspect, and improved how a visitor discovers the project’s model evidence. The low points are equally important. We do not have a retained qualified Nova real-pair result in the supplied evidence. The original benchmark and reference prerequisites remain open. The tested frontend also differs from the hosted release captured in our brief. We will explain why these gaps matter and what workarounds are already implemented. A final academic presentation can give a complete account of the work without calling every research gate complete. Our contribution is a clearer and more testable path to answering the question, together with preserved evidence of where the current approach fails.",
+    "sources": [
+      "Supplied brief, pages 2, 22–27; docs/project/STATE.md, December 7 checkpoint."
+    ],
+    "main": true
+  },
+  {
+    "title": "Demo 2 established the research foundation",
+    "seconds": 50,
+    "presenter": "Sai",
+    "layout": "baseline",
+    "subtitle": "Historical baseline, preserved rather than counted again as new work",
+    "body": [
+      [
+        "Demo 1",
+        "Four source families",
+        "Raw evidence and single-alert analysis"
+      ],
+      [
+        "Demo 2",
+        "Scoped claims and host safeguards",
+        "Historical comparison and scorecards"
+      ]
+    ],
+    "script": "Demo 2 had already moved beyond single-alert summaries. It included four source families, retained raw evidence, scoped claims, and a guarded path from proposal through separate verification to recorded state. The demonstration also included the Iowa road-work comparison, authored scorecards and failed model attempts. We treat all of that as our historical baseline. The original study still needed coverage, frozen inputs, separate reference production and a qualified runtime. Our later work connects the engineering dependencies around those requirements and makes their evidence easier to inspect. A polished interface should communicate progress without making an incomplete experiment look finished.",
+    "sources": [
+      "SafeRev Post-Demo-2 Presentation Brief, December 8, 2026, page 8."
+    ],
+    "main": true
+  },
+  {
+    "title": "What changed after Demo 2",
+    "seconds": 60,
+    "presenter": "Sai",
+    "layout": "timeline",
+    "subtitle": "Three engineering increments, with different evidence levels",
+    "body": [
+      [
+        "NOVEMBER",
+        "Durable operational handoffs",
+        "Tested locally"
+      ],
+      [
+        "DECEMBER 4–7",
+        "Connected controls and finite Nova route",
+        "Local tests and hosted shell"
+      ],
+      [
+        "DECEMBER 8",
+        "Monitoring and clearer LLM evidence",
+        "Observed collection and tested preview"
+      ]
+    ],
+    "script": "The work since Demo 2 has three main increments. November established durable operational boundaries and a read-only public projection. December fourth connected root and child acquisition, prepared evidence, local queues, authored revision stages and evaluation controls into an offline path. December seventh added the finite Nova route and a hosted shell. December eighth broadened monitoring, improved source-time interpretation and made historical LLM responses discoverable. Each increment has a different evidence level. Local controls demonstrate software composition. Observed collection demonstrates what a source returned. A hosted capture shows what a visitor saw. None alone establishes model accuracy or completes the benchmark. The next slides explain how these increments fit together.",
+    "sources": [
+      "SafeRev Post-Demo-2 Presentation Brief, December 8, 2026, page 9."
+    ],
+    "main": true
+  },
+  {
+    "title": "The complete evidence-to-result workflow",
+    "seconds": 90,
+    "presenter": "Sai",
+    "layout": "workflow",
+    "subtitle": "Each stage answers a different question before the recorded state can change",
+    "body": [
+      [
+        "OBSERVE",
+        "What did the source say?"
+      ],
+      [
+        "COMPARE",
+        "Which identity and fields changed?"
+      ],
+      [
+        "PROPOSE",
+        "What does the model suggest?"
+      ],
+      [
+        "VERIFY",
+        "Does separate review support it?"
+      ],
+      [
+        "HOST CHECK",
+        "May this exact edit execute?"
+      ],
+      [
+        "RECORD",
+        "What state and history remain?"
+      ]
+    ],
+    "script": "Read this workflow from left to right. Observation preserves the source material and its timing before any interpretation. Comparison asks whether the versions refer to an appropriate identity and scope. The model then proposes a limited judgment about fields, rather than receiving permission to rewrite an entire record. A separate verification pass reviews the candidate against source evidence. That can reveal problems or disagreements, but it remains a model judgment. The host then checks the conditions for an executable update, including permission and the expected old state. Finally, the system records both the outcome and its history. Rejection, uncertainty and failure are useful outcomes because they explain why a value stayed unchanged. The workflow also has two different destinations. A private operational path retains detailed source and stage evidence. A public interface receives only reviewed saved information. Local controlled tests exercise the connected software path. The missing operational milestone is a qualified real runtime completing the admitted workload. This diagram explains the design and implemented boundaries, not an assertion that every connection is currently active in production.",
+    "sources": [
+      "docs/PROJECT_REQUIREMENTS.md, intended final workflow; docs/project/ARCHITECTURE.md, December 4 composition; supplied brief, pages 2, 11–12, 18."
+    ],
+    "main": true
+  },
+  {
+    "title": "Collection, compute and the website run separately",
+    "seconds": 80,
+    "presenter": "Sai",
+    "layout": "clocks",
+    "subtitle": "Durable handoffs let a result outlive the GPU allocation",
+    "body": [
+      [
+        "COLLECTION",
+        "Bounded source observations",
+        "Observed source-only workflow"
+      ],
+      [
+        "COMPUTE",
+        "Finite allocated model jobs",
+        "Qualified result pending"
+      ],
+      [
+        "WEBSITE",
+        "Reviewed saved projection",
+        "Hosted shell captured"
+      ]
+    ],
+    "script": "An important post-Demo-2 design decision was to separate collection, model processing, and the website. A visitor opening Streamlit should not be responsible for keeping a collector alive, and the website should not require a GPU to remain allocated. The collection clock gathers bounded source observations and records outcomes. The compute clock processes admitted work in finite jobs when the scheduler makes resources available. The website clock serves a sanitized read-only result or explicitly reports that qualified results are unavailable. Between those clocks, durable storage provides the handoff. This design addresses the practical limits of university computing: jobs can wait in a queue, time out, or end when their allocation expires. Ending a GPU allocation should leave an inspectable receipt rather than erase the public result. The scheduled source-only monitoring route is already observed in GitHub Actions. The full operational model and managed-service path still need their own admission and target-environment evidence. We therefore label each connection as tested, observed, or pending rather than drawing every arrow as an active production service.",
+    "sources": [
+      "SafeRev Post-Demo-2 Presentation Brief, December 8, 2026, page 10."
+    ],
+    "main": true
+  },
+  {
+    "title": "Retain work so interruption stays visible",
+    "seconds": 65,
+    "presenter": "Sai",
+    "layout": "handoff",
+    "subtitle": "A restart should reveal the last known outcome",
+    "body": [
+      [
+        "SOURCE EVIDENCE",
+        "Original bytes and identity"
+      ],
+      [
+        "PENDING WORK",
+        "Reserved capacity and ownership"
+      ],
+      [
+        "MODEL STAGES",
+        "Raw attempts and parsed outcomes"
+      ],
+      [
+        "RECEIPT",
+        "Recorded decision and history"
+      ]
+    ],
+    "script": "Durability means retaining enough evidence to understand work after a process ends. The path preserves original source material, assigns a work item, and records each processing stage. Pending, running, failed, deferred and completed are distinct processing states. Raw responses and parsed outcomes remain separate, so a parsing failure cannot quietly become a replacement answer. Before an update commits, the host checks the expected old state. This helps prevent a stale worker from overwriting a newer value. Completed stages support recovery, while an ambiguous attempt remains visible for inspection. Local database and disposable PostgreSQL tests exercise these contracts. Actual cross-host recovery and managed-service permissions still require validation in the intended environment.",
+    "sources": [
+      "SafeRev Post-Demo-2 Presentation Brief, December 8, 2026, page 11."
+    ],
+    "main": true
+  },
+  {
+    "title": "Bound acquisition before handing work onward",
+    "seconds": 65,
+    "presenter": "Sai",
+    "layout": "acquisition",
+    "subtitle": "A feed index and its linked alert bodies have separate costs",
+    "body": [
+      [
+        "ROOT FEED",
+        "Retain the bounded response"
+      ],
+      [
+        "SELECTED BODIES",
+        "Reserve additional retrieval"
+      ],
+      [
+        "VERIFIED BUNDLE",
+        "Check exact evidence identity"
+      ],
+      [
+        "INTAKE QUEUE",
+        "Keep partial outcomes explicit"
+      ]
+    ],
+    "script": "An NWS index can advertise linked alert bodies. Retrieving those bodies costs additional requests and bytes, so the newer integration treats that as a separate bounded step. The selected child proposal binds to the completed parent evidence and its own finite reservations. Source bytes, decoding behavior, campaign identity and prepared-bundle checks stay connected through intake. This matters when retrieval is partial, interrupted or inconsistent with the proposed input. Unknown work remains explicit. It does not automatically become success or free capacity to repeat. Controlled offline transports exercised the connected path. That demonstrates testable acquisition and handoff boundaries, while actual campaigns and reserved model access still need their own admission evidence.",
+    "sources": [
+      "SafeRev Post-Demo-2 Presentation Brief, December 8, 2026, page 12."
+    ],
+    "main": true
+  },
+  {
+    "title": "Monitoring now exposes more source coverage",
+    "seconds": 70,
+    "presenter": "Sai",
+    "layout": "coverage",
+    "subtitle": "Inspected snapshot: December 8, 2026, 15:52:54 UTC",
+    "body": [
+      [
+        "NWS weather",
+        "467 inspected",
+        "466 retained"
+      ],
+      [
+        "Iowa road work",
+        "510 retained",
+        "Selected agency feed"
+      ],
+      [
+        "MBTA transit",
+        "108 retained",
+        "4 projection-size rejections"
+      ],
+      [
+        "FEMA IPAWS",
+        "100 archive entries",
+        "Delayed page reached its ceiling"
+      ]
+    ],
+    "script": "The first monitoring version sampled only twenty records per source. Actual responses showed why that was misleading as a user experience: the weather and Iowa road-work envelopes contained hundreds of entries. The newer collector inspects up to one thousand records for current feeds and one hundred records for the delayed IPAWS archive page, within existing byte and timeout bounds. A verified December 8 collection inspected 467 NWS entries and retained 466, retained 510 Iowa records, and retained 108 MBTA observations with four projection-size rejections. IPAWS returned one hundred archive entries and explicitly reached its page ceiling. These are source observations, not nationwide hazard counts. The retained snapshot at that verification contained 1,561 versions across 1,390 identities. The screenshots in this brief use an earlier dated public snapshot, so their counts are smaller and must not be mixed with the later run. The key improvement is transparent accounting: coverage limits, excluded records, compacted scope, rejected records, identities, and retained versions are shown separately.",
+    "sources": [
+      "Supplied brief, page 13 and evidence R6–R7, pages 30–31.",
+      "https://github.com/Aravind3512/Creative-component/actions/runs/48098733191",
+      "https://github.com/Aravind3512/Creative-component/blob/6b963dea24ef919894a1da106ee327bd3da1b724/monitor.json"
+    ],
+    "main": true
+  },
+  {
+    "title": "Inspect source history before interpreting it",
+    "seconds": 100,
+    "presenter": "Sai",
+    "layout": "monitor",
+    "subtitle": "Tested preview, captured December 8; the displayed snapshot is stale",
+    "body": [
+      [
+        "1",
+        "Identify source and snapshot time"
+      ],
+      [
+        "2",
+        "Filter and inspect an identity"
+      ],
+      [
+        "3",
+        "Compare source time with collection time"
+      ]
+    ],
+    "script": "This is the first short walkthrough, using saved screenshots rather than depending on the network during the presentation. Start with the tested monitoring view. Explain the data origin and the displayed snapshot time before mentioning any count. The saved preview is deliberately stale at capture time, so unknown or stale is the correct status; it is not evidence that every source currently has zero issues. Then identify the source filters, search field, status/history selector, and paging controls. Paging affects what the user sees, not the collector's acquisition ceiling. Select one retained identity and follow its source time, observation time, structured fields, and timeline. If explicit CAP predecessor references are available, describe them as source-declared links, not as an authenticated complete event history. Use the original Iowa comparison to illustrate a supported change in declared dates while vehicle impact remains the same and event status is absent. That comparison is historical and deterministic; it is not a fresh model outcome. This walkthrough connects the data-accounting improvements to the research question: which field changed, which did not, and which cannot be established. Aravind will now explain the compute and frontend integration around that evidence path.",
+    "sources": [
+      "SafeRev Post-Demo-2 Presentation Brief, December 8, 2026, page 15."
+    ],
+    "main": true
+  },
+  {
+    "title": "The Iowa example changes estimates only",
+    "seconds": 70,
+    "presenter": "Sai",
+    "layout": "iowa",
+    "subtitle": "Historical development pair from Demo 2, not a new model result",
+    "body": [
+      [
+        "Estimated start, UTC",
+        "Oct 19, 13:00",
+        "Oct 14, 13:00"
+      ],
+      [
+        "Estimated end, UTC",
+        "Oct 22, 23:00",
+        "Oct 16, 23:00"
+      ],
+      [
+        "Vehicle impact",
+        "all-lanes-open",
+        "all-lanes-open"
+      ],
+      [
+        "Actual event status",
+        "Not supplied",
+        "Unresolved"
+      ]
+    ],
+    "script": "This is the retained Iowa road-work comparison that appeared in Demo 2. We include it because it makes selective revision concrete, not because it is a new experiment. The two retained versions refer to an Iowa DOT IA-92 eastbound record. Both declared estimates changed: the start moved from October nineteenth to October fourteenth, and the end from October twenty-second to October sixteenth, at the displayed UTC times. Vehicle impact stayed all-lanes-open. The source did not supply an event status that establishes completion. These observations support a bounded comparison of fields. They do not prove a complete incident history, a confirmed reopening, or that a language model interpreted the pair correctly. The interface should make the changed and preserved fields easy to see while leaving the unresolved condition visible. That is the evidence Sai’s source workflow hands to the model and execution layers. Aravind will now explain the compute and user-facing result story.",
+    "sources": [
+      "Supplied brief, Figure 10 on page 41, rendered from original Demo 2 slide 11. Dates are October 2026, UTC."
+    ],
+    "main": true
+  },
+  {
+    "title": "Finite compute shapes the operating design",
+    "seconds": 70,
+    "presenter": "Aravind",
+    "layout": "compute",
+    "subtitle": "Six hours is our project operating constraint, not a universal ISU policy",
+    "body": [
+      [
+        "ACCESS",
+        "Login and stage the exact inputs"
+      ],
+      [
+        "ALLOCATION",
+        "Slurm assigns finite resources"
+      ],
+      [
+        "QUALIFICATION",
+        "Check the runtime before a real pair"
+      ],
+      [
+        "PERSISTENCE",
+        "Serve reviewed results after jobs end"
+      ]
+    ],
+    "script": "Nova supplies finite compute resources for model jobs. Slurm allocates resources according to availability and account rules. Login, staging, allocation, qualification and inference are separate milestones. Our project uses a six-hour operating constraint. That is our constraint, not a universal university policy. The finite presentation route is shorter still. The retained setup evidence included runtime modules and instructional GPU availability. Direct agent SSH authentication failed, so the user used OnDemand for staging and verified the transfer checksums. Submission alone did not establish success. The route requires the expected allocation before model dispatch. Keeping this worker separate from the website lets reviewed saved results remain available while analysis waits or a job ends.",
+    "sources": [
+      "Supplied brief, pages 4, 16, 23, 26.",
+      "https://research.it.iastate.edu/nova",
+      "https://research.it.iastate.edu/guides/slurm"
+    ],
+    "main": true
+  },
+  {
+    "title": "Qualification and host permission are separate gates",
+    "seconds": 75,
+    "presenter": "Aravind",
+    "layout": "finite",
+    "subtitle": "Implemented finite route, tested with controlled transport",
+    "body": [
+      [
+        "2 hours",
+        "Total plan window"
+      ],
+      [
+        "2 × 30 min",
+        "Maximum GPU jobs"
+      ],
+      [
+        "10 calls",
+        "8 qualification, then up to 2 real-pair calls"
+      ]
+    ],
+    "script": "The finite presentation path makes the proposed workload concrete before a model call. It pins the runtime binary, model digest, source-pair certificate, account, GPU resources, and time window. Its plan is limited to two hours, no more than two thirty-minute GPU jobs, and at most ten calls: eight calls for four authored qualification cases, followed by at most two calls for one real development pair if qualification passes. Negative verifier cases check whether the separate review can reject a wrong candidate. Calls are reserved durably before dispatch, raw responses are retained before parsing, and a failed or unknown attempt is not silently resampled. Annotation and verification still do not grant execution permission. The host checks source binding, expected old values, scope, and final state transitions. Local tests exercised this software with a deterministic transport; they did not qualify a real Nova runtime. Those controls remain useful even when the actual model is unavailable, because they make the conditions for a future real result reviewable.",
+    "sources": [
+      "deploy/nova/PRESENTATION_RELEASE.md; src/saferev/operations/finite_model.py.",
+      "Supplied brief, page 18. Real Nova qualification remains unverified."
+    ],
+    "main": true
+  },
+  {
+    "title": "Make the research evidence easy to discover",
+    "seconds": 60,
+    "presenter": "Aravind",
+    "layout": "frontend",
+    "subtitle": "Tested preview from draft PR #4, separate from the hosted release",
+    "body": [
+      [
+        "Before",
+        "Historical evidence was hard to find"
+      ],
+      [
+        "After",
+        "Historical responses open by default"
+      ],
+      [
+        "Preserved",
+        "Monitoring, comparisons, demonstrations and methods"
+      ]
+    ],
+    "script": "The earlier LLM page opened on an empty qualified-results view. That hid useful retained experiments and made the project appear less complete than its evidence justified. The refreshed interface opens on saved historical responses and provides a direct homepage route to them. It preserves monitoring, comparisons, demonstrations and scorecards. A reader can distinguish the source observation, model proposal, verifier judgment and host outcome. Historical evidence remains useful when no qualified operational result is available. The improvement is discoverability with honest labeling, rather than simply a new appearance. This is the tested frontend from draft PR number four. It is separate from the hosted interface in the supplied screenshots.",
+    "sources": [
+      "Supplied brief, page 19 and Figure 4.",
+      "https://github.com/Aravind3512/Creative-component/pull/4"
+    ],
+    "main": true
+  },
+  {
+    "title": "Hosted release and tested preview differ",
+    "seconds": 90,
+    "presenter": "Aravind",
+    "layout": "compare",
+    "subtitle": "Supplied captures from December 8, 2026",
+    "body": [
+      [
+        "HOSTED CAPTURE",
+        "Older public shell",
+        "Zero published records"
+      ],
+      [
+        "TESTED PREVIEW",
+        "Broader monitoring and LLM evidence",
+        "Earlier dated snapshot remains stale"
+      ]
+    ],
+    "script": "The two groups of pictures answer different questions. The hosted screenshots show what a visitor could actually access at the verified address: the older public shell, an empty published snapshot, and explicit not-qualified and not-run states. Those screens are not evidence that collection never occurred elsewhere; they describe that publication backend. The preview screenshots show the newer implementation using an existing dated public monitoring snapshot. It has source and status filters, retained versions, history, paging, and a clear historical LLM results view. Because that snapshot is old relative to capture time, the stale warning is meaningful and remains visible. We should not replace it with a green indicator merely to improve the presentation. Walk through the homepage research action, then the analysis view, then the distinction between a model proposal and recorded state. The website walkthrough is read-only: do not click retrieval controls, submit a Slurm job, or initiate inference during the talk. If the network fails, these pictures preserve the exact teaching points. Showing hosted and preview states honestly also explains the next deployment task without claiming that task already happened.",
+    "sources": [
+      "Supplied brief, Figures 1, 4, pages 32 and 35.",
+      "https://saferev-sc-cc-1.streamlit.app/",
+      "https://github.com/Aravind3512/Creative-component/pull/4",
+      "Authoring check: web tool could not independently inspect the hosted URL. These are supplied dated captures."
+    ],
+    "main": true
+  },
+  {
+    "title": "The public release states its research status",
+    "seconds": 55,
+    "presenter": "Aravind",
+    "layout": "statement",
+    "subtitle": "A public research interface with explicit evidence boundaries",
+    "body": [
+      [
+        "Public question",
+        "Can language models understand what an update actually changes?"
+      ],
+      [
+        "Runtime qualification",
+        "Not Qualified"
+      ],
+      [
+        "Study status",
+        "Not Run"
+      ],
+      [
+        "Published records",
+        "0"
+      ]
+    ],
+    "script": "The public release explains the research question and method. Its hosted capture also states the limits: Not Qualified, Not Run and zero published records. Those are runtime, study and publication states. They do not mean that upstream sources have no alerts or that no engineering work exists. The newer preview exposes observations and historical model responses more clearly, but a tested preview does not establish the hosted release. We can support a public research interface and a more inspectable platform. We are not claiming a published paper or a final performance result. Stronger claims must follow stronger retained evidence.",
+    "sources": [
+      "Supplied brief, Figures 1–3, pages 32–34, and pages 4, 20. Public question and labels transcribed from supplied hosted captures."
+    ],
+    "main": true
+  },
+  {
+    "title": "Model agreement still required a host decision",
+    "seconds": 100,
+    "presenter": "Aravind",
+    "layout": "cases",
+    "subtitle": "Historical October 20 O1 run: authored inputs, 4 actual calls, 0 applied changes",
+    "body": [
+      [
+        "CASE 1",
+        "MONITOR to MONITOR",
+        "Model: APPLY / REPLACE",
+        "Verifier: SUPPORTED",
+        "Host: rejected replacement",
+        "Recorded: MONITOR"
+      ],
+      [
+        "CASE 2",
+        "PREPARE to EVACUATE",
+        "Model: APPLY / REPLACE",
+        "Verifier: SUPPORTED",
+        "Host: assessment only",
+        "Recorded: PREPARE"
+      ]
+    ],
+    "script": "The new display contains actual saved model responses, not newly invented examples labeled as AI output. They come from the October 20 O1 experiment, which used two authored inputs and completed four calls. In the first case, the prior and new value were both MONITOR. The model nevertheless proposed APPLY with a REPLACE operation, and the separate verifier returned SUPPORTED. The host rejected that replacement because the content was unchanged. In the second case, the authored new value changed from PREPARE to EVACUATE. The model again proposed a replacement and verification was supportive, but the host accepted an assessment only. Execution was not authorized, so the catalog retained PREPARE. Equal before and after hashes support the unchanged-state claim. These cases demonstrate why separate verification is useful but insufficient, and why host-controlled execution remains necessary. The model experiment itself predates Demo 2; making its evidence visible and easier to interpret is the new frontend contribution. We do not convert two exposed authored cases into a model accuracy percentage, a qualified live service, or evidence of successful real-world emergency decisions.",
+    "sources": [
+      "Supplied brief, page 21 and Figures 6–7.",
+      "https://github.com/Aravind3512/Creative-component/blob/87e807cc69fac1b6dd42d92981a61fc2a1842ed9/outputs/week_one_operational_o1/summary.json"
+    ],
+    "main": true
+  },
+  {
+    "title": "Engineering checks passed within defined scopes",
+    "seconds": 65,
+    "presenter": "Aravind",
+    "layout": "verification",
+    "subtitle": "Reported December 8 frontend candidate; these checks were not rerun for this deck",
+    "body": [
+      [
+        "PASSED",
+        "1,681 local tests, 1 platform skip",
+        "83 focused CI tests on Python 3.11",
+        "Changed frontend lint and new-module typing"
+      ],
+      [
+        "REMAINING",
+        "143 broader Ruff findings",
+        "139 existing strict-Mypy diagnostics",
+        "Semantic accuracy remains unmeasured"
+      ]
+    ],
+    "script": "The reported frontend candidate passed 1,681 local tests, with one platform skip and twenty-one subtests. Its focused set passed eighty-three tests, and GitHub Actions repeated that focused set on Python 3.11. Changed frontend lint and new-module strict typing also passed. An installed-wheel smoke check covered the packaged historical resource. Development failures, including a missing timestamp in a fixture and an initial build-backend issue, remained in the record. Broader checks still report 143 Ruff findings and 139 existing strict-Mypy diagnostics. We therefore name the scope of each pass. These are retained engineering results, not fresh application checks for this presentation and not a measurement of semantic accuracy.",
+    "sources": [
+      "Supplied brief, page 22. Local full-suite and debt figures corroborated by draft PR #4 description.",
+      "https://github.com/Aravind3512/Creative-component/pull/4",
+      "https://github.com/Aravind3512/Creative-component/actions/runs/48106348745"
+    ],
+    "main": true
+  },
+  {
+    "title": "A container setting broke Nova staging",
+    "seconds": 80,
+    "presenter": "Aravind",
+    "layout": "bug",
+    "subtitle": "Important bug: the launch boundary disagreed with the client endpoint",
+    "body": [
+      [
+        "TRIGGER",
+        "The script expected loopback port 11435"
+      ],
+      [
+        "OBSERVED FAILURE",
+        "The container listened at its default port 11434"
+      ],
+      [
+        "CORRECTION",
+        "Forward host and model-path settings into Apptainer"
+      ],
+      [
+        "REMAINING LIMIT",
+        "Corrected retry submitted; final outcome unverified"
+      ]
+    ],
+    "script": "The first retained CPU staging attempt failed before a model pull was confirmed. The script expected Ollama on loopback port 11435, but the server log showed the containerized process listening at its default address and port. Inspecting the module wrapper revealed that Ollama was launched through Apptainer. Setting an ordinary shell variable was therefore not sufficient evidence that the container used it. The correction added APPTAINERENV_OLLAMA_HOST and APPTAINERENV_OLLAMA_MODELS so those settings explicitly override image defaults. The three Slurm scripts were syntax checked, the user applied the correction remotely, and a corrected CPU staging job was submitted. The retained project record does not yet establish the retry's final pins or a successful inference result, so we leave that status pending. The engineering lesson is to test the real launch boundary: shell, module wrapper, container environment, server listener, and client endpoint all have to agree. We should not explain this particular failure as a bad model answer or insufficient GPU capacity.",
+    "sources": [
+      "SafeRev Post-Demo-2 Presentation Brief, December 8, 2026, page 17."
+    ],
+    "main": true
+  },
+  {
+    "title": "Source interpretation needed explicit corrections",
+    "seconds": 75,
+    "presenter": "Aravind",
+    "layout": "sourcebugs",
+    "subtitle": "A successful fetch can still lead to a misleading explanation",
+    "body": [
+      [
+        "Misleading inference",
+        "Implemented correction",
+        "Remaining limit"
+      ],
+      [
+        "Expired or absent means resolved",
+        "Use source-specific lifecycle labels",
+        "Actual conditions need evidence"
+      ],
+      [
+        "An older observation is current",
+        "Guard ordering by source time",
+        "Missing clocks remain uncertain"
+      ],
+      [
+        "Different fields mean a real revision",
+        "Label representation changes noncomparable",
+        "Scope previews can be incomplete"
+      ]
+    ],
+    "script": "Several fixes concerned interpretation rather than network availability. For weather, message expiration can mean that a refresh is due; it does not independently prove that the hazard ended. A message may still appear in the current active index. For transit, the feed timestamp is a carrier clock, not the issue time of every individual alert, and declared display periods need separate handling. For road work, estimated windows and a missing event_status cannot be converted into a confirmed completion state. We also prevented older source timestamps from replacing newer retained observations. Another subtle issue was representation migration: switching from a CAP-derived projection to an NWS GeoJSON index can change fields even when there is no demonstrated semantic revision. Those comparisons are labeled noncomparable. Large transit affected-entity lists can be represented by a bounded preview, exact count, and digest, while remaining oversized projections are counted as rejections. These corrections improve what the interface communicates, but do not remove upstream coverage gaps or turn every retained observation into verified operational truth.",
+    "sources": [
+      "SafeRev Post-Demo-2 Presentation Brief, December 8, 2026, page 14."
+    ],
+    "main": true
+  },
+  {
+    "title": "Important unresolved issues stay on the record",
+    "seconds": 55,
+    "presenter": "Aravind",
+    "layout": "unresolved",
+    "subtitle": "Prioritize defects that can mislead a result or lose its evidence",
+    "body": [
+      [
+        "Evidence retention",
+        "Review raw-response retention and bounded transport in the newer ablation path"
+      ],
+      [
+        "Release alignment",
+        "Verify the intended frontend and actual hosted branch together"
+      ],
+      [
+        "Repository quality",
+        "Resolve remaining lint/type diagnostics in bounded increments"
+      ],
+      [
+        "Research validity",
+        "Complete coverage and separate reference gates before performance claims"
+      ]
+    ],
+    "script": "The important unresolved issues deserve a visible place near the end. The newer ablation provider needs raw-response retention and bounded-transport review, so later comparisons can audit exactly what the model returned. The public UI should not automatically run that development path. Tested source and hosted behavior also need verification together. Broader lint and type diagnostics remain despite the changed frontend passing its checks. Finally, software fixes cannot create a valid benchmark. Coverage, frozen inputs and separate reference production still govern performance claims. Each issue has different acceptance evidence. Keeping these limits visible gives the next phase a concrete starting point.",
+    "sources": [
+      "Supplied brief, pages 24, 27 and 29.",
+      "https://github.com/Aravind3512/Creative-component/pull/4"
+    ],
+    "main": true
+  },
+  {
+    "title": "Work around constraints without hiding them",
+    "seconds": 55,
+    "presenter": "Aravind",
+    "layout": "limitations",
+    "subtitle": "Implemented mechanisms still need validation in the actual operating environment",
+    "body": [
+      [
+        "Constraint",
+        "Workaround",
+        "Next evidence"
+      ],
+      [
+        "Finite compute and queue waits",
+        "Durable pending work, bounded jobs",
+        "Qualified runtime receipts"
+      ],
+      [
+        "Website and GPU lifecycles differ",
+        "Serve reviewed saved snapshots",
+        "Hosted release verification"
+      ],
+      [
+        "Bounded or stale source coverage",
+        "Show timestamps and excluded counts",
+        "Reviewed incremental coverage"
+      ],
+      [
+        "Fallible model judgments",
+        "Separate verification and host checks",
+        "Frozen evaluation and references"
+      ]
+    ],
+    "script": "Our main workaround for finite compute is to retain pending work, run bounded jobs and serve reviewed saved results. This improves continuity without promising an immediate GPU allocation. Separating website and model lifecycles also avoids tying the public interface to a running model server. Source limits need a different response: show timestamps, stale warnings and excluded counts rather than imply complete coverage. For fallible model judgments, use separate verification and host checks while completing the original evaluation prerequisites. These mechanisms help feasibility and inspection. Their actual operational validation remains a separate requirement. The table pairs each limitation with the evidence we still need.",
+    "sources": [
+      "SafeRev Post-Demo-2 Presentation Brief, December 8, 2026, page 23."
+    ],
+    "main": true
+  },
+  {
+    "title": "The contribution is a clearer path to evidence",
+    "seconds": 30,
+    "presenter": "Aravind",
+    "layout": "close",
+    "subtitle": "Does a model change the right facts while preserving the rest?",
+    "body": [
+      [
+        "Delivered",
+        "Connected workflows and clearer research evidence"
+      ],
+      [
+        "Next",
+        "Verify hosting, qualify the finite runtime, complete the study gates"
+      ]
+    ],
+    "script": "The contribution since Demo 2 is a more connected research platform and a clearer presentation of its evidence. The next gates are hosted-release verification, finite runtime qualification and the original study prerequisites. We end with the same question: does the model change the right facts while preserving the rest? Our work makes that question more testable and failures more visible. Thank you.",
+    "sources": [
+      "SafeRev Post-Demo-2 Presentation Brief, December 8, 2026, page 24."
+    ],
+    "main": true
+  },
+  {
+    "title": "Questions and discussion",
+    "layout": "questions",
+    "body": [],
+    "subtitle": "Additional discussion and evidence",
+    "seconds": 0,
+    "presenter": "Both",
+    "main": false,
+    "script": "Sai can lead source, identity, scope and coverage questions. Aravind can lead compute, frontend and model-stage questions. Use backup slides for exact hosted status or historical results. Questions are additional to the 27-minute main talk.",
+    "sources": [
+      "Supplied brief, pages 28–31."
+    ]
+  },
+  {
+    "title": "Backup: hosted status as captured",
+    "layout": "backup_status",
+    "body": [],
+    "subtitle": "Hosted capture supplied in the brief, December 8, 2026",
+    "seconds": 0,
+    "presenter": "Both",
+    "main": false,
+    "script": "This is the supplied December 8 hosted system-status capture. Point to Not Qualified, Not Run and zero published versions. It describes that publication backend, not upstream source absence. The web tool could not independently recheck the site while authoring this deck.",
+    "sources": [
+      "Supplied brief, Figure 3, page 34."
+    ]
+  },
+  {
+    "title": "Backup: inspect the saved model response",
+    "layout": "backup_model",
+    "body": [],
+    "subtitle": "Tested preview, historical October 20 authored cases, captured December 8",
+    "seconds": 0,
+    "presenter": "Both",
+    "main": false,
+    "script": "This tested-preview screenshot displays historical O1 evidence. Distinguish the actual model proposal, separate verification and host outcome. The input is authored, the experiment predates Demo 2, and no new inference ran during capture.",
+    "sources": [
+      "Supplied brief, Figure 7, page 38."
+    ]
+  },
+  {
+    "title": "Backup: bug and roadblock ledger",
+    "layout": "bugledger",
+    "body": [],
+    "subtitle": "Additional discussion and evidence",
+    "seconds": 0,
+    "presenter": "Both",
+    "main": false,
+    "script": "Use this table to answer follow-ups on triggers, observed failures, corrections and remaining limits. A historical timeout with zero response bytes is a failed attempt, not a semantic deferral. A submitted retry is not a completed runtime result.",
+    "sources": [
+      "Supplied brief, pages 14, 17, 22, 26–29, 44; docs/PROJECT_WORKLOG.md, December 7."
+    ]
+  },
+  {
+    "title": "Backup: evidence and terminology",
+    "layout": "sources",
+    "body": [],
+    "subtitle": "Additional discussion and evidence",
+    "seconds": 0,
+    "presenter": "Both",
+    "main": false,
+    "script": "Key sources are supplied in native notes on the relevant slides. Status facts use the supplied dated brief and read-only GitHub observations. No application test suite, collection, model experiment, deployment or reserved evaluation was run to create this deck.",
+    "sources": [
+      "SafeRev Post-Demo-2 Presentation Brief, December 8, 2026, pages 30–31."
+    ]
+  }
+]
