@@ -1,3 +1,49 @@
+## December 8 — Frontend analysis visibility and current-main review
+
+Checkpoint: 2026-12-08 10:22 CST. Series work; owner: frontend analysis workflow. Isolated branch
+`codex/frontend-analysis-dec08`, based on current GitHub main
+`514ba44e2b6d9be919af0d4511359b45cb871d69`. Original checkout and its dirty
+source-data/presentation/context files are preserved. This supersedes December 7
+public-interface status only; original research outcomes/budgets remain unchanged.
+
+Current main and recovery branch have matching application code. Canonical hosting
+entrypoint is streamlit_app.py; public_app.py is compatible, legacy_public_app.py
+retains the minimal historical export. Repository is currently public, contradicting
+older private-repository wording. No visibility change is performed here.
+
+Implemented a refreshed Streamlit research workspace and immediate access to saved
+LLM results. Historical model results is the default analysis view and remains
+accessible if qualified publication is unavailable. Packaged reviewed O1 data binds
+actual October20 qwen3:4b responses on two authored cases/four calls, source revision,
+raw-envelope/result hashes and equal before/after catalog hashes. Case1 is
+REJECTED_NONEXECUTABLE despite SUPPORTED verification; case2 is
+ACCEPTED_ASSESSMENT_ONLY. Zero applied changes; semantic accuracy NOT_MEASURED.
+Original demos, source comparisons, methods, scorecards and all seven pages remain.
+No new inference, collection, database mutation, hosted deployment or qualification.
+
+Verification: full1681passed/1platformskip/21subtests in71.12s including existing
+PostgreSQL-WASM tests. Final focused UI/source/publication83passed in7.50s after
+collapsing live-status diagnostics. Changed-file Ruff passes; new response module
+strict Mypy passes. Current-main baseline has211Ruff findings and139strict-Mypy
+errors; candidate143Ruff findings, identical139Mypy diagnostics. These remaining
+failures are not waived or described as a clean full check. Exact comparison/logs:
+outputs/frontend_analysis_2026-12-08/. Browser inspection confirmed historical
+proposal/verification/host outcome; final desktop/narrow layout inspected. Isolated
+wheel install/resource/historical-view AppTest passes (wheel SHA174d4562). Initial
+no-build-isolation attempt lacked setuptools; temporary build isolation succeeded
+without changing .venv. Added offline frontend CI; it never collects or calls models.
+
+Source checkpoint2bd13787fed30d258f3a9b4e54a39d0a42f337d6 is pushed non-force;
+draft PR4 targets main: https://github.com/Aravind3512/Creative-component/pull/4.
+GitHub Actions48105887763 passed on Python3.11: changed-file Ruff, new-module strict
+Mypy and83tests in4.24s. Receipt: outputs/frontend_analysis_2026-12-08/github_receipt.json.
+Follow-up workflow path filters include source/tests/entrypoints/configuration;
+documentation-only push checkpoints do not trigger the push lane. Original checkout
+remains untouched; only disposable build/ is untracked in this isolated checkout.
+Next immediate step: review draft PR and adopt the reviewed branch for hosting under
+explicit deployment authority. Hosted app/main/recovery branch have not been changed. Remaining main-code work includes
+existing monitoring typing/lint debt and ablation response retention/bounded transport.
+
 ## December 7 — Public dashboard live; Nova stage retry pending
 
 Tomorrow's 10:00 a.m. final talk has a six-hour finish window. User selected one

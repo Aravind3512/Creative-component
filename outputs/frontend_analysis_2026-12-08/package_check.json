@@ -1,0 +1,8 @@
+{
+  "wheel_sha256": "174d45624328aeaed6160989311616f8c26b9fd8ecadd90f4aa81253f619f5dd",
+  "isolated_install": "PASS",
+  "installed_resource_and_AppTest": "PASS",
+  "dependencies": "Reused existing macOS environment; not a clean Linux install",
+  "actual_model_calls": 0,
+  "actual_source_requests": 0
+}

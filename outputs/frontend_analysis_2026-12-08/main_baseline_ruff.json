@@ -1,0 +1,1268 @@
+[
+  {
+    "path": "src/saferev/evidence_ablation.py",
+    "code": "E501",
+    "line": 17,
+    "message": "Line too long (107 > 100)"
+  },
+  {
+    "path": "src/saferev/evidence_ablation.py",
+    "code": "E501",
+    "line": 29,
+    "message": "Line too long (106 > 100)"
+  },
+  {
+    "path": "src/saferev/evidence_ablation.py",
+    "code": "E501",
+    "line": 30,
+    "message": "Line too long (106 > 100)"
+  },
+  {
+    "path": "src/saferev/evidence_ablation.py",
+    "code": "E501",
+    "line": 39,
+    "message": "Line too long (105 > 100)"
+  },
+  {
+    "path": "src/saferev/evidence_ablation.py",
+    "code": "E501",
+    "line": 41,
+    "message": "Line too long (107 > 100)"
+  },
+  {
+    "path": "src/saferev/evidence_ablation.py",
+    "code": "E501",
+    "line": 58,
+    "message": "Line too long (129 > 100)"
+  },
+  {
+    "path": "src/saferev/evidence_ablation.py",
+    "code": "E501",
+    "line": 94,
+    "message": "Line too long (117 > 100)"
+  },
+  {
+    "path": "src/saferev/evidence_ablation.py",
+    "code": "E501",
+    "line": 109,
+    "message": "Line too long (106 > 100)"
+  },
+  {
+    "path": "src/saferev/monitor.py",
+    "code": "E501",
+    "line": 32,
+    "message": "Line too long (121 > 100)"
+  },
+  {
+    "path": "src/saferev/monitor.py",
+    "code": "E501",
+    "line": 54,
+    "message": "Line too long (106 > 100)"
+  },
+  {
+    "path": "src/saferev/monitor.py",
+    "code": "E501",
+    "line": 62,
+    "message": "Line too long (109 > 100)"
+  },
+  {
+    "path": "src/saferev/monitor.py",
+    "code": "E501",
+    "line": 70,
+    "message": "Line too long (121 > 100)"
+  },
+  {
+    "path": "src/saferev/monitor.py",
+    "code": "E501",
+    "line": 77,
+    "message": "Line too long (190 > 100)"
+  },
+  {
+    "path": "src/saferev/monitor.py",
+    "code": "E501",
+    "line": 112,
+    "message": "Line too long (103 > 100)"
+  },
+  {
+    "path": "src/saferev/monitor.py",
+    "code": "E501",
+    "line": 127,
+    "message": "Line too long (293 > 100)"
+  },
+  {
+    "path": "src/saferev/monitor.py",
+    "code": "E501",
+    "line": 129,
+    "message": "Line too long (104 > 100)"
+  },
+  {
+    "path": "src/saferev/monitor.py",
+    "code": "E501",
+    "line": 130,
+    "message": "Line too long (115 > 100)"
+  },
+  {
+    "path": "src/saferev/monitor.py",
+    "code": "E501",
+    "line": 132,
+    "message": "Line too long (108 > 100)"
+  },
+  {
+    "path": "src/saferev/monitor.py",
+    "code": "E501",
+    "line": 133,
+    "message": "Line too long (108 > 100)"
+  },
+  {
+    "path": "src/saferev/monitor.py",
+    "code": "E501",
+    "line": 146,
+    "message": "Line too long (102 > 100)"
+  },
+  {
+    "path": "src/saferev/monitor.py",
+    "code": "E501",
+    "line": 180,
+    "message": "Line too long (127 > 100)"
+  },
+  {
+    "path": "src/saferev/monitor.py",
+    "code": "E501",
+    "line": 185,
+    "message": "Line too long (105 > 100)"
+  },
+  {
+    "path": "src/saferev/monitor.py",
+    "code": "E501",
+    "line": 188,
+    "message": "Line too long (105 > 100)"
+  },
+  {
+    "path": "src/saferev/monitor.py",
+    "code": "E501",
+    "line": 189,
+    "message": "Line too long (101 > 100)"
+  },
+  {
+    "path": "src/saferev/monitor.py",
+    "code": "E501",
+    "line": 190,
+    "message": "Line too long (102 > 100)"
+  },
+  {
+    "path": "src/saferev/monitor.py",
+    "code": "E501",
+    "line": 191,
+    "message": "Line too long (115 > 100)"
+  },
+  {
+    "path": "src/saferev/monitor.py",
+    "code": "E501",
+    "line": 214,
+    "message": "Line too long (186 > 100)"
+  },
+  {
+    "path": "src/saferev/monitor.py",
+    "code": "E501",
+    "line": 239,
+    "message": "Line too long (122 > 100)"
+  },
+  {
+    "path": "src/saferev/monitor.py",
+    "code": "E501",
+    "line": 244,
+    "message": "Line too long (133 > 100)"
+  },
+  {
+    "path": "src/saferev/monitor.py",
+    "code": "E501",
+    "line": 263,
+    "message": "Line too long (118 > 100)"
+  },
+  {
+    "path": "src/saferev/monitor.py",
+    "code": "E501",
+    "line": 275,
+    "message": "Line too long (107 > 100)"
+  },
+  {
+    "path": "src/saferev/monitor.py",
+    "code": "E501",
+    "line": 295,
+    "message": "Line too long (212 > 100)"
+  },
+  {
+    "path": "src/saferev/monitor.py",
+    "code": "I001",
+    "line": 303,
+    "message": "Import block is un-sorted or un-formatted"
+  },
+  {
+    "path": "src/saferev/monitor.py",
+    "code": "E501",
+    "line": 315,
+    "message": "Line too long (111 > 100)"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "I001",
+    "line": 2,
+    "message": "Import block is un-sorted or un-formatted"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "SIM905",
+    "line": 18,
+    "message": "Consider using a list literal instead of `str.split`"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "E501",
+    "line": 18,
+    "message": "Line too long (193 > 100)"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "E501",
+    "line": 27,
+    "message": "Line too long (106 > 100)"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "SIM102",
+    "line": 50,
+    "message": "Use a single `if` statement instead of nested `if` statements"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "E501",
+    "line": 50,
+    "message": "Line too long (113 > 100)"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "E501",
+    "line": 60,
+    "message": "Line too long (106 > 100)"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "E501",
+    "line": 63,
+    "message": "Line too long (104 > 100)"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "E501",
+    "line": 65,
+    "message": "Line too long (119 > 100)"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "E501",
+    "line": 68,
+    "message": "Line too long (121 > 100)"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "E501",
+    "line": 69,
+    "message": "Line too long (116 > 100)"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "E501",
+    "line": 72,
+    "message": "Line too long (119 > 100)"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "E501",
+    "line": 92,
+    "message": "Line too long (122 > 100)"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "E501",
+    "line": 94,
+    "message": "Line too long (109 > 100)"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "E501",
+    "line": 102,
+    "message": "Line too long (127 > 100)"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "E501",
+    "line": 105,
+    "message": "Line too long (104 > 100)"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "E501",
+    "line": 107,
+    "message": "Line too long (105 > 100)"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "E501",
+    "line": 110,
+    "message": "Line too long (104 > 100)"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "E501",
+    "line": 112,
+    "message": "Line too long (120 > 100)"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "E501",
+    "line": 127,
+    "message": "Line too long (106 > 100)"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "E501",
+    "line": 135,
+    "message": "Line too long (107 > 100)"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "E501",
+    "line": 144,
+    "message": "Line too long (126 > 100)"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "E501",
+    "line": 160,
+    "message": "Line too long (142 > 100)"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "E501",
+    "line": 165,
+    "message": "Line too long (111 > 100)"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "E501",
+    "line": 170,
+    "message": "Line too long (127 > 100)"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "E501",
+    "line": 184,
+    "message": "Line too long (116 > 100)"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "E501",
+    "line": 185,
+    "message": "Line too long (199 > 100)"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "E501",
+    "line": 187,
+    "message": "Line too long (107 > 100)"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "E501",
+    "line": 189,
+    "message": "Line too long (161 > 100)"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "E501",
+    "line": 193,
+    "message": "Line too long (107 > 100)"
+  },
+  {
+    "path": "src/saferev/public_sources.py",
+    "code": "E501",
+    "line": 194,
+    "message": "Line too long (113 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "I001",
+    "line": 2,
+    "message": "Import block is un-sorted or un-formatted"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 11,
+    "message": "Line too long (137 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "F401",
+    "line": 11,
+    "message": "`saferev.monitor.empty` imported but unused"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "F401",
+    "line": 12,
+    "message": "`saferev.public_sources.ENDPOINTS` imported but unused"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 21,
+    "message": "Line too long (107 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 41,
+    "message": "Line too long (114 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 55,
+    "message": "Line too long (105 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 61,
+    "message": "Line too long (102 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 63,
+    "message": "Line too long (128 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 65,
+    "message": "Line too long (124 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 72,
+    "message": "Line too long (108 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 80,
+    "message": "Line too long (109 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "SIM117",
+    "line": 88,
+    "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 94,
+    "message": "Line too long (154 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 120,
+    "message": "Line too long (105 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 126,
+    "message": "Line too long (104 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 127,
+    "message": "Line too long (137 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 128,
+    "message": "Line too long (141 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 143,
+    "message": "Line too long (103 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 144,
+    "message": "Line too long (135 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 146,
+    "message": "Line too long (157 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 148,
+    "message": "Line too long (138 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 150,
+    "message": "Line too long (133 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 154,
+    "message": "Line too long (120 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 157,
+    "message": "Line too long (136 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 166,
+    "message": "Line too long (203 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 168,
+    "message": "Line too long (111 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 177,
+    "message": "Line too long (193 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 180,
+    "message": "Line too long (114 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 197,
+    "message": "Line too long (104 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 203,
+    "message": "Line too long (110 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 213,
+    "message": "Line too long (107 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 214,
+    "message": "Line too long (117 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 216,
+    "message": "Line too long (274 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 221,
+    "message": "Line too long (121 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 233,
+    "message": "Line too long (134 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 234,
+    "message": "Line too long (157 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 238,
+    "message": "Line too long (183 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 240,
+    "message": "Line too long (102 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 241,
+    "message": "Line too long (116 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 244,
+    "message": "Line too long (122 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 250,
+    "message": "Line too long (204 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 256,
+    "message": "Line too long (181 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 258,
+    "message": "Line too long (106 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/monitor.py",
+    "code": "E501",
+    "line": 259,
+    "message": "Line too long (308 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/source_browser.py",
+    "code": "I001",
+    "line": 2,
+    "message": "Import block is un-sorted or un-formatted"
+  },
+  {
+    "path": "src/saferev/ui/source_browser.py",
+    "code": "F401",
+    "line": 3,
+    "message": "`saferev.public_sources.LIMIT` imported but unused"
+  },
+  {
+    "path": "src/saferev/ui/source_browser.py",
+    "code": "E501",
+    "line": 5,
+    "message": "Line too long (109 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/source_browser.py",
+    "code": "E501",
+    "line": 7,
+    "message": "Line too long (217 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/source_browser.py",
+    "code": "E501",
+    "line": 15,
+    "message": "Line too long (154 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/source_browser.py",
+    "code": "E501",
+    "line": 16,
+    "message": "Line too long (147 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/source_browser.py",
+    "code": "E501",
+    "line": 18,
+    "message": "Line too long (136 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/source_browser.py",
+    "code": "E501",
+    "line": 19,
+    "message": "Line too long (116 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/source_browser.py",
+    "code": "E501",
+    "line": 31,
+    "message": "Line too long (124 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/source_browser.py",
+    "code": "E501",
+    "line": 38,
+    "message": "Line too long (176 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/source_browser.py",
+    "code": "E501",
+    "line": 55,
+    "message": "Line too long (159 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/source_browser.py",
+    "code": "E501",
+    "line": 74,
+    "message": "Line too long (126 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/source_browser.py",
+    "code": "E501",
+    "line": 76,
+    "message": "Line too long (226 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/source_browser.py",
+    "code": "B023",
+    "line": 77,
+    "message": "Function definition does not bind loop variable `records`"
+  },
+  {
+    "path": "src/saferev/ui/source_browser.py",
+    "code": "E501",
+    "line": 77,
+    "message": "Line too long (131 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/source_browser.py",
+    "code": "E501",
+    "line": 81,
+    "message": "Line too long (132 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "I001",
+    "line": 3,
+    "message": "Import block is un-sorted or un-formatted"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 24,
+    "message": "Line too long (137 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 25,
+    "message": "Line too long (168 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 101,
+    "message": "Line too long (114 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 114,
+    "message": "Line too long (113 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "SIM117",
+    "line": 117,
+    "message": "Use a single `with` statement with multiple contexts instead of nested `with` statements"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 156,
+    "message": "Line too long (126 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 157,
+    "message": "Line too long (107 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 158,
+    "message": "Line too long (108 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 164,
+    "message": "Line too long (168 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 172,
+    "message": "Line too long (125 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 186,
+    "message": "Line too long (135 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 192,
+    "message": "Line too long (106 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 211,
+    "message": "Line too long (120 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 212,
+    "message": "Line too long (113 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 214,
+    "message": "Line too long (157 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 228,
+    "message": "Line too long (141 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 240,
+    "message": "Line too long (107 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 252,
+    "message": "Line too long (131 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 268,
+    "message": "Line too long (117 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 269,
+    "message": "Line too long (170 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 271,
+    "message": "Line too long (143 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 273,
+    "message": "Line too long (134 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 275,
+    "message": "Line too long (139 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 277,
+    "message": "Line too long (177 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 278,
+    "message": "Line too long (140 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 279,
+    "message": "Line too long (136 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 280,
+    "message": "Line too long (156 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 283,
+    "message": "Line too long (143 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 286,
+    "message": "Line too long (101 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 287,
+    "message": "Line too long (144 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 288,
+    "message": "Line too long (135 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 289,
+    "message": "Line too long (123 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 290,
+    "message": "Line too long (153 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 291,
+    "message": "Line too long (167 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 292,
+    "message": "Line too long (128 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 293,
+    "message": "Line too long (147 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 294,
+    "message": "Line too long (144 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 296,
+    "message": "Line too long (158 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 297,
+    "message": "Line too long (385 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 298,
+    "message": "Line too long (163 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 300,
+    "message": "Line too long (378 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 301,
+    "message": "Line too long (115 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 306,
+    "message": "Line too long (107 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 307,
+    "message": "Line too long (138 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 308,
+    "message": "Line too long (106 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 311,
+    "message": "Line too long (123 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 312,
+    "message": "Line too long (110 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 313,
+    "message": "Line too long (146 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 315,
+    "message": "Line too long (192 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 319,
+    "message": "Line too long (126 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 324,
+    "message": "Line too long (131 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 325,
+    "message": "Line too long (170 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 329,
+    "message": "Line too long (105 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 331,
+    "message": "Line too long (120 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 333,
+    "message": "Line too long (106 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 334,
+    "message": "Line too long (133 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 335,
+    "message": "Line too long (108 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 339,
+    "message": "Line too long (109 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 343,
+    "message": "Line too long (102 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 361,
+    "message": "Line too long (113 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 366,
+    "message": "Line too long (158 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 407,
+    "message": "Line too long (103 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 415,
+    "message": "Line too long (116 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 416,
+    "message": "Line too long (118 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 421,
+    "message": "Line too long (118 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 429,
+    "message": "Line too long (111 > 100)"
+  },
+  {
+    "path": "src/saferev/ui/unified.py",
+    "code": "E501",
+    "line": 442,
+    "message": "Line too long (134 > 100)"
+  },
+  {
+    "path": "tests/test_evidence_ablation.py",
+    "code": "I001",
+    "line": 1,
+    "message": "Import block is un-sorted or un-formatted"
+  },
+  {
+    "path": "tests/test_monitor.py",
+    "code": "I001",
+    "line": 1,
+    "message": "Import block is un-sorted or un-formatted"
+  },
+  {
+    "path": "tests/test_monitor.py",
+    "code": "E501",
+    "line": 9,
+    "message": "Line too long (303 > 100)"
+  },
+  {
+    "path": "tests/test_monitor.py",
+    "code": "E501",
+    "line": 12,
+    "message": "Line too long (152 > 100)"
+  },
+  {
+    "path": "tests/test_monitor.py",
+    "code": "E701",
+    "line": 59,
+    "message": "Multiple statements on one line (colon)"
+  },
+  {
+    "path": "tests/test_monitor.py",
+    "code": "E701",
+    "line": 62,
+    "message": "Multiple statements on one line (colon)"
+  },
+  {
+    "path": "tests/test_monitor.py",
+    "code": "E501",
+    "line": 79,
+    "message": "Line too long (102 > 100)"
+  },
+  {
+    "path": "tests/test_monitor.py",
+    "code": "E701",
+    "line": 141,
+    "message": "Multiple statements on one line (colon)"
+  },
+  {
+    "path": "tests/test_unified_sources.py",
+    "code": "I001",
+    "line": 1,
+    "message": "Import block is un-sorted or un-formatted"
+  },
+  {
+    "path": "tests/test_unified_sources.py",
+    "code": "E501",
+    "line": 7,
+    "message": "Line too long (423 > 100)"
+  },
+  {
+    "path": "tests/test_unified_sources.py",
+    "code": "E501",
+    "line": 29,
+    "message": "Line too long (107 > 100)"
+  },
+  {
+    "path": "tests/test_unified_sources.py",
+    "code": "E501",
+    "line": 81,
+    "message": "Line too long (296 > 100)"
+  },
+  {
+    "path": "tests/test_unified_ui.py",
+    "code": "I001",
+    "line": 1,
+    "message": "Import block is un-sorted or un-formatted"
+  },
+  {
+    "path": "tests/test_unified_ui.py",
+    "code": "E501",
+    "line": 7,
+    "message": "Line too long (103 > 100)"
+  },
+  {
+    "path": "tests/test_unified_ui.py",
+    "code": "E501",
+    "line": 14,
+    "message": "Line too long (109 > 100)"
+  },
+  {
+    "path": "tests/test_unified_ui.py",
+    "code": "I001",
+    "line": 46,
+    "message": "Import block is un-sorted or un-formatted"
+  },
+  {
+    "path": "tests/test_unified_ui.py",
+    "code": "E501",
+    "line": 55,
+    "message": "Line too long (105 > 100)"
+  }
+]

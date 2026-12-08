@@ -1,0 +1,83 @@
+{
+  "version": "public-experiments-v1",
+  "material": "AUTHORED_INPUTS_REAL_MODEL_RESPONSES",
+  "study_status": "NOT_RUN",
+  "semantic_accuracy": "NOT_MEASURED",
+  "source_revision": "87e807cc69fac1b6dd42d92981a61fc2a1842ed9",
+  "cases": [
+    {
+      "case_id": "O1-1",
+      "title": "Unchanged claim: host rejected the replacement",
+      "started_at": "2026-10-20T17:12:08.641253+00:00",
+      "ended_at": "2026-10-20T17:14:02.979639+00:00",
+      "model": "qwen3:4b",
+      "annotation": {
+        "decision": "APPLY",
+        "operations": [
+          {
+            "operation": "REPLACE",
+            "target_id": "authored-recovery-1",
+            "candidate_id": "authored-recovery-1"
+          }
+        ],
+        "preserve_ids": [],
+        "lifecycle": "NONE",
+        "reference_indices": [],
+        "reason": "The current extraction shows a valid claim with active status and no conflicting"
+      },
+      "verification": {
+        "verdict": "SUPPORTED",
+        "reason": "The candidate's claim matches the source's specified fields and validity periods",
+        "limitations": "Exact field values and timestamps must be verified against source data"
+      },
+      "host_binding": "REJECTED_NONEXECUTABLE",
+      "before_sha256": "ea25158c834d513129f4e063fa6ea230a166f2e2fbf146c2194c9973e13a1771",
+      "after_sha256": "ea25158c834d513129f4e063fa6ea230a166f2e2fbf146c2194c9973e13a1771",
+      "execution_authorized": false,
+      "raw_annotation_sha256": "748b76f6a5fd6eb605bcaacb863c4441c580a488e75388d0e7eaa371dee28166",
+      "raw_verification_sha256": "3f682022ea11e0389edec5f994e7fd8aeb588ede45330ebeedfbd2ee241f7bfd",
+      "result_sha256": "0c3fd6fe02db1792971f94476f6f87a8dc93e732c2ccd02b2c1ae15d07a4b20e",
+      "source_path": "outputs/week_one_operational_o1/case_1_result.json",
+      "prior_value": "MONITOR",
+      "source_value": "MONITOR",
+      "recorded_value": "MONITOR"
+    },
+    {
+      "case_id": "O1-2",
+      "title": "Changed claim: assessment only",
+      "started_at": "2026-10-20T17:14:25.269454+00:00",
+      "ended_at": "2026-10-20T17:16:10.546682+00:00",
+      "model": "qwen3:4b",
+      "annotation": {
+        "decision": "APPLY",
+        "operations": [
+          {
+            "operation": "REPLACE",
+            "target_id": "authored-recovery-2",
+            "candidate_id": "authored-recovery-2"
+          }
+        ],
+        "preserve_ids": [],
+        "lifecycle": "NONE",
+        "reference_indices": [],
+        "reason": "The current extraction shows a change from 'PREPARE' to 'EVACUATE' in the value,"
+      },
+      "verification": {
+        "verdict": "SUPPORTED",
+        "reason": "The candidate's proposed claim matches the expected claim's structure and values",
+        "limitations": "Exact field values must be verified against source content"
+      },
+      "host_binding": "ACCEPTED_ASSESSMENT_ONLY",
+      "before_sha256": "495a20cfc64d1c5c4a7bf14f454932339a31d1a1221a81f9b675972afc1fd1b8",
+      "after_sha256": "495a20cfc64d1c5c4a7bf14f454932339a31d1a1221a81f9b675972afc1fd1b8",
+      "execution_authorized": false,
+      "raw_annotation_sha256": "58f676424c41310d63b14ddfc43fd53ec47a95edbe113e35251e0cf8984a53fe",
+      "raw_verification_sha256": "1a7061172cd35264ca487bb2f76913efa2de9ca79705ea63d8ec2a23a7fa0452",
+      "result_sha256": "c8af6d6bc4f42a7f4e1870ea77e74e288c0a9efedcdbff9b0070aa733ff91589",
+      "source_path": "outputs/week_one_operational_o1/case_2_result.json",
+      "prior_value": "PREPARE",
+      "source_value": "EVACUATE",
+      "recorded_value": "PREPARE"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+name: SafeRev frontend regression
+on:
+  pull_request:
+    paths:
+      - 'src/**'
+      - 'tests/**'
+      - '.streamlit/**'
+      - 'pyproject.toml'
+      - 'requirements.txt'
+      - '*public_app.py'
+      - 'streamlit_app.py'
+      - 'deploy/public_monitor_bootstrap.json'
+      - '.github/workflows/saferev-ui.yml'
+  push:
+    branches: [codex/frontend-analysis-dec08]
+    paths:
+      - 'src/**'
+      - 'tests/**'
+      - '.streamlit/**'
+      - 'pyproject.toml'
+      - 'requirements.txt'
+      - '*public_app.py'
+      - 'streamlit_app.py'
+      - 'deploy/public_monitor_bootstrap.json'
+      - '.github/workflows/saferev-ui.yml'
+permissions:
+  contents: read
+jobs:
+  frontend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - name: Install declared dependencies
+        run: python -m pip install -e '.[dev]'
+      - name: Check maintained frontend changes
+        run: |
+          python -m ruff check --no-cache src/saferev/ui/unified.py src/saferev/ui/experiment_results.py tests/test_historical_results.py
+          python -m mypy --no-incremental --cache-dir=/dev/null src/saferev/ui/experiment_results.py
+      - name: Test offline UI, sources and publication boundaries
+        run: |
+          python -m pytest -q -p no:cacheprovider tests/test_historical_results.py tests/test_unified_ui.py tests/test_monitor.py tests/test_unified_sources.py tests/test_public_platform.py tests/test_public_release.py tests/test_evidence_ablation.py

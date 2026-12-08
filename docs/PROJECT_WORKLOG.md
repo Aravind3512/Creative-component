@@ -8975,3 +8975,66 @@ retry 18162278 and live result remain pending.
 Next immediate step: inspect Nova stage retry and exact pins; update slide 13
 and demo notes only from retained evidence. After runtime gating, export a final
 deck and speaker guide, then save reviewed source checkpoints.
+
+## December 8 — Visible historical model results and refreshed frontend (2026-12-08 10:22 CST)
+
+Goal: restore inspectable LLM/revision functionality alongside modern monitoring UX
+without presenting examples or failed/unqualified runs as live results. Series work
+on current-main isolated branch codex/frontend-analysis-dec08; original dirty checkout
+is unchanged. Current GitHub main514ba44 and recovery45bcd98 share application blobs.
+
+Changes: ui/unified.py adds prominent research navigation, modern navy/teal responsive
+styling and a historical-results default independent of publication availability;
+existing demos/methods/history remain. Explicit local snapshot precedence is restored
+in auto mode. ui/experiment_results.py plus specs/public_experiments_v1.json own a
+small typed, packaged presentation of existing public authored-case O1 evidence;
+no runtime private DB reads/provider imports. Result/envelope hashes and immutable
+revision links retain provenance; proposal and verification are displayed separately
+from host outcome and unchanged recorded state. tests/test_historical_results.py
+checks exact existing evidence equality, rejected execution/catalog mutations, both
+entrypoints, missing publication/no HTTP construction, view navigation and local
+snapshot precedence. New saferev-ui.yml performs offline Python3.11 frontend checks,
+without extending the existing collector schedule or admission.
+
+Challenges: initial new fixture omitted required PublicSnapshot.generated_at;
+corrected the fixture, preserving validation. First focused run47pass/1fixturefail.
+The initial baseline comparison failed on macOS /var versus /private/var path aliases;
+resolved actual paths before comparing. Earlier sidebar/empty-publication default
+hid usable historical evidence. New default and top navigation resolve discovery;
+collapsible live-status diagnostics reduce mobile scrolling. No invented model text.
+
+Actual checks: full1681pass/1platformskip/21subtests71.12s with existing temporary
+PGLite; final focused83pass7.50s; changed-file Ruff pass; new module strict Mypy pass.
+Full main baseline211Ruff/139Mypy; candidate143Ruff/139identicalMypy diagnostics.
+No full-clean claim. Comparison and logs are outputs/frontend_analysis_2026-12-08/.
+Exact existing registry restored in fresh checkout:189450082bytes, SHAe1a6178d;
+no registry event was added. Original research/protocol budgets and reserved data
+remain unchanged. Browser saw saved responses and host rejection; final restarted
+layout/package checks and GitHub checkpoint/CI still pending at this checkpoint.
+
+Next immediate step: finish final browser and installed-package checks; checkpoint
+only reviewed source/tests/docs/verification and open a draft PR against main.
+The hosted site has not been changed. Existing broader main typing/lint and ablation
+retention/transport issues remain explicit follow-up work.
+
+Final local frontend verification: restarted the owned preview to load updated imported
+modules; browser confirmed default historical responses, collapsible qualification
+status and desktop/narrow layout. Saved reviewed screenshot. Temporary wheel installation
+loaded its own module/resource and passed historical-view AppTest; wheel SHA
+174d45624328aeaed6160989311616f8c26b9fd8ecadd90f4aa81253f619f5dd.
+The first offline build failed because .venv lacks setuptools; retained failure,
+then temporary isolated build succeeded without changing the shared environment.
+Final changed-file Ruff and diff checks pass. Next: reviewed GitHub checkpoint,
+draft PR and actual frontend CI verification. Hosted site remains unchanged.
+
+GitHub checkpoint verified:2bd13787fed30d258f3a9b4e54a39d0a42f337d6 pushed
+non-force to codex/frontend-analysis-dec08. Draft PR4 targets unchanged main514ba44;
+attached to the chat. Actual Actions run48105887763 completed SUCCESS on Python3.11:
+changed-file Ruff pass, new-module strict Mypy pass,83tests4.24s. Retained
+outputs/frontend_analysis_2026-12-08/github_receipt.json. Workflow trigger paths now
+cover source/tests/entrypoints/configuration and avoid documentation-only push noise;
+no collector scheduling or app activation changed. Code tested by the successful run
+is unchanged in this final documentation/trigger checkpoint. No deployment occurred.
+Next immediate step: review draft PR, then adopt its code for hosting only under
+explicit deployment authority; remaining main lint/type and ablation boundary debt
+are separate bounded follow-ups.
