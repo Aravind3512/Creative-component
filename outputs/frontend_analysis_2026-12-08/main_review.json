@@ -1,0 +1,36 @@
+{
+  "main_baseline": {
+    "ruff_findings": 211,
+    "ruff_files": {
+      "src/saferev/evidence_ablation.py": 8,
+      "src/saferev/monitor.py": 26,
+      "src/saferev/public_sources.py": 31,
+      "src/saferev/ui/monitor.py": 45,
+      "src/saferev/ui/source_browser.py": 16,
+      "src/saferev/ui/unified.py": 68,
+      "tests/test_evidence_ablation.py": 1,
+      "tests/test_monitor.py": 7,
+      "tests/test_unified_sources.py": 4,
+      "tests/test_unified_ui.py": 5
+    },
+    "mypy_exit": 1,
+    "mypy_summary": "Found 139 errors in 6 files (checked 155 source files)"
+  },
+  "frontend_candidate": {
+    "ruff_findings": 143,
+    "ruff_files": {
+      "src/saferev/evidence_ablation.py": 8,
+      "src/saferev/monitor.py": 26,
+      "src/saferev/public_sources.py": 31,
+      "src/saferev/ui/monitor.py": 45,
+      "src/saferev/ui/source_browser.py": 16,
+      "tests/test_evidence_ablation.py": 1,
+      "tests/test_monitor.py": 7,
+      "tests/test_unified_sources.py": 4,
+      "tests/test_unified_ui.py": 5
+    },
+    "mypy_exit": 1,
+    "mypy_summary": "Found 139 errors in 6 files (checked 156 source files)"
+  },
+  "mypy_diagnostics_unchanged": true
+}

@@ -1,3 +1,22 @@
+# December 8 — Public historical-response presentation
+
+Existing feature-oriented src layout is retained. ui/experiment_results.py owns
+Pydantic validation and read-only rendering of specs/public_experiments_v1.json,
+packaged by existing specs/*.json resource rules. It reads no research DB/capture
+and imports no model provider or worker. The curated O1 authored-case presentation
+contains actual retained model responses, exact result/envelope hashes and immutable
+GitHub provenance. It is independent of PublicSnapshot qualification, with explicit
+historical labels and unchanged-state validation; it grants no publication/admission.
+ui/unified.py owns the modern shared shell, seven existing pages, historical-results
+default and original demo/method views. Both streamlit_app.py and public_app.py import
+it; legacy_public_app.py and the minimal export retain prior ownership. Explicit
+local snapshot takes precedence in auto mode; explicit backend modes select one source.
+
+Offline frontend CI: .github/workflows/saferev-ui.yml. Focused command is the seven
+UI/monitor/source/publication/ablation test files listed there,83tests locally. Full
+pytest and global strict/lint remain required and report existing main debt separately.
+No framework migration, new service, inference activation or collector schedule change.
+
 # December 4 — Verified current package and check baseline
 
 outputs/local_release_v6 is current. It packages182runtime/guide files and168module/

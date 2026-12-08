@@ -1,0 +1,5 @@
+Processing /private/tmp/saferev-frontend-wheel-dec08/saferev-0.2.0-py3-none-any.whl
+Installing collected packages: saferev
+Successfully installed saferev-0.2.0
+Installed wheel resource and historical-results AppTest PASS
+2026-12-08 10:24:55.889 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
