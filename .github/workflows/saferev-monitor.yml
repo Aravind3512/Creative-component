@@ -1,6 +1,9 @@
 name: SafeRev source monitoring
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/saferev-monitor.yml']
   schedule:
     - cron: '7,37 * * * *'
 permissions:
@@ -15,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 302020330ee27a393e2ec26703d038a4f9bb7c34
+          ref: 065db649f1bc29b7fdf573bd603085adba96743f
           path: application
           persist-credentials: false
       - uses: actions/checkout@v4
@@ -26,11 +29,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+          cache: pip
+          cache-dependency-path: application/pyproject.toml
       - name: Install and test exact collector revision
         working-directory: application
         run: |
           python -m pip install -e '.[dev]'
-          python -m pytest tests/test_monitor.py tests/test_unified_sources.py tests/test_unified_ui.py -q
+          python -m pytest tests/test_monitor.py tests/test_unified_sources.py tests/test_unified_ui.py tests/test_public_platform.py -q
       - name: Collect bounded public observations
         working-directory: application
         run: python -m saferev.monitor ../observations/monitor.json
