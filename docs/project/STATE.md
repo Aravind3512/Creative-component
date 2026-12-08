@@ -1,3 +1,7 @@
+## December 8 — Visual project review delivered
+
+Separate Spaces deck page_e1b7fb01780881918d13bfa062ec07bb contains 16 slides and notes, 26:50 planned with one handoff. Slide 4 maps four source families through collection, version storage, queued model stages, host checks, catalog and public snapshot. Five timed future-work steps close the deck. Source, speaker guide and verified diagram render are under outputs/presentations/demo3_review/. Reviewed the montage and diagram and checked notes on all slides. Next: rehearse both presenter sections.
+
 ## December 8 — Final Demo 3 story
 
 The open revised Spaces deck now contains 17 slides, a 27:55 planned two-speaker route and five closing future-work steps. Two comments on the public status and discussion slides informed the rewrite. The Iowa pair anchors the talk, while controlled integration and historical model cases retain separate evidence labels. The saved 17-slide montage was inspected. Source and rehearsal notes: outputs/presentations/demo3_story/. Timing and future durations are estimates. Next: rehearse the two-person walkthrough.
