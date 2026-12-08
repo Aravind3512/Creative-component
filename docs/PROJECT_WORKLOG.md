@@ -2,6 +2,10 @@
 
 Project status and worklog. Existing internal prototype/package name: SafeRev.
 
+## December 8 — Expanded Demo 3 talk for fast delivery
+
+The previous 16-slide deck had at most 2,722 words before excluding presenter directions. The same Spaces page now has 26 slides, 13 per presenter. Ten distinct evidence exhibits cover acquisition, source ordering, scoped comparison, recovery, authored scorecards, historical timeout, finite qualification and frontend checks. The latest comment asked for rough future-work points, so the close has five points without a timeline. Every saved notes field matched the bullet guide in outputs/presentations/demo3_expanded/. Excluding optional details and citations, 5,068 words give 28:09 at 180 wpm, or 25:20 if 10% more core content is skipped. Timing is modeled, not rehearsed. Reviewed the saved full montage. Next: team timed rehearsal.
+
 ## December 8 — Visual project review delivered
 
 Separate Spaces deck page_e1b7fb01780881918d13bfa062ec07bb contains 16 slides and notes, 26:50 planned with one handoff. Slide 4 maps four source families through collection, version storage, queued model stages, host checks, catalog and public snapshot. Five timed future-work steps close the deck. Source, speaker guide and verified diagram render are under outputs/presentations/demo3_review/. Reviewed the montage and diagram and checked notes on all slides. Next: rehearse both presenter sections.
