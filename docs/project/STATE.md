@@ -1,3 +1,21 @@
+## December 8 — Demo 3 presentation revised after slide comments
+
+The user clarified that six comments were on the earlier 29-slide Spaces deck, not
+on the attached ten-slide PPTX. All six were read and mapped to their slides.
+A new 31-slide native Spaces deck `page_775a208b6eac819190db4d1a91a2444a`
+uses the attached PPTX as a navy/teal design reference with a white background
+throughout. It has 26 main slides, a 28:50 plan (Sai 13:30, Aravind 15:20), and
+five optional evidence/Q&A slides. The revision removes repeated section kickers
+and status ribbons, defines source metrics, groups remaining gates late, adds
+communication, GitLab and team/next-step content, and preserves factual limits.
+Prompt, comment-response trace, source content, builder, figures and speaker guide
+are under `outputs/presentations/demo3_revision_2026-12-08/`. All 31 slides and
+notes rendered in the live artifact; montage was visually inspected. No application
+checks, collection, inference, deployment, GitLab action or research-gate changes
+were made. Existing unrelated local database, raw captures and documentation edits
+remain untouched. Next immediate step: team rehearsal and factual review of any
+new Nova/hosted/GitLab outcome before the live presentation.
+
 ## December 8 — Demo 3 final presentation delivered
 
 Series presentation-only workflow in the existing checkout/branch
