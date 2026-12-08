@@ -9038,3 +9038,30 @@ is unchanged in this final documentation/trigger checkpoint. No deployment occur
 Next immediate step: review draft PR, then adopt its code for hosting only under
 explicit deployment authority; remaining main lint/type and ablation boundary debt
 are separate bounded follow-ups.
+
+## December 8 — Detailed post-Demo2 PDF presentation brief
+
+Goal: deliver one PDF with pictures, a detailed new-chat prompt, slide allocation,
+substantial post-Demo2 integration/debugging/frontend work, limitations and workarounds.
+User selected Sai/Aravind delivery,23minutes content plus2minutes Q&A, and six hours
+as our project operating limit. User accepted verified live-site plus labeled preview
+pictures. Work stays on a new presentation branch; no changes to frontend PR4.
+
+Authored deliverables/presentation_brief_2026-12-08/:44pagePDF, detailed source,
+builder,verification and13retained image assets. Includes19slide blueprints,
+2,900spoken-note words, timing totals690/690/120seconds,20minute shortcut,
+master prompt, limitations, FAQ and source ledger. Fresh browser capture verified
+older hosted zero-record shell; preview uses existing dated public snapshot and
+explicit stale status. Original Demo1architecture and Demo2comparison/host/scorecard
+pages rendered from user-owned PDFs; archived Q2 image remains labeled historical.
+O1 experiment predates Demo2 and is not misreported as new model research.
+
+Verification:44finalPDF pages rendered with bundled Poppler; all reviewed in contact
+sheets, selected enlarged pages inspected, final schedule header wrapping corrected.
+Text inspection finds zero words outside page bounds;10,535extractedwords and13figures.
+No clipping/overlap observed. PDFSHA121e5242cdf9635ff5b18e2ec05a97f9aaad83e26fc7f9c58c96b428795a2c66.
+Source browsing required no account changes, GPU/model call, collection campaign,
+reserved data, hosting change, new chat or actual slide creation. Owned local preview
+was stopped. Original user data and dirty files preserved. Next immediate step:
+download PDF and provide it to the new presentation chat; verify any newer runtime
+or hosting claim before changing the dated narrative.

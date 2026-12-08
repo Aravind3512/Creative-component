@@ -1,0 +1,21 @@
+{
+  "file": "SafeRev_Post_Demo2_Presentation_Brief.pdf",
+  "pages": 44,
+  "extracted_word_count": 10535,
+  "spoken_notes_words": 2900,
+  "timing_seconds": 1500,
+  "sai_seconds": 690,
+  "aravind_seconds": 690,
+  "figures": 13,
+  "sha256": "121e5242cdf9635ff5b18e2ec05a97f9aaad83e26fc7f9c58c96b428795a2c66",
+  "built_at": "December 08, 2026 | 10:49 CST",
+  "status": "VERIFIED",
+  "rendered_pages": 44,
+  "visual_review": "All pages inspected through contact sheets; representative text/figure pages and final timing page inspected enlarged",
+  "out_of_bounds_words": 0,
+  "source_screenshots": "3 freshly captured hosted pages; 5 tested-preview screenshots; 4 original Demo reference renders; 1 archived Q2 picture",
+  "new_model_calls": 0,
+  "new_source_collection": 0,
+  "slides_created": false,
+  "new_chat_created": false
+}

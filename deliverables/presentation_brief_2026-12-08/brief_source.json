@@ -1,0 +1,584 @@
+{
+  "prompt": [
+    [
+      "Your assignment",
+      "You are preparing an academic project presentation for Sai Ujwal and Aravind Adari, Team SC_CC_1, for the Iowa State University M.S. in Artificial Intelligence creative component. The project is \"Can Language Models Understand What an Update Actually Changes?\" The implemented package is called SafeRev. Use this PDF as the presentation brief and evidence pack. Continue the existing project rather than inventing a replacement product. The requested output in this new chat is a polished presentation with speaker notes, using the slide sequence and pictures embedded here. This PDF itself is a planning document, not a completed slide deck. Do not turn the presentation task into additional software development, infrastructure activation, data collection, model inference, or a new research experiment."
+    ],
+    [
+      "Audience, duration and presenters",
+      "Assume a technically informed academic audience: a faculty evaluator, project client, and classmates who have seen the previous demonstrations but have not followed every implementation detail. Explain why engineering decisions matter to the research question. Plan 23 minutes of spoken content and two minutes for audience questions. Slides 1-9 belong to Sai and total 11 minutes 30 seconds. Slides 10-18 belong to Aravind and total 11 minutes 30 seconds. Slide 19 reserves two minutes for questions. Preserve the handoff rather than alternating presenters on every slide. Include the marked 20-minute shortcut as a backup, not as the default. Aim for a calm, rehearsable delivery at about 120-130 spoken words per minute. Do not fill the time with a dense list of function names or test totals."
+    ],
+    [
+      "Narrative and central argument",
+      "The central story is the substantial work after Demo 2: moving from an inspectable local prototype toward a reliable platform with independent collection, durable processing, finite GPU jobs, a hosted read-only interface, broader source coverage, and clearer result presentation. Open with a short reminder of the original problem: an update may change one estimate while leaving location and scope unchanged. Then show what already existed at Demo 2, what has changed since, which problems were encountered, what corrections were made, and which limitations remain. The conclusion should be that the evidence path and user experience are stronger, while real-model qualification and the original study still have unmet gates. Do not make completion of the research study the climax because it has not been established."
+    ],
+    [
+      "Preserve the baseline accurately",
+      "Demo 1 already covered four-source ingestion, raw evidence, structured LLM analysis, and inspectable history. Demo 2 already covered source relationships, scoped claims, a guarded transaction, separate proposal and verification stages, restart-safe history, five planned comparison methods, authored scorecards, an Iowa road-work comparison, and retained failed model attempts. Use the original decks as baseline references, not as a source of supposedly new post-Demo-2 accomplishments. The October 20 O1 model run predates Demo 2. What is new in the latest frontend work is making its saved responses visible in a clear public presentation. Similarly, the real Iowa pair and its date changes are a retained development example, not a newly collected benchmark or a newly successful model experiment."
+    ],
+    [
+      "Evidence and status labels",
+      "Every important claim must carry a status that a reviewer can understand: historical baseline, implemented and tested locally, verified in GitHub Actions, observed in source collection, observed on the hosted website, or planned/unverified. Keep these categories distinct on the slide and in the notes. A passing software test does not prove semantic accuracy. A successful HTTP response does not prove source freshness. An explicit CAP reference is a source-declared relationship, not an authenticated complete chain. Matching a quotation proves source presence, not that a proposed state change is justified. Model annotations and separate model verification are silver judgments; they are not human gold or independent accuracy measurements. Do not erase failed attempts, turn timeouts into deferrals, or imply that verification approval overrides the host."
+    ],
+    [
+      "What the live website actually shows",
+      "The verified hosted address is https://saferev-sc-cc-1.streamlit.app/. During this brief's capture, it showed the older five-page interface, an empty published snapshot dated December 7, zero published records, runtime NOT QUALIFIED, and study NOT RUN. Use the three hosted screenshots as evidence of that state. The newer seven-page frontend, broader monitoring views, and visible historical LLM cases are demonstrated in a tested local preview from draft PR #4. Caption those pictures as \"Tested preview - not the currently hosted site.\" Do not place a preview image under a \"Live deployment complete\" heading. The preview uses an explicitly dated retained public observation snapshot and displays stale status; it does not fetch new source data or run an LLM during the capture. If deployment status is rechecked in the new chat and changes, update the caption only after direct verification."
+    ],
+    [
+      "What the LLM evidence supports",
+      "There are actual saved qwen3:4b responses from the October 20 O1 run on two authored inputs. Four calls completed: annotation and separate verification for each case. In the unchanged MONITOR case, the model proposed APPLY/REPLACE and the verifier returned SUPPORTED, but the host rejected the replacement as non-executable because the content did not change. In the PREPARE-to-EVACUATE case, the host accepted an assessment only; execution was not authorized and the recorded value stayed PREPARE. Both before/after catalog hashes are equal. Present these as useful observations about system safeguards and the limits of model agreement. Do not report a success percentage, model accuracy, live emergency interpretation, or a completed operational study. Preserve the exact short saved response text if quoting it; do not improve its wording and call the edited text model output."
+    ],
+    [
+      "Nova and the six-hour operating constraint",
+      "Explain Nova as a batch compute resource managed by Slurm, not as the permanent website server. Access, model staging, runtime qualification, and an actual inference result are different milestones. Describe the retained staging failure accurately: the containerized Ollama process listened at its default address/port while the wrapper expected loopback port 11435. The correction explicitly forwards host and model-path settings through APPTAINERENV_ variables. Local syntax checks and a submitted retry do not prove that the retry completed or that inference succeeded. This presentation uses a maximum six-hour window as our project operating constraint, as confirmed by the presenters. Do not call it a universal Iowa State University server policy. Official documentation describes scheduler- and account-dependent resources; actual allocation rules must be checked for the selected queue. The implemented finite demo is narrower: a two-hour plan, no more than two 30-minute GPU jobs, and at most ten model calls."
+    ],
+    [
+      "Workarounds and tradeoffs",
+      "Show why short compute access does not require the website to disappear when a GPU job ends. Collection, storage, analysis, and publication can run independently. Durable queues keep work pending when a GPU is unavailable. Immutable input identities and retained stage outcomes help avoid duplicate work. Saved sanitized results can be served without a running model. Bounded jobs, exact manifests, call reservations, explicit failure records, and no blind retries keep operational behavior inspectable. Some of these boundaries have been tested locally or with disposable PostgreSQL; actual managed-service operation and complete real-model qualification remain separate gates. Present these as implemented mechanisms with remaining operational validation, rather than claiming a fully unattended production service."
+    ],
+    [
+      "Design and slide composition",
+      "Use a modern but restrained scientific application style: navy headings, teal accents, white or very light backgrounds, consistent spacing, readable diagrams, and limited text. Preserve the original project identity rather than adopting unrelated branding. Use 16:9 slides. Prefer one evidence-backed message per slide and no more than three or four concise bullets. Place detailed explanation in speaker notes. Use actual screenshots from the image gallery and clearly explain their status. Give old-demo images a \"Demo 1 baseline\" or \"Demo 2 baseline\" caption. Give diagrams a legend distinguishing implemented boundaries from proposed operational connections. Avoid decorative stock images, fake terminals, fabricated dashboards, invented accuracy graphs, and giant raw JSON screenshots. Crop or enlarge important regions only if the labels and relevant status remain readable and the source image remains available."
+    ],
+    [
+      "Required final presentation content",
+      "Follow the 19-slide timing table in this PDF. Include the source-to-observation workflow, retained history, bounded HTTP and child acquisition, durable operational ledger, source-specific time semantics, Nova staging and finite admission, frontend restructuring, hosted-versus-preview comparison, historical LLM cases, engineering verification, limitations, and next steps. For bug examples use trigger, observed failure, correction, and remaining limit. The regression evidence includes 1,681 local tests passing, one platform skip, 21 subtests, and 83 focused tests passing in GitHub Actions on Python 3.11. The broader candidate still has 143 Ruff findings and 139 pre-existing strict-Mypy diagnostics; do not call the repository universally clean. Keep these findings separate from the checks that passed for changed frontend files and the new historical-results module."
+    ],
+    [
+      "Completion requirements for the new chat",
+      "Before finalizing slides, reconcile important status claims against the embedded sources and any newly supplied evidence. Ask only for a missing fact that changes a material claim. Do not assume that a laptop's files, installed skills, local server, current session, or private data are available in another chat. The PDF contains the necessary story, pictures, timing, notes, and references so it can be used without the old conversation. If a needed source is unavailable, retain the limitation and use the supplied screenshot instead of fabricating an updated result. Check every slide for readable text, useful pictures, correct presenter allocation, and honest status labels. Provide a rehearsable speaker script and a screenshot-based demonstration fallback. Do not run old stopped experiments or access reserved evaluation data merely to make the presentation more impressive."
+    ]
+  ],
+  "slides": [
+    [
+      "From guarded prototype to an inspectable platform",
+      "Sai",
+      30,
+      [
+        "Can language models understand what an update actually changes?",
+        "SafeRev: progress after Demo 2",
+        "Sai Ujwal and Aravind Adari | SC_CC_1"
+      ],
+      "Our project asks whether a language model can identify the particular information an update supports changing, while preserving facts that the update does not change. Today we focus on the substantial work after Demo 2: operational integration, Nova preparation, source monitoring, frontend improvements, and the failures that shaped those decisions. We will distinguish software that is implemented and tested from operational results that still require qualification. The aim is to show a clearer and more reliable evidence path, not to claim that the original research study is complete.",
+      "Use a simple source-update-to-recorded-state diagram. The formal project title is the headline; avoid a busy cover collage.",
+      "First, we will establish what was already available at Demo 2.",
+      "Demo 1 PDF; Demo 2 PDF; current shared state."
+    ],
+    [
+      "Where Demo 2 ended",
+      "Sai",
+      60,
+      [
+        "Four sources, scoped claims, and retained evidence",
+        "Separate proposal, verification, and host validation",
+        "Real-source comparison and authored scorecards; research gates remained open"
+      ],
+      "Demo 2 had already moved beyond a single-alert summary. We could inspect four source families, retain raw evidence, connect source-declared versions, represent claims with explicit scope, and compare a guarded proposal with the resulting recorded state. The demonstration included one bounded Iowa road-work comparison and authored outcome scorecards. It also retained unsuccessful model attempts instead of hiding them. Those capabilities are the baseline for this presentation, not new achievements we are counting again. In particular, the original study still needed source coverage, frozen evaluation inputs, isolated reference production, and a qualified runtime. Our post-Demo-2 work addresses the engineering dependencies around that research path: reliable handoff between components, finite compute operation, durable state, and a frontend that tells the user what evidence is actually available. This distinction matters because a more polished application should not make an incomplete experiment look finished.",
+      "Figures 9-12: original Demo architecture, source comparison, host guards, and scorecard. Use at most two thumbnails on the actual slide.",
+      "The next slide separates the newer work into concrete increments.",
+      "Demo 2 slides 3, 11, 13-18, 22 and technical backups."
+    ],
+    [
+      "What changed after Demo 2",
+      "Sai",
+      75,
+      [
+        "November: durable operational foundation and public-runtime boundaries",
+        "December 4-7: end-to-end controls and finite Nova demo preparation",
+        "December 8: monitoring coverage, unified UI, and visible historical responses"
+      ],
+      "The work since Demo 2 is best understood as three engineering increments. First, the November work developed a public-platform foundation alongside private operational boundaries: raw retention, intake, a shared execution ledger, and a read-only public projection. Second, the December 4 finalization work connected root and child acquisition, prepared source bundles, local queues, authored model stages, revision history, and evaluation controls. This gave us a usable offline end-to-end path without waiting for every research-data gate to close. The December 7 work added a narrowly bounded Nova presentation route and a hosted public shell. Finally, the December 8 changes expanded source monitoring, improved temporal and scope handling, consolidated the frontend, and made saved LLM responses inspectable. These milestones have different evidence levels. Local controls prove software composition; GitHub collection proves observations were published; a hosted browser proves what a visitor sees. None of those alone proves real-model semantic correctness or completion of the benchmark.",
+      "Create a dated timeline with three rows and status tags. Put \"local tested\", \"source collection observed\", or \"hosted verified\" beside the relevant item.",
+      "The architectural change behind these increments is separating independent clocks.",
+      "November 22-23 and December 4/7 worklog entries; MONITOR_WORKLOG; frontend PR #4."
+    ],
+    [
+      "Three independent clocks",
+      "Sai",
+      90,
+      [
+        "Collection clock: bounded source observations",
+        "Compute clock: finite model jobs when resources are allocated",
+        "Website clock: serve the latest reviewed snapshot"
+      ],
+      "An important post-Demo-2 design decision was to separate collection, model processing, and the website. A visitor opening Streamlit should not be responsible for keeping a collector alive, and the website should not require a GPU to remain allocated. The collection clock gathers bounded source observations and records outcomes. The compute clock processes admitted work in finite jobs when the scheduler makes resources available. The website clock serves a sanitized read-only result or explicitly reports that qualified results are unavailable. Between those clocks, durable storage provides the handoff. This design addresses the practical limits of university computing: jobs can wait in a queue, time out, or end when their allocation expires. Ending a GPU allocation should leave an inspectable receipt rather than erase the public result. The scheduled source-only monitoring route is already observed in GitHub Actions. The full operational model and managed-service path still need their own admission and target-environment evidence. We therefore label each connection as tested, observed, or pending rather than drawing every arrow as an active production service.",
+      "Use the three-clock diagram on the executive snapshot page. Make the GPU path visually separate from the public web host.",
+      "Durability is what allows those clocks to operate independently.",
+      "deploy/NOVA_READINESS.md; operations campaign/store/publication boundaries; monitoring workflow."
+    ],
+    [
+      "Durable evidence and work queues",
+      "Sai",
+      90,
+      [
+        "Retain source bytes and provenance before processing",
+        "Record reservations, leases, stages, and outcomes",
+        "Preserve failures and avoid duplicate application"
+      ],
+      "The operational work is not just a new screen. It adds explicit boundaries for retaining source material, preparing a validated bundle, assigning a work item, and recording each processing stage. The local ledger provides an inspectable reference implementation, while the PostgreSQL adapter and disposable integration tests exercise transaction and permission contracts. An item can be pending, running, rejected, deferred, failed, or completed; those states are different from an externally established real-world condition. Raw attempts and parsed outcomes are retained separately, so a parser failure does not silently become a replacement answer. Host validation also checks the expected old state before recording an update, which helps prevent a stale worker from overwriting a newer catalog value. Restart behavior is important here: completed stages should be identifiable, and an ambiguous attempt must remain visible rather than being retried blindly. The remaining limitation is deployment evidence. A successful local database contract test does not establish cross-host durability, actual Supabase policies, or real service recovery. The implementation gives us a foundation to validate those properties explicitly.",
+      "Show an evidence bundle flowing into pending work, retained stages, and a final receipt. Use short labels rather than SQL schemas.",
+      "Before a queue item exists, the source acquisition itself must be bounded and bound to its evidence.",
+      "December 4 local finalization report; private PostgreSQL execution and intake tests."
+    ],
+    [
+      "Bounded acquisition and exact handoff",
+      "Sai",
+      75,
+      [
+        "Bind root captures to exact receipts and code pins",
+        "Treat NWS CAP-body retrieval as a separately bounded child step",
+        "Keep partial and unknown outcomes explicit"
+      ],
+      "The newer collection integration separates the root feed response from additional source material needed to interpret a selected record. An NWS index can advertise alert bodies, but fetching those bodies is additional work with its own request and byte cost. The child acquisition path therefore binds a selected proposal to terminal parent evidence and separate finite reservations. Exact source bytes, decoder behavior, campaign identity, and prepared-bundle verification stay connected across the handoff. This matters when a feed is partial, a request is interrupted, or the saved source context differs from the proposed input. Unknown work is not automatically treated as successful or free to repeat. The integrated offline pipeline exercised this composition with controlled transports and authored revision stages. It did not create a new always-on feed service, conduct a fresh research campaign, or authorize model use of reserved data. The practical improvement is that a later operational deployment has clearer, testable boundaries for what it fetched, retained, and handed onward.",
+      "Show root feed -> selected child bodies -> verified bundle -> intake queue. Mark offline controlled transport evidence explicitly.",
+      "We also found that an overly small monitoring sample hid much of the usable source coverage.",
+      "operations child/root preparation boundaries; outputs/code_finalization_2026-12-04/."
+    ],
+    [
+      "From a small sample to broader monitoring",
+      "Sai",
+      75,
+      [
+        "Current-feed safety ceilings increased to 1,000 records",
+        "IPAWS remains a delayed 100-record archive page",
+        "Counts distinguish inspected, rejected, retained, and distinct identities"
+      ],
+      "The first monitoring version sampled only twenty records per source. Actual responses showed why that was misleading as a user experience: the weather and Iowa road-work envelopes contained hundreds of entries. The newer collector inspects up to one thousand records for current feeds and one hundred records for the delayed IPAWS archive page, within existing byte and timeout bounds. A verified December 8 collection inspected 467 NWS entries and retained 466, retained 510 Iowa records, and retained 108 MBTA observations with four projection-size rejections. IPAWS returned one hundred archive entries and explicitly reached its page ceiling. These are source observations, not nationwide hazard counts. The retained snapshot at that verification contained 1,561 versions across 1,390 identities. The screenshots in this brief use an earlier dated public snapshot, so their counts are smaller and must not be mixed with the later run. The key improvement is transparent accounting: coverage limits, excluded records, compacted scope, rejected records, identities, and retained versions are shown separately.",
+      "Use a small four-source results table and the monitoring screenshot. Put the snapshot timestamp beside every number.",
+      "Expanding coverage also exposed errors in how time, absence, and source scope were explained.",
+      "GitHub monitoring run 48098733191; immutable observation snapshot 6b963dea; monitor worklog."
+    ],
+    [
+      "Correctness fixes in source interpretation",
+      "Sai",
+      90,
+      [
+        "Expiration and disappearance do not prove resolution",
+        "Older source timestamps cannot replace newer observations",
+        "Representation changes and scope previews remain explicit"
+      ],
+      "Several fixes concerned interpretation rather than network availability. For weather, message expiration can mean that a refresh is due; it does not independently prove that the hazard ended. A message may still appear in the current active index. For transit, the feed timestamp is a carrier clock, not the issue time of every individual alert, and declared display periods need separate handling. For road work, estimated windows and a missing event_status cannot be converted into a confirmed completion state. We also prevented older source timestamps from replacing newer retained observations. Another subtle issue was representation migration: switching from a CAP-derived projection to an NWS GeoJSON index can change fields even when there is no demonstrated semantic revision. Those comparisons are labeled noncomparable. Large transit affected-entity lists can be represented by a bounded preview, exact count, and digest, while remaining oversized projections are counted as rejections. These corrections improve what the interface communicates, but do not remove upstream coverage gaps or turn every retained observation into verified operational truth.",
+      "Use a three-column table: misleading inference, implemented correction, remaining limit. Avoid presenting old Demo 2 fixes as newly introduced work.",
+      "We can now inspect those distinctions directly in the source-history view.",
+      "public_sources.py; monitor.py; tests/test_monitor.py; source-specific regressions."
+    ],
+    [
+      "Walk through retained observations and history",
+      "Sai",
+      105,
+      [
+        "Filter by source, geography, status, and text",
+        "Inspect identity, source time, collection time, and structured fields",
+        "Read history and explicit references without inventing event merges"
+      ],
+      "This is the first short walkthrough, using saved screenshots rather than depending on the network during the presentation. Start with the tested monitoring view. Explain the data origin and the displayed snapshot time before mentioning any count. The saved preview is deliberately stale at capture time, so unknown or stale is the correct status; it is not evidence that every source currently has zero issues. Then identify the source filters, search field, status/history selector, and paging controls. Paging affects what the user sees, not the collector's acquisition ceiling. Select one retained identity and follow its source time, observation time, structured fields, and timeline. If explicit CAP predecessor references are available, describe them as source-declared links, not as an authenticated complete event history. Use the original Iowa comparison to illustrate a supported change in declared dates while vehicle impact remains the same and event status is absent. That comparison is historical and deterministic; it is not a fresh model outcome. This walkthrough connects the data-accounting improvements to the research question: which field changed, which did not, and which cannot be established. Aravind will now explain the compute and frontend integration around that evidence path.",
+      "Use Figures 5 and 10. Point to source versus collection time, stale warning, and unchanged vehicle impact. Keep the walkthrough within 1:45.",
+      "Presenter handoff: Aravind begins the Nova and user-facing result story.",
+      "Dated public bootstrap snapshot; original Iowa development comparison; tested monitor UI."
+    ],
+    [
+      "Nova is a finite compute worker",
+      "Aravind",
+      75,
+      [
+        "Login, scheduler allocation, model staging, and qualification are distinct",
+        "Do not run inference on the login node",
+        "The website does not depend on an active GPU allocation"
+      ],
+      "Nova is the university computing resource we prepared for model processing. It is not the permanent public website server. Logging in establishes access, while Slurm decides which compute resources a job receives and when the job can start. A model being available is another prerequisite, and successful qualification is another. Our retained readiness evidence included the instructional association, runtime modules, and GPU inventory. Direct agent SSH authentication did not succeed, so the user's OnDemand shell was used for staging. The private transfer bundle had an exact file inventory and checksums, and the user verified those files before submitting a CPU staging job. That is meaningful setup progress, but a submission receipt is not proof of a completed stage or an inference result. We also distinguish a login node from an allocated compute node: the presentation route refuses model dispatch without the expected Slurm allocation. Keeping Nova separate from the website lets the public interface remain available while analysis waits or a finite job ends.",
+      "Show access -> CPU staging -> qualification -> bounded real-pair processing. Label the verified and pending steps without an invented GPU-success screenshot.",
+      "The staging attempt exposed a concrete container configuration problem.",
+      "December 7 transfer worklog; finite_model.py; ISU Nova and Slurm documentation."
+    ],
+    [
+      "A Nova staging failure and its correction",
+      "Aravind",
+      75,
+      [
+        "Expected loopback 127.0.0.1:11435; container listened on its default port",
+        "The Ollama module wrapped Apptainer",
+        "Forward host and model-path variables explicitly into the container"
+      ],
+      "The first retained CPU staging attempt failed before a model pull was confirmed. The script expected Ollama on loopback port 11435, but the server log showed the containerized process listening at its default address and port. Inspecting the module wrapper revealed that Ollama was launched through Apptainer. Setting an ordinary shell variable was therefore not sufficient evidence that the container used it. The correction added APPTAINERENV_OLLAMA_HOST and APPTAINERENV_OLLAMA_MODELS so those settings explicitly override image defaults. The three Slurm scripts were syntax checked, the user applied the correction remotely, and a corrected CPU staging job was submitted. The retained project record does not yet establish the retry's final pins or a successful inference result, so we leave that status pending. The engineering lesson is to test the real launch boundary: shell, module wrapper, container environment, server listener, and client endpoint all have to agree. We should not explain this particular failure as a bad model answer or insufficient GPU capacity.",
+      "Use a clean before/after configuration diagram, not a fabricated terminal. Include exact variable names in the notes only if the slide becomes crowded.",
+      "The same preference for exact boundaries also controls model qualification and dispatch.",
+      "Worklog: stage job 18161974 failed; corrected staging retry 18162278 pending; deploy/nova scripts."
+    ],
+    [
+      "Finite model admission and guarded results",
+      "Aravind",
+      75,
+      [
+        "Pin runtime, model, source pair, resources, and time window",
+        "Four qualification cases precede one admitted development pair",
+        "Reserve attempts; retain raw output; host decides what can be recorded"
+      ],
+      "The finite presentation path makes the proposed workload concrete before a model call. It pins the runtime binary, model digest, source-pair certificate, account, GPU resources, and time window. Its plan is limited to two hours, no more than two thirty-minute GPU jobs, and at most ten calls: eight calls for four authored qualification cases, followed by at most two calls for one real development pair if qualification passes. Negative verifier cases check whether the separate review can reject a wrong candidate. Calls are reserved durably before dispatch, raw responses are retained before parsing, and a failed or unknown attempt is not silently resampled. Annotation and verification still do not grant execution permission. The host checks source binding, expected old values, scope, and final state transitions. Local tests exercised this software with a deterministic transport; they did not qualify a real Nova runtime. Those controls remain useful even when the actual model is unavailable, because they make the conditions for a future real result reviewable.",
+      "Use a bounded pipeline with a visible qualification gate and a separate host gate. Distinguish software verification from runtime qualification.",
+      "The frontend must communicate those boundaries without hiding useful historical evidence.",
+      "Finite presentation implementation and tests; deploy/nova/PRESENTATION_RELEASE.md."
+    ],
+    [
+      "Restructuring the frontend around the research",
+      "Aravind",
+      75,
+      [
+        "Preserve monitoring, comparisons, demonstrations, and scorecards",
+        "Make LLM evidence visible from the homepage",
+        "Keep historical, authored, and qualified results distinct"
+      ],
+      "A major usability problem was that the LLM page opened on an empty qualified-results view. Even though the repository contained useful historical responses and demonstrations, a visitor could conclude that no research work was available. The refreshed interface keeps the earlier features while making the research path easier to discover. The homepage has a direct route to LLM results, the analysis page defaults to saved historical responses, and live qualification details are available without dominating the screen. The shared shell uses a restrained navy and teal style, readable cards, progressive disclosure, and responsive spacing. Source browsing and retained monitoring are still separate from qualified publication. The older minimal public export remains an explicit compatibility path rather than being silently replaced with operator functionality. The important improvement is clarity, not simply appearance: a user can see what came from a source, what a model proposed, what a separate verifier said, and what the host actually recorded. This version is tested in PR #4 and is not yet the hosted interface shown in the live screenshots.",
+      "Show the preview overview beside the hosted overview with unambiguous captions. Do not use the word \"live\" for both.",
+      "That distinction is visible in the next walkthrough.",
+      "Frontend PR #4; ui/unified.py; packaged historical result renderer; compatibility tests."
+    ],
+    [
+      "Hosted application versus tested preview",
+      "Aravind",
+      90,
+      [
+        "Hosted site: older interface, zero published records, NOT RUN study",
+        "Tested preview: broader monitoring and explicit historical model results",
+        "Deployment status and data freshness stay visible"
+      ],
+      "The two groups of pictures answer different questions. The hosted screenshots show what a visitor could actually access at the verified address: the older public shell, an empty published snapshot, and explicit not-qualified and not-run states. Those screens are not evidence that collection never occurred elsewhere; they describe that publication backend. The preview screenshots show the newer implementation using an existing dated public monitoring snapshot. It has source and status filters, retained versions, history, paging, and a clear historical LLM results view. Because that snapshot is old relative to capture time, the stale warning is meaningful and remains visible. We should not replace it with a green indicator merely to improve the presentation. Walk through the homepage research action, then the analysis view, then the distinction between a model proposal and recorded state. The website walkthrough is read-only: do not click retrieval controls, submit a Slurm job, or initiate inference during the talk. If the network fails, these pictures preserve the exact teaching points. Showing hosted and preview states honestly also explains the next deployment task without claiming that task already happened.",
+      "Use Figures 1-8 as a short screenshot sequence. On the actual slide, use two large annotated crops and keep the remaining pictures as backups.",
+      "Now inspect one real saved model response pair in that preview.",
+      "Fresh hosted/browser capture; tested preview on b5289ac; dated bootstrap 2026-12-08T07:52:02Z."
+    ],
+    [
+      "Actual saved LLM responses: useful negative evidence",
+      "Aravind",
+      90,
+      [
+        "O1: two authored cases and four actual qwen3:4b responses",
+        "SUPPORTED verification did not override host rejection",
+        "Assessment-only acceptance did not change recorded state"
+      ],
+      "The new display contains actual saved model responses, not newly invented examples labeled as AI output. They come from the October 20 O1 experiment, which used two authored inputs and completed four calls. In the first case, the prior and new value were both MONITOR. The model nevertheless proposed APPLY with a REPLACE operation, and the separate verifier returned SUPPORTED. The host rejected that replacement because the content was unchanged. In the second case, the authored new value changed from PREPARE to EVACUATE. The model again proposed a replacement and verification was supportive, but the host accepted an assessment only. Execution was not authorized, so the catalog retained PREPARE. Equal before and after hashes support the unchanged-state claim. These cases demonstrate why separate verification is useful but insufficient, and why host-controlled execution remains necessary. The model experiment itself predates Demo 2; making its evidence visible and easier to interpret is the new frontend contribution. We do not convert two exposed authored cases into a model accuracy percentage, a qualified live service, or evidence of successful real-world emergency decisions.",
+      "Use the saved response summary and host-decision screenshot. Show prior, source, proposed action, verification, host outcome, and recorded value.",
+      "Engineering verification checks these display and execution boundaries, but also reveals remaining debt.",
+      "O1 summary and case results; exact envelope/result hashes in public_experiments_v1.json."
+    ],
+    [
+      "What passed, what failed, and what remains",
+      "Aravind",
+      75,
+      [
+        "1,681 local tests; 83 focused tests in GitHub Actions",
+        "Changed frontend lint and new-module strict typing pass",
+        "Broader lint and typing debt remains explicit"
+      ],
+      "The verification story should be concrete rather than a large unexplained test count. The full local regression suite passed 1,681 tests, with one platform skip and twenty-one subtests, including the available disposable PostgreSQL integration. After the final layout adjustment, the focused source, UI, publication, and historical-result checks passed eighty-three tests. GitHub Actions repeated that focused set on Python 3.11, and the new module's strict type check and changed-file lint check passed. The installed-wheel smoke also confirmed that the packaged historical JSON resource was available outside the source checkout. Failures during development were retained: one new test fixture omitted a required timestamp, and the initial wheel build lacked a build backend in the shared environment. Those were corrected without weakening validation or changing the shared environment. The broader review is still not universally green. Ruff findings fell from 211 on the inspected main baseline to 143 in the candidate; 139 existing strict-Mypy diagnostics remained unchanged. These are engineering results, not a semantic evaluation of the model.",
+      "Use a pass/remaining table with dates and workload labels, plus the CI link. Do not put a single giant \"all tests prove accuracy\" badge on the slide.",
+      "Those verified results let us state the limitations and workarounds precisely.",
+      "Local pytest/focused logs, main_review.json, package smoke, GitHub Actions 48106348745."
+    ],
+    [
+      "Limitations and the workarounds we are pursuing",
+      "Aravind",
+      90,
+      [
+        "Our compute window is at most six hours; allocations can also wait or end early",
+        "Keep collection, durable work, analysis, and publication independent",
+        "Qualify the runtime, finish coverage, and validate deployment before expansion"
+      ],
+      "Our project operates within a six-hour compute window. We are stating that as our operating constraint, not as a universal rule for every Iowa State server. The actual queue and account policies still need to be checked for any selected allocation, and the finite presentation jobs are deliberately shorter. The workaround is architectural: preserve source evidence, queue admitted work durably, run bounded analysis batches, and serve saved sanitized results after the GPU job ends. We do not need an indefinitely running model server to keep a read-only research website available. Other limitations remain. Source collection is bounded and provider-specific; IPAWS is a delayed archive; large transit scopes may be compacted or rejected; a stale snapshot cannot establish current conditions. Actual Nova qualification and a publishable real-model result are not established by the retained evidence. The original study still needs coverage, frozen inputs, and separate reference stages, while the main codebase has known lint and typing debt. These workarounds improve feasibility and inspectability, but they do not bypass access rules, erase uncertainty, or turn planned integration into demonstrated production operation.",
+      "Use the limitation/workaround matrix in the appendix. Give the six-hour statement its exact \"project operating constraint\" qualifier.",
+      "Close with the few next steps that follow directly from these limitations.",
+      "User-confirmed operating constraint; ISU Slurm guide; current state and remaining gates."
+    ],
+    [
+      "Next priorities and closing message",
+      "Aravind",
+      45,
+      [
+        "Adopt the reviewed frontend and verify the hosted branch",
+        "Complete finite runtime qualification and retain honest outcomes",
+        "Finish research coverage, reference gates, and reproducible evaluation"
+      ],
+      "The immediate priorities are to adopt the reviewed frontend for hosting and verify what visitors actually see, complete the finite runtime qualification using retained evidence, and continue the original research coverage and reference prerequisites. We also need to address the remaining main-code debt and the evidence-retention boundary in the newer ablation runner. The contribution since Demo 2 is a more usable and better connected platform, with clearer provenance and clearer limits. The website can show observations without pretending they are model judgments, and historical model judgments can be inspected without pretending they are qualified live results. The question remains whether a model changes the right facts while preserving the rest. Our engineering work makes that question more testable and its failures more visible.",
+      "A three-item next-step slide, ending with the formal research question. No new feature backlog or unsupported completion percentage.",
+      "Invite questions; both presenters can answer during the reserved two minutes.",
+      "PR #4; current architecture, shared state, and research gates."
+    ],
+    [
+      "Questions and discussion",
+      "Both",
+      120,
+      [
+        "What would count as a correct revision?",
+        "How does the system behave when compute is unavailable?",
+        "Which evidence would justify a stronger result claim?"
+      ],
+      "Reserve this time for audience questions rather than reading a new script. Sai can lead questions about sources, identity, scope, dataset coverage, and evidence. Aravind can lead questions about Nova, the frontend, deployment, model stages, and verification. If asked for a model accuracy score, explain that no independent semantic accuracy is established by the presented authored cases. If asked whether the new interface is live, distinguish the verified hosted shell from the tested PR preview. If asked about six hours, repeat that it is our project operating constraint and that actual scheduler policy depends on the allocation. Use the prepared answers in the appendix rather than improvising a claim of completion.",
+      "Keep only the project title and three discussion prompts. Have evidence and screenshot backups available.",
+      "End the presentation without initiating any live job or experiment.",
+      "This brief: limitations, evidence ledger, and Q&A appendix."
+    ]
+  ],
+  "limitations": [
+    [
+      "Finite compute access",
+      "Our project caps its operating window at six hours; the implemented presentation route uses a narrower two-hour plan and at most two 30-minute GPU jobs.",
+      "Use bounded batches, durable work records and saved results. Separate the website lifecycle from compute allocation.",
+      "Do not call six hours a universal ISU policy or imply the batch architecture is an always-on production service."
+    ],
+    [
+      "Queue delay and allocation loss",
+      "Slurm can leave work pending; available resources and queue/account policies determine allocation. Low-priority work can be displaced.",
+      "Keep work waiting durably, record attempt state, and handle interruptions explicitly. Inspect ambiguous attempts before any further dispatch.",
+      "Do not promise a GPU start time or automatically repeat a stopped attempt."
+    ],
+    [
+      "Nova runtime outcome",
+      "A container environment mismatch was diagnosed and corrected; the retained staging retry outcome and qualified inference receipt are not established.",
+      "Verify exact runtime/model pins and finite qualification receipts before expanding to a real pair.",
+      "Do not turn a submitted job or successful local mock into successful Nova inference."
+    ],
+    [
+      "Hosted frontend lag",
+      "The verified live address shows the older shell and empty qualified snapshot; PR #4 contains the newer tested research UI.",
+      "Adopt the reviewed branch, then verify the exact hosted release and publication backend. Until then use labeled screenshots.",
+      "Do not label preview pictures as live deployment or change hosting during the talk."
+    ],
+    [
+      "Source coverage and pagination",
+      "Current feeds have explicit ceilings; the IPAWS archive uses a bounded 100-record page. Agency feeds do not represent every nationwide issue.",
+      "Expose inspected/excluded/rejected counts and truncation. Implement source-specific incremental retrieval only with reviewed bounds.",
+      "Do not equate retained versions, distinct identities, latest observations and active hazards."
+    ],
+    [
+      "Time and lifecycle semantics",
+      "NWS refresh time, GTFS display periods, WZDx estimates, and historical archive time mean different things. Absence does not prove resolution.",
+      "Use source-specific labels, distinct source/collection clocks, stale warnings, and expected-state ordering.",
+      "Do not call an expired message a resolved hazard or a scheduled end a confirmed reopening."
+    ],
+    [
+      "Large affected scope",
+      "Some MBTA public projections exceed the size bound; compaction preserves counts and a digest while showing a preview.",
+      "Label previews incomplete, retain diagnostics and link to the agency. Investigate a representation that keeps useful scope within bounds.",
+      "Do not present a five-entity preview as the complete affected set."
+    ],
+    [
+      "Research evidence quality",
+      "O1 uses two exposed authored cases; the original study and independent reference prerequisites remain open. Model agreement is silver.",
+      "Complete required source coverage, freeze method/input/runtime choices, and use separate reference stages with retained disagreements.",
+      "Do not report a final accuracy percentage, independent gold labels or a completed benchmark."
+    ],
+    [
+      "Remaining code quality and ablation boundary",
+      "The candidate still has 143 Ruff findings and 139 unchanged strict-Mypy diagnostics. The newer ablation provider needs raw-response retention and bounded HTTP review.",
+      "Address bounded defects with regression evidence, preserve failed attempts, and keep the public UI from automatically running that development provider.",
+      "Do not call the entire repository clean because the changed frontend checks passed."
+    ],
+    [
+      "Public-repository exposure",
+      "Current repository visibility is public, unlike older private-repository wording. Research archives and history require a separate exposure review.",
+      "Review public contents and history, keep credentials and new private evidence out, and publish only reviewed presentation material.",
+      "Do not claim a completed security audit or expose private logs/accounts in presentation pictures."
+    ]
+  ],
+  "questions": [
+    [
+      "What is the research contribution beyond displaying public feeds?",
+      "The research question is about selective revision: identifying which supported facts should change, which unaffected claims should remain, and when missing context requires deferral. Feed browsing supplies evidence, while proposal, separate verification, host validation, and outcome scoring make the revision decision inspectable. The newer monitoring platform helps expose data and operational limits; it is not itself proof that an LLM understands an update."
+    ],
+    [
+      "Why not run everything inside Streamlit?",
+      "An interactive webpage has a different lifecycle from collection and GPU jobs. A visitor session can end or the host can sleep; a Slurm allocation can be delayed or expire. Separating these functions lets storage preserve work and results between them. The public interface stays read-only and can serve reviewed saved data without constructing a model client. Actual production durability and service permissions still require environment-specific validation."
+    ],
+    [
+      "Why use a second model pass if it can also be wrong?",
+      "A separate pass can expose disagreement and check a candidate against evidence, but it is not independent ground truth. The O1 unchanged-content case is a useful example: verification supported the candidate, but the host still rejected its non-executable replacement. This motivates layered checks rather than a claim that two agreeing model calls certify correctness. Reference quality and a frozen evaluation remain separate research requirements."
+    ],
+    [
+      "Did Nova successfully produce the real-pair result?",
+      "The evidence in this brief does not establish that. It establishes readiness observations, exact transfer checks, a failed staging job caused by container settings, a correction, and a submitted retry whose final receipt is not present in the retained status. The finite model route was tested locally with controlled transport. We should update this answer only if a retained qualified runtime and real result are supplied and verified."
+    ],
+    [
+      "Is six hours an Iowa State University policy?",
+      "We use six hours as our project operating limit. We are not asserting a universal policy for every university server. Slurm limits depend on queue, account and allocation, and official documentation provides examples with other durations. Our presentation implementation is narrower still: a two-hour plan, at most two 30-minute GPU jobs, and a ten-call ceiling. A new allocation needs its own checked resource and time limits."
+    ],
+    [
+      "What exactly are the LLM results shown?",
+      "They are four actual saved qwen3:4b responses from an October 20 run on two authored cases. One proposed unchanged-content replacement was rejected despite supportive verification. The other was assessment-only, so no catalog update occurred. They demonstrate retained model behavior and host controls, not current-feed analysis, independent accuracy, or successful real-world emergency action. Their newly visible presentation in the frontend is post-Demo-2 work; the experiment is historical."
+    ],
+    [
+      "Are 1,561 records all active hazards?",
+      "No. That number is retained versions in one inspected observation snapshot. It spans four source families, includes a delayed archive, and can contain multiple versions of one identity. The same snapshot had 1,390 distinct identities. Current-source membership, displayed activity periods, temporal validity, and independently established operational state are different quantities. The preview screenshots use an earlier dated snapshot and should be read with their own timestamps and counts."
+    ],
+    [
+      "What do the test results establish?",
+      "They establish the behavior of tested software paths under the recorded inputs and environment. The full local suite included disposable PostgreSQL integration and Streamlit tests; the focused GitHub set checked UI, source, publication, historical evidence and failure boundaries on Python 3.11. Tests do not prove every external service works, every target environment is supported, a model's meaning is correct, or the repository is free of all defects. Remaining lint/type diagnostics are explicitly retained."
+    ],
+    [
+      "What happens if the website or network fails during the talk?",
+      "Use the embedded screenshot sequence. Show the source and capture status caption before explaining the feature, then describe the same decisions that the interactive walkthrough would demonstrate. Do not switch to a fabricated populated dashboard or trigger retrieval/inference to fill the screen. The offline comparison and authored scorecard remain useful for explaining the method even when no qualified operational result is available."
+    ],
+    [
+      "What is the next highest-value step?",
+      "First adopt and verify the reviewed frontend on the intended host so the visible release matches its source. Then complete finite runtime qualification from exact retained receipts and continue the original source coverage and reference prerequisites. Address the remaining monitoring typing/lint and ablation retention/transport issues in bounded increments. The goal is stronger, reproducible evidence, not more features or a larger test number for its own sake."
+    ]
+  ],
+  "figures": [
+    [
+      "live-overview.jpg",
+      "Hosted website: Overview",
+      "HOSTED / VERIFIED",
+      "Fresh browser capture on December 8, 2026. This is the older live interface at saferev-sc-cc-1.streamlit.app. It shows zero published records; the published snapshot is dated December 7. Use on slides 13-14 to explain the deployment gap, not as a populated monitoring dashboard."
+    ],
+    [
+      "live-methods.jpg",
+      "Hosted website: Research & methods",
+      "HOSTED / VERIFIED",
+      "The real hosted methodology page explains collection, revision identification, proposal, separate verification and host-controlled publication. Its study status is NOT RUN. The screenshot is a website observation, not evidence of a completed model pipeline."
+    ],
+    [
+      "live-status.jpg",
+      "Hosted website: System status",
+      "HOSTED / VERIFIED",
+      "The real hosted page reports runtime NOT QUALIFIED, study NOT RUN, a file publication backend and zero published versions. These are publication states. They do not erase independently retained source observations or mean no upstream alerts exist."
+    ],
+    [
+      "preview-overview.jpg",
+      "Refreshed research workspace",
+      "TESTED PREVIEW / NOT HOSTED",
+      "Local browser capture of the reviewed frontend from PR #4. The retained public snapshot is explicitly dated 2026-12-08 07:52 UTC and stale at capture time. The screenshot shows new navigation and presentation, not live model inference or a new capture campaign."
+    ],
+    [
+      "preview-monitor.jpg",
+      "Broader source monitoring and filters",
+      "TESTED PREVIEW / DATED DATA",
+      "The preview uses the existing public bootstrap snapshot: 1,151 retained versions and 30 identities with versions. Its source counts differ from the later 15:52 UTC collection cited in the talk. Explain the snapshot timestamp and stale warning before discussing counts."
+    ],
+    [
+      "preview-llm.jpg",
+      "Historical LLM responses are visible by default",
+      "TESTED PREVIEW / HISTORICAL RESULTS",
+      "The view summarizes two controlled O1 cases, four actual model responses and zero applied changes. The original model calls occurred October 20, before Demo 2. The December 8 contribution is the validated, packaged and discoverable presentation of these retained results."
+    ],
+    [
+      "preview-host-decision.jpg",
+      "Model output versus the host outcome",
+      "TESTED PREVIEW / HISTORICAL RESULTS",
+      "Inspect actual saved annotation and verification separately from the host decision. The unchanged-content replacement was rejected despite SUPPORTED verification. Exact source/result/envelope provenance is available in the application; no new call occurred during capture."
+    ],
+    [
+      "preview-demo.jpg",
+      "Preserved Demo 2 comparison and demonstration",
+      "TESTED PREVIEW / ORIGINAL DEMO CONTENT",
+      "The newer interface preserves the original demonstration and the historical Iowa source comparison. The source date changes are deterministic observations, while ADD/REVISE/RETAIN/UNRESOLVED illustration remains authored. Do not call either a newly measured model result."
+    ],
+    [
+      "demo1-architecture.png",
+      "Original Demo 1 architecture",
+      "DEMO 1 / BASELINE REFERENCE",
+      "Rendered directly from page 4 of the user-owned original Demo 1 PDF. Use as a baseline picture only. Its proposed architecture and historical runtime wording do not establish the current deployment or override later evidence and user choices."
+    ],
+    [
+      "demo2-comparison.png",
+      "Original Iowa road-work comparison",
+      "DEMO 2 / HISTORICAL SOURCE EVIDENCE",
+      "Rendered directly from page 11 of the original Demo 2 PDF. It shows declared estimates changing while vehicle impact remains all-lanes-open and event_status is absent. It is a bounded development pair, not a complete history, new benchmark sample or qualified LLM result."
+    ],
+    [
+      "demo2-host-guards.png",
+      "Original host safeguards and O1 example",
+      "DEMO 2 / BASELINE REFERENCE",
+      "Rendered directly from page 14 of the original Demo 2 PDF. This demonstrates that host authority beyond model approval was already in the project. The newer work connects and presents these boundaries; do not count the underlying O1 run as new."
+    ],
+    [
+      "demo2-scorecard.png",
+      "Original authored outcome scorecard",
+      "DEMO 2 / AUTHORED CONTROL",
+      "Rendered directly from page 18 of the original Demo 2 PDF. Supplied outcomes illustrate missed changes and collateral edits. Ratios such as 1/1 required changes and 5/5 unaffected claims are authored scorer controls, not model accuracy."
+    ],
+    [
+      "historical-q2.jpg",
+      "Retained Q2 timeout inspection",
+      "HISTORICAL / FAILED MODEL ATTEMPT",
+      "Archived project UI image. The real-input annotation attempt timed out with zero response bytes; separate verification was not dispatched. Use as optional backup when discussing runtime feasibility. A timeout is not a semantic deferral or a completed answer."
+    ]
+  ],
+  "references": [
+    [
+      "R1",
+      "Original Demo 1 slides",
+      "deliverables/SafeRev_Current_2026-12-04/documents/presentation/SC_CC_1_demo1_slides.pdf",
+      "Baseline features and Figure 9; 14 pages. User-owned project material."
+    ],
+    [
+      "R2",
+      "Original Demo 2 slides and speaker notes",
+      "deliverables/SafeRev_Current_2026-12-04/documents/presentation/SC_CC_1_demo2_slides.pdf",
+      "Baseline, historical Iowa pair, host safeguards and scorecards; 36 pages including technical backups."
+    ],
+    [
+      "R3",
+      "Post-Demo-2 engineering history",
+      "docs/PROJECT_WORKLOG.md",
+      "November 22-23 and December 4/7/8 entries; exact tests, failures, local implementations and remaining gates."
+    ],
+    [
+      "R4",
+      "Current frontend review and safe historical presentation",
+      "https://github.com/Aravind3512/Creative-component/pull/4",
+      "Draft PR. Application source checkpoint 2bd13787; final documented branch head b5289ac7 at verification. Not deployed by this work."
+    ],
+    [
+      "R5",
+      "Focused frontend CI",
+      "https://github.com/Aravind3512/Creative-component/actions/runs/48106348745",
+      "Success on Python 3.11: changed-file Ruff, new-module strict Mypy and 83 tests, 4.36 seconds for pytest."
+    ],
+    [
+      "R6",
+      "Observed source monitoring collection",
+      "https://github.com/Aravind3512/Creative-component/actions/runs/48098733191",
+      "Collection and publication succeeded. Snapshot generated 2026-12-08T15:52:54Z; source counts shown in slide 7."
+    ],
+    [
+      "R7",
+      "Immutable inspected monitoring snapshot",
+      "https://github.com/Aravind3512/Creative-component/blob/6b963dea24ef919894a1da106ee327bd3da1b724/monitor.json",
+      "1,561 versions / 1,390 identities. Distinct from the earlier bootstrap used in preview pictures."
+    ],
+    [
+      "R8",
+      "O1 historical experiment result",
+      "https://github.com/Aravind3512/Creative-component/blob/87e807cc69fac1b6dd42d92981a61fc2a1842ed9/outputs/week_one_operational_o1/summary.json",
+      "Two exposed authored cases, four actual calls, no application or study authorization, semantic accuracy not measured."
+    ],
+    [
+      "R9",
+      "Finite Nova presentation release",
+      "deploy/nova/PRESENTATION_RELEASE.md",
+      "Exact finite software contract. A preparation/runbook is not a successful runtime receipt."
+    ],
+    [
+      "R10",
+      "Current hosted website",
+      "https://saferev-sc-cc-1.streamlit.app/",
+      "Fresh browser inspection and screenshots in this PDF show the older empty published shell."
+    ],
+    [
+      "R11",
+      "Iowa State Research IT: Nova",
+      "https://research.it.iastate.edu/nova",
+      "Official access, OnDemand, compute allocation and login-node guidance. Consult actual account/queue configuration for limits."
+    ],
+    [
+      "R12",
+      "Iowa State Research IT: Slurm",
+      "https://research.it.iastate.edu/guides/slurm",
+      "Official job/resource guidance; no universal six-hour maximum established by this general guide. Six hours in this talk is the user-selected project operating constraint."
+    ],
+    [
+      "R13",
+      "Local frontend verification artifacts",
+      "outputs/frontend_analysis_2026-12-08/",
+      "Full/focused tests, baseline comparison, installed package check and preview image. Tests are engineering evidence, not semantic accuracy."
+    ]
+  ]
+}

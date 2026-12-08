@@ -1,3 +1,27 @@
+## December 8 — Illustrated presentation handoff PDF delivered
+
+User requested a PDF only, for a new chat; no slide deck or chat creation.
+Final deliverable: deliverables/presentation_brief_2026-12-08/
+SafeRev_Post_Demo2_Presentation_Brief.pdf.44pages,13embedded pictures,10,535
+extracted words,2,900spoken-note words.19slide entries: Sai690seconds,
+Aravind690seconds,Q&A120seconds;25minutes total, plus20minute shortcut.
+Detailed new-chat prompt, post-Demo2 story, notes, limitations/workarounds,
+source ledger and original Demo1/2 visual references are embedded.
+
+Fresh hosted screenshots verify the older empty interface/NOT_QUALIFIED/NOT_RUN;
+new frontend screenshots are explicitly tested previews from PR4, using a dated
+stale public snapshot. O1 actual saved responses are historical/authored-input
+experiments, not new qualified model results. User selected six hours as a project
+operating constraint; no universal ISU server-limit claim is made. Nova retry
+completion remains unverified. No model/source requests, deployment or study access.
+
+All44pages rendered with Poppler; contact-sheet and enlarged visual review complete;
+zero out-of-bounds words in text checks. PDF SHA256 is recorded exactly in verification.json. Exact machine-readable verification
+and build source accompany the PDF. Work is isolated on codex/presentation-brief-dec08;
+frontend PR4 and original dirty checkout are preserved.
+Next immediate step: user downloads this PDF and supplies it to the intended new
+chat to prepare the presentation. No new inference or deployment is implied.
+
 ## December 8 — Frontend analysis visibility and current-main review
 
 Checkpoint: 2026-12-08 10:22 CST. Series work; owner: frontend analysis workflow. Isolated branch
