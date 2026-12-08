@@ -99,7 +99,7 @@ def test_public_pages_are_read_only_and_clearly_authored(public_data, monkeypatc
 
     monkeypatch.setattr(OperationalStore, "__init__", forbidden)
     monkeypatch.setattr(httpx.Client, "__init__", forbidden)
-    app = AppTest.from_file(str(ROOT / "public_app.py"), default_timeout=20).run()
+    app = AppTest.from_file(str(ROOT / "legacy_public_app.py"), default_timeout=20).run()
     app.radio(key="public_page").set_value(page).run()
     assert not app.exception
     assert any("AUTHORED SOFTWARE PREVIEW" in item.value for item in app.warning)
@@ -114,7 +114,7 @@ def test_live_ui_refuses_authored_results(public_data, monkeypatch):
     _, _, path = public_data
     monkeypatch.setenv("SAFEREV_PUBLIC_SNAPSHOT", str(path))
     monkeypatch.setenv("SAFEREV_PUBLIC_MODE", "live")
-    app = AppTest.from_file(str(ROOT / "public_app.py"), default_timeout=20).run()
+    app = AppTest.from_file(str(ROOT / "legacy_public_app.py"), default_timeout=20).run()
     assert not app.exception
     assert any("could not be verified" in item.value for item in app.warning)
     assert not app.metric and not app.dataframe
@@ -128,7 +128,7 @@ def test_empty_public_app_does_not_open_store_or_generate_demo(tmp_path, monkeyp
     ):
         monkeypatch.delenv(key, raising=False)
     monkeypatch.setenv("SAFEREV_RESEARCH_DIR", str(tmp_path))
-    app = AppTest.from_file(str(ROOT / "public_app.py"), default_timeout=20).run()
+    app = AppTest.from_file(str(ROOT / "legacy_public_app.py"), default_timeout=20).run()
     assert not app.exception
     assert any("No data has been published" in item.value for item in app.info)
     assert not list(tmp_path.iterdir())
@@ -138,7 +138,7 @@ def test_source_filter_controls_view_and_empty_selection(public_data, monkeypatc
     _, _, path = public_data
     monkeypatch.setenv("SAFEREV_PUBLIC_SNAPSHOT", str(path))
     monkeypatch.setenv("SAFEREV_PUBLIC_MODE", "preview")
-    app = AppTest.from_file(str(ROOT / "public_app.py"), default_timeout=20).run()
+    app = AppTest.from_file(str(ROOT / "legacy_public_app.py"), default_timeout=20).run()
     app.multiselect(key="public_sources").set_value(["GTFS"]).run()
     assert app.metric[0].value == "2"
     app.multiselect(key="public_sources").set_value([]).run()
@@ -275,7 +275,7 @@ def test_public_export_excludes_stores_evidence_and_credentials_and_refuses_over
         hashlib.sha256((destination / name).read_bytes()).hexdigest() == sha
         for name, sha in manifest.items()
     )
-    assert (destination / "app.py").read_bytes() == (ROOT / "public_app.py").read_bytes()
+    assert (destination / "app.py").read_bytes() == (ROOT / "legacy_public_app.py").read_bytes()
     assert not any(name.startswith(("data/", "outputs/", ".git/")) for name in manifest)
     assert not any(
         "store.py" in name

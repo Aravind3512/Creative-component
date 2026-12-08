@@ -18,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 0ed4bed6d9c1adc0dd53fd8451e8e086de5a3074
+          ref: 45bcd986fb8b59bc247e6e4ba182fbaf103de560
           path: application
           persist-credentials: false
       - uses: actions/checkout@v4
@@ -35,7 +35,7 @@ jobs:
         working-directory: application
         run: |
           python -m pip install -e '.[dev]'
-          python -m pytest tests/test_monitor.py tests/test_unified_sources.py tests/test_unified_ui.py tests/test_public_platform.py tests/test_evidence_ablation.py -q
+          python -m pytest tests/test_monitor.py tests/test_unified_sources.py tests/test_unified_ui.py tests/test_public_platform.py tests/test_evidence_ablation.py tests/test_public_release.py -q
       - name: Collect bounded public observations
         working-directory: application
         run: |
