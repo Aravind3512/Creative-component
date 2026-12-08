@@ -18,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 63e371b8eecf6fae08c6a989d915f7422525e4a8
+          ref: 0ed4bed6d9c1adc0dd53fd8451e8e086de5a3074
           path: application
           persist-credentials: false
       - uses: actions/checkout@v4
