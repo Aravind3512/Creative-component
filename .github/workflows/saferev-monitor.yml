@@ -18,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 065db649f1bc29b7fdf573bd603085adba96743f
+          ref: 22e7a409aa6d11f91c5a538961b49d0943a740b5
           path: application
           persist-credentials: false
       - uses: actions/checkout@v4
@@ -38,7 +38,9 @@ jobs:
           python -m pytest tests/test_monitor.py tests/test_unified_sources.py tests/test_unified_ui.py tests/test_public_platform.py -q
       - name: Collect bounded public observations
         working-directory: application
-        run: python -m saferev.monitor ../observations/monitor.json
+        run: |
+          export SAFEREV_COLLECTOR_REVISION="$(git rev-parse HEAD)"
+          python -m saferev.monitor ../observations/monitor.json
       - uses: actions/upload-artifact@v4
         with:
           name: validated-monitor
