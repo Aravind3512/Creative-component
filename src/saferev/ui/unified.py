@@ -11,7 +11,7 @@ import streamlit as st
 from saferev.operations.contracts import FAMILIES, PublicSnapshot, PublishedRecord
 from saferev.operations.publication import read_snapshot, read_supabase_snapshot
 from saferev.ui.source_browser import render_sources
-from saferev.ui.monitor import render_monitor
+from saferev.ui.monitor import render_monitor, render_monitor_summary, render_worklog
 
 NAMES = {"NWS": "NWS Weather", "IPAWS": "FEMA Emergency Archive", "GTFS": "MBTA Transit",
          "WZDX": "Iowa Work Zones"}
@@ -146,7 +146,7 @@ def _record_card(record: PublishedRecord, key: str) -> None:
 
 
 def _overview(snapshot: PublicSnapshot, records: list[PublishedRecord]) -> None:
-    st.title("Understand what changed.")
+    st.subheader("Published research results")
     st.button("Open source monitoring", key="hero_monitor", on_click=_go, args=("Source monitoring",), type="primary")
     st.write("SafeRev compares versions of public alerts and explains which information was changed, preserved or left uncertain.")
     a, b = st.columns(2)
@@ -155,7 +155,7 @@ def _overview(snapshot: PublicSnapshot, records: list[PublishedRecord]) -> None:
     b.button("Browse published revision history", key="hero_methods", on_click=_go,
              args=("Alert explorer",), width="stretch")
     if not snapshot.records:
-        st.info("No data has been published yet. Source collection and model processing are configured separately. Original sources remain authoritative.")
+        st.info("No qualified research results have been published yet. Scheduled source observations appear above; they are not AI results.")
     elif not records:
         st.info("No versions match the current sidebar filters. Source coverage below is unfiltered.")
     st.caption("Current filtered view · source coverage below is unfiltered")
@@ -327,7 +327,7 @@ def render_public() -> None:
         st.caption("Public alert intelligence · Research platform")
         page = st.radio("Workspace", PAGES, format_func=lambda x: PAGE_NAMES[x], key="public_page")
         st.divider()
-        with st.expander("Alert filters", expanded=page in {"Alert explorer", "Change details"}):
+        with st.expander("Published research filters", expanded=page in {"Alert explorer", "Change details"}):
             if "public_sources" not in st.session_state:
                 st.session_state.public_sources = list(FAMILIES)
             families = st.multiselect("Source families", FAMILIES,
@@ -347,6 +347,12 @@ def render_public() -> None:
         st.divider()
         st.caption("SafeRev · Academic research prototype; original agencies remain authoritative.")
         return
+    if page == "Overview":
+        st.title("SafeRev · Source observations and research")
+        render_monitor_summary()
+    elif page == "Processing status":
+        st.title("Source collection and research status")
+        render_worklog()
     path = os.environ.get("SAFEREV_PUBLIC_SNAPSHOT", "")
     url = os.environ.get("SAFEREV_PUBLIC_SUPABASE_URL", "")
     key = os.environ.get("SAFEREV_PUBLIC_SUPABASE_KEY", "")

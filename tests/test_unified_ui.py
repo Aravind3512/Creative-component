@@ -8,6 +8,7 @@ def test_unified_navigation(monkeypatch):
         monkeypatch.delenv(key,raising=False)
     monkeypatch.setenv("SAFEREV_PUBLIC_BACKEND","file")
     monkeypatch.setenv("SAFEREV_PUBLIC_MODE","live")
+    monkeypatch.setenv("SAFEREV_MONITOR_FILE", str(ROOT/"deploy"/"public_monitor_bootstrap.json"))
     app=AppTest.from_file(str(ROOT/"streamlit_app.py"),default_timeout=20).run()
     assert not app.exception
     for page in ("Source browser","Alert explorer","Change details","Methods & results","Processing status"):
@@ -15,3 +16,40 @@ def test_unified_navigation(monkeypatch):
         assert not app.exception
     app.radio(key="public_page").set_value("Source browser").run()
     assert len(app.checkbox)==4
+
+
+def test_populated_monitor_and_filters(monkeypatch):
+    monkeypatch.setenv("SAFEREV_MONITOR_FILE", str(ROOT/"deploy"/"public_monitor_bootstrap.json"))
+    monkeypatch.setenv("SAFEREV_PUBLIC_BACKEND","file")
+    monkeypatch.setenv("SAFEREV_PUBLIC_MODE","live")
+    monkeypatch.delenv("SAFEREV_PUBLIC_SNAPSHOT",raising=False)
+    app=AppTest.from_file(str(ROOT/"streamlit_app.py"),default_timeout=20).run()
+    assert not app.exception, app.exception
+    assert any(m.label=="Retained observations" and m.value=="19" for m in app.metric)
+    app.radio(key="public_page").set_value("Source monitoring").run()
+    assert not app.exception, app.exception
+    assert any(m.label=="Retained versions" and m.value=="76" for m in app.metric)
+    app.multiselect(key="monitor_sources").set_value(["IPAWS"]).run()
+    app.selectbox(key="monitor_view").set_value("Historical archive").run()
+    assert not app.exception, app.exception
+    assert any(m.label=="Retained versions" and m.value=="20" for m in app.metric)
+    assert len(app.selectbox(key="monitor_record_id").options)==20
+    app.radio(key="public_page").set_value("Processing status").run()
+    assert not app.exception, app.exception
+    assert any("Collector worklog" in x.value for x in app.subheader)
+
+
+def test_remote_failure_uses_dated_public_fallback(monkeypatch):
+    import httpx
+    from saferev.ui import monitor
+    def unavailable(*args,**kwargs):
+        raise httpx.ConnectError("offline test")
+    monkeypatch.setattr(monitor,"read_response",unavailable)
+    monitor.load_monitor.clear()
+    try:
+        state, origin, degraded=monitor.load_monitor("")
+        assert degraded and "Dated bundled" in origin and len(state["versions"])==76
+        assert monitor.observation_status(next(v for v in state["versions"] if v["family"]=="NWS"),state,
+            monitor.datetime.now(monitor.UTC),degraded)=="Status unknown / stale"
+    finally:
+        monitor.load_monitor.clear()
