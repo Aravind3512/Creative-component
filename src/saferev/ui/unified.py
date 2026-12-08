@@ -22,7 +22,7 @@ SOURCE_INFO = {
     "WZDX": ("Iowa road work and traffic restrictions", "https://511ia.org/"),
 }
 PAGES = ("Overview", "Source monitoring", "Source browser", "Alert explorer", "Change details", "Methods & results", "Processing status")
-PAGE_NAMES = dict(zip(PAGES, ("Overview", "Monitor alerts", "Explore sources", "Published results", "Compare revisions", "AI analysis & study", "System status"), strict=True))
+PAGE_NAMES = dict(zip(PAGES, ("Overview", "Monitor alerts", "Explore sources", "Published results", "Compare revisions", "LLM analysis", "System status"), strict=True))
 STATUS = {"PENDING": "Awaiting analysis", "RUNNING": "Processing", "APPLIED": "Change recorded",
           "PRESERVED": "Prior state preserved", "DEFERRED": "Decision deferred",
           "REJECTED": "Proposal rejected", "FAILED": "Processing failed"}
@@ -155,7 +155,7 @@ def _overview(snapshot: PublicSnapshot, records: list[PublishedRecord]) -> None:
     a,b,c = st.columns(3)
     a.button("Monitor alerts", key="hero_monitor", on_click=_go, args=("Source monitoring",), type="primary", width="stretch")
     b.button("Explore sources", key="hero_browse", on_click=_go, args=("Source browser",), width="stretch")
-    c.button("AI analysis & study", key="hero_methods", on_click=_go, args=("Methods & results",), width="stretch")
+    c.button("LLM analysis", key="hero_methods", on_click=_go, args=("Methods & results",), width="stretch")
     if records:
         with st.expander("Latest published research versions"):
             for i,r in enumerate(records[:5]):
@@ -261,19 +261,23 @@ def _changes(snapshot: PublicSnapshot, records: list[PublishedRecord]) -> None:
                   for r in history], hide_index=True, width="stretch")
 
 
-def _methods(snapshot: PublicSnapshot) -> None:
-    st.title("AI analysis & study")
+def _methods(snapshot: PublicSnapshot | None) -> None:
+    st.title("LLM analysis")
     st.write("Can language models understand what an update actually changes?")
     a,b,c = st.columns(3)
-    a.metric("Runtime qualification", snapshot.qualification.replace("_"," ").title())
-    b.metric("Published analyzed versions", sum(r.analyzed_at is not None and r.material=="OPERATIONAL_CAPTURE" for r in snapshot.records))
-    c.metric("Study", snapshot.study_status.replace("_"," ").title())
+    a.metric("Runtime qualification", snapshot.qualification.replace("_"," ").title() if snapshot else "Unavailable")
+    b.metric("Published analyzed versions", sum(r.analyzed_at is not None and r.material=="OPERATIONAL_CAPTURE" for r in snapshot.records) if snapshot else "Unavailable")
+    c.metric("Study", snapshot.study_status.replace("_"," ").title() if snapshot else "Unavailable")
     view = st.radio("Analysis view", ["Published AI results", "Original demo workflow", "Evaluation & methods"], horizontal=True,key="ai_view")
     if view == "Published AI results":
-        records = [r for r in snapshot.records if r.analyzed_at is not None and r.material=="OPERATIONAL_CAPTURE"]
-        if not records or snapshot.qualification != "QUALIFIED":
+        records = [r for r in snapshot.records if r.analyzed_at is not None and r.material=="OPERATIONAL_CAPTURE"] if snapshot else []
+        if snapshot is None:
+            st.warning("Research publication unavailable. No LLM result can be verified; the demonstration and methods remain accessible.")
+        elif not records or snapshot.qualification != "QUALIFIED":
             st.info("No qualified operational LLM analysis is available. Source observations and deterministic differences remain available; no model result is generated here.")
-            st.caption("Nova V1–V3 qualification attempts failed. See System status for current source collection; the original demo below is separate.")
+            st.caption("Nova V1–V3 qualification attempts failed. No automatic inference or model provider is running on this public site.")
+            st.markdown("**Analysis stages:** Source evidence → LLM proposal → separate verification → host decision → recorded state.")
+            st.button("Inspect the original demonstration", on_click=lambda: st.session_state.update(ai_view="Original demo workflow"), key="llm_demo_open")
         else:
             ids={r.job_id:r for r in records}
             selected=st.selectbox("Analyzed version",list(ids),format_func=lambda k:NAMES[ids[k].family]+" · "+ids[k].headline,key="ai_record")
@@ -345,6 +349,7 @@ def render_public() -> None:
     with st.sidebar:
         st.title("SafeRev")
         st.caption("Public alert intelligence · Research platform")
+        st.caption("UI release: expanded-coverage / LLM analysis · 2026-12-08-r2")
         page = st.radio("Workspace", PAGES, format_func=lambda x: PAGE_NAMES[x], key="public_page")
         st.divider()
         families, query, status = list(FAMILIES), "", "All statuses"
@@ -384,9 +389,13 @@ def render_public() -> None:
         path = ""
         if not (url and key):
             st.error("Hosted publication is not configured.")
+            if page == "Methods & results":
+                _methods(None)
             return
     elif backend != "auto":
         st.error("Unknown publication backend.")
+        if page == "Methods & results":
+            _methods(None)
         return
     origin = "Hosted projection" if url or key else "Published file" if path else "Not configured"
     mode = os.environ.get("SAFEREV_PUBLIC_MODE", "live")
@@ -399,6 +408,9 @@ def render_public() -> None:
         ):
             raise ValueError("Analyzed operational results require runtime qualification")
     except Exception:
+        if page == "Methods & results":
+            _methods(None)
+            return
         st.title("Published data unavailable")
         st.warning("Published data is unavailable or could not be verified. No replacement results were generated.")
         st.caption("Refresh the view after the publication issue is resolved. Original sources remain authoritative.")

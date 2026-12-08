@@ -124,6 +124,7 @@ def render_worklog():
 def render_monitor():
     st.title("Source monitoring")
     st.write("Scheduled observations and retained version history from the four original public feeds.")
+    st.caption("Collector safety ceilings: 1,000 per current feed; 100 per FEMA archive page. Display paging does not limit collection.")
     st.caption("Research prototype · bounded samples, not complete coverage or official emergency monitoring. No model analysis is implied.")
     if st.button("Refresh retained observations", key="monitor_refresh"):
         load_monitor.clear()
@@ -205,12 +206,13 @@ def render_monitor():
         if v is not groups[v["entity"]][0]:
             return "Earlier retained version"
         return observation_status(v,state,now,degraded)
-    page_count=(len(rows)+24)//25
+    page_size=st.selectbox("Rows per page", [25,50,100,200], key="monitor_page_size")
+    page_count=(len(rows)+page_size-1)//page_size
     if st.session_state.get("monitor_page",1) not in range(1,page_count+1):
         st.session_state["monitor_page"]=1
     page=st.selectbox("Results page",list(range(1,page_count+1)),key="monitor_page") if page_count>1 else 1
-    st.caption(f"{len(rows)} matching observations · 25 per page")
-    rows=rows[(page-1)*25:page*25]
+    st.caption(f"{len(rows)} matching observations · showing {(page-1)*page_size+1}–{min(page*page_size,len(rows))}")
+    rows=rows[(page-1)*page_size:page*page_size]
     st.dataframe([{"Source":NAMES[v["family"]],"Title":v["record"]["headline"],"Status":status(v),"Source time":v["record"]["source_time"],"Last observed":v["last_seen"],"State":", ".join(v["record"]["regions"]) or "Unknown"} for v in rows], hide_index=True,width="stretch")
     choices = {v["entity"] + ":" + v["first_seen"] + ":" + v["fingerprint"]: v for v in rows}
     if st.session_state.get("monitor_record_id") not in choices:

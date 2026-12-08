@@ -36,6 +36,7 @@ def render_sources():
         st.caption("No retrieval requested yet.")
         return
     st.caption("Last request: " + (st.session_state.get("last_source_area") or "All coverage") + " · Up to 1,000 per current feed; 100 archive records · 5-minute shared cache")
+    page_size=st.selectbox("Rows per page",[25,50,100,200],key="source_page_size")
     a,b,c = st.columns(3)
     a.metric("Sources requested",len(results))
     b.metric("Records visible",sum(len(r["records"]) for r in results))
@@ -65,10 +66,13 @@ def render_sources():
             if not records:
                 st.caption("No retrieved records match the search.")
                 continue
-            pages=(len(records)+24)//25
-            page=st.selectbox("Results page",list(range(1,pages+1)),key="source_page_"+f) if pages>1 else 1
-            st.caption(f"{len(records)} matching records · 25 per page")
-            records=records[(page-1)*25:page*25]
+            pages=(len(records)+page_size-1)//page_size
+            page_key="source_page_"+f
+            if st.session_state.get(page_key,1) not in range(1,pages+1):
+                st.session_state[page_key]=1
+            page=st.selectbox("Results page",list(range(1,pages+1)),key=page_key) if pages>1 else 1
+            st.caption(f"{len(records)} matching records · showing {(page-1)*page_size+1}–{min(page*page_size,len(records))}")
+            records=records[(page-1)*page_size:page*page_size]
             st.dataframe([{"Title":r["headline"],"Event":r["event"],"Source time":r["source_time"],"Area":r["area"] or "Not supplied","Expires":r["expires"] or "Not supplied"} for r in records],hide_index=True,width="stretch")
             i = st.selectbox("Inspect record", range(len(records)),format_func=lambda j: records[j]["headline"],key="inspect_" + f)
             r = records[i]

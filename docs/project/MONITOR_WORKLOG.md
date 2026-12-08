@@ -28,3 +28,7 @@ CAP reference graph and cross-source overlap, more complete geographical coverag
 
 - Expanded run [48013680978](https://github.com/Aravind3512/Creative-component/actions/runs/48013680978): 60 tests passed; collection and publication succeeded. Snapshot 2026-12-08T07:48:52.911020Z: 1,150 retained versions, 1,120 identities; latest batch NWS 436/437 (one excluded), GTFS 97/101 (4 oversized projection rejections, 6 compacted), WZDx 487/487, IPAWS 100/100 (archive page ceiling reached). This is not an active hazard count.
 - Follow-up: distinguish current NWS index presence from refresh-due status and mark changes across capture representations noncomparable; restore the documented real-source comparison and historical model attempt outcomes in the demo view. New tests pending until exact revision runs.
+
+## Deployment convergence — 2026-12-08
+- Confirmed main lacked the unified entrypoint and UI modules; public_app.py still launched legacy UI. Synchronize public frontend and collector files on main and recovery branch. Both hosted entrypoints now use unified UI; legacy export uses legacy_public_app.py and retains its minimal allowlist.
+- Replace dated fallback with verified public observation snapshot 26c20d45cb90e98fea336f373e3636a85f22b49f, 1151 retained versions. Show a release marker, explicit LLM analysis navigation, accessible demo even if research publication unavailable, and 25/50/100/200 rows-per-page controls independent of collection ceiling. No new model calls or research claims. Tests must verify release and legacy export separately.
