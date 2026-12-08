@@ -86,7 +86,7 @@ def fetch_current(family, state="", *, client=None, limit=LIMIT):
         raise ValueError("Invalid source or state")
     result = {"family": family, "state": state, "checked_at": datetime.now(UTC).isoformat(),
               "status": "NOT_REQUESTED", "records": [], "inspected": 0, "rejected": 0,
-              "excluded": 0, "notes": []}
+              "excluded": 0, "notes": [], "rejection_reasons": {}}
     if state and family in COVERAGE and state != COVERAGE[family]:
         result.update(status="OUTSIDE_COVERAGE", notes=["Agency feed does not cover the selected state."])
         return result
@@ -131,8 +131,11 @@ def fetch_current(family, state="", *, client=None, limit=LIMIT):
                         result["excluded"] += 1
                         continue
                     result["records"].append(_record(m, body, regions))
-                except Exception:
+                except Exception as exc:
                     result["rejected"] += 1
+                    reason = type(exc).__name__
+                    reasons = result["rejection_reasons"]
+                    reasons[reason] = reasons.get(reason, 0) + 1
         result["status"] = "PARTIAL" if result["rejected"] else ("SUCCESS" if result["records"] else "EMPTY_SAMPLE")
         result["notes"].append("Bounded sample; absence is not evidence that no alerts exist.")
         if family == "IPAWS":

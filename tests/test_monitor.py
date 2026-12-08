@@ -61,4 +61,28 @@ class Tests(unittest.TestCase):
         s=m.merge(m.empty(),[batch()],T)
         with self.assertRaises(ValueError): m.merge(s,[],T-timedelta(minutes=1))
 
+    def test_road_window_without_status(self):
+        r=record()
+        del r["fields"]["event_status"]
+        s=m.merge(m.empty(),[batch(records=[r])],T)
+        self.assertEqual(m.label(s["versions"][0],s,T),"Within declared source window")
+
+    def test_weather_expiration_is_not_hazard_end(self):
+        r=record("NWS")
+        r["expires"]=m.stamp(T-timedelta(minutes=1))
+        s=m.merge(m.empty(),[batch("NWS",records=[r])],T)
+        self.assertEqual(m.label(s["versions"][0],s,T),"Message refresh due (not hazard end)")
+
+    def test_gtfs_presence_and_carrier_freshness(self):
+        s=m.merge(m.empty(),[batch("GTFS")],T)
+        self.assertEqual(m.label(s["versions"][0],s,T),"Alert present (no declared display period)")
+        self.assertEqual(m.label(s["versions"][0],s,T+timedelta(minutes=11)),"Status unknown / stale")
+
+    def test_projection_rejection_is_explained(self):
+        r=record()
+        r["fields"]["road_names"]=["a"*4000]
+        s=m.merge(m.empty(),[batch(records=[r])],T)
+        self.assertEqual(s["health"]["WZDX"]["rejection_reasons"],{"projection_size_limit":1})
+        self.assertEqual(s["health"]["WZDX"]["status"],"PARTIAL")
+
 if __name__=='__main__': unittest.main()

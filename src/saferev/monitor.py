@@ -112,19 +112,24 @@ def merge(state, batches, now):
         status = batch["status"]
         rows = []
         rejected = int(batch.get("rejected", 0))
+        reasons = dict(batch.get("rejection_reasons", {}))
         if status in {"SUCCESS", "EMPTY_SAMPLE", "PARTIAL"}:
             for r in batch.get("records", []):
                 try:
                     rows.append(project(family, r))
-                except (ValueError, TypeError, KeyError):
+                except (ValueError, TypeError, KeyError) as exc:
                     rejected += 1
+                    reason = "projection_size_limit" if str(exc) == "Oversized projected observation" else "invalid_projection"
+                    reasons[reason] = reasons.get(reason, 0) + 1
         if rejected and status != "ERROR":
             status = "PARTIAL"
         last_success = checked if status in {"SUCCESS", "EMPTY_SAMPLE"} else previous.get("last_success")
         # An error never removes history or advances the last usable observation.
         h = {"status": status, "checked_at": checked, "last_success": last_success,
              "last_usable": checked if rows or status == "EMPTY_SAMPLE" else previous.get("last_usable"),
-             "visible": len(rows), "rejected": rejected, "inspected": int(batch.get("inspected", 0))}
+             "visible": len(rows), "rejected": rejected, "inspected": int(batch.get("inspected", 0)),
+             "excluded": int(batch.get("excluded", 0)), "envelope_count": batch.get("envelope_count"),
+             "rejection_reasons": reasons}
         state["health"][family] = h
         for r in rows:
             entity = digest([family, r["identity_namespace"], r["id"]])
@@ -152,31 +157,47 @@ def merge(state, batches, now):
 
 
 def label(v, state, now):
+    """Source-message/display-window status, not independent hazard resolution."""
     r, family = v["record"], v["family"]
     if family == "IPAWS":
         return "Historical archive"
     if r["type"].lower() == "cancel":
         return "Cancellation message (not hazard resolution)"
     h = state["health"].get(family, {})
-    if not h or h["status"] not in {"SUCCESS", "PARTIAL", "EMPTY_SAMPLE"} or now - timestamp(h["checked_at"]) > STALE:
-        return "Status unknown / stale"
-    if v["last_seen"] != h.get("checked_at"):
-        return "Not seen in latest sample"
     try:
-        if r.get("expires") and timestamp(r["expires"]) <= now:
+        if family == "NWS" and r.get("expires") and timestamp(r["expires"]) <= now:
+            return "Message refresh due (not hazard end)"
+        if family == "WZDX" and r.get("expires") and timestamp(r["expires"]) <= now:
             return "Declared window expired"
+        if not h or h["status"] not in {"SUCCESS", "PARTIAL", "EMPTY_SAMPLE"} or now - timestamp(h["checked_at"]) > STALE:
+            return "Status unknown / stale"
+        if v["last_seen"] != h.get("checked_at"):
+            return "Not seen in latest sample"
+        if family == "GTFS":
+            if now - timestamp(r["source_time"]) > timedelta(minutes=10) or timestamp(r["source_time"]) > now + timedelta(minutes=5):
+                return "Status unknown / stale"
+            periods = r["fields"].get("active_period", [])
+            if not periods:
+                return "Alert present (no declared display period)"
+            if any((not p.get("start") or int(p["start"]) <= now.timestamp()) and
+                   (not p.get("end") or int(p["end"]) > now.timestamp()) for p in periods):
+                return "Within declared source window"
+            if any(p.get("start") and int(p["start"]) > now.timestamp() for p in periods):
+                return "Upcoming source window"
+            return "Outside declared display periods"
         if r.get("effective") and timestamp(r["effective"]) > now:
             return "Upcoming source window"
-        if family == "WZDX" and r["fields"].get("event_status") == "active":
-            return "Source reports active"
-        if family == "GTFS":
-            periods = r["fields"].get("active_period", [])
-            for p in periods:
-                if (p.get("start") or p.get("end")) and (not p.get("start") or int(p["start"]) <= now.timestamp()) and (not p.get("end") or int(p["end"]) > now.timestamp()):
-                    return "Within declared source window"
-        if family == "NWS" and r.get("expires"):
+        if family == "WZDX":
+            status = r["fields"].get("event_status")
+            if status == "active":
+                return "Source reports active"
+            if status:
+                return "Source reports " + str(status)
+            if r.get("effective") and r.get("expires") and timestamp(r["effective"]) <= now < timestamp(r["expires"]):
+                return "Within declared source window"
+        if family == "NWS":
             return "In latest active-index sample"
-    except (ValueError, TypeError, KeyError):
+    except (ValueError, TypeError, KeyError, OverflowError):
         return "Status unknown / stale"
     return "Latest observed (status not established)"
 
