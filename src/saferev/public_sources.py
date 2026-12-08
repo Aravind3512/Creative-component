@@ -18,6 +18,7 @@ ENDPOINTS = {s.key: s.endpoint for s in SOURCES}
 STATES = tuple("AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY AS GU MP PR VI".split())
 COVERAGE = {"GTFS": "MA", "WZDX": "IA"}
 LIMIT = 5
+BROAD_LIMITS = {"NWS": 1000, "GTFS": 1000, "WZDX": 1000, "IPAWS": 100}
 NS = "{urn:oasis:names:tc:emergency:cap:1.2}"
 
 
@@ -78,15 +79,50 @@ def _record(m, raw, regions):
             "sha256": sha256(raw).hexdigest()}
 
 
-def fetch_current(family, state="", *, client=None, limit=LIMIT):
+def _index_weather(row):
+    """Public NWS index feature, not an exact CAP XML capture."""
+    import re
+    p = row["properties"]
+    if not isinstance(p, dict):
+        raise ValueError("Invalid NWS index feature")
+    if p.get("status") != "Actual" or p.get("scope", "Public") != "Public":
+        return None
+    url = row["id"]
+    u = urlsplit(url)
+    if u.scheme != "https" or u.netloc != "api.weather.gov" or not u.path.startswith("/alerts/") or u.query or u.fragment:
+        raise ValueError("Unexpected NWS index identifier")
+    if not all(isinstance(p.get(k), str) and p[k] for k in ("id", "sender", "sent", "messageType", "event")):
+        raise ValueError("Missing NWS index identity")
+    for k in ("sent", "effective", "expires", "ends"):
+        if p.get(k):
+            t = datetime.fromisoformat(p[k].replace("Z","+00:00"))
+            if t.tzinfo is None:
+                raise ValueError("Missing source timezone")
+    ugc = (p.get("geocode") or {}).get("UGC", [])
+    regions = sorted({x[:2] for x in ugc if isinstance(x,str) and re.fullmatch(r"[A-Z]{2}[CZ][0-9]{3}",x) and x[:2] in STATES})
+    refs = []
+    for r in p.get("references") or []:
+        if isinstance(r,dict) and all(isinstance(r.get(k),str) for k in ("sender","identifier","sent")):
+            refs.append(",".join(r[k] for k in ("sender","identifier","sent")))
+    fields = {k:p[k] for k in ("severity","urgency","certainty","status","ends") if p.get(k) is not None}
+    return {"id":p["id"], "identity_namespace":sha256(p["sender"].encode()).hexdigest(),
+            "headline":p.get("headline") or p["event"],"event":p["event"],"type":p["messageType"],
+            "source_time":p["sent"],"time_kind":"NWS index message time","effective":p.get("effective"),
+            "expires":p.get("expires"),"area":p.get("areaDesc"),"regions":regions,"archived":False,
+            "description":str(p.get("description") or "")[:12000],"instruction":str(p.get("instruction") or "")[:12000],
+            "fields":fields,"references":refs,"source_url":url,"representation":"NWS_JSON_INDEX",
+            "sha256":sha256(json.dumps(row,sort_keys=True,separators=(",",":"),ensure_ascii=True).encode()).hexdigest()}
+
+
+def fetch_current(family, state="", *, client=None, limit=LIMIT, broad=False):
     """Fetch a small sample from one fixed source. Errors are isolated per record/feed."""
-    if type(limit) is not int or not 1 <= limit <= 20:
+    if type(limit) is not int or not 1 <= limit <= (BROAD_LIMITS.get(family, 20) if broad else 20):
         raise ValueError("Invalid record limit")
     if family not in FAMILIES or (state and state not in STATES):
         raise ValueError("Invalid source or state")
     result = {"family": family, "state": state, "checked_at": datetime.now(UTC).isoformat(),
               "status": "NOT_REQUESTED", "records": [], "inspected": 0, "rejected": 0,
-              "excluded": 0, "notes": [], "rejection_reasons": {}}
+              "excluded": 0, "notes": [], "rejection_reasons": {}, "truncated": False}
     if state and family in COVERAGE and state != COVERAGE[family]:
         result.update(status="OUTSIDE_COVERAGE", notes=["Agency feed does not cover the selected state."])
         return result
@@ -103,12 +139,21 @@ def fetch_current(family, state="", *, client=None, limit=LIMIT):
             messages, inspected = parse_transit(raw, Path("PUBLIC_FEED"), url, limit)
             result["inspected"] = inspected
             result["records"] = [_record(m, raw, ["MA"]) for m in messages]
+            result["truncated"] = len(messages) == limit
         else:
             rows = _rows(raw, "IpawsArchivedAlerts" if family == "IPAWS" else "features", 100 if family == "IPAWS" else 10000)
             result["envelope_count"] = len(rows)
             result["inspected"] = min(limit, len(rows))
+            result["truncated"] = len(rows) > limit or (family == "IPAWS" and len(rows) == limit)
             for row in rows[:limit]:
                 try:
+                    if family == "NWS" and broad:
+                        record = _index_weather(row)
+                        if record is None:
+                            result["excluded"] += 1
+                        else:
+                            result["records"].append(record)
+                        continue
                     if family == "NWS":
                         child = row["id"]
                         p = urlsplit(child)
@@ -122,7 +167,7 @@ def fetch_current(family, state="", *, client=None, limit=LIMIT):
                             raise ValueError("Invalid archive CAP")
                         m, regions = _cap(body, family, url)
                     else:
-                        body = raw
+                        body = json.dumps(row,sort_keys=True,separators=(",",":"),ensure_ascii=True).encode() if broad else raw
                         batch = SourceBatch(source=family, fetched_at=datetime.now(UTC),
                                             endpoint=url, raw_path=Path("PUBLIC_FEED"))
                         m = _wzdx_message(_Feature.model_validate(row), batch)
@@ -137,7 +182,9 @@ def fetch_current(family, state="", *, client=None, limit=LIMIT):
                     reasons = result["rejection_reasons"]
                     reasons[reason] = reasons.get(reason, 0) + 1
         result["status"] = "PARTIAL" if result["rejected"] else ("SUCCESS" if result["records"] else "EMPTY_SAMPLE")
-        result["notes"].append("Bounded sample; absence is not evidence that no alerts exist.")
+        result["notes"].append("Safety ceiling or upstream page may limit coverage; absence is not proof of resolution." if broad else "Bounded sample; absence is not evidence that no alerts exist.")
+        if family == "NWS" and broad:
+            result["notes"].append("NWS public GeoJSON index observations, not retained original CAP XML.")
         if family == "IPAWS":
             result["notes"].append("Delayed archive; state filter uses explicit UGC codes in the returned sample only. Archive descriptions are not reproduced.")
         if family == "WZDX":

@@ -75,3 +75,17 @@ def test_http_error():
     with httpx.Client(transport=httpx.MockTransport(lambda _:httpx.Response(503))) as c:
         r=fetch_current("NWS",client=c)
     assert r["status"]=="ERROR" and "503" in r["notes"][0]
+
+
+def test_broad_weather_index_no_child_requests():
+    features=[{"id":"https://api.weather.gov/alerts/id"+str(i),"properties":{"id":"id"+str(i),"sender":"agency@example.invalid","status":"Actual","messageType":"Alert","event":"Test","sent":"2026-01-01T00:00:00Z","expires":"2026-01-02T00:00:00Z","geocode":{"UGC":["IAC001"]}}} for i in range(30)]
+    calls=[]
+    def response(req):
+        calls.append(req)
+        return httpx.Response(200,json={"features":features})
+    with httpx.Client(transport=httpx.MockTransport(response)) as client:
+        r=fetch_current("NWS",client=client,limit=1000,broad=True)
+    assert len(calls)==1 and r["inspected"]==30 and len(r["records"])==30, r
+    assert not r["truncated"]
+    assert r["records"][0]["representation"]=="NWS_JSON_INDEX"
+    assert len({x["sha256"] for x in r["records"]})==30

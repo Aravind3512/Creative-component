@@ -115,4 +115,12 @@ class Tests(unittest.TestCase):
         self.assertEqual([v["record"]["id"] for v in m.cap_predecessors(current,s)],["id1"])
         self.assertNotIn("sender,",json.dumps(s))
 
+    def test_older_source_does_not_replace_newer(self):
+        s=m.merge(m.empty(),[batch()],T)
+        n=T+timedelta(minutes=30)
+        s=m.merge(s,[batch(at=n,records=[record(value="planned",source_time=T-timedelta(minutes=1))])],n)
+        self.assertEqual(len(s["versions"]),1)
+        self.assertEqual(s["health"]["WZDX"]["out_of_order"],1)
+        self.assertEqual(s["versions"][0]["record"]["fields"]["event_status"],"active")
+
 if __name__=='__main__': unittest.main()

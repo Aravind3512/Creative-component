@@ -7,8 +7,8 @@ from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
 FAMILIES = ("NWS", "IPAWS", "GTFS", "WZDX")
-MAX_BYTES = 4_000_000
-MAX_PER_FAMILY = 200
+MAX_BYTES = 32_000_000
+MAX_PER_FAMILY = 1500
 MAX_PER_ID = 8
 RETENTION = timedelta(days=14)
 STALE = timedelta(minutes=90)
@@ -74,7 +74,7 @@ def content(family, r):
     # GTFS feed clock and full carrier hash are not semantic revision evidence.
     # Reference links are provenance added after the first projection release.
     # Excluding them preserves prior fingerprints; do not count them as field revisions.
-    return {k: v for k, v in r.items() if k not in {"sha256", "source_url", "cap_reference_links", "cap_reference_count"} and not (family == "GTFS" and k == "source_time")}
+    return {k: v for k, v in r.items() if k not in {"sha256", "source_url", "cap_reference_links", "cap_reference_count", "representation"} and not (family == "GTFS" and k == "source_time")}
 
 
 def _size(value):
@@ -124,7 +124,7 @@ def project(family, r):
     fields = r.get("fields", {})
     if not isinstance(fields, dict):
         raise ValueError("Invalid fields")
-    fields = {k: v for k, v in fields.items() if k in {"severity", "urgency", "certainty", "status", "scope", "vehicle_impact", "event_status", "start_date", "end_date", "road_names", "direction", "update_date", "informed_entity", "active_period", "cause", "effect", "timestamp_kind"}}
+    fields = {k: v for k, v in fields.items() if k in {"severity", "urgency", "certainty", "status", "scope", "vehicle_impact", "event_status", "start_date", "end_date", "road_names", "direction", "update_date", "informed_entity", "active_period", "cause", "effect", "timestamp_kind", "ends"}}
     # Exclude archive free text; the browser can link to the authoritative archive.
     result = {"id": str(r["id"])[:500], "identity_namespace": str(r.get("identity_namespace", ""))[:64],
               "headline": str(r.get("event") if family == "IPAWS" else r.get("headline") or r.get("event"))[:1000],
@@ -133,6 +133,8 @@ def project(family, r):
               "regions": sorted(set(x for x in r.get("regions", []) if isinstance(x, str) and len(x) == 2)),
               "area": None if family == "IPAWS" else str(r.get("area") or "")[:500],
               "fields": fields, "sha256": str(r.get("sha256", ""))[:64]}
+    if r.get("representation") == "NWS_JSON_INDEX":
+        result["representation"] = "NWS_JSON_INDEX"
     if family in {"NWS", "IPAWS"}:
         links = _cap_reference_links(r.get("references", []))
         if links:
@@ -186,7 +188,7 @@ def merge(state, batches, now):
              "last_usable": checked if rows or status == "EMPTY_SAMPLE" else previous.get("last_usable"),
              "visible": len(rows), "rejected": rejected, "inspected": int(batch.get("inspected", 0)),
              "excluded": int(batch.get("excluded", 0)), "envelope_count": batch.get("envelope_count"),
-             "rejection_reasons": reasons, "compacted": compacted}
+             "rejection_reasons": reasons, "compacted": compacted, "truncated": bool(batch.get("truncated",False))}
         if batch.get("workflow_run_id"):
             h["workflow_run_id"] = batch["workflow_run_id"]
         if batch.get("collector_revision"):
@@ -197,6 +199,10 @@ def merge(state, batches, now):
             fp = digest(content(family, r))
             history = [v for v in state["versions"] if v["entity"] == entity]
             latest = max(history, key=lambda v: timestamp(v["last_seen"]), default=None)
+            if latest and timestamp(r["source_time"]) < timestamp(latest["record"]["source_time"]):
+                # Retain last known newer observation, do not roll back on stale carriers.
+                h["out_of_order"] = h.get("out_of_order",0) + 1
+                continue
             if latest and latest["fingerprint"] == fp:
                 latest.update(last_seen=checked, record=r)
             else:
@@ -274,10 +280,10 @@ def differences(before, after):
 
 
 def collect(path):
-    from saferev.public_sources import fetch_current
+    from saferev.public_sources import fetch_current, BROAD_LIMITS
     path = Path(path)
     previous = read(path.read_bytes()) if path.exists() else empty()
-    batches = [fetch_current(f, limit=20) for f in FAMILIES]
+    batches = [fetch_current(f, limit=BROAD_LIMITS[f], broad=True) for f in FAMILIES]
     run_id = os.environ.get("GITHUB_RUN_ID", "")
     revision = os.environ.get("SAFEREV_COLLECTOR_REVISION", "")
     for batch in batches:
