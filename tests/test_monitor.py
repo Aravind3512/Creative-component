@@ -123,4 +123,19 @@ class Tests(unittest.TestCase):
         self.assertEqual(s["health"]["WZDX"]["out_of_order"],1)
         self.assertEqual(s["versions"][0]["record"]["fields"]["event_status"],"active")
 
+    def test_nws_active_index_refresh_due(self):
+        r=record("NWS")
+        r["expires"]=m.stamp(T-timedelta(minutes=1))
+        s=m.merge(m.empty(),[batch("NWS",records=[r])],T)
+        v=s["versions"][0]
+        self.assertEqual(m.label(v,s,T),"Message refresh due (not hazard end)")
+        self.assertTrue(m.current_observation(v,s,T))
+        self.assertFalse(m.current_observation(v,s,T+timedelta(hours=2)))
+
+    def test_representation_migration_not_semantic_diff(self):
+        s=m.merge(m.empty(),[batch("NWS")],T)
+        before=s["versions"][0]
+        after={**before,"record":{**before["record"],"representation":"NWS_JSON_INDEX"}}
+        self.assertIn("Not comparable",m.differences(before,after)[0]["Observation"])
+
 if __name__=='__main__': unittest.main()

@@ -288,6 +288,13 @@ def _methods(snapshot: PublicSnapshot) -> None:
         st.caption("Illustration of the four original claim decisions. An ADD candidate is not permission to apply a mutation.")
         st.markdown("**Guarded transaction:** source evidence → scoped proposal → separate verification → host validation → before/after receipt.")
         st.caption("Demo 1 used a controlled transaction; Demo 2 added source relationships, scoped claims, persistent history and scorecards.")
+        st.subheader("Retained Demo 2 real-source comparison")
+        st.caption("Saved Iowa DOT development pair documented in the original presentation; deterministic source report, no LLM annotation or verification.")
+        st.dataframe([{"Field":"Estimated start (UTC)","Earlier":"2026-10-19 13:00","Later":"2026-10-14 13:00"},{"Field":"Estimated end (UTC)","Earlier":"2026-10-22 23:00","Later":"2026-10-16 23:00"},{"Field":"Vehicle impact","Earlier":"All lanes open","Later":"All lanes open"},{"Field":"Event status","Earlier":"Not supplied","Later":"Not supplied"}],hide_index=True,width="stretch")
+        st.caption("Six observations contained two distinct versions. Declared estimates are not confirmed work start/end; no real-domain application is claimed.")
+        with st.expander("Earlier model experiments — Demo 2"):
+            st.dataframe([{"Experiment":"O1","Observed":"Two authored cases / four calls; host rejected a non-executable proposed replacement despite supportive verification"},{"Experiment":"Q2","Observed":"Annotation timed out; zero response bytes; verification not dispatched"},{"Experiment":"C2","Observed":"HTTP 401 authentication failure"}],hide_index=True,width="stretch")
+            st.caption("Historical development outcomes documented in the presentation, not final model accuracy.")
         st.link_button("Original Demo 2 speaker notes","https://github.com/Aravind3512/Creative-component/blob/13f39ca5d530c075cf8a25e4c597c82797a3918b/deliverables/SafeRev_Current_2026-12-04/documents/presentation/SC_CC_1_demo2_speaker_notes.md")
     else:
         st.subheader("Comparison methods")

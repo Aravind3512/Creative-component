@@ -269,10 +269,30 @@ def label(v, state, now):
     return "Latest observed (status not established)"
 
 
+def current_observation(v, state, now):
+    """Current source evidence is not an assertion that a hazard is ongoing."""
+    if label(v,state,now) in {"Source reports active","Within declared source window",
+                             "In latest active-index sample","Alert present (no declared display period)"}:
+        return True
+    if v["family"] != "NWS" or v["record"]["type"].lower()=="cancel":
+        return False
+    # NWS may still list a message after its expires/refresh timestamp.
+    h=state["health"].get("NWS",{})
+    try:
+        return (h.get("status") in {"SUCCESS","PARTIAL"} and
+                now-timestamp(h["checked_at"])<=STALE and
+                v["last_seen"]==h["checked_at"] and
+                (not v["record"].get("effective") or timestamp(v["record"]["effective"])<=now))
+    except (ValueError,TypeError,KeyError):
+        return False
+
+
 def differences(before, after):
     a, b = before["record"], after["record"]
     if before["entity"] != after["entity"]:
         raise ValueError("Different source identities")
+    if a.get("representation") != b.get("representation"):
+        return [{"Field":"Source representation","Earlier":a.get("representation","Previous capture"),"Later":b.get("representation","Previous capture"),"Observation":"Not comparable — representation migration"}]
     x, y = a["fields"], b["fields"]
     return [{"Field": k, "Earlier": x.get(k), "Later": y.get(k),
              "Observation": "Not comparable" if k not in x or k not in y else "Observed difference"}

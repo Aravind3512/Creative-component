@@ -8,7 +8,7 @@ import httpx
 import streamlit as st
 
 from saferev.bounded_http import read_response
-from saferev.monitor import FAMILIES, MAX_BYTES, STALE, cap_predecessors, differences, empty, label, read, timestamp
+from saferev.monitor import FAMILIES, MAX_BYTES, STALE, cap_predecessors, current_observation, differences, empty, label, read, timestamp
 from saferev.public_sources import ENDPOINTS, STATES
 from saferev.ui.source_browser import NAMES, LINKS
 
@@ -165,7 +165,7 @@ def render_monitor():
         return v["family"] in families and (region == "All" or (region == "Unknown" and not r["regions"]) or region in r["regions"]) and (not query or query in (r["headline"] + " " + r["id"]).casefold())
     current = [v for v in latest if matches(v)]
     observed = [v for v in current if v["last_seen"] == state["health"].get(v["family"], {}).get("checked_at")]
-    active = [v for v in current if observation_status(v,state,now,degraded) in ACTIVE_LABELS]
+    active = [v for v in current if not degraded and current_observation(v,state,now)]
     changed = [v for v in current if len(groups[v["entity"]]) > 1]
     older = [v for v in state["versions"] if matches(v)]
     a,b,c,d = st.columns(4)
@@ -173,7 +173,7 @@ def render_monitor():
     b.metric("Source reports / display window", "Unknown" if degraded else len(active))
     c.metric("Identities with versions", len(changed))
     d.metric("Retained versions", len(older))
-    st.caption("Current status is source-reported. A bounded sample cannot establish that an absent issue has ended.")
+    st.caption("Current view includes fresh NWS active-index membership even when a message refresh is due. Transit display periods and declared work windows do not prove a hazard is ongoing.")
     modes = ["Latest retained", "Latest sample", "Active / in window", "Upcoming",
              "Declared window expired", "Previously observed / absent", "Historical archive",
              "Unknown / stale", "Message refresh due", "Cancellation messages", "Outside transit display periods",
