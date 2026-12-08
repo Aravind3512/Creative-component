@@ -1,3 +1,7 @@
+## December 8 — Demo 3 case studies
+
+Ten slides on the existing revised Spaces deck now explain the Iowa decision, controlled two-cycle integration, queue clock defect, finite compute interruption, distinct model/host outcomes, reviewer feedback and milestone dependencies. The 1,000-word FINAL_DEMO_BRIEF.md, CASE_STUDY_SPEAKER_GUIDE.md and two authoring modules are in outputs/presentations/demo3_revision_2026-12-08. Live edit and full montage render succeeded. Timing is planned only. Next: team rehearsal.
+
 ## December 8 — Demo 3 presentation revised after slide comments
 
 The user clarified that six comments were on the earlier 29-slide Spaces deck, not
