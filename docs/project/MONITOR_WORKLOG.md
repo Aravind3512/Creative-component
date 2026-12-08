@@ -20,3 +20,8 @@ CAP reference graph and cross-source overlap, more complete geographical coverag
 - Run [48010790189](https://github.com/Aravind3512/Creative-component/actions/runs/48010790189): 52 focused and legacy-public tests passed, collection and publication succeeded. Snapshot 2026-12-08T07:28:48.791425Z retained 87 identities. Three GTFS records exceeded the 3,500-byte public projection cap; all four sources returned data.
 - NWS feed envelope had 434 records and Iowa had 487; only the first 20 were sampled. Do not claim complete coverage.
 - Follow-up candidate adds compact affected-entity previews with exact count/digest, explicit CAP reference links without unsafe event merging, and a direct collection-run link. Bounds remain unchanged; test and publish exact revision before claiming success.
+
+## Coverage and original research UX revision
+- Baseline: 88 retained versions, GTFS 18 visible/2 rejected/1 compacted (run 48011317734). The first 20 limit remained in scheduled collection.
+- Added broad NWS GeoJSON index scan, WZDx/GTFS bounded scan and 100-row IPAWS archive page; 1,000 ceiling for current feeds, 1,500 retained per family. NWS index and exact CAP capture are distinct representations. Out-of-order source clocks cannot replace newer state. Added paginated UI and original demo analysis/scorecard views.
+- Added authored evidence-ablation development runner and explicit offline/local/API switch. No actual model calls or qualified findings were produced by this change. Current upstream coverage, new regression tests, and hosted app need verification.
