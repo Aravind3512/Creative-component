@@ -15,3 +15,8 @@
 
 ## Remaining
 CAP reference graph and cross-source overlap, more complete geographical coverage and pagination, multi-cycle source ordering and retention, source-specific schedules, private repository/security audit, browser/mobile/accessibility and real hosted deployment smoke. Keep upstream records and model claims distinct. Do not present bounded samples as total active hazards. Never publish private logs or credentials.
+
+## Second collection and follow-up recovery
+- Run [48010790189](https://github.com/Aravind3512/Creative-component/actions/runs/48010790189): 52 focused and legacy-public tests passed, collection and publication succeeded. Snapshot 2026-12-08T07:28:48.791425Z retained 87 identities. Three GTFS records exceeded the 3,500-byte public projection cap; all four sources returned data.
+- NWS feed envelope had 434 records and Iowa had 487; only the first 20 were sampled. Do not claim complete coverage.
+- Follow-up candidate adds compact affected-entity previews with exact count/digest, explicit CAP reference links without unsafe event merging, and a direct collection-run link. Bounds remain unchanged; test and publish exact revision before claiming success.

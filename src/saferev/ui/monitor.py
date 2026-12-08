@@ -2,12 +2,13 @@
 from datetime import UTC, datetime
 from pathlib import Path
 import os
+import re
 
 import httpx
 import streamlit as st
 
 from saferev.bounded_http import read_response
-from saferev.monitor import FAMILIES, MAX_BYTES, STALE, differences, empty, label, read, timestamp
+from saferev.monitor import FAMILIES, MAX_BYTES, STALE, cap_predecessors, differences, empty, label, read, timestamp
 from saferev.public_sources import ENDPOINTS, STATES
 from saferev.ui.source_browser import NAMES, LINKS
 
@@ -52,6 +53,12 @@ def observation_status(v, state, now, degraded):
 
 def _context(state, origin, degraded):
     st.caption("Data origin: " + origin + " · Snapshot generated (UTC): " + _text(state["generated_at"]))
+    run_ids = {str(h.get("workflow_run_id", "")) for h in state["health"].values()}
+    if len(run_ids) == 1:
+        run_id = next(iter(run_ids))
+        if re.fullmatch(r"[0-9]{1,30}", run_id):
+            st.link_button("Collection run " + run_id,
+                           "https://github.com/Aravind3512/Creative-component/actions/runs/" + run_id)
     if degraded:
         st.warning("Live snapshot could not be retrieved. Showing a dated historical fallback; current conditions are unknown.")
     elif not state["generated_at"] or datetime.now(UTC) - timestamp(state["generated_at"]) > STALE:
@@ -102,7 +109,8 @@ def render_worklog():
         st.dataframe([{"Source": NAMES[f], "Last attempt": _text(h.get("checked_at")),
                        "Result": h.get("status", "NOT_REQUESTED"),
                        "Inspected": h.get("inspected"), "Retained this attempt": h.get("visible"),
-                       "Rejected": h.get("rejected"), "Excluded": h.get("excluded")}
+                       "Rejected": h.get("rejected"), "Excluded": h.get("excluded"),
+                       "Compact scope": h.get("compacted")}
                       for f in FAMILIES for h in [state["health"].get(f, {})]],
                      hide_index=True, width="stretch")
     a,b,c = st.columns(3)
@@ -135,6 +143,8 @@ def render_monitor():
                 st.caption("Last checked: " + _text(h.get("checked_at")) + " · Last successful check: " + _text(h.get("last_success")))
                 st.caption("Last usable observation: " + _text(h.get("last_usable")))
                 st.caption("Inspected: " + _text(h.get("inspected")) + " · Visible: " + _text(h.get("visible")) + " · Rejected: " + _text(h.get("rejected")))
+                if h.get("compacted"):
+                    st.caption(str(h["compacted"]) + " alert(s) retained with compact affected-entity previews; full scope is not shown.")
                 if h.get("rejection_reasons"):
                     st.caption("Rejection categories: " + ", ".join(str(k) + "=" + str(v) for k,v in h["rejection_reasons"].items()))
                 if h.get("envelope_count") is not None:
@@ -207,7 +217,19 @@ def render_monitor():
     st.text("Source ID: " + r["id"])
     st.caption("Source window: " + _text(r["effective"]) + " — " + _text(r["expires"]))
     st.link_button("Open agency source", LINKS[v["family"]])
+    if r["fields"].get("scope_compacted"):
+        st.warning("Affected-entity scope is a bounded preview, not the complete set. Consult the original agency for full coverage.")
     st.dataframe([{"Field": k.replace("_", " ").title(), "Source value": _text(value)} for k,value in r["fields"].items()], hide_index=True, width="stretch")
+    if r.get("cap_reference_count"):
+        st.subheader("Explicit CAP predecessor references")
+        predecessors = cap_predecessors(v,state)
+        st.caption(str(r["cap_reference_count"]) + " valid explicit references; " + str(len(predecessors)) + " retained matching message versions. Reference previews may be bounded.")
+        if predecessors:
+            st.dataframe([{"Message":p["record"]["headline"],"Source time":p["record"]["source_time"],
+                           "Message ID":p["record"]["id"]} for p in predecessors], hide_index=True, width="stretch")
+        else:
+            st.caption("No exact referenced predecessor is retained in this sample.")
+        st.caption("A source reference establishes message linkage, not hazard resolution or a cross-source event merge.")
     with st.expander("Structured source evidence"):
         st.json(r["fields"])
         st.caption("Source / carrier digest: " + r.get("sha256", "Not supplied"))
@@ -222,4 +244,4 @@ def render_monitor():
             st.dataframe([{"Field":x["Field"],"Earlier":_text(x["Earlier"]),"Later":_text(x["Later"]),"Observation":x["Observation"]} for x in diff],hide_index=True,width="stretch")
         else:
             st.caption("No comparable structured-field differences; other projected metadata may differ.")
-    st.caption("No cross-identifier CAP merge is inferred. Feed disappearance is not cancellation or resolution. Up to 14 days, eight versions per identity and 200 versions per source in this projection.")
+    st.caption("Explicit CAP links are displayed when available; no cross-identifier event merge is inferred. Feed disappearance is not cancellation or resolution. Up to 14 days, eight versions per identity and 200 versions per source in this projection.")

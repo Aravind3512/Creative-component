@@ -85,4 +85,34 @@ class Tests(unittest.TestCase):
         self.assertEqual(s["health"]["WZDX"]["rejection_reasons"],{"projection_size_limit":1})
         self.assertEqual(s["health"]["WZDX"]["status"],"PARTIAL")
 
+    def test_large_transit_scope_preserves_summary(self):
+        r=record("GTFS")
+        scope=[{"route_id":str(i),"stop_id":"a"*100} for i in range(80)]
+        r["fields"]["informed_entity"]=scope
+        s=m.merge(m.empty(),[batch("GTFS",records=[r])],T)
+        self.assertEqual(s["health"]["GTFS"]["compacted"],1)
+        self.assertEqual(s["health"]["GTFS"]["rejected"],0)
+        self.assertEqual(s["health"]["GTFS"]["status"],"PARTIAL")
+        f=s["versions"][0]["record"]["fields"]
+        self.assertTrue(f["scope_compacted"])
+        self.assertEqual(f["informed_entity_count"],80)
+        self.assertEqual(f["informed_entity_sha256"],m.digest(scope))
+        self.assertNotIn("informed_entity",f)
+        self.assertLessEqual(len(f["informed_entity_preview"]),5)
+
+    def test_explicit_cap_reference_links_without_merge(self):
+        import hashlib
+        prior=record("NWS")
+        prior["identity_namespace"]=hashlib.sha256(b"sender").hexdigest()
+        s=m.merge(m.empty(),[batch("NWS",records=[prior])],T)
+        update=dict(prior,id="update",type="Update",source_time=m.stamp(T+timedelta(minutes=1)),
+                    references=["sender,id1,"+m.stamp(T)])
+        n=T+timedelta(minutes=2)
+        s=m.merge(s,[batch("NWS",n,records=[update])],n)
+        self.assertEqual(len(s["versions"]),2)
+        self.assertEqual(len({v["entity"] for v in s["versions"]}),2)
+        current=next(v for v in s["versions"] if v["record"]["id"]=="update")
+        self.assertEqual([v["record"]["id"] for v in m.cap_predecessors(current,s)],["id1"])
+        self.assertNotIn("sender,",json.dumps(s))
+
 if __name__=='__main__': unittest.main()

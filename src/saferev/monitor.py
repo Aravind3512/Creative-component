@@ -1,6 +1,8 @@
 """Source-only monitoring; no operational or model admission."""
 import hashlib
 import json
+import os
+import re
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
@@ -70,7 +72,47 @@ def read(raw):
 
 def content(family, r):
     # GTFS feed clock and full carrier hash are not semantic revision evidence.
-    return {k: v for k, v in r.items() if k not in {"sha256", "source_url"} and not (family == "GTFS" and k == "source_time")}
+    # Reference links are provenance added after the first projection release.
+    # Excluding them preserves prior fingerprints; do not count them as field revisions.
+    return {k: v for k, v in r.items() if k not in {"sha256", "source_url", "cap_reference_links", "cap_reference_count"} and not (family == "GTFS" and k == "source_time")}
+
+
+def _size(value):
+    return len(json.dumps(value, allow_nan=False).encode())
+
+
+def _cap_reference_links(raw):
+    links = []
+    for ref in raw if isinstance(raw, list) else []:
+        if not isinstance(ref, str):
+            continue
+        parts = ref.split(",")
+        if len(parts) != 3 or not parts[0] or not parts[1] or len(parts[1]) > 500:
+            continue
+        try:
+            sent = stamp(timestamp(parts[2]))
+        except (ValueError, TypeError):
+            continue
+        link = {"namespace": hashlib.sha256(parts[0].encode()).hexdigest(),
+                "id": parts[1], "sent": sent}
+        if link not in links:
+            links.append(link)
+    return links
+
+
+def cap_predecessors(version, state):
+    """Match explicit CAP sender/identifier/sent references, within the same feed only."""
+    result = []
+    refs = version["record"].get("cap_reference_links", [])
+    for other in state["versions"]:
+        r = other["record"]
+        if other["family"] != version["family"] or other is version:
+            continue
+        if any(isinstance(link, dict) and link.get("namespace") == r.get("identity_namespace")
+               and link.get("id") == r["id"] and link.get("sent") == stamp(timestamp(r["source_time"]))
+               for link in refs):
+            result.append(other)
+    return result
 
 
 def project(family, r):
@@ -91,7 +133,21 @@ def project(family, r):
               "regions": sorted(set(x for x in r.get("regions", []) if isinstance(x, str) and len(x) == 2)),
               "area": None if family == "IPAWS" else str(r.get("area") or "")[:500],
               "fields": fields, "sha256": str(r.get("sha256", ""))[:64]}
-    if len(json.dumps(result, allow_nan=False).encode()) > 3_500:
+    if family in {"NWS", "IPAWS"}:
+        links = _cap_reference_links(r.get("references", []))
+        if links:
+            result["cap_reference_count"] = len(links)
+            result["cap_reference_links"] = links[:8]
+            while result["cap_reference_links"] and _size(result) > 3_500:
+                result["cap_reference_links"].pop()
+    # Preserve an alert with a large scope without pretending the preview is complete.
+    if family == "GTFS" and _size(result) > 3_500 and isinstance(fields.get("informed_entity"), list):
+        scope = fields.pop("informed_entity")
+        fields.update(informed_entity_count=len(scope), informed_entity_sha256=digest(scope),
+                      scope_compacted=True, informed_entity_preview=scope[:5])
+        while fields["informed_entity_preview"] and _size(result) > 3_500:
+            fields["informed_entity_preview"].pop()
+    if _size(result) > 3_500:
         raise ValueError("Oversized projected observation")
     return result
 
@@ -121,7 +177,8 @@ def merge(state, batches, now):
                     rejected += 1
                     reason = "projection_size_limit" if str(exc) == "Oversized projected observation" else "invalid_projection"
                     reasons[reason] = reasons.get(reason, 0) + 1
-        if rejected and status != "ERROR":
+        compacted = sum(bool(r["fields"].get("scope_compacted")) for r in rows)
+        if (rejected or compacted) and status != "ERROR":
             status = "PARTIAL"
         last_success = checked if status in {"SUCCESS", "EMPTY_SAMPLE"} else previous.get("last_success")
         # An error never removes history or advances the last usable observation.
@@ -129,7 +186,11 @@ def merge(state, batches, now):
              "last_usable": checked if rows or status == "EMPTY_SAMPLE" else previous.get("last_usable"),
              "visible": len(rows), "rejected": rejected, "inspected": int(batch.get("inspected", 0)),
              "excluded": int(batch.get("excluded", 0)), "envelope_count": batch.get("envelope_count"),
-             "rejection_reasons": reasons}
+             "rejection_reasons": reasons, "compacted": compacted}
+        if batch.get("workflow_run_id"):
+            h["workflow_run_id"] = batch["workflow_run_id"]
+        if batch.get("collector_revision"):
+            h["collector_revision"] = batch["collector_revision"]
         state["health"][family] = h
         for r in rows:
             entity = digest([family, r["identity_namespace"], r["id"]])
@@ -217,6 +278,13 @@ def collect(path):
     path = Path(path)
     previous = read(path.read_bytes()) if path.exists() else empty()
     batches = [fetch_current(f, limit=20) for f in FAMILIES]
+    run_id = os.environ.get("GITHUB_RUN_ID", "")
+    revision = os.environ.get("SAFEREV_COLLECTOR_REVISION", "")
+    for batch in batches:
+        if re.fullmatch(r"[0-9]{1,30}", run_id):
+            batch["workflow_run_id"] = run_id
+        if re.fullmatch(r"[0-9a-f]{40}", revision):
+            batch["collector_revision"] = revision
     state = merge(previous, batches, datetime.now(UTC))
     raw = json.dumps(state, ensure_ascii=True, sort_keys=True, separators=(",", ":"), allow_nan=False).encode()
     read(raw)
