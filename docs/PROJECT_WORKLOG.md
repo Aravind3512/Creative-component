@@ -2,6 +2,10 @@
 
 Project status and worklog. Existing internal prototype/package name: SafeRev.
 
+## December 8 — Final Demo 3 story
+
+The open revised Spaces deck now contains 17 slides, a 27:55 planned two-speaker route and five closing future-work steps. Two comments on the public status and discussion slides informed the rewrite. The Iowa pair anchors the talk, while controlled integration and historical model cases retain separate evidence labels. The saved 17-slide montage was inspected. Source and rehearsal notes: outputs/presentations/demo3_story/. Timing and future durations are estimates. Next: rehearse the two-person walkthrough.
+
 ## December 8 — Demo 3 case studies
 
 Ten slides on the existing revised Spaces deck now explain the Iowa decision, controlled two-cycle integration, queue clock defect, finite compute interruption, distinct model/host outcomes, reviewer feedback and milestone dependencies. The 1,000-word FINAL_DEMO_BRIEF.md, CASE_STUDY_SPEAKER_GUIDE.md and two authoring modules are in outputs/presentations/demo3_revision_2026-12-08. Live edit and full montage render succeeded. Timing is planned only. Next: team rehearsal.
