@@ -52,7 +52,8 @@ def render_monitor():
                 stale = not h or now - timestamp(h["checked_at"]) > STALE
                 st.text(("STALE / NOT CHECKED · " if stale else "") + h.get("status", "NOT_REQUESTED"))
                 st.caption("Last checked: " + _text(h.get("checked_at")) + " · Last successful check: " + _text(h.get("last_success")))
-                st.caption("Visible: " + _text(h.get("visible")) + " · Rejected: " + _text(h.get("rejected")))
+                st.caption("Last usable observation: " + _text(h.get("last_usable")))
+                st.caption("Inspected: " + _text(h.get("inspected")) + " · Visible: " + _text(h.get("visible")) + " · Rejected: " + _text(h.get("rejected")))
                 st.link_button("Official " + NAMES[f], LINKS[f])
     a,b,c = st.columns(3)
     families = a.multiselect("Source families", FAMILIES, default=list(FAMILIES), format_func=lambda f: NAMES[f], key="monitor_sources")
@@ -75,11 +76,27 @@ def render_monitor():
     b.metric("Source active / in window", len(active))
     c.metric("Identities with versions", len(changed))
     d.metric("Retained versions", len(older))
-    mode = st.radio("View", ["Latest retained", "Latest sample", "Active / in window", "Earlier versions", "Changed identities", "All retained"], horizontal=True, key="monitor_view")
+    st.caption("Current status is source-reported. A bounded sample cannot establish that an absent issue has ended.")
+    modes = ["Latest retained", "Latest sample", "Active / in window", "Upcoming",
+             "Declared window expired", "Previously observed / absent", "Historical archive",
+             "Unknown / stale", "Earlier versions", "Changed identities", "All retained"]
+    mode = st.selectbox("Observation status / history", modes, key="monitor_view")
     if mode == "Earlier versions":
         rows = [v for v in older if v is not groups[v["entity"]][0]]
     else:
-        rows = {"Latest retained":current,"Latest sample":observed,"Active / in window":active,"Changed identities":changed,"All retained":older}[mode]
+        by_label = {
+            "Upcoming": "Upcoming source window",
+            "Declared window expired": "Declared window expired",
+            "Previously observed / absent": "Not seen in latest sample",
+            "Historical archive": "Historical archive",
+            "Unknown / stale": "Status unknown / stale",
+        }
+        if mode in by_label:
+            rows = [v for v in current if label(v, state, now) == by_label[mode]]
+        else:
+            rows = {"Latest retained": current, "Latest sample": observed,
+                    "Active / in window": active, "Changed identities": changed,
+                    "All retained": older}[mode]
     if not rows:
         st.info("No matching retained observations. This is not a statement that no real-world issues exist.")
         return

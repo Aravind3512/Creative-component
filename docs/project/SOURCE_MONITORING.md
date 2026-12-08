@@ -1,9 +1,17 @@
-# Source monitoring — implementation and rollout
+# Source monitoring operator guide
 
-Keep the existing four public endpoints. Source-only collection is independent of qualified operational inference and private research data. Bounded sample of up to 20 source records per family per scheduled run; NWS nationwide index prefix, no claim of exhaustive state coverage. FEMA is delayed and not live. On-demand browsing remains five records. No new LLM calls.
+The scheduled collector is defined on main in .github/workflows/saferev-monitor.yml.
+It runs at UTC minutes 7 and 37 and pins collector revision 302020330ee27a393e2ec26703d038a4f9bb7c34.
+It publishes a bounded source-only projection to saferev-observations:monitor.json after tests succeed.
+Streamlit uses branch codex/recovery-dec07-review and entrypoint streamlit_app.py.
 
-Store a sanitized rolling JSON projection on the dedicated saferev-observations branch in the same repository. A failed source retains previously observed versions and reports failure. Deduplicate equivalent content, ignoring GTFS feed timestamp and whole-carrier hash. Do not infer cancellation, resolution or same identity from disappearing samples, elapsed windows or similar titles. Same-ID structured differences only; no automatic cross-ID CAP linking. Projection retention: 14 days, up to eight versions per identity and 200 per family; old Git commits can retain past public metadata, so never publish private data, raw bodies or credentials. No historical backfill is implied.
+## Activation and verification
+1. Open Actions > SafeRev source monitoring > Run workflow, choose main.
+2. Inspect both collect and publish jobs and per-family results.
+3. Confirm monitor.json has a non-null generated_at, four health entries and actual records if usable source data was supplied.
+4. Open Source monitoring on Streamlit; inspect active/in-window, previous observations, historical archive and changed identities.
+5. Confirm repeated runs retain changed versions without inventing changes for identical content.
 
-GitHub Actions schedule: every 30 minutes at :07 and :37; best effort. Run tests on push/PR. Before enabling the schedule, verify source tests and UI runtime, grant workflow write permission only for the publishing job, and create data branch. Default branch must contain schedule workflow; do not merge unrelated research revisions solely to enable schedule. A successful first collection is required before reporting monitoring active. Inspect individual source status even if workflow succeeds. Stale threshold: 90 minutes. Streamlit refreshes the monitor fragment every 60 seconds during active sessions; shared cached snapshot TTL 60 seconds. Streamlit is not a collector.
+Schedules are best effort. A heartbeat older than 90 minutes is stale. Up to 20 records per feed in source order are sampled, not complete nationwide coverage. The display retains up to 14 days, eight versions per identity and 200 per family; Git history may retain earlier snapshots. FEMA is a delayed archive. Absence is not proof of resolution. No GPU or LLM is needed. Research publication remains separate.
 
-Run: python -m pytest tests/test_monitor.py tests/test_unified_sources.py tests/test_unified_ui.py -q. Local collector smoke: python -m saferev.monitor /tmp/monitor.json (makes one bounded public fetch per family). For local UI: SAFEREV_MONITOR_FILE=/tmp/monitor.json streamlit run streamlit_app.py. Hosted reader uses fixed public raw GitHub data branch URL by default. Do not publish the local developer app.
+Do not publish raw evidence, private datasets, credentials or model ledgers. If the repository becomes private, raw GitHub access and Actions billing assumptions need to be revisited.
