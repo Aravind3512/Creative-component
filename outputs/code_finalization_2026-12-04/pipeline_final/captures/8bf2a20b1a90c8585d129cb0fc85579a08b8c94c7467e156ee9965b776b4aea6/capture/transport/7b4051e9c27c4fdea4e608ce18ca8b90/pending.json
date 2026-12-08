@@ -1,0 +1,8 @@
+{
+  "attempt_id": "7b4051e9c27c4fdea4e608ce18ca8b90",
+  "stream": "WZDX",
+  "request_url": "https://iowa-atms.cloud-q-free.com/api/rest/dataprism/wzdx/wzdxfeed",
+  "started_at": "2026-12-05T05:02:57.143945+00:00",
+  "dispatch_attempted": true,
+  "config_sha256": "b7bac5e4ff5747219ddbfd9213ad5b0423ff181596049d59a186b2a0926e0175"
+}

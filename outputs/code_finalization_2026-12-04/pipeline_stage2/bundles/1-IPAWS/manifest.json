@@ -1,0 +1,63 @@
+{
+  "version": "operational-feed-bundle-v1",
+  "family": "IPAWS",
+  "endpoint": "https://www.fema.gov/api/open/v1/IpawsArchivedAlerts",
+  "collected_at": "2026-12-04T12:00:00Z",
+  "material": "AUTHORED",
+  "carrier": {
+    "bucket": "saferev-raw-v1",
+    "sha256": "27facead1ae3ea0d0cccb1aaaa0bc3ec64cf789776bd60f8791eb32e3ade64da",
+    "size": 649
+  },
+  "supplied_bodies": [],
+  "selection_limit": 20,
+  "envelope_records": 1,
+  "candidate_records": 1,
+  "omitted_records": 0,
+  "rows": [
+    {
+      "selector": "/IpawsArchivedAlerts/0/originalMessage",
+      "status": "PREPARED",
+      "transform": "JSON_STRING_TO_UTF8",
+      "source_url": null,
+      "raw": {
+        "bucket": "saferev-raw-v1",
+        "sha256": "ffb717c0969229e792ee634dc46035d48c834d1a8cda832dd3b9becbf96b3c95",
+        "size": 597
+      },
+      "observation": {
+        "version": "operational-observation-v1",
+        "family": "IPAWS",
+        "provider": "AUTHORED-PROVIDER",
+        "native_id": "AUTHORED-IPAWS-1",
+        "native_key": "e22c103547a143939a20bf00f19b65b2a98f545608ad563188170616042eadeb",
+        "scope": {
+          "areas": "[\"<ns0:area xmlns:ns0=\\\"urn:oasis:names:tc:emergency:cap:1.2\\\"><ns0:areaDesc>AUTHORED ZONE A</ns0:areaDesc></ns0:area>\"]"
+        },
+        "fields": {
+          "event": "Authored warning",
+          "severity": "Severe",
+          "urgency": "Immediate",
+          "certainty": "Observed",
+          "effective": "2026-11-22T12:00:00+00:00",
+          "expires": "2026-11-23T12:00:00+00:00"
+        },
+        "lifecycle": "ALERT",
+        "predecessors": [],
+        "blockers": [],
+        "headline": "AUTHORED IPAWS example 1",
+        "source_url": "https://www.fema.gov/api/open/v1/IpawsArchivedAlerts",
+        "source_time": "2026-11-22T13:00:00Z",
+        "collected_at": "2026-12-04T12:00:00Z",
+        "raw_sha256": "ffb717c0969229e792ee634dc46035d48c834d1a8cda832dd3b9becbf96b3c95",
+        "archived": true,
+        "material": "AUTHORED"
+      },
+      "issue": null
+    }
+  ],
+  "issues": [],
+  "interpretation": "SOURCE_PROJECTION_ONLY",
+  "model_calls": 0,
+  "execution_authorized": false
+}

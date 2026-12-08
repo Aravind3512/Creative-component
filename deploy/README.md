@@ -375,3 +375,57 @@ v2 capture, receipt binding, batch preparation and an isolated pending queue. NW
 context stays missing; it issues no additional URL. The three unique queued versions
 remain PENDING and op_attempt stays empty. Preview its public.json with the existing
 public app. This demonstrates collection/analysis independence, not an activated feed.
+
+
+### Independently verify the staged public export
+
+From a trusted source checkout, before copying the export into an isolated
+runtime repository (and before any Git metadata or build artifacts are added):
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src .venv/bin/python \
+  -m saferev.operations.public_release /ABSOLUTE/NEW_PUBLIC_EXPORT
+```
+
+This fails on any extra or missing path, symlink, byte mismatch, or forged
+manifest, using a fresh deterministic allowlisted build as the reference.
+Use a quiescent private staging directory. A pass verifies the export only,
+not the source checkout's trust, host installation, database permissions or
+deployment readiness. Never point the host at this full research repository.
+For current provider documentation consult
+[Community Cloud deployment](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy),
+[dependencies](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/app-dependencies),
+[secrets](https://docs.streamlit.io/deploy/concepts/secrets), and
+[Supabase API security](https://supabase.com/docs/guides/api/securing-your-api).
+
+
+### First release: empty read-only dashboard (model runtime undecided)
+
+User selected Streamlit Community Cloud and a new dedicated Supabase project.
+Do not initialize the private vault/intake/worker/campaign migrations merely to
+make the dashboard available. Provision the dedicated project, confirm identity
+and free-plan availability, apply only `supabase/001_public_projection.sql`, then
+run `supabase/check_public_projection.sql`. All permission booleans must be true
+and the initial row must be absent. This metadata check is not a REST/Storage audit.
+
+Generate a fresh initial projection SQL file from the trusted checkout:
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src .venv/bin/python \
+  -m saferev.operations.bootstrap /PRIVATE/NEW_initial_empty_projection.sql
+```
+
+Inspect and run once in the selected project's SQL editor, after the permission
+audit passes. This is an empty NOT_QUALIFIED/NOT_RUN projection, with a generated
+timestamp and exact canonical SHA; it contains no source observations. The
+publication RPC requires an absent prior revision and rejects overwriting any
+existing projection. If acknowledgment is uncertain, inspect revision and
+status before taking another action; do not rerun blindly. Re-run the read-only
+audit to compare the revision/count. Check actual anonymous GET and denied write
+and publish RPC access, including authenticated role where applicable. Use only
+the verified public archive in the isolated host repository. Use publishable/anon
+credentials only; no service keys or private SQL in that repository. Verify
+all dashboard pages and actual URL with the initial empty projection; keep the
+app private during validation if supported. Roll back by disabling/unsharing
+the app and removing its connection; preserve database evidence. No analysis,
+benchmark or collection claims follow from empty dashboard availability.

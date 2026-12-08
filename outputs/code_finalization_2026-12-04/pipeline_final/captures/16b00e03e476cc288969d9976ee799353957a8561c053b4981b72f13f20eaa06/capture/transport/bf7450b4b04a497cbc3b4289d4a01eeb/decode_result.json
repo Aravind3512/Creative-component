@@ -1,0 +1,8 @@
+{
+  "encoding": "identity",
+  "decoded_bytes": 208,
+  "output_limit": 10000,
+  "status": "ENCODING_COMPLETE",
+  "error_type": null,
+  "transport_headers_preserved_in": "result.json"
+}

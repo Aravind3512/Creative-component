@@ -1,0 +1,72 @@
+"""Isolated package path/current macOS dependency smoke; no real source/model calls."""
+import json
+import os
+from pathlib import Path
+import sys
+from datetime import UTC,datetime
+
+installed,source,work=map(Path,sys.argv[1:]);work.mkdir()
+sys.path.insert(0,str(installed))
+import importlib.util
+assert importlib.util.find_spec('psycopg') is None
+import saferev
+assert Path(saferev.__file__).is_relative_to(installed)
+from saferev.operations.demo import run_demo
+from saferev.operations.collection_demo import run_collection_demo
+from saferev.operations.campaign_demo import run_demo as run_campaign_demo
+from saferev.operations.collection import read_bundle
+import hashlib
+from saferev.operations.intake import HostedIntake
+from saferev.operations.handoff import retain_source, transfer_source
+from saferev.operations.postgres import PostgresStore
+from saferev.operations.publication import write_snapshot
+from saferev.operations.vault import BlobRef
+import httpx
+from streamlit.testing.v1 import AppTest
+
+def forbidden(*args,**kwargs):raise AssertionError('No real HTTP client allowed')
+httpx.HTTPTransport.__init__=forbidden
+from saferev.operations.pipeline_demo import run_pipeline_demo
+from saferev.revision.evaluation_demo import run_evaluation_demo
+pipeline=run_pipeline_demo(work/'pipeline')
+assert pipeline['prepared_versions']==8 and pipeline['applied']==8
+assert pipeline['simulated_source_requests']==10 and pipeline['actual_source_requests']==0
+evaluation=run_evaluation_demo(work/'evaluation')
+assert evaluation['planned_runs']==evaluation['recorded_runs']==20
+assert evaluation['actual_model_calls']==0
+campaign=run_campaign_demo(work/"campaign")
+assert campaign["simulated_root_requests"]==7 and campaign["actual_source_requests"]==0
+assert campaign["analysis"]=="NOT_RUN" and campaign["queued_unique_versions"]==3
+collection=run_collection_demo(work/"collection")
+assert collection["versions"]==8 and collection["actual_collection_requests"]==0
+for path in collection["bundles"]:
+ manifest=work/"collection"/path
+ batch=read_bundle(manifest.parent,expected_manifest_sha256=hashlib.sha256(manifest.read_bytes()).hexdigest())
+ assert batch.manifest.rows[0].status=="PREPARED"
+store=run_demo(work/'authored.sqlite')
+snapshot=store.snapshot(datetime.now(UTC))
+assert len(snapshot.records)==8 and {r.family for r in snapshot.records}=={'NWS','IPAWS','GTFS','WZDX'}
+assert all(r.material=='AUTHORED' and r.verification=='SUPPORTED' for r in snapshot.records)
+write_snapshot(snapshot,work/'public.json')
+for key in ['SAFEREV_PUBLIC_SNAPSHOT','SAFEREV_PUBLIC_SUPABASE_URL','SAFEREV_PUBLIC_SUPABASE_KEY']:
+ os.environ.pop(key,None)
+app=AppTest.from_file(str(source/'public_app.py'),default_timeout=60).run()
+assert not app.exception and any('No data has been published' in x.value for x in app.info)
+os.environ['SAFEREV_PUBLIC_MODE']='preview';os.environ['SAFEREV_PUBLIC_SNAPSHOT']=str(work/'collection/public.json')
+app=AppTest.from_file(str(source/'public_app.py'),default_timeout=60).run()
+assert not app.exception and app.metric[0].value=='8'
+app.radio(key='public_page').set_value('Change details').run()
+assert not app.exception and len(app.dataframe[1].value)==2
+os.environ['SAFEREV_PUBLIC_SNAPSHOT']=str(work/'campaign/public.json')
+app=AppTest.from_file(str(source/'public_app.py'),default_timeout=60).run()
+assert not app.exception and app.metric[0].value=='3'
+assert all(record['status']=='PENDING' for record in json.loads((work/'campaign/public.json').read_text())['records'])
+origins={name:str(Path(module.__file__).relative_to(installed)) for name,module in sys.modules.items()
+         if name.startswith('saferev') and getattr(module,'__file__',None)}
+assert len(origins)>10
+print(json.dumps({'status':'PASS','installed_module_origins':origins,
+ 'authored_versions':8,'real_http_forbidden':True,'empty_and_authored_public_boot':'PASS',
+ 'entity_history':'PASS','hosted_intake_vault_imports':'PASS','private_handoff_postgres_imports':'PASS',
+ 'optional_postgres_driver_installed':False,'collection_bundle_roundtrips':8,
+ 'collection_preview_history':'PASS','campaign_pending_public_preview':'PASS',
+ 'complete_pipeline_mock_requests':10,'five_method_authored_runs':20,'campaign_mock_requests':7,'campaign_actual_source_model_calls':0,'actual_http_transport_construction_forbidden':True},indent=2))

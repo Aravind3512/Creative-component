@@ -1,3 +1,51 @@
+# December 4 — Verified current package and check baseline
+
+outputs/local_release_v6 is current. It packages182runtime/guide files and168module/
+resource entries, exact hashes in source_manifest.json and verification.json. Offline
+regular install and installed pipeline/evaluation/public AppTest pass with actual
+HTTPTransport construction forbidden. This supersedes earlier local v5 packaging,
+without altering old releases. Final full1628pass/1platformskip/21subtests; strict
+Mypy147source files and maintained Ruff pass. Actual inference coordinator/finite
+Storage campaign admission, managed service and Linux target evidence remain open.
+Full report: docs/project/LOCAL_CODE_FINALIZATION_2026-12-04.md.
+
+# December 4 — Bounded child collection and local composition
+
+operations/child_campaign.py and child_capture.py own additive finite NWS child
+admission/reservations/transport/evidence. Pins bind current child/selection/root/
+collection/decoder bytes; separate root and child approvals must have matching material
+modes. Actual transport requires project-bound PostgreSQL, explicit destination/window
+and live opt-in; no live CLI is added. Unknown reservations stop further child dispatch.
+Migration006 is inert preparation, not an applied hosted change. Shared parent database
+transactions/advisory locking and server clock serialize actual reservations.
+
+root_context.bind_root_family_context is the generic exact terminal carrier binder;
+bind_root_context remains NWS-specific. root_prepare binds retained parent material
+approval and independently terminal child receipt before returning a PreparedBatch.
+Family preparation remains independent. pipeline-demo is an offline MockTransport-only
+controller→child→bundle→local queue→authored revision→projection command. It uses a
+fixed capture clock and actual local queue lease clock. No hosted Storage is simulated
+as deployment. Existing handoff/vault/intake APIs retain their explicit finite-caller
+admission prerequisite. No frozen capture/research network API is modified.
+
+model_io is pure request/response machinery; it neither selects a transport nor
+qualifies/adopts a runtime. Real worker admission remains disabled. Strict response
+parsing retains bounded envelope bytes before validation and exposes terminal vs unknown
+completion to a future qualified coordinator. Verification omits annotator reasoning.
+revision/evaluation_demo executes existing five methods only on four authored fixtures,
+uses actual catalogs/offline states and existing structural scorecards; no benchmark
+freeze/reference production/admission or model dispatch is added.
+
+Commands from repo root, new destinations only:
+- .venv/bin/python -m saferev.operations pipeline-demo --output /private/tmp/NEW_PIPELINE
+- .venv/bin/python -m saferev.revision.evaluation_demo --output /private/tmp/NEW_EVALUATION
+- SAFEREV_PGLITE_PREFIX=/private/tmp/ISOLATED_PREFIX .venv/bin/python -m pytest -q -p no:cacheprovider
+- .venv/bin/ruff check --no-cache src tests
+- .venv/bin/mypy --no-incremental --cache-dir=/dev/null src/saferev
+
+New ownership stays within existing operations/revision feature boundaries; no layout
+migration. All new actual activation needs separate finite approval and target evidence.
+
 # Architecture and execution reference
 
 ## November 23 — Finite controller runtime package

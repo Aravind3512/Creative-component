@@ -65,14 +65,14 @@ gatherUsageStats = false
     (destination / "README.md").write_text("""# SafeRev public read-only runtime
 
 Run `python -m pip install -r requirements.txt`, then `streamlit run app.py`.
-Configure SAFEREV_PUBLIC_SUPABASE_URL and SAFEREV_PUBLIC_SUPABASE_KEY through
-host environment settings. The public app refuses operator/service-role keys.
-Default mode is live; no observations or results are bundled. Preview data needs
-an explicitly supplied local projection and SAFEREV_PUBLIC_MODE=preview.
-This export has not been deployed or qualified on the target Linux host.
-Source package/entrypoint only; no datasets, queue, raw attempts or credentials.
-The retained research_model.py supplies a strict JSON helper; public UI never
-instantiates its model client. Operational worker/publisher/store are excluded.
+When a reviewed `public.json` sits beside `app.py`, the app reads that exact file.
+The initial presentation snapshot is empty and NOT_QUALIFIED. Replace it only
+after validating the bounded Nova result and reviewing its public fields.
+Supabase is optional and is not configured for this presentation release.
+The public app refuses operator/service-role keys and has no worker controls.
+Source package/entrypoint only; no private datasets, queue, raw attempts or
+credentials. The retained research_model.py supplies a strict JSON helper;
+public UI never instantiates its model client. Operator store/worker are excluded.
 """)
     manifest = {
         str(path.relative_to(destination)): hashlib.sha256(path.read_bytes()).hexdigest()

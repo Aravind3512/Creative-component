@@ -1,0 +1,79 @@
+{
+  "status": "VERIFIED_LOCAL_INCREMENT_PROJECT_STILL_PARTIAL",
+  "branch": "codex/finalize-local-code-dec04",
+  "source_integration": "edd3c797ffe93612afee7ca9f0bba5b660d2eec1",
+  "pytest": {
+    "passed": 1628,
+    "skipped": 1,
+    "subtests_passed": 21,
+    "seconds": 85.98,
+    "postgres_wasm_enabled": true
+  },
+  "ruff_maintained": "PASS_SRC_TESTS",
+  "whole_repo_ruff": "298_PREEXISTING_HISTORICAL_BUILDER_FINDINGS",
+  "strict_mypy": {
+    "status": "PASS",
+    "source_files": 147,
+    "python_target": "3.11"
+  },
+  "pipeline": {
+    "prepared_versions": 8,
+    "simulated_source_requests": 10,
+    "authored_stages": 16,
+    "actual_source_model_calls": 0
+  },
+  "evaluation": {
+    "planned_and_recorded_runs": 20,
+    "methods": 5,
+    "authored_cases_per_method": 4,
+    "real_quota_credit": 0,
+    "semantic_accuracy": "NOT_MEASURED"
+  },
+  "release": {
+    "status": "PASS",
+    "source_base_commit": "edd3c797ffe93612afee7ca9f0bba5b660d2eec1",
+    "source_pin": "source_manifest.json; includes verified finalization source, guides and child/model/evaluation boundaries saved in the same checkpoint",
+    "runtime_files": 182,
+    "packaged_modules_resources": 168,
+    "wheel": "saferev-0.2.0-py3-none-any.whl",
+    "wheel_bytes": 451975,
+    "wheel_sha256": "e49c8224da333a66283c83a3c01bf0c171fabb8069c00938b3acc93490e555eb",
+    "source_archive": "runtime-source.tar.gz",
+    "source_sha256": "6202919644c6a674507b6e78c022fdfd7391a7f419439bb0c642c165a02bf1ee",
+    "regular_offline_target_install": "PASS",
+    "dependency_environment": "REUSED_EXISTING_MACOS_DEPENDENCIES",
+    "existing_venv_modified": false,
+    "clean_linux_install": "NOT_RUN",
+    "source_model_cloud_calls": 0,
+    "seconds": 21.579644959012512
+  },
+  "preserved_original_files": 45,
+  "registry_raw_sha256": "e1a6178daa33c0c7ee5ec95607983f7b82f509300fc5378cd7a0acddc425eaa4",
+  "gitlab_portable": {
+    "passed": 1299,
+    "skipped": 330,
+    "private_evidence_skips": 329,
+    "platform_skips": 1,
+    "subtests_passed": 21,
+    "seconds": 44.49
+  },
+  "not_activated": [
+    "live collection",
+    "model inference",
+    "private migration",
+    "deployment",
+    "Nova/SSH/Slurm",
+    "reserved study"
+  ],
+  "remaining_software": [
+    "qualified runtime admission and actual operational model coordinator",
+    "finite Storage-transfer campaign admission/accounting"
+  ],
+  "remaining_external_research": [
+    "model/runtime availability and qualification approval",
+    "source coverage and independent silver-reference prerequisites",
+    "actual Supabase/hosting permission and recovery verification",
+    "clean Linux dependency installation",
+    "GitLab MR review/merge"
+  ]
+}

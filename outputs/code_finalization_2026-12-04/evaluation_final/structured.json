@@ -1,0 +1,282 @@
+{
+  "version": "authored-scoped-outcome-scorecard-v1",
+  "method": "structured",
+  "evidence_kind": "AUTHORED_STRUCTURAL_AGREEMENT",
+  "input_sha256": "207fb4fb167f6bb7c29e4a1821e6b15953da0dd8bcf6f2a6a30ef1415ff6f592",
+  "case_count": 4,
+  "supplied_outcome_count": 4,
+  "status_counts": {
+    "COMPLETED": 4,
+    "REJECTED": 0,
+    "FAILED": 0,
+    "NOT_RUN": 0
+  },
+  "deferral_count": 0,
+  "decision_agreement": {
+    "numerator": 4,
+    "denominator": 4,
+    "value": 1.0
+  },
+  "completed_joint_agreement": {
+    "numerator": 4,
+    "denominator": 4,
+    "value": 1.0
+  },
+  "intended": {
+    "available_cases": {
+      "numerator": 4,
+      "denominator": 4,
+      "value": 1.0
+    },
+    "exact_states": {
+      "numerator": 4,
+      "denominator": 4,
+      "value": 1.0
+    },
+    "achieved_changes": {
+      "numerator": 4,
+      "denominator": 4,
+      "value": 1.0
+    },
+    "preserved_claims": {
+      "numerator": 0,
+      "denominator": 0,
+      "value": null
+    },
+    "unsupported_changes": {
+      "numerator": 0,
+      "denominator": 4,
+      "value": 0.0
+    },
+    "expected_changes_not_measured": 0,
+    "unaffected_claims_not_measured": 0,
+    "unexpected_changes": 0,
+    "wrong_changes": 0,
+    "unavailable_case_ids": []
+  },
+  "recorded": {
+    "available_cases": {
+      "numerator": 4,
+      "denominator": 4,
+      "value": 1.0
+    },
+    "exact_states": {
+      "numerator": 4,
+      "denominator": 4,
+      "value": 1.0
+    },
+    "achieved_changes": {
+      "numerator": 4,
+      "denominator": 4,
+      "value": 1.0
+    },
+    "preserved_claims": {
+      "numerator": 0,
+      "denominator": 0,
+      "value": null
+    },
+    "unsupported_changes": {
+      "numerator": 0,
+      "denominator": 4,
+      "value": 0.0
+    },
+    "expected_changes_not_measured": 0,
+    "unaffected_claims_not_measured": 0,
+    "unexpected_changes": 0,
+    "wrong_changes": 0,
+    "unavailable_case_ids": []
+  },
+  "rows": [
+    {
+      "case_id": "AUTHORED-NWS",
+      "title": "Authored NWS changed scalar",
+      "status": "COMPLETED",
+      "expected_decision": "APPLY",
+      "recorded_decision": "APPLY",
+      "decision_match": true,
+      "intended": {
+        "exact_match": true,
+        "required_change_ids": [
+          "authored-NWS-access"
+        ],
+        "achieved_change_ids": [
+          "authored-NWS-access"
+        ],
+        "missed_change_ids": [],
+        "unaffected_ids": [],
+        "preserved_ids": [],
+        "altered_unaffected_ids": [],
+        "actual_change_ids": [
+          "authored-NWS-access"
+        ],
+        "unexpected_change_ids": [],
+        "wrong_change_ids": [],
+        "unsupported_change_ids": []
+      },
+      "recorded": {
+        "exact_match": true,
+        "required_change_ids": [
+          "authored-NWS-access"
+        ],
+        "achieved_change_ids": [
+          "authored-NWS-access"
+        ],
+        "missed_change_ids": [],
+        "unaffected_ids": [],
+        "preserved_ids": [],
+        "altered_unaffected_ids": [],
+        "actual_change_ids": [
+          "authored-NWS-access"
+        ],
+        "unexpected_change_ids": [],
+        "wrong_change_ids": [],
+        "unsupported_change_ids": []
+      },
+      "reason": "Actual authored worker status APPLIED; no LLM was called"
+    },
+    {
+      "case_id": "AUTHORED-IPAWS",
+      "title": "Authored IPAWS changed scalar",
+      "status": "COMPLETED",
+      "expected_decision": "APPLY",
+      "recorded_decision": "APPLY",
+      "decision_match": true,
+      "intended": {
+        "exact_match": true,
+        "required_change_ids": [
+          "authored-IPAWS-access"
+        ],
+        "achieved_change_ids": [
+          "authored-IPAWS-access"
+        ],
+        "missed_change_ids": [],
+        "unaffected_ids": [],
+        "preserved_ids": [],
+        "altered_unaffected_ids": [],
+        "actual_change_ids": [
+          "authored-IPAWS-access"
+        ],
+        "unexpected_change_ids": [],
+        "wrong_change_ids": [],
+        "unsupported_change_ids": []
+      },
+      "recorded": {
+        "exact_match": true,
+        "required_change_ids": [
+          "authored-IPAWS-access"
+        ],
+        "achieved_change_ids": [
+          "authored-IPAWS-access"
+        ],
+        "missed_change_ids": [],
+        "unaffected_ids": [],
+        "preserved_ids": [],
+        "altered_unaffected_ids": [],
+        "actual_change_ids": [
+          "authored-IPAWS-access"
+        ],
+        "unexpected_change_ids": [],
+        "wrong_change_ids": [],
+        "unsupported_change_ids": []
+      },
+      "reason": "Actual authored worker status APPLIED; no LLM was called"
+    },
+    {
+      "case_id": "AUTHORED-GTFS_RT",
+      "title": "Authored GTFS_RT changed scalar",
+      "status": "COMPLETED",
+      "expected_decision": "APPLY",
+      "recorded_decision": "APPLY",
+      "decision_match": true,
+      "intended": {
+        "exact_match": true,
+        "required_change_ids": [
+          "authored-GTFS_RT-access"
+        ],
+        "achieved_change_ids": [
+          "authored-GTFS_RT-access"
+        ],
+        "missed_change_ids": [],
+        "unaffected_ids": [],
+        "preserved_ids": [],
+        "altered_unaffected_ids": [],
+        "actual_change_ids": [
+          "authored-GTFS_RT-access"
+        ],
+        "unexpected_change_ids": [],
+        "wrong_change_ids": [],
+        "unsupported_change_ids": []
+      },
+      "recorded": {
+        "exact_match": true,
+        "required_change_ids": [
+          "authored-GTFS_RT-access"
+        ],
+        "achieved_change_ids": [
+          "authored-GTFS_RT-access"
+        ],
+        "missed_change_ids": [],
+        "unaffected_ids": [],
+        "preserved_ids": [],
+        "altered_unaffected_ids": [],
+        "actual_change_ids": [
+          "authored-GTFS_RT-access"
+        ],
+        "unexpected_change_ids": [],
+        "wrong_change_ids": [],
+        "unsupported_change_ids": []
+      },
+      "reason": "Actual authored worker status APPLIED; no LLM was called"
+    },
+    {
+      "case_id": "AUTHORED-WZDX",
+      "title": "Authored WZDX changed scalar",
+      "status": "COMPLETED",
+      "expected_decision": "APPLY",
+      "recorded_decision": "APPLY",
+      "decision_match": true,
+      "intended": {
+        "exact_match": true,
+        "required_change_ids": [
+          "authored-WZDX-access"
+        ],
+        "achieved_change_ids": [
+          "authored-WZDX-access"
+        ],
+        "missed_change_ids": [],
+        "unaffected_ids": [],
+        "preserved_ids": [],
+        "altered_unaffected_ids": [],
+        "actual_change_ids": [
+          "authored-WZDX-access"
+        ],
+        "unexpected_change_ids": [],
+        "wrong_change_ids": [],
+        "unsupported_change_ids": []
+      },
+      "recorded": {
+        "exact_match": true,
+        "required_change_ids": [
+          "authored-WZDX-access"
+        ],
+        "achieved_change_ids": [
+          "authored-WZDX-access"
+        ],
+        "missed_change_ids": [],
+        "unaffected_ids": [],
+        "preserved_ids": [],
+        "altered_unaffected_ids": [],
+        "actual_change_ids": [
+          "authored-WZDX-access"
+        ],
+        "unexpected_change_ids": [],
+        "wrong_change_ids": [],
+        "unsupported_change_ids": []
+      },
+      "reason": "Actual authored worker status APPLIED; no LLM was called"
+    }
+  ],
+  "execution_authorized": false,
+  "model_calls": 0,
+  "real_pair_quota_credit": 0
+}

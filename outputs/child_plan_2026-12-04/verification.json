@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-04",
+  "base": "bca7e3106e2b3df9efb4235aed66a757f73ef3ee",
+  "environment": "Python 3.13.5 sandbox",
+  "focused": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src python -m pytest -p no:cacheprovider -q tests/test_child_plan.py",
+    "passed": 29,
+    "seconds": 0.08
+  },
+  "full": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src python -m pytest -p no:cacheprovider -q --maxfail=1",
+    "status": "BLOCKED_DURING_COLLECTION",
+    "error": "ModuleNotFoundError: No module named 'streamlit'"
+  },
+  "dependencies": {
+    "status": "INSTALL_FAILED",
+    "error": "No matching distribution found for gtfs-realtime-bindings<3,>=1"
+  },
+  "ruff": "UNAVAILABLE",
+  "mypy": "UNAVAILABLE",
+  "source_blob": "ec6ba4e6c480295403eba0128805e038a98eb6dc",
+  "test_blob": "6df1883e468c8988af2454b14e2116919cc5f988",
+  "live_calls": 0,
+  "model_calls": 0,
+  "registry_writes": 0,
+  "scope": "proposal only; not integrated or approved"
+}

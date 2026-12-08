@@ -1,0 +1,2 @@
+src/saferev/revision/evaluation_demo.py:114: error: Argument 1 to "raw" of "ResearchStore" has incompatible type "object"; expected "str"  [arg-type]
+Found 1 error in 1 file (checked 147 source files)

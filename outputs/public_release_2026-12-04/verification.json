@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-04",
+  "base": "760a007141e6a6e198009935670d525efed86e96",
+  "environment": "Linux sandbox Python 3.13.5",
+  "focused": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src pytest -p no:cacheprovider -q tests/test_public_release.py tests/test_child_plan.py",
+    "passed": 40,
+    "seconds": 0.19,
+    "new_tests": 11
+  },
+  "public_export": {
+    "files": 17,
+    "manifest_entries": 16,
+    "manifest_sha256": "9261d08ed12a8b5d609bf8016aec380a2ec60017be756274bdac5a891c75b4d3",
+    "archive_bytes": 28074,
+    "archive_sha256": "8b2304c2b160e9b1976f2211c1f3c6590fd9ce508d11448baeb9bbacb641b9dd",
+    "zip_inventory_crc_and_bytes": "PASS",
+    "source_blob_matches": 12
+  },
+  "startup": "BLOCKED: No matching distribution found for streamlit==1.64.0",
+  "full_suite": "BLOCKED from prior checkpoint",
+  "ruff_mypy": "UNAVAILABLE",
+  "live_source_calls": 0,
+  "model_calls": 0,
+  "registry_writes": 0,
+  "deployed": false,
+  "source_blob": "0f08dc7f2461aeb8c38e9535b2c1be67c1b9482c",
+  "test_blob": "1f90a8c70b83b680255bec3c0aea4f80d15a80aa"
+}

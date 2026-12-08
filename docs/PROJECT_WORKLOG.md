@@ -8,7 +8,15 @@ every meaningful project task using [STEP2_WORK_PROMPT.md](STEP2_WORK_PROMPT.md)
 Historical entries describe the evidence available at that time; newer audits supersede
 older counts without erasing them.
 
-## Current task — December 4, 2026: GitLab synchronization complete
+## Current task — December 4, 2026: Reviewed local increment verified; project partial
+
+User authorizes series implementation to finish available local code and identify
+remaining dependencies at the end. Work is on codex/finalize-local-code-dec04; detailed
+contract: docs/project/CODE_FINALIZATION_PROMPT_2026-12-04.md. Current status is in the
+newest dated entry and docs/project/STATE.md. No live collection/inference/deployment
+or reserved study access follows from this task. Original unrelated files are preserved.
+
+## Previous task — December 4, 2026: GitLab synchronization complete
 
 Reviewed source-only branch `codex/gitlab-sync-child-plan-dec04` is pushed at
 `e7d26d2061a60b7dfaa4e80f8d84774eb9c81d9a`; GitLab branch/tree and MR1head are
@@ -8620,3 +8628,350 @@ No actual inference, source acquisition, private migration, deployment, Nova job
 new schedule or research gate promotion. Next immediate action: user/team review and
 merge MR1; future implementation resumes the verified development branch under its
 unchanged finite approvals and original completion gates. Overall project incomplete.
+
+## December 4 — Offline NWS child proposal checkpoint (partial)
+
+Separate proposal-only module operations/child_plan.py binds the exact parent
+index bytes, cycle ID, finite UTC interval, selected prefix and worst-case request
+and byte capacity. It rejects duplicate identities even outside the selected
+prefix, unsafe/encoded URLs (conservative subset), malformed JSON and mismatched
+pins, and rebuilds selection on verification. No ancestor traversal, network,
+storage transfer, reservation, model dispatch, approval or root campaign change.
+
+Sandbox Python 3.13.5: 29 focused authored tests passed in 0.08s; full pytest
+collection blocked by missing Streamlit. Dependency installation failed because
+gtfs-realtime-bindings was unavailable from the configured package index. Ruff
+and strict Mypy unavailable; full-suite and UI verification pending. This is
+not integrated collection or actual runtime evidence. Source files for the
+relevant existing boundaries matched the uploaded snapshot by Git blob SHA;
+current main documentation was retained. Private review branch only; main and
+the sealed December 4 delivery remain unchanged. No registry writes, model
+calls, reserved semantic access, deployment or Nova activity.
+
+Next: restore the declared dependencies in an authorized environment and run
+the full maintained checks; then bind child proposals to completed root
+receipts, separate approval and durable reservations, use the current bounded
+transport, and compose raw retention and pending-queue handoff. Preserve all
+original research budgets, stopped attempts, and completion gates.
+
+
+
+## December 4 — Public export integrity gate (offline, not deployed)
+
+Added operations/public_release.py and 11 authored release-boundary tests.
+Independently rebuilds the existing allowlisted export in a temporary directory,
+compares exact paths, file types and bytes (including the manifest), and rejects
+extra/missing paths, symlinks, altered files and a matching forged manifest.
+Requires a quiescent private staging directory and trusted source checkout.
+No public runtime code, dependency pin, research budget or frozen path changed.
+
+Sandbox Python 3.13.5: combined new and previous focused suites 40 passed in 0.19s.
+Fresh export 16 allowlisted files plus manifest; ZIP 28074 bytes; SHA256
+8b2304c2b160e9b1976f2211c1f3c6590fd9ce508d11448baeb9bbacb641b9dd.
+ZIP CRC, inventory and exact bytes verified. All 12 copied source/entrypoint
+blob hashes checked against the development checkpoint. Manifest SHA256
+9261d08ed12a8b5d609bf8016aec380a2ec60017be756274bdac5a891c75b4d3.
+Candidate ZIP delivered separately in chat, not attached to the full research
+repository. Full checks remain blocked: pinned Streamlit 1.64.0 unavailable
+from sandbox package index; no target installation/UI/host evidence. No
+actual collection, model calls, registry writes, migrations, credentials
+changes or deployment. No new automation. The previous child plan remains
+proposal-only and the December 4 sealed private delivery is unchanged.
+
+Next: verify dependencies and full maintained checks on a provisioned Linux
+environment; finish NWS root receipt/child reservation/transfer integration.
+Select isolated public-runtime repository, Supabase project and host before
+activation. Verify actual privileges, startup, read-only behavior and rollback.
+
+
+## December 4 — Empty public activation preparation (offline)
+
+User chose Streamlit Community Cloud, a new dedicated Supabase project, and
+undecided model runtime. Added an operator-only empty projection SQL generator
+and read-only public schema privilege audit. Generator validates a UTC-aware
+timestamp, canonical empty NOT_QUALIFIED/NOT_RUN snapshot, exact digest and
+initial compare-and-swap NULL; it writes a new file only and never connects.
+Three focused tests passed in 0.08s (Python 3.13.5). SQL audit not executed:
+no selected actual database or local PostgreSQL server. Target runtime and full
+suite remain unverified due missing dependencies. No migration, publication,
+collection, model dispatch or hosting occurred. Existing public archive unchanged.
+Proposed isolated SafeRev-Public repository lookup returned 404; GitHub connector
+does not expose repository creation. Supabase connection and Streamlit account
+interaction require user action. Private migrations and all research gates remain
+inactive. No main branch change, no new automation. Next: connect Supabase, create
+isolated repository, run migration 001 and verify actual permissions/REST behavior
+on the dedicated project, initialize empty projection once, and verify host
+startup privately before public visibility. No new inference or capture approval.
+
+
+## December 4 — Terminal NWS root-context binding (partial, offline)
+
+Added root_context.py as a read-only proposal-input boundary: rebinds terminal
+CAPTURED/PARTIAL ledger cycle, guard proof digest, external campaign/config/carrier
+pins, NWS stream identity, source endpoint/parameters, cycle time and exact raw
+receipt. Rejects noncompleted cycles, altered evidence and missing/failed context.
+Requires a trusted ledger and quiescent private capture directory. Not a child
+reservation, dispatch permission, decoder audit, or direct child-plan integration.
+
+Initial full guarded-controller fixture failed during import: missing
+google.transit.gtfs_realtime_pb2. Alternative explicitly authored guard proof
+fixture exercises actual local ledger and raw worker with MockTransport only;
+no frozen network calls or source acquisition. 13 new root-context tests and
+27 existing capture-binding tests passed together (40 passed in 1.08s, Linux
+Python 3.13.5). Four existing boundary blob hashes matched current remote.
+Full suite, Ruff, strict Mypy and actual guarded/controller integration remain
+blocked or unverified. No private data, registry or research gates changed.
+Supabase plugin still unavailable in this chat; isolated SafeRev-Public lookup
+returned 404 (absent or inaccessible). No database or public hosting activated.
+Next: compose root-context binding with child proposal, run actual guarded
+authored integration on provisioned environment, prepare independent child
+reservations and exact raw handoff. Account connection/repository creation
+remain immediate deployment blockers. No main branch changes.
+
+## December 4 — Finalization integration and source/model boundaries (in progress)
+
+Goal: integrate verified development and close local acquisition/composition gaps
+without resetting research or activating external work. Merge edd3c79 combines4cf5fe1
+and audited main0c9499d. Only canonical records conflicted; both histories retained.
+Prompt: docs/project/CODE_FINALIZATION_PROMPT_2026-12-04.md. Original unrelated file
+identities: outputs/code_finalization_2026-12-04/original_unrelated.json.
+
+Changes: operations/child_campaign.py owns separate finite child policy/approval and
+SQLite/PostgreSQL reservations. child_capture.py independently binds root/selection,
+charges worst case before I/O, uses bounded_http decoding, retains exact transport/
+decoded failures and unknown acknowledgments, writes private prepared bundles and
+verifies exact readback. root_context.py gains a generic family binder with compatible
+NWS entry; root_prepare.py composes terminal approvals and child receipts without
+forcing other families to depend on NWS. Migration006 prepares private child tables/RLS
+only. pipeline_demo.py plus CLI exercise root/child/preparation/queue/authored stages/
+projection. model_io.py adds pure versioned-input schema request/envelope parsing with
+raw retention and independent completion classification, not actual model admission.
+revision/evaluation_demo.py connects all five existing methods to measured authored
+catalogs, structural scorecards and explicit per-case timing/raw/status accounting.
+Tests and the disposable PostgreSQL bridge cover new boundaries.
+
+Verification so far:59child/root/capture-binding pass;25expanded child/pipeline pass;
+13model-I/O pass; strict Mypy145files pass before last additions. First new child tests
+failed on wrong PreparedBatch attribute and were corrected to .bodies; the actual
+pipeline then exposed an expired synthetic lease and now uses real local queue time.
+Initial history assertion was corrected from4to8because existing projection retains
+both versions. Initial Ruff loop closures were bound explicitly. Failure logs remain.
+PostgreSQL integration before public001 additions:85pass/1history-assertion failure;
+corrected test rerun25pass. Temporary isolated PGlite0.5.17 install used npm ignore-
+scripts/no-audit/no-fund; existing .venv unchanged. SQL/public/evaluation combined suite,
+full tests, lint, strict types, code review and fresh release remain in progress.
+
+Actual pipeline CLI:10mock requests,8prepared/APPLIED versions,16authored stages,
+23MISSED/2CAPTURED windows, exact duplicate ingest adds no jobs. Authored evaluation
+runs20planned cases across five methods; it is software development evidence only.
+No actual source/model/storage calls, private migration, Nova work, semantic reserved
+access or deployment. Original research budgets and historical failures are intact.
+Next immediate step: resolve integrated tests, finish maintained checks and code review,
+then package/verify a new release and persist coherent reviewed checkpoints.
+
+## December 4 — Final local checks and release v6 verified
+
+Goal: review failure/authority boundaries and deliver an installable current increment.
+New source/test changes are described in the preceding entry. Review found child SQL/
+evidence-writing time was outside its finite deadline; child_capture now starts the
+monotonic budget before reservation, with a regression proving expired setup dispatches
+nothing. No authority, research outcome, old protocol or runtime refusal was relaxed.
+Model I/O13tests and child26tests pass. Existing five-method worker plus scorecards run
+20actual authored cases with retained raw attempts/catalogs; failure tests retain all
+planned denominators. Public/private migrations001–006 execute only in disposable
+PostgreSQL-WASM, including read/write/RPC/RLS/CAS/unknown-commit tests.
+
+Final full suite1628pass/1platformskip/21subtests85.98s; Ruff src/tests and strict
+Mypy147source files pass. Whole-repo Ruff298pre-existing historical-builder findings
+remain. Initial full run1626pass/1sandbox socket failure was followed by1627pass with
+local socket permission; final review correction then passed1628. Initial integration
+failures (wrong fixture API/raw storage-column/status assumptions) are retained; tests
+now use actual APIs and distinguish FAILED from REJECTED. These were new test errors,
+not silently repaired model attempts. No original research evidence was changed.
+
+outputs/local_release_v6 contains182runtime/guide inputs and168wheel resources, exact
+source/wheel manifests, regular offline target install and actual installed-package
+pipeline/evaluation/public UI smoke. Wheel451975bytes/SHAe49c8224da333a66283c83a3c01bf0c171fabb8069c00938b3acc93490e555eb;
+source SHA6202919644c6a674507b6e78c022fdfd7391a7f419439bb0c642c165a02bf1ee.
+Initial package alias-path failure resolved by canonicalizing temporary build paths;
+symlink guard unchanged. Both initial failed and pre-wall-correction candidates retained.
+Existing .venv unchanged; actual HTTPTransport construction forbidden during smoke.
+Clean Linux/real service checks are unrun. Public-only export16files+manifest matches
+fresh allowlist and remains undeployed. All45original unrelated files match baseline;
+registry exact snapshote1a6178d/189450082bytes remains unchanged.
+
+GitLab delta14source/test/SQL paths, no private data/history. Correctly pinned portable
+candidate1299pass/330skip/21subtests44.49s, with329omitted private-evidence cases and
+1platformskip; actual PostgreSQL tests enabled. Whole-candidate Ruff and Mypy147pass.
+An initial run accidentally used the shared editable package and failed checkout-root
+identity; retained as gitlab_portable_initial_unpinned.txt, never claimed as candidate
+verification. Corrected PYTHONPATH selects candidate src explicitly.
+
+Status remains partial overall. Qualified actual model coordinator/admission and finite
+Storage-transfer campaign admission/accounting remain software work dependent on the
+selected runtime/finite operating contract. Live source coverage/reference labeling,
+actual study, managed service permissions/recovery and deployment are unrun. Research
+14/0and16/88/104ceilings intact; no Nova/SSH/Slurm, model dispatch, reserved access,
+real migration, new background service or deployment. Detailed report:
+docs/project/LOCAL_CODE_FINALIZATION_2026-12-04.md; exact receipts/logs/review:
+outputs/code_finalization_2026-12-04/verification.json and CODE_REVIEW.md.
+Next immediate step: save reviewed private checkpoint and source-only GitLab update,
+verify remote refs, then resolve selected runtime/finite qualification/transfer contract
+before implementing/admitting actual operational activation.
+
+## December 4 — Concurrent GitLab merge reconciliation
+
+Fetch found MR1 merged externally atbb595fee902fe13d50830856a178a8e67f00ce5e and
+its source branch deleted. Verified main/e7d26d2 trees have no differences. Preserve
+that merge and create codex/gitlab-sync-finalization-dec04 from the new GitLab main,
+carrying only reviewed finalization code/tests/SQL/docs. No ancestry rewrite, main
+push or document replacement. Prior1299pass/330skip candidate checks remain applicable
+to the identical base tree. Private sourceb502215 push returned success; exact remote
+ref/tree and new GitLab MR verification remain next. No tests repeated for prose only.
+
+## December 7 — Bounded Nova presentation implementation and local verification
+
+Goal: prepare a truthful 20-minute final presentation with one real WZDx demo if a
+qualified Nova runtime and public host can be established within six hours. User
+selected `qwen3:4b`, one certified development pair, results-file Streamlit, and
+deferred Supabase/continuous collection. Earlier research gates remain open.
+
+Changed `src/saferev/operations/finite_model.py` and `finite_demo.py` for an exact
+model/binary/source/account/GPU/time/call plan, Slurm-only admission, a separate
+ten-call SQLite ledger with raw-before-parse retention and no retry of failed or
+unknown attempts, four authored qualification cases including two negative verifier
+checks, and one certified real WZDx pair. `store.py` now seeds a fresh catalog only
+from a byte-verified earlier WZDx view; the later view is revalidated and must have
+the same identity/scope and later source clock. The host still checks annotation,
+verification binding, lease/CAS and final application. Added
+`scripts/run_finite_presentation.py`, three finite Slurm scripts, a plan builder,
+private transfer builder, and `deploy/nova/PRESENTATION_RELEASE.md`. Added
+`tests/test_finite_presentation.py` for ten-call end-to-end flow, a wrong final
+verifier, tampered pair and login-node refusal. Initial integration assertion
+incorrectly expected an authored start-date change; corrected it to the actual
+one-field change after inspecting the produced source-derived record. No failed
+model attempt was repaired or erased.
+
+Verification: focused operational/finite/model tests 45 passed; full suite with
+existing temporary PostgreSQL-WASM prefix 1632 passed, 1 platform skip, 21 subtests
+in 54.47s. Ruff maintained `src`, `tests`, new Nova Python and runner scripts passed;
+strict Mypy passed 149 source files; `bash -n` passed three Slurm scripts. New wheel
+460350 bytes/SHA bbbaccacb465e30b57b3e9ffba7cda39ecfc5be06cf95f0dfaf415cdf25147a5.
+The nine-file private Nova ZIP is 463893 bytes/SHA
+4cd5a847762e8613a0447e498d3ac0318e64ede07e97f3500300d45779533c52;
+builder checked its exact inventory and bytes. Local test transport only; clean
+Nova install, staging, qualification, actual inference and hosted UI unrun.
+
+Read-only Nova evidence supplied by user: account f2026.coms.5990.01,
+instruction/scavenger association, Python3.11.9 and ollama/0.7.0 modules and
+instruction GPU inventory. Agent checked the presented SSH ED25519 fingerprint
+against the official ISU publication, then BatchMode authentication was denied.
+No password/key requested. User was given the private ZIP path and OnDemand CPU
+staging instructions; no job receipt yet. Existing private GitLab staged candidate
+and unrelated user DB/raw files remain untouched. Original research counters
+14/0 and16/88/104 remain; no live source capture, model call, Slurm job, cloud
+migration, reserved study access or website deployment occurred.
+
+Next immediate step: verify user's Nova stage job and exact runtime/model pins; create
+the reviewable finite plan and separate approval before inference. Then run bounded
+qualification and the one pair only if it passes, validate a sanitized snapshot,
+publish the isolated public runtime, and finish presentation/remote checkpoints.
+
+## December 7 — Nova transfer and isolated public shell remotely verified
+
+Goal: stage only the bounded private input/runtime on Nova and give Streamlit a
+data-free public checkout. User uploaded the 463893-byte private ZIP to
+`/work/classtmp/arvind/nova_bundle`, verified all nine SHA256SUMS entries, and
+submitted CPU-only staging Slurm job 18161974. Job status, actual `qwen3:4b` pull,
+Linux install and runtime pins are pending; no inference approval or job exists.
+The uploaded directory listing omitted the empty `logs/` directory needed for the
+Slurm output path. User was asked to create it and inspect the job before any
+resubmission; do not treat a submission receipt as a successful stage.
+
+Updated `public_app.py` to read adjacent `public.json` when one exists, preserving
+explicit environment override and read-only validation. Updated the public UI
+processing text to state there is no active schedule in this presentation release.
+Updated `operations/export.py` README text to describe results-file hosting and
+optional, unconfigured Supabase. Added a bundled-snapshot launcher regression in
+`tests/test_public_release.py`. Focused public/finite tests39passed; maintained
+Ruff and strict Mypy149files passed. Initial standalone AppTest assertion used the
+wrong test-element property (`message`); corrected to `value` and passed, with
+isolated import from the exported source. AppTest-generated bytecode caches were
+removed from the public candidate before inventory review. No private source file,
+worker, queue, raw attempt, model, credential or research data is in the public
+19-file candidate; its snapshot is empty NOT_QUALIFIED/NOT_RUN.
+
+Fresh 16-file base export independently verified; manifest SHA
+5d591623d54ff9da0cea367e63941d7aa97facb785e6a55826cc1e07794ef9b3.
+Exact 19-file public candidate passed no-symlink, allowlist, per-file hash and
+snapshot validation. Created separate public repository
+https://github.com/Aravind3512/SafeRev-Public, committed reviewed main
+4425557de8f3afa131dae7c14cee4c2afe46fa23, and `ls-remote` matched it exactly.
+The private research repository was not deployed, and the Streamlit app has not
+been created or hosted yet. Browser authentication handoff remains pending.
+
+Next immediate step: inspect stage job18161974, then generate/review its exact
+finite manifest and approval before any GPU inference. Deploy the public shell
+through Streamlit Cloud, verify live URL and later update only `public.json` after
+actual qualified result and privacy review. Keep final slide/rehearsal cutoff.
+
+## December 7 — Stage failure diagnosed; public dashboard live
+
+Goal: recover bounded CPU staging and verify the public read-only dashboard.
+Nova `sacct` showed stage job 18161974 FAILED 7:0. Its server log showed Ollama
+0.7.0 listening at [::]:11434 despite the script's loopback 127.0.0.1:11435;
+the initial curl failed before any model pull or runtime pin. The user inspected
+the module wrapper: `ollama` invokes `apptainer exec --nv`. Official Apptainer
+documentation confirms `APPTAINERENV_` overrides image variables. Added explicit
+prefixed host/model-path exports to all three Slurm scripts; local `bash -n` passed.
+The user applied and syntax-checked the exact remote patch and submitted one CPU
+retry, job 18162278. Runtime pins and completion are pending; no inference call
+or GPU job has run.
+
+The separate public GitHub repository remains at verified commit 4425557. The
+user completed Streamlit sign-in/Terms. Deployed branch `main`, entry `app.py`,
+at https://saferev-sc-cc-1.streamlit.app/. Browser checks saw Overview with zero
+records, Methods & results with Study results: NOT RUN, and Processing status
+with Runtime qualification: NOT QUALIFIED and no active collection/GPU schedule.
+The site is a truthful empty shell. No private source packet, raw attempt,
+credential, model data or real result was sent to the public host.
+
+Limits: the Apptainer override is documented and locally syntax-checked but its
+Nova retry is not yet verified. The hosted UI shows no inference result. No
+research coverage or semantic accuracy follows from this release.
+
+Next immediate step: inspect retry job 18162278 and its `runtime_pins.json`;
+only after verified pins, build the exact two-hour plan for separate approval.
+Finish the 20-minute deck and rehearsal, then reconcile private GitHub/GitLab
+checkpoints and final maintained checks.
+
+## December 7 — Presentation draft and post-release regression checkpoint
+
+Goal: give Sai and Aravind a truthful 20-minute final talk while retaining the
+current Nova outcome as provisional. Added
+`outputs/presentations/final_2026-12-08/content.json` with 18 ordered slides,
+600 seconds per presenter, one handoff after slide 9 and a 150-second read-only
+hosted demo. It distinguishes the certified WZDx source comparison, authored
+scoring controls, software checks, an empty public shell and the unrun frozen
+study. Added `outputs/presentations/build_2026-12-08/build_final.mjs` using
+editable text/shapes and the existing deck palette. Initial finalization rejected
+an unsupported old validator flag, then an unrequested full-width subtitle rule,
+then a missing bundled runtime environment path; each was corrected in the
+builder. The 18-slide PPTX candidate passed package integrity, layout/font,
+heading, speaker-notes and first-party Artifact Tool import checks. Rendered
+contact sheet and all slides were inspected; no clipping was observed. The
+current PPTX SHA is 96e87bbee992f57c63d0a3892b8d71c62bca9c3c168d0644a472cd45aa6b2a3c.
+Two title edits in the content source are not yet reflected in that candidate;
+the final export waits for Nova status, so do not present this as the frozen deck.
+
+Ran post-public-code verification: maintained Ruff passed; strict Mypy passed
+149 source files. First full pytest in the restricted sandbox had one existing
+ISU bundle socket-bind PermissionError, with 1632 passes, one platform skip and
+21 subtests. An authorized rerun with local socket access passed **1633 tests**,
+one platform skip and 21 subtests in 55.85 seconds. This confirms software
+regression behavior, not real model output or semantic accuracy. The Nova stage
+retry 18162278 and live result remain pending.
+
+Next immediate step: inspect Nova stage retry and exact pins; update slide 13
+and demo notes only from retained evidence. After runtime gating, export a final
+deck and speaker guide, then save reviewed source checkpoints.

@@ -1,0 +1,22 @@
+......F................................................................. [ 83%]
+..............                                                           [100%]
+=================================== FAILURES ===================================
+_ test_pipeline_has_all_four_families_two_versions_and_no_duplicate_model_jobs _
+
+tmp_path = PosixPath('/private/var/folders/5v/w1b1c_ns4b1fzkgw5lj5skx00000gn/T/pytest-of-aravindadari/pytest-10/test_pipeline_has_all_four_fam0')
+
+    def test_pipeline_has_all_four_families_two_versions_and_no_duplicate_model_jobs(tmp_path):
+        from saferev.operations.pipeline_demo import run_pipeline_demo
+        from saferev.operations.publication import read_snapshot
+    
+        destination = tmp_path / "pipeline"
+        report = run_pipeline_demo(destination)
+        assert report["prepared_versions"] == 8
+        assert report["simulated_source_requests"] == 10
+>       assert report["records"] == report["applied"] == 4
+E       assert 8 == 4
+
+tests/test_child_capture.py:169: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_child_capture.py::test_pipeline_has_all_four_families_two_versions_and_no_duplicate_model_jobs
+1 failed, 85 passed in 27.29s

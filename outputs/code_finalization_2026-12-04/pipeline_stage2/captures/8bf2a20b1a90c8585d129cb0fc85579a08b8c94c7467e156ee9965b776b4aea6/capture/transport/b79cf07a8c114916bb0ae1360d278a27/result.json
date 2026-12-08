@@ -1,0 +1,17 @@
+{
+  "attempt_id": "b79cf07a8c114916bb0ae1360d278a27",
+  "stream": "GTFS",
+  "request_url": "https://cdn.mbta.com/realtime/Alerts.pb",
+  "started_at": "2026-12-05T04:48:53.194688+00:00",
+  "dispatch_attempted": true,
+  "config_sha256": "b7bac5e4ff5747219ddbfd9213ad5b0423ff181596049d59a186b2a0926e0175",
+  "http_status": 200,
+  "response_headers": {},
+  "finished_at": "2026-12-05T04:48:53.195318+00:00",
+  "received_bytes": 124,
+  "sha256": "bb953ce3a74ff44ede098425a686e3e71b748e681098e2dc8df745391f6734ad",
+  "stream_exhausted": true,
+  "error": null,
+  "byte_layer": "HTTPX_TRANSPORT_BODY_BEFORE_DECODING",
+  "capture_completeness": "UNKNOWN"
+}

@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"id": "https://api.weather.gov/alerts/AUTHORED-NWS-2", "properties": {"id": "AUTHORED-NWS-2", "sender": "AUTHORED-PROVIDER", "sent": "2026-11-22T14:00:00+00:00"}}]}

@@ -1,0 +1,17 @@
+{
+  "attempt_id": "35782364fcfd40e2b89ffb5744d6330d",
+  "stream": "NWS",
+  "request_url": "https://api.weather.gov/alerts/active",
+  "started_at": "2026-12-05T04:48:53.297491+00:00",
+  "dispatch_attempted": true,
+  "config_sha256": "c45b70ad906595fa521e5f16508e6de14f3bcdb03fcfec1020443bcc50a95eec",
+  "http_status": 200,
+  "response_headers": {},
+  "finished_at": "2026-12-05T04:48:53.298088+00:00",
+  "received_bytes": 208,
+  "sha256": "b811482604edbbc54b5c2f0f7c5b5bd64ec39ba6bd568caec7435ad8e1384e47",
+  "stream_exhausted": true,
+  "error": null,
+  "byte_layer": "HTTPX_TRANSPORT_BODY_BEFORE_DECODING",
+  "capture_completeness": "UNKNOWN"
+}

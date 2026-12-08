@@ -1,0 +1,12 @@
+{
+  "status": "PROPOSED_NOT_APPROVED_OR_SCHEDULED",
+  "campaign_sha256": "5ee398becea197080f732634e4b992a5ee0230c054bcf1ba1a081e66c3d00b02",
+  "windows_sha256": "f8bc8aa0342d1d2ab798172d2c349bf3349ab878f694fbe856c406b2cc8c8789",
+  "cycles": 28,
+  "planned_root_requests": 86,
+  "worst_case_transport_bytes": 860000,
+  "worst_case_decoded_bytes": 860000,
+  "actual_source_requests": 0,
+  "actual_model_calls": 0,
+  "approval_file_created": false
+}

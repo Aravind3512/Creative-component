@@ -1,0 +1,31 @@
+{
+  "version": "nws-child-campaign-v1",
+  "identifier": "AUTHORED-FINAL-CHILD",
+  "root_campaign_sha256": "5ee398becea197080f732634e4b992a5ee0230c054bcf1ba1a081e66c3d00b02",
+  "starts_at": "2026-12-04T12:00:00Z",
+  "ends_at": "2026-12-04T19:00:00Z",
+  "selection_limit": 20,
+  "max_requests": 2,
+  "max_transport_response_bytes": 5000,
+  "max_decoded_response_bytes": 5000,
+  "max_transport_total_bytes": 10000,
+  "max_decoded_total_bytes": 10000,
+  "timeout_seconds": 10,
+  "max_wall_seconds": 60,
+  "project_url": null,
+  "destination": null,
+  "implementation": {
+    "child_campaign.py": "1c33027f82869a8bd2aa254b613d8a5e764647944e940772f1e18f17f6a71726",
+    "child_capture.py": "64d57fd745a61dca6c5e7a9578d1abc60f043cd346d9e471b2371cdcf9cb66e6",
+    "child_plan.py": "683bba681fb080b2e13f2fc70b8f9bb2a1dfd40d9d0f55e187de65a70f995e3b",
+    "root_context.py": "0166acdf2fc32a7f0f6deec96a51ddd834fea1e9f8b3552a34d90842520b3561",
+    "collection.py": "95aeb6bb57138bc6ff44572948f105bdab94c4577008ff3f7082c9bfc0b56806",
+    "../bounded_http.py": "c582bbb9b76010f8eecacf884467b2078b764d6494600fe40ebdb1a8d9195cfb"
+  },
+  "selection": "CURRENT_ADVERTISED_PREFIX_ONLY_NO_ANCESTOR",
+  "retries": 0,
+  "model_calls": 0,
+  "storage_requests": 0,
+  "redirects": false,
+  "automatic_renewal": false
+}

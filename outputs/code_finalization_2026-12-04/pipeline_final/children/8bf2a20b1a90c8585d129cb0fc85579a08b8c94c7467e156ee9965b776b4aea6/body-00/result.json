@@ -1,0 +1,10 @@
+{
+  "ordinal": 0,
+  "url": "https://api.weather.gov/alerts/AUTHORED-NWS-1",
+  "status": "CAPTURED",
+  "http_status": 200,
+  "transport_bytes": 593,
+  "decoded_bytes": 593,
+  "raw_sha256": "f8c1a3099623eb523f5f844cd364a005ef617aeb29ddb7d203b1e7d0cdd3b76d",
+  "error_type": null
+}

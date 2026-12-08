@@ -23,7 +23,7 @@ from saferev.operations.contracts import (
     WorkItem,
 )
 from saferev.operations.database import Connection
-from saferev.operations.domain import check_annotation
+from saferev.operations.domain import check_annotation, verify_raw_observation
 from saferev.research_contract import canonical, digest
 from saferev.research_model import parse_json
 
@@ -40,6 +40,40 @@ class OperationalLedger(ABC):
 
     @abstractmethod
     def _db(self, *, write: bool = False) -> AbstractContextManager[Connection]: ...
+
+    def seed_wzdx_prior(self, observation: Observation, raw: bytes) -> None:
+        """Initialize one empty catalog from an older, byte-verified source view.
+
+        This records a source-derived starting state for a bounded development pair;
+        it is not a claim of complete older history or an LLM judgment.
+        """
+        observation = verify_raw_observation(observation, raw)
+        if observation.family != "WZDX" or observation.material != "OPERATIONAL_CAPTURE":
+            raise PermissionError("Only a real WZDx source can seed this demo baseline")
+        if observation.blockers:
+            raise ValueError("Blocked source cannot seed a known baseline")
+        with self._db(write=True) as db:
+            occupied = db.execute(
+                "SELECT 1 FROM op_catalog WHERE entity=?", (observation.native_key,)
+            ).fetchone()
+            jobs = db.execute(
+                "SELECT 1 FROM op_job WHERE entity=?", (observation.native_key,)
+            ).fetchone()
+            if occupied or jobs:
+                raise ValueError("Demo baseline already exists or has queued history")
+            db.execute(
+                "INSERT INTO op_identity(native_key,entity) VALUES(?,?)",
+                (observation.native_key, observation.native_key),
+            )
+            db.execute(
+                "INSERT INTO op_catalog(entity,fields,scope,sha) VALUES(?,?,?,?)",
+                (
+                    observation.native_key,
+                    canonical(observation.fields).decode(),
+                    canonical(observation.scope).decode(),
+                    digest(observation.fields),
+                ),
+            )
 
     def ingest(self, observation: Observation) -> str | None:
         observation = Observation.model_validate(observation)

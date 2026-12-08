@@ -1,0 +1,8 @@
+{
+  "attempt_id": "bf7450b4b04a497cbc3b4289d4a01eeb",
+  "stream": "NWS",
+  "request_url": "https://api.weather.gov/alerts/active",
+  "started_at": "2026-12-05T05:02:57.277502+00:00",
+  "dispatch_attempted": true,
+  "config_sha256": "c45b70ad906595fa521e5f16508e6de14f3bcdb03fcfec1020443bcc50a95eec"
+}

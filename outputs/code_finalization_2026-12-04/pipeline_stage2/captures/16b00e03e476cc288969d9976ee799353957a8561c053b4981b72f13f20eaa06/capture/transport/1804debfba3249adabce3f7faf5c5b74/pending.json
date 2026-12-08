@@ -1,0 +1,8 @@
+{
+  "attempt_id": "1804debfba3249adabce3f7faf5c5b74",
+  "stream": "GTFS",
+  "request_url": "https://cdn.mbta.com/realtime/Alerts.pb",
+  "started_at": "2026-12-05T04:48:53.305422+00:00",
+  "dispatch_attempted": true,
+  "config_sha256": "c45b70ad906595fa521e5f16508e6de14f3bcdb03fcfec1020443bcc50a95eec"
+}
