@@ -24,7 +24,7 @@ PUBLIC_FILES = (
 
 def export_public(destination: Path) -> dict[str, str]:
     source = Path(__file__).resolve().parents[1]
-    launcher = source.parents[1] / "public_app.py"
+    launcher = source.parents[1] / "legacy_public_app.py"
     if not launcher.is_file():
         raise ValueError("Build the public export from the source checkout")
     for name in PUBLIC_FILES:
